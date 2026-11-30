@@ -221,7 +221,7 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 令和4年度改訂版の医学教育モデル・コア・カリキュラム（SRC-5101、GOV_JP）第3章でも、学修者評価の重要な概念の一つとしてMillerのピラミッドが紹介されている
-  uncertainty: 原著は抄録が公開されておらず本文は購読制のため、主張は4層の名称（概念名）と階層の考え方、および評価方法との対応の方向性に限定し、自作の文で記載した。原著の図表は転載していない。
+  uncertainty: 原著は抄録が公開されておらず本文は購読制のため、主張は4層の名称（概念名）と階層の考え方、および評価方法との対応の方向性に限定し、自作の文で記載した。原著の図表は転載していない。最上位の上に専門職アイデンティティを表す第5の階層「Is」を加える後の拡張の提案は ME-124 で扱う。
   curriculum:
     kokushi: null
     core_curriculum: null
@@ -238,6 +238,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: subdomain を「評価」から「アセスメント」に付け替え（5領域への整理、三原の承認 2026-11-24、proposals/medical_education/ME_split_5areas_moko_20261124.md §4）
+  - date: '2026-11-30'
+    by: claude-code
+    change: uncertainty に ME-124（Miller のピラミッドの拡張「Is」）への参照を追記（主張文は変更なし）
 - id: ME-007
   domain: ME
   subdomain: アセスメント
@@ -4032,3 +4035,38 @@
   - date: '2026-11-24'
     by: claude-code
     change: 取り込み：raw/ME6_other_professions.md から（新形式。legal_basis・source_class は原本の値）
+- id: ME-124
+  domain: ME
+  subdomain: アセスメント
+  assertion:
+    plain_statement_ja: Millerのピラミッドについては、後に拡張の提案が出されている。専門職アイデンティティ（医師としての価値観や態度が自分のアイデンティティに取り込まれた状態）への注目から、最上位の『実際に行う（does）』のさらに上に、専門職アイデンティティの存在を表す階層『Is』を第5の階層として頂点に置く提案が、Cruessらによってなされた。行動を観察できるかどうかだけでなく、その行動を支える価値観や態度が身についているかを、評価の枠組みに含めようとする考え方である。
+    condition:
+      region: 国際
+      対象: 教育者
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-5710
+    source: Cruess RL, Cruess SR, Steinert Y. Amending Miller's Pyramid to Include Professional Identity Formation. Acad Med. 2016;91(2):180-185
+    doi: 10.1097/ACM.0000000000000913
+    pmid: '26332429'
+    pmcid: null
+    url: https://doi.org/10.1097/ACM.0000000000000913
+    source_license: © 2016 by the Association of American Medical Colleges（CC 表示なし）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: Al-Eraky M, Marei H. Med Educ. 2016（SRC-5711、RESTRICTED）が、Cruess らによる第5層「Is」の追加に言及している
+  uncertainty: 原著は購読制のため、主張は PubMed 抄録で明示された提案の骨格（第5層 "Is" の追加とその理由）に限定し、自作の文で記載した。原著の図表は転載していない。"Is" の評価方法の詳細は原著本文の範囲であり、本カードでは扱わない。原著は Perspective で、枠組みの拡張を提案する論考であり、実証研究ではない。Miller の原著の4層は ME-006 を参照。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-11-30'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-11-30'
+    by: claude-code
+    change: 取り込み：raw/ME_miller_is_card_proposal_20261130.md の文案（Muse 作成）から。主張文・uncertainty は文案のとおり（uncertainty の末尾2文はレポジトリ側で追記）。番号は ME-113〜123 を医療安全の第1陣に予約済みのため ME-124

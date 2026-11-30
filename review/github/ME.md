@@ -1,8 +1,8 @@
 # ME 医療者教育（卒前・卒後の養成制度、評価、教育手法、プロフェッショナリズム・安全・連携、教員と学習者） の監修
 
-[← 一覧に戻る](README.md)　更新：2026-11-28
+[← 一覧に戻る](README.md)　更新：2026-11-30
 
-全 112 件のうち、監修済み 0 件。
+全 113 件のうち、監修済み 0 件。
 
 ## コースディベロップメント
 
@@ -443,9 +443,9 @@
 > Millerのピラミッドは、臨床能力の評価を4つの階層で整理する枠組みである。下位から、知識を持つ段階（knows）、知識を使って説明や問題への対応ができる段階（knows how）、模擬的な場面で実際にやって見せられる段階（shows how）、日常の診療現場で実際に行う段階（does）とされ、どの階層を評価するかによって適した評価方法が異なる。筆記試験のような方法は下位の階層の評価に適し、上位の階層には、模擬場面での観察評価や診療現場での直接観察が必要になるとされる。
 
 - 条件：region: 国際／対象: 教育者
-- 不確実性：原著は抄録が公開されておらず本文は購読制のため、主張は4層の名称（概念名）と階層の考え方、および評価方法との対応の方向性に限定し、自作の文で記載した。原著の図表は転載していない。
+- 不確実性：原著は抄録が公開されておらず本文は購読制のため、主張は4層の名称（概念名）と階層の考え方、および評価方法との対応の方向性に限定し、自作の文で記載した。原著の図表は転載していない。最上位の上に専門職アイデンティティを表す第5の階層「Is」を加える後の拡張の提案は ME-124 で扱う。
 - 出典：Miller GE. The assessment of clinical skills/competence/performance. Acad Med. 1990;65(9 Suppl):S63-7　[DOI 10.1097/00001888-199009000-00045](https://doi.org/10.1097/00001888-199009000-00045)　[PMID 2400509](https://pubmed.ncbi.nlm.nih.gov/2400509/)（区分 RESTRICTED）
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-006&card_id=ME-006&version=55eb75ac85)　（版 `55eb75ac85`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-006&card_id=ME-006&version=ea0d1821c7)　（版 `ea0d1821c7`）
 
 ### ME-007　下書き（出典の照合前）
 
@@ -520,7 +520,7 @@
 - 出典：Kramer A, Muijtjens A, Jansen K, Düsman H, Tan L, van der Vleuten C. Comparison of a rational and an empirical standard setting procedure for an OSCE. Med Educ. 2003;37(2):132-139　[DOI 10.1046/j.1365-2923.2003.01429.x](https://doi.org/10.1046/j.1365-2923.2003.01429.x)　[PMID 12558884](https://pubmed.ncbi.nlm.nih.gov/12558884/)（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-038&card_id=ME-038&version=57fb04a95c)　（版 `57fb04a95c`）
 
-**[ここまでの 10 件（ME-003〜ME-038）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20ME-003%E3%80%9CME-038&cards=ME-003%2099836c5666%0AME-006%2055eb75ac85%0AME-007%20bbf4ea4a24%0AME-011%2007e8eefd9c%0AME-012%20f5106c6cb3%0AME-022%20c1868c0ea5%0AME-035%20e9eef2679f%0AME-036%20a737267f6c%0AME-037%202d3f1f60fe%0AME-038%2057fb04a95c)**
+**[ここまでの 10 件（ME-003〜ME-038）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20ME-003%E3%80%9CME-038&cards=ME-003%2099836c5666%0AME-006%20ea0d1821c7%0AME-007%20bbf4ea4a24%0AME-011%2007e8eefd9c%0AME-012%20f5106c6cb3%0AME-022%20c1868c0ea5%0AME-035%20e9eef2679f%0AME-036%20a737267f6c%0AME-037%202d3f1f60fe%0AME-038%2057fb04a95c)**
 
 ---
 
@@ -663,7 +663,16 @@
 - 出典：歯科技工士法（昭和30年法律第168号、現行法）　[リンク](https://laws.e-gov.go.jp/law/330AC0000000168)（区分 GOV_JP）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-105&card_id=ME-105&version=2c407e8705)　（版 `2c407e8705`）
 
-**[ここまでの 5 件（ME-086〜ME-105）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20ME-086%E3%80%9CME-105&cards=ME-086%200a08466ce3%0AME-089%200ac73b7e1b%0AME-090%200c51a5a165%0AME-093%206ccb0af206%0AME-105%202c407e8705)**
+### ME-124　下書き（出典の照合前）
+
+> Millerのピラミッドについては、後に拡張の提案が出されている。専門職アイデンティティ（医師としての価値観や態度が自分のアイデンティティに取り込まれた状態）への注目から、最上位の『実際に行う（does）』のさらに上に、専門職アイデンティティの存在を表す階層『Is』を第5の階層として頂点に置く提案が、Cruessらによってなされた。行動を観察できるかどうかだけでなく、その行動を支える価値観や態度が身についているかを、評価の枠組みに含めようとする考え方である。
+
+- 条件：region: 国際／対象: 教育者
+- 不確実性：原著は購読制のため、主張は PubMed 抄録で明示された提案の骨格（第5層 "Is" の追加とその理由）に限定し、自作の文で記載した。原著の図表は転載していない。"Is" の評価方法の詳細は原著本文の範囲であり、本カードでは扱わない。原著は Perspective で、枠組みの拡張を提案する論考であり、実証研究ではない。Miller の原著の4層は ME-006 を参照。
+- 出典：Cruess RL, Cruess SR, Steinert Y. Amending Miller's Pyramid to Include Professional Identity Formation. Acad Med. 2016;91(2):180-185　[DOI 10.1097/ACM.0000000000000913](https://doi.org/10.1097/ACM.0000000000000913)　[PMID 26332429](https://pubmed.ncbi.nlm.nih.gov/26332429/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-124&card_id=ME-124&version=35daea641a)　（版 `35daea641a`）
+
+**[ここまでの 6 件（ME-086〜ME-124）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20ME-086%E3%80%9CME-124&cards=ME-086%200a08466ce3%0AME-089%200ac73b7e1b%0AME-090%200c51a5a165%0AME-093%206ccb0af206%0AME-105%202c407e8705%0AME-124%2035daea641a)**
 
 ---
 

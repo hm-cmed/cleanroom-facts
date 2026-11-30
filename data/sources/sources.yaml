@@ -41891,3 +41891,30 @@
   - date: '2026-11-28'
     by: claude-code
     change: ライセンス表示を、CLAUDE.md §2-2（2026-11-11 の決定）の PMDA の書き方に合わせた（作り手の表では「政府標準利用規約」）
+- id: SRC-5710
+  legacy_id: null
+  title: Cruess RL, Cruess SR, Steinert Y. Amending Miller's Pyramid to Include Professional Identity Formation. Acad Med. 2016;91(2):180-185
+  citation: Cruess RL, Cruess SR, Steinert Y. Amending Miller's Pyramid to Include Professional Identity Formation. Acad Med. 2016;91(2):180-185
+  doi: 10.1097/ACM.0000000000000913
+  pmid: '26332429'
+  pmcid: null
+  license_note: © 2016 by the Association of American Medical Colleges（CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history: &id003
+  - date: '2026-11-30'
+    by: claude-code
+    change: 取り込み：raw/ME_miller_is_card_proposal_20261130.md から（ME-124 の出典）。書誌・識別子は作り手が PubMed で確認したもの
+- id: SRC-5711
+  legacy_id: null
+  title: 'Al-Eraky M, Marei H. A fresh look at Miller''s pyramid: assessment at the ''Is'' and ''Do'' levels. Med Educ. 2016;50(12):1253-1257'
+  citation: 'Al-Eraky M, Marei H. A fresh look at Miller''s pyramid: assessment at the ''Is'' and ''Do'' levels. Med Educ. 2016;50(12):1253-1257'
+  doi: 10.1111/medu.13101
+  pmid: null
+  pmcid: null
+  license_note: © Wiley（CC 表示なし）。PMID は未確認
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history: *id003
