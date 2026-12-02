@@ -1,8 +1,8 @@
 # EB 根拠に基づく医療・研究方法（EBM、レビュー論文の作成、診療ガイドラインの作成、患者・市民参画） の監修
 
-[← 一覧に戻る](README.md)　更新：2026-11-30
+[← 一覧に戻る](README.md)　更新：2026-12-02
 
-全 12 件のうち、監修済み 0 件。
+全 13 件のうち、監修済み 0 件。
 
 ## EBMの基礎
 
@@ -75,7 +75,16 @@
 - 出典：Sterne JAC, Savović J, Page MJ, et al. RoB 2: a revised tool for assessing risk of bias in randomised trials. BMJ. 2019;366:l4898　[DOI 10.1136/bmj.l4898](https://doi.org/10.1136/bmj.l4898)　[PMID 31462531](https://pubmed.ncbi.nlm.nih.gov/31462531/)（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-007&card_id=EB-007&version=f248f607a0)　（版 `f248f607a0`）
 
-**[ここまでの 4 件（EB-004〜EB-007）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20EB-004%E3%80%9CEB-007&cards=EB-004%20f70b9b7db7%0AEB-005%201c844a950d%0AEB-006%2091e810f19b%0AEB-007%20f248f607a0)**
+### EB-013　下書き（出典の照合前）
+
+> システマティックレビューのタイトル・抄録スクリーニングに大規模言語モデル（LLM）を使う方法の評価が進んでいる。LLMの性能を人間のレビュアーと比べた研究を集めた方法論的系統的レビュー（研究63件、性能評価148件、うちタイトル・抄録スクリーニングは78件）では、人間が採用とした文献をLLMも採用とする割合（感度に相当する陽性一致率）の中央値は0.92（四分位範囲0.69〜0.98）、人間が除外とした文献をLLMも除外とする割合（特異度に相当する陰性一致率）の中央値は0.89（同0.72〜0.95）だった。ばらつきは大きく、モデルの世代でも差があり、陰性一致率の中央値はGPT-4より後の世代で0.91、それ以前の世代で0.58だった。作業量については、既存のレビュー3件で18のLLMを試した評価研究で、LLMと判断が食い違う文献と分類できなかった文献だけを人間が読む形にすると、1人分のスクリーニング作業がレビューごとに平均40〜92%減り、モデルごとの幅を含めた全体では33〜93%の削減だった。ただしLLMの出力は同じ指示でも再現性が保証されず、関連する文献を見落とすこともある。著者らは、LLMは人間のレビュアーのうち1人の代わりにはなりうるが、検証と人間の監視のもとで使う補助として位置づけており、二重スクリーニングをそのまま置き換える段階にはないとしている。
+
+- 条件：region: 国際／対象: 研究者
+- 不確実性：陽性一致率・陰性一致率は、人間の判定を基準とした一致の指標であり、正解との一致（精度そのもの）ではない。中央値のもとになった評価は方法も報告もばらばらで、四分位範囲が広い。主出典のレビュー自体の限界として、同じ研究に複数の評価がある場合は最も高い陽性一致率の評価を選んだことによる楽観バイアスと、報告バイアスの可能性が著者らによって挙げられている。対象研究のバイアスリスクは、少なくとも1領域が高リスクと判定されたものが25%、不明が57%だった。検索は2025年1月14日までで、モデルの進歩が速い分野のため数値はその時点の姿である。作業量の削減幅は一次研究1件（レビュー3件、その1件は文献66件と小規模）に基づく。数値の確認箇所は本提案ファイル §4 に記録した。
+- 出典：Laignelot F, Martin GL, Ossman M, Pingeon O, Boubaker A, Picovschi E, Kim J, Tannier X, Cohen JF, Dechartres A. Large language models show promising performance for some systematic review tasks but call for cautious implementation: a systematic review. Journal of Clinical Epidemiology. 2026;194:112221　[DOI 10.1016/j.jclinepi.2026.112221](https://doi.org/10.1016/j.jclinepi.2026.112221)　[PMID 41831731](https://pubmed.ncbi.nlm.nih.gov/41831731/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-013&card_id=EB-013&version=d73ae666c6)　（版 `d73ae666c6`）
+
+**[ここまでの 5 件（EB-004〜EB-013）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20EB-004%E3%80%9CEB-013&cards=EB-004%20f70b9b7db7%0AEB-005%201c844a950d%0AEB-006%2091e810f19b%0AEB-007%20f248f607a0%0AEB-013%20d73ae666c6)**
 
 ---
 

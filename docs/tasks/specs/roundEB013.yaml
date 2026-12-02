@@ -1,0 +1,12 @@
+# 受け入れ検査（scripts/accept_round.py）が読む仕様。成果物は raw/EB013_ai_screening_20261202.md（Muse の提案）
+round: EB013
+name: AI（LLM）によるスクリーニング支援（1枚追加）
+id_start:
+  EB: 13
+src_range:
+- 5516
+- 5599
+target_cards:
+- 1
+- 1
+targets: []

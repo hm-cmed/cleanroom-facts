@@ -421,3 +421,38 @@
   - date: '2026-11-26'
     by: claude-code
     change: 取り込み：raw/EB1_evidence_methods.md から（新形式。legal_basis・source_class は原本の値）
+- id: EB-013
+  domain: EB
+  subdomain: レビュー論文の作成
+  assertion:
+    plain_statement_ja: システマティックレビューのタイトル・抄録スクリーニングに大規模言語モデル（LLM）を使う方法の評価が進んでいる。LLMの性能を人間のレビュアーと比べた研究を集めた方法論的系統的レビュー（研究63件、性能評価148件、うちタイトル・抄録スクリーニングは78件）では、人間が採用とした文献をLLMも採用とする割合（感度に相当する陽性一致率）の中央値は0.92（四分位範囲0.69〜0.98）、人間が除外とした文献をLLMも除外とする割合（特異度に相当する陰性一致率）の中央値は0.89（同0.72〜0.95）だった。ばらつきは大きく、モデルの世代でも差があり、陰性一致率の中央値はGPT-4より後の世代で0.91、それ以前の世代で0.58だった。作業量については、既存のレビュー3件で18のLLMを試した評価研究で、LLMと判断が食い違う文献と分類できなかった文献だけを人間が読む形にすると、1人分のスクリーニング作業がレビューごとに平均40〜92%減り、モデルごとの幅を含めた全体では33〜93%の削減だった。ただしLLMの出力は同じ指示でも再現性が保証されず、関連する文献を見落とすこともある。著者らは、LLMは人間のレビュアーのうち1人の代わりにはなりうるが、検証と人間の監視のもとで使う補助として位置づけており、二重スクリーニングをそのまま置き換える段階にはないとしている。
+    condition:
+      region: 国際
+      対象: 研究者
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-5516
+    source: 'Laignelot F, Martin GL, Ossman M, Pingeon O, Boubaker A, Picovschi E, Kim J, Tannier X, Cohen JF, Dechartres A. Large language models show promising performance for some systematic review tasks but call for cautious implementation: a systematic review. Journal of Clinical Epidemiology. 2026;194:112221'
+    doi: 10.1016/j.jclinepi.2026.112221
+    pmid: '41831731'
+    pmcid: null
+    url: https://doi.org/10.1016/j.jclinepi.2026.112221
+    source_license: CC BY 4.0（論文自体に「© 2026 The Author(s). Published by Elsevier Inc. This is an open access article under the CC BY license（creativecommons.org/licenses/by/4.0）」と表示）
+    legal_basis: B
+    source_class: OPEN
+    corroboration: 作業量の削減幅（レビューごとに平均40〜92%、全体で33〜93%）は、既存レビュー3件（文献4,662件・1,741件・66件）で18のLLMを評価した一次研究 Delgado-Chaves FM et al. Proc Natl Acad Sci U S A. 2025（SRC-5517、CC BY 4.0）で裏づけられる。同研究では、採用・除外基準の文言を事前に整えることで性能が上がることも示されている
+  uncertainty: 陽性一致率・陰性一致率は、人間の判定を基準とした一致の指標であり、正解との一致（精度そのもの）ではない。中央値のもとになった評価は方法も報告もばらばらで、四分位範囲が広い。主出典のレビュー自体の限界として、同じ研究に複数の評価がある場合は最も高い陽性一致率の評価を選んだことによる楽観バイアスと、報告バイアスの可能性が著者らによって挙げられている。対象研究のバイアスリスクは、少なくとも1領域が高リスクと判定されたものが25%、不明が57%だった。検索は2025年1月14日までで、モデルの進歩が速い分野のため数値はその時点の姿である。作業量の削減幅は一次研究1件（レビュー3件、その1件は文献66件と小規模）に基づく。数値の確認箇所は本提案ファイル §4 に記録した。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-02'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-02'
+    by: claude-code
+    change: 取り込み：raw/EB013_ai_screening_20261202.md から（新形式。legal_basis・source_class は原本の値）
