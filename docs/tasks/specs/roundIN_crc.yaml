@@ -1,0 +1,12 @@
+# 受け入れ検査の仕様。成果物は raw/IN_crc_screening_20261206_renumbered.md
+round: IN_crc
+name: 大腸がん検診の深掘り（IN-115〜122）
+id_start:
+  IN: 115
+src_range:
+- 5712
+- 5720
+target_cards:
+- 8
+- 8
+targets: []

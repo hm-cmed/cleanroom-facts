@@ -1,8 +1,8 @@
 # IN 小腸・大腸 の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-02
+[← 一覧に戻る](README.md)　更新：2026-12-06
 
-全 114 件のうち、監修済み 0 件。
+全 122 件のうち、監修済み 0 件。
 
 ## 炎症性腸疾患
 
@@ -722,7 +722,99 @@
 - 出題基準：医学各論 Ⅵ-5-B-③（消化管ポリポーシス、b）　コアカリ：PS-03-04-14 (id: JkxnuYE)；TBL-01-00-684 (id: Jlvnmf8)；TBL-01-00-279 (id: Jlvnl4Q)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20IN-059&card_id=IN-059&version=a2e8d8a17e)　（版 `a2e8d8a17e`）
 
-**[ここまでの 4 件（IN-056〜IN-059）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20IN-056%E3%80%9CIN-059&cards=IN-056%202142efa6bc%0AIN-057%20743da7484c%0AIN-058%2091bc4c4828%0AIN-059%20a2e8d8a17e)**
+### IN-115　下書き（出典の照合前）
+
+> 日本の大腸がんの罹患数と死亡数は長期に増加している。罹患数は1975年の約1.8万人から2019年には155,625例（男性87,872例、女性67,753例）となり部位別で最も多く、死亡数は2022年に53,088人（男性28,099人、女性24,989人）で、女性ではがん死亡の第1位である。国立がん研究センターは、増加の背景に高齢化を挙げている。
+
+- 条件：region: 日本
+- よくある誤解：年齢調整死亡率も増え続けている
+- 不確実性：直近の絶対数（2023年罹患154,039例・2024年死亡54,416人）は既存カード IN-054 に収載済みのため、本カードではファクトシート掲載の年次（2019年罹患・2022年死亡）を用いた。
+- 出典：国立がん研究センターがん対策研究所『大腸がんファクトシート 2024』第2章「日本の大腸がん罹患・死亡の動向」　[リンク](https://www.ncc.go.jp/jp/icc/crcfactsheet/index.html)（区分 UNKNOWN）
+- 出題基準：医学各論 Ⅵ-3-C-②（結腸癌、a）；医学各論 Ⅵ-4-C-①（直腸癌、a）　コアカリ：PS-03-04-14 (id: JkxnuYE)；TBL-01-00-650 (id: Jlvnmc0)；TBL-02-07-020 (id: JlAKpkk)
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20IN-115&card_id=IN-115&version=622cffdeda)　（版 `622cffdeda`）
+
+### IN-116　下書き（出典の照合前）
+
+> 日本の大腸がんの年齢調整死亡率は1990年代半ばをピークに緩やかに低下し、1995年の人口10万人あたり18.5人から2017年には15.8人となった（男性24.4→20.5人、女性14.1→11.8人）。ただし、米国や英国のような明らかな減少傾向はみられない。
+
+- 条件：region: 日本／guideline: 大腸内視鏡スクリーニングとサーベイランスガイドライン
+- よくある誤解：大腸がん死亡は率でも増え続けている
+- 不確実性：年齢調整死亡率は昭和60年モデル人口による。直近単年（2022年以降）の年齢調整死亡率の具体値は本出典では確認できていない。
+- 出典：日本消化器内視鏡学会『大腸内視鏡スクリーニングとサーベイランスガイドライン』背景知識1「大腸がんの疫学」（消化器内視鏡 2020;62(8)）　[リンク](https://www.jstage.jst.go.jp/article/gee/62/8/62_1519/_html/-char/en)（区分 RESTRICTED）
+- 出題基準：医学各論 Ⅵ-3-C-②（結腸癌、a）；医学各論 Ⅵ-4-C-①（直腸癌、a）　コアカリ：PS-03-04-14 (id: JkxnuYE)；TBL-01-00-650 (id: Jlvnmc0)；TBL-02-07-020 (id: JlAKpkk)
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20IN-116&card_id=IN-116&version=3baf723c47)　（版 `3baf723c47`）
+
+### IN-117　下書き（出典の照合前）
+
+> 米国の大腸がんの年齢調整死亡率は長期に大きく低下し、SEER統計では1975年の人口10万人あたり28.08人から2023年には12.67人となった。
+
+- 条件：region: 米国
+- よくある誤解：米国の大腸がん死亡数（実数）も大きく減っている
+- 不確実性：米国の絶対死亡数は人口増・高齢化のため5万人台で推移しており、「大幅な減少」は年齢調整死亡率（率）の話である。
+- 出典：National Cancer Institute, SEER Program. Cancer Stat Facts: Colorectal Cancer　[リンク](https://seer.cancer.gov/statfacts/html/colorect.html)（区分 GOV_US）
+- 出題基準：医学各論 Ⅵ-3-C-②（結腸癌、a）；医学各論 Ⅵ-4-C-①（直腸癌、a）　コアカリ：PS-03-04-14 (id: JkxnuYE)；TBL-01-00-650 (id: Jlvnmc0)；TBL-02-07-020 (id: JlAKpkk)
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20IN-117&card_id=IN-117&version=ba2b172c9e)　（版 `ba2b172c9e`）
+
+### IN-118　下書き（出典の照合前）
+
+> 米国のモデル解析では、1975年から2000年にかけての大腸がん死亡率の低下（26%）のうち、53%が検診、35%が危険因子の変化、12%が治療の改善に帰属すると推定された。
+
+- 条件：region: 米国
+- よくある誤解：死亡率低下の主因は治療の進歩である
+- 不確実性：マイクロシミュレーションによるモデル推定であり、実測値ではない。帰属割合は反実仮想（介入がなかった場合）の仮定に依存する。
+- 出典：Edwards BK, Ward E, Kohler BA, et al. Annual report to the nation on the status of cancer, 1975-2006, featuring colorectal cancer trends and impact of interventions (risk factors, screening, and treatment) to reduce future rates. Cancer. 2010;116(3):544-573　[DOI 10.1002/cncr.24760](https://doi.org/10.1002/cncr.24760)　[PMID 19998273](https://pubmed.ncbi.nlm.nih.gov/19998273/)（区分 RESTRICTED）
+- 出題基準：医学各論 Ⅵ-3-C-②（結腸癌、a）；医学各論 Ⅵ-4-C-①（直腸癌、a）　コアカリ：PS-03-04-14 (id: JkxnuYE)；TBL-01-00-650 (id: Jlvnmc0)；TBL-02-07-020 (id: JlAKpkk)
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20IN-118&card_id=IN-118&version=42df8b6209)　（版 `42df8b6209`）
+
+### IN-119　下書き（出典の照合前）
+
+> 米国のモデル解析では、1975年から2020年に回避された大腸がん死亡940,000件のうち、79%が検診と前がんポリープの切除・早期発見に、21%が治療の進歩に帰属すると推定された。
+
+- 条件：region: 米国
+- よくある誤解：回避された死亡の79%が検診によることは実測で示された
+- 不確実性：CISNETモデルによる推定であり実測値ではない。IN-118（Edwards 2010）とは対象期間と分母（死亡率の低下幅か、回避された死亡数か）が異なるため、53%と79%を単純に比較することはできない。
+- 出典：Goddard KAB, Feuer EJ, Mandelblatt JS, et al. Estimation of Cancer Deaths Averted From Prevention, Screening, and Treatment Efforts, 1975-2020. JAMA Oncol. 2025;11(2):162-167　[DOI 10.1001/jamaoncol.2024.5381](https://doi.org/10.1001/jamaoncol.2024.5381)　[PMID 39636625](https://pubmed.ncbi.nlm.nih.gov/39636625/)（区分 RESTRICTED）
+- 出題基準：医学各論 Ⅵ-3-C-②（結腸癌、a）；医学各論 Ⅵ-4-C-①（直腸癌、a）　コアカリ：PS-03-04-14 (id: JkxnuYE)；TBL-01-00-650 (id: Jlvnmc0)；TBL-02-07-020 (id: JlAKpkk)
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20IN-119&card_id=IN-119&version=3acda48932)　（版 `3acda48932`）
+
+### IN-120　下書き（出典の照合前）
+
+> S状結腸鏡による検診は、4つの無作為化比較試験の統合解析（対象274,952人、15年追跡）で、大腸がんの罹患率比0.79（95%信頼区間0.75〜0.83）、死亡率比0.80（95%信頼区間0.72〜0.88）と、罹患と死亡のいずれも低下させた。効果は主に遠位結腸にみられ、女性では死亡の低下が有意ではなかった（死亡率比0.91、95%信頼区間0.77〜1.17）。
+
+- 条件：region: 欧米
+- よくある誤解：内視鏡検診の効果は近位結腸でも同様に示されている
+- 不確実性：対象は55〜64歳で、受診率は試験により58〜84%だった。全死亡の低下は2%と小さい。
+- 出典：Juul FE, Cross AJ, Schoen RE, et al. 15-Year Benefits of Sigmoidoscopy Screening on Colorectal Cancer Incidence and Mortality: A Pooled Analysis of Randomized Trials. Ann Intern Med. 2022;175(11):1525-1533　[DOI 10.7326/M22-0835](https://doi.org/10.7326/M22-0835)　[PMID 36215714](https://pubmed.ncbi.nlm.nih.gov/36215714/)（区分 RESTRICTED）
+- 出題基準：医学各論 Ⅵ-3-C-②（結腸癌、a）；医学各論 Ⅵ-4-C-①（直腸癌、a）　コアカリ：PS-03-04-14 (id: JkxnuYE)；TBL-01-00-650 (id: Jlvnmc0)；TBL-02-07-020 (id: JlAKpkk)
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20IN-120&card_id=IN-120&version=709b0ae5c1)　（版 `709b0ae5c1`）
+
+**[ここまでの 10 件（IN-056〜IN-120）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20IN-056%E3%80%9CIN-120&cards=IN-056%202142efa6bc%0AIN-057%20743da7484c%0AIN-058%2091bc4c4828%0AIN-059%20a2e8d8a17e%0AIN-115%20622cffdeda%0AIN-116%203baf723c47%0AIN-117%20ba2b172c9e%0AIN-118%2042df8b6209%0AIN-119%203acda48932%0AIN-120%20709b0ae5c1)**
+
+---
+
+### IN-121　下書き（出典の照合前）
+
+> 全大腸内視鏡による検診への招待は、NordICC試験（55〜64歳84,585人、招待群の受診率42%）の10年追跡で、大腸がん罹患のリスク比0.82（95%信頼区間0.70〜0.93）と罹患を低下させたが、大腸がん死亡のリスク比は0.90（95%信頼区間0.64〜1.16）で有意な低下は示されず、全死亡にも差はなかった。
+
+- 条件：region: 欧州
+- よくある誤解：全大腸内視鏡検診は大腸がん死亡を半分にすることが無作為化試験で示された
+- 不確実性：実際に受診した人に限った調整解析では大腸がん死亡のリスク比0.50（95%信頼区間0.27〜0.77）だったが、受診した人という自己選択された集団の比較であり、効果を過大評価しうる。15年追跡の解析が予定されている。
+- 出典：Bretthauer M, Løberg M, Wieszczy P, et al. Effect of Colonoscopy Screening on Risks of Colorectal Cancer and Related Death. N Engl J Med. 2022;387(17):1547-1556　[DOI 10.1056/NEJMoa2208375](https://doi.org/10.1056/NEJMoa2208375)　[PMID 36214590](https://pubmed.ncbi.nlm.nih.gov/36214590/)（区分 RESTRICTED）
+- 出題基準：医学各論 Ⅵ-3-C-②（結腸癌、a）；医学各論 Ⅵ-4-C-①（直腸癌、a）　コアカリ：PS-03-04-14 (id: JkxnuYE)；TBL-01-00-650 (id: Jlvnmc0)；TBL-02-07-020 (id: JlAKpkk)
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20IN-121&card_id=IN-121&version=9210205ce5)　（版 `9210205ce5`）
+
+### IN-122　下書き（出典の照合前）
+
+> グアヤック法便潜血検査による検診は、4つの無作為化比較試験の統合（コクランレビュー、対象32万人超）で、大腸がん死亡の相対リスクを0.84（95%信頼区間0.78〜0.90）に低下させたが、全死亡には差がなかった（相対リスク1.00）。
+
+- 条件：region: 欧米
+- よくある誤解：便潜血検査には大腸がん死亡を減らす効果はない
+- 不確実性：免疫法便潜血検査（FIT）自体を対象に大腸がん死亡を評価した大規模な無作為化比較試験の完了報告はない。日本の対策型検診で用いられるのは免疫法である。
+- 出典：Hewitson P, Glasziou P, Watson E, Towler B, Irwig L. Cochrane systematic review of colorectal cancer screening using the fecal occult blood test (hemoccult): an update. Am J Gastroenterol. 2008;103(6):1541-1549　[DOI 10.1111/j.1572-0241.2008.01875.x](https://doi.org/10.1111/j.1572-0241.2008.01875.x)　[PMID 18479499](https://pubmed.ncbi.nlm.nih.gov/18479499/)（区分 RESTRICTED）
+- 出題基準：医学各論 Ⅵ-3-C-②（結腸癌、a）；医学各論 Ⅵ-4-C-①（直腸癌、a）　コアカリ：PS-03-04-14 (id: JkxnuYE)；TBL-01-00-650 (id: Jlvnmc0)；TBL-02-07-020 (id: JlAKpkk)
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20IN-122&card_id=IN-122&version=24464ad65c)　（版 `24464ad65c`）
+
+**[ここまでの 2 件（IN-121〜IN-122）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20IN-121%E3%80%9CIN-122&cards=IN-121%209210205ce5%0AIN-122%2024464ad65c)**
 
 ---
 

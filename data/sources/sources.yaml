@@ -41948,3 +41948,150 @@
   - date: '2026-12-02'
     by: claude-code
     change: 取り込み：raw/EB013_ai_screening_20261202.md の出典マスター表から
+- id: SRC-5712
+  legacy_id: null
+  title: 国立がん研究センターがん対策研究所『大腸がんファクトシート 2024』
+  citation: 国立がん研究センターがん対策研究所『大腸がんファクトシート 2024』
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 国立がん研究センターのウェブサイト利用条件に従う（要確認）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: UNKNOWN
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/IN_crc_screening_20261206_renumbered.md の出典マスター表から
+  - date: '2026-12-06'
+    by: claude-code
+    change: GOV_JP → UNKNOWN（利用条件が未確認のため）
+- id: SRC-5713
+  legacy_id: null
+  title: 日本消化器内視鏡学会『大腸内視鏡スクリーニングとサーベイランスガイドライン』（消化器内視鏡 2020;62(8)）
+  citation: 日本消化器内視鏡学会『大腸内視鏡スクリーニングとサーベイランスガイドライン』（消化器内視鏡 2020;62(8)）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: © 日本消化器内視鏡学会（要確認）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/IN_crc_screening_20261206_renumbered.md の出典マスター表から
+- id: SRC-5714
+  legacy_id: null
+  title: 'National Cancer Institute, SEER Program. Cancer Stat Facts: Colorectal Cancer'
+  citation: 'National Cancer Institute, SEER Program. Cancer Stat Facts: Colorectal Cancer'
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 米国政府資料（パブリックドメイン）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_US
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/IN_crc_screening_20261206_renumbered.md の出典マスター表から
+- id: SRC-5715
+  legacy_id: null
+  title: American Cancer Society. Colorectal Cancer Facts & Figures 2023-2025
+  citation: American Cancer Society. Colorectal Cancer Facts & Figures 2023-2025
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: © American Cancer Society（要確認）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/IN_crc_screening_20261206_renumbered.md の出典マスター表から
+- id: SRC-5716
+  legacy_id: null
+  title: Edwards BK, et al. Cancer. 2010;116(3):544-573
+  citation: Edwards BK, et al. Cancer. 2010;116(3):544-573
+  doi: 10.1002/cncr.24760
+  pmid: '19998273'
+  pmcid: null
+  license_note: © American Cancer Society（PMCで全文公開）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/IN_crc_screening_20261206_renumbered.md の出典マスター表から
+  - date: '2026-12-06'
+    by: claude-code
+    change: PubMed・PMC の著作権情報で CC 表示がないことを確認（RESTRICTED のまま）
+- id: SRC-5717
+  legacy_id: null
+  title: Goddard KAB, et al. JAMA Oncol. 2025;11(2):162-167
+  citation: Goddard KAB, et al. JAMA Oncol. 2025;11(2):162-167
+  doi: 10.1001/jamaoncol.2024.5381
+  pmid: '39636625'
+  pmcid: null
+  license_note: Copyright 2024 American Medical Association. All Rights Reserved.（PubMed・PMC の著作権情報で確認、2026-12-06）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/IN_crc_screening_20261206_renumbered.md の出典マスター表から
+  - date: '2026-12-06'
+    by: claude-code
+    change: ライセンス表示を PMC の著作権情報で確定（CC 表示なし、RESTRICTED のまま）
+- id: SRC-5718
+  legacy_id: null
+  title: Bretthauer M, et al. N Engl J Med. 2022;387(17):1547-1556
+  citation: Bretthauer M, et al. N Engl J Med. 2022;387(17):1547-1556
+  doi: 10.1056/NEJMoa2208375
+  pmid: '36214590'
+  pmcid: null
+  license_note: © Massachusetts Medical Society
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/IN_crc_screening_20261206_renumbered.md の出典マスター表から
+  - date: '2026-12-06'
+    by: claude-code
+    change: PubMed・PMC の著作権情報で CC 表示がないことを確認（RESTRICTED のまま）
+- id: SRC-5719
+  legacy_id: null
+  title: Juul FE, et al. Ann Intern Med. 2022;175(11):1525-1533
+  citation: Juul FE, et al. Ann Intern Med. 2022;175(11):1525-1533
+  doi: 10.7326/M22-0835
+  pmid: '36215714'
+  pmcid: null
+  license_note: © American College of Physicians（要確認）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/IN_crc_screening_20261206_renumbered.md の出典マスター表から
+- id: SRC-5720
+  legacy_id: null
+  title: Hewitson P, et al. Am J Gastroenterol. 2008;103(6):1541-1549
+  citation: Hewitson P, et al. Am J Gastroenterol. 2008;103(6):1541-1549
+  doi: 10.1111/j.1572-0241.2008.01875.x
+  pmid: '18479499'
+  pmcid: null
+  license_note: © The American College of Gastroenterology／Cochrane（要確認）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/IN_crc_screening_20261206_renumbered.md の出典マスター表から
