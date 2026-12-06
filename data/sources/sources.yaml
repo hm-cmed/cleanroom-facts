@@ -42650,3 +42650,348 @@
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/NS1_nursing.md の出典マスター表から
+- id: SRC-5900
+  legacy_id: null
+  title: 理学療法士及び作業療法士法（昭和40年法律第137号、現行法）
+  citation: 理学療法士及び作業療法士法（昭和40年法律第137号、現行法）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 法令（著作権法13条により権利の目的とならない）
+  legacy_basis_tag: null
+  legal_basis: C
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/PT1_physical_therapy.md の出典マスター表から
+- id: SRC-5901
+  legacy_id: null
+  title: 公益社団法人日本理学療法士協会（監修）、一般社団法人日本理学療法学会連合理学療法標準化検討委員会ガイドライン部会（編）. 理学療法ガイドライン 第2版. 医学書院. 2021年. ISBN 978-4-260-04697-8
+  citation: 公益社団法人日本理学療法士協会（監修）、一般社団法人日本理学療法学会連合理学療法標準化検討委員会ガイドライン部会（編）. 理学療法ガイドライン 第2版. 医学書院. 2021年. ISBN 978-4-260-04697-8
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: ライセンス表示を確認できず（書籍）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/PT1_physical_therapy.md の出典マスター表から
+- id: SRC-5902
+  legacy_id: null
+  title: 日本整形外科学会・日本リハビリテーション医学会・日本足の外科学会. 関節可動域表示ならびに測定法（2022年4月改訂）. 日本整形外科学会雑誌. 2022;96:75-86
+  citation: 日本整形外科学会・日本リハビリテーション医学会・日本足の外科学会. 関節可動域表示ならびに測定法（2022年4月改訂）. 日本整形外科学会雑誌. 2022;96:75-86
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: ライセンス表示を確認できず
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/PT1_physical_therapy.md の出典マスター表から
+- id: SRC-5903
+  legacy_id: null
+  title: 'ATS Committee on Proficiency Standards for Clinical Pulmonary Function Laboratories. ATS Statement: Guidelines for the Six-Minute Walk Test. Am J Respir Crit Care Med. 2002;166(1):111-117'
+  citation: 'ATS Committee on Proficiency Standards for Clinical Pulmonary Function Laboratories. ATS Statement: Guidelines for the Six-Minute Walk Test. Am J Respir Crit Care Med. 2002;166(1):111-117'
+  doi: 10.1164/ajrccm.166.1.at1102
+  pmid: '12091180'
+  pmcid: null
+  license_note: 出版社の標準的な再利用条件（Crossref のライセンス情報による。CC 等のオープンライセンスではない）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/PT1_physical_therapy.md の出典マスター表から
+- id: SRC-5904
+  legacy_id: null
+  title: 'Berg KO, Wood-Dauphinee SL, Williams JI, Maki B. Measuring balance in the elderly: validation of an instrument. Can J Public Health. 1992;83 Suppl 2:S7-11'
+  citation: 'Berg KO, Wood-Dauphinee SL, Williams JI, Maki B. Measuring balance in the elderly: validation of an instrument. Can J Public Health. 1992;83 Suppl 2:S7-11'
+  doi: null
+  pmid: '1468055'
+  pmcid: null
+  license_note: ライセンス表示を確認できず
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/PT1_physical_therapy.md の出典マスター表から
+- id: SRC-5905
+  legacy_id: null
+  title: 'Podsiadlo D, Richardson S. The timed "Up & Go": a test of basic functional mobility for frail elderly persons. J Am Geriatr Soc. 1991;39(2):142-148'
+  citation: 'Podsiadlo D, Richardson S. The timed "Up & Go": a test of basic functional mobility for frail elderly persons. J Am Geriatr Soc. 1991;39(2):142-148'
+  doi: 10.1111/j.1532-5415.1991.tb01616.x
+  pmid: '1991946'
+  pmcid: null
+  license_note: 出版社（Wiley）の標準的な利用条件（Crossref のライセンス情報による。オープンライセンスではない）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/PT1_physical_therapy.md の出典マスター表から
+- id: SRC-5906
+  legacy_id: null
+  title: Liu Y, Lu K, Yan S, Sun M, Lester DK, Zhang K. Gait phase varies over velocities. Gait Posture. 2014;39(2):756-760
+  citation: Liu Y, Lu K, Yan S, Sun M, Lester DK, Zhang K. Gait phase varies over velocities. Gait Posture. 2014;39(2):756-760
+  doi: 10.1016/j.gaitpost.2013.10.009
+  pmid: '24192276'
+  pmcid: null
+  license_note: 出版社（Elsevier）の標準的な利用条件（オープンライセンスの表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/PT1_physical_therapy.md の出典マスター表から
+- id: SRC-5920
+  legacy_id: null
+  title: 日本整形外科学会 監修、日本整形外科学会診療ガイドライン委員会・変形性膝関節症診療ガイドライン策定委員会 編. 変形性膝関節症診療ガイドライン2023. 南江堂. 2023
+  citation: 日本整形外科学会 監修、日本整形外科学会診療ガイドライン委員会・変形性膝関節症診療ガイドライン策定委員会 編. 変形性膝関節症診療ガイドライン2023. 南江堂. 2023
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 書籍（学会の著作物、CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/PT1_physical_therapy.md の出典マスター表から
+- id: SRC-5921
+  legacy_id: null
+  title: 日本整形外科学会・日本骨折治療学会 監修、日本整形外科学会診療ガイドライン委員会・大腿骨頚部/転子部骨折診療ガイドライン策定委員会 編. 大腿骨頚部/転子部骨折診療ガイドライン2021（改訂第3版）. 南江堂. 2021（ISBN 978-4-524-22913-0）
+  citation: 日本整形外科学会・日本骨折治療学会 監修、日本整形外科学会診療ガイドライン委員会・大腿骨頚部/転子部骨折診療ガイドライン策定委員会 編. 大腿骨頚部/転子部骨折診療ガイドライン2021（改訂第3版）. 南江堂. 2021（ISBN 978-4-524-22913-0）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 本書の無断複写を禁じます（© 日本整形外科学会、2021）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/PT1_physical_therapy.md の出典マスター表から
+- id: SRC-5922
+  legacy_id: null
+  title: 厚生労働省. 健康づくりのための身体活動・運動ガイド2023
+  citation: 厚生労働省. 健康づくりのための身体活動・運動ガイド2023
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 政府標準利用規約（厚生労働省ホームページ）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/PT1_physical_therapy.md の出典マスター表から
+- id: SRC-5940
+  legacy_id: null
+  title: 日本糖尿病学会 編. 糖尿病診療ガイドライン2024. 南江堂. 2024
+  citation: 日本糖尿病学会 編. 糖尿病診療ガイドライン2024. 南江堂. 2024
+  doi: 10.15106/9784524204250
+  pmid: null
+  pmcid: null
+  license_note: 書籍（学会の著作物、CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/PT1_physical_therapy.md の出典マスター表から
+- id: SRC-5941
+  legacy_id: null
+  title: 日本リハビリテーション医学会診療ガイドライン委員会 がんのリハビリテーション診療ガイドライン委員会 編. がんのリハビリテーション診療ガイドライン 第3版. 診断と治療社. 2026（ISBN 978-4-7878-2725-8）
+  citation: 日本リハビリテーション医学会診療ガイドライン委員会 がんのリハビリテーション診療ガイドライン委員会 編. がんのリハビリテーション診療ガイドライン 第3版. 診断と治療社. 2026（ISBN 978-4-7878-2725-8）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 書籍（学会の著作物、CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/PT1_physical_therapy.md の出典マスター表から
+- id: SRC-5960
+  legacy_id: null
+  title: 'Mahoney FI, Barthel DW. Functional evaluation: the Barthel Index. Maryland State Medical Journal. 1965;14:61-65'
+  citation: 'Mahoney FI, Barthel DW. Functional evaluation: the Barthel Index. Maryland State Medical Journal. 1965;14:61-65'
+  doi: null
+  pmid: '14258950'
+  pmcid: null
+  license_note: Maryland State Medical Society が著作権を保持し、非商用目的では出典明記により自由使用可とされるが、CC BY ではない
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/PT1_physical_therapy.md の出典マスター表から
+- id: SRC-5961
+  legacy_id: null
+  title: 厚生省. 住宅改修の種類（平成11年3月31日 厚生省告示第95号）
+  citation: 厚生省. 住宅改修の種類（平成11年3月31日 厚生省告示第95号）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 法令（著作権法13条により権利の目的とならない）
+  legacy_basis_tag: null
+  legal_basis: C
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/PT1_physical_therapy.md の出典マスター表から
+- id: SRC-5962
+  legacy_id: null
+  title: 厚生労働省. 福祉用具・住宅改修の概要（介護保険における住宅改修の概要を含む、介護保険福祉用具・住宅改修評価検討会資料）
+  citation: 厚生労働省. 福祉用具・住宅改修の概要（介護保険における住宅改修の概要を含む、介護保険福祉用具・住宅改修評価検討会資料）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 政府標準利用規約（厚生労働省ホームページ）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/PT1_physical_therapy.md の出典マスター表から
+- id: SRC-5963
+  legacy_id: null
+  title: 補装具の種目、購入又は修理に要する費用の額の算定等に関する基準（平成18年9月29日 厚生労働省告示第528号、令和8年8月31日 こども家庭庁・厚生労働省告示第9号による第18次改正までを反映した現行版）
+  citation: 補装具の種目、購入又は修理に要する費用の額の算定等に関する基準（平成18年9月29日 厚生労働省告示第528号、令和8年8月31日 こども家庭庁・厚生労働省告示第9号による第18次改正までを反映した現行版）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 法令（著作権法13条により権利の目的とならない）
+  legacy_basis_tag: null
+  legal_basis: C
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/PT1_physical_therapy.md の出典マスター表から
+- id: SRC-5964
+  legacy_id: null
+  title: 補装具の適切な支給実現のための制度・仕組みの提案に関する研究班. 補装具費支給判定基準マニュアル ―支援者のための―. 平成28年3月（平成27年度厚生労働科学研究費補助金（障害者対策総合研究事業）、国立障害者リハビリテーションセンター研究所）
+  citation: 補装具の適切な支給実現のための制度・仕組みの提案に関する研究班. 補装具費支給判定基準マニュアル ―支援者のための―. 平成28年3月（平成27年度厚生労働科学研究費補助金（障害者対策総合研究事業）、国立障害者リハビリテーションセンター研究所）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 厚生労働科学研究費補助金による研究報告書（ライセンス表示を確認できず）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/PT1_physical_therapy.md の出典マスター表から
+- id: SRC-5975
+  legacy_id: null
+  title: 'WHO Multicentre Growth Reference Study Group. WHO Motor Development Study: Windows of achievement for six gross motor development milestones. Acta Paediatr Suppl. 2006;450:86-95'
+  citation: 'WHO Multicentre Growth Reference Study Group. WHO Motor Development Study: Windows of achievement for six gross motor development milestones. Acta Paediatr Suppl. 2006;450:86-95'
+  doi: 10.1111/j.1651-2227.2006.tb02379.x
+  pmid: '16817682'
+  pmcid: null
+  license_note: Acta Paediatrica（Wiley、CC表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/PT1_physical_therapy.md の出典マスター表から
+- id: SRC-5976
+  legacy_id: null
+  title: Satake S, Arai H. The revised Japanese version of the Cardiovascular Health Study criteria (revised J-CHS criteria). Geriatr Gerontol Int. 2020;20(10):992-993
+  citation: Satake S, Arai H. The revised Japanese version of the Cardiovascular Health Study criteria (revised J-CHS criteria). Geriatr Gerontol Int. 2020;20(10):992-993
+  doi: 10.1111/ggi.14005
+  pmid: '33003255'
+  pmcid: null
+  license_note: Geriatrics & Gerontology International（Wiley、CC表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/PT1_physical_therapy.md の出典マスター表から
+- id: SRC-5977
+  legacy_id: null
+  title: Chen LK, Hsiao FY, Akishita M, et al. A focus shift from sarcopenia to muscle health in the Asian Working Group for Sarcopenia 2025 Consensus Update. Nat Aging. 2025;5(11):2164-2175
+  citation: Chen LK, Hsiao FY, Akishita M, et al. A focus shift from sarcopenia to muscle health in the Asian Working Group for Sarcopenia 2025 Consensus Update. Nat Aging. 2025;5(11):2164-2175
+  doi: 10.1038/s43587-025-01004-y
+  pmid: '41188603'
+  pmcid: null
+  license_note: Nature Aging（Springer Nature、CC表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/PT1_physical_therapy.md の出典マスター表から
+- id: SRC-5978
+  legacy_id: null
+  title: 'Chen LK, et al. Asian Working Group for Sarcopenia: 2019 Consensus Update on Sarcopenia Diagnosis and Treatment. J Am Med Dir Assoc. 2020;21(3):300-307.e2'
+  citation: 'Chen LK, et al. Asian Working Group for Sarcopenia: 2019 Consensus Update on Sarcopenia Diagnosis and Treatment. J Am Med Dir Assoc. 2020;21(3):300-307.e2'
+  doi: 10.1016/j.jamda.2019.12.012
+  pmid: '32033882'
+  pmcid: null
+  license_note: Journal of the American Medical Directors Association（Elsevier、CC表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/PT1_physical_therapy.md の出典マスター表から
+- id: SRC-5979
+  legacy_id: null
+  title: 日本整形外科学会. ロコモ度を判定する「臨床判断値」に「ロコモ度3」を追加（2020年9月10日公表）
+  citation: 日本整形外科学会. ロコモ度を判定する「臨床判断値」に「ロコモ度3」を追加（2020年9月10日公表）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 日本整形外科学会の公表資料（CC表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/PT1_physical_therapy.md の出典マスター表から
+- id: SRC-5980
+  legacy_id: null
+  title: Palisano R, Rosenbaum P, Bartlett D, Livingston M. Gross Motor Function Classification System – Expanded and Revised (GMFCS-E&R). CanChild Centre for Childhood Disability Research, McMaster University. 2007
+  citation: Palisano R, Rosenbaum P, Bartlett D, Livingston M. Gross Motor Function Classification System – Expanded and Revised (GMFCS-E&R). CanChild Centre for Childhood Disability Research, McMaster University. 2007
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: CanChild（McMaster University、個人利用は無償だが商用利用には許諾が必要で、CC表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/PT1_physical_therapy.md の出典マスター表から

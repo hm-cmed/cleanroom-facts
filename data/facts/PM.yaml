@@ -1,0 +1,35 @@
+- id: PM-001
+  domain: PM
+  subdomain: 法規・管理
+  assertion:
+    plain_statement_ja: 理学療法士及び作業療法士法では、理学療法は、身体に障害のある者に対し、主としてその基本的動作能力の回復を図るため、治療体操その他の運動を行わせ、電気刺激、マッサージ、温熱その他の物理的手段を加えることと定義されている。理学療法士は、厚生労働大臣の免許を受けて、理学療法士の名称を用いて、医師の指示の下に理学療法を行うことを業とする者であり、理学療法士になろうとする者は、理学療法士国家試験に合格し、厚生労働大臣の免許を受けなければならない。理学療法士でない者は、理学療法士という名称や、理学療法士にまぎらわしい名称を使用することはできない。
+    condition:
+      region: 日本
+      対象: 理学療法士の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-5900
+    source: 理学療法士及び作業療法士法（昭和40年法律第137号、現行法）
+    doi: null
+    pmid: null
+    pmcid: null
+    url: https://laws.e-gov.go.jp/law/340AC0000000137
+    source_license: 法令（著作権法13条により権利の目的とならない）
+    legal_basis: C
+    source_class: GOV_JP
+    corroboration: null
+  uncertainty: 出典内の位置：理学療法の定義は第2条第1項、理学療法士の定義（厚生労働大臣の免許を受け、医師の指示の下に理学療法を行うことを業とする者）は同条第3項、免許の要件は第3条、名称の使用制限は第17条。2026-12-06 に e-Gov 法令検索の現行法で条文を確認した。
+  curriculum:
+    kokushi: PT国試R6 専門分野 Ⅱ 理学療法管理学
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-06'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/PT1_physical_therapy.md から（新形式。legal_basis・source_class は原本の値）
