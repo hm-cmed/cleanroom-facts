@@ -5240,12 +5240,15 @@
   pmcid: null
   license_note: 法令（著作権法13条により権利の目的とならない）
   legacy_basis_tag: null
-  legal_basis: B
+  legal_basis: C
   source_class: GOV_JP
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/12_rs_b.md の出典マスター表から
+  - date: '2026-12-06'
+    by: claude-code
+    change: legal_basis を B から C に変更（法令・告示は著作権法13条により権利の目的とならない。法令の出典を C にそろえる、2026-12-06 三原の決定）
 - id: SRC-430
   legacy_id: null
   title: 千葉県. 石綿による健康被害の救済に関する法律（石綿健康被害救済制度）の案内ページ
@@ -32255,12 +32258,15 @@
   pmcid: null
   license_note: null
   legacy_basis_tag: null
-  legal_basis: B
+  legal_basis: C
   source_class: GOV_JP
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/50_pn_e.md の出典マスター表から
+  - date: '2026-12-06'
+    by: claude-code
+    change: legal_basis を B から C に変更（法令・告示は著作権法13条により権利の目的とならない。法令の出典を C にそろえる、2026-12-06 三原の決定）
 - id: SRC-3531
   legacy_id: null
   title: 'American College of Obstetricians and Gynecologists. Antepartum Fetal Surveillance: ACOG Practice Bulletin, Number 229. Obstet Gynecol. 2021;137(6):e116-e127'
@@ -33704,12 +33710,15 @@
   pmcid: null
   license_note: null
   legacy_basis_tag: null
-  legal_basis: B
+  legal_basis: C
   source_class: GOV_JP
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/53_ps_c.md の出典マスター表から
+  - date: '2026-12-06'
+    by: claude-code
+    change: legal_basis を B から C に変更（法令・告示は著作権法13条により権利の目的とならない。法令の出典を C にそろえる、2026-12-06 三原の決定）
 - id: SRC-3862
   legacy_id: null
   title: 'Wood R, Wand APF. The effectiveness of consultation-liaison psychiatry in the general hospital setting: a systematic review. J Psychosom Res. 2014;76(3):175-192'
@@ -33983,12 +33992,15 @@
   pmcid: null
   license_note: null
   legacy_basis_tag: null
-  legal_basis: B
+  legal_basis: C
   source_class: GOV_JP
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/56_ev_b.md の出典マスター表から
+  - date: '2026-12-06'
+    by: claude-code
+    change: legal_basis を B から C に変更（法令・告示は著作権法13条により権利の目的とならない。法令の出典を C にそろえる、2026-12-06 三原の決定）
 - id: SRC-4037
   legacy_id: null
   title: 厚生労働省. 化学物質による労働災害防止のための新たな規制について（労働安全衛生規則等の一部を改正する省令等の施行について、令和4年5月31日付け基発0531第9号に基づく解説資料）
@@ -34139,12 +34151,15 @@
   pmcid: null
   license_note: null
   legacy_basis_tag: null
-  legal_basis: B
+  legal_basis: C
   source_class: GOV_JP
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/56_ev_b.md の出典マスター表から
+  - date: '2026-12-06'
+    by: claude-code
+    change: legal_basis を B から C に変更（法令・告示は著作権法13条により権利の目的とならない。法令の出典を C にそろえる、2026-12-06 三原の決定）
 - id: SRC-4047
   legacy_id: null
   title: Nicholson PJ, Cullinan P, Newman Taylor AJ, Burge PS, Boyle C. Evidence based guidelines for the prevention, identification, and management of occupational asthma. Occup Environ Med. 2005;62(5):290-299
@@ -34235,12 +34250,15 @@
   pmcid: null
   license_note: null
   legacy_basis_tag: null
-  legal_basis: B
+  legal_basis: C
   source_class: GOV_JP
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/56_ev_b.md の出典マスター表から
+  - date: '2026-12-06'
+    by: claude-code
+    change: legal_basis を B から C に変更（法令・告示は著作権法13条により権利の目的とならない。法令の出典を C にそろえる、2026-12-06 三原の決定）
 - id: SRC-4116
   legacy_id: null
   title: 日本救急医学会 熱中症および低体温症に関する委員会（編）. 熱中症診療ガイドライン2024. 日本救急医学会. 2024
@@ -34676,12 +34694,15 @@
   pmcid: null
   license_note: null
   legacy_basis_tag: null
-  legal_basis: B
+  legal_basis: C
   source_class: GOV_JP
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/57_ev_c.md の出典マスター表から
+  - date: '2026-12-06'
+    by: claude-code
+    change: legal_basis を B から C に変更（法令・告示は著作権法13条により権利の目的とならない。法令の出典を C にそろえる、2026-12-06 三原の決定）
 - id: SRC-4144
   legacy_id: null
   title: 環境省. 化学物質の環境リスク初期評価 第24次取りまとめ（2025年、『化学物質の環境リスク評価』第24巻）
@@ -34736,12 +34757,15 @@
   pmcid: null
   license_note: null
   legacy_basis_tag: null
-  legal_basis: B
+  legal_basis: C
   source_class: GOV_JP
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/55_ev_a.md の出典マスター表から
+  - date: '2026-12-06'
+    by: claude-code
+    change: legal_basis を B から C に変更（法令・告示は著作権法13条により権利の目的とならない。法令の出典を C にそろえる、2026-12-06 三原の決定）
 - id: SRC-3963
   legacy_id: null
   title: 厚生労働省『ヒスタミンによる食中毒について』
@@ -38984,12 +39008,15 @@
   pmcid: null
   license_note: 法令（著作権法13条により権利の目的とならない）
   legacy_basis_tag: null
-  legal_basis: B
+  legal_basis: C
   source_class: GOV_JP
   history:
   - date: '2026-11-23'
     by: claude-code
     change: 取り込み：raw/ME1_medical_education.md の出典マスター表から
+  - date: '2026-12-06'
+    by: claude-code
+    change: legal_basis を B から C に変更（法令・告示は著作権法13条により権利の目的とならない。法令の出典を C にそろえる、2026-12-06 三原の決定）
 - id: SRC-5103
   legacy_id: null
   title: 厚生労働省 医道審議会医師分科会. シームレスな医師養成に向けた共用試験の公的化といわゆるStudent Doctorの法的位置づけについて（報告書）. 令和2年5月
@@ -40649,12 +40676,15 @@
   pmcid: null
   license_note: 法令（著作権法13条により権利の目的とならない）
   legacy_basis_tag: null
-  legal_basis: B
+  legal_basis: C
   source_class: GOV_JP
   history:
   - date: '2026-11-24'
     by: claude-code
     change: 取り込み：raw/ME4_EM.md の出典マスター表から
+  - date: '2026-12-06'
+    by: claude-code
+    change: legal_basis を B から C に変更（法令・告示は著作権法13条により権利の目的とならない。法令の出典を C にそろえる、2026-12-06 三原の決定）
 - id: SRC-5335
   legacy_id: null
   title: 学校教育法施行規則（昭和22年文部省令第11号、現行法）
@@ -40664,12 +40694,15 @@
   pmcid: null
   license_note: 法令（著作権法13条により権利の目的とならない）
   legacy_basis_tag: null
-  legal_basis: B
+  legal_basis: C
   source_class: GOV_JP
   history:
   - date: '2026-11-24'
     by: claude-code
     change: 取り込み：raw/ME4_EM.md の出典マスター表から
+  - date: '2026-12-06'
+    by: claude-code
+    change: legal_basis を B から C に変更（法令・告示は著作権法13条により権利の目的とならない。法令の出典を C にそろえる、2026-12-06 三原の決定）
 - id: SRC-5336
   legacy_id: null
   title: 中央教育審議会大学分科会. 教学マネジメント指針. 令和2年1月22日
@@ -40694,12 +40727,15 @@
   pmcid: null
   license_note: 法令（著作権法13条により権利の目的とならない）
   legacy_basis_tag: null
-  legal_basis: B
+  legal_basis: C
   source_class: GOV_JP
   history:
   - date: '2026-11-24'
     by: claude-code
     change: 取り込み：raw/ME4_EM.md の出典マスター表から
+  - date: '2026-12-06'
+    by: claude-code
+    change: legal_basis を B から C に変更（法令・告示は著作権法13条により権利の目的とならない。法令の出典を C にそろえる、2026-12-06 三原の決定）
 - id: SRC-5338
   legacy_id: null
   title: 'Frye AW, Hemmer PA. Program evaluation models and related theories: AMEE Guide No. 67. Med Teach. 2012;34(5):e288-99'

@@ -51,7 +51,7 @@
     pmcid: null
     url: null
     source_license: 法令本文（著作権法第13条により著作権の目的とならない）
-    legal_basis: B
+    legal_basis: C
     source_class: GOV_JP
     corroboration: null
   uncertainty: 条文は現行法で確認した。法律の文言は「直ちに」であり、診断から24時間以内に文書・電話・口頭で届け出るという期限は、食中毒統計作成要領（平成6年厚生労働省通知の別添）による運用の記述である（同要領は本カードの出典ではない）。改正前の旧法では届出は第58条に置かれていたが、現行の第58条は食品等の回収の届出の規定であり、混同しないこと。
@@ -68,6 +68,9 @@
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/55_ev_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-06'
+    by: claude-code
+    change: legal_basis を B から C に変更（主出典 SRC-3962 が法令・告示のため。2026-12-06 三原の決定。主張文は変更なし）
 - id: FP-003
   domain: FP
   subdomain: 細菌性食中毒
