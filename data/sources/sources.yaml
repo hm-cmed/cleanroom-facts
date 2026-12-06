@@ -42095,3 +42095,522 @@
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/IN_crc_screening_20261206_renumbered.md の出典マスター表から
+- id: SRC-5721
+  legacy_id: null
+  title: 文部科学省 看護学教育モデル・コア・カリキュラム改訂に関する連絡調整委員会. 看護学教育モデル・コア・カリキュラム（令和6年度改訂版）. 令和7年3月17日
+  citation: 文部科学省 看護学教育モデル・コア・カリキュラム改訂に関する連絡調整委員会. 看護学教育モデル・コア・カリキュラム（令和6年度改訂版）. 令和7年3月17日
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 政府標準利用規約（文部科学省ホームページ）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/NS1_nursing.md の出典マスター表から
+- id: SRC-5800
+  legacy_id: null
+  title: 厚生労働省. 重篤副作用疾患別対応マニュアル スティーヴンス・ジョンソン症候群（皮膚粘膜眼症候群）. 平成18年11月（平成29年6月改定）、PMDA掲載
+  citation: 厚生労働省. 重篤副作用疾患別対応マニュアル スティーヴンス・ジョンソン症候群（皮膚粘膜眼症候群）. 平成18年11月（平成29年6月改定）、PMDA掲載
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 公共データ利用規約（第1.0版）（PMDAウェブサイト）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/NS1_nursing.md の出典マスター表から
+- id: SRC-5801
+  legacy_id: null
+  title: 厚生労働省. 国民の健康の増進の総合的な推進を図るための基本的な方針（令和5年5月31日 厚生労働省告示第207号）
+  citation: 厚生労働省. 国民の健康の増進の総合的な推進を図るための基本的な方針（令和5年5月31日 厚生労働省告示第207号）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 法令（告示。著作権法13条により権利の目的とならない）
+  legacy_basis_tag: null
+  legal_basis: C
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/NS1_nursing.md の出典マスター表から
+- id: SRC-5802
+  legacy_id: null
+  title: 厚生労働省. 標準的な健診・保健指導プログラム（令和6年度版）
+  citation: 厚生労働省. 標準的な健診・保健指導プログラム（令和6年度版）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 政府標準利用規約（厚生労働省ホームページ）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/NS1_nursing.md の出典マスター表から
+- id: SRC-5803
+  legacy_id: null
+  title: 介護保険法（平成9年法律第123号、現行法）
+  citation: 介護保険法（平成9年法律第123号、現行法）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 法令（著作権法13条により権利の目的とならない）
+  legacy_basis_tag: null
+  legal_basis: C
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/NS1_nursing.md の出典マスター表から
+- id: SRC-5804
+  legacy_id: null
+  title: 高齢者の医療の確保に関する法律（昭和57年法律第80号、現行法）
+  citation: 高齢者の医療の確保に関する法律（昭和57年法律第80号、現行法）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 法令（著作権法13条により権利の目的とならない）
+  legacy_basis_tag: null
+  legal_basis: C
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/NS1_nursing.md の出典マスター表から
+- id: SRC-5815
+  legacy_id: null
+  title: 平成29年度厚生労働科学特別研究「医薬品の安全使用のための業務に関する手順書の策定に関する研究」（研究代表者 土屋文人）. 「医薬品の安全使用のための業務手順書」作成マニュアル（平成30年改訂版）. 平成30年5月（厚生労働省ホームページ掲載）
+  citation: 平成29年度厚生労働科学特別研究「医薬品の安全使用のための業務に関する手順書の策定に関する研究」（研究代表者 土屋文人）. 「医薬品の安全使用のための業務手順書」作成マニュアル（平成30年改訂版）. 平成30年5月（厚生労働省ホームページ掲載）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 政府標準利用規約（厚生労働省ホームページ）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/NS1_nursing.md の出典マスター表から
+  - date: '2026-12-06'
+    by: claude-code
+    change: source_class を GOV_JP から RESTRICTED に変更。研究班（厚生労働科学特別研究）の作成した文書で、厚生労働省のサイトに載っていても研究班の著作物として扱う（CLAUDE.md §2-2、2026-11-13 の決定）。厚生労働科学研究成果データベースの報告書の添付資料として権利表記なしで載っていることが確かめられれば GOV_JP に戻す
+- id: SRC-5816
+  legacy_id: null
+  title: 医療法施行規則（昭和23年厚生省令第50号、現行法）
+  citation: 医療法施行規則（昭和23年厚生省令第50号、現行法）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 法令（著作権法13条により権利の目的とならない）
+  legacy_basis_tag: null
+  legal_basis: C
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/NS1_nursing.md の出典マスター表から
+- id: SRC-5817
+  legacy_id: null
+  title: 公益社団法人全日本病院協会. 看護師の特定行為研修における実習指導（共通科目）の手引き. 平成30年3月（平成29年度厚生労働省看護職員確保対策特別事業、厚生労働省ホームページ掲載）
+  citation: 公益社団法人全日本病院協会. 看護師の特定行為研修における実習指導（共通科目）の手引き. 平成30年3月（平成29年度厚生労働省看護職員確保対策特別事業、厚生労働省ホームページ掲載）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 政府標準利用規約（厚生労働省ホームページ）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/NS1_nursing.md の出典マスター表から
+  - date: '2026-12-06'
+    by: claude-code
+    change: source_class を GOV_JP から RESTRICTED に変更。作成者は公益社団法人 全日本病院協会（厚生労働省の補助事業）。厚生労働省のサイトに載っていても団体の著作物として扱う（SRC-5431 と同じ扱い）
+- id: SRC-5818
+  legacy_id: null
+  title: 日本褥瘡学会（編）. 褥瘡予防・管理ガイドライン 第5版. 照林社. 2022年. ISBN 978-4-7965-2553-4
+  citation: 日本褥瘡学会（編）. 褥瘡予防・管理ガイドライン 第5版. 照林社. 2022年. ISBN 978-4-7965-2553-4
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: ライセンス表示を確認できず
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/NS1_nursing.md の出典マスター表から
+- id: SRC-5819
+  legacy_id: null
+  title: 日本摂食嚥下リハビリテーション学会 嚥下調整食委員会. 日本摂食嚥下リハビリテーション学会嚥下調整食分類2021. 日本摂食嚥下リハビリテーション学会雑誌. 2021;25(2):135-149
+  citation: 日本摂食嚥下リハビリテーション学会 嚥下調整食委員会. 日本摂食嚥下リハビリテーション学会嚥下調整食分類2021. 日本摂食嚥下リハビリテーション学会雑誌. 2021;25(2):135-149
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: ライセンス表示を確認できず
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/NS1_nursing.md の出典マスター表から
+- id: SRC-5820
+  legacy_id: null
+  title: 日本ストーマ・排泄リハビリテーション学会、日本創傷・オストミー・失禁管理学会、日本大腸肛門病学会、日本泌尿器科学会. ストーマ合併症の処置に関する指針. 2024年8月24日作成、2025年2月5日改訂（学会ホームページ掲載 PDF）
+  citation: 日本ストーマ・排泄リハビリテーション学会、日本創傷・オストミー・失禁管理学会、日本大腸肛門病学会、日本泌尿器科学会. ストーマ合併症の処置に関する指針. 2024年8月24日作成、2025年2月5日改訂（学会ホームページ掲載 PDF）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: ライセンス表示を確認できず
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/NS1_nursing.md の出典マスター表から
+- id: SRC-5830
+  legacy_id: null
+  title: 厚生労働省. 高齢者の特性を踏まえた保健事業ガイドライン第3版. 令和6年3月
+  citation: 厚生労働省. 高齢者の特性を踏まえた保健事業ガイドライン第3版. 令和6年3月
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 政府標準利用規約（厚生労働省ホームページ）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/NS1_nursing.md の出典マスター表から
+- id: SRC-5831
+  legacy_id: null
+  title: 共生社会の実現を推進するための認知症基本法（令和5年法律第65号、現行法）
+  citation: 共生社会の実現を推進するための認知症基本法（令和5年法律第65号、現行法）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 法令（著作権法13条により権利の目的とならない）
+  legacy_basis_tag: null
+  legal_basis: C
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/NS1_nursing.md の出典マスター表から
+- id: SRC-5832
+  legacy_id: null
+  title: 政府. 認知症施策推進基本計画. 令和6年12月3日閣議決定
+  citation: 政府. 認知症施策推進基本計画. 令和6年12月3日閣議決定
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 政府標準利用規約（厚生労働省ホームページ）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/NS1_nursing.md の出典マスター表から
+- id: SRC-5833
+  legacy_id: null
+  title: 厚生労働省. 高齢者の医薬品適正使用の指針（総論編）. 平成30年5月
+  citation: 厚生労働省. 高齢者の医薬品適正使用の指針（総論編）. 平成30年5月
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 政府標準利用規約（厚生労働省ホームページ）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/NS1_nursing.md の出典マスター表から
+- id: SRC-5834
+  legacy_id: null
+  title: 厚生労働省. 介護予防マニュアル第4版. 令和4年3月
+  citation: 厚生労働省. 介護予防マニュアル第4版. 令和4年3月
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 政府標準利用規約（厚生労働省ホームページ）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/NS1_nursing.md の出典マスター表から
+- id: SRC-5835
+  legacy_id: null
+  title: 母子保健法（昭和40年法律第141号、現行法）
+  citation: 母子保健法（昭和40年法律第141号、現行法）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 法令（著作権法13条により権利の目的とならない）
+  legacy_basis_tag: null
+  legal_basis: C
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/NS1_nursing.md の出典マスター表から
+- id: SRC-5836
+  legacy_id: null
+  title: 予防接種法（昭和23年法律第68号、現行法）
+  citation: 予防接種法（昭和23年法律第68号、現行法）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 法令（著作権法13条により権利の目的とならない）
+  legacy_basis_tag: null
+  legal_basis: C
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/NS1_nursing.md の出典マスター表から
+- id: SRC-5837
+  legacy_id: null
+  title: こども家庭庁. こどもを事故から守る！事故防止ハンドブック. 令和8年3月版（もとは消費者庁が平成29年4月に発行）
+  citation: こども家庭庁. こどもを事故から守る！事故防止ハンドブック. 令和8年3月版（もとは消費者庁が平成29年4月に発行）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 政府標準利用規約（こども家庭庁ホームページ）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/NS1_nursing.md の出典マスター表から
+- id: SRC-5845
+  legacy_id: null
+  title: 「授乳・離乳の支援ガイド」改定に関する研究会. 授乳・離乳の支援ガイド（2019年改定版）. 2019年3月
+  citation: 「授乳・離乳の支援ガイド」改定に関する研究会. 授乳・離乳の支援ガイド（2019年改定版）. 2019年3月
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 政府標準利用規約（こども家庭庁ホームページ）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/NS1_nursing.md の出典マスター表から
+- id: SRC-5846
+  legacy_id: null
+  title: 厚生省児童家庭局母子保健課長・厚生省保健医療局地域保健・健康増進栄養課生活習慣病対策室長通知「神経管閉鎖障害の発症リスク低減のための妊娠可能な年齢の女性等に対する葉酸の摂取に係る適切な情報提供の推進について」（平成12年12月28日、健医地生発第78号・児母第72号）
+  citation: 厚生省児童家庭局母子保健課長・厚生省保健医療局地域保健・健康増進栄養課生活習慣病対策室長通知「神経管閉鎖障害の発症リスク低減のための妊娠可能な年齢の女性等に対する葉酸の摂取に係る適切な情報提供の推進について」（平成12年12月28日、健医地生発第78号・児母第72号）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 政府標準利用規約（厚生労働省ホームページ）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/NS1_nursing.md の出典マスター表から
+- id: SRC-5848
+  legacy_id: null
+  title: こども家庭庁. 産前・産後サポート事業ガイドライン／産後ケア事業ガイドライン. 令和8年3月
+  citation: こども家庭庁. 産前・産後サポート事業ガイドライン／産後ケア事業ガイドライン. 令和8年3月
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 政府標準利用規約（こども家庭庁ホームページ）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/NS1_nursing.md の出典マスター表から
+- id: SRC-5849
+  legacy_id: null
+  title: 精神保健及び精神障害者福祉に関する法律第三十七条第一項の規定に基づき厚生労働大臣が定める基準（昭和63年4月8日厚生省告示第130号、現行）
+  citation: 精神保健及び精神障害者福祉に関する法律第三十七条第一項の規定に基づき厚生労働大臣が定める基準（昭和63年4月8日厚生省告示第130号、現行）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 法令（著作権法13条により権利の目的とならない）
+  legacy_basis_tag: null
+  legal_basis: C
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/NS1_nursing.md の出典マスター表から
+- id: SRC-5850
+  legacy_id: null
+  title: 内閣府. ゲートキーパー養成研修用テキスト（第3版）. 2013年
+  citation: 内閣府. ゲートキーパー養成研修用テキスト（第3版）. 2013年
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 政府標準利用規約（厚生労働省ホームページ）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/NS1_nursing.md の出典マスター表から
+- id: SRC-5851
+  legacy_id: null
+  title: 精神障害にも対応した地域包括ケアシステムの構築に係る検討会. 「精神障害にも対応した地域包括ケアシステムの構築に係る検討会」報告書 ―誰もが安心して自分らしく暮らすことができる地域共生社会の実現を目指して―. 令和3年3月18日
+  citation: 精神障害にも対応した地域包括ケアシステムの構築に係る検討会. 「精神障害にも対応した地域包括ケアシステムの構築に係る検討会」報告書 ―誰もが安心して自分らしく暮らすことができる地域共生社会の実現を目指して―. 令和3年3月18日
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 政府標準利用規約（厚生労働省ホームページ）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/NS1_nursing.md の出典マスター表から
+- id: SRC-5852
+  legacy_id: null
+  title: 令和3年度厚生労働行政推進調査事業費補助金（障害者政策総合研究事業）「地域精神保健医療福祉体制の機能強化を推進する政策研究」研究報告書
+  citation: 令和3年度厚生労働行政推進調査事業費補助金（障害者政策総合研究事業）「地域精神保健医療福祉体制の機能強化を推進する政策研究」研究報告書
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: ライセンス表示を確認できず（厚生労働科学研究成果データベースに公表）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: UNKNOWN
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/NS1_nursing.md の出典マスター表から
+  - date: '2026-12-06'
+    by: claude-code
+    change: source_class を GOV_JP から UNKNOWN に変更。厚生労働科学研究成果データベースの報告書だが、作り手は権利表記の有無を確かめられていない。表記がないことを確かめれば GOV_JP（2026-11-15 の決定）
+- id: SRC-5860
+  legacy_id: null
+  title: 厚生労働省. 地域包括ケアシステム（厚生労働省ホームページ）
+  citation: 厚生労働省. 地域包括ケアシステム（厚生労働省ホームページ）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 政府標準利用規約（厚生労働省ホームページ）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/NS1_nursing.md の出典マスター表から
+- id: SRC-5862
+  legacy_id: null
+  title: 健康保険法（大正11年法律第70号、現行法）
+  citation: 健康保険法（大正11年法律第70号、現行法）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 法令本文（著作権法第13条により著作権の目的とならない）
+  legacy_basis_tag: null
+  legal_basis: C
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/NS1_nursing.md の出典マスター表から
+- id: SRC-5863
+  legacy_id: null
+  title: 厚生労働省. 人生の最終段階における医療・ケアの決定プロセスに関するガイドライン（平成30年3月改訂）
+  citation: 厚生労働省. 人生の最終段階における医療・ケアの決定プロセスに関するガイドライン（平成30年3月改訂）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 政府標準利用規約（厚生労働省）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/NS1_nursing.md の出典マスター表から
+- id: SRC-5864
+  legacy_id: null
+  title: 日本蘇生協議会（監修）. JRC蘇生ガイドライン2025. 医学書院、2026年
+  citation: 日本蘇生協議会（監修）. JRC蘇生ガイドライン2025. 医学書院、2026年
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: CC表示なし（書籍。図表等の転載は医学書院への許諾申請が必要と日本蘇生協議会が案内）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/NS1_nursing.md の出典マスター表から
+- id: SRC-5865
+  legacy_id: null
+  title: 医療法（昭和23年法律第205号、現行法）
+  citation: 医療法（昭和23年法律第205号、現行法）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 法令本文（著作権法第13条により著作権の目的とならない）
+  legacy_basis_tag: null
+  legal_basis: C
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/NS1_nursing.md の出典マスター表から
+- id: SRC-5866
+  legacy_id: null
+  title: 厚生労働省保険局医療課長通知. 診療報酬の算定方法の一部改正に伴う実施上の留意事項について（令和2年3月5日 保医発0305第1号）別添1
+  citation: 厚生労働省保険局医療課長通知. 診療報酬の算定方法の一部改正に伴う実施上の留意事項について（令和2年3月5日 保医発0305第1号）別添1
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 政府標準利用規約（厚生労働省ホームページ）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/NS1_nursing.md の出典マスター表から
+- id: SRC-5867
+  legacy_id: null
+  title: 東京都福祉保健局. トリアージハンドブック（平成31年1月）
+  citation: 東京都福祉保健局. トリアージハンドブック（平成31年1月）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 東京都の公表資料（CC表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/NS1_nursing.md の出典マスター表から
