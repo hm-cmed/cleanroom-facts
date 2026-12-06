@@ -1,0 +1,22 @@
+# 受け入れ検査（scripts/accept_round.py）が読む仕様。依頼文は docs/tasks/round_AK1_request.md
+round: AK1
+name: 鍼灸・あはき共通 第1陣
+id_start:
+  "AK": 1
+  "TY": 1
+  "KK": 1
+  "SI": 1
+  "TU": 1
+  "HA": 1
+  "KY": 1
+  "EL": 1
+  "SF": 1
+  "LG": 1
+  "KB": 1
+src_range:
+- 6400
+- 6499
+target_cards:
+- 15
+- 45
+targets: []
