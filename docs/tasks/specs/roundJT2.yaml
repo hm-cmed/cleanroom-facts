@@ -1,0 +1,21 @@
+# 受け入れ検査（scripts/accept_round.py）が読む仕様。依頼文は docs/tasks/round_JT2_request.md
+round: JT2
+name: 柔道整復 第2陣
+id_start:
+  "JB": 4
+  "JD": 5
+  "JF": 6
+  "JG": 1
+  "JH": 4
+  "JK": 6
+  "JL": 4
+  "JM": 3
+  "JS": 4
+  "JU": 4
+src_range:
+- 7000
+- 7099
+target_cards:
+- 12
+- 32
+targets: []
