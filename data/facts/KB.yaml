@@ -208,3 +208,73 @@
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/AM1a_anma_primary.md から（新形式。legal_basis・source_class は原本の値）
+- id: KB-007
+  domain: KB
+  subdomain: 施術前の確認と生体観察
+  assertion:
+    plain_statement_ja: 鍼灸の施術では、始める前に、施術の可否と安全な進め方を判断するための確認と観察を行う。確認の対象になるのは、主訴と現病歴・既往歴などの病歴、身体の診察で得られる所見、出血に関わる状態（血液凝固の異常の有無など）、妊娠の有無、施術しようとする部位の皮膚の状態（潰瘍・創傷・瘢痕の有無）、不安定なてんかんの有無などであり、施術の前には、治療で期待できる利益と起こりうるリスクを説明して、患者の同意を得る。WHO の鍼灸実践のベンチマーク（2020年）は、記録する情報として主訴・病歴・身体診察・弁証と治療方針・患者の同意などを挙げ、施術してはならない場合として、血液凝固の障害、不安定なてんかん、妊婦の下腹部・腰仙部への施術、潰瘍などのある部位への施術を挙げている。日本の鍼灸安全対策ガイドライン2025年版も、安全対策の一般的要求事項と注意事項の中で、施術に伴うリスクへの備えを整理している。バイタルサインの測定の手技そのものは医学・看護のカードが担い、本カードは鍼灸の施術の判断に必要な確認の枠組みに限る。
+    condition:
+      region: 日本
+      対象: あはき3資格の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-6464
+    source: 'World Health Organization. WHO benchmarks for the practice of acupuncture. Geneva: World Health Organization; 2020. ISBN 978-92-4-001688-0'
+    doi: null
+    pmid: null
+    pmcid: null
+    url: https://www.who.int/publications/i/item/978-92-4-001688-0
+    source_license: CC BY-NC-SA 3.0 IGO
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: 'SRC-6425（全日本鍼灸学会『鍼灸安全対策ガイドライン2025年版（改訂第2版）』。第2章「安全対策の一般的要求事項と注意事項」）、SRC-6466（NCCIH「Acupuncture: Effectiveness and Safety」。適切に行われない施術による感染・臓器の穿孔などの重篤な有害事象への注意）による'
+  uncertainty: 出典内の位置：WHO ベンチマーク 2.3（記録する情報）、4.1.1（施術前の説明と同意）、4.2（禁忌）。教科書では、服薬（抗凝固薬など出血に関わる薬）やアレルギーの確認、バイタルサインの観察といった項目も挙げられるが、それらの項目の列挙は教科書でしか確認できず、互いに独立した3点での一致確認が済んでいないため、本カードの確認項目は WHO の公的文書で確認できた範囲に限った。鍼灸安全対策ガイドライン2025年版は、章立てと改訂の要点（全日本鍼灸学会雑誌のワークショップ報告）で確認し、項目レベルの逐語確認は書籍（医歯薬出版）の照合待ちである。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-06'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/AK1a_acupuncture_primary.md から（新形式。legal_basis・source_class は原本の値）
+- id: KB-008
+  domain: KB
+  subdomain: 対象別の施術上の注意の総論
+  assertion:
+    plain_statement_ja: 鍼灸の施術では、対象の特性によって注意の置き方が変わる。妊婦については、子宮の収縮を避けるため、下腹部と腰仙部への施術を行わないことが WHO のベンチマークに明記されている。小児については、泉門が閉じていない乳児の泉門部には施術を行わないこととされる。高齢者については、対象であること自体を一律に禁忌とする定めはなく、全身の状態や、併用している薬、皮膚や骨の状態を施術前に確認したうえで対応する。いずれの対象でも、手技の強さ（刺鍼の深さ、手技の頻度や持続など）は患者の健康状態と反応に応じて決めることが原則であり、施術の可否に迷う所見がある場合は、施術を控えて医師の診察を勧める。疾患別の注意は EL の各カード、禁忌の全体像は SF のカードを参照する。
+    condition:
+      region: 日本
+      対象: あはき3資格の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-6464
+    source: 'World Health Organization. WHO benchmarks for the practice of acupuncture. Geneva: World Health Organization; 2020. ISBN 978-92-4-001688-0'
+    doi: null
+    pmid: null
+    pmcid: null
+    url: https://www.who.int/publications/i/item/978-92-4-001688-0
+    source_license: CC BY-NC-SA 3.0 IGO
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: 'SRC-6425（全日本鍼灸学会『鍼灸安全対策ガイドライン2025年版（改訂第2版）』。安全対策の一般的要求事項と有害事象防止対策）、SRC-6466（NCCIH「Acupuncture: Effectiveness and Safety」。小児の鍼灸の安全性の系統的レビューへの言及を含む、安全性の整理）による'
+  uncertainty: 出典内の位置：WHO ベンチマーク 4.2.2（妊婦の下腹部・腰仙部、乳児の泉門部）、4.2.1（血液凝固の障害）、4.1.2（手技の強さは患者の健康状態と反応に応じて決める）。東洋医学の体系で妊娠中に避けるとされる経穴（合谷・三陰交などの列挙）や、日本の小児鍼の具体的な方法（刺入しない接触鍼など）は、教科書でしか確認できず3点確認が済んでいないため本カードには書かなかった。高齢者への注意は、WHO の文書に対象別の独立した定めがないため、施術前の確認と刺激量の調整という一般原則の範囲で書いた。鍼灸安全対策ガイドライン2025年版の項目レベルの確認は書籍の照合待ちである。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-06'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/AK1a_acupuncture_primary.md から（新形式。legal_basis・source_class は原本の値）

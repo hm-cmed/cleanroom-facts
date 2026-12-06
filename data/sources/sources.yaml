@@ -44150,3 +44150,318 @@
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/AM1a_anma_primary.md の出典マスター表から
+- id: SRC-6420
+  legacy_id: null
+  title: World Health Organization, Regional Office for the Western Pacific. WHO Standard Acupuncture Point Locations in the Western Pacific Region. 2008（2009年に増補・再刊）. ISBN 978-92-9061-248-7
+  citation: World Health Organization, Regional Office for the Western Pacific. WHO Standard Acupuncture Point Locations in the Western Pacific Region. 2008（2009年に増補・再刊）. ISBN 978-92-9061-248-7
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: © World Health Organization 2008（CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/AK1a_acupuncture_primary.md の出典マスター表から
+- id: SRC-6421
+  legacy_id: null
+  title: World Health Organization, Regional Office for the Western Pacific. WHO International Standard Terminologies on Traditional Medicine in the Western Pacific Region. 2007. ISBN 978-92-9061-248-3
+  citation: World Health Organization, Regional Office for the Western Pacific. WHO International Standard Terminologies on Traditional Medicine in the Western Pacific Region. 2007. ISBN 978-92-9061-248-3
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: © World Health Organization 2007（CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/AK1a_acupuncture_primary.md の出典マスター表から
+- id: SRC-6422
+  legacy_id: null
+  title: 日本理療科教員連盟・東洋療法学校協会 編、教科書執筆小委員会 著. 新版 経絡経穴概論 第2版. 医道の日本社. ISBN 978-4-7529-5160-5
+  citation: 日本理療科教員連盟・東洋療法学校協会 編、教科書執筆小委員会 著. 新版 経絡経穴概論 第2版. 医道の日本社. ISBN 978-4-7529-5160-5
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 書籍（CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/AK1a_acupuncture_primary.md の出典マスター表から
+- id: SRC-6424
+  legacy_id: null
+  title: Deadman P, Al-Khafaji M, Baker K. A Manual of Acupuncture. 2nd ed. Journal of Chinese Medicine Publications. 2007. ISBN 978-0-9510546-5-9
+  citation: Deadman P, Al-Khafaji M, Baker K. A Manual of Acupuncture. 2nd ed. Journal of Chinese Medicine Publications. 2007. ISBN 978-0-9510546-5-9
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 書籍（CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/AK1a_acupuncture_primary.md の出典マスター表から
+- id: SRC-6425
+  legacy_id: null
+  title: 坂本歩 監修、全日本鍼灸学会臨床情報部安全性委員会 編. 鍼灸安全対策ガイドライン2025年版（改訂第2版）. 医歯薬出版. 2025年. ISBN 978-4-263-24111-0
+  citation: 坂本歩 監修、全日本鍼灸学会臨床情報部安全性委員会 編. 鍼灸安全対策ガイドライン2025年版（改訂第2版）. 医歯薬出版. 2025年. ISBN 978-4-263-24111-0
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 書籍（CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/AK1a_acupuncture_primary.md の出典マスター表から
+- id: SRC-6426
+  legacy_id: null
+  title: 香港衛生署中醫藥規管辦公室. 針灸的安全應用（公式サイトの解説ページ）
+  citation: 香港衛生署中醫藥規管辦公室. 針灸的安全應用（公式サイトの解説ページ）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: © 香港衛生署（CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/AK1a_acupuncture_primary.md の出典マスター表から
+- id: SRC-6441
+  legacy_id: null
+  title: 日本産業標準調査会. JIS T 9301:2016 単回使用ごうしん（毫鍼）. 日本規格協会. 2016年
+  citation: 日本産業標準調査会. JIS T 9301:2016 単回使用ごうしん（毫鍼）. 日本規格協会. 2016年
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 日本産業規格（本文は有料）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/AK1a_acupuncture_primary.md の出典マスター表から
+- id: SRC-6442
+  legacy_id: null
+  title: 神戸鍼灸針株式会社. カーボ鍼灸針 添付文書（医療機器認証番号 222AABZX00122000、2019年11月 第1版）. PMDA 医薬品医療機器情報提供ホームページ
+  citation: 神戸鍼灸針株式会社. カーボ鍼灸針 添付文書（医療機器認証番号 222AABZX00122000、2019年11月 第1版）. PMDA 医薬品医療機器情報提供ホームページ
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 添付文書（PMDAの医薬品医療機器情報提供ホームページで公表）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: UNKNOWN
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/AK1a_acupuncture_primary.md の出典マスター表から
+- id: SRC-6443
+  legacy_id: null
+  title: セラピ株式会社. 醫鍼 添付文書（医療機器認証番号 220AGBZX00358000、平成29年10月24日改訂 第4版）. PMDA 医薬品医療機器情報提供ホームページ
+  citation: セラピ株式会社. 醫鍼 添付文書（医療機器認証番号 220AGBZX00358000、平成29年10月24日改訂 第4版）. PMDA 医薬品医療機器情報提供ホームページ
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 添付文書（PMDAの医薬品医療機器情報提供ホームページで公表）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: UNKNOWN
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/AK1a_acupuncture_primary.md の出典マスター表から
+- id: SRC-6444
+  legacy_id: null
+  title: 東洋療法学校協会 編、教科書検討小委員会 著. はり・きゅう理論 第3版. 医道の日本社. 2021年. ISBN 978-4-7529-1257-6
+  citation: 東洋療法学校協会 編、教科書検討小委員会 著. はり・きゅう理論 第3版. 医道の日本社. 2021年. ISBN 978-4-7529-1257-6
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 書籍（CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/AK1a_acupuncture_primary.md の出典マスター表から
+- id: SRC-6445
+  legacy_id: null
+  title: 矢野忠 編集主幹、坂井友実・北小路博司・安野富美子 編集委員. 図解鍼灸療法技術ガイドⅠ 臨床の場で役立つ実践のすべて 第2版. 文光堂. 2024年. ISBN 978-4-8306-4711-6
+  citation: 矢野忠 編集主幹、坂井友実・北小路博司・安野富美子 編集委員. 図解鍼灸療法技術ガイドⅠ 臨床の場で役立つ実践のすべて 第2版. 文光堂. 2024年. ISBN 978-4-8306-4711-6
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 書籍（CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/AK1a_acupuncture_primary.md の出典マスター表から
+- id: SRC-6446
+  legacy_id: null
+  title: 'World Health Organization. WHO International Standard Terminologies on Traditional Chinese Medicine. Geneva: World Health Organization. 2022. ISBN 978-92-4-004232-2（電子版）'
+  citation: 'World Health Organization. WHO International Standard Terminologies on Traditional Chinese Medicine. Geneva: World Health Organization. 2022. ISBN 978-92-4-004232-2（電子版）'
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: © World Health Organization 2022（CC表示は未確認）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/AK1a_acupuncture_primary.md の出典マスター表から
+- id: SRC-6447
+  legacy_id: null
+  title: 公益社団法人全日本鍼灸学会臨床情報部安全性委員会. 鍼電極低周波治療器の安全確保のための基準に関する勧告. 2021年
+  citation: 公益社団法人全日本鍼灸学会臨床情報部安全性委員会. 鍼電極低周波治療器の安全確保のための基準に関する勧告. 2021年
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 全日本鍼灸学会の勧告（CC表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/AK1a_acupuncture_primary.md の出典マスター表から
+- id: SRC-6448
+  legacy_id: null
+  title: 菅原正秋、山﨑寿也. 鍼灸安全対策ガイドライン2025年版（改訂第2版）の主な改訂のポイント. 全日本鍼灸学会雑誌. 2025;75(4):416-421
+  citation: 菅原正秋、山﨑寿也. 鍼灸安全対策ガイドライン2025年版（改訂第2版）の主な改訂のポイント. 全日本鍼灸学会雑誌. 2025;75(4):416-421
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 全日本鍼灸学会雑誌（CC表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/AK1a_acupuncture_primary.md の出典マスター表から
+- id: SRC-6449
+  legacy_id: null
+  title: 公益社団法人全日本鍼灸学会臨床情報部安全性委員会. 鍼灸の安全対策サイト（鍼灸の安全性に関する情報サイト）
+  citation: 公益社団法人全日本鍼灸学会臨床情報部安全性委員会. 鍼灸の安全対策サイト（鍼灸の安全性に関する情報サイト）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 全日本鍼灸学会臨床情報部安全性委員会のサイト（CC表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/AK1a_acupuncture_primary.md の出典マスター表から
+- id: SRC-6460
+  legacy_id: null
+  title: 'Vickers AJ, Vertosick EA, Lewith G, MacPherson H, Foster NE, Sherman KJ, Irnich D, Witt CM, Linde K; Acupuncture Trialists'' Collaboration. Acupuncture for chronic pain: update of an individual patient data meta-analysis. J Pain. 2018;19(5):455-474'
+  citation: 'Vickers AJ, Vertosick EA, Lewith G, MacPherson H, Foster NE, Sherman KJ, Irnich D, Witt CM, Linde K; Acupuncture Trialists'' Collaboration. Acupuncture for chronic pain: update of an individual patient data meta-analysis. J Pain. 2018;19(5):455-474'
+  doi: 10.1016/j.jpain.2017.11.005
+  pmid: '29198932'
+  pmcid: null
+  license_note: The Journal of Pain（Elsevier、CC ライセンスの表示なし。PMC に著者原稿を収載）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/AK1a_acupuncture_primary.md の出典マスター表から
+- id: SRC-6461
+  legacy_id: null
+  title: 厚生労働省「統合医療」情報発信サイト eJIM「鍼治療」（米国国立補完統合衛生センター NCCIH の情報に基づく）
+  citation: 厚生労働省「統合医療」情報発信サイト eJIM「鍼治療」（米国国立補完統合衛生センター NCCIH の情報に基づく）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 「統合医療」に係る情報発信等推進事業の利用条件（改変を行わないこと、営利目的で利用しないこと、出典を明記することの条件でのみ自由利用。それ以外は著作物使用申込手続が必要）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/AK1a_acupuncture_primary.md の出典マスター表から
+- id: SRC-6462
+  legacy_id: null
+  title: Linde K, Allais G, Brinkhaus B, Fei Y, Mehring M, Vertosick EA, Vickers A, White AR. Acupuncture for the prevention of episodic migraine. Cochrane Database Syst Rev. 2016;(6):CD001218
+  citation: Linde K, Allais G, Brinkhaus B, Fei Y, Mehring M, Vertosick EA, Vickers A, White AR. Acupuncture for the prevention of episodic migraine. Cochrane Database Syst Rev. 2016;(6):CD001218
+  doi: 10.1002/14651858.CD001218.pub3
+  pmid: '27351677'
+  pmcid: null
+  license_note: © 2016 The Cochrane Collaboration（Wiley、CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/AK1a_acupuncture_primary.md の出典マスター表から
+- id: SRC-6463
+  legacy_id: null
+  title: 'World Health Organization. Acupuncture: Review and Analysis of Reports on Controlled Clinical Trials. Geneva: World Health Organization; 2003'
+  citation: 'World Health Organization. Acupuncture: Review and Analysis of Reports on Controlled Clinical Trials. Geneva: World Health Organization; 2003'
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: © World Health Organization（CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/AK1a_acupuncture_primary.md の出典マスター表から
+- id: SRC-6464
+  legacy_id: null
+  title: 'World Health Organization. WHO benchmarks for the practice of acupuncture. Geneva: World Health Organization; 2020. ISBN 978-92-4-001688-0'
+  citation: 'World Health Organization. WHO benchmarks for the practice of acupuncture. Geneva: World Health Organization; 2020. ISBN 978-92-4-001688-0'
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: CC BY-NC-SA 3.0 IGO
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/AK1a_acupuncture_primary.md の出典マスター表から
+- id: SRC-6466
+  legacy_id: null
+  title: 'National Center for Complementary and Integrative Health (NCCIH). Acupuncture: Effectiveness and Safety（米国国立衛生研究所の公開ページ）'
+  citation: 'National Center for Complementary and Integrative Health (NCCIH). Acupuncture: Effectiveness and Safety（米国国立衛生研究所の公開ページ）'
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 米国連邦政府機関の公表資料
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_US
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/AK1a_acupuncture_primary.md の出典マスター表から
