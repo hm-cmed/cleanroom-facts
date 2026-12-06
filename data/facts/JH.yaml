@@ -1,0 +1,35 @@
+- id: JH-004
+  domain: JH
+  subdomain: 外傷予防と競技復帰
+  assertion:
+    plain_statement_ja: 競技者の外傷予防では、バランス訓練などを含む固有受容感覚・神経筋トレーニングの多要素プログラムが、下肢の外傷、急性の膝の外傷、足関節捻挫の発生リスクを下げることが系統的レビューで示されている。外傷後の競技復帰は一度の判定で決めるものではなく、競技への参加への復帰、競技そのものへの復帰、受傷前のパフォーマンスへの復帰という連続した過程として捉える。復帰の判断では、組織の回復の程度と機能、競技が患部に求める負荷、競技者の心理的な準備の状態を評価し、競技者と関係者で共有して決める。
+    condition:
+      region: 日本
+      対象: 柔道整復師の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-7074
+    source: Ardern CL, Glasgow P, Schneiders A, Witvrouw E, et al. 2016 Consensus statement on return to sport from the First World Congress in Sports Physical Therapy, Bern. Br J Sports Med. 2016;50(14):853-864
+    doi: 10.1136/bjsports-2016-096278
+    pmid: '27226389'
+    pmcid: null
+    url: null
+    source_license: British Journal of Sports Medicine（CC表示を確認できず）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: SRC-7075（Hübscher ら 2010 の系統的レビュー。多要素の神経筋トレーニングが下肢外傷・急性膝外傷・足関節捻挫のリスクを下げた）、SRC-7076（Zech ら 2010 の系統的レビュー。バランス訓練が姿勢の制御と機能的バランスを改善した）、TJ-007・TJ-008（脳振盪そのものと脳振盪の競技復帰は既存カードを参照）
+  uncertainty: 効果の主張（外傷予防）は臨床研究である SRC-7075 の系統的レビューに基づく。リスク比などの数値は SRC-7075 の1資料だけの値で、3点で一致した数値ではないため書いていない。競技復帰の連続体の3要素と判断の枠組みは SRC-7074 の合意声明の本文で確かめた。SRC-7075 と SRC-7076 は著者が一部重なるため、独立性の点では予防の効果は SRC-7075 を主たる根拠とし、SRC-7076 はバランス訓練の位置づけの裏づけに限る。
+  curriculum:
+    kokushi: 柔道整復師国試2022 柔道整復理論 総論12 後療法
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/JT2_judo_therapy.md から（新形式。legal_basis・source_class は原本の値）

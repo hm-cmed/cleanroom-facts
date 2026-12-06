@@ -68,3 +68,73 @@
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/PT1_physical_therapy.md から（新形式。legal_basis・source_class は原本の値）
+- id: PA-003
+  domain: PA
+  subdomain: 超音波療法
+  assertion:
+    plain_statement_ja: 超音波療法は、理学療法ガイドライン第2版では物理療法の総論として一律に推奨されるものではなく、疾患・病態ごとの臨床疑問（CQ）の中で個別に検討される。具体的には、上腕骨外側上顆炎では低出力レーザー療法と併せて1つの CQ として、橈骨遠位端骨折では電気刺激療法と併せて遷延性の症例を対象に、アキレス腱障害では物理療法（超音波、レーザー、電気、拡散型体外衝撃波）の一つとして、上腕骨小頭離断性骨軟骨炎では低出力超音波パルスの照射として、それぞれ推奨できるかが問われている。腰痛については、腰痛診療ガイドライン2019で、現在のエビデンスは超音波療法を推奨するには不十分であり、メタアナリシスではプラセボまたは偽対照治療と比べて疼痛や機能を改善しないことが示された（ただしエビデンスレベルは低い）とされ、質の高いランダム化比較試験の実施が必要とされた。したがって超音波療法の位置づけは、病態ごとに根拠を確認して判断する補助的な物理療法であり、適応を一律に定められるものではない。
+    condition:
+      region: 日本
+      対象: 理学療法士の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-5901
+    source: 公益社団法人日本理学療法士協会（監修）、一般社団法人日本理学療法学会連合理学療法標準化検討委員会ガイドライン部会（編）. 理学療法ガイドライン 第2版. 医学書院. 2021年
+    doi: null
+    pmid: null
+    pmcid: null
+    url: null
+    source_license: ライセンス表示を確認できず（書籍）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: SRC-1789（腰痛診療ガイドライン2019 改訂第2版、Clinical Question 3 の超音波療法の解説。エビデンスが推奨に不十分であること、メタアナリシスで疼痛・機能の改善が示されなかったこと）による
+  uncertainty: 出典内の位置：理学療法ガイドライン第2版の CQ の構成は Minds ガイドラインライブラリ掲載の同ガイドラインの CQ 一覧で確認した（第8章 肘関節機能障害の上腕骨外側上顆炎 CQ5、第10章 手関節・手指機能障害の橈骨遠位端骨折 CQ4、第14章 足関節・足部機能障害のアキレス腱障害 CQ3、第9章 投球障害肩・肘の上腕骨小頭離断性骨軟骨炎 CQ4）。各 CQ の推奨文そのものは書籍本文で照合できなかったため、本カードでは各病態への推奨の強さや方向は書いていない（§4）。腰痛への超音波については Minds 掲載の腰痛診療ガイドライン2019本文 PDF で解説を確認した。なお同ガイドラインでは超音波療法の形式上の推奨度は2（行うことを弱く推奨する。投票では8名対2名）とされているが、解説の結論（推奨するにはエビデンスが不十分）との関係は PA-004 の uncertainty に記した事情と同じである。変形性膝関節症への超音波治療の位置づけは既存カード PA-002（変形性膝関節症診療ガイドライン2023で実施することを弱く提案）が担うため、本カードでは扱わない。超音波の周波数・強度などの機器の数値は本カードでは扱わない。
+  curriculum:
+    kokushi: PT国試R6 専門分野 Ⅳ 理学療法治療学 物理療法
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/PT2_physical_therapy.md から（新形式。legal_basis・source_class は原本の値）
+- id: PA-004
+  domain: PA
+  subdomain: 牽引療法
+  assertion:
+    plain_statement_ja: 腰痛への牽引療法について、腰痛診療ガイドライン2019は、現在報告されている研究は腰痛（坐骨神経痛を含む）患者へ牽引治療を推奨するのに十分なエビデンスを提供していないとしている。大規模で質の高いランダム化比較試験は少なく、メタアナリシスでも、牽引療法がプラセボあるいは偽治療に比べて症状の改善につながることは示されていない。一部の観察研究などでは疼痛改善や機能回復までの期間短縮が報告されているものの、効果が示されたのは短期のみの研究が中心である。同ガイドラインの Clinical Question 3（物理・装具療法）では、物理・装具療法全体について「有用なものも存在するが、高品質な研究は少なく、推奨される治療法は限定的である」とされ、牽引療法の形式上の推奨度は2（行うことを弱く推奨する、合意率80％、エビデンスの強さC）と置かれた一方で、推奨の強さの判定では「明確な推奨ができない」とされた。すなわち牽引療法は、有用性がエビデンスで確立した治療としては位置づけられていない。
+    condition:
+      region: 日本
+      対象: 理学療法士の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-1789
+    source: 日本整形外科学会・日本腰痛学会 監修、日本整形外科学会診療ガイドライン委員会・腰痛診療ガイドライン策定委員会 編. 腰痛診療ガイドライン2019 改訂第2版. 南江堂. 2019
+    doi: null
+    pmid: null
+    pmcid: null
+    url: https://minds.jcqhc.or.jp/common/summary/pdf/c00498.pdf
+    source_license: 書籍（南江堂）、CC 表示なし
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: null
+  uncertainty: 出典内の位置：Clinical Question 3「腰痛の治療として物理・装具療法は有用か」の推奨文と解説 1）牽引療法（冒頭の結論文、メタアナリシスの結果、委員会の投票結果）。内容は Minds 掲載のガイドライン本文 PDF で確認した。注意点として、分割案の候補文にあった「牽引は推奨されていない」という表現は本文とそのままでは一致しない。投票結果は「行うことを弱く推奨する」9名・「行わないことを弱く推奨する」1名で形式上は弱い推奨と決定されており、本カードはその形式上の推奨度と、解説の結論（推奨に足る十分なエビデンスがない、推奨の強さは「明確な推奨ができない」）の両方を併記した（§3・§5）。牽引の荷重などの機器の数値は本カードでは扱わない。理学療法ガイドライン第2版では腰椎椎間板ヘルニアに対する物理療法（牽引を含む）が別途 CQ として検討されているが、その推奨は本カードの範囲外である。
+  curriculum:
+    kokushi: PT国試R6 専門分野 Ⅳ 理学療法治療学 物理療法
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/PT2_physical_therapy.md から（新形式。legal_basis・source_class は原本の値）

@@ -33,3 +33,38 @@
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/AK1a_acupuncture_primary.md から（新形式。legal_basis・source_class は原本の値）
+- id: AK-003
+  domain: AK
+  subdomain: 鍼灸の歴史の要点
+  assertion:
+    plain_statement_ja: 日本の鍼灸の歴史の節目として、次の経緯が整理される。鍼は6世紀に中国（呉）から伝えられたとされ、701年に定められた医疾令には鍼の制度が記され、鍼は国の認めた公的な医療として位置づけられた。984年には丹波康頼が、日本に現存する最古の医書とされる『医心方』を撰進した。安土桃山時代から江戸時代にかけては、中国で学んだ者らが流派（流儀）を興し、御園意斎は鍼の頭を小さな槌で打って刺入する打鍼法を考案した。江戸時代には、視覚障害のある鍼医・杉山和一（1610〜1694年）が、細い管に鍼を入れて刺入する管鍼法を考案した。管鍼法は、痛みの少ない刺入と細い鍼の使用を可能にし、現在も日本の鍼灸の主要な刺入法である。鎖国の時期には鍼灸が人々の日常に広がり、灸は一般の人が自ら行う養生としても用いられた。管鍼法と打鍼法は、江戸時代にオランダを通じてヨーロッパにも紹介された。明治時代には西洋医学の導入の中で鍼灸の発展が一時抑えられたが、鍼灸は今日まで存続している。
+    condition:
+      region: 日本
+      対象: はり師・きゅう師の学生
+    differential: null
+    common_misconception: 管鍼法は中国から伝来した方法と思われがちだが、日本で杉山和一が考案した日本独自の刺入法である（中国から伝来したのは撚鍼法の系統）。
+  provenance:
+    source_ref: SRC-7240
+    source: Kobayashi A, Uefuji M, Yasumo W. History and progress of Japanese acupuncture. Evid Based Complement Alternat Med. 2010;7(3):359-365
+    doi: 10.1093/ecam/nem155
+    pmid: '18955321'
+    pmcid: PMC2887322
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC2887322/
+    source_license: CC BY-NC 2.0 UK（© 2008 The Author(s)）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: SRC-7241（九州大学附属図書館の展示「第7章 ヨーロッパへ伝わる『東洋医学』」。管鍼法を発明した杉山和一（1610-1694年）の生没年と考案の経緯、管鍼法・打鍼法がヨーロッパへ紹介されたことを本文で示す）、SRC-7247（第12回はり師・きゅう師国家試験 問題143（はり理論）。管鍼法の創始者を問い、正答は杉山和一）
+  uncertainty: 3点で一致を確認：査読論文 Kobayashi ら 2010（SRC-7240）の本文（6世紀の伝来、701年の医疾令、984年の『医心方』、御園意斎の打鍼法、杉山和一の管鍼法、鎖国期の普及、明治期の一時的な抑制）、九州大学附属図書館の展示ページ（SRC-7241）の本文（杉山和一の生没年1610〜1694年、管鍼法の考案、ヨーロッパへの紹介）、第12回国家試験の問題と正答（SRC-7247、問題143）の3点。杉山和一が視覚障害者教育施設を開設した年については資料により1693年（九州大学）などの記載があり、3点で一致しないため主張文には入れなかった。第12回は午前・午後の区分がない時代の試験で、問題番号は143。採点除外・正答の訂正の有無は、厚生労働省の公表文書そのものでは確認できておらず、転載2か所で正答が一致したことによる（(d) 参照）。問題文は写していない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/AK2_acupuncture_common.md から（新形式。legal_basis・source_class は原本の値）

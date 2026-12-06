@@ -173,3 +173,73 @@
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/JT1a_judo_therapy_primary.md から（新形式。legal_basis・source_class は原本の値）
+- id: JK-006
+  domain: JK
+  subdomain: 広告の規制
+  assertion:
+    plain_statement_ja: 柔道整復の業務と施術所に関する広告は、柔道整復師法第24条に掲げる事項（柔道整復師である旨と氏名・住所、施術所の名称・電話番号・所在の場所、施術日・施術時間、その他厚生労働大臣が指定する事項）に限られ、それ以外の事項は広告できない。また、広告であっても技能、施術方法、経歴に関する事項は広告できない。厚生労働省のあはき・柔整広告ガイドラインは、利用者を施術所へ誘引する意図があり、施術者や施術所が特定でき、一般人が認知できる状態にあるものを広告として扱い、広告可能な事項の具体的な表現と禁止される広告（虚偽・誇大・比較優良など）の例を示す。医療機関の広告を扱う医療広告ガイドラインは医業・病院・診療所に関するもので、柔道整復の広告の線引きは柔道整復師法とあはき・柔整広告ガイドラインによる。
+    condition:
+      region: 日本
+      対象: 柔道整復師の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-7006
+    source: 厚生労働省. あん摩業、マッサージ業、指圧業、はり業、きゅう業若しくは柔道整復業又はこれらの施術所に関して広告し得る事項等及び広告適正化のための指導等に関する指針（あはき・柔整広告ガイドライン）（令和7年2月18日、厚生労働省医政局長通知）
+    doi: null
+    pmid: null
+    pmcid: null
+    url: https://www.mhlw.go.jp/content/10800000/001412682.pdf
+    source_license: 政府標準利用規約（厚生労働省ホームページ）
+    legal_basis: B
+    source_class: GOV_JP
+    corroboration: SRC-5456（柔道整復師法第24条。広告できる事項の列挙と、技能・施術方法・経歴に関する事項の除外）
+  uncertainty: 出典内の位置：あはき・柔整広告ガイドラインの I（広告規制の趣旨。禁止される広告と広告可能な事項の基本的な考え方）、II（広告規制の対象範囲。広告の定義の3要件）、III（広告可能な事項）、IV（禁止される広告等）。正式名称・発出日・発出主体は原典で確認した（(e) 参照）。ガイドラインは医療広告ガイドライン（平成30年5月8日付け医政発0508第1号厚生労働省医政局長通知別紙3）を参考に作成されたことが本文に明記されている。広告できる事項の法文そのものは JK-003 が担う。
+  curriculum:
+    kokushi: 柔道整復師国試2022 必修4 柔道整復師法・施行令・施行規則
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/JT2_judo_therapy.md から（新形式。legal_basis・source_class は原本の値）
+- id: JK-007
+  domain: JK
+  subdomain: 療養費の指導・監査
+  assertion:
+    plain_statement_ja: 受領委任を取り扱う柔道整復師に対しては、地方厚生（支）局と都道府県が、受領委任の取扱規程などの理解を促す集団指導と、規程への違反や保険者・患者などからの情報提供をきっかけとする個別指導を行い、療養費の請求内容に不正または著しい不当の疑いがある場合は監査を行う。監査の結果、請求内容に不正または著しい不当が認められた場合は受領委任の取扱いが中止され、その措置内容は公表される。中止の前に受領委任の取扱いを辞退したり施術所を廃止したりした場合も、中止相当として同様に公表の対象になる。取扱いの中止を受けた柔道整復師は、原則として5年間、新たに受領委任の取扱いができない。
+    condition:
+      region: 日本
+      対象: 柔道整復師の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-7007
+    source: 関東信越厚生局. 保険医療機関等、訪問看護ステーション及び柔道整復師等において不正請求等が行われた場合の取扱いについて（関東信越厚生局ホームページ）
+    doi: null
+    pmid: null
+    pmcid: null
+    url: http://kouseikyoku.mhlw.go.jp/kantoshinetsu/gyomu/gyomu/hoken_kikan/fuseiseikyu.html
+    source_license: 政府標準利用規約（厚生労働省ホームページ）
+    legal_basis: B
+    source_class: GOV_JP
+    corroboration: SRC-7008（近畿厚生局の集団指導資料。地方厚生（支）局と都道府県が指導監査要綱に基づき集団指導・個別指導・監査を行う枠組み）、SRC-7014（関東信越厚生局の公表文書（令和7年7月1日）。監査の結果として受領委任の取扱いを中止相当とし、以後原則5年間は新たに受領委任の取扱いができないとする公表事例）
+  uncertainty: 出典内の位置：関東信越厚生局の公表ページの「柔道整復師、はり師、きゅう師及びあん摩・マッサージ・指圧師の施術に係る療養費が不正に請求された場合の取扱いについて」（請求内容に不正又は著しい不当が認められた場合は受領委任の取扱いを中止し措置内容を公表すること、中止前に辞退・廃止した場合は中止相当として公表すること）。指導と監査の進め方は近畿厚生局の集団指導資料（柔道整復施術療養費に関する指導、監査について）で確認した。療養費の支給対象は JK-004、施術管理者の要件は JK-005 が担う。
+  curriculum:
+    kokushi: 柔道整復師国試2022 必修3 社会保障と医療経済
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/JT2_judo_therapy.md から（新形式。legal_basis・source_class は原本の値）

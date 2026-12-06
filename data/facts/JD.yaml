@@ -1,0 +1,70 @@
+- id: JD-005
+  domain: JD
+  subdomain: 救急法
+  assertion:
+    plain_statement_ja: 外傷の現場での応急手当は、出血の止血、骨折・脱臼・捻挫の固定と安静を基本に進める。出血は、清潔なガーゼや布を傷口に当てて直接強く圧迫する直接圧迫止血が基本で、患部を心臓より高い位置に保つ。骨折が疑われる場合は骨折として扱い、骨折部と近くの関節を動かさず、骨折部の上下の関節を含む長さの副子で、変形を無理に戻さずそのままの状態で固定する。捻挫・脱臼では、患部を動かさず安静にし、冷やし、軽く圧迫し、心臓より高く保つ。固定した後は末梢の循環の状態を観察し、多量の出血や意識の異常がある場合は直ちに救急へつなげる。
+    condition:
+      region: 日本
+      対象: 柔道整復師の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-7073
+    source: 富士市. FIRST AID HANDBOOK いざというときの 〜簡易版 応急手当と搬送方法〜（出典：日本赤十字社編「赤十字救急法講習教本」）
+    doi: null
+    pmid: null
+    pmcid: null
+    url: https://www.city.fuji.shizuoka.jp/documents/33/rn2ola000001k6uu_1.pdf
+    source_license: 地方自治体の公表資料（富士市ホームページ）
+    legal_basis: B
+    source_class: GOV_JP
+    corroboration: SRC-7082（日本赤十字社の応急手当の解説。直接圧迫止血が最も基本的で確実な方法であること、骨折は疑わしければ骨折として手当てし患部を固定すること、固定後は保温し末梢を観察できるようにすること）、SRC-7071（Boyd ら 2009。固定の前後に皮膚と神経血管の状態を評価すること）、NT-001（一次救命処置は既存カードを参照）、EV-016（生命を脅かす外出血のコントロールは既存カードを参照）
+  uncertainty: 3点で一致を確認（検証メモ参照）。SRC-5864（JRC蘇生ガイドライン2025）は書籍で本文を読めないため点に数えず、本カードでは使っていない。ショックへの対応は、本文を読めた資料では「保温と観察」の範囲までしか一致を確認できなかったため、主張には体位や輸液などの具体策を含めていない（未解決事項参照）。
+  curriculum:
+    kokushi: 柔道整復師国試2022 柔道整復理論 総論11 初期の施術
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/JT2_judo_therapy.md から（新形式。legal_basis・source_class は原本の値）
+- id: JD-006
+  domain: JD
+  subdomain: 関節可動域の測定と記録
+  assertion:
+    plain_statement_ja: 関節可動域の測定値は、基本肢位を0度として表示する。測定は原則として他動運動による測定値を表記し、自動運動による測定値を用いる場合はその旨を明記し、測定値を括弧で囲んで表示するか「自動」などと書き添える。角度計は十分な長さの柄がついているものを用い、通常は5度刻みで測定し、基本軸と移動軸の交点に角度計の中心を合わせる。異なる肢位で測定した場合はその肢位を具体的に書き、症例によって異なる測定法を用いた場合や可動域に影響する特記すべき事項がある場合も、測定値とともに併記する。柔道整復の診察では、この決まりに従って測定し、測定値と併記すべき事項を記録に残す。
+    condition:
+      region: 日本
+      対象: 柔道整復師の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-5902
+    source: 日本整形外科学会・日本リハビリテーション医学会・日本足の外科学会. 関節可動域表示ならびに測定法（2022年4月改訂）. 日本整形外科学会雑誌. 2022;96:75-86
+    doi: null
+    pmid: null
+    pmcid: null
+    url: null
+    source_license: ライセンス表示を確認できず
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: SRC-6200（出題基準2022年版 柔道整復理論（総論）2 運動器損傷の診察。計測が診察の項目に含まれる）
+  uncertainty: 出典内の位置：関節可動域表示ならびに測定法（2022年4月改訂）の I（原則）：2 基本肢位、4 関節可動域の測定方法（原則として他動運動による測定値を表記すること、角度計と5度刻みの測定、基本軸・移動軸）、5 測定値の表示（基本肢位を0度とすること、自動運動の測定値の併記方法、異なる肢位や特記事項の併記）。本文は公表された全文で確認した（2026-12-07）。主出典が公的な測定法の文書であるため3点確認は要しない。記録の進め方については、出題基準2022年版で計測が運動器損傷の診察の項目に含まれることで補った。各関節の参考可動域の数値は本カードには書いていない。
+  curriculum:
+    kokushi: 柔道整復師国試2022 柔道整復理論（総論）2 運動器損傷の診察
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/JT2_judo_therapy.md から（新形式。legal_basis・source_class は原本の値）

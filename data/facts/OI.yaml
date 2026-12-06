@@ -138,3 +138,108 @@
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/OT1_occupational_therapy.md から（新形式。legal_basis・source_class は原本の値）
+- id: OI-005
+  domain: OI
+  subdomain: 自動車運転の再開の判断に関わる評価
+  assertion:
+    plain_statement_ja: 自動車運転の再開の判断に関わる評価では、まず道路交通法における「一定の病気等」による免許の取消し・停止の条件に該当しないことが前提となり、そのうえで運転適性基準に達しているかが問われる。医療機関では、医師を中心に、作業療法士等の医療技術職が身体機能（運動および感覚機能）と認知機能・神経心理学的検査による評価を行い、可能であればドライビングシミュレーターなどの機器や実車による評価も組み合わせる。これらの評価結果をもとに、安全な運転が可能な状態かどうかについて医師が総合的に判断する。運転許可の法的な判断権限は公安委員会にあり、医療機関の役割は、公安委員会への提出に必要な診断書の作成に関わることや、運転に関する適切な指導を行うことである。
+    condition:
+      region: 日本
+      対象: 作業療法士の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-6866
+    source: 一般社団法人日本作業療法士協会 運転と作業療法委員会. 押さえておきたい！運転再開支援の基礎 ―これから運転再開支援に取り組む作業療法士のためのミニレクチャー（高次脳機能障害者を中心に）
+    doi: null
+    pmid: null
+    pmcid: null
+    url: https://www.jaot.or.jp/files/page/draive/draive-untensaikaisiennokiso.pdf
+    source_license: 日本作業療法士協会の公表文書（CC等のオープンライセンスの表示なし）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: SRC-6066（栗山ら 2024。医療機関で作業療法士が神経心理学的検査とドライビングシミュレーターによる評価を組み合わせて実施し、結果を総合して医師に報告する実践報告）
+  uncertainty: 出典内の位置：協会資料の「インテーク」と「『一定の病気等』の交通法規」の節（運転許可の法的権限は公安委員会にあること、医療機関の役割、身体機能・認知機能・神経心理学的検査等とシミュレーター・実車評価の位置づけ、医師による総合判断）。本文（PDF）で確認した（2026-12-07）。評価の合否に関する数値基準は、原典で確かめられたものがないため書いていない。制度面の総論（臨時適性検査と公安委員会の判断の仕組み）は RM-008 に置くこととされており、本カードは作業療法の評価とそのつなぎに限る。OI-003 は支援の役割と範囲の1枚で、本カードは判断に関わる評価の1枚である。
+  curriculum:
+    kokushi: OT国試R6 専門分野 作業療法治療学 活動、参加
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/OT2_occupational_therapy.md から（新形式。legal_basis・source_class は原本の値）
+- id: OI-006
+  domain: OI
+  subdomain: 服薬管理・金銭管理の自立支援
+  assertion:
+    plain_statement_ja: 服薬管理と金銭管理は、手段的日常生活活動（IADL）の中でも認知機能と結びつきが強い項目で、認知機能の低下に伴い、他の IADL より早い段階から自立が難しくなりやすい。地域在住の認知症高齢者へのリハビリテーションでは、まず各 IADL について準備から終了までの遂行の様子を詳しく観察し、障害されている部分は課題を単純化・細分化するなどの支援を試み、残存している部分は習慣的に続けられるよう過介助を避けて自律性を促すことが基本となる。あわせて、引き出しにラベルを貼るといった環境調整や、日課の構造化など介護者への働きかけを組み合わせる介入が、訪問作業療法の実践として報告されている。
+    condition:
+      region: 日本
+      対象: 作業療法士の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-6867
+    source: 田平隆行. 地域在住認知症高齢者の手段的日常生活活動に対するリハビリテーション. 精神神経学雑誌. 2022;124(10):717-724
+    doi: null
+    pmid: null
+    pmcid: null
+    url: https://journal.jspn.or.jp/Disp?style=ofull&vol=124&year=2022&mag=0&number=10&start=717
+    source_license: 日本精神神経学会（精神神経学雑誌、CC等のオープンライセンスの表示なし）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: SRC-6064（Lawton & Brody 1969。服薬管理と金銭管理が IADL 尺度の8領域に含まれることの原著。OI-001 が本籍）
+  uncertainty: 出典内の位置：総説本文の「地域在住高齢者および認知症者のIADL」の節（服薬管理・金銭管理が認知的要因と強く関連し、軽度認知障害の段階から障害されやすいこと）と、「IADLへの戦略的リハビリテーション」の節（遂行の観察、単純化・細分化、過介助を避ける教示、環境調整と介護者へのアプローチを含む訪問作業療法の報告）。本文（学会誌の公開全文）で確認した（2026-12-07）。環境調整等の介入で介護者負担が軽減した等の効果の記述は原著研究（Dooley ら、Gitlin ら）の紹介に基づくもので、本カードでは効果の主張としては書かず、実践の報告の範囲にとどめた。具体的な代償手段の製品名や数値基準は書いていない。IADL の評価尺度そのものは OI-001・OI-002 が扱う。
+  curriculum:
+    kokushi: OT国試R6 専門分野 作業療法治療学 活動、参加
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/OT2_occupational_therapy.md から（新形式。legal_basis・source_class は原本の値）
+- id: OI-007
+  domain: OI
+  subdomain: 退院前の家庭訪問と環境評価
+  assertion:
+    plain_statement_ja: 退院前訪問指導は、診療報酬の医科点数表に退院前訪問指導料（B007、580点）として位置づけられている。入院期間が1月を超えると見込まれる患者の円滑な退院のため、患家を訪問し、患者またはその家族等に対して退院後の在宅での療養上の指導を行った場合に、入院中1回に限り算定する。ただし、入院後早期（入院後14日以内）に訪問指導を行い、かつ在宅療養に向けた最終調整を目的として再度訪問指導を行う場合に限り、2回分を算定できる。訪問では、患者の病状、患家の家屋構造、介護力等を考慮しながら指導を行い、指導に要した交通費は患家の負担とする。作業療法士は、この訪問で退院後の住環境や生活動線を評価し、療養上の指導を行う職種の一つとして関わる。
+    condition:
+      region: 日本
+      対象: 作業療法士の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-6868
+    source: 厚生労働省. 診療報酬の算定方法（平成20年3月5日 厚生労働省告示第59号、現行版）医科診療報酬点数表 B007 退院前訪問指導料
+    doi: null
+    pmid: null
+    pmcid: null
+    url: null
+    source_license: 法令（告示。著作権法13条により権利の目的とならない）
+    legal_basis: C
+    source_class: GOV_JP
+    corroboration: null
+  uncertainty: 出典内の位置：医科診療報酬点数表 B007 の区分と注（580点、入院中1回、入院後早期の訪問と最終調整の再度の訪問の場合に2回、交通費は患家負担）。数値（580点・1回・2回）は告示の本文で確認した（2026-12-07）。「入院後14日以内」「病状、患家の家屋構造、介護力等を考慮する」旨は、実施上の留意事項通知（医科診療報酬点数表に関する通知）の B007 の取扱いに基づく（通知は legal_basis B・GOV_JP。告示と通知で1枚にまとめた）。訪問で確認する生活動線・危険箇所の個別のチェック項目は、告示・通知には列挙がないため本カードには書いていない。PT 側の住宅環境評価の視点は LF-004 が扱い、本カードは退院時訪問指導の枠組みに限る。
+  curriculum:
+    kokushi: OT国試R6 専門分野 地域作業療法学 評価と支援
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/OT2_occupational_therapy.md から（新形式。legal_basis・source_class は原本の値）

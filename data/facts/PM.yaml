@@ -33,3 +33,38 @@
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/PT1_physical_therapy.md から（新形式。legal_basis・source_class は原本の値）
+- id: PM-002
+  domain: PM
+  subdomain: 職業倫理
+  assertion:
+    plain_statement_ja: 日本理学療法士協会の倫理綱領は、理学療法士の社会的な信頼の確立と、職能団体である協会が公益に資することを目的として定められ、9つの項目からなる。理学療法士は、全ての人の尊厳と権利を尊重し、国籍、人種、民族、宗教、文化、思想、信条、家柄、社会的地位、年齢、性別などにかかわらず全ての人に平等に接し、対象者に接する際には誠意と謙虚さを備え、責任をもって最善を尽くす。業務上知り得た個人情報については秘密を守り、情報の発信や公開には細心の注意を払う。専門職として生涯にわたり研鑽を重ね、関係職種とも連携して質の高い理学療法を提供し、後進の育成と理学療法の発展、普及・啓発に寄与する。不当な要求・収受は行わず、国際社会の保健・医療・福祉の向上のために知識・技術・経験を可能な限り提供し、国の動向や国際情勢を鑑み、関係機関とも連携して理学療法の適用に努める。
+    condition:
+      region: 日本
+      対象: 理学療法士の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-6701
+    source: 公益社団法人日本理学療法士協会. 倫理綱領. 平成30年3月4日制定、令和元年7月7日改訂・施行
+    doi: null
+    pmid: null
+    pmcid: null
+    url: https://www.japanpt.or.jp/pt/announcement/pt/ethics/
+    source_license: 協会の公表資料（CC表示なし）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: SRC-6700（理学療法士業務指針。守秘義務の根拠法令として理学療法士及び作業療法士法第16条と刑法第134条を挙げる点の確認）による
+  uncertainty: 出典内の位置：倫理綱領の序文（目的）と9項目の本文。協会ホームページ「理学療法士の倫理に関する取り組み」のページ本文で9項目と令和元年7月7日施行を確認し、各項目の解説付きPDFでも同じ9項目を確認した（制定・改訂の日付は解説付きPDFの末尾の記載による）。対象者への説明と自己決定の尊重は、解説付きの第1項目の解説（対象者の自律的な意思、自己決定を十分に尊重し、その時その人にとって最良のものになるよう支援する）による。守秘の根拠法令は、解説付きの第4項目の解説と理学療法士業務指針（SRC-6700）第3章2が、理学療法士及び作業療法士法第16条と刑法第134条を挙げている。業務指針は倫理綱領（令和元年）を基礎として策定された文書であり、責務（人間の尊厳と権利の尊重、平等、研鑽）と守秘義務の内容は綱領と一致する。条文の文言そのものは写さず、項目の内容を自作の文で要約した。
+  curriculum:
+    kokushi: PT国試R6 理学療法管理学 職業倫理
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/PT2_physical_therapy.md から（新形式。legal_basis・source_class は原本の値）

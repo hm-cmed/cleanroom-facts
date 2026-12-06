@@ -2,7 +2,7 @@
 
 [← 一覧に戻る](README.md)　更新：2026-12-06
 
-全 4 件のうち、監修済み 0 件。
+全 7 件のうち、監修済み 0 件。
 
 ## 斜視の分類と評価の進め方
 
@@ -62,6 +62,57 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VW-004&card_id=VW-004&version=5bae43a85f)　（版 `5bae43a85f`）
 
 **[ここまでの 1 件（VW-004）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20VW-004&cards=VW-004%205bae43a85f)**
+
+---
+
+## 弱視の視機能評価の追加（混み合い現象）
+
+### VW-005　下書き（出典の照合前）
+
+> 弱視眼では、周囲に他の視標がある条件（並列視標・視力表全体）で測る視力は、視標を1つだけ呈示して測る視力より悪く出る。この差を混み合い現象（クラウディング）という。単独視標で測ると弱視の程度を軽く見積もるおそれがあるため、弱視の視力評価では周囲視標のある条件で測ることが基本になる。1行だけの呈示は混み合いを減らすが完全にはなくならず、呈示の仕方で測定値が変わるため、経過観察では呈示方法（視力表全体か、1行か、単独視標か）をそろえて比べる必要がある。
+
+- 条件：region: 日本／対象: 視能訓練士の学生
+- よくある誤解：単独視標で測った視力が良ければ弱視が改善したと考えがちだが、単独視標では混み合いがかからないため視力が良く出るだけで、並列視標での視力とはそのまま比べられない。
+- 不確実性：3点で一致を確認：Morad ら 1999（本文。視力表全体→1行→単独視標の順に視力が良くなり、その改善は弱視眼で健常眼より大きく、1行呈示は混み合いを減らすが消しはしないため呈示方法を記録し経過でそろえるべきこと）、Sen ら 2022（本文「Clinical assessment」の項）、Hess ら 2001（本文。序文と要旨）の3点。測定値の差の具体的な数値（行数・logMAR）は3点で一致しないため書かなかった。Morad ら 1999 の PMID（10221802）は独立検証で確認し、出典表と出典欄に記入した。固視の評価は VW-004、弱視の分類と臨界期は VW-002 が担い、本カードは視力評価の進め方に限る。
+- 出典：Morad Y, Werker E, Nemet P. Visual acuity tests using chart, line, and single optotype in healthy and amblyopic children. J AAPOS. 1999;3(2):94-97　[DOI 10.1016/s1091-8531(99)70077-7](https://doi.org/10.1016/s1091-8531(99)70077-7)　[PMID 10221802](https://pubmed.ncbi.nlm.nih.gov/10221802/)（区分 RESTRICTED）
+- 出題基準：視能訓練士国試R9 VIII 弱視の基本的知識　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VW-005&card_id=VW-005&version=2ebb905233)　（版 `2ebb905233`）
+
+**[ここまでの 1 件（VW-005）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20VW-005&cards=VW-005%202ebb905233)**
+
+---
+
+## 不同視の評価と屈折矯正の進め方
+
+### VW-006　下書き（出典の照合前）
+
+> 不同視は、左右眼の屈折値に差がある状態で、像の鮮明さが左右で異なるために不同視弱視の原因になる。評価では調節麻痺下の屈折検査で左右の屈折値とその差を確かめ、弱視の有無と程度を視力で評価する。進め方の第一歩は、調節麻痺下屈折に基づく適正な眼鏡による屈折矯正であり、未治療の不同視弱視では眼鏡矯正だけで視力が改善し、弱視が解ける場合もある。そのため、眼鏡を常用させながら視力の経過を追い、改善が頭打ちになってから遮閉法などの追加治療を判断する進め方がとられる。不同視は自覚症状に乏しく健眼側の視力で日常生活が成り立つため、早期発見には健診や受診の機会に左右別の視力と屈折を確かめることが要る。
+
+- 条件：region: 日本／対象: 視能訓練士の学生
+- よくある誤解：不同視弱視では眼鏡処方と同時に遮閉法を始めるものと思われがちだが、まず屈折矯正だけで改善する部分があるため、眼鏡常用下で視力の経過を見てから追加治療を判断する。
+- 不確実性：3点で一致を確認：AAO Amblyopia PPP（SRC-1301、VT1 で主出典として使用した既存登録。不同視弱視の評価と屈折矯正を第一とする進め方）、PEDIG 2006（本文。屈折矯正のみの期間を置いて視力を追う研究デザインと結果）、Sen ら 2022（本文）の3点。不同視の量的な定義（何ディオプター以上の差か）と、屈折矯正だけで弱視が解ける割合などの数値は、3点で一致した形では確認できないため書かなかった。弱視の分類そのものは VW-002 が担い、本カードは不同視に限る。
+- 出典：Cruz OA, Repka MX, Hercinovic A, Cotter SA, Lambert SR, Hutchinson AK, Sprunger DT, Morse CL, Wallace DK; American Academy of Ophthalmology Preferred Practice Pattern Pediatric Ophthalmology/Strabismus Panel. Amblyopia Preferred Practice Pattern. Ophthalmology. 2023;130(3):P136-P178　[DOI 10.1016/j.ophtha.2022.11.003](https://doi.org/10.1016/j.ophtha.2022.11.003)　[PMID 36526450](https://pubmed.ncbi.nlm.nih.gov/36526450/)（区分 RESTRICTED）
+- 出題基準：視能訓練士国試R9 VIII 弱視の基本的知識　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VW-006&card_id=VW-006&version=19bee06659)　（版 `19bee06659`）
+
+**[ここまでの 1 件（VW-006）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20VW-006&cards=VW-006%2019bee06659)**
+
+---
+
+## 乳幼児の視力評価法（選好注視法・Teller アキュイティカード）
+
+### VW-007　下書き（出典の照合前）
+
+> 文字や絵視標に答えられない乳幼児では、縞模様（格子）を均一な灰色より好んで見る性質を使う選好注視法で、格子視力を測る。Teller アキュイティカードはこの方法をカード化したもので、格子の太さが段階的に異なるカードを呈示し、検者がのぞき孔から子どもの視線の向きを観察して、見分けられた最も細かい格子から視力を推定する。選好注視法は0〜3歳の評価の標準的な方法とされるが、得られるのは格子視力であり、後になって測る視標視力（認識視力）とは値がそのまま一致せず、低めに出る傾向がある。一方、左右眼の視力差は後の視標視力の左右差と関係するため、片眼の弱視の検出には使える。応答が得にくい年齢では、固視の様子（固視の中心性・安定性・維持）や遮閉への反応も合わせてみる。
+
+- 条件：region: 日本／対象: 視能訓練士の学生
+- よくある誤解：Teller アキュイティカードで得た値をそのまま小数視力と同じものとして扱いがちだが、格子視力と認識視力は別の測り方の値であり、年齢が上がって視標視力に切り替えた際に値が変わって見えることがある。
+- 不確実性：3点で一致を確認：Joo ら 2020（本文。TAC は選好注視法の一つで非言語期の子どもの格子視力の評価に使われること、TAC の値は後の視標視力より低めに出ること、左右差は片眼弱視の検出に使えること）、Huurneman & Boonstra 2016（本文。0〜3歳の標準は選好注視法で、6〜36か月の規準があること）、Sen ら 2022（本文。固視評価の位置づけ）の3点。TAC のカードの枚数・検査距離・年齢別の規準値などの数値は3点で一致しないため書かなかった。選好注視法の原著（Teller らの原論文）は本文を読めなかったため点に数えていない。3歳児健診のスクリーニングは LW-002 が担い、本カードは精密な評価法に限る。
+- 出典：Joo HJ, et al. Clinical usefulness of the teller acuity cards test in preliterate children and its correlation with optotype test: A retrospective study. PLoS One. 2020;15(6):e0235290　[DOI 10.1371/journal.pone.0235290](https://doi.org/10.1371/journal.pone.0235290)　[PMID 32598392](https://pubmed.ncbi.nlm.nih.gov/32598392/)（区分 OPEN）
+- 出題基準：視能訓練士国試R9 VIII 対象となる視能障害　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VW-007&card_id=VW-007&version=bd9f68f33b)　（版 `bd9f68f33b`）
+
+**[ここまでの 1 件（VW-007）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20VW-007&cards=VW-007%20bd9f68f33b)**
 
 ---
 

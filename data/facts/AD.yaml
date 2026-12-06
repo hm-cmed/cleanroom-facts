@@ -103,3 +103,73 @@
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/NS1_nursing.md から（新形式。legal_basis・source_class は原本の値）
+- id: AD-006
+  domain: AD
+  subdomain: 心不全の療養指導
+  assertion:
+    plain_statement_ja: 心不全のある人への療養指導では、増悪を早期に捉えるための自己管理を支えることが中心になる。2025年改訂版心不全診療ガイドライン（日本循環器学会／日本心不全学会）は、心不全を、構造・機能的な異常によりうっ血や心内圧上昇、心拍出量低下や組織低灌流をきたし、呼吸困難、浮腫、倦怠感などの症状や運動耐容能低下を呈する症候群と定義し（定義には、ナトリウム利尿ペプチドの上昇やうっ血の客観的証拠による裏づけを伴うことが含まれる）、代償期の心不全患者への水分制限については、1日水分摂取量1〜1.5Lを目標とすることを弱く推奨するクリニカルクエスチョン（CQ3）を示している。看護師は、毎日の体重測定と浮腫・呼吸困難感の変化の観察を患者が続けられるよう指導し、体重の急な増加や症状の悪化がみられた場合に早めに受診するよう伝える。
+    condition:
+      region: 日本
+      対象: 看護師
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-6631
+    source: 日本循環器学会／日本心不全学会合同ガイドライン. 2025年改訂版 心不全診療ガイドライン. 2025年
+    doi: null
+    pmid: null
+    pmcid: null
+    url: null
+    source_license: ライセンス表示を確認できず（学会の著作物）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: null
+  uncertainty: 出典内の位置：ガイドラインの心不全の定義（Universal definition に基づく改訂）と CQ3（代償期の心不全患者に対する水分制限。1日1〜1.5Lを目標とする水分制限を弱く推奨、エビデンスレベルA［弱］）は、2025年3月28日のオンライン公開と改訂解説で確認した。版の確定：前身は「急性・慢性心不全診療ガイドライン（2017年改訂版）」と2021年のフォーカスアップデート版で、2025年改訂版で名称が「心不全診療ガイドライン」に変わった全面改訂である。塩分制限の具体的な数値目標は、本パートでは原典の本文で照合できていないため主張に含めていない（§4）。心不全の病態・診断・薬物治療は医学カード（HF 区分、data/facts/HF.yaml に HF-001〜HF-031 の実在を確認）が担い、本カードは療養指導に限る。体重増加の受診目安の具体的な数値（何kgで受診するか）はガイドライン本文で照合できていないため書いていない。
+  curriculum:
+    kokushi: 看護師国試R5 成人看護学 大項目11 循環機能障害のある患者の看護
+    core_curriculum: 看護コアカリR6 CS
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/NS2_nursing.md から（新形式。legal_basis・source_class は原本の値）
+- id: AD-007
+  domain: AD
+  subdomain: がん薬物療法の観察
+  assertion:
+    plain_statement_ja: がん薬物療法を受ける患者の観察では、悪心・嘔吐（CINV）の出現時期に応じた観察と記録が基本になる。制吐薬適正使用ガイドライン（日本癌治療学会、2023年改訂第3版）は、抗がん剤投与開始から24時間以内に出現するものを急性期悪心嘔吐、投与開始24時間後から120時間（5日）程度まで持続するものを遅発期悪心嘔吐、制吐薬の予防投与にもかかわらず発現するものを突出性悪心嘔吐、抗がん剤のことを考えるだけで誘発されるものを予期性悪心嘔吐と分類している。悪心嘔吐の発現頻度は使用する抗がん剤の催吐性リスク（高度・中等度・軽度・最小度）によって規定されるため、看護師はレジメンの催吐性リスクを把握したうえで、急性期だけでなく遅発期まで症状の有無と程度、食事・水分摂取への影響を観察し、患者自身が症状を評価して重い場合は速やかに連絡・受診できるよう指導する。
+    condition:
+      region: 日本
+      対象: 看護師
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-6632
+    source: 日本癌治療学会 編. 制吐薬適正使用ガイドライン 2023年改訂 第3版. 金原出版. 2023年10月. ISBN 978-4-307-20439-2
+    doi: null
+    pmid: null
+    pmcid: null
+    url: null
+    source_license: ライセンス表示を確認できず（学会の著作物）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: null
+  uncertainty: 出典内の位置：ガイドラインの悪心嘔吐の時期による分類（急性期24時間以内、遅発期24時間後〜120時間程度、突出性、予期性）と催吐性リスクの4区分、患者自身による症状評価と速やかな連絡・受診への支援は、第3版（2023年10月改訂。2015年の改訂以来の改訂）の公表された解説で確認した。本書は有料書籍のため本文そのものの照合は行っておらず、主張は分類と観察の枠組みに限った。制吐薬の具体的な薬剤名・用量・併用の推奨は医学カードとガイドライン本文に委ね、本カードでは扱わない。発熱・下痢など悪心嘔吐以外の副作用の観察は、分割案の候補に含まれていたが、根拠となる学会公式文書を本パートで特定できなかったため主張に含めていない（§4）。
+  curriculum:
+    kokushi: 看護師国試R5 成人看護学 大項目8 がん患者と家族への看護
+    core_curriculum: 看護コアカリR6 CS
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/NS2_nursing.md から（新形式。legal_basis・source_class は原本の値）

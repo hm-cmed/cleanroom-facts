@@ -1,0 +1,140 @@
+- id: JG-001
+  domain: JG
+  subdomain: 骨腫瘍の警告所見と紹介判断
+  assertion:
+    plain_statement_ja: 外傷として経過をみている局所の疼痛や腫脹が数週間から数か月にわたって持続し、運動時の痛みから安静時にも痛む状態へ進む場合は、骨肉腫などの骨腫瘍を鑑別に入れて医師の診察につなげる。骨肉腫は成長期に多く、長管骨の骨幹端（大腿骨遠位、脛骨近位、上腕骨近位の順に多い）に好発し、転倒などの軽微な外力による骨折（病的骨折）をきっかけに見つかることもある。単純エックス線ではスピクラ状の骨形成がみられることがある。
+    condition:
+      region: 日本
+      対象: 柔道整復師の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-7000
+    source: 国立がん研究センター希少がんセンター. 骨肉腫（こつにくしゅ）（国立がん研究センター公式ホームページ、2026年11月10日更新）
+    doi: null
+    pmid: null
+    pmcid: null
+    url: https://www.ncc.go.jp/jp/ncch//rcc/about/0152/index.html
+    source_license: 国立がん研究センター公式ホームページのコンテンツ利用ルール（独自の利用条件。政府標準利用規約ではない）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: SRC-7001（Tan ら 2006。初発症状は疼痛と腫脹が中心で、病的骨折での受診もある）、SRC-6215（第32回午後問58。スピクラ状骨形成が正答。長管骨骨幹部への好発は誤りの選択肢）、SRC-6212（第28回午前問118。成長期と骨肉腫の組合せが正答）
+  uncertainty: 3点で一致を確認：国立がん研究センター希少がんセンター「骨肉腫」の本文（症状の節：数週間から数か月持続する局所の疼痛や腫脹、運動時痛から安静時痛への進行、好発部位、軽微な外力による病的骨折）、Tan ら（Int Semin Surg Oncol 2006、PMC全文）の初発症状の記載、国家試験の問題と正答（第32回午後問58、第28回午前問118）の3点で、持続する疼痛・腫脹と病的骨折、骨幹端への好発の一致を確かめた。国試の採点除外等の確認：第32回は厚生労働省の合格発表ページに採点除外等の取扱いの掲載がなく、第28回は午前第109問のみが取扱いの対象で問118は対象外（JT1追加分 (e) で確認済みの内容を本書でも用いた）。骨腫瘍の各論は BO-001・BO-003・BO-006・BO-010・BO-011 を参照する。発生頻度などの数値は3点で一致させていないため書いていない。
+  curriculum:
+    kokushi: 柔道整復師国試2022 一般臨床医学／整形外科学（総論）
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/JT2_judo_therapy.md から（新形式。legal_basis・source_class は原本の値）
+- id: JG-002
+  domain: JG
+  subdomain: 化膿性疾患の警告所見と紹介判断
+  assertion:
+    plain_statement_ja: 外傷とみている部位に、発熱を伴う局所の疼痛、腫脹、発赤・熱感がみられる場合は、急性化膿性骨髄炎を鑑別に入れて医師の診察につなげる。急性化膿性骨髄炎は長管骨の骨幹端部に多く、小児では血行感染が多い。関節に発赤・熱感・腫脹と強い疼痛があり、可動域が制限され、動かすことや触れることで痛む場合は化膿性関節炎を疑い、緊急の疾患として直ちに医師の診察につなげる。化膿性関節炎の治療の第一選択は保存療法ではない。
+    condition:
+      region: 日本
+      対象: 柔道整復師の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-7002
+    source: Le Saux N; Canadian Paediatric Society, Infectious Diseases and Immunization Committee. Diagnosis and management of acute osteoarticular infections in children. Paediatr Child Health. 2018;23(5):336-343
+    doi: 10.1093/pch/pxy049
+    pmid: '30653632'
+    pmcid: PMC6054183
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6054183/
+    source_license: Oxford University Press Standard Journals Publication Model（CC表示なし）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: SRC-7003（Long ら 2019。化膿性関節炎は発赤・熱感・腫脹、触診と運動での疼痛を呈し、発熱を伴うことが多い）、SRC-6216（第33回午後問59。長管骨の骨幹端部に多いことが正答）、SRC-6209（第24回午前問16。好発部位は長管骨骨幹端部）、SRC-6210（第25回午後問58。化膿性骨髄炎で誤っているのは初発時から骨膜反応を認めること）、SRC-6211（第27回午後問59。化膿性関節炎の第一選択が保存療法であることは誤り）、SRC-6213（第29回午後問63。小児では血行感染が多いことが正答）
+  uncertainty: 3点で一致を確認：Le Saux（Paediatr Child Health 2018、PMC全文。急性骨髄炎は長管骨の骨幹端に多く、局所の腫脹・発赤と発熱を伴い、化膿性関節炎では関節の腫脹と運動での疼痛がみられる）、Long ら（West J Emerg Med 2019、PMC全文）の化膿性関節炎の所見、国家試験の問題と正答（第33回午後問59、第24回午前問16、第25回午後問58、第27回午後問59、第29回午後問63）の3点で一致を確かめた。JAID/JSC感染症治療ガイドラインは本文を読めなかったため主出典にしていない（(e) 参照）。国試の採点除外等の確認（2026-12-07、厚生労働省の各回合格発表ページ）：第24回は採点除外等の取扱いの掲載がなく（合格発表の訂正は受験無効者の処理誤りに関するもので、問題の採点とは関係しない）、第25回は採点除外等の取扱いをした問題は午前第4問（複数の選択肢を正解として採点）のみで午後問58は対象外、第27回は採点除外等の取扱いの掲載がなかった。第33回は午前第39問のみ、第29回は午前第49問・午後第66問のみが取扱いの対象で、今回使った問題はいずれも対象外（第33回・第29回はJT1追加分 (e) で確認済み）。化膿性疾患の各論は NI-023・NI-024・NI-025 を参照する。
+  curriculum:
+    kokushi: 柔道整復師国試2022 一般臨床医学／整形外科学（総論）
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/JT2_judo_therapy.md から（新形式。legal_basis・source_class は原本の値）
+- id: JG-003
+  domain: JG
+  subdomain: 頭部外傷の応急対応と紹介判断
+  assertion:
+    plain_statement_ja: 頭部外傷では、意識の状態（呼びかけへの反応と GCS または JCS による評価）、瞳孔の大きさと左右差・対光反応、四肢の動きを観察する。意識がないか十分に覚醒していない、局所の神経症状がある、受傷後のけいれんがある、頭蓋骨骨折が疑われる、高エネルギー外傷である場合は、直ちに救急へつなげる。意識レベルの低下が進む、瞳孔不同が現れる、頭痛が強くなる、嘔吐を繰り返すといった変化も、緊急に医師の診察につなげる所見である。
+    condition:
+      region: 日本
+      対象: 柔道整復師の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-7004
+    source: 'National Institute for Health and Care Excellence. Head injury: assessment and early management. NICE guideline NG232. 2023'
+    doi: null
+    pmid: null
+    pmcid: null
+    url: https://www.nice.org.uk/guidance/NG232/chapter/recommendations
+    source_license: NICEの公式ガイドライン（ウェブサイトで本文を公開）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: SRC-7009（ANZ Concussion Guidelines。けいれん、意識消失、意識レベルの低下、混乱、複視、運動失調、四肢の脱力やしびれ、嘔吐、頭蓋骨骨折の疑いを病院での評価が必要な所見とする）、SRC-7010（高齢者災害時医療ガイドライン2011試作版の頭部外傷の節。意識は GCS または JCS で評価し、瞳孔所見と運動麻痺を観察し、脳ヘルニアの徴候として瞳孔不同に注意する）
+  uncertainty: 3点で一致を確認：NICE ガイドライン NG232 の本文（病院前評価と救急搬送の対象：意識障害、局所神経症状、頭蓋骨骨折の疑い、けいれん、高エネルギー外傷。神経学的観察の項目に GCS、瞳孔の大きさと反応、四肢の動きを含む）、ANZ Concussion Guidelines の本文（病院での評価が必要な所見の列挙）、高齢者災害時医療ガイドライン2011（試作版）の頭部外傷の節の本文（意識・瞳孔・運動の観察）の3点で一致を確かめた。頭部外傷治療・管理のガイドライン第4版（SRC-1921）は書籍で本文を読めないため点に数えず、参照にとどめた。重症頭部外傷の二次性脳損傷の要因は TJ-001、ガイドラインの要点は TJ-004、脳振盪は TJ-007・TJ-008 を参照する。
+  curriculum:
+    kokushi: 柔道整復師国試2022 一般臨床医学
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/JT2_judo_therapy.md から（新形式。legal_basis・source_class は原本の値）
+- id: JG-004
+  domain: JG
+  subdomain: 脊椎疾患の警告所見と紹介判断
+  assertion:
+    plain_statement_ja: 腰痛の診察では、重篤な脊椎疾患を示唆する警告所見（レッドフラッグ）の有無を確かめる。新たな膀胱・直腸の障害、鞍部の感覚の異常、下肢の筋力低下の進行は馬尾症候群を疑う所見であり、直ちに医師の診察につなげる。発熱を伴う腰痛では脊椎の感染を、がんの既往や原因不明の体重減少を伴う場合は腫瘍を、大きな外傷のあとの腰痛では骨折を、それぞれ鑑別に入れる。
+    condition:
+      region: 日本
+      対象: 柔道整復師の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-7005
+    source: Traeger A, Buchbinder R, Harris I, Maher C. Diagnosis and management of low-back pain in primary care. CMAJ. 2017;189(45):E1386-E1395
+    doi: 10.1503/cmaj.170527
+    pmid: '29133540'
+    pmcid: PMC5687927
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5687927/
+    source_license: © 2017 Joule Inc. or its licensors（CC表示なし）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: SRC-7012（Casser ら 2016。警告所見の表で、腫瘍・感染・骨折と、神経根症・馬尾症候群の疑うべき所見を分けて示す）、SRC-7011（Medicina 2025 のガイドライン総説。馬尾症候群の所見として鞍部の感覚障害、膀胱・直腸の障害、下肢の神経症状を挙げる）
+  uncertainty: 3点で一致を確認：Traeger ら（CMAJ 2017、PMC全文）の特異的な腰痛の警告所見の枠組み（馬尾症候群では新たな膀胱・直腸の障害、鞍部のしびれ、下肢の筋力低下。感染では発熱、腫瘍では骨へ転移するがんの既往、骨折では骨粗鬆症・ステロイド使用・外傷・高齢）、Casser ら（Dtsch Arztebl Int 2016、PMC全文）の警告所見の表、Medicina 2025 の臨床診療ガイドライン総説（PMC全文）の3点で一致を確かめた。腰痛診療ガイドライン2019 改訂第2版（SRC-1789）は書籍で本文（レッドフラッグの記載）を読めなかったため点に数えず、参照にとどめた。腰痛のレッドフラッグの枠組みは SP-011 も参照する。
+  curriculum:
+    kokushi: 柔道整復師国試2022 一般臨床医学／整形外科学（総論）
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/JT2_judo_therapy.md から（新形式。legal_basis・source_class は原本の値）

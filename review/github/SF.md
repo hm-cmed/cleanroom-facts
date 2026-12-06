@@ -2,7 +2,7 @@
 
 [← 一覧に戻る](README.md)　更新：2026-12-06
 
-全 6 件のうち、監修済み 0 件。
+全 7 件のうち、監修済み 0 件。
 
 ## 消毒と感染対策
 
@@ -97,6 +97,22 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20SF-006&card_id=SF-006&version=936d976b29)　（版 `936d976b29`）
 
 **[ここまでの 1 件（SF-006）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20SF-006&cards=SF-006%20936d976b29)**
+
+---
+
+## 有害事象が起きたときの対応手順
+
+### SF-007　下書き（出典の照合前）
+
+> 施術中に有害事象（インシデント）が起きたときの対応は、事象の種類によらず、まず刺鍼を直ちに止め、鍼を抜く（抜鍼する）こと、患者を安心させ、楽な姿勢で休ませること、そのうえで状態を評価し、必要に応じて他の医療専門職へ紹介すること、が共通の手順である。WHO の鍼灸実践のベンチマーク（2020年）の付属書の手順では、気分不良（失神）では全ての鍼を抜いて横になって休ませ評価と紹介を行う、折鍼では患者に現在の姿勢を保たせ、鍼体の一部が露出していれば滅菌したピンセットでつまんで抜き、皮膚の下に埋没した場合は手術のために紹介する、気胸では全ての鍼を抜いて休ませ評価と紹介を行う、血管の損傷では軽い出血は乾いた滅菌綿で圧迫し、中等度の血腫には冷罨法、出血が続く場合は圧迫包帯を行い評価と紹介を行う、とされる。施術の記録は患者の記録に残すことが求められる。日本では、全日本鍼灸学会の安全対策サイトを通じて有害事象の報告が募集されており、発生した有害事象はこの仕組みへの報告と、再発防止への活用が求められる（SF-006）。個別の有害事象の予防と対処は SF-003（気胸）と SF-004（折鍼・伏鍼・気分不良）が担う。
+
+- 条件：region: 日本／対象: はり師・きゅう師の学生
+- 不確実性：出典内の位置：WHO ベンチマーク 4.4（Incident management。対象となる事象の列挙）、2.3 と 4.1.3（施術の記録）、Annex 2（Protocol for incident management during acupuncture treatment。A2.1 失神、A2.5 折鍼、A2.6 気胸、A2.8 血管損傷の手順）を本文で確認した（2026-12-07）。鍼灸安全対策ガイドライン2025年版については、本パートでは項目レベルの本文を再取得できなかったため、同ガイドラインに基づく主張は AK1 で頁つきで確認済みの範囲（気胸・折鍼等への対処）への corroboration にとどめた。施設内での事故報告の様式や、再発防止の検討手順の細部は、確認できる本文がなかったため本カードには書いていない。
+- 出典：World Health Organization. WHO benchmarks for the practice of acupuncture. Geneva: World Health Organization; 2020. ISBN 978-92-4-001688-0　[リンク](https://www.who.int/publications/i/item/978-92-4-001688-0)（区分 RESTRICTED）
+- 出題基準：あはき国試2026 基礎はり学・基礎きゅう学 III はり理論・IV きゅう理論（安全・衛生）　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20SF-007&card_id=SF-007&version=24f8fb5cb7)　（版 `24f8fb5cb7`）
+
+**[ここまでの 1 件（SF-007）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20SF-007&cards=SF-007%2024f8fb5cb7)**
 
 ---
 

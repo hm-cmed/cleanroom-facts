@@ -2,7 +2,7 @@
 
 [← 一覧に戻る](README.md)　更新：2026-12-06
 
-全 1 件のうち、監修済み 0 件。
+全 2 件のうち、監修済み 0 件。
 
 ## 歩行
 
@@ -16,7 +16,17 @@
 - 出題基準：PT国試R6 基礎理学療法学 理学療法学の基礎　コアカリ：－
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20KN-001&card_id=KN-001&version=2893608dab)　（版 `2893608dab`）
 
-**[ここまでの 1 件（KN-001）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20KN-001&cards=KN-001%202893608dab)**
+### KN-003　下書き（出典の照合前）
+
+> 脳卒中後の歩行では、自分で選んだ速さ（自選歩行速度）が、家の中での歩行にとどまるか、地域に出て歩けるかの目安になる。発症から6か月を超えた片麻痺のある59人を対象に速度で3群に分けて検証した研究（Bowdenら、2008）では、毎秒0.4メートル未満を屋内歩行、毎秒0.4メートル以上0.8メートル以下を限られた地域歩行、毎秒0.8メートルを超える場合を地域歩行とし、この分け方が自宅と地域での1日の歩数とも対応することが示された。この速度による分け方は、脳卒中患者147人で歩行速度と自宅・地域での歩行レベルとの関係を調べた Perry ら（1995）の分類に基づく。なお、英国と米国の横断歩道では青信号の間に渡り切るのに毎秒1.2メートルの速さが前提とされており、60歳以上の地域在住者を追った縦断研究（Webbら、2017）では、この速さで歩けた測定は全体の約1割にとどまった。
+
+- 条件：region: 日本／対象: 理学療法士の学生
+- 不確実性：出典内の位置：主出典は PMC で本文を読める著者原稿で、対象（発症6か月超の片麻痺59人）と速度の3区分（毎秒0.4メートル未満、0.4〜0.8メートル、0.8メートル超）、歩数計による自宅・地域の歩数との対応を本文と抄録で確認した。区分の原典である Perry ら（1995、SRC-6710）は抄録のみ確認でき、歩行速度を加えると自宅歩行と地域歩行の判別が良くなることは抄録で確かめられたが、0.4と0.8という境界値そのものは Perry 原著の本文では照合できておらず、Bowden らの本文に Perry 分類として明記された値で確認した。横断歩道の毎秒1.2メートルは英国・米国の信号前提であり（SRC-6712、本文で確認）、日本の信号の前提速度として確認したものではないため、日本の横断歩道にそのまま当てはめない。対象はいずれも脳卒中後または地域在住高齢者であり、疾患を問わない一般の区分として書いていない。
+- 出典：Bowden MG, Balasubramanian CK, Behrman AL, Kautz SA. Validation of a speed-based classification system using quantitative measures of walking performance poststroke. Neurorehabil Neural Repair. 2008;22(6):672-675　[DOI 10.1177/1545968308318837](https://doi.org/10.1177/1545968308318837)　[PMID 18971382](https://pubmed.ncbi.nlm.nih.gov/18971382/)（区分 RESTRICTED）
+- 出題基準：PT国試R6 基礎理学療法学 理学療法学の基礎　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20KN-003&card_id=KN-003&version=5a63173dd1)　（版 `5a63173dd1`）
+
+**[ここまでの 2 件（KN-001〜KN-003）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20KN-001%E3%80%9CKN-003&cards=KN-001%202893608dab%0AKN-003%205a63173dd1)**
 
 ---
 

@@ -144,3 +144,108 @@
   - date: '2026-12-06'
     by: claude-code
     change: source_class を GOV_JP から RESTRICTED に変更（出典 SRC-5817 の区分の見直しに合わせた。主張文は変更なし）
+- id: NA-006
+  domain: NA
+  subdomain: 看護記録・診療録等の保存
+  assertion:
+    plain_statement_ja: 診療録は、医師が診療をしたとき遅滞なく診療に関する事項を記載するもので、病院・診療所に勤務する医師の診療録はその管理者が、それ以外の診療録は医師本人が、5年間保存しなければならない（医師法第24条）。病院については、医療法第21条第1項第9号に基づき診療に関する諸記録を備えて置くこととされ、医療法施行規則第20条第10号は、その諸記録を、過去2年間の病院日誌、各科診療日誌、処方せん、手術記録、看護記録、検査所見記録、エックス線写真、入院患者及び外来患者の数を明らかにする帳簿並びに入院診療計画書と定めている。看護記録はこの諸記録の一つとして位置づけられ、診療録と並んで、診療・看護の経過を後から確認できる記録として保存される。
+    condition:
+      region: 日本
+      対象: 看護学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-5102
+    source: 医師法（昭和23年法律第201号、令和3年法律第49号による改正を含む現行法）
+    doi: null
+    pmid: null
+    pmcid: null
+    url: null
+    source_license: 法令（著作権法13条により権利の目的とならない）
+    legal_basis: C
+    source_class: GOV_JP
+    corroboration: SRC-5816（医療法施行規則第20条第10号。根拠法は医療法第21条第1項第9号）による
+  uncertainty: 出典内の位置：医師法第24条第1項（記載）・第2項（5年間の保存と保存の主体）。医療法施行規則第20条第10号の諸記録の範囲と「過去二年間」は条文で確認した。医師法第24条には5年の起算点の明記はなく、保険医療機関における完結の日から5年という起算点は保険医療機関及び保険医療養担当規則第9条の定めであり、本カードの主張には含めていない。看護記録自体の保存年数を単独で定める規定はなく、「看護記録は2年」とだけ読むのは施行規則の備置の定めの一部であり、他の保存義務と重なる点に注意が要る。
+  curriculum:
+    kokushi: 看護師国試R5 基礎看護学 大項目6 看護の役割と機能
+    core_curriculum: 看護コアカリR6 CS
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/NS2_nursing.md から（新形式。legal_basis・source_class は原本の値）
+- id: NA-007
+  domain: NA
+  subdomain: 患者の権利と意思決定の支援
+  assertion:
+    plain_statement_ja: 医療法第1条の4第2項は、医療提供の理念として、医師、歯科医師、薬剤師、看護師その他の医療の担い手は、医療を提供するに当たり、適切な説明を行い、医療を受ける者の理解を得るよう努めなければならないと定めている。厚生労働省の「診療情報の提供等に関する指針」は、診療情報の提供を、口頭による説明、説明文書の交付、診療記録の開示等の方法により、患者等にとって理解を得やすいよう懇切丁寧に行うこととし、診療中の患者には、現在の症状及び診断病名、予後、処置及び治療の方針、処方する薬剤の薬剤名・服用方法・効能・特に注意を要する副作用などについて、原則として丁寧に説明しなければならないとする。患者等が診療記録の開示を求めた場合は原則として応じなければならず、患者の同意を得ずに患者以外の者へ診療情報を提供することは守秘義務に反する。看護師も医療従事者等の一員として、説明の場への同席や理解の確認を通じ、患者の自己決定を支える関わりを持つ。
+    condition:
+      region: 日本
+      対象: 看護学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-6630
+    source: 厚生労働省医政局長通知「診療情報の提供等に関する指針の策定について」（平成15年9月12日 医政発第0912001号）別添「診療情報の提供等に関する指針」
+    doi: null
+    pmid: null
+    pmcid: null
+    url: https://www.mhlw.go.jp/web/t_doc?dataId=00tb3403&dataType=1
+    source_license: 政府標準利用規約（厚生労働省ホームページ）
+    legal_basis: B
+    source_class: GOV_JP
+    corroboration: SRC-5865（医療法第1条の4第2項）による
+  uncertainty: 出典内の位置：指針の1（目的・位置付け。対象に看護師を含む「医療従事者等」を明示）、2（定義。診療記録に看護記録を含む）、3（提供の一般原則）、4（守秘義務）、6（診療中の診療情報の提供。説明事項の列挙）、7（1）（開示の原則）。医療法第1条の4第2項の文言は現行法で確認した。主張の末文（看護師の同席・理解確認による支援）は指針の個別条文の文言ではなく、看護の場面での位置づけを示す枠組み文である。指針は平成15年の策定で、その後の個人情報保護法制の改正等を反映した改訂の有無は本パートでは確認できていない（§4）。
+  curriculum:
+    kokushi: 看護師国試R5 基礎看護学 大項目1 看護の基本となる概念
+    core_curriculum: 看護コアカリR6 PR
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/NS2_nursing.md から（新形式。legal_basis・source_class は原本の値）
+- id: NA-008
+  domain: NA
+  subdomain: 手指衛生
+  assertion:
+    plain_statement_ja: WHOの手指衛生ガイドライン（2009）は、医療現場で手指衛生を行うべき5つのタイミング（My Five Moments for Hand Hygiene）として、(1)患者に触れる前、(2)清潔・無菌操作の前、(3)体液曝露のリスクの後、(4)患者に触れた後、(5)患者の周囲環境に触れた後、を示している。(1)(2)は患者を守るため、(3)(4)(5)は医療従事者自身と医療環境を守るために行う。手指衛生は手袋の使用の有無にかかわらず行い、手に目に見える汚れがない場合の日常的な手指衛生にはアルコール製剤による擦式手指消毒が推奨され、擦式は20〜30秒、石けんと流水による手洗いは40〜60秒を全体の手順の目安とする。
+    condition:
+      region: 日本
+      対象: 看護師
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-2199
+    source: 'World Health Organization. WHO Guidelines on Hand Hygiene in Health Care. Geneva: World Health Organization; 2009. ISBN 9789241597906'
+    doi: null
+    pmid: null
+    pmcid: null
+    url: null
+    source_license: All rights reserved（WHO 出版物ページの表示）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: null
+  uncertainty: '出典内の位置：ガイドラインの「My Five Moments for Hand Hygiene」の節と、付属資料「Hand Hygiene: Why, How & When?」（5つのタイミングの定義と各タイミングの目的、擦式20〜30秒・手洗い40〜60秒の目安、手袋使用時も手指衛生が必要な旨）。5つのタイミングの日本語表記は分割案の候補表記にそろえた。標準予防策そのものは既存カード IG-014（data/facts/IG.yaml に実在を確認）が担い、本カードは実施のタイミングに限る。'
+  curriculum:
+    kokushi: 看護師国試R5 基礎看護学 大項目3 看護における基本技術
+    core_curriculum: 看護コアカリR6 QS
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/NS2_nursing.md から（新形式。legal_basis・source_class は原本の値）

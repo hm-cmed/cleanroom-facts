@@ -68,3 +68,143 @@
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/VT1a_orthoptics_primary.md から（新形式。legal_basis・source_class は原本の値）
+- id: VB-005
+  domain: VB
+  subdomain: 立体視検査
+  assertion:
+    plain_statement_ja: 立体視検査は、両眼視差から奥行きを知覚する働き（立体視）を測る検査で、結果は秒（視角の秒）で表し、数値が小さいほど細かい視差を判別できていることを示す。臨床で広く用いられる近見の検査には、偏光眼鏡で左右眼に別々の図形を見せる Titmus ステレオテストと Randot ステレオテスト、赤緑眼鏡とランダムドット図形を用いる TNO ステレオテストなどがあり、いずれも近見（おおむね40cm）で視差の段階を変えながら、浮き出て見える図形を答えさせる。読み方で注意すべき点は、検査法によって得られる値が異なるため、異なる検査の値をそのまま比べたり読み替えたりできないことである。また、Titmus や Randot の円図形のように単眼でも輪郭のずれが見える図形では、片眼の手がかりだけで正答してしまう（単眼手がかりによる偽陽性）ことがあるのに対し、TNO のようなランダムドット方式では単眼手がかりが使えない。したがって、結果は用いた検査名とともに記録し、検査法ごとの特性を踏まえて読む。
+    condition:
+      region: 日本
+      対象: 視能訓練士の学生
+    differential: null
+    common_misconception: どの立体視検査でも同じ値が得られると思われがちだが、検査法によって値は系統的に異なり、互換ではない。また、Titmus の円図形は単眼手がかりで正答しうるため、両眼視がなくても「できた」ように見えることがある。
+  provenance:
+    source_ref: SRC-7350
+    source: Read SA. Stereo vision and strabismus. Eye (Lond). 2015;29(2):214-224
+    doi: 10.1038/eye.2014.279
+    pmid: '25475234'
+    pmcid: PMC4330289
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4330289/
+    source_license: © 2015 Royal College of Ophthalmologists（PMC に著者原稿 PMC4330289 を収載）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: SRC-7351（Nabie ら 2019。Titmus・Randot・TNO の比較。Titmus と Randot の円図形では単眼手がかりが偽陽性を生じ、TNO は単眼手がかりに依らない）、SRC-7352（Neupane ら 2024。複数の立体視測定法の比較。方法によって結果が異なる）
+  uncertainty: 3点で一致を確認：Read 2015（SRC-7350、臨床用立体視検査の一覧表で Titmus・Randot・TNO の方式・近見距離・視差の範囲を整理し、単眼手がかりの問題を論じた総説）、Nabie ら 2019（SRC-7351）、Neupane ら 2024（SRC-7352）の本文で、立体視は両眼視差に基づくこと、結果は秒で表すこと、検査法間で値が互換でないこと、Titmus・Randot の円図形には単眼手がかりがあることを確かめた。各検査の視差の範囲の数値は版や製品で異なるため、主張文には書かなかった。正常値の秒数を単一の値として主張文に書いていない（資料により扱いが異なるため）。
+  curriculum:
+    kokushi: 視能訓練士国試R9 VI 視能検査（両眼視機能検査）
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/VT2_orthoptics.md から（新形式。legal_basis・source_class は原本の値）
+- id: VB-006
+  domain: VB
+  subdomain: 角膜反射法による眼位の測定（Hirschberg 法・Krimsky 法）
+  assertion:
+    plain_statement_ja: 角膜反射法は、ペンライトなどの光源を固視させ、両眼の角膜に映る光の反射（角膜反射）の位置を比べて眼位のずれを見積もる方法である。Hirschberg 法では、固視眼の反射の位置を基準に、偏位眼の反射がどれだけ・どの方向へずれているかを観察する。反射のずれは眼の偏位と反対の方向に現れる（内斜視では反射は耳側へ、外斜視では鼻側へずれる）。Krimsky 法は、眼の前にプリズムを置き、両眼の角膜反射の位置がそろう（対称になる）までプリズムを強め、そのプリズムの量を偏位角とする方法で、Hirschberg 法より定量的に測れる。これらの方法は、遮閉試験がしにくい場合、たとえば視力が低く固視が保てない眼や協力が得にくい小児の眼位の見積もりに用いられる。反射のずれの大きさから偏位角への換算は見積もりの域を出ないため、結果は概算として扱い、可能であればプリズム遮閉試験などと併せて評価する。
+    condition:
+      region: 日本
+      対象: 視能訓練士の学生
+    differential: null
+    common_misconception: 角膜反射のずれは偏位と同じ方向に現れると思われがちだが、反射は偏位と反対の方向へずれて見える。また、反射のずれから換算した角度は精密な測定値ではなく概算である。
+  provenance:
+    source_ref: SRC-7353
+    source: Tengtrisorn S, Tungsattayathitthan A, Na Phatthalung S, Singha P, Rattanalert N, Bhurachokviwat S, Chouyjan S. The reliability of the angle of deviation measurement from the Photo-Hirschberg tests and Krimsky tests. PLoS One. 2021;16(12):e0258744
+    doi: 10.1371/journal.pone.0258744
+    pmid: '34851974'
+    pmcid: PMC8635364
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8635364/
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: SRC-1304（AAO の内斜視・外斜視 PPP。感覚運動検査の一つとして角膜反射による眼位の評価を含む）、SRC-6574（第56回視能訓練士国家試験。固視ができない低視力の症例で Hirschberg 法と Krimsky 法を選ぶ問題）
+  uncertainty: 3点の組み立て：Tengtrisorn ら 2021（SRC-7353、本文で Photo-Hirschberg 法と Krimsky 法の手順と、交代プリズム遮閉試験との比較で Krimsky 法の方が一致度が高かったことを確認）、AAO PPP（SRC-1304）、第56回視能訓練士国家試験（SRC-6574、午前第70問：左眼が手動弁の外斜視症例で、行う眼位検査として Krimsky 試験と Hirschberg 試験が正答。採点除外は午前第1問・第37問で、第70問は含まれないことを厚生労働省の合格発表資料で確認）の3点で、角膜反射で眼位を見積もること、Krimsky 法はプリズムで反射をそろえて定量すること、固視できない眼で用いることを確かめた。問題文・選択肢の文は写していない。換算値の注意：反射のずれ1mm当たりの換算は、伝統的な約15Δ（約7°）とする資料と、写真計測で約21Δとする研究（Tengtrisorn らが用いた係数は内斜視21.31Δ/mm・外斜視17.27Δ/mm）とで一致しないため、主張文には換算値を書かなかった。κ角による見かけのずれ（仮性斜視）の細目は本カードでは扱わない。
+  curriculum:
+    kokushi: 視能訓練士国試R9 VI 視能検査（眼位検査）
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/VT2_orthoptics.md から（新形式。legal_basis・source_class は原本の値）
+- id: VB-007
+  domain: VB
+  subdomain: 大型弱視鏡による両眼視機能検査
+  assertion:
+    plain_statement_ja: 大型弱視鏡（シノプトフォア）は、左右それぞれの眼に別々の絵（スライド）を独立した筒（アーム）を通して見せるハプロスコープ型の機器で、接眼部には調節を休ませるためのレンズ（+6.5D 程度）が組み込まれている。両眼視機能はスライドの種類で段階的に評価する。第1段階の同時視では、互いに異なる2つの絵（例：一方が家、他方が人物）を重ねて1つの絵として見えるかをみる。第2段階の融像では、一部が欠けた互いに似た2つの絵を1つの完全な絵として見えるかを確認し、アームを内方・外方へ動かして融像が保てる範囲（融像幅）も測る。第3段階の立体視では、視差をつけたスライドで奥行きの知覚があるかをみる。あわせて、スライドが重なる位置から自覚的斜視角を、角膜反射と眼の動きから他覚的斜視角を測ることができ、両者の差から網膜対応の状態を推し量る。同時視の絵の大きさを変えることで、中心窩・黄斑・傍黄斑のどの範囲で同時視しているかも分けられる。
+    condition:
+      region: 日本
+      対象: 視能訓練士の学生
+    differential: null
+    common_misconception: 大型弱視鏡は斜視角だけを測る機器と思われがちだが、本来は同時視・融像・立体視の3段階の両眼視機能と網膜対応を評価する機器である。
+  provenance:
+    source_ref: SRC-7354
+    source: 'Kumar R, Passi N, Mishra S, Prajapat M. Synoptophore in binocular vision anomalies: A short review. J Clin Ophthalmol Res. 2025;13(2):214-219'
+    doi: 10.4103/jcor.jcor_211_24
+    pmid: null
+    pmcid: null
+    url: https://www.ovid.com/jnls/jcor/fulltext/10.4103/jcor.jcor_211_24~synoptophore-in-binocular-vision-anomalies-a-short-review
+    source_license: CC BY-NC-SA 4.0（Crossref の license 表示）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: SRC-7355（Pateras & Tzamouranis 2020。大型弱視鏡の構造（+6.5D の接眼レンズ、度とプリズムディオプターの目盛）と、斜視角の他覚的・自覚的測定、融像範囲の測定の総説）、SRC-7356（Morya ら 2019『Binocular Functions』。同時視スライドで他覚的・自覚的斜視角を測り網膜対応を評価する枠組み）、SRC-6574（第56回視能訓練士国家試験。大型弱視鏡で一眼を遮閉して測る項目として κ 角が問われた問題）
+  uncertainty: 3点の組み立て：Kumar ら 2025（SRC-7354、本文で Grade I 同時視・Grade II 融像・Grade III 立体視のスライドの使い方を確認）、Pateras & Tzamouranis 2020（SRC-7355、本文）、Morya ら 2019（SRC-7356、本文）の3点で、2本のアームで別々の像を見せる構造、同時視・融像・立体視の段階評価、斜視角（他覚的・自覚的）の測定と網膜対応の評価が重なることを確かめた。第56回視能訓練士国家試験（SRC-6574、午前第33問：大型弱視鏡で一眼を遮閉した状態で検査するのは κ 角であることが正答。採点除外は午前第1問・第37問で、第33問は含まれない）は κ 角の測定が大型弱視鏡の用途に含まれることの裏づけとして併せて記録する。問題文・選択肢の文は写していない。接眼レンズの度数（+6.5D）は SRC-7354 と SRC-7355 の2点で一致したが、機種で異なる可能性があるため「程度」とした。Pateras & Tzamouranis 2020 は小規模誌の総説であり、主張の骨格は他の2点でも確認できる範囲に限った。
+  curriculum:
+    kokushi: 視能訓練士国試R9 VI 視能検査（両眼視機能検査）
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/VT2_orthoptics.md から（新形式。legal_basis・source_class は原本の値）
+- id: VB-008
+  domain: VB
+  subdomain: 赤レンズ試験と複視の評価
+  assertion:
+    plain_statement_ja: 赤レンズ試験は、片眼（慣例として右眼）の前に赤いガラス（赤レンズ）を置き、光源を見せて複視の状態を調べる検査である。まず片眼を遮閉して複視が消えるかを確認し、両眼性複視（眼位のずれによるもの）と単眼性複視とを分ける。両眼性複視では、赤レンズを置いた眼の像が赤く見えるため、2つの像のどちらがどちらの眼の像かを区別できる。読み方の原則は3つある。第1に、より外側（周辺側）に見える像は、偏位している眼（麻痺のある眼）の像である。第2に、像の離れ具合（分離）は、麻痺筋の作用方向を見たときに最も大きくなる。第3に、複視が最も強くなる注視方向から、関与する筋のおおよその当たりをつける。進め方は、正面視に加えて上下左右と斜めを含む注視方向ごとに、像の色・位置関係・分離の大きさを尋ねて記録する。赤レンズ試験は簡便な初期評価であり、定量性は高くないため、結果は眼球運動の観察や遮閉試験などの所見と合わせて解釈する。
+    condition:
+      region: 日本
+      対象: 視能訓練士の学生
+    differential: null
+    common_misconception: 周辺側に見える像が正常な眼の像と思われがちだが、周辺側の像は偏位している眼（麻痺のある眼）の像である。また、赤レンズ試験だけで麻痺筋を確定できると思われがちだが、本試験は定量的ではなく、他の検査と合わせて判断する初期評価である。
+  provenance:
+    source_ref: SRC-7357
+    source: Yoo HS, Park E, Rhiu S, Chang HJ, Kim K, Yoo J, Heo JH, Nam HS. A computerized red glass test for quantifying diplopia. BMC Ophthalmol. 2017;17:71
+    doi: 10.1186/s12886-017-0465-8
+    pmid: '28514951'
+    pmcid: PMC5436439
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5436439/
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: SRC-7358（Iliescu ら 2017。複視の評価の総説。偽像（麻痺のある眼の像）は常に周辺側にあり、分離は麻痺筋の作用方向で最大になること、赤ガラス試験が偏位の測定に有用なこと）、SRC-7376（McGee『Evidence-Based Physical Diagnosis』第59章。複視の鑑別は単眼性と両眼性の区別から始め、6つの基本方向で複視が最も強くなる方向を絞ったうえで、赤ガラス試験や遮閉試験で弱い筋を同定する進め方）
+  uncertainty: 3点の組み立て：Yoo ら 2017（SRC-7357、本文で右眼に赤ガラスを置き9つの基本注視方向で白い点と赤い点の分離をみる方法と、従来の赤ガラス試験は定量的でないことを確認）、Iliescu ら 2017（SRC-7358、本文）、McGee（SRC-7376、章の本文を全文で確認）の3点で、単眼性・両眼性の区別から始めること、周辺側の像が麻痺のある眼の像であること、分離が麻痺筋の作用方向で最大になることの一致を確かめた。Hess 赤緑試験には本カードでは触れない（保留中の VB-003 と題材を重ねないため）。麻痺の原因の鑑別は医学カード（EY-046・EY-055〜057）が担い、本カードでは扱わない。
+  curriculum:
+    kokushi: 視能訓練士国試R9 VI 視能検査（眼球運動検査）
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/VT2_orthoptics.md から（新形式。legal_basis・source_class は原本の値）

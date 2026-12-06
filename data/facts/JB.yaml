@@ -1,0 +1,35 @@
+- id: JB-004
+  domain: JB
+  subdomain: 固定材料
+  assertion:
+    plain_statement_ja: 固定材料は、全周を包まない副子（シーネ）と、全周を包むギプス（キャスト）に大別される。副子は腫脹の変化に対応でき、急性期の骨折や捻挫の初期の固定に向く。ギプスは固定性が高い一方、急性期には締め付けによる合併症（コンパートメント症候群、圧迫による皮膚の障害など）の危険が高まる。材料は石膏（プラスター）とグラスファイバーが主で、石膏は患部の形に沿わせる成形性に優れるが重く、グラスファイバーは軽く速く固まるが成形性では石膏に劣る。あらかじめ形の作られた既製の副子もある。副子は骨折部の上下の関節を含む長さのものを用い、固定の前後には末梢の神経と循環の状態を確かめる。
+    condition:
+      region: 日本
+      対象: 柔道整復師の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-7071
+    source: 'Boyd AS, Benjamin HJ, Asplund C. Splints and Casts: Indications and Methods. Am Fam Physician. 2009;80(5):491-499'
+    doi: null
+    pmid: '19725490'
+    pmcid: null
+    url: null
+    source_license: © American Academy of Family Physicians（CC表示なし）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: SRC-7072（University of Hawai'i の Case-Based Pediatrics 教材。副子の材料はプラスターとグラスファイバーが主で、石膏は成形性に優れ重く、グラスファイバーは軽く速く固まる）、SRC-7073（富士市の応急手当ハンドブック。副子は骨折部の上下の関節を含む十分な長さ・強さ・幅のものを用いる）
+  uncertainty: 3点で一致を確認（検証メモ参照）。材料の硬化時間などの数値は資料ごとに表記が異なり、3点で一致した値を確認できなかったため書いていない。固定の原則そのものは JB-001（保留中）が担う題材で、本カードは材料ごとの適応に限る。
+  curriculum:
+    kokushi: 柔道整復師国試2022 柔道整復理論 総論11 初期の施術（固定法）
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/JT2_judo_therapy.md から（新形式。legal_basis・source_class は原本の値）

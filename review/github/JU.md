@@ -2,7 +2,7 @@
 
 [← 一覧に戻る](README.md)　更新：2026-12-06
 
-全 2 件のうち、監修済み 0 件。
+全 3 件のうち、監修済み 0 件。
 
 ## 定義と業務の範囲
 
@@ -33,6 +33,22 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20JU-002&card_id=JU-002&version=8e87cfdac9)　（版 `8e87cfdac9`）
 
 **[ここまでの 1 件（JU-002）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20JU-002&cards=JU-002%208e87cfdac9)**
+
+---
+
+## 歴史
+
+### JU-004　下書き（出典の照合前）
+
+> 柔道整復は、日本の武術である柔術のうち、負傷した者を手当てする技である活法に由来するとされ、人を傷つける殺法と対をなすものと説明される。大正9年（1920年）に内務省令の改正によって「柔道整復術」の名称で公認され、業務が復活した。戦後はあん摩・はり・きゅうなどと一つの法律の下に置かれていたが、昭和45年（1970年）に単行法として柔道整復師法（昭和45年法律第19号）が制定され、免許による資格の制度が置かれた。
+
+- 条件：region: 日本／対象: 柔道整復師の学生
+- 不確実性：3点で一致を確認（検証メモ参照）。活法・殺法の説明と大正9年の公認、昭和45年の単行法制定は、厚生労働省の審議会議事録に収められた日本柔道整復師会の説明（SRC-7080）と、県柔道整復師会の会報の歴史の記事（SRC-7081）の2点で一致し、法律の制定そのものは現行法の法令番号（SRC-5456）で確かめた。日本柔道整復師会本体の公式サイトの沿革ページは本文を直接読めなかったため点に数えていない（未解決事項参照）。
+- 出典：厚生労働省. 第91回労働政策審議会労働条件分科会労災保険部会 議事録（日本柔道整復師会の説明を含む）　[リンク](https://www.mhlw.go.jp/stf/newpage_15760.html)（区分 GOV_JP）
+- 出題基準：柔道整復師国試2022 必修1 柔道整復師のプロフェッショナリズム／柔道整復理論 総論1 業務　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20JU-004&card_id=JU-004&version=b6c36d8cce)　（版 `b6c36d8cce`）
+
+**[ここまでの 1 件（JU-004）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20JU-004&cards=JU-004%20b6c36d8cce)**
 
 ---
 

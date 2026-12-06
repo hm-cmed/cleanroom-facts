@@ -2,7 +2,7 @@
 
 [← 一覧に戻る](README.md)　更新：2026-12-06
 
-全 3 件のうち、監修済み 0 件。
+全 4 件のうち、監修済み 0 件。
 
 ## 鍼の規格と単回使用毫鍼
 
@@ -49,6 +49,22 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20HA-004&card_id=HA-004&version=6670719844)　（版 `6670719844`）
 
 **[ここまでの 1 件（HA-004）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20HA-004&cards=HA-004%206670719844)**
+
+---
+
+## 鍼の鎮痛機序に関する研究の整理
+
+### HA-006　下書き（出典の照合前）
+
+> 鍼の鎮痛機序については、生体の事実として確定した説明ではなく、研究知見の整理として次のようにまとめられる。1970年代以降の基礎研究では、内因性オピオイドペプチドの関与が中心的な仮説の一つとして検討されてきた。根拠として挙げられるのは、電鍼による鎮痛がオピオイド受容体の拮抗薬であるナロキソンで弱められること、電鍼の後に血漿や脳脊髄液中の内因性オピオイドが増えることがヒトで観察されたことである。刺激の周波数によって関与するオピオイドペプチドが異なることも報告されており、低頻度（2Hz）の電鍼ではエンケファリン・βエンドルフィン・エンドモルフィンの放出を介してμ・δオピオイド受容体が、高頻度（100Hz）ではダイノルフィンの放出を介してκオピオイド受容体が関与すると整理される。このほか、下降性疼痛抑制系や、広範な侵害刺激による鎮痛（DNIC）など、中枢神経系の痛みの調節機構の関与も検討されてきた。これらは主に動物実験と電鍼を用いた研究から得られた知見で、通常の手技による刺鍼の臨床効果そのものを証明するものではなく、機序の全体像はなお研究の途上にある。
+
+- 条件：region: 日本／対象: はり師・きゅう師の学生
+- よくある誤解：内因性オピオイドの関与が示されたことをもって、鍼治療の臨床効果が機序の面から証明されたと思われがちだが、機序研究の知見と臨床効果の検証は別のものである。
+- 不確実性：出典内の位置：Kawakita・Okada 2014（SRC-7242）の『Action mechanisms of acupuncture therapy』の節（内因性オピオイドペプチドが主要な候補とされること、電鍼鎮痛がナロキソンで拮抗されること、ヒトで血漿・脳脊髄液中の増加が観察されたこと、Han らの周波数依存性の整理：2Hz でエンケファリン・βエンドルフィン・エンドモルフィンと μ・δ受容体、100Hz でダイノルフィン）。周波数ごとのペプチドの対応は Han らの研究の整理として同論文が紹介する内容であり、数値（2Hz・100Hz）はその研究条件の値である。厚生労働省 eJIM『鍼治療』（SRC-6461、RESTRICTED）は、分割案では作用機序の節の利用が見込まれていたが、今回その節の本文確認ができなかったため、本カードの裏づけには使っていない（(d) 参照）。本カードは研究の整理であり、効果の主張は EL-001 が担う。
+- 出典：Kawakita K, Okada K. Acupuncture therapy: mechanism of action, efficacy, and safety: a potential intervention for psychogenic disorders? Biopsychosoc Med. 2014;8:4　[DOI 10.1186/1751-0759-8-4](https://doi.org/10.1186/1751-0759-8-4)　[PMID 24444292](https://pubmed.ncbi.nlm.nih.gov/24444292/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20HA-006&card_id=HA-006&version=fd93b185b7)　（版 `fd93b185b7`）
+
+**[ここまでの 1 件（HA-006）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20HA-006&cards=HA-006%20fd93b185b7)**
 
 ---
 

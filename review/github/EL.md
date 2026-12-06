@@ -2,7 +2,7 @@
 
 [← 一覧に戻る](README.md)　更新：2026-12-06
 
-全 4 件のうち、監修済み 0 件。
+全 9 件のうち、監修済み 0 件。
 
 ## 慢性疼痛への鍼治療の位置づけ
 
@@ -61,6 +61,87 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EL-004&card_id=EL-004&version=20ab9b79a4)　（版 `20ab9b79a4`）
 
 **[ここまでの 1 件（EL-004）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20EL-004&cards=EL-004%2020ab9b79a4)**
+
+---
+
+## 頸部痛への鍼治療の臨床研究の知見
+
+### EL-006　下書き（出典の照合前）
+
+> 頸部痛に対する鍼治療については、Cochrane の系統的レビュー（2016年更新版、27試験・5,462人）で、機械的な頸部痛に対して、鍼治療は偽鍼治療と比べて治療直後と短期の追跡で痛みを軽くし、待機群（治療を受けずに待つ群）と比べても短期に痛みと頸部の機能障害が改善したことが示され、この短期の痛みに対する証拠の質は中等度と評価された。偽鍼との比較の統合値は標準化平均差で −0.23 と小さく、効果は長期には持続しないとされた。有害事象は、痛みの増強、あざ、失神、症状の悪化、局所の腫れ、めまいなど軽いものが報告され、生命を脅かす有害事象は報告されなかった。頸部痛の原因の判別と、鍼灸の適応としない場合の受診勧奨が前提になることは EL-002（腰痛）の枠組みと同様であり、頸椎疾患の診断・治療そのものは医学のカードを参照する。
+
+- 条件：region: 日本／対象: はり師・きゅう師の学生
+- よくある誤解：鍼治療の頸部痛への効果が大きい、あるいは長く続くと受け取られがちだが、偽鍼との差は小さく、確認されているのは主に短期の効果である。
+- 不確実性：出典内の位置：同レビューの抄録（Main results と Authors' conclusions）と Summary of findings（偽鍼との比較で短期の痛みの標準化平均差 -0.23、証拠の質は中等度）。本文（PMC 全文）で確認した。収載試験の対象は頸部障害（むち打ち関連障害、筋筋膜性の頸部痛、変性変化による痛み、非特異的頸部痛、神経根症状を伴うものなど）であり、日本でいう「肩こり」そのものを対象にした試験ではないため、肩こりへの直接の効果として書いていない。証拠は2015年8月までの検索に基づく。出題基準の項目単位の対応は原典で確認できていないため、kokushi は空欄とした。なお、本レビュー（CD004870.pub5）は、コメントへの対応のため2016年11月に Cochrane Library から取り下げられ、PubMed でも WITHDRAWN と表示される。本カードの数値と結論は取り下げ時点の版によるもので、後継の系統的レビューへの差し替えは登録側の判断事項として §3 に残した。
+- 出典：Trinh K, Graham N, Irnich D, Cameron ID, Forget M. Acupuncture for neck disorders. Cochrane Database Syst Rev. 2016;(11):CD004870　[DOI 10.1002/14651858.CD004870.pub5](https://doi.org/10.1002/14651858.CD004870.pub5)　[PMID 27852100](https://pubmed.ncbi.nlm.nih.gov/27852100/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EL-006&card_id=EL-006&version=2e019c8cbf)　（版 `2e019c8cbf`）
+
+**[ここまでの 1 件（EL-006）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20EL-006&cards=EL-006%202e019c8cbf)**
+
+---
+
+## 月経困難症への鍼治療の臨床研究の知見
+
+### EL-007　下書き（出典の照合前）
+
+> 原発性月経困難症に対する鍼治療については、Cochrane の系統的レビュー（2016年、42試験・4,640人）で、偽鍼・プラセボ対照との比較（6試験）の結果は一貫せず結論に至らなかった。バイアスの危険が全領域で低いと判定された唯一の試験では、3か月・6か月・12か月のいずれでも群間の差は示されなかった。非ステロイド性抗炎症薬（NSAIDs）との比較では痛みの軽減を報告した研究があったが、研究間のばらつきが大きく、証拠の質は低いと評価された。レビューの結論は、鍼治療と経穴指圧のいずれについても、原発性月経困難症に有効かどうかを示す証拠は不十分であり、証拠の質は全ての比較で低いか非常に低い、というものである。月経困難症の病態・診断・薬物治療は医学のカードを参照し、器質的な原因が疑われる場合は受診を勧めることが前提になる。
+
+- 条件：region: 日本／対象: はり師・きゅう師の学生
+- よくある誤解：月経困難症に鍼灸が効くことが研究で確かめられていると思われがちだが、質の高い試験では差が示されておらず、現時点の証拠は不十分である。
+- 不確実性：出典内の位置：同レビューの抄録（Main results の Acupuncture versus sham or placebo control と Acupuncture versus NSAIDs、Authors' conclusions）と Plain language summary。本文（PMC 全文）で確認した。レビューの対象は鍼治療（電気鍼を含む）と経穴指圧であり、灸だけの効果は評価されていないため、本カードは鍼治療の知見に限る。有害事象は多くの比較でデータがなく、安全性が確かめられたという意味ではない。証拠は2015年9月までの検索に基づく。出題基準の項目単位の対応は原典で確認できていないため、kokushi は空欄とした。
+- 出典：Smith CA, Armour M, Zhu X, Li X, Lu ZY, Song J. Acupuncture for dysmenorrhoea. Cochrane Database Syst Rev. 2016;(4):CD007854　[DOI 10.1002/14651858.CD007854.pub3](https://doi.org/10.1002/14651858.CD007854.pub3)　[PMID 27087494](https://pubmed.ncbi.nlm.nih.gov/27087494/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EL-007&card_id=EL-007&version=fcae705e70)　（版 `fcae705e70`）
+
+**[ここまでの 1 件（EL-007）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20EL-007&cards=EL-007%20fcae705e70)**
+
+---
+
+## 小児鍼の方法と注意
+
+### EL-008　下書き（出典の照合前）
+
+> 小児鍼は、小児を対象とする鍼法で、毫鍼を刺入するのではなく、専用の器具で皮膚をなでる（摩擦する）・軽く叩く・接触させるといった、皮膚への軽い刺激を与える方法である。大正時代以降に、特殊な鍼で小児の皮膚をこすったり叩いたりして刺激する方法が現れ、小児鍼として広がった。用いられる器具には、先端が丸く刺入しないてい鍼（鍉鍼）、接触鍼と摩擦鍼の両方の特徴をもついちょう鍼、皮膚の上を転がす車鍼（ローラー鍼）などがあり、瀉血を目的とする鋒鍼（三稜鍼）は小児鍼には用いない。小児に灸を行う場合には、透熱灸・焦灼灸・打膿灸のような皮膚を傷つける方法は避け、艾条灸（棒灸）が最も適した方法とされる。刺激の強さと量は対象の年齢や状態に合わせて加減するのが前提であり、本カードは方法の記述に限る（効果については述べない）。
+
+- 条件：region: 日本／対象: はり師・きゅう師の学生
+- よくある誤解：小児鍼は「子ども用の細い鍼を刺す方法」と思われがちだが、刺入せず皮膚への接触・摩擦などの刺激を与える方法である。
+- 不確実性：3点の内訳：国家試験 第32回（SRC-6467。午後 問題163（はり理論）：接触鍼と摩擦鍼の両方の特徴をもつ小児鍼の器具を問い、正答はいちょう鍼。午後 問題174（きゅう理論）：小児に対して最も適した灸法を問い、正答は艾条灸）、出題基準2026年版（SRC-6300。はり理論の特殊鍼法に小児鍼の項目があり、本カードは方法の一覧そのものに当たるため1点）、査読論文 Kobayashi ら 2010（SRC-7240）の本文（大正時代以降の小児への皮膚刺激の方法の出現）の3点。第13回 問題142（SRC-7252）は、てい鍼（鍉鍼）・車鍼が小児鍼に用いられ鋒鍼は用いないことの裏づけとして使った（午前・午後の区分がない時代の試験）。第32回の採点除外等の取扱いについては、問題163・174 が対象でないことを転載2か所で正答が一致し複数正答の表示がないことから判断しており、厚生労働省の採点除外文書そのものの逐語確認は未了（AK1 追加分の未解決事項を引き継ぐ）。問題文は写していない。AK1 追加分で『3点目に教科書本文が要る』とされた点は、本回は教科書ではなく査読論文の本文で補った。集毛鍼・振子鍼などの器具の細目は、本文で確認できる資料がそろわなかったため主張文に入れていない。効果の主張は作っていない。
+- 出典：Kobayashi A, Uefuji M, Yasumo W. History and progress of Japanese acupuncture. Evid Based Complement Alternat Med. 2010;7(3):359-365　[DOI 10.1093/ecam/nem155](https://doi.org/10.1093/ecam/nem155)　[PMID 18955321](https://pubmed.ncbi.nlm.nih.gov/18955321/)（区分 RESTRICTED）
+- 出題基準：あはき国試2026 基礎はり学・基礎きゅう学 III はり理論 3 特殊鍼法 A 小児鍼　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EL-008&card_id=EL-008&version=9a21be299f)　（版 `9a21be299f`）
+
+**[ここまでの 1 件（EL-008）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20EL-008&cards=EL-008%209a21be299f)**
+
+---
+
+## 変形性膝関節症への鍼治療の臨床研究の知見
+
+### EL-009　下書き（出典の照合前）
+
+> 変形性膝関節症に対する鍼治療については、系統的レビューとネットワークメタ解析（2024年、80試験・9,933人）で、鍼治療は偽鍼治療、NSAIDs、通常のケア・待機群と比べて痛みを軽くする可能性が示されたが、関節内注射との比較では差は示されなかった。著者らは、痛みと身体機能に臨床的に意味のある改善をもたらす可能性があるとしつつ、証拠の確実性は非常に低いと評価した。ネットワークメタ解析では、電気鍼が手技鍼より痛みの軽減が大きい可能性と、NSAIDs との比較では施術の量が多いほど軽減が大きい可能性が示されたが、これらも確実性の低い知見の範囲である。変形性膝関節症の診断・治療は医学のカードと OS-040 を参照する。
+
+- 条件：region: 日本／対象: はり師・きゅう師の学生
+- よくある誤解：大規模なメタ解析で効果が示されたため確実な治療と思われがちだが、著者ら自身が証拠の確実性を「非常に低い」と評価しており、効果の大きさは今後の研究で変わりうる。
+- 不確実性：出典内の位置：同論文の抄録（Results と Conclusions。偽鍼との比較で痛みの標準化平均差 -0.74、視覚的アナログ尺度換算で約 -18.5mm、確実性は very low）。書誌と数値は PubMed の収載情報と PMC 全文で確認した。ネットワークメタ解析の電気鍼と手技鍼の比較は探索的な解析である。慢性疼痛全体の個別患者データメタ解析（EL-001）でも変形性関節症は対象病態の一つだが、本カードは膝に限った最新のレビューによった。出題基準の項目単位の対応は原典で確認できていないため、kokushi は空欄とした。
+- 出典：Liu CY, Duan YS, Zhou H, Wang Y, Tu JF, Bao XY, Yang JW, Lee MS, Wang LQ. Clinical effect and contributing factors of acupuncture for knee osteoarthritis: a systematic review and pairwise and exploratory network meta-analysis. BMJ Evid Based Med. 2024;29(6):374-384　[DOI 10.1136/bmjebm-2023-112626](https://doi.org/10.1136/bmjebm-2023-112626)　[PMID 39486882](https://pubmed.ncbi.nlm.nih.gov/39486882/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EL-009&card_id=EL-009&version=d65e0d8442)　（版 `d65e0d8442`）
+
+**[ここまでの 1 件（EL-009）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20EL-009&cards=EL-009%20d65e0d8442)**
+
+---
+
+## 顔面神経麻痺（ベル麻痺）への鍼治療の臨床研究の知見
+
+### EL-010　下書き（出典の照合前）
+
+> 顔面神経麻痺（ベル麻痺）に対する鍼治療については、Cochrane の系統的レビュー（2010年更新版、6試験・537人）で、収載された試験はいずれも、レビューがあらかじめ定めた評価項目を報告しておらず、無作為化の方法や割付の隠蔽（割付を伏せること）、盲検化などの報告の不備と試験間の臨床的な違いのため、メタ解析も行えなかった。著者らの結論は、試験の質が不十分で、鍼治療の有効性について結論を出すことはできない、より質の高い試験が必要である、というものである。収載試験では有害な副作用は報告されなかったが、これは安全性が確かめられたことを意味しない。顔面神経麻痺の病態・診断・標準治療（発症早期の薬物治療を含む）は医学のカードを参照し、鍼治療を理由に標準治療の開始が遅れることがないよう、まず医師の診察につなげることが前提になる。
+
+- 条件：region: 日本／対象: はり師・きゅう師の学生
+- よくある誤解：顔面神経麻痺に鍼治療が有効であることが研究で示されていると思われがちだが、系統的レビューでは有効性を判断できる質の試験がなかったと結論されている。
+- 不確実性：出典内の位置：同レビューの抄録（Main results と Authors' conclusions）。書誌は PubMed の収載情報（PMID 20687071、PMCID PMC7133542）で確認した。レビューの検索は2010年5月までであり、それ以降の試験は含まれていない。発症時期（急性期か後遺症期か）に応じた鍼治療の位置づけを判断できる証拠は、このレビューでは得られていない。出題基準の項目単位の対応は原典で確認できていないため、kokushi は空欄とした。
+- 出典：Chen N, Zhou M, He L, Zhou D, Li N. Acupuncture for Bell's palsy. Cochrane Database Syst Rev. 2010;(8):CD002914　[DOI 10.1002/14651858.CD002914.pub5](https://doi.org/10.1002/14651858.CD002914.pub5)　[PMID 20687071](https://pubmed.ncbi.nlm.nih.gov/20687071/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EL-010&card_id=EL-010&version=f6b608c31e)　（版 `f6b608c31e`）
+
+**[ここまでの 1 件（EL-010）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20EL-010&cards=EL-010%20f6b608c31e)**
 
 ---
 

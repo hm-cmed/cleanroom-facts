@@ -138,3 +138,73 @@
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/VT1a_orthoptics_primary.md から（新形式。legal_basis・source_class は原本の値）
+- id: VF-005
+  domain: VF
+  subdomain: プリズム処方の計算の考え方
+  assertion:
+    plain_statement_ja: プリズム処方の計算は、斜視角（眼位の偏位量）をプリズムジオプター（Δ）で表すことから始まる。1Δは、プリズムから1メートルの距離で光が1センチメートル偏位する強さと定義される。Δと角度の換算は正接の関係で、角度＝arctan（Δ÷100）、Δ＝100×tan（角度）であり、両者は直線的には比例しない。小さい角度では1Δがおよそ0.57度、1度がおよそ1.75Δという近似が使えるが、角度が大きくなるほどこの近似は成り立たなくなる。処方する量は、プリズム遮閉試験などで測った偏位量を土台に決めるが、プリズムの置き方（前面の Prentice の位置か、後面を平行にする位置か）と材質（ガラスかアクリルか）によって、表示されたΔと実際に働く実効のΔがずれるため、測定と処方では条件をそろえて扱う。眼鏡レンズでは、光学中心から外れた位置を通して見るとプリズム効果が生じ、その大きさは Prentice の式（プリズム効果［Δ］＝中心からのずれ［センチメートル］×レンズの度数［D］）で見積もることができ、意図しないプリズム効果の点検や、中心をずらしてプリズムを組み込む計算に使う。
+    condition:
+      region: 日本
+      対象: 視能訓練士の学生
+    differential: null
+    common_misconception: Δと度は比例すると思われがちだが、換算は正接の関係であり、大きい角度では1度あたりのΔは増えていくため、単純な比例計算はできない。
+  provenance:
+    source_ref: SRC-7320
+    source: Irsch K. Optical Issues in Measuring Strabismus. Middle East Afr J Ophthalmol. 2015;22(3):265-270
+    doi: 10.4103/0974-9233.159691
+    pmid: '26180462'
+    pmcid: PMC4502167
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4502167/
+    source_license: CC BY-NC-SA 3.0（Middle East African Journal of Ophthalmology、PMC4502167）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: SRC-6508（Bicas 2014。プリズムジオプターの定義と、角度＝arctan（P÷100）、P＝100×tan（角度）の換算式、1Δ＝およそ0.573度・1度＝およそ1.75Δ）、SRC-7321（Zou ら 2025。プリズムの置き方と材質で表示値と実効値がずれ、とくに30Δを超えるガラスプリズムで差が大きいこと）、SRC-7322（Madrolu ら 2023。Prentice の式 P＝cF による、レンズの中心ずれで生じるプリズム効果の見積もり）
+  uncertainty: 出典内の位置：SRC-7320 の「Quantification of strabismic deviations（prism diopters versus degrees）」の節（定義と正接による換算、45度未満では1度がおよそ2Δという粗い近似にとどまること）。1度＝およそ1.75Δの値は SRC-6508 の本文の換算（tan 1度から計算）によるもので、SRC-7320 の「およそ2Δ」は粗い近似として本文中でも位置づけが異なるため、カードには精密な側の値を書いた。プリズムを両眼に分けて処方する分割の進め方や、手術量への換算は、本文で3点を組めなかったため本カードでは扱わない。国家試験の問題と正答は点に数えていない（(c) 参照）。
+  curriculum:
+    kokushi: 視能訓練士国試R9 V 視能矯正と生理光学の基礎
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/VT2_orthoptics.md から（新形式。legal_basis・source_class は原本の値）
+- id: VF-006
+  domain: VF
+  subdomain: 調節機能の検査と老視の評価
+  assertion:
+    plain_statement_ja: 調節力（調節幅）は、遠点と近点の屈折力の差をディオプター（D）で表したもので、その人が出せる調節の最大量を示す。調節力は加齢とともにほぼ直線的に低下し、若い頃に大きかった調節幅が中年以降は近くのものに焦点を合わせるのに足りなくなる状態が老視である。調節力の測り方には、視標を近づけていき持続的にぼける点を近点とするプッシュアップ法、ぼけた状態から遠ざけて見えるようになる点をみるプッシュダウン法、近方の視標にマイナスレンズを加えてぼけるまで負荷をかけるマイナスレンズ法などがあり、主観的な応答に基づくため方法によって得られる値が異なる（プッシュアップ法は被写界深度の影響で大きめに出やすい）。老視の評価では、年齢から推定される調節力は目安にとどめ、実測した調節力と近方作業の困難の訴えを合わせて判断する。
+    condition:
+      region: 日本
+      対象: 視能訓練士の学生
+    differential: null
+    common_misconception: 調節力は年齢だけで決まると思われがちだが、測定法によって値が異なり、年齢からの推定値と実測値はずれることがあるため、推定だけで老視の程度を判断しない。
+  provenance:
+    source_ref: SRC-7323
+    source: Luo X, Kymes SM, Gordon MO, Bassnett S. Lens fluorescence and accommodative amplitude in pre-presbyopic and presbyopic subjects. Exp Eye Res. 2007;84(5):1013-1017
+    doi: 10.1016/j.exer.2007.01.012
+    pmid: '17359974'
+    pmcid: PMC2682368
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC2682368/
+    source_license: Experimental Eye Research（Elsevier、CC表示なし。PMC2682368 に著者原稿を収載）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: SRC-7324（Kaufman ら 2019。調節幅は10代で最大となり、その後ほぼ直線的に低下して40歳前後から老視の症状が現れること）、SRC-7325（Chrysanthopoulos ら 2026。プッシュアップ法・プッシュダウン法・マイナスレンズ法の進め方と、プッシュアップ法が大きめに出やすいこと、年齢推定式（Hofstetter の式）の予測と実測がずれること）
+  uncertainty: 出典内の位置：SRC-7323 の本文（調節力は近点と遠点の屈折力の差［D］であること、加齢で着実に低下すること）。調節力がほぼゼロになる年齢は資料で一致しなかった（SRC-7323 は55歳頃、SRC-7324 は40代半ばとする）ため、カードにはその年齢の数値を書かなかった。Hofstetter の推定式そのものの係数（最小値・平均値・最大値の式）は SRC-7325 のみに記載があり3点で一致していないため、カードには書かず、推定と実測がずれる旨だけを書いた。近見加入度（ADD）の決め方の手順は本カードでは扱わない。
+  curriculum:
+    kokushi: 視能訓練士国試R9 V 両眼視機能と眼球運動
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/VT2_orthoptics.md から（新形式。legal_basis・source_class は原本の値）

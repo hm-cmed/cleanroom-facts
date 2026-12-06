@@ -2,7 +2,7 @@
 
 [← 一覧に戻る](README.md)　更新：2026-12-06
 
-全 3 件のうち、監修済み 0 件。
+全 5 件のうち、監修済み 0 件。
 
 ## 弱視訓練の遮閉法の実施法
 
@@ -47,6 +47,40 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VT-004&card_id=VT-004&version=6a31a2816c)　（版 `6a31a2816c`）
 
 **[ここまでの 1 件（VT-004）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20VT-004&cards=VT-004%206a31a2816c)**
+
+---
+
+## 弱視のデジタル治療薬の位置づけ
+
+### VT-006　下書き（出典の照合前）
+
+> 弱視のデジタル治療は、左右の眼に別々の映像を見せる二眼分離提示を使い、両眼を同時に働かせることを狙うプログラム医療機器による治療である。代表的な方式では、映像コンテンツを両眼で異なるコントラストや像の加工で提示し（VR ヘッドセットで番組映像を見る方式や、アイトラッキングで健眼側の中心視野にぼかしをかける方式）、子どもが自宅で映像を見ながら治療する形をとり、屈折矯正の眼鏡の常用と併用する。海外では小児を対象にしたランダム化比較試験が行われ、眼鏡のみとの比較で弱視眼の視力改善が大きかった報告や、遮閉法に対して非劣性であった報告がある。位置づけとしては、遮閉法（VT-001）やペナリゼーション（VT-002）に代わる・並ぶ選択肢として海外で検証が進んでいる段階の治療であり、視能訓練の現場では、処方の下で使う機器として、使用状況（実施時間）の記録と視力の経過評価を担う形で関わる。
+
+- 条件：region: 日本／対象: 視能訓練士の学生
+- よくある誤解：一般向けに配信されている弱視トレーニングアプリと、処方のもとで使う治療用プログラム医療機器は同じものと思われがちだが、臨床試験で検証され規制当局の審査を受けた機器と、そうでないアプリは位置づけが異なる。
+- 不確実性：国内の承認・保険適用：PMDA の承認情報で、日本で承認された弱視のデジタル治療（治療用プログラム医療機器）は本作成時点で確認できなかった（(d)(e) 参照）。国内では VR を用いた小児弱視訓練用プログラム医療機器が橋渡し研究・特定臨床研究の準備段階にあるとの研究報告（順天堂大学らの助成研究成果集、2025年）があり、承認済み製品として臨床で使える段階ではない。したがって本カードの主張は海外の臨床研究で確認できた範囲（仕組みと試験結果の方向性）に限り、日本で承認・保険適用のある治療としては書いていない。視力改善の具体的な数値（行数・logMAR）は試験ごとに対照と条件が異なり、3点で一致する形にできないため書かなかった。対象年齢も製品・試験ごとに異なるため数値としては書かなかった。米国では FDA の認可を受けた製品があるが、その手続きの詳細は本カードの出典の範囲外である。
+- 出典：Xiao S, Angjeli E, Wu HC, Gaier ED, Gomez S, Travers DA, Binenbaum G, Langer R, Hunter DG, Repka MX; Luminopia Pivotal Trial Group. Randomized Controlled Trial of a Dichoptic Digital Therapeutic for Amblyopia. Ophthalmology. 2022;129(1):77-85　[DOI 10.1016/j.ophtha.2021.09.001](https://doi.org/10.1016/j.ophtha.2021.09.001)　[PMID 34534556](https://pubmed.ncbi.nlm.nih.gov/34534556/)（区分 RESTRICTED）
+- 出題基準：視能訓練士国試R9 VIII 視能矯正訓練と視能リハビリテーションの知識と技術（弱視訓練）　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VT-006&card_id=VT-006&version=1f90c64aea)　（版 `1f90c64aea`）
+
+**[ここまでの 1 件（VT-006）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20VT-006&cards=VT-006%201f90c64aea)**
+
+---
+
+## 輻湊不全への視能訓練
+
+### VT-008　下書き（出典の照合前）
+
+> 症状のある輻湊不全の子どもへの視能訓練は、施設で行う輻湊・調節訓練に家庭での訓練を組み合わせる方式が、ランダム化比較試験で検証されている。この方式は、家庭で行う鉛筆寄せ訓練（プッシュアップ）だけの場合や、施設でのプラセボ訓練と比べて、輻湊近点や近見での陽性融像性輻湊などの所見と症状の改善が大きかった。一方、症状の自己評価（症状調査のスコア）だけでは治療の成否を判定しきれないことが後の試験でも示されており、効果判定は症状と輻湊近点・融像性輻湊などの他覚的な指標を合わせて行う。訓練で改善した調節機能（調節力・調節効率）の改善は、治療後も一定期間保たれることが同じ試験系統で報告されている。
+
+- 条件：region: 日本／対象: 視能訓練士の学生
+- よくある誤解：輻湊不全の訓練は自宅での鉛筆寄せ訓練だけで十分と思われがちだが、ランダム化比較試験では、施設での輻湊・調節訓練に家庭訓練を組み合わせた方式の方が、家庭だけの訓練より改善が大きかった。
+- 不確実性：効果の主張の根拠は臨床研究（CITT 系統のランダム化比較試験、本文を読めたもの）に限った。国家試験の正答は効果の根拠に使っていない。対象は各試験とも学童期の子ども（試験により年齢範囲が異なる）で、成人や他の両眼視異常への当てはめは出典の範囲外である。改善率や輻湊近点の変化量などの数値は試験ごとに条件が異なり、3点で一致する形にできないため書かなかった。輻湊の測定そのものは VB-004 が担い、本カードは訓練の知見に限る。
+- 出典：Convergence Insufficiency Treatment Trial Study Group. Randomized clinical trial of treatments for symptomatic convergence insufficiency in children. Arch Ophthalmol. 2008;126(10):1336-1349　[DOI 10.1001/archopht.126.10.1336](https://doi.org/10.1001/archopht.126.10.1336)　[PMID 18852411](https://pubmed.ncbi.nlm.nih.gov/18852411/)（区分 RESTRICTED）
+- 出題基準：視能訓練士国試R9 VIII 視能矯正訓練と視能リハビリテーションの知識と技術（両眼視機能訓練）　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VT-008&card_id=VT-008&version=4142872b97)　（版 `4142872b97`）
+
+**[ここまでの 1 件（VT-008）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20VT-008&cards=VT-008%204142872b97)**
 
 ---
 

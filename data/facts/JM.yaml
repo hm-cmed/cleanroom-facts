@@ -1,0 +1,35 @@
+- id: JM-003
+  domain: JM
+  subdomain: 異常歩行
+  assertion:
+    plain_statement_ja: 異常歩行は、歩き方の特徴から型を見分ける。疼痛性跛行は痛みを避ける歩き方で、痛い側の立脚期が短くなる。トレンデレンブルグ歩行は股関節の外転機構が弱いときにみられ、片脚で立つと反対側の骨盤が下がり、体幹が支持側へ傾いて代償する。両側の外転機構が弱いと、体が左右に揺れるよちよち歩行（動揺歩行）になる。鶏歩は足の下垂のために足先を引きずらないよう膝と股を高く上げる歩き方で、失調性歩行は支持基底面が広くふらつく歩き方、パーキンソン歩行は前傾姿勢で小刻みにすり足で歩く歩き方である。歩行の観察では、立脚期と遊脚期の左右差、骨盤と体幹の動き、歩幅と歩行速度を合わせて確かめる。
+    condition:
+      region: 日本
+      対象: 柔道整復師の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-7077
+    source: 'Pirker W, Katzenschlager R. Gait disorders in adults and the elderly: A clinical guide. Wien Klin Wochenschr. 2017;129(3-4):81-95'
+    doi: 10.1007/s00508-016-1096-4
+    pmid: '27770207'
+    pmcid: PMC5318488
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5318488/
+    source_license: CC BY 4.0（© The Author(s) 2016）
+    legal_basis: B
+    source_class: OPEN
+    corroboration: SRC-7078（Salzman 2010。高齢者の歩行パターンの表で疼痛性跛行などの型と特徴を示す）、SRC-7079（小児の股関節診察の総説。疼痛性跛行は患側の立脚期が短くなり、トレンデレンブルグ歩行では遊脚側の骨盤が下がり、両側ではよちよち歩行になる）、KN-001（歩行周期そのものは既存カードを参照）
+  uncertainty: 3点で一致を確認（検証メモ参照）。歩行周期そのものは KN-001 を参照し、本カードは異常の型の見分けに限る。各型の原因疾患の列挙は資料間で範囲が異なるため、主張には特徴と代表的な成り立ちだけを書いた。
+  curriculum:
+    kokushi: 柔道整復師国試2022 運動学
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/JT2_judo_therapy.md から（新形式。legal_basis・source_class は原本の値）

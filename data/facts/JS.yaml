@@ -33,3 +33,73 @@
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/JT1a_judo_therapy_primary.md から（新形式。legal_basis・source_class は原本の値）
+- id: JS-004
+  domain: JS
+  subdomain: 軟部組織損傷各論（膝の診察）
+  assertion:
+    plain_statement_ja: 膝の靱帯・半月板損傷の診察では、受傷のいきさつと症状を聞き、腫脹や関節裂隙の圧痛を確かめたうえで、徒手検査を組み合わせて行う。前十字靱帯の緩みは Lachman テスト、前方引き出しテスト、pivot shift テストで確かめ、半月板損傷は関節裂隙圧痛、McMurray テスト、Thessaly テスト、Apley テストなどで確かめる。個々の徒手検査の診断精度にはばらつきがあり、単独の検査だけで損傷を確定できないため、複数の所見を合わせて判断し、必要に応じて画像検査や医師の診察につなげる。
+    condition:
+      region: 日本
+      対象: 柔道整復師の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-7065
+    source: Jain DK, Amaravati R, Sharma G. Evaluation of the clinical signs of anterior cruciate ligament and meniscal injuries. Indian J Orthop. 2009;43(4):375-378
+    doi: 10.4103/0019-5413.55466
+    pmid: '19838388'
+    pmcid: PMC2762557
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC2762557/
+    source_license: Creative Commons Attribution License（PMCの掲載ページの表示）
+    legal_basis: B
+    source_class: OPEN
+    corroboration: SRC-7066（Shekarchi ら 2020。McMurray テスト・関節裂隙圧痛・Thessaly テストの比較）、SRC-7067（Blyth ら 2015。半月板の徒手検査はいずれも単独では精度が低く MRI の代替にならない）、TJ-064（Lachman テストの妥当性は既存カードを参照）、OS-044（半月板の治療は既存カードを参照）
+  uncertainty: 3点で一致を確認（検証メモ参照）。本文を読めたのはいずれも論文の全文（PMC）で、教科書は点に数えていない。各検査の感度・特異度は研究間でばらつきが大きく、3点で一致した数値はないため数値は書いていない。候補の題材のうち「固定の型」は、本文を読める資料では確かめられなかったため本カードの主張に含めていない（未解決事項参照）。
+  curriculum:
+    kokushi: 柔道整復師国試2022 柔道整復理論 各論・軟部組織損傷
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/JT2_judo_therapy.md から（新形式。legal_basis・source_class は原本の値）
+- id: JS-005
+  domain: JS
+  subdomain: 軟部組織損傷各論（頸椎捻挫）
+  assertion:
+    plain_statement_ja: 頸椎捻挫（外傷性頸部症候群、むち打ち関連障害）の診察では、まず骨折・脱臼、脊髄・神経根の障害、血管損傷といった重大な病態がないかを確かめる。重大な病態が除外できたら、頸部の症状のみのもの（グレードI）、可動域の低下や圧痛などの筋骨格系の所見を伴うもの（グレードII）、神経学的所見を伴うもの（グレードIII）に分けて捉え、骨折・脱臼を伴うもの（グレードIV）は救急の対応につなげる。施術は、経過はおおむね良好であることを説明して安心させ、活動と運動を保つことを基本とし、手技療法や運動などを組み合わせた多面的なケアを進める。頸椎カラーは勧められない。受診のたびに状態を確かめ直し、悪化や回復の遅れがないかを確認する。
+    condition:
+      region: 日本
+      対象: 柔道整復師の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-7069
+    source: 'Côté P, Wong JJ, Sutton D, Shearer HM, Mior S, Randhawa K, et al. Management of neck pain and associated disorders: A clinical practice guideline from the Ontario Protocol for Traffic Injury Management (OPTIMa) Collaboration. Eur Spine J. 2016;25(7):2000-2022'
+    doi: 10.1007/s00586-016-4467-7
+    pmid: '26984876'
+    pmcid: null
+    url: null
+    source_license: © Springer-Verlag Berlin Heidelberg（CC表示なし）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: SRC-7068（Bussières ら 2016 の診療ガイドライン。手技療法・自己管理の助言・運動を組み合わせた多面的な進め方）、SRC-7070（IMMEX の頸部痛・むち打ちの臨床ガイドライン。グレードI〜IVの分け方、警告所見、画像の要否の判断）
+  uncertainty: 3点で一致を確認（検証メモ参照）。グレードの分け方は Quebec Task Force の分類に基づくもので、SRC-7070 の本文でI〜IVの定義を、SRC-7069・SRC-7068 でI〜IIIの扱いと重大な病態の除外を先に行う進め方を確かめた。頸椎カラーを勧めない点は SRC-7069 の推奨（グレードI〜II・IIIともカラーを提供しない）による。脊髄損傷の病態・診断そのものは医学カードを参照する。
+  curriculum:
+    kokushi: 柔道整復師国試2022 柔道整復理論 各論・軟部組織損傷
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/JT2_judo_therapy.md から（新形式。legal_basis・source_class は原本の値）

@@ -2,7 +2,7 @@
 
 [← 一覧に戻る](README.md)　更新：2026-12-06
 
-全 5 件のうち、監修済み 0 件。
+全 6 件のうち、監修済み 0 件。
 
 ## 関節可動域測定
 
@@ -75,6 +75,22 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AS-005&card_id=AS-005&version=cad22cebda)　（版 `cad22cebda`）
 
 **[ここまでの 1 件（AS-005）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20AS-005&cards=AS-005%20cad22cebda)**
+
+---
+
+## 痛みの評価
+
+### AS-007　下書き（出典の照合前）
+
+> 慢性疼痛の評価では、痛みの強さを一つのものさしだけで表すことは難しく、強さ以外の面も合わせて把握する。強さの自己報告のものさしには、数値で答える NRS、直線上の位置で示す VAS、言葉の段階で答える VRS、顔の表情の絵から選ぶ FPS-R などがあり、慢性疼痛診療ガイドライン（2021）は、強さだけでなく日常生活の支障、心理状態、痛みの受け止め方などについても評価票を用意し、目的に応じて組み合わせて使うとする。強さの一次元的な評価では NRS が感度と簡便さから使いやすいとされ、VAS は高齢者では理解が難しく適切な結果が得られないことがあるとされる。あわせて、日常生活動作と生活の質、心理社会的な面の評価も行い、痛みの軽減だけを目標にしない包括的な把握が望ましいとされる。
+
+- 条件：region: 日本／対象: 理学療法士の学生
+- 不確実性：出典内の位置：B．診断・評価の CQ B-7（評価票は痛みの強さや性質に加え、日常生活支障度、心理状態、痛みの認知などの評価票があり目的に応じて使う。一つの評価票で痛みを表すことは困難）、CQ B-8 と表 B-3（強さの尺度として VAS、NRS、VRS、FPS-R。NRS は筆記具が不要で一次元評価では最も使用しやすいとされるシステマティックレビューの紹介、VAS は高齢者で理解が難しく適切な結果が得られないことがある、強さだけでなく他の評価項目と合わせた包括的な評価が望ましい）、CQ B-10（ADL と QOL の評価）、CQ B-11（心理社会的評価）で本文を確認した。本ガイドラインは厚生労働省の政策研究班の監修による研究班の著作物のため RESTRICTED とし、数値と方向性だけを自作の文で記した。NRS の臨床的に重要な変化の最小量など個別の数値は、対象疾患によって値が異なるため本カードでは扱わない。本ガイドラインは成人の慢性疼痛（がん性疼痛を除く）を対象とする。
+- 出典：厚生労働行政推進調査事業費補助金（慢性の痛み政策研究事業）「慢性疼痛診療システムの均てん化と痛みセンター診療データベースの活用による医療向上を目指す研究」研究班（監修）、慢性疼痛診療ガイドライン作成ワーキンググループ（編）. 慢性疼痛診療ガイドライン. 真興交易医書出版部. 2021　[リンク](http://paincenter.gloomy.jp/paincenter/wp-content/uploads/2022/02/chronicpaintreatmentguide2021j.pdf)（区分 RESTRICTED）
+- 出題基準：PT国試R6 理学療法評価学 心身機能、身体構造　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AS-007&card_id=AS-007&version=a04ffea1b7)　（版 `a04ffea1b7`）
+
+**[ここまでの 1 件（AS-007）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20AS-007&cards=AS-007%20a04ffea1b7)**
 
 ---
 

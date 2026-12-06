@@ -2,7 +2,7 @@
 
 [← 一覧に戻る](README.md)　更新：2026-12-06
 
-全 4 件のうち、監修済み 0 件。
+全 6 件のうち、監修済み 0 件。
 
 ## 作業療法の定義
 
@@ -42,7 +42,27 @@
 - 出題基準：OT国試R6 専門分野 基礎作業療法学 作業療法学の基礎　コアカリ：－
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20OP-003&card_id=OP-003&version=4e22158758)　（版 `4e22158758`）
 
-**[ここまでの 2 件（OP-002〜OP-003）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20OP-002%E3%80%9COP-003&cards=OP-002%2011916742c4%0AOP-003%204e22158758)**
+### OP-005　下書き（出典の照合前）
+
+> カナダ作業遂行・参加モデル（CMOP-E）は、カナダの作業療法で用いられるモデルで、作業遂行と作業への参加（エンゲージメント）を、人、環境、作業の3つの要素が互いに影響し合う動的な相互作用の結果として捉える。人（パーソン）は認知的、情緒的、身体的の3つの遂行要素からなり、その中心に精神性（スピリチュアリティ）が置かれる。作業はセルフケア、生産活動、レジャーに分けられ、環境は文化的、制度的、物理的、社会的の要素を含む。2007年に、それまでのカナダ作業遂行モデル（CMOP）に、作業を実際に行うことだけでなく作業へ関わること（参加）の視点が加わり、CMOP-Eとなった。このモデルに対応する評価として、カナダ作業遂行測定（COPM）がある。
+
+- 条件：region: 日本／対象: 作業療法士の学生
+- 不確実性：出典内の位置：同書の CMOP-E の章（Polatajko・Townsend・Craik、pp. 22-36。人は認知的・情緒的・身体的要素と中心の精神性、作業はセルフケア・生産活動・レジャー、環境は文化的・制度的・物理的・社会的要素、2007年に参加の視点が加わり CMOP-E となった経緯）。モデルの構成の確認は、本文を読める独立した論文2点（SRC-6801 の本文、SRC-6802 の本文）でも同じ内容であることを確かめた。同書には2013年の第2版がある。COPM の原著は SRC-6005（第1陣 OE-001 の主出典）で、本カードでは関連参照にとどめ、裏づけの点には数えていない。モデルの図は写していない。
+- 出典：Townsend EA, Polatajko HJ. Enabling Occupation II: Advancing an Occupational Therapy Vision for Health, Well-being, & Justice through Occupation. Ottawa: CAOT Publications ACE; 2007（区分 RESTRICTED）
+- 出題基準：OT国試R6 専門分野 I 基礎作業療法学 3 作業療法学の基礎　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20OP-005&card_id=OP-005&version=8bbb74f50b)　（版 `8bbb74f50b`）
+
+### OP-006　下書き（出典の照合前）
+
+> 作業療法介入プロセスモデル（OTIPM）は、Fisher が提唱した作業療法の過程のモデルで、クライエント中心、トップダウン、作業に基づく実践を行うための推論の枠組みである。過程は、評価と目標設定、介入、再評価の3つの局面からなる。評価と目標設定では、治療的な関係を築き、本人の語る強みと作業遂行上の問題を把握したうえで、実際の課題遂行を観察して遂行分析を行い、うまくいっていない遂行を特定し、その原因を解釈して、本人中心の目標を立てる。介入では、代償的、教育・指導、獲得的、回復的の4つのアプローチから選び、作業に基づく介入を計画して行う。再評価では、作業遂行の質と満足度がどう変わったかを確かめ、問題が残れば評価の局面に戻る。
+
+- 条件：region: 日本／対象: 作業療法士の学生
+- 不確実性：出典内の位置：同書のモデルの提示部分（3局面の構成、評価での課題遂行の観察と遂行分析、介入の4アプローチ、再評価）。3局面と介入アプローチの内容確認は、本文を読める独立した論文2点（SRC-6804、SRC-6805）でも同じ内容であることを確かめた。モデルの原型は Fisher の1998年の講演にさかのぼるとされ、成書としての提示は2009年版による。Fisher と Jones による改訂版の成書（2019年、Marterella との共著）があるが、本カードの出典は2009年版とした。モデルの図式は写していない。
+- 出典：Fisher AG. Occupational Therapy Intervention Process Model: A Model for Planning and Implementing Top-down, Client-centered, and Occupation-based Interventions. Fort Collins, CO: Three Star Press; 2009（区分 RESTRICTED）
+- 出題基準：OT国試R6 専門分野 I 基礎作業療法学 3 作業療法学の基礎　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20OP-006&card_id=OP-006&version=912fbb4fee)　（版 `912fbb4fee`）
+
+**[ここまでの 4 件（OP-002〜OP-006）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20OP-002%E3%80%9COP-006&cards=OP-002%2011916742c4%0AOP-003%204e22158758%0AOP-005%208bbb74f50b%0AOP-006%20912fbb4fee)**
 
 ---
 

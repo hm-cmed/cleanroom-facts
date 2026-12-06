@@ -1,0 +1,336 @@
+- id: JF-006
+  domain: JF
+  subdomain: 骨折各論
+  assertion:
+    plain_statement_ja: 肋骨骨折の診察では、骨折部の限局した圧痛、深呼吸や咳で強まる疼痛、皮下出血や軋轢音の有無を確かめ、あわせて呼吸の状態と血中酸素飽和度を観察する。複数の肋骨が折れて胸壁の一部が呼吸と逆の動きをする（奇異性運動）場合はフレイルチェストを疑う。単純X線では見逃されることがあるため、画像ではCTが最も骨折を捉えやすいとされる。肋骨骨折は整復や胸郭の締め付けによる固定の対象ではなく、保存療法の中心は呼吸を妨げないように痛みを抑えることであり、胸壁が不安定な場合の手術的な固定は医師が判断する。柔道整復では、所見と呼吸状態の確認を行い、呼吸の異常や多発骨折が疑われる場合は医師の診察につなげる。
+    condition:
+      region: 日本
+      対象: 柔道整復師の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-7020
+    source: 'Franssen AJPM, et al. Treatment of traumatic rib fractures: an overview of current evidence and future perspectives. J Thorac Dis. 2024'
+    doi: 10.21037/jtd-23-1832
+    pmid: '39268098'
+    pmcid: PMC11388240
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11388240/
+    source_license: CC BY-NC-ND 4.0
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration:
+    - SRC-7021
+    - SRC-7022
+  uncertainty: 3点で一致を確認：SRC-7020（J Thorac Dis 2024、本文）で、単純X線で約半数が見逃されること、CTが最も実用的で感度が高いこと、フレイルチェストや胸壁不安定では手術的固定が適応になり得ること、保存療法の中心が鎮痛であることを確認した。SRC-7021（Trauma Surg Acute Care Open 2024、本文）で、運動・咳・深呼吸で痛みが強まること、呼吸への影響と酸素飽和度の確認、画像（X線・CT）による診断を確認した。SRC-7022（J Am Osteopath Acad Orthop 2023、本文）で、限局した圧痛・皮下出血・軋轢音、フレイルチェストの奇異性運動、CTが検出の標準であることを確認した。柔道整復の教科書にある胸郭の固定帯（バストバンド等）による固定の型は、本文を読めた資料では裏づけられなかったため主張に入れていない。SRC-7022 は PubMed 収載を確認できなかったため PMID は null とした。
+  curriculum:
+    kokushi: 柔道整復師国試2022 必修 定型的損傷／柔道整復理論 各論・骨折
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/JT2_judo_therapy.md から（新形式。legal_basis・source_class は原本の値）
+- id: JF-007
+  domain: JF
+  subdomain: 骨折各論
+  assertion:
+    plain_statement_ja: 上腕骨近位部骨折（外科頸を含む）の診察では、受傷のいきさつ（転倒して手や肘をついたかを含む）と肩の疼痛・腫脹・皮下出血を確かめ、皮膚の状態と肩関節脱臼の合併の有無を観察する。神経・血管の確認では、外科頸の近くを通る腋窩神経（三角筋の収縮と肩の外側の感覚）を中心に、腕神経叢の症状と末梢の脈拍を確かめて記録する。画像は肩の複数の方向のX線が基本で、骨折の形が複雑な場合はCTが助けになる。転位の小さい骨折では、三角巾やスリングで短期間固定する保存療法が基本となり、開放骨折、血管損傷、脱臼を伴う骨折などは医師による手術の判断につなげる。
+    condition:
+      region: 日本
+      対象: 柔道整復師の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-7023
+    source: 'Widnall JC, et al. Proximal Humeral Fractures: A Review of Current Concepts. Open Orthop J. 2013'
+    doi: 10.2174/1874325001307010361
+    pmid: '24082976'
+    pmcid: PMC3785034
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC3785034/
+    source_license: CC BY-NC 3.0
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration:
+    - SRC-7024
+    - SRC-7025
+  uncertainty: 3点で一致を確認：SRC-7023（Open Orthop J 2013、本文）で、受傷機転の聴取、皮膚の状態、脱臼合併の臨床所見、神経血管状態（腋窩神経・腕神経叢）の記録、転位の小さい骨折へのスリング様の短期間固定による保存療法、開放骨折・血管損傷・脱臼合併が手術適応の判断材料になることを確認した。SRC-7024（Cureus 2024、本文）で、評価は神経・血管の確認（特に腋窩神経）が要ること、画像は複数の標準方向が基本で複雑な場合に追加の画像を用いること、安定した骨折は保存療法の対象になることを確認した。SRC-7025（Orthop Res Rev 2023、本文）で、三角筋の働きに注目した腋窩神経の確認、末梢脈拍の触知、X線の複数方向（正面・Y・腋窩方向）とCTの位置づけ、転位の小さい高齢者ではスリング固定による非手術療法が基本になることを確認した。外転型・内転型といった型ごとの整復・固定の肢位は、本文を読めた資料で確認できなかったため主張に入れていない。
+  curriculum:
+    kokushi: 柔道整復師国試2022 必修 定型的損傷／柔道整復理論 各論・骨折
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/JT2_judo_therapy.md から（新形式。legal_basis・source_class は原本の値）
+- id: JF-008
+  domain: JF
+  subdomain: 骨折各論
+  assertion:
+    plain_statement_ja: 上腕骨骨幹部骨折の診察では、疼痛・腫脹・変形と皮膚の損傷の有無を確かめ、橈骨神経の働き（手関節と手指の伸展）と橈骨・尺骨動脈の拍動を確認して記録する。橈骨神経の確認は、整復や固定などの操作の前後でも繰り返す。画像は上腕骨の正面・側面のX線が基本である。固定は、はじめにU字型の副子や肘上までのギプスで固定し、その後に機能的装具へ移る保存的な進め方が用いられる。遠位部骨折では、肘の正面・側面のX線に加えて、関節内の粉砕が疑われる場合はCTで骨折の形を確かめ、尺骨神経の症状の有無を記録する。遠位部骨折の非手術的な固定は転位のない・小さいものに限られ、多くは医師による手術の判断につなげる。
+    condition:
+      region: 日本
+      対象: 柔道整復師の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-7026
+    source: Gallusser N, Barimani B, Vauclair F. Humeral shaft fractures. EFORT Open Rev. 2021
+    doi: 10.1302/2058-5241.6.200033
+    pmid: '33532084'
+    pmcid: PMC7845564
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7845564/
+    source_license: CC BY-NC 4.0
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration:
+    - SRC-7027
+    - SRC-7028
+    - SRC-7029
+  uncertainty: 骨幹部は2点、遠位部は2点で一致を確認し、神経確認を操作の前後で行う点は骨幹部の資料で確かめた。SRC-7026（EFORT Open Rev 2021、本文）で、疼痛・腫脹・変形、皮膚の確認、橈骨神経機能の記録と操作前後の再確認、橈骨・尺骨動脈の拍動、正面・側面X線、初期のU字副子・肘上ギプスから機能的装具へ進む保存療法の流れを確認した。SRC-7027（Emerg Med J 2007、本文）で、U字副子と機能的装具のどちらも骨幹部骨折の固定に用いられることを確認した。遠位部は SRC-7028（Open Orthop J 2017、本文）で、X線とCT（3次元再構成）による評価、非手術療法は転位のないもの等に限られ一時的な副子固定にとどまることを確認し、SRC-7029（JSES Rev Rep Tech 2024、本文）で、肘の正面・側面X線、関節内粉砕へのCT、非手術療法は安定して転位の小さいものに限られること、尺骨神経への配慮が治療上の論点になることを確認した。三角筋付着部より近位・遠位で固定肢位を変えるといった教科書の型は、本文を読めた資料で確認できなかったため主張に入れていない。橈骨神経障害の病態そのものは医学カード（末梢神経損傷の既存カード）を参照する範囲とし、本カードでは確認の進め方に限った。
+  curriculum:
+    kokushi: 柔道整復師国試2022 必修 定型的損傷／柔道整復理論 各論・骨折
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/JT2_judo_therapy.md から（新形式。legal_basis・source_class は原本の値）
+- id: JF-009
+  domain: JF
+  subdomain: 骨折各論
+  assertion:
+    plain_statement_ja: 前腕骨骨幹部骨折の診察では、受傷のいきさつと、疼痛・腫脹・変形、前腕の回内・回外の制限を確かめ、皮膚の損傷、神経・血管の状態、前腕の区画の張りを観察する。橈骨と尺骨は輪の関係にあるため、一方の骨折を見つけても、肘関節と手関節を含めてもう一方の骨折や脱臼がないかを確かめる。尺骨の近位の骨折に橈骨頭の脱臼を伴うものがMonteggia骨折脱臼、橈骨の遠位寄りの骨幹部骨折に遠位橈尺関節の脱臼を伴うものがGaleazzi骨折脱臼である。応急の固定にはシュガートング副子が用いられ、両骨の骨幹部骨折は成人では手術による整復・固定の判断につなげることが多い。尺骨骨幹部の単独骨折では、転位や角度が小さいものは副子や装具による保存的な固定で扱われることがある。
+    condition:
+      region: 日本
+      対象: 柔道整復師の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-7030
+    source: Patel DS, Statuta SM, Ahmed N. Common Fractures of the Radius and Ulna. Am Fam Physician. 2021
+    doi: null
+    pmid: '33719378'
+    pmcid: null
+    url: http://aafp.org/afp/2021/0315/p345.pdf
+    source_license: © American Academy of Family Physicians（CC表示なし）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration:
+    - SRC-7031
+    - SRC-7032
+  uncertainty: 3点で一致を確認：SRC-7030（Am Fam Physician 2021、本文）で、受傷機転（手をついた転倒、尺骨骨幹部への直達外力）、神経血管障害や皮膚損傷の確認、X線2方向による評価、両骨骨幹部の骨折は整復後にシュガートング副子で固定し手術につなげること、尺骨骨幹部の単独骨折は転位・角度の程度で固定か手術かを分けることを確認した。SRC-7031（Cureus 2020、本文）で、Galeazzi骨折脱臼の定義（橈骨遠位寄りの骨幹部骨折と遠位橈尺関節脱臼）、診察での変形・腫脹・圧痛と神経血管の確認、X線は手関節・前腕・肘を含めることを確認した。SRC-7032（J Orthop Case Rep 2018、本文と文献レビュー）で、Monteggia骨折脱臼の定義（尺骨近位の骨折と橈骨頭脱臼）、見落としを避けるため手関節と肘を含む前腕全体のX線が要ることを確認した。転位や角度の具体的な数値の基準は SRC-7030 にしか出ないため、3点で一致した数値として主張に入れていない。前腕の回旋を保つ整復の型は、本文を読めた資料で確認できなかったため主張に入れていない。
+  curriculum:
+    kokushi: 柔道整復師国試2022 必修 定型的損傷／柔道整復理論 各論・骨折
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/JT2_judo_therapy.md から（新形式。legal_basis・source_class は原本の値）
+- id: JF-010
+  domain: JF
+  subdomain: 骨折各論
+  assertion:
+    plain_statement_ja: 手の骨折の診察では、受傷のいきさつを聞き、健側と比べて変形・回旋のずれ・腫脹を観察し、腱の働きと神経・血管の状態（毛細血管の再充満や感覚を含む）を確かめる。手根骨では舟状骨骨折が代表的で、手をついて転倒したあとの解剖学的嗅ぎタバコ窩の圧痛や母指への軸圧で痛む場合は、X線で骨折が写らなくても母指を含む副子（母指スパイカ）で固定して経過を確かめる。中手骨頸部の骨折（第5中手骨に多いボクサー骨折）では、拳による皮膚の損傷と回旋のずれを確認し、転位のないものは尺側の溝型副子や隣の指と一緒に固定するバディテーピングで固定する。指骨の骨折では、爪の向きと指を曲げたときの指尖の向きで回旋のずれを確かめ、転位のない関節外骨折は副子やバディテーピングで固定し、整復のあとはX線で位置を確かめる。
+    condition:
+      region: 日本
+      対象: 柔道整復師の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-7033
+    source: 'Tysver T, Jawa A. In Brief: Fractures in Brief: Scaphoid Fractures. Clin Orthop Relat Res. 2010'
+    doi: 10.1007/s11999-010-1261-4
+    pmid: '20162385'
+    pmcid: PMC2919863
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC2919863/
+    source_license: © The Association of Bone and Joint Surgeons（CC表示なし）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration:
+    - SRC-7034
+    - SRC-7035
+    - SRC-7036
+  uncertainty: 部位ごとに2点以上、全体で4点の一致を確認：舟状骨は SRC-7033（Clin Orthop Relat Res 2010、本文）で、手をついた転倒で評価すること、嗅ぎタバコ窩の圧痛と母指への軸圧痛が手がかりになること、X線で写らず臨床的に疑わしい場合は短腕の母指スパイカ副子・ギプスで固定して再検査すること、転位のない骨折は固定の対象になることを確認し、SRC-7036（Can Fam Physician 2013、本文）でも、嗅ぎタバコ窩の圧痛・母指の軸圧、母指スパイカ副子による固定と後日のX線での再確認が一致した。中手骨は SRC-7034（Cureus 2020、本文）で、ボクサー骨折の受傷の形、皮膚損傷・神経血管・回旋の確認、X線3方向、転位のないものへの尺側溝型副子とバディテーピングを確認した。指骨は SRC-7035（Curr Rev Musculoskelet Med 2017、本文）で、軟部組織・神経血管・腱機能の確認、爪の向きと指尖の向きによる回旋の評価、転位のない関節外骨折への副子・バディテーピングを確認し、SRC-7036 でも手の診察の進め方（健側との比較、回旋変形、整復と固定、整復後のX線確認）が一致した。固定肢位の角度の数値は SRC-7034 にしか出ないため主張に入れていない。中手骨頸部骨折で手関節を伸展位に固定するといった教科書・国家試験の型は、今回の論文の範囲では「MP関節屈曲位・IP関節伸展位」の考え方までしか確認できなかったため、その範囲に限った。
+  curriculum:
+    kokushi: 柔道整復師国試2022 必修 定型的損傷／柔道整復理論 各論・骨折
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/JT2_judo_therapy.md から（新形式。legal_basis・source_class は原本の値）
+- id: JF-011
+  domain: JF
+  subdomain: 骨折各論
+  assertion:
+    plain_statement_ja: 大腿骨骨折の診察では、近位部骨折と骨幹部骨折を分けてみる。近位部骨折は高齢者の転倒で生じることが多く、股関節部の疼痛と荷重できないことが代表的で、患肢が短縮して外旋位をとることがある。骨幹部骨折を含む長管骨の骨折では、受傷後の経過の中で、呼吸の異常、意識や精神状態の変化、点状出血といった脂肪塞栓症候群を疑う所見が現れることがあるため、患部だけでなく呼吸と意識の状態も繰り返し確かめ、これらを疑う所見があれば直ちに医師の診察につなげる。
+    condition:
+      region: 日本
+      対象: 柔道整復師の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-7040
+    source: 'Maffulli N, Aicale R. Proximal Femoral Fractures in the Elderly: A Few Things to Know, and Some to Forget. Medicina (Kaunas). 2022;58(10):1314'
+    doi: 10.3390/medicina58101314
+    pmid: '36295475'
+    pmcid: PMC9612001
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9612001/
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration:
+    - SRC-7041
+    - SRC-7042
+  uncertainty: 3点で一致を確認：近位部骨折の所見（股関節痛、荷重不能、患肢の短縮と外旋）は SRC-7040 の Diagnosis の節で本文確認した。脂肪塞栓症候群の3徴（呼吸障害、神経症状、点状出血の皮膚所見）と、長管骨骨折後に現れることは SRC-7041 と SRC-7042 の本文で一致を確認した。発症時期の数値（受傷後何時間か）は資料間で表記に幅があるため書いていない。大腿骨近位部骨折の術後リハビリテーションは MS-001、骨粗鬆症は BD-001〜006 を参照する。柔道整復の固定の型は、本文を読める資料で裏づけられなかったため書いていない。
+  curriculum:
+    kokushi: 柔道整復師国試2022 必修 定型的損傷／柔道整復理論 各論・骨折
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/JT2_judo_therapy.md から（新形式。legal_basis・source_class は原本の値）
+- id: JF-012
+  domain: JF
+  subdomain: 骨折各論
+  assertion:
+    plain_statement_ja: 下腿骨（脛骨・腓骨）骨折の診察では、骨折部の所見に加えて、急性コンパートメント症候群を疑う所見を繰り返し確かめる。損傷に釣り合わない強い疼痛、区画内の筋を他動的に伸ばしたときの疼痛、張った腫脹が手がかりであり、痛みがないことだけでは否定できない。脈拍の消失は遅れて現れる所見とされる。これらを疑えば、固定を締め直すなどの応急の対応にとどめず、直ちに医師の診察につなげる。固定では腓骨頭の周囲など神経が圧迫されやすい部位に注意し、固定の後も同じ確認を繰り返す。
+    condition:
+      region: 日本
+      対象: 柔道整復師の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-7043
+    source: Aleisawi H, Alsager G, Pasha A. Is It Compartment Syndrome? Two Case Reports and Literature Review. Cureus. 2021;13(10):e19083
+    doi: 10.7759/cureus.19083
+    pmid: '34824949'
+    pmcid: PMC8610431
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8610431/
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration:
+    - SRC-7044
+    - SRC-7045
+    - SRC-6214
+  uncertainty: 3点で一致を確認：急性コンパートメント症候群の手がかり（釣り合わない疼痛、他動伸張時の疼痛、張った区画、脈拍消失は遅い所見、痛みの欠如では否定できないこと）は SRC-7043、SRC-7044、SRC-7045 の本文で一致を確認した。区画内圧の数値の閾値は資料間で扱いが異なるため書いていない。固定に関する裏づけ（1点）：国家試験第31回 午前 問35（下腿骨骨幹部骨折の固定を問う問題）で、金属副子固定では腓骨頭周囲に綿花を当てることが正しい側の選択肢とされていることを確認した。厚生労働省の第31回合格発表ページでは、採点除外等の取扱いは午前第123問・午後第57問・第69問であり、午前問35は対象外であることを確認した（2026-12-07）。問題文は写していない。固定の範囲や肢位の詳細は国試の1点だけでは3点に届かないため書いていない。
+  curriculum:
+    kokushi: 柔道整復師国試2022 必修 定型的損傷／柔道整復理論 各論・骨折
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/JT2_judo_therapy.md から（新形式。legal_basis・source_class は原本の値）
+- id: JF-013
+  domain: JF
+  subdomain: 骨折各論
+  assertion:
+    plain_statement_ja: 足関節（果部）骨折の診察では、受傷の経過（足の位置と加わった力の向き）、皮膚と軟部組織の状態、神経・血管の状態を確かめ、骨折に関わる果の数と靱帯結合の損傷の有無から関節の安定性を評価する。分類では、受傷時の足の位置と力の向きで分ける Lauge-Hansen 分類と、腓骨骨折の高さと靱帯結合との関係で分ける Danis-Weber 分類が用いられる。内側の構造（三角靱帯）の損傷の有無は安定性の判断で重要であり、不安定な骨折や複雑な骨折では画像による詳しい評価につなげる。
+    condition:
+      region: 日本
+      対象: 柔道整復師の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-7046
+    source: 'Lampridis V, Gougoulias N, Sakellariou A. Stability in ankle fractures: Diagnosis and treatment. EFORT Open Rev. 2018;3(5):294-303'
+    doi: 10.1302/2058-5241.3.170057
+    pmid: '29951269'
+    pmcid: PMC5994620
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5994620/
+    source_license: CC BY-NC 4.0
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration:
+    - SRC-7047
+    - SRC-7048
+  uncertainty: 3点で一致を確認：Lauge-Hansen 分類（足の位置を先に、力の向きを後に表す）と Danis-Weber 分類（腓骨骨折の高さ）の枠組みは SRC-7046、SRC-7047、SRC-7048 の本文で一致を確認した。診察で受傷機序、皮膚・軟部組織、神経血管の状態を確かめる点は SRC-7047 の Clinical Examination の節、安定性で内側構造（三角靱帯）の完全性が重要である点と複雑な骨折では CT による評価が要る点は SRC-7046 の本文で確認した。分類の各型の細目は資料間で段階の数え方に差があるため書いていない。足関節捻挫の診察は JS-002 を参照する。柔道整復の整復・固定の型は、本文を読める資料で裏づけられなかったため書いていない。
+  curriculum:
+    kokushi: 柔道整復師国試2022 必修 定型的損傷／柔道整復理論 各論・骨折
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/JT2_judo_therapy.md から（新形式。legal_basis・source_class は原本の値）
+- id: JF-014
+  domain: JF
+  subdomain: 骨折各論
+  assertion:
+    plain_statement_ja: 小児の骨折は成人と異なる特徴をもつ。小児の骨はしなやかで、骨の片側の皮質だけが折れて反対側が曲がる青枝（若木）骨折や、皮質が圧縮されて膨らむ隆起（座屈）骨折のような不完全骨折が生じる。長管骨の端には成長軟骨板（骨端線・成長板）があり、靱帯より弱いため、捻挫と思われる外傷でも成長板の損傷であることがある。成長板の損傷は Salter-Harris 分類で分けられ、成長板と骨幹端を通る型が最も多い。成長板を横切る損傷では成長障害のおそれがあるため、経過の観察と医師の診察につなげる判断が重要になる。小児では骨膜が厚く、骨折後の変形が成長とともに矯正されるリモデリングの力が大きいが、回旋の変形は矯正されにくい。
+    condition:
+      region: 日本
+      対象: 柔道整復師の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-7049
+    source: 'Dunoski B. Imaging the Pediatric Athlete: Acute and Stress Skeletal Injuries. Mo Med. 2018;115(4):362-367'
+    doi: null
+    pmid: '30228766'
+    pmcid: PMC6140258
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6140258/
+    source_license: ライセンス表示を確認できず（雑誌論文、PMC 収載）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration:
+    - SRC-7050
+    - SRC-7051
+  uncertainty: 3点で一致を確認：不完全骨折（青枝骨折、隆起骨折、塑性変形）の生じ方は SRC-7049 の本文で確認した。Salter-Harris 分類の型の分け方と、成長板と骨幹端を通るII型が最も多いことは SRC-7049 の本文で確認した。成長板が周囲の成熟した骨より弱いこと、厚い骨膜とリモデリングの力は SRC-7051 の本文で、リモデリングは年齢が低いほど大きく、回旋変形の矯正は臨床的にほとんど期待できないことは SRC-7050 の本文で確認した。変形の許容範囲の数値（角度など）は部位と年齢で異なり、3点で一致した値として書ける範囲を超えるため書いていない。
+  curriculum:
+    kokushi: 柔道整復師国試2022 柔道整復理論 各論・骨折
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/JT2_judo_therapy.md から（新形式。legal_basis・source_class は原本の値）
