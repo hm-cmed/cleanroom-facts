@@ -1,0 +1,70 @@
+- id: JU-001
+  domain: JU
+  subdomain: 定義と業務の範囲
+  assertion:
+    plain_statement_ja: 柔道整復師とは、厚生労働大臣の免許を受けて、柔道整復を業とする者をいう（柔道整復師法第2条）。医師である場合を除き、柔道整復師でなければ業として柔道整復を行うことはできず（第15条）、外科手術を行ったり、薬品を投与し、若しくはその指示をする等の行為は行えない（第16条）。脱臼又は骨折の患部に施術をするときは、応急手当をする場合を除き、医師の同意を得なければならない（第17条）。療養費の支給対象となる施術は、急性又は亜急性の外傷性の骨折、脱臼、打撲、捻挫、挫傷（肉ばなれ）等に対するものである。
+    condition:
+      region: 日本
+      対象: 柔道整復師の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-5456
+    source: 柔道整復師法（昭和45年法律第19号、現行法）
+    doi: null
+    pmid: null
+    pmcid: null
+    url: https://www.mhlw.go.jp/web/t_doc?dataId=80148000&dataType=0&pageNo=1
+    source_license: 法令（著作権法13条により権利の目的とならない）
+    legal_basis: C
+    source_class: GOV_JP
+    corroboration: SRC-6201（厚生労働省「柔道整復に係る療養費の概要」。療養費の支給対象の範囲）、SRC-6200（出題基準2022年版 必修1、柔道整復理論（総論）1 業務）
+  uncertainty: 出典内の位置：柔道整復師法 第2条（定義）、第15条（業務の独占）、第16条（禁止行為）、第17条（医師の同意）。条文は厚生労働省の法令データベースに掲載された現行条文で確認した（2026-12-06）。療養費の対象範囲は厚生労働省「柔道整復に係る療養費の概要」（社会保障審議会医療保険部会参考資料、平成26年3月18日）による。e-Gov 法令検索の現行ページは SRC-5456（柔道整復師法）の登録 URL を参照した。
+  curriculum:
+    kokushi: 柔道整復師国試2022 必修1 柔道整復師のプロフェッショナリズム／柔道整復理論（総論）1 業務
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-06'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/JT1a_judo_therapy_primary.md から（新形式。legal_basis・source_class は原本の値）
+- id: JU-002
+  domain: JU
+  subdomain: 職業倫理
+  assertion:
+    plain_statement_ja: 日本柔道整復師会の柔道整復師倫理綱領（昭和62年6月14日制定）は、柔道整復師の職業倫理として、職務に誇りと責任をもち仁慈の心をもって人々への奉仕に努めること、柔道精神を涵養し人格の陶冶に努めること、相互に尊敬と協力に努め、法を守って業務を遂行すること、学問を尊重し技術の向上に努め、患者に真摯な態度と誠意をもって接すること、業務上知りえた秘密を厳守し、人種・信条・性別・社会的地位などにかかわらず患者の回復に全力を尽くすこと、の5項目を掲げる。秘密を守ることは、柔道整復師法第17条の2でも、正当な理由がなく業務上知り得た人の秘密を漏らしてはならない法的義務として定められている。
+    condition:
+      region: 日本
+      対象: 柔道整復師の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-6202
+    source: 日本柔道整復師会. 柔道整復師倫理綱領（昭和62年6月14日制定）
+    doi: null
+    pmid: null
+    pmcid: null
+    url: null
+    source_license: 日本柔道整復師会の公表資料（CC 表示なし）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: SRC-6203（柔道整復学・理論編 改訂第7版 第I章2に「業務範囲とその心得および柔道整復師倫理綱領」を置く）、SRC-6205（社会保障制度と柔道整復師の職業倫理 第3編「職業倫理」）、SRC-5456（柔道整復師法 第17条の2、秘密保持の法的義務）
+  uncertainty: 3点で一致を確認：倫理綱領の全文は日本柔道整復師会の公式資料（同会65周年記念誌に収載）で確認した。これに加え、柔道整復学・理論編 改訂第7版（南江堂、2022年）が第I章2に綱領を収載すること、社会保障制度と柔道整復師の職業倫理（医歯薬出版、2019年）が第3編で職業倫理を扱うことを各書の目次で確認し、綱領が教育の標準として扱われる点で3点の一致を確かめた。教科書本文の頁対照は未実施で、頁は未確認。綱領の文面には説明と同意や他職種との連携の明示はないため、それらは本カードの主張に含めず、説明と同意は JD-003 で扱う。
+  curriculum:
+    kokushi: 柔道整復師国試2022 必修1 柔道整復師のプロフェッショナリズム（B 倫理・コミュニケーション、C 患者の権利）
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-06'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/JT1a_judo_therapy_primary.md から（新形式。legal_basis・source_class は原本の値）

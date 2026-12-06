@@ -43640,3 +43640,153 @@
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/RR1_rehabilitation_common.md の出典マスター表から
+- id: SRC-6200
+  legacy_id: null
+  title: 柔道整復研修試験財団 編. 柔道整復師国家試験出題基準 2022年版. 医歯薬出版. 2020年. ISBN 978-4-263-24089-2
+  citation: 柔道整復研修試験財団 編. 柔道整復師国家試験出題基準 2022年版. 医歯薬出版. 2020年. ISBN 978-4-263-24089-2
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 書籍（CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/JT1a_judo_therapy_primary.md の出典マスター表から
+- id: SRC-6201
+  legacy_id: null
+  title: 厚生労働省. 柔道整復に係る療養費の概要（社会保障審議会医療保険部会 参考資料、平成26年3月18日）
+  citation: 厚生労働省. 柔道整復に係る療養費の概要（社会保障審議会医療保険部会 参考資料、平成26年3月18日）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 政府標準利用規約（厚生労働省ホームページ）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/JT1a_judo_therapy_primary.md の出典マスター表から
+- id: SRC-6202
+  legacy_id: null
+  title: 日本柔道整復師会. 柔道整復師倫理綱領（昭和62年6月14日制定）
+  citation: 日本柔道整復師会. 柔道整復師倫理綱領（昭和62年6月14日制定）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 日本柔道整復師会の公表資料（CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/JT1a_judo_therapy_primary.md の出典マスター表から
+- id: SRC-6203
+  legacy_id: null
+  title: 全国柔道整復学校協会 監修、全国柔道整復学校協会教育支援委員会教科書部会 編. 柔道整復学・理論編 改訂第7版. 南江堂. 2022年. ISBN 978-4-524-23318-2
+  citation: 全国柔道整復学校協会 監修、全国柔道整復学校協会教育支援委員会教科書部会 編. 柔道整復学・理論編 改訂第7版. 南江堂. 2022年. ISBN 978-4-524-23318-2
+  doi: 10.15106/9784524233182
+  pmid: null
+  pmcid: null
+  license_note: 書籍（CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/JT1a_judo_therapy_primary.md の出典マスター表から
+- id: SRC-6205
+  legacy_id: null
+  title: 全国柔道整復学校協会 監修、五十嵐公・長尾淳彦・前田和彦 著. 社会保障制度と柔道整復師の職業倫理. 医歯薬出版. 2019年. ISBN 978-4-263-24161-5
+  citation: 全国柔道整復学校協会 監修、五十嵐公・長尾淳彦・前田和彦 著. 社会保障制度と柔道整復師の職業倫理. 医歯薬出版. 2019年. ISBN 978-4-263-24161-5
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 書籍（CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/JT1a_judo_therapy_primary.md の出典マスター表から
+- id: SRC-6221
+  legacy_id: null
+  title: 公益社団法人全国柔道整復学校協会 監修、同協会・教科書委員会 編. 柔道整復学・実技編 改訂第2版. 南江堂. 2012（ISBN 978-4-524-25034-9）
+  citation: 公益社団法人全国柔道整復学校協会 監修、同協会・教科書委員会 編. 柔道整復学・実技編 改訂第2版. 南江堂. 2012（ISBN 978-4-524-25034-9）
+  doi: 10.15106/9784524250349
+  pmid: null
+  pmcid: null
+  license_note: 書籍（南江堂）、CC 表示なし
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/JT1a_judo_therapy_primary.md の出典マスター表から
+- id: SRC-6260
+  legacy_id: null
+  title: 柔道整復師法施行規則（平成2年厚生省令第20号、現行法）
+  citation: 柔道整復師法施行規則（平成2年厚生省令第20号、現行法）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 法令（著作権法13条により権利の目的とならない）
+  legacy_basis_tag: null
+  legal_basis: C
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/JT1a_judo_therapy_primary.md の出典マスター表から
+- id: SRC-6261
+  legacy_id: null
+  title: 厚生労働省. 柔道整復師等の施術にかかる療養費の取扱いについて（厚生労働省ホームページ）
+  citation: 厚生労働省. 柔道整復師等の施術にかかる療養費の取扱いについて（厚生労働省ホームページ）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 政府標準利用規約（厚生労働省ホームページ）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/JT1a_judo_therapy_primary.md の出典マスター表から
+- id: SRC-6262
+  legacy_id: null
+  title: 厚生労働省. 柔道整復師の施術に係る療養費について（平成22年5月24日 保発0524第2号、令和6年5月29日 保発0529第3号による改正までを反映した現行版）
+  citation: 厚生労働省. 柔道整復師の施術に係る療養費について（平成22年5月24日 保発0524第2号、令和6年5月29日 保発0529第3号による改正までを反映した現行版）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 政府標準利用規約（厚生労働省ホームページ）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/JT1a_judo_therapy_primary.md の出典マスター表から
+- id: SRC-6263
+  legacy_id: null
+  title: 厚生労働省. 柔道整復師の施術に係る療養費の受領委任を取扱う施術管理者の要件について（平成30年1月16日 保発0116第2号、令和6年2月21日 保発0221第2号による一部改正）
+  citation: 厚生労働省. 柔道整復師の施術に係る療養費の受領委任を取扱う施術管理者の要件について（平成30年1月16日 保発0116第2号、令和6年2月21日 保発0221第2号による一部改正）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 政府標準利用規約（厚生労働省ホームページ）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/JT1a_judo_therapy_primary.md の出典マスター表から
