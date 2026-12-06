@@ -1,0 +1,210 @@
+- id: KB-001
+  domain: KB
+  subdomain: 免許
+  assertion:
+    plain_statement_ja: 医師以外の者で、あん摩、マッサージ若しくは指圧、はり又はきゅうを業としようとする者は、それぞれ、あん摩マッサージ指圧師免許、はり師免許又はきゅう師免許を受けなければならない（第1条）。免許は、大学に入学することのできる者で、文部科学大臣の認定した学校または厚生労働大臣・都道府県知事の認定した養成施設において3年以上必要な知識及び技能を修得し、厚生労働大臣の行う国家試験に合格した者に対して、厚生労働大臣が与える（第2条）。免許は、試験に合格した者の申請により、各資格の名簿に登録することによって行われ、免許を与えたときは免許証が交付される（第3条の2、第3条の3）。心身の障害により業務を適正に行うことができない者、麻薬・大麻・あへんの中毒者、罰金以上の刑に処せられた者、業務に関し犯罪または不正の行為があった者には、免許を与えないことがある（第3条）。施術者が第3条各号のいずれかに該当するときは、厚生労働大臣は期間を定めて業務を停止し、または免許を取り消すことができ、免許を取り消された者でも、取消しの理由となった事項に該当しなくなったときなどは、再び免許（再免許）を与えることができる（第9条）。
+    condition:
+      region: 日本
+      対象: あはき3資格の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-5457
+    source: あん摩マツサージ指圧師、はり師、きゆう師等に関する法律（昭和22年法律第217号、現行法）
+    doi: null
+    pmid: null
+    pmcid: null
+    url: https://laws.e-gov.go.jp/law/322AC0000000217
+    source_license: 法令（著作権法13条により権利の目的とならない）
+    legal_basis: C
+    source_class: GOV_JP
+    corroboration: null
+  uncertainty: 出典内の位置：あはき法第1条（免許を受けなければならないこと）、第2条第1項（免許の資格要件）、第3条（免許を与えないことがある者）、第3条の2・第3条の3（名簿への登録による免許と免許証の交付）、第9条（業務の停止・免許の取消しと再免許）。依頼文は本カードの範囲を「第1条〜第3条」としたが、依頼文の列挙にある「免許の効力・取消し・再免許」は第9条の定めであるため、同条も含めた。視覚障害のある者の受験資格には附則第18条の2の特例があるが、本カードでは扱わない。条文は e-Gov 法令検索の収載版（令和5年5月11日時点）と厚生労働省掲載の本文で照合した（2026-12-06）。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-06'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/AM1a_anma_primary.md から（新形式。legal_basis・source_class は原本の値）
+- id: KB-002
+  domain: KB
+  subdomain: 禁止行為
+  assertion:
+    plain_statement_ja: 施術者は、外科手術を行うこと、薬品を投与すること、薬品の投与の指示をする等の行為をしてはならない（第4条）。また、何人も、第1条に掲げるもの（あん摩、マッサージ、指圧、はり、きゅう）を除くほか、医業類似行為を業としてはならない（第12条）。ただし、柔道整復を業とする場合については、柔道整復師法の定めるところによる。第12条に違反した者は、第13条の7第1項第4号により50万円以下の罰金に処される。
+    condition:
+      region: 日本
+      対象: あはき3資格の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-5457
+    source: あん摩マツサージ指圧師、はり師、きゆう師等に関する法律（昭和22年法律第217号、現行法）
+    doi: null
+    pmid: null
+    pmcid: null
+    url: https://laws.e-gov.go.jp/law/322AC0000000217
+    source_license: 法令（著作権法13条により権利の目的とならない）
+    legal_basis: C
+    source_class: GOV_JP
+    corroboration: null
+  uncertainty: 出典内の位置：あはき法第4条（外科手術、薬品投与等の禁止）、第12条（医業類似行為の禁止）、第13条の7第1項第4号（第12条違反の罰則）。第12条の禁止の対象は、最高裁判所の判決（昭和35年1月27日）により、人の健康に害を及ぼすおそれのある業務行為に限られると解されており、行政の指導もこの解釈に沿って行われている（総務省の行政評価資料などで確認）。この限定解釈は条文そのものではなく判例の解釈であるため、主張文には書かなかった。法律公布時から医業類似行為を業としていた届出者には第12条の2の経過措置があるが、本カードでは扱わない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-06'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/AM1a_anma_primary.md から（新形式。legal_basis・source_class は原本の値）
+- id: KB-003
+  domain: KB
+  subdomain: 広告の制限
+  assertion:
+    plain_statement_ja: あん摩業、マッサージ業、指圧業、はり業若しくはきゅう業またはこれらの施術所に関しては、何人も、いかなる方法によるを問わず、法律に掲げる事項以外の事項について広告をしてはならない（第7条第1項）。広告できる事項は、施術者である旨並びに施術者の氏名及び住所、第1条に規定する業務の種類、施術所の名称・電話番号及び所在の場所、施術日または施術時間、その他厚生労働大臣が指定する事項に限られる。第1号から第3号の事項について広告をする場合でも、その内容は、施術者の技能、施術方法または経歴に関する事項にわたってはならない（第7条第2項）。広告の制限に違反した者は、第13条の8第1号により30万円以下の罰金に処される。
+    condition:
+      region: 日本
+      対象: あはき3資格の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-5457
+    source: あん摩マツサージ指圧師、はり師、きゆう師等に関する法律（昭和22年法律第217号、現行法）
+    doi: null
+    pmid: null
+    pmcid: null
+    url: https://laws.e-gov.go.jp/law/322AC0000000217
+    source_license: 法令（著作権法13条により権利の目的とならない）
+    legal_basis: C
+    source_class: GOV_JP
+    corroboration: null
+  uncertainty: 出典内の位置：あはき法第7条第1項（広告できる事項の限定列挙）と第2項（技能・施術方法・経歴にわたる内容の禁止）、第13条の8第1号（罰則）。厚生労働大臣が指定する事項は告示で定められており（もみりようじ、やいと・えつ、小児鍼、施術所の届出をした旨など）、その個別の内容は本カードでは扱わない。令和7年2月には厚生労働省の「あはき・柔整広告ガイドライン」（医政発0218第1号）が策定されているが、本カードは法律の定めに限った。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-06'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/AM1a_anma_primary.md から（新形式。legal_basis・source_class は原本の値）
+- id: KB-004
+  domain: KB
+  subdomain: 秘密保持
+  assertion:
+    plain_statement_ja: 施術者は、正当な理由がなく、その業務上知り得た人の秘密を漏らしてはならない。この義務は、施術者でなくなった後においても同様に課される（第7条の2）。秘密保持の義務に違反した者は、第13条の7第1項第3号により50万円以下の罰金に処され、この罪は告訴がなければ公訴を提起することができない（同条第2項）。
+    condition:
+      region: 日本
+      対象: あはき3資格の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-5457
+    source: あん摩マツサージ指圧師、はり師、きゆう師等に関する法律（昭和22年法律第217号、現行法）
+    doi: null
+    pmid: null
+    pmcid: null
+    url: https://laws.e-gov.go.jp/law/322AC0000000217
+    source_license: 法令（著作権法13条により権利の目的とならない）
+    legal_basis: C
+    source_class: GOV_JP
+    corroboration: null
+  uncertainty: 出典内の位置：あはき法第7条の2（秘密を守る義務。本文と後段の「施術者でなくなつた後においても、同様とする」）、第13条の7第1項第3号と第2項（罰則と親告罪であること）。罰則の全体像は KB-006 を参照。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-06'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/AM1a_anma_primary.md から（新形式。legal_basis・source_class は原本の値）
+- id: KB-005
+  domain: KB
+  subdomain: 施術所の規制
+  assertion:
+    plain_statement_ja: 施術所を開設した者は、開設後10日以内に、開設の場所、業務に従事する施術者の氏名その他厚生労働省令で定める事項を、施術所の所在地の都道府県知事に届け出なければならず、届出事項に変更を生じたときも同様である。施術所を休止・廃止したとき、休止した施術所を再開したときも、その日から10日以内の届出が要る（第9条の2）。専ら出張のみによって業務に従事する施術者は、業務を開始したときなどに、住所地の都道府県知事への届出が要る（第9条の3）。施術所の構造設備は、厚生労働省令で定める基準に適合したものでなければならず、施術所の開設者は、厚生労働省令で定める衛生上必要な措置を講じなければならない（第9条の5）。都道府県知事は、施術者や施術所の開設者に必要な報告を提出させ、または職員に施術所へ臨検して構造設備や衛生上の措置の実施状況を検査させることができ（第10条）、構造設備が基準に適合しないときなどは、期間を定めて施術所の全部若しくは一部の使用の制限・禁止、構造設備の改善、衛生上必要な措置を命ずることができる（第11条第2項）。また、都道府県知事は、衛生上害を生ずるおそれがあると認めるときは、施術者に対し、その業務に関して必要な指示をすることができる（第8条）。
+    condition:
+      region: 日本
+      対象: あはき3資格の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-5457
+    source: あん摩マツサージ指圧師、はり師、きゆう師等に関する法律（昭和22年法律第217号、現行法）
+    doi: null
+    pmid: null
+    pmcid: null
+    url: https://laws.e-gov.go.jp/law/322AC0000000217
+    source_license: 法令（著作権法13条により権利の目的とならない）
+    legal_basis: C
+    source_class: GOV_JP
+    corroboration: null
+  uncertainty: 出典内の位置：あはき法第8条（都道府県知事の指示）、第9条の2（施術所の開設・変更・休止・廃止・再開の届出）、第9条の3（出張のみで業務を行う施術者の届出）、第9条の5（構造設備の基準と衛生上の措置）、第10条（報告と臨検検査）、第11条第2項（使用の制限・禁止、改善等の命令）。構造設備の基準の具体的な内容（施術室の面積、待合室、換気・採光など）は施行規則の定めであり、本カードでは扱わない。第9条の4（区域外に滞在して業務を行う場合の事前の届出）も本カードの範囲外とした。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-06'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/AM1a_anma_primary.md から（新形式。legal_basis・source_class は原本の値）
+- id: KB-006
+  domain: KB
+  subdomain: 罰則
+  assertion:
+    plain_statement_ja: あはき法の罰則は第13条の4から第13条の9までと第14条に定められている。第1条の規定に違反してあん摩、マッサージ若しくは指圧、はり又はきゅうを業とした者、虚偽または不正の事実に基づいて免許を受けた者、秘密保持の義務に違反した者、第12条の規定に違反した者などは、50万円以下の罰金に処される（第13条の7）。第5条または第7条の規定に違反した者、はり師の消毒の義務（第6条）に違反した者、都道府県知事の指示に違反した者、業務の停止期間中に業務を行った者、施術所の届出をせずまたは虚偽の届出をした者、報告をせず・虚偽の報告をし・検査を拒んだ者などは、30万円以下の罰金に処される（第13条の8）。試験委員が不正の採点をした場合など、指定試験機関・指定登録機関の事務に関する違反には、1年以下の拘禁刑または50万円以下の罰金などが定められている（第13条の4から第13条の6まで、第13条の9）。法人の代表者または法人若しくは人の代理人・使用人その他の従業者が、その法人または人の業務に関して第13条の8第1号または第5号から第7号までの違反行為をしたときは、行為者を罰するほか、その法人または人に対しても各本条の刑を科する両罰規定がある（第14条）。
+    condition:
+      region: 日本
+      対象: あはき3資格の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-5457
+    source: あん摩マツサージ指圧師、はり師、きゆう師等に関する法律（昭和22年法律第217号、現行法）
+    doi: null
+    pmid: null
+    pmcid: null
+    url: https://laws.e-gov.go.jp/law/322AC0000000217
+    source_license: 法令（著作権法13条により権利の目的とならない）
+    legal_basis: C
+    source_class: GOV_JP
+    corroboration: null
+  uncertainty: 出典内の位置：あはき法第13条の4から第13条の9（罰則の各条）と第14条（両罰規定）。第13条の7第1項の各号は第1号（無免許の業務）、第2号（虚偽・不正による免許）、第3号（秘密保持違反。親告罪）、第4号（第12条違反）、第5号（第12条の3の業務禁止処分違反）。第13条の8第1項の各号は第1号から第8号までで、主張文は主なものを挙げた。第13条の4から第13条の6までの刑は、e-Gov 法令検索の収載版（令和5年5月11日時点）では「懲役」と表記されていたが、刑法の改正（令和4年法律第68号、令和7年6月1日施行）により「拘禁刑」に改められており、厚生労働省掲載の改正履歴付き本文で確認した。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-06'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/AM1a_anma_primary.md から（新形式。legal_basis・source_class は原本の値）

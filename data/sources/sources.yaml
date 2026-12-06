@@ -43790,3 +43790,363 @@
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/JT1a_judo_therapy_primary.md の出典マスター表から
+- id: SRC-6300
+  legacy_id: null
+  title: 東洋療法研修試験財団. あん摩マッサージ指圧師、はり師、きゅう師国家試験出題基準 2026年版（2025年12月とりまとめ、2027年2月の第35回国家試験から適用）
+  citation: 東洋療法研修試験財団. あん摩マッサージ指圧師、はり師、きゅう師国家試験出題基準 2026年版（2025年12月とりまとめ、2027年2月の第35回国家試験から適用）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 東洋療法研修試験財団の公表資料（CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/AM1a_anma_primary.md の出典マスター表から
+- id: SRC-6301
+  legacy_id: null
+  title: 東洋療法学校協会 編、教科書執筆小委員会 著. あん摩マッサージ指圧理論 第3版. 医道の日本社. 2016年. ISBN 978-4-7529-5177-3
+  citation: 東洋療法学校協会 編、教科書執筆小委員会 著. あん摩マッサージ指圧理論 第3版. 医道の日本社. 2016年. ISBN 978-4-7529-5177-3
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 書籍（CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/AM1a_anma_primary.md の出典マスター表から
+- id: SRC-6303
+  legacy_id: null
+  title: 'Melzack R, Wall PD. Pain mechanisms: a new theory. Science. 1965;150(3699):971-979'
+  citation: 'Melzack R, Wall PD. Pain mechanisms: a new theory. Science. 1965;150(3699):971-979'
+  doi: 10.1126/science.150.3699.971
+  pmid: '5320816'
+  pmcid: null
+  license_note: Science（CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/AM1a_anma_primary.md の出典マスター表から
+- id: SRC-6341
+  legacy_id: null
+  title: 'World Health Organization. WHO guidelines on basic training and safety in chiropractic. Geneva: World Health Organization. 2005. ISBN 92-4-159371-7'
+  citation: 'World Health Organization. WHO guidelines on basic training and safety in chiropractic. Geneva: World Health Organization. 2005. ISBN 92-4-159371-7'
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: © World Health Organization 2005（CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/AM1a_anma_primary.md の出典マスター表から
+- id: SRC-6342
+  legacy_id: null
+  title: 'World Health Organization. Benchmarks for training in traditional / complementary and alternative medicine: benchmarks for training in osteopathy. Geneva: World Health Organization. 2010. ISBN 978-92-4-159966-5'
+  citation: 'World Health Organization. Benchmarks for training in traditional / complementary and alternative medicine: benchmarks for training in osteopathy. Geneva: World Health Organization. 2010. ISBN 978-92-4-159966-5'
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: © World Health Organization 2010（CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/AM1a_anma_primary.md の出典マスター表から
+- id: SRC-6343
+  legacy_id: null
+  title: 'Meeker WC, Haldeman S. Chiropractic: a profession at the crossroads of mainstream and alternative medicine. Ann Intern Med. 2002;136(3):216-227'
+  citation: 'Meeker WC, Haldeman S. Chiropractic: a profession at the crossroads of mainstream and alternative medicine. Ann Intern Med. 2002;136(3):216-227'
+  doi: 10.7326/0003-4819-136-3-200202050-00010
+  pmid: '11827498'
+  pmcid: null
+  license_note: Annals of Internal Medicine（CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/AM1a_anma_primary.md の出典マスター表から
+- id: SRC-6344
+  legacy_id: null
+  title: 'Chikly B. Manual techniques addressing the lymphatic system: origins and development. J Am Osteopath Assoc. 2005;105(10):457-464'
+  citation: 'Chikly B. Manual techniques addressing the lymphatic system: origins and development. J Am Osteopath Assoc. 2005;105(10):457-464'
+  doi: null
+  pmid: '16314678'
+  pmcid: null
+  license_note: The Journal of the American Osteopathic Association（CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/AM1a_anma_primary.md の出典マスター表から
+- id: SRC-6345
+  legacy_id: null
+  title: A.T. Still University. Along the line of history（大学公式サイトの沿革ページ、Museum of Osteopathic Medicine の資料に基づく）
+  citation: A.T. Still University. Along the line of history（大学公式サイトの沿革ページ、Museum of Osteopathic Medicine の資料に基づく）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: A.T. Still University 公式サイト（CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/AM1a_anma_primary.md の出典マスター表から
+- id: SRC-6350
+  legacy_id: null
+  title: Furlan AD, Giraldo M, Baskwill A, Irvin E, Imamura M. Massage for low-back pain. Cochrane Database Syst Rev. 2015;(9):CD001929
+  citation: Furlan AD, Giraldo M, Baskwill A, Irvin E, Imamura M. Massage for low-back pain. Cochrane Database Syst Rev. 2015;(9):CD001929
+  doi: 10.1002/14651858.CD001929.pub3
+  pmid: '26329399'
+  pmcid: null
+  license_note: Cochrane Library（Wiley）（CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/AM1a_anma_primary.md の出典マスター表から
+- id: SRC-6351
+  legacy_id: null
+  title: Gross AR, et al. Massage for neck pain. Cochrane Database Syst Rev. 2024;(2):CD004871
+  citation: Gross AR, et al. Massage for neck pain. Cochrane Database Syst Rev. 2024;(2):CD004871
+  doi: 10.1002/14651858.CD004871.pub5
+  pmid: '38415786'
+  pmcid: null
+  license_note: Cochrane Library（Wiley）（CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/AM1a_anma_primary.md の出典マスター表から
+- id: SRC-6352
+  legacy_id: null
+  title: 'Chaibi A, Russell MB. Manual therapies for primary chronic headaches: a systematic review of randomized controlled trials. J Headache Pain. 2014;15:67'
+  citation: 'Chaibi A, Russell MB. Manual therapies for primary chronic headaches: a systematic review of randomized controlled trials. J Headache Pain. 2014;15:67'
+  doi: 10.1186/1129-2377-15-67
+  pmid: '25278005'
+  pmcid: null
+  license_note: CC BY 4.0
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/AM1a_anma_primary.md の出典マスター表から
+- id: SRC-6353
+  legacy_id: null
+  title: 'Lin Z, Wang D, Fei X, Han D, Liu Z. Effect of abdominal massage on constipation: a systematic review and meta-analysis of randomized controlled studies. Complement Med Res. 2025;32(6):522-541'
+  citation: 'Lin Z, Wang D, Fei X, Han D, Liu Z. Effect of abdominal massage on constipation: a systematic review and meta-analysis of randomized controlled studies. Complement Med Res. 2025;32(6):522-541'
+  doi: 10.1159/000548699
+  pmid: '41212789'
+  pmcid: null
+  license_note: Karger（CC 表示を確認できず）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/AM1a_anma_primary.md の出典マスター表から
+- id: SRC-6360
+  legacy_id: null
+  title: Bleakley CM, Glasgow P, MacAuley DC. PRICE needs updating, should we call the POLICE? Br J Sports Med. 2012;46(4):220-221
+  citation: Bleakley CM, Glasgow P, MacAuley DC. PRICE needs updating, should we call the POLICE? Br J Sports Med. 2012;46(4):220-221
+  doi: 10.1136/bjsports-2011-090297
+  pmid: '21903616'
+  pmcid: null
+  license_note: British Journal of Sports Medicine（CC表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/AM1a_anma_primary.md の出典マスター表から
+- id: SRC-6361
+  legacy_id: null
+  title: 'Guo J, Li L, Gong Y, Zhu R, Xu J, Zou J, Chen X. Massage Alleviates Delayed Onset Muscle Soreness after Strenuous Exercise: A Systematic Review and Meta-Analysis. Front Physiol. 2017;8:747'
+  citation: 'Guo J, Li L, Gong Y, Zhu R, Xu J, Zou J, Chen X. Massage Alleviates Delayed Onset Muscle Soreness after Strenuous Exercise: A Systematic Review and Meta-Analysis. Front Physiol. 2017;8:747'
+  doi: 10.3389/fphys.2017.00747
+  pmid: '29021762'
+  pmcid: null
+  license_note: CC BY 4.0
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/AM1a_anma_primary.md の出典マスター表から
+- id: SRC-6362
+  legacy_id: null
+  title: 'Poppendieck W, Wegmann M, Ferrauti A, Kellmann M, Pfeiffer M, Meyer T. Massage and Performance Recovery: A Meta-Analytical Review. Sports Med. 2016;46(2):183-204'
+  citation: 'Poppendieck W, Wegmann M, Ferrauti A, Kellmann M, Pfeiffer M, Meyer T. Massage and Performance Recovery: A Meta-Analytical Review. Sports Med. 2016;46(2):183-204'
+  doi: 10.1007/s40279-015-0420-x
+  pmid: '26744335'
+  pmcid: null
+  license_note: Sports Medicine（Springer、CC表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/AM1a_anma_primary.md の出典マスター表から
+- id: SRC-6363
+  legacy_id: null
+  title: De Souza MJ, Nattiv A, Joy E, Misra M, Williams NI, Mallinson RJ, et al. 2014 Female Athlete Triad Coalition Consensus Statement on Treatment and Return to Play of the Female Athlete Triad. Br J Sports Med. 2014;48(4):289-309
+  citation: De Souza MJ, Nattiv A, Joy E, Misra M, Williams NI, Mallinson RJ, et al. 2014 Female Athlete Triad Coalition Consensus Statement on Treatment and Return to Play of the Female Athlete Triad. Br J Sports Med. 2014;48(4):289-309
+  doi: 10.1136/bjsports-2013-093218
+  pmid: '24463911'
+  pmcid: null
+  license_note: British Journal of Sports Medicine（CC表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/AM1a_anma_primary.md の出典マスター表から
+- id: SRC-6364
+  legacy_id: null
+  title: Mountjoy M, Ackerman KE, Bailey DM, Burke LM, Constantini N, Hackney AC, et al. 2023 International Olympic Committee's (IOC) consensus statement on Relative Energy Deficiency in Sport (REDs). Br J Sports Med. 2023;57(17):1073-1097
+  citation: Mountjoy M, Ackerman KE, Bailey DM, Burke LM, Constantini N, Hackney AC, et al. 2023 International Olympic Committee's (IOC) consensus statement on Relative Energy Deficiency in Sport (REDs). Br J Sports Med. 2023;57(17):1073-1097
+  doi: 10.1136/bjsports-2023-106994
+  pmid: '37752011'
+  pmcid: null
+  license_note: British Journal of Sports Medicine（CC表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/AM1a_anma_primary.md の出典マスター表から
+- id: SRC-6365
+  legacy_id: null
+  title: Weed LL. Medical records that guide and teach. N Engl J Med. 1968;278(11):593-600
+  citation: Weed LL. Medical records that guide and teach. N Engl J Med. 1968;278(11):593-600
+  doi: 10.1056/NEJM196803142781105
+  pmid: '5637758'
+  pmcid: null
+  license_note: The New England Journal of Medicine（CC表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/AM1a_anma_primary.md の出典マスター表から
+- id: SRC-6366
+  legacy_id: null
+  title: World Medical Association. WMA Declaration of Helsinki – Ethical Principles for Medical Research Involving Human Participants（2024年改訂、第75回総会採択）
+  citation: World Medical Association. WMA Declaration of Helsinki – Ethical Principles for Medical Research Involving Human Participants（2024年改訂、第75回総会採択）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: ©2024 World Medical Association（WMA公式ページの権利表示）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/AM1a_anma_primary.md の出典マスター表から
+- id: SRC-6367
+  legacy_id: null
+  title: 国立障害者リハビリテーションセンター. ヘルスキーパー制度導入のための手引書（改訂版）. 平成23年12月
+  citation: 国立障害者リハビリテーションセンター. ヘルスキーパー制度導入のための手引書（改訂版）. 平成23年12月
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 国立障害者リハビリテーションセンターの公表資料
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/AM1a_anma_primary.md の出典マスター表から
+- id: SRC-6368
+  legacy_id: null
+  title: 厚生労働省保険局. データヘルス・健康経営を推進するためのコラボヘルスガイドライン. 平成29年7月
+  citation: 厚生労働省保険局. データヘルス・健康経営を推進するためのコラボヘルスガイドライン. 平成29年7月
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 政府標準利用規約（厚生労働省ホームページ）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/AM1a_anma_primary.md の出典マスター表から
+- id: SRC-6369
+  legacy_id: null
+  title: 厚生労働省保険局医療課 事務連絡. 令和6年能登半島地震に伴う災害の被災者が受けたはり師、きゅう師及びあん摩マッサージ指圧師の施術に係る医師の同意書等の取扱いについて. 令和6年1月16日
+  citation: 厚生労働省保険局医療課 事務連絡. 令和6年能登半島地震に伴う災害の被災者が受けたはり師、きゅう師及びあん摩マッサージ指圧師の施術に係る医師の同意書等の取扱いについて. 令和6年1月16日
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 政府標準利用規約（厚生労働省ホームページ）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/AM1a_anma_primary.md の出典マスター表から
+- id: SRC-6380
+  legacy_id: null
+  title: 厚生労働省保険局長通知. はり師、きゅう師及びあん摩・マッサージ・指圧師の施術に係る療養費の支給について（令和8年6月5日 保発0605第8号、令和8年7月1日施術分から適用）
+  citation: 厚生労働省保険局長通知. はり師、きゅう師及びあん摩・マッサージ・指圧師の施術に係る療養費の支給について（令和8年6月5日 保発0605第8号、令和8年7月1日施術分から適用）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 政府標準利用規約（厚生労働省ホームページ）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/AM1a_anma_primary.md の出典マスター表から
+- id: SRC-6381
+  legacy_id: null
+  title: 厚生労働省保険局医療課長通知. はり師、きゅう師及びあん摩・マッサージ・指圧師の施術に係る療養費の支給の留意事項等について（平成16年10月1日 保医発第1001002号、令和8年6月5日 保医発0605第3号による一部改正後のもの）
+  citation: 厚生労働省保険局医療課長通知. はり師、きゅう師及びあん摩・マッサージ・指圧師の施術に係る療養費の支給の留意事項等について（平成16年10月1日 保医発第1001002号、令和8年6月5日 保医発0605第3号による一部改正後のもの）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 政府標準利用規約（厚生労働省ホームページ）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/AM1a_anma_primary.md の出典マスター表から
