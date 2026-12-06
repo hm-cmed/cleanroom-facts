@@ -1,0 +1,13 @@
+# 受け入れ検査（scripts/accept_round.py）が読む仕様。依頼文は docs/tasks/round_RR1_request.md
+round: RR1
+name: PT・OT 共通（RB・RM）第1陣
+id_start:
+  RB: 1
+  RM: 1
+src_range:
+- 6100
+- 6199
+target_cards:
+- 5
+- 15
+targets: []

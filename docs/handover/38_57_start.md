@@ -172,3 +172,4 @@
 - 2026-12-06：東洋医学の理論の書き方と効果の出典の決まりを CLAUDE.md §4 に追加（三原の了承）。
 - 2026-12-06：看護学第1陣 NS1（33件、10接頭辞）を取り込み。SRC-5721（看護コアカリR6）を登録。SRC-5815・5817 を RESTRICTED、SRC-5852 を UNKNOWN に変更。報告 reports/NS1_ingest_20261206.md。
 - 2026-12-06：三原の決定で、法令・告示の出典の legal_basis を C にそろえた（出典12件を B→C、主出典がこれらのカード8件を B→C。いずれも draft）。課長通知（SRC-364）、県の案内ページ（SRC-430）、通関の取扱要領（SRC-3987）は法令そのものではないため B のまま。
+- 2026-12-06：PT 第1陣（round_PT1_request.md、SRC-5900〜5999）、OT 第1陣（round_OT1_request.md、SRC-6000〜6099）、RB・RM 第1陣（round_RR1_request.md、SRC-6100〜6199）の依頼文と spec を作成。本籍：住宅改修=PT LF、FIM=OT OE、車椅子の褥瘡予防=OT OW、算定日数・ICF 総論=RB。

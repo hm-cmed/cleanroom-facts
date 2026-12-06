@@ -1,0 +1,23 @@
+# 受け入れ検査（scripts/accept_round.py）が読む仕様。依頼文は docs/tasks/round_PT1_request.md
+round: PT1
+name: 理学療法 第1陣
+id_start:
+  BS: 1
+  KN: 1
+  AS: 1
+  ET: 1
+  PA: 1
+  MS: 1
+  NP: 1
+  CP: 1
+  LF: 1
+  AT: 1
+  DP: 1
+  PM: 1
+src_range:
+- 5900
+- 5999
+target_cards:
+- 25
+- 45
+targets: []
