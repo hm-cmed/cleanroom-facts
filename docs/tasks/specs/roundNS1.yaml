@@ -1,0 +1,21 @@
+# 受け入れ検査（scripts/accept_round.py）が読む仕様。依頼文は docs/tasks/round_NS1_request.md
+round: NS1
+name: 看護学 第1陣
+id_start:
+  PP: 1
+  SW: 1
+  NA: 1
+  AD: 1
+  AG: 1
+  CD: 1
+  MA: 1
+  MH: 1
+  HC: 1
+  NT: 1
+src_range:
+- 5800
+- 5899
+target_cards:
+- 25
+- 40
+targets: []
