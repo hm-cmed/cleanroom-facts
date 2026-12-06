@@ -45200,3 +45200,33 @@
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/VT1a_orthoptics_primary.md の出典マスター表から
+- id: SRC-6573
+  legacy_id: null
+  title: Muralidhar R, Ramamurthy D. A simplified approach to diagnosing and managing infantile nystagmus syndrome. TNOA J Ophthalmic Sci Res. 2023;61(2):158
+  citation: Muralidhar R, Ramamurthy D. A simplified approach to diagnosing and managing infantile nystagmus syndrome. TNOA J Ophthalmic Sci Res. 2023;61(2):158
+  doi: 10.4103/tjosr.tjosr_47_23
+  pmid: null
+  pmcid: null
+  license_note: TNOA Journal of Ophthalmic Science and Research（Wolters Kluwer、CC 表示は未確認）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：proposals/new_professions/VT1_addendum_20261206.md の出典表から（VW-003 の増補）
+- id: SRC-6574
+  legacy_id: null
+  title: 厚生労働省. 第56回視能訓練士国家試験問題および正答（令和8年2月19日実施）
+  citation: 厚生労働省. 第56回視能訓練士国家試験問題および正答（令和8年2月19日実施）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 厚生労働省ウェブサイト（政府標準利用規約）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：proposals/new_professions/VT1_addendum_20261206.md の出典表から（VW-003 の増補）
