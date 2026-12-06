@@ -135,7 +135,7 @@
 - {prefix: OP, name: "作業療法の基礎・理論・モデル", field: 作業療法}
 - {prefix: OE, name: "作業療法評価学", field: 作業療法}
 - {prefix: OB, name: "身体障害の作業療法", field: 作業療法}
-- {prefix: ON, name: "神経・高次脳機能障害の作業療法", field: 作業療法}
+- {prefix: "ON", name: "神経・高次脳機能障害の作業療法", field: 作業療法}
 - {prefix: OM, name: "精神障害の作業療法", field: 作業療法}
 - {prefix: OD, name: "発達障害・小児の作業療法", field: 作業療法}
 - {prefix: OL, name: "高齢期・認知症の作業療法", field: 作業療法}
