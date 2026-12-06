@@ -43460,3 +43460,183 @@
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/OT1_occupational_therapy.md の出典マスター表から
+- id: SRC-6100
+  legacy_id: null
+  title: 厚生労働省. 国際生活機能分類－国際障害分類改訂版－（ICF 日本語版、厚生労働省ホームページ掲載、平成14年8月）
+  citation: 厚生労働省. 国際生活機能分類－国際障害分類改訂版－（ICF 日本語版、厚生労働省ホームページ掲載、平成14年8月）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 政府標準利用規約（厚生労働省ホームページ）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/RR1_rehabilitation_common.md の出典マスター表から
+- id: SRC-6101
+  legacy_id: null
+  title: 厚生労働省. 診療報酬の算定方法（平成20年3月5日 厚生労働省告示第59号、現行版）
+  citation: 厚生労働省. 診療報酬の算定方法（平成20年3月5日 厚生労働省告示第59号、現行版）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 法令（著作権法13条により権利の目的とならない）
+  legacy_basis_tag: null
+  legal_basis: C
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/RR1_rehabilitation_common.md の出典マスター表から
+- id: SRC-6102
+  legacy_id: null
+  title: 厚生労働省保険局医療課長. 診療報酬の算定方法の一部改正に伴う実施上の留意事項について（令和8年3月5日 保医発0305第6号）別添1
+  citation: 厚生労働省保険局医療課長. 診療報酬の算定方法の一部改正に伴う実施上の留意事項について（令和8年3月5日 保医発0305第6号）別添1
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 厚生労働省の公表文書（通知）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/RR1_rehabilitation_common.md の出典マスター表から
+- id: SRC-6103
+  legacy_id: null
+  title: 厚生労働省. 基本診療料の施設基準等（平成20年3月5日 厚生労働省告示第62号、現行版）別表第九
+  citation: 厚生労働省. 基本診療料の施設基準等（平成20年3月5日 厚生労働省告示第62号、現行版）別表第九
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 法令（著作権法13条により権利の目的とならない）
+  legacy_basis_tag: null
+  legal_basis: C
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/RR1_rehabilitation_common.md の出典マスター表から
+- id: SRC-6104
+  legacy_id: null
+  title: 厚生労働省 チーム医療の推進に関する検討会. チーム医療の推進について（平成22年3月19日取りまとめ）
+  citation: 厚生労働省 チーム医療の推進に関する検討会. チーム医療の推進について（平成22年3月19日取りまとめ）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 政府標準利用規約（厚生労働省ホームページ）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/RR1_rehabilitation_common.md の出典マスター表から
+- id: SRC-6150
+  legacy_id: null
+  title: 日本リハビリテーション医学会（監修）. リハビリテーション医学・医療コアテキスト. 医学書院. 2018年（第1章 久保俊一「リハビリテーション医学・医療の概念」）
+  citation: 日本リハビリテーション医学会（監修）. リハビリテーション医学・医療コアテキスト. 医学書院. 2018年（第1章 久保俊一「リハビリテーション医学・医療の概念」）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 書籍（学会の著作物、CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/RR1_rehabilitation_common.md の出典マスター表から
+- id: SRC-6151
+  legacy_id: null
+  title: 公益社団法人日本リハビリテーション医学会. パンフレット「活動」を育む医学（リハビリテーション科専門医になろう）. 2025年
+  citation: 公益社団法人日本リハビリテーション医学会. パンフレット「活動」を育む医学（リハビリテーション科専門医になろう）. 2025年
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 学会の公式パンフレット（CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/RR1_rehabilitation_common.md の出典マスター表から
+- id: SRC-6152
+  legacy_id: null
+  title: Prabhakaran S, Zarahn E, Riley C, Speizer A, Chong JY, Lazar RM, Marshall RS, Krakauer JW. Inter-individual variability in the capacity for motor recovery after ischemic stroke. Neurorehabil Neural Repair. 2008;22(1):64-71
+  citation: Prabhakaran S, Zarahn E, Riley C, Speizer A, Chong JY, Lazar RM, Marshall RS, Krakauer JW. Inter-individual variability in the capacity for motor recovery after ischemic stroke. Neurorehabil Neural Repair. 2008;22(1):64-71
+  doi: 10.1177/1545968307305302
+  pmid: '17687024'
+  pmcid: null
+  license_note: 出版社（SAGE）の標準的な利用条件（Crossref のライセンス情報はテキスト・データマイニング用のみで、オープンライセンスではない）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/RR1_rehabilitation_common.md の出典マスター表から
+- id: SRC-6153
+  legacy_id: null
+  title: Nudo RJ, Wise BM, SiFuentes F, Milliken GW. Neural substrates for the effects of rehabilitative training on motor recovery after ischemic infarct. Science. 1996;272(5269):1791-1794
+  citation: Nudo RJ, Wise BM, SiFuentes F, Milliken GW. Neural substrates for the effects of rehabilitative training on motor recovery after ischemic infarct. Science. 1996;272(5269):1791-1794
+  doi: 10.1126/science.272.5269.1791
+  pmid: '8650578'
+  pmcid: null
+  license_note: 出版社（AAAS）の標準的な利用条件（Crossref にライセンス登録なし。オープンライセンスではない）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/RR1_rehabilitation_common.md の出典マスター表から
+- id: SRC-6154
+  legacy_id: null
+  title: Brower RG. Consequences of bed rest. Crit Care Med. 2009;37(10 Suppl):S422-S428
+  citation: Brower RG. Consequences of bed rest. Crit Care Med. 2009;37(10 Suppl):S422-S428
+  doi: 10.1097/CCM.0b013e3181b6e30a
+  pmid: '20046130'
+  pmcid: null
+  license_note: 出版社（Wolters Kluwer）の標準的な利用条件（Crossref にライセンス登録なし。オープンライセンスではない）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/RR1_rehabilitation_common.md の出典マスター表から
+- id: SRC-6155
+  legacy_id: null
+  title: Hof AL, Gazendam MGJ, Sinke WE. The condition for dynamic stability. J Biomech. 2005;38(1):1-8
+  citation: Hof AL, Gazendam MGJ, Sinke WE. The condition for dynamic stability. J Biomech. 2005;38(1):1-8
+  doi: 10.1016/j.jbiomech.2004.03.025
+  pmid: '15519333'
+  pmcid: null
+  license_note: 出版社（Elsevier）の標準的な利用条件（Crossref のライセンス情報はテキスト・データマイニング用のみで、オープンライセンスではない）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/RR1_rehabilitation_common.md の出典マスター表から
+- id: SRC-6156
+  legacy_id: null
+  title: 'Horak FB. Postural orientation and equilibrium: what do we need to know about neural control of balance to prevent falls? Age Ageing. 2006;35 Suppl 2:ii7-ii11'
+  citation: 'Horak FB. Postural orientation and equilibrium: what do we need to know about neural control of balance to prevent falls? Age Ageing. 2006;35 Suppl 2:ii7-ii11'
+  doi: 10.1093/ageing/afl077
+  pmid: '16926210'
+  pmcid: null
+  license_note: 出版社（Oxford University Press）の標準的な利用条件（Crossref にライセンス登録なし。オープンライセンスではない）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/RR1_rehabilitation_common.md の出典マスター表から
