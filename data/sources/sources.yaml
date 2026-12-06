@@ -44465,3 +44465,738 @@
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/AK1a_acupuncture_primary.md の出典マスター表から
+- id: SRC-6500
+  legacy_id: null
+  title: 視能訓練士法施行規則（昭和46年厚生省令第28号、現行）
+  citation: 視能訓練士法施行規則（昭和46年厚生省令第28号、現行）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 法令（著作権法13条により権利の目的とならない）
+  legacy_basis_tag: null
+  legal_basis: C
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/VT1a_orthoptics_primary.md の出典マスター表から
+- id: SRC-6501
+  legacy_id: null
+  title: 'Panum PL. Physiologische Untersuchungen über das Sehen mit zwei Augen. Kiel: Schwers''sche Buchhandlung. 1858'
+  citation: 'Panum PL. Physiologische Untersuchungen über das Sehen mit zwei Augen. Kiel: Schwers''sche Buchhandlung. 1858'
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 書籍（保護期間満了の古典。出版社表示は二次資料の書誌による）
+  legacy_basis_tag: null
+  legal_basis: C
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/VT1a_orthoptics_primary.md の出典マスター表から
+- id: SRC-6502
+  legacy_id: null
+  title: Gettys CF, Harker GS. Some observations and measurements of the Panum phenomenon. Percept Psychophys. 1967;2:387-395
+  citation: Gettys CF, Harker GS. Some observations and measurements of the Panum phenomenon. Percept Psychophys. 1967;2:387-395
+  doi: 10.3758/BF03208774
+  pmid: null
+  pmcid: null
+  license_note: Perception & Psychophysics（Springer、CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/VT1a_orthoptics_primary.md の出典マスター表から
+- id: SRC-6503
+  legacy_id: null
+  title: Heckmann T, Schor CM. Panum's fusional area estimated with a criterion-free technique. Percept Psychophys. 1989;45(4):297-306
+  citation: Heckmann T, Schor CM. Panum's fusional area estimated with a criterion-free technique. Percept Psychophys. 1989;45(4):297-306
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: Perception & Psychophysics（Springer、CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/VT1a_orthoptics_primary.md の出典マスター表から
+- id: SRC-6504
+  legacy_id: null
+  title: Murray C, Newsham D. The Normal Accommodative Convergence/Accommodation (AC/A) Ratio. J Binocul Vis Ocul Motil. 2018;68(4):140-147
+  citation: Murray C, Newsham D. The Normal Accommodative Convergence/Accommodation (AC/A) Ratio. J Binocul Vis Ocul Motil. 2018;68(4):140-147
+  doi: 10.1080/2576117X.2018.1529450
+  pmid: '30358493'
+  pmcid: null
+  license_note: Journal of Binocular Vision and Ocular Motility（Taylor & Francis、CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/VT1a_orthoptics_primary.md の出典マスター表から
+- id: SRC-6505
+  legacy_id: null
+  title: Nores-Palmas N, Noya-Padin V, Yebra-Pimentel E, Giraldez MJ, Pena-Verdeal H. Comparison of Four Methods for Measuring Heterophoria and Accommodative Convergence over Accommodation Ratio. Vision (Basel). 2024;8(4):62
+  citation: Nores-Palmas N, Noya-Padin V, Yebra-Pimentel E, Giraldez MJ, Pena-Verdeal H. Comparison of Four Methods for Measuring Heterophoria and Accommodative Convergence over Accommodation Ratio. Vision (Basel). 2024;8(4):62
+  doi: 10.3390/vision8040062
+  pmid: '39449395'
+  pmcid: null
+  license_note: CC BY 4.0（Vision、MDPI）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/VT1a_orthoptics_primary.md の出典マスター表から
+- id: SRC-6506
+  legacy_id: null
+  title: 'Phillips RJ. Spectacles and Eyeglasses: Their Forms, Mounting and Proper Adjustment. 2nd ed. 1895'
+  citation: 'Phillips RJ. Spectacles and Eyeglasses: Their Forms, Mounting and Proper Adjustment. 2nd ed. 1895'
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 書籍（古典。第2版・1895年刊を書名ページで確認）
+  legacy_basis_tag: null
+  legal_basis: C
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/VT1a_orthoptics_primary.md の出典マスター表から
+- id: SRC-6507
+  legacy_id: null
+  title: Bhootra AK. Ophthalmic Lenses. Jaypee Brothers Medical Publishers. 2009
+  citation: Bhootra AK. Ophthalmic Lenses. Jaypee Brothers Medical Publishers. 2009
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 書籍（CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/VT1a_orthoptics_primary.md の出典マスター表から
+- id: SRC-6508
+  legacy_id: null
+  title: A new unity for angular measurements in strabismus. Arquivos Brasileiros de Oftalmologia（SciELO 収載論文。著者・年は未確認）
+  citation: A new unity for angular measurements in strabismus. Arquivos Brasileiros de Oftalmologia（SciELO 収載論文。著者・年は未確認）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: Arquivos Brasileiros de Oftalmologia（CC 表示は未確認）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/VT1a_orthoptics_primary.md の出典マスター表から
+- id: SRC-6509
+  legacy_id: null
+  title: Egashira SM, Kish LL, Twelker JD, Mutti DO, Zadnik K, Adams AJ. Comparison of cyclopentolate versus tropicamide cycloplegia in children. Optom Vis Sci. 1993;70(12):1019-1026
+  citation: Egashira SM, Kish LL, Twelker JD, Mutti DO, Zadnik K, Adams AJ. Comparison of cyclopentolate versus tropicamide cycloplegia in children. Optom Vis Sci. 1993;70(12):1019-1026
+  doi: 10.1097/00006324-199312000-00005
+  pmid: '8115124'
+  pmcid: null
+  license_note: Optometry and Vision Science（Wolters Kluwer、CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/VT1a_orthoptics_primary.md の出典マスター表から
+- id: SRC-6510
+  legacy_id: null
+  title: Lin LL, et al. The cycloplegic effects of cyclopentolate and tropicamide on myopic children. J Ocul Pharmacol Ther. 1998;14(4):331-335
+  citation: Lin LL, et al. The cycloplegic effects of cyclopentolate and tropicamide on myopic children. J Ocul Pharmacol Ther. 1998;14(4):331-335
+  doi: 10.1089/jop.1998.14.331
+  pmid: '9715436'
+  pmcid: null
+  license_note: Journal of Ocular Pharmacology and Therapeutics（Mary Ann Liebert、CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/VT1a_orthoptics_primary.md の出典マスター表から
+- id: SRC-6511
+  legacy_id: null
+  title: 'Al-Thawabieh W, et al. Tropicamide Versus Cyclopentolate for Cycloplegic Refraction in Pediatric Patients With Brown Irides: A Randomized Clinical Trial. Am J Ophthalmol. 2024;257:218-226'
+  citation: 'Al-Thawabieh W, et al. Tropicamide Versus Cyclopentolate for Cycloplegic Refraction in Pediatric Patients With Brown Irides: A Randomized Clinical Trial. Am J Ophthalmol. 2024;257:218-226'
+  doi: 10.1016/j.ajo.2023.09.022
+  pmid: '37797867'
+  pmcid: null
+  license_note: American Journal of Ophthalmology（Elsevier、CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/VT1a_orthoptics_primary.md の出典マスター表から
+- id: SRC-6520
+  legacy_id: null
+  title: Bailey IL, Lovie JE. New design principles for visual acuity letter charts. Am J Optom Physiol Opt. 1976;53(11):740-745
+  citation: Bailey IL, Lovie JE. New design principles for visual acuity letter charts. Am J Optom Physiol Opt. 1976;53(11):740-745
+  doi: 10.1097/00006324-197611000-00006
+  pmid: '998716'
+  pmcid: null
+  license_note: 書誌情報のみ確認（CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/VT1a_orthoptics_primary.md の出典マスター表から
+- id: SRC-6521
+  legacy_id: null
+  title: Ferris FL 3rd, Kassoff A, Bresnick GH, Bailey I. New visual acuity charts for clinical research. Am J Ophthalmol. 1982;94(1):91-96
+  citation: Ferris FL 3rd, Kassoff A, Bresnick GH, Bailey I. New visual acuity charts for clinical research. Am J Ophthalmol. 1982;94(1):91-96
+  doi: 10.1016/0002-9394(82)90197-0
+  pmid: '7091289'
+  pmcid: null
+  license_note: 書誌情報のみ確認（CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/VT1a_orthoptics_primary.md の出典マスター表から
+- id: SRC-6522
+  legacy_id: null
+  title: 小林義治、松岡久美子、臼井千惠、岡真由美 編. 視能学 第3版. 文光堂. 2022年. ISBN 978-4-8306-5608-8
+  citation: 小林義治、松岡久美子、臼井千惠、岡真由美 編. 視能学 第3版. 文光堂. 2022年. ISBN 978-4-8306-5608-8
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 書籍（CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/VT1a_orthoptics_primary.md の出典マスター表から
+- id: SRC-6523
+  legacy_id: null
+  title: 丸尾敏夫 編. 視能矯正学 改訂第3版. 金原出版. 2012年. ISBN 978-4-307-35152-2
+  citation: 丸尾敏夫 編. 視能矯正学 改訂第3版. 金原出版. 2012年. ISBN 978-4-307-35152-2
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 書籍（CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/VT1a_orthoptics_primary.md の出典マスター表から
+- id: SRC-6526
+  legacy_id: null
+  title: 'Carl Zeiss Meditec. Guide to Interpretation: Humphrey Field Analyzer（HFA3 Instructions for Use 2660021166131 Rev. A, 2018 に基づくメーカー公式の解釈ガイド）'
+  citation: 'Carl Zeiss Meditec. Guide to Interpretation: Humphrey Field Analyzer（HFA3 Instructions for Use 2660021166131 Rev. A, 2018 に基づくメーカー公式の解釈ガイド）'
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: メーカー公式文書（CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/VT1a_orthoptics_primary.md の出典マスター表から
+- id: SRC-6527
+  legacy_id: null
+  title: Yohannan J, Wang J, Brown J, Chauhan BC, Boland MV, Friedman DS, Ramulu PY. Evidence-based criteria for assessment of visual field reliability. Ophthalmology. 2017;124(11):1612-1620
+  citation: Yohannan J, Wang J, Brown J, Chauhan BC, Boland MV, Friedman DS, Ramulu PY. Evidence-based criteria for assessment of visual field reliability. Ophthalmology. 2017;124(11):1612-1620
+  doi: 10.1016/j.ophtha.2017.04.035
+  pmid: '28676280'
+  pmcid: null
+  license_note: 書誌情報のみ確認（CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/VT1a_orthoptics_primary.md の出典マスター表から
+- id: SRC-6528
+  legacy_id: null
+  title: Newkirk MR, Gardiner SK, Demirel S, Johnson CA. Assessment of false positives with the Humphrey Field Analyzer II perimeter with the SITA algorithm. Invest Ophthalmol Vis Sci. 2006;47(10):4632-4637
+  citation: Newkirk MR, Gardiner SK, Demirel S, Johnson CA. Assessment of false positives with the Humphrey Field Analyzer II perimeter with the SITA algorithm. Invest Ophthalmol Vis Sci. 2006;47(10):4632-4637
+  doi: 10.1167/iovs.05-1598
+  pmid: '17003461'
+  pmcid: null
+  license_note: 書誌情報のみ確認（CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/VT1a_orthoptics_primary.md の出典マスター表から
+- id: SRC-6529
+  legacy_id: null
+  title: Cole BL. Assessment of inherited colour vision defects in clinical practice. Clin Exp Optom. 2007;90(3):157-175
+  citation: Cole BL. Assessment of inherited colour vision defects in clinical practice. Clin Exp Optom. 2007;90(3):157-175
+  doi: 10.1111/j.1444-0938.2007.00135.x
+  pmid: '17425762'
+  pmcid: null
+  license_note: 書誌情報のみ確認（CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/VT1a_orthoptics_primary.md の出典マスター表から
+- id: SRC-6530
+  legacy_id: null
+  title: Farnsworth D. The Farnsworth-Munsell 100-hue and dichotomous tests for color vision. J Opt Soc Am. 1943;33(10):568-578
+  citation: Farnsworth D. The Farnsworth-Munsell 100-hue and dichotomous tests for color vision. J Opt Soc Am. 1943;33(10):568-578
+  doi: 10.1364/JOSA.33.000568
+  pmid: null
+  pmcid: null
+  license_note: 1943年刊の論文（CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/VT1a_orthoptics_primary.md の出典マスター表から
+- id: SRC-6531
+  legacy_id: null
+  title: Matsumoto C, Arimura E, Okuyama S, Takada S, Hashimoto S, Shimomura Y. Quantification of metamorphopsia in patients with epiretinal membranes. Invest Ophthalmol Vis Sci. 2003;44(9):4012-4016
+  citation: Matsumoto C, Arimura E, Okuyama S, Takada S, Hashimoto S, Shimomura Y. Quantification of metamorphopsia in patients with epiretinal membranes. Invest Ophthalmol Vis Sci. 2003;44(9):4012-4016
+  doi: 10.1167/iovs.03-0117
+  pmid: '12939323'
+  pmcid: null
+  license_note: 書誌情報のみ確認（CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/VT1a_orthoptics_primary.md の出典マスター表から
+- id: SRC-6532
+  legacy_id: null
+  title: Matsumoto C. Quantification of metamorphopsia. Acta Med Kinki Univ. 2010;35(1):15-19（近畿大学機関リポジトリで全文公開）
+  citation: Matsumoto C. Quantification of metamorphopsia. Acta Med Kinki Univ. 2010;35(1):15-19（近畿大学機関リポジトリで全文公開）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 近畿大学機関リポジトリの公表論文（CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/VT1a_orthoptics_primary.md の出典マスター表から
+- id: SRC-6533
+  legacy_id: null
+  title: Fu J, Wang Y, Tan S, Xu G, Zhou H, Xu Q, Wei S. The clinical application of critical flicker fusion frequency in demyelinating optic neuritis. Adv Ophthalmol Pract Res. 2021;1(2):100011
+  citation: Fu J, Wang Y, Tan S, Xu G, Zhou H, Xu Q, Wei S. The clinical application of critical flicker fusion frequency in demyelinating optic neuritis. Adv Ophthalmol Pract Res. 2021;1(2):100011
+  doi: 10.1016/j.aopr.2021.100011
+  pmid: '37846319'
+  pmcid: null
+  license_note: PMC に収載（CC 表示は未確認）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: UNKNOWN
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/VT1a_orthoptics_primary.md の出典マスター表から
+- id: SRC-6534
+  legacy_id: null
+  title: Young MT, Braich PS, Haines SR. Critical flicker fusion frequency in demyelinating and ischemic optic neuropathies. Int Ophthalmol. 2018;38(3):1069-1077
+  citation: Young MT, Braich PS, Haines SR. Critical flicker fusion frequency in demyelinating and ischemic optic neuropathies. Int Ophthalmol. 2018;38(3):1069-1077
+  doi: 10.1007/s10792-017-0561-z
+  pmid: '28527029'
+  pmcid: null
+  license_note: 書誌情報のみ確認（CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/VT1a_orthoptics_primary.md の出典マスター表から
+- id: SRC-6535
+  legacy_id: null
+  title: 'Worth C. Squint: Its Causes, Pathology, and Treatment. London: John Bale, Sons & Danielsson, Ltd.; 1903'
+  citation: 'Worth C. Squint: Its Causes, Pathology, and Treatment. London: John Bale, Sons & Danielsson, Ltd.; 1903'
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 1903年刊の書籍（著作権保護期間満了。Internet Archive で本文を確認）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/VT1a_orthoptics_primary.md の出典マスター表から
+- id: SRC-6539
+  legacy_id: null
+  title: 'Scheiman M, Gallaway M, Frantz KA, Peters RJ, Hatch S, Cuff M, Mitchell GL. Nearpoint of convergence: test procedure, target selection, and normative data. Optom Vis Sci. 2003;80(3):214-225'
+  citation: 'Scheiman M, Gallaway M, Frantz KA, Peters RJ, Hatch S, Cuff M, Mitchell GL. Nearpoint of convergence: test procedure, target selection, and normative data. Optom Vis Sci. 2003;80(3):214-225'
+  doi: 10.1097/00006324-200303000-00011
+  pmid: '12637833'
+  pmcid: null
+  license_note: 書誌情報のみ確認（CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/VT1a_orthoptics_primary.md の出典マスター表から
+- id: SRC-6540
+  legacy_id: null
+  title: Huang D, Swanson EA, Lin CP, Schuman JS, Stinson WG, Chang W, Hee MR, Flotte T, Gregory K, Puliafito CA, Fujimoto JG. Optical coherence tomography. Science. 1991;254(5035):1178-1181
+  citation: Huang D, Swanson EA, Lin CP, Schuman JS, Stinson WG, Chang W, Hee MR, Flotte T, Gregory K, Puliafito CA, Fujimoto JG. Optical coherence tomography. Science. 1991;254(5035):1178-1181
+  doi: 10.1126/science.1957169
+  pmid: '1957169'
+  pmcid: null
+  license_note: © 1991 AAAS（Crossref に CC 表示なし。PMC に著者原稿 PMC4638169 を収載）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/VT1a_orthoptics_primary.md の出典マスター表から
+- id: SRC-6541
+  legacy_id: null
+  title: Fujimoto JG, Swanson EA. The Development, Commercialization, and Impact of Optical Coherence Tomography. Invest Ophthalmol Vis Sci. 2016;57(9):OCT1-OCT13
+  citation: Fujimoto JG, Swanson EA. The Development, Commercialization, and Impact of Optical Coherence Tomography. Invest Ophthalmol Vis Sci. 2016;57(9):OCT1-OCT13
+  doi: 10.1167/iovs.16-19963
+  pmid: '27409459'
+  pmcid: null
+  license_note: ライセンス表示を確認できず（PMC に PMC4968928 を収載）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/VT1a_orthoptics_primary.md の出典マスター表から
+- id: SRC-6543
+  legacy_id: null
+  title: Panwar N, Huang P, Lee J, Keane PA, Chuan TS, Richhariya A, Teoh S, Lim TH, Agrawal R. Fundus Photography in the 21st Century—A Review of Recent Technological Advances and Their Implications for Worldwide Healthcare. Telemed J E Health. 2016;22(3):198-208
+  citation: Panwar N, Huang P, Lee J, Keane PA, Chuan TS, Richhariya A, Teoh S, Lim TH, Agrawal R. Fundus Photography in the 21st Century—A Review of Recent Technological Advances and Their Implications for Worldwide Healthcare. Telemed J E Health. 2016;22(3):198-208
+  doi: 10.1089/tmj.2015.0068
+  pmid: '26308281'
+  pmcid: null
+  license_note: © 2016 Mary Ann Liebert, Inc.（PMC に著者原稿 PMC4790203 を収載）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/VT1a_orthoptics_primary.md の出典マスター表から
+- id: SRC-6544
+  legacy_id: null
+  title: McCulloch DL, Marmor MF, Brigell MG, Hamilton R, Holder GE, Tzekov R, Bach M. ISCEV Standard for full-field clinical electroretinography (2015 update). Doc Ophthalmol. 2015;130(1):1-12
+  citation: McCulloch DL, Marmor MF, Brigell MG, Hamilton R, Holder GE, Tzekov R, Bach M. ISCEV Standard for full-field clinical electroretinography (2015 update). Doc Ophthalmol. 2015;130(1):1-12
+  doi: 10.1007/s10633-014-9473-7
+  pmid: '25502644'
+  pmcid: null
+  license_note: Documenta Ophthalmologica（Springer、Crossref の license は TDM のみ）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/VT1a_orthoptics_primary.md の出典マスター表から
+- id: SRC-6545
+  legacy_id: null
+  title: 'Odom JV, Bach M, Brigell M, Holder GE, McCulloch DL, Mizota A, Tormene AP; International Society for Clinical Electrophysiology of Vision. ISCEV standard for clinical visual evoked potentials: (2016 update). Doc Ophthalmol. 2016;133(1):1-9'
+  citation: 'Odom JV, Bach M, Brigell M, Holder GE, McCulloch DL, Mizota A, Tormene AP; International Society for Clinical Electrophysiology of Vision. ISCEV standard for clinical visual evoked potentials: (2016 update). Doc Ophthalmol. 2016;133(1):1-9'
+  doi: 10.1007/s10633-016-9553-y
+  pmid: '27443562'
+  pmcid: null
+  license_note: Documenta Ophthalmologica（Springer、Crossref の license は TDM のみ）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/VT1a_orthoptics_primary.md の出典マスター表から
+- id: SRC-6546
+  legacy_id: null
+  title: Constable PA, Bach M, Frishman LJ, Jeffrey BG, Robson AG; International Society for Clinical Electrophysiology of Vision. ISCEV Standard for clinical electro-oculography (2017 update). Doc Ophthalmol. 2017;134(1):1-9
+  citation: Constable PA, Bach M, Frishman LJ, Jeffrey BG, Robson AG; International Society for Clinical Electrophysiology of Vision. ISCEV Standard for clinical electro-oculography (2017 update). Doc Ophthalmol. 2017;134(1):1-9
+  doi: 10.1007/s10633-017-9573-2
+  pmid: '28110380'
+  pmcid: null
+  license_note: CC BY 4.0（Erratum によりオープンアクセス化）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/VT1a_orthoptics_primary.md の出典マスター表から
+- id: SRC-6547
+  legacy_id: null
+  title: Goldmann H, Schmidt T. Über Applanationstonometrie. Ophthalmologica. 1957;134(4):221-242
+  citation: Goldmann H, Schmidt T. Über Applanationstonometrie. Ophthalmologica. 1957;134(4):221-242
+  doi: 10.1159/000303213
+  pmid: '13484216'
+  pmcid: null
+  license_note: Ophthalmologica（Karger、CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/VT1a_orthoptics_primary.md の出典マスター表から
+- id: SRC-6548
+  legacy_id: null
+  title: 'Tsubota K, Yokoi N, Shimazaki J, Watanabe H, Dogru M, Yamada M, Kinoshita S, Kim HM, Tchah HW, Hyon JY, Yoon KC, Seo KY, Sun X, Chen W, Liang L, Li M, Liu Z; Asia Dry Eye Society. New Perspectives on Dry Eye Definition and Diagnosis: A Consensus Report by the Asia Dry Eye Society. Ocul Surf. 2017;15(1):65-76'
+  citation: 'Tsubota K, Yokoi N, Shimazaki J, Watanabe H, Dogru M, Yamada M, Kinoshita S, Kim HM, Tchah HW, Hyon JY, Yoon KC, Seo KY, Sun X, Chen W, Liang L, Li M, Liu Z; Asia Dry Eye Society. New Perspectives on Dry Eye Definition and Diagnosis: A Consensus Report by the Asia Dry Eye Society. Ocul Surf. 2017;15(1):65-76'
+  doi: 10.1016/j.jtos.2016.09.003
+  pmid: '27725302'
+  pmcid: null
+  license_note: The Ocular Surface（Elsevier、CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/VT1a_orthoptics_primary.md の出典マスター表から
+- id: SRC-6549
+  legacy_id: null
+  title: ドライアイ研究会 ドライアイの定義および診断基準委員会. 日本のドライアイの定義と診断基準の改訂（2016年版）. 2016年
+  citation: ドライアイ研究会 ドライアイの定義および診断基準委員会. 日本のドライアイの定義と診断基準の改訂（2016年版）. 2016年
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: ドライアイ研究会の公表文書（CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/VT1a_orthoptics_primary.md の出典マスター表から
+- id: SRC-6550
+  legacy_id: null
+  title: Papageorgiou E, McLean RJ, Gottlob I. Nystagmus in childhood. Pediatr Neonatol. 2014;55(5):341-351
+  citation: Papageorgiou E, McLean RJ, Gottlob I. Nystagmus in childhood. Pediatr Neonatol. 2014;55(5):341-351
+  doi: 10.1016/j.pedneo.2014.02.007
+  pmid: '25086850'
+  pmcid: null
+  license_note: Pediatrics and Neonatology（Elsevier Taiwan、CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/VT1a_orthoptics_primary.md の出典マスター表から
+- id: SRC-6551
+  legacy_id: null
+  title: 'Self JE, Dunn MJ, Erichsen JT, Gottlob I, Griffiths HJ, Harris C, Lee H, Owen J, Sanders J, Shawkat F, Theodorou M, Whittle JP; Nystagmus UK Eye research group (NUKE). Management of nystagmus in children: a review of the literature and current practice in UK specialist services. Eye (Lond). 2020;34(9):1515-1534'
+  citation: 'Self JE, Dunn MJ, Erichsen JT, Gottlob I, Griffiths HJ, Harris C, Lee H, Owen J, Sanders J, Shawkat F, Theodorou M, Whittle JP; Nystagmus UK Eye research group (NUKE). Management of nystagmus in children: a review of the literature and current practice in UK specialist services. Eye (Lond). 2020;34(9):1515-1534'
+  doi: 10.1038/s41433-019-0741-3
+  pmid: '31919431'
+  pmcid: null
+  license_note: CC BY 4.0
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/VT1a_orthoptics_primary.md の出典マスター表から
+- id: SRC-6552
+  legacy_id: null
+  title: 'Almagren BA, Nystagmus UK Eye Research Group (NUKE), Dunn MJ, et al. Measurement of visual function in infantile nystagmus: a systematic review. Br J Ophthalmol. 2024;108(7):1038-1043'
+  citation: 'Almagren BA, Nystagmus UK Eye Research Group (NUKE), Dunn MJ, et al. Measurement of visual function in infantile nystagmus: a systematic review. Br J Ophthalmol. 2024;108(7):1038-1043'
+  doi: 10.1136/bjo-2023-324254
+  pmid: '38164583'
+  pmcid: null
+  license_note: © Author(s) (or their employer(s)) 2023（BMJ、商用再利用不可）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/VT1a_orthoptics_primary.md の出典マスター表から
+- id: SRC-6553
+  legacy_id: null
+  title: von Noorden GK, Mackensen G. Phenomenology of eccentric fixation. Am J Ophthalmol. 1962;53:642-660
+  citation: von Noorden GK, Mackensen G. Phenomenology of eccentric fixation. Am J Ophthalmol. 1962;53:642-660
+  doi: 10.1016/0002-9394(62)91987-6
+  pmid: '13926696'
+  pmcid: null
+  license_note: American Journal of Ophthalmology（Elsevier、CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/VT1a_orthoptics_primary.md の出典マスター表から
+- id: SRC-6554
+  legacy_id: null
+  title: Cooper J, Gelfond I, Carlson PE, Campolattaro B, Wang F. Comparison of eccentric fixation measurements using the streak target of an ophthalmoscope and a traditional visuoscopy target. J Pediatr Ophthalmol Strabismus. 2005;42(2):89-96
+  citation: Cooper J, Gelfond I, Carlson PE, Campolattaro B, Wang F. Comparison of eccentric fixation measurements using the streak target of an ophthalmoscope and a traditional visuoscopy target. J Pediatr Ophthalmol Strabismus. 2005;42(2):89-96
+  doi: 10.3928/01913913-20050301-03
+  pmid: '15825745'
+  pmcid: null
+  license_note: Journal of Pediatric Ophthalmology and Strabismus（SLACK、CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/VT1a_orthoptics_primary.md の出典マスター表から
+- id: SRC-6555
+  legacy_id: null
+  title: 厚生労働省. 視能訓練士学校養成所カリキュラム等改善検討会 資料2「視能訓練士の概要」（令和3年9月3日）
+  citation: 厚生労働省. 視能訓練士学校養成所カリキュラム等改善検討会 資料2「視能訓練士の概要」（令和3年9月3日）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 政府標準利用規約（厚生労働省ホームページ）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/VT1a_orthoptics_primary.md の出典マスター表から
+- id: SRC-6556
+  legacy_id: null
+  title: Johns Hopkins Wilmer Eye Institute. Tonometry. The Glaucoma Book（オンライン版の章）
+  citation: Johns Hopkins Wilmer Eye Institute. Tonometry. The Glaucoma Book（オンライン版の章）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: ライセンス表示を確認できず
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/VT1a_orthoptics_primary.md の出典マスター表から
+- id: SRC-6557
+  legacy_id: null
+  title: Wolffsohn JS, Arita R, Chalmers R, Djalilian A, Dogru M, Dumbleton K, Gupta P, et al. TFOS DEWS II Diagnostic Methodology report. Ocul Surf. 2017;15(3):539-574
+  citation: Wolffsohn JS, Arita R, Chalmers R, Djalilian A, Dogru M, Dumbleton K, Gupta P, et al. TFOS DEWS II Diagnostic Methodology report. Ocul Surf. 2017;15(3):539-574
+  doi: 10.1016/j.jtos.2017.05.001
+  pmid: '28736342'
+  pmcid: null
+  license_note: The Ocular Surface（Elsevier、CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/VT1a_orthoptics_primary.md の出典マスター表から
+- id: SRC-6560
+  legacy_id: null
+  title: Holmes JM, Kraker RT, Beck RW, Birch EE, Cotter SA, Everett DF, Hertle RW, Quinn GE, Repka MX, Scheiman MM, Wallace DK; Pediatric Eye Disease Investigator Group. A randomized trial of prescribed patching regimens for treatment of severe amblyopia in children. Ophthalmology. 2003;110(11):2075-2087
+  citation: Holmes JM, Kraker RT, Beck RW, Birch EE, Cotter SA, Everett DF, Hertle RW, Quinn GE, Repka MX, Scheiman MM, Wallace DK; Pediatric Eye Disease Investigator Group. A randomized trial of prescribed patching regimens for treatment of severe amblyopia in children. Ophthalmology. 2003;110(11):2075-2087
+  doi: 10.1016/j.ophtha.2003.08.001
+  pmid: '14597512'
+  pmcid: null
+  license_note: © 2003 American Academy of Ophthalmology（Elsevier、CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/VT1a_orthoptics_primary.md の出典マスター表から
+- id: SRC-6566
+  legacy_id: null
+  title: 佐藤美保、石川均（日本弱視斜視学会・日本神経眼科学会）. 斜視に対するボツリヌス療法に関するガイドライン. 日本眼科学会雑誌. 2020;124(6)
+  citation: 佐藤美保、石川均（日本弱視斜視学会・日本神経眼科学会）. 斜視に対するボツリヌス療法に関するガイドライン. 日本眼科学会雑誌. 2020;124(6)
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 日本眼科学会雑誌（CC 表示なし。日本眼科学会のサイトで全文 PDF を公開）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/VT1a_orthoptics_primary.md の出典マスター表から
+- id: SRC-6568
+  legacy_id: null
+  title: こども家庭庁成育局母子保健課. 3歳児健診における視覚検査の円滑な実施と精度管理のための手引書（令和4年度子ども・子育て支援推進研究事業で作成、令和5年5月25日付け事務連絡で周知）
+  citation: こども家庭庁成育局母子保健課. 3歳児健診における視覚検査の円滑な実施と精度管理のための手引書（令和4年度子ども・子育て支援推進研究事業で作成、令和5年5月25日付け事務連絡で周知）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 政府公表資料（こども家庭庁「健やか親子21」サイトで公開、CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/VT1a_orthoptics_primary.md の出典マスター表から
+- id: SRC-6569
+  legacy_id: null
+  title: 身体障害者福祉法施行規則（昭和25年厚生省令第15号、現行法）別表第5号（身体障害者障害程度等級表）
+  citation: 身体障害者福祉法施行規則（昭和25年厚生省令第15号、現行法）別表第5号（身体障害者障害程度等級表）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 法令（著作権法13条により権利の目的とならない）
+  legacy_basis_tag: null
+  legal_basis: C
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/VT1a_orthoptics_primary.md の出典マスター表から
+- id: SRC-6572
+  legacy_id: null
+  title: 厚生労働省. 特定健診・保健指導ハンドブック（2020年3月31日 ver3.1）
+  citation: 厚生労働省. 特定健診・保健指導ハンドブック（2020年3月31日 ver3.1）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 政府公表資料（厚生労働省ホームページ、CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-06'
+    by: claude-code
+    change: 取り込み：raw/VT1a_orthoptics_primary.md の出典マスター表から

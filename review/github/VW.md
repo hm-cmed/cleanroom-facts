@@ -1,0 +1,67 @@
+# VW 斜視・弱視の評価 の監修
+
+[← 一覧に戻る](README.md)　更新：2026-12-06
+
+全 4 件のうち、監修済み 0 件。
+
+## 斜視の分類と評価の進め方
+
+### VW-001　下書き（出典の照合前）
+
+> 斜視の評価は、病歴の聴取と、視力・屈折（調節麻痺下の屈折を含む）の確認から始め、眼位の検査と両眼視機能の評価を組み合わせて進める。眼位の検査では、遮閉試験で、常に偏位が現れる顕性斜視と、融像を外したときにだけ偏位が現れる斜位とを分け、プリズム遮閉試験で遠方と近方の斜視角を測る。あわせて眼球運動を確認して、偏位の量が眼の向きで変わらない共同性か、特定の方向で偏位が増える麻痺性かをみる。両眼視機能は、融像の有無や立体視で評価する。分類は、偏位の方向（内斜視・外斜視・上下斜視・回旋斜視）、偏位が常にあるか間欠的か、共同性か麻痺性か、といった観点で整理する。
+
+- 条件：region: 日本／対象: 視能訓練士の学生
+- 不確実性：主出典は AAO の Preferred Practice Pattern（内斜視・外斜視、2022年版）で、RESTRICTED のため文・表は写さず、評価の進め方に絞って自作した。斜視の定義・分類・治療原則の土台は EY-045 が担う。日本の斜視・弱視全般の診療ガイドラインの有無は本パートで再確認し、存在しないことを検証メモに記録した。主出典は米国の診療を前提としており、日本の診療実態との差異は未確認である。出題基準の項目単位の対応は原典で確認できていないため、kokushi は空欄とした。
+- 出典：Sprunger DT, Lambert SR, Hercinovic A, Morse CL, Repka MX, Hutchinson AK, Cruz OA, Wallace DK; American Academy of Ophthalmology Preferred Practice Pattern Pediatric Ophthalmology/Strabismus Panel. Esotropia and Exotropia Preferred Practice Pattern®. Ophthalmology. 2023;130(3):P179-P221　[DOI 10.1016/j.ophtha.2022.11.002](https://doi.org/10.1016/j.ophtha.2022.11.002)　[PMID 36526451](https://pubmed.ncbi.nlm.nih.gov/36526451/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VW-001&card_id=VW-001&version=8ce64f73f3)　（版 `8ce64f73f3`）
+
+**[ここまでの 1 件（VW-001）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20VW-001&cards=VW-001%208ce64f73f3)**
+
+---
+
+## 弱視の分類と視力発達の臨界期
+
+### VW-002　下書き（出典の照合前）
+
+> 弱視の評価は、年齢に応じた方法での視力検査、調節麻痺下の屈折検査、固視の状態の確認、眼位と両眼視の評価を組み合わせ、弱視の原因となる器質的な異常がないかを確かめながら進める。弱視は原因によって、斜視弱視、不同視弱視、両眼の高度の屈折異常による屈折異常弱視、先天白内障や眼瞼下垂などで視覚の入力が遮られることによる形態覚遮断弱視に分けられる。視力の発達には感受性の高い時期（臨界期）があり、弱視の治療に対する反応は一般に年齢が低いほど大きいため、早期に見つけて治療を始めることが重視される。
+
+- 条件：region: 日本／対象: 視能訓練士の学生
+- よくある誤解：臨界期を過ぎたら弱視の治療は効かないと思われがちだが、反応は年齢とともに小さくなるものの、年長児でも改善がみられることがあり、一つの年齢で線引きはできない。
+- 不確実性：主出典は AAO の Preferred Practice Pattern（弱視、2022年版）で、RESTRICTED のため文・表は写さず、評価と臨界期に絞って自作した。弱視の定義・分類・治療原則の土台は EY-042 が担う。分類のうち遮閉による弱視（遮閉弱視）は EY-042 が扱うため、本カードの列挙には含めていない。臨界期の終わりを単一の年齢で断定する書き方は避けた。日本の弱視の診療ガイドラインは存在しない（検証メモ参照）。主出典は米国の診療を前提としており、日本の診療実態との差異は未確認である。出題基準の項目単位の対応は原典で確認できていないため、kokushi は空欄とした。
+- 出典：Cruz OA, Repka MX, Hercinovic A, Cotter SA, Lambert SR, Hutchinson AK, Sprunger DT, Morse CL, Wallace DK; American Academy of Ophthalmology Preferred Practice Pattern Pediatric Ophthalmology/Strabismus Panel. Amblyopia Preferred Practice Pattern. Ophthalmology. 2023;130(3):P136-P178　[DOI 10.1016/j.ophtha.2022.11.003](https://doi.org/10.1016/j.ophtha.2022.11.003)　[PMID 36526450](https://pubmed.ncbi.nlm.nih.gov/36526450/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VW-002&card_id=VW-002&version=785ed22dc7)　（版 `785ed22dc7`）
+
+**[ここまでの 1 件（VW-002）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20VW-002&cards=VW-002%20785ed22dc7)**
+
+---
+
+## 眼振の見方と視能評価への影響
+
+### VW-003　下書き（出典の照合前）
+
+> 眼振は、不随意で律動的な眼球の往復運動である。乳児期に現れる眼振（乳児眼振）は、生後3〜6か月頃までにみられることが多く、水平方向の動きが主体で、眼振が最も弱まる眼位（静止位）があり、その眼位を使おうとして顔を回すなどの頭位をとることがある。潜伏眼振は、片眼を遮閉したときに現れたり強まったりする眼振で、遮閉の仕方によって測定値が変わる。視能評価では、眼振があると網膜の像が動くために視力が下がること、遮閉で眼振が強まると片眼の視力が実際より低く出ることに配慮し、両眼を開けた条件での視力をあわせて測り、静止位を使えるように十分な時間をかけて測定する。
+
+- 条件：region: 日本／対象: 視能訓練士の学生
+- 不確実性：発症の時期（生後3〜6か月頃まで）と静止位・頭位は主出典と SRC-6551 で、視力測定への配慮は SRC-6552 で確かめ、3点で一致を確認した。潜伏眼振の急速相の向き（固視している眼の側へ向かう）は別の総説では確認できたが、登録した3点には含めなかったため、主張文には入れていない。眼振の波形の分類や、眼球運動記録による解析は本カードでは扱わない。出題基準の項目単位の対応は原典で確認できていないため、kokushi は空欄とした。
+- 出典：Papageorgiou E, McLean RJ, Gottlob I. Nystagmus in childhood. Pediatr Neonatol. 2014;55(5):341-351　[DOI 10.1016/j.pedneo.2014.02.007](https://doi.org/10.1016/j.pedneo.2014.02.007)　[PMID 25086850](https://pubmed.ncbi.nlm.nih.gov/25086850/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VW-003&card_id=VW-003&version=00010e9059)　（版 `00010e9059`）
+
+**[ここまでの 1 件（VW-003）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20VW-003&cards=VW-003%2000010e9059)**
+
+---
+
+## 固視の評価と弱視の視機能評価の進め方
+
+### VW-004　下書き（出典の照合前）
+
+> 固視の評価は、片眼を遮閉した単眼の条件で、視直像鏡（visuscope）の視標を眼底に投影し、視標が中心窩に当たっているか、視標の位置が安定しているかを観察して行う。固視は、中心窩で固視する中心固視と、中心窩から外れた網膜の部位で固視する偏心固視に分けられ、それぞれ、安定しているか、不安定か（さまよう固視を含む）もあわせて記録する。弱視の眼では、中心固視でも不安定なことがある。言葉で答えられない乳幼児では、片眼ずつ遮閉したときの固視の保持の仕方（固視選好）も評価に使う。固視の評価は、視力・屈折・眼位の評価と組み合わせて、弱視の視機能評価の一部として行う。
+
+- 条件：region: 日本／対象: 視能訓練士の学生
+- 不確実性：固視の分類（中心固視・偏心固視、安定・不安定）は主出典の原著の枠組みに基づき、小児での visuoscopy の実施は SRC-6554 で、固視選好の位置づけは SRC-1301 で裏づけ、3点で一致を確認した。偏心の程度の細かな段階分け（中心窩の周囲の部位による区分）は、原著の分類にあるが、本カードでは段階の列挙を避けた。主出典の PMID は確認できていない（DOI は Crossref の記録で確認した）。出題基準の項目単位の対応は原典で確認できていないため、kokushi は空欄とした。
+- 出典：von Noorden GK, Mackensen G. Phenomenology of eccentric fixation. Am J Ophthalmol. 1962;53:642-660　[DOI 10.1016/0002-9394(62)91987-6](https://doi.org/10.1016/0002-9394(62)91987-6)　[PMID 13926696](https://pubmed.ncbi.nlm.nih.gov/13926696/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VW-004&card_id=VW-004&version=5bae43a85f)　（版 `5bae43a85f`）
+
+**[ここまでの 1 件（VW-004）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20VW-004&cards=VW-004%205bae43a85f)**
+
+---
+
