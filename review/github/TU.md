@@ -2,7 +2,7 @@
 
 [← 一覧に戻る](README.md)　更新：2026-12-07
 
-全 20 件のうち、監修済み 0 件。
+全 34 件のうち、監修済み 0 件。
 
 ## 肺兪（BL13）と背部兪穴の部位と気胸のリスク
 
@@ -314,6 +314,230 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20TU-023&card_id=TU-023&version=4c0bcae14d)　（版 `4c0bcae14d`）
 
 **[ここまでの 1 件（TU-023）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20TU-023&cards=TU-023%204c0bcae14d)**
+
+---
+
+## 神門（HT7）の部位
+
+### TU-024　下書き（出典の照合前）
+
+> 神門は手少陰心経の経穴である。部位は、手関節の前内側で、手掌側の手関節横紋の上に取り、尺側手根屈筋腱の橈側に当たる。豆状骨の近位縁の橈側にある陥凹部である。
+
+- 条件：region: 日本／対象: はり師・きゅう師の学生
+- 不確実性：出典内の位置：WHO 標準の Heart Meridian の部、HT7 の項（85頁）で部位を確認した（手関節の前内側、尺側手根屈筋腱の橈側、手掌側手関節横紋上。Note に、豆状骨の近位縁の橈側の陥凹部であることがある。2026-12-07）。部位の説明は自作の文で書き、WHO 標準の文は写していない。主治は、教科書本文の頁対照ができず3点を組めなかったため入れていない。神門が原穴であるといった要穴の分類も、教科書本文の対照が済んでいないため主張文に入れていない。
+- 出典：World Health Organization, Regional Office for the Western Pacific. WHO Standard Acupuncture Point Locations in the Western Pacific Region. 2008（2009年に増補・再刊）. ISBN 978-92-9061-248-7（区分 RESTRICTED）
+- 出題基準：あはき国試2026 基礎はり学・基礎きゅう学 II 経絡経穴概論　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20TU-024&card_id=TU-024&version=e278ac0327)　（版 `e278ac0327`）
+
+**[ここまでの 1 件（TU-024）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20TU-024&cards=TU-024%20e278ac0327)**
+
+---
+
+## 太淵（LU9）の部位
+
+### TU-025　下書き（出典の照合前）
+
+> 太淵は手太陰肺経の経穴である。部位は、手関節の前外側で、橈骨茎状突起と舟状骨の間に取り、長母指外転筋腱の尺側にある陥凹部に当たる。手掌側の手関節横紋の橈側で、橈骨動脈の上に位置する。
+
+- 条件：region: 日本／対象: はり師・きゅう師の学生
+- 不確実性：出典内の位置：WHO 標準の Lung Meridian の部、LU9 の項（30頁）で部位を確認した（手関節の前外側、橈骨茎状突起と舟状骨の間、長母指外転筋腱の尺側の陥凹部。Note に、手掌側手関節横紋の橈側で橈骨動脈の上にあることがある。2026-12-07）。部位の説明は自作の文で書き、WHO 標準の文は写していない。主治は、教科書本文の頁対照ができず3点を組めなかったため入れていない。太淵が原穴・脈会であるといった要穴の分類も、教科書本文の対照が済んでいないため主張文に入れていない。
+- 出典：World Health Organization, Regional Office for the Western Pacific. WHO Standard Acupuncture Point Locations in the Western Pacific Region. 2008（2009年に増補・再刊）. ISBN 978-92-9061-248-7（区分 RESTRICTED）
+- 出題基準：あはき国試2026 基礎はり学・基礎きゅう学 II 経絡経穴概論　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20TU-025&card_id=TU-025&version=5bbb035f49)　（版 `5bbb035f49`）
+
+**[ここまでの 1 件（TU-025）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20TU-025&cards=TU-025%205bbb035f49)**
+
+---
+
+## 列缺（LU7）の部位
+
+### TU-026　下書き（出典の照合前）
+
+> 列缺は手太陰肺経の経穴である。部位は、前腕の橈側で、長母指外転筋の腱と短母指伸筋の腱の間に取り、長母指外転筋腱の溝の中に当たり、手掌側の手関節横紋から上方1.5寸（骨度寸）の位置である。
+
+- 条件：region: 日本／対象: はり師・きゅう師の学生
+- 不確実性：出典内の位置：WHO 標準の Lung Meridian の部、LU7 の項（29頁）で部位を確認した（前腕の橈側、長母指外転筋腱と短母指伸筋腱の間、長母指外転筋腱の溝、手掌側手関節横紋の上方1.5寸。2026-12-07）。部位の説明は自作の文で書き、WHO 標準の文は写していない。主治は、教科書本文の頁対照ができず3点を組めなかったため入れていない。列缺が絡穴・八脈交会穴であるといった要穴の分類も、教科書本文の対照が済んでいないため主張文に入れていない。
+- 出典：World Health Organization, Regional Office for the Western Pacific. WHO Standard Acupuncture Point Locations in the Western Pacific Region. 2008（2009年に増補・再刊）. ISBN 978-92-9061-248-7（区分 RESTRICTED）
+- 出題基準：あはき国試2026 基礎はり学・基礎きゅう学 II 経絡経穴概論　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20TU-026&card_id=TU-026&version=96964f54ca)　（版 `96964f54ca`）
+
+**[ここまでの 1 件（TU-026）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20TU-026&cards=TU-026%2096964f54ca)**
+
+---
+
+## 心兪（BL15）の部位
+
+### TU-027　下書き（出典の照合前）
+
+> 心兪は足太陽膀胱経の経穴である。部位は、上背部で、第5胸椎棘突起の下縁と同じ高さ、後正中線から外方1.5寸（骨度寸）に取る。
+
+- 条件：region: 日本／対象: はり師・きゅう師の学生
+- 不確実性：出典内の位置：WHO 標準の Bladder Meridian の部、BL15 の項（107頁）で部位を確認した（上背部、第5胸椎棘突起下縁と同じ高さ、後正中線の外方1.5寸。2026-12-07）。部位の説明は自作の文で書き、WHO 標準の文は写していない。主治は、教科書本文の頁対照ができず3点を組めなかったため入れていない。心兪が心の背部兪穴であるといった位置づけも、教科書本文の対照が済んでいないため主張文に入れていない。
+- 出典：World Health Organization, Regional Office for the Western Pacific. WHO Standard Acupuncture Point Locations in the Western Pacific Region. 2008（2009年に増補・再刊）. ISBN 978-92-9061-248-7（区分 RESTRICTED）
+- 出題基準：あはき国試2026 基礎はり学・基礎きゅう学 II 経絡経穴概論　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20TU-027&card_id=TU-027&version=ace482112d)　（版 `ace482112d`）
+
+**[ここまでの 1 件（TU-027）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20TU-027&cards=TU-027%20ace482112d)**
+
+---
+
+## 肝兪（BL18）の部位
+
+### TU-028　下書き（出典の照合前）
+
+> 肝兪は足太陽膀胱経の経穴である。部位は、上背部で、第9胸椎棘突起の下縁と同じ高さ、後正中線から外方1.5寸（骨度寸）に取る。
+
+- 条件：region: 日本／対象: はり師・きゅう師の学生
+- 不確実性：出典内の位置：WHO 標準の Bladder Meridian の部、BL18 の項（108頁）で部位を確認した（上背部、第9胸椎棘突起下縁と同じ高さ、後正中線の外方1.5寸。2026-12-07）。部位の説明は自作の文で書き、WHO 標準の文は写していない。主治は、教科書本文の頁対照ができず3点を組めなかったため入れていない。肝兪が肝の背部兪穴であるといった位置づけも、教科書本文の対照が済んでいないため主張文に入れていない。
+- 出典：World Health Organization, Regional Office for the Western Pacific. WHO Standard Acupuncture Point Locations in the Western Pacific Region. 2008（2009年に増補・再刊）. ISBN 978-92-9061-248-7（区分 RESTRICTED）
+- 出題基準：あはき国試2026 基礎はり学・基礎きゅう学 II 経絡経穴概論　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20TU-028&card_id=TU-028&version=d0cb5671ff)　（版 `d0cb5671ff`）
+
+**[ここまでの 1 件（TU-028）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20TU-028&cards=TU-028%20d0cb5671ff)**
+
+---
+
+## 胃兪（BL21）の部位
+
+### TU-029　下書き（出典の照合前）
+
+> 胃兪は足太陽膀胱経の経穴である。部位は、上背部で、第12胸椎棘突起の下縁と同じ高さ、後正中線から外方1.5寸（骨度寸）に取る。
+
+- 条件：region: 日本／対象: はり師・きゅう師の学生
+- 不確実性：出典内の位置：WHO 標準の Bladder Meridian の部、BL21 の項（110頁）で部位を確認した（上背部、第12胸椎棘突起下縁と同じ高さ、後正中線の外方1.5寸。2026-12-07）。部位の説明は自作の文で書き、WHO 標準の文は写していない。主治は、教科書本文の頁対照ができず3点を組めなかったため入れていない。胃兪が胃の背部兪穴であるといった位置づけも、教科書本文の対照が済んでいないため主張文に入れていない。
+- 出典：World Health Organization, Regional Office for the Western Pacific. WHO Standard Acupuncture Point Locations in the Western Pacific Region. 2008（2009年に増補・再刊）. ISBN 978-92-9061-248-7（区分 RESTRICTED）
+- 出題基準：あはき国試2026 基礎はり学・基礎きゅう学 II 経絡経穴概論　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20TU-029&card_id=TU-029&version=079b90fba1)　（版 `079b90fba1`）
+
+**[ここまでの 1 件（TU-029）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20TU-029&cards=TU-029%20079b90fba1)**
+
+---
+
+## 風門（BL12）の部位
+
+### TU-030　下書き（出典の照合前）
+
+> 風門は足太陽膀胱経の経穴である。部位は、上背部で、第2胸椎棘突起の下縁と同じ高さ、後正中線から外方1.5寸（骨度寸）に取る。
+
+- 条件：region: 日本／対象: はり師・きゅう師の学生
+- 不確実性：出典内の位置：WHO 標準の Bladder Meridian の部、BL12 の項（105頁）で部位を確認した（上背部、第2胸椎棘突起下縁と同じ高さ、後正中線の外方1.5寸。2026-12-07）。部位の説明は自作の文で書き、WHO 標準の文は写していない。主治は、教科書本文の頁対照ができず3点を組めなかったため入れていない。
+- 出典：World Health Organization, Regional Office for the Western Pacific. WHO Standard Acupuncture Point Locations in the Western Pacific Region. 2008（2009年に増補・再刊）. ISBN 978-92-9061-248-7（区分 RESTRICTED）
+- 出題基準：あはき国試2026 基礎はり学・基礎きゅう学 II 経絡経穴概論　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20TU-030&card_id=TU-030&version=0c439038a2)　（版 `0c439038a2`）
+
+**[ここまでの 1 件（TU-030）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20TU-030&cards=TU-030%200c439038a2)**
+
+---
+
+## 命門（GV4）の部位
+
+### TU-031　下書き（出典の照合前）
+
+> 命門は督脈の経穴である。部位は、腰部で、第2腰椎の棘突起の下方にある陥凹部に取り、後正中線上に当たる。
+
+- 条件：region: 日本／対象: はり師・きゅう師の学生
+- 不確実性：出典内の位置：WHO 標準の Governor Vessel の部、GV4 の項（205頁）で部位を確認した（腰部、第2腰椎棘突起下方の陥凹、後正中線上。2026-12-07）。部位の説明は自作の文で書き、WHO 標準の文は写していない。主治は、教科書本文の頁対照ができず3点を組めなかったため入れていない。
+- 出典：World Health Organization, Regional Office for the Western Pacific. WHO Standard Acupuncture Point Locations in the Western Pacific Region. 2008（2009年に増補・再刊）. ISBN 978-92-9061-248-7（区分 RESTRICTED）
+- 出題基準：あはき国試2026 基礎はり学・基礎きゅう学 II 経絡経穴概論　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20TU-031&card_id=TU-031&version=0c87c5bfcb)　（版 `0c87c5bfcb`）
+
+**[ここまでの 1 件（TU-031）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20TU-031&cards=TU-031%200c87c5bfcb)**
+
+---
+
+## 気海（CV6）の部位
+
+### TU-032　下書き（出典の照合前）
+
+> 気海は任脈の経穴である。部位は、下腹部で、臍の中心から下方1.5寸（骨度寸）、前正中線上に取る。
+
+- 条件：region: 日本／対象: はり師・きゅう師の学生
+- 不確実性：出典内の位置：WHO 標準の Conception Vessel の部、CV6 の項（222頁）で部位を確認した（下腹部、臍の中心の下方1.5寸、前正中線上。2026-12-07）。部位の説明は自作の文で書き、WHO 標準の文は写していない。主治は、教科書本文の頁対照ができず3点を組めなかったため入れていない。
+- 出典：World Health Organization, Regional Office for the Western Pacific. WHO Standard Acupuncture Point Locations in the Western Pacific Region. 2008（2009年に増補・再刊）. ISBN 978-92-9061-248-7（区分 RESTRICTED）
+- 出題基準：あはき国試2026 基礎はり学・基礎きゅう学 II 経絡経穴概論　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20TU-032&card_id=TU-032&version=ad77538e6f)　（版 `ad77538e6f`）
+
+**[ここまでの 1 件（TU-032）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20TU-032&cards=TU-032%20ad77538e6f)**
+
+---
+
+## 太渓（KI3）の部位
+
+### TU-033　下書き（出典の照合前）
+
+> 太渓は足少陰腎経の経穴である。部位は、足関節の後内側で、内果の突出部と踵骨腱（アキレス腱）の間にある陥凹部に取る。
+
+- 条件：region: 日本／対象: はり師・きゅう師の学生
+- 不確実性：出典内の位置：WHO 標準の Kidney Meridian の部、KI3 の項（137頁）で部位を確認した（足関節の後内側、内果の突出部と踵骨腱の間の陥凹部。2026-12-07）。部位の説明は自作の文で書き、WHO 標準の文は写していない。主治は、教科書本文の頁対照ができず3点を組めなかったため入れていない。太渓が原穴であるといった要穴の分類も、教科書本文の対照が済んでいないため主張文に入れていない。
+- 出典：World Health Organization, Regional Office for the Western Pacific. WHO Standard Acupuncture Point Locations in the Western Pacific Region. 2008（2009年に増補・再刊）. ISBN 978-92-9061-248-7（区分 RESTRICTED）
+- 出題基準：あはき国試2026 基礎はり学・基礎きゅう学 II 経絡経穴概論　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20TU-033&card_id=TU-033&version=8945a0652e)　（版 `8945a0652e`）
+
+**[ここまでの 1 件（TU-033）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20TU-033&cards=TU-033%208945a0652e)**
+
+---
+
+## 陰陵泉（SP9）の部位
+
+### TU-034　下書き（出典の照合前）
+
+> 陰陵泉は足太陰脾経の経穴である。部位は、下腿の脛骨側で、脛骨内側顆の下縁と脛骨の内側縁の間にある陥凹部に取る。脛骨の内側縁に沿って上方へたどると、膝関節の下方に陥凹が触れる。
+
+- 条件：region: 日本／対象: はり師・きゅう師の学生
+- 不確実性：出典内の位置：WHO 標準の Spleen Meridian の部、SP9 の項（74頁）で部位を確認した（下腿の脛骨側、脛骨内側顆の下縁と脛骨内側縁の間の陥凹部。Note に、脛骨内側縁に沿って上方へ進むと膝関節の下方に陥凹が感じられることがある。2026-12-07）。部位の説明は自作の文で書き、WHO 標準の文は写していない。主治は、教科書本文の頁対照ができず3点を組めなかったため入れていない。陰陵泉が合穴であるといった要穴の分類も、教科書本文の対照が済んでいないため主張文に入れていない。
+- 出典：World Health Organization, Regional Office for the Western Pacific. WHO Standard Acupuncture Point Locations in the Western Pacific Region. 2008（2009年に増補・再刊）. ISBN 978-92-9061-248-7（区分 RESTRICTED）
+- 出題基準：あはき国試2026 基礎はり学・基礎きゅう学 II 経絡経穴概論　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20TU-034&card_id=TU-034&version=5e321471be)　（版 `5e321471be`）
+
+**[ここまでの 1 件（TU-034）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20TU-034&cards=TU-034%205e321471be)**
+
+---
+
+## 懸鐘（GB39）の部位
+
+### TU-035　下書き（出典の照合前）
+
+> 懸鐘は足少陽胆経の経穴である。部位は、下腿の腓骨側で、腓骨の前方に取り、外果の突出部から上方3寸（骨度寸）に当たる。
+
+- 条件：region: 日本／対象: はり師・きゅう師の学生
+- 不確実性：出典内の位置：WHO 標準の Gallbladder Meridian の部、GB39 の項（191頁）で部位を確認した（下腿の腓骨側、腓骨の前方、外果の突出部の上方3寸。2026-12-07）。部位の説明は自作の文で書き、WHO 標準の文は写していない。主治は、教科書本文の頁対照ができず3点を組めなかったため入れていない。懸鐘が髄会であるといった要穴の分類も、教科書本文の対照が済んでいないため主張文に入れていない。
+- 出典：World Health Organization, Regional Office for the Western Pacific. WHO Standard Acupuncture Point Locations in the Western Pacific Region. 2008（2009年に増補・再刊）. ISBN 978-92-9061-248-7（区分 RESTRICTED）
+- 出題基準：あはき国試2026 基礎はり学・基礎きゅう学 II 経絡経穴概論　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20TU-035&card_id=TU-035&version=37cbaa5ca8)　（版 `37cbaa5ca8`）
+
+**[ここまでの 1 件（TU-035）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20TU-035&cards=TU-035%2037cbaa5ca8)**
+
+---
+
+## 外関（TE5）の部位
+
+### TU-036　下書き（出典の照合前）
+
+> 外関は手少陽三焦経の経穴である。部位は、前腕の後面で、橈骨と尺骨の間の骨間部の中点に取り、手関節の背側横紋から上方2寸（骨度寸）に当たる。橈骨と尺骨の間の陥凹部であり、前面側に当たる経穴は内関（PC6）である。
+
+- 条件：region: 日本／対象: はり師・きゅう師の学生
+- 不確実性：出典内の位置：WHO 標準の Triple Energizer Meridian の部、TE5 の項（160頁）で部位を確認した（前腕の後面、橈骨と尺骨の骨間部の中点、手関節背側横紋の上方2寸。Note に、TE4 の上方2寸で橈骨と尺骨の間の陥凹部であること、前面側の対応穴が内関（PC6）であることがある。2026-12-07）。部位の説明は自作の文で書き、WHO 標準の文は写していない。主治は、教科書本文の頁対照ができず3点を組めなかったため入れていない。外関が絡穴・八脈交会穴であるといった要穴の分類も、教科書本文の対照が済んでいないため主張文に入れていない。
+- 出典：World Health Organization, Regional Office for the Western Pacific. WHO Standard Acupuncture Point Locations in the Western Pacific Region. 2008（2009年に増補・再刊）. ISBN 978-92-9061-248-7（区分 RESTRICTED）
+- 出題基準：あはき国試2026 基礎はり学・基礎きゅう学 II 経絡経穴概論　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20TU-036&card_id=TU-036&version=bb74f3063f)　（版 `bb74f3063f`）
+
+**[ここまでの 1 件（TU-036）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20TU-036&cards=TU-036%20bb74f3063f)**
+
+---
+
+## 後渓（SI3）の部位
+
+### TU-037　下書き（出典の照合前）
+
+> 後渓は手太陽小腸経の経穴である。部位は、手の背面で、第5中手指節関節の尺側の近位にある陥凹部に取り、皮膚の色の境目（赤白肉際）に当たる。手を軽く曲げると、手掌の遠位横紋の尺側の端に位置する。
+
+- 条件：region: 日本／対象: はり師・きゅう師の学生
+- 不確実性：出典内の位置：WHO 標準の Small Intestine Meridian の部、SI3 の項（89頁）で部位を確認した（手の背面、第5中手指節関節の尺側の近位の陥凹部、赤白肉際。Note に、手を軽く屈曲したとき手掌遠位横紋の尺側端に当たることがある。2026-12-07）。部位の説明は自作の文で書き、WHO 標準の文は写していない。主治は、教科書本文の頁対照ができず3点を組めなかったため入れていない。後渓が輸穴・八脈交会穴であるといった要穴の分類も、教科書本文の対照が済んでいないため主張文に入れていない。
+- 出典：World Health Organization, Regional Office for the Western Pacific. WHO Standard Acupuncture Point Locations in the Western Pacific Region. 2008（2009年に増補・再刊）. ISBN 978-92-9061-248-7（区分 RESTRICTED）
+- 出題基準：あはき国試2026 基礎はり学・基礎きゅう学 II 経絡経穴概論　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20TU-037&card_id=TU-037&version=f8e1704e89)　（版 `f8e1704e89`）
+
+**[ここまでの 1 件（TU-037）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20TU-037&cards=TU-037%20f8e1704e89)**
 
 ---
 

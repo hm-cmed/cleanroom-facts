@@ -54560,3 +54560,423 @@
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/VT3_orthoptics.md の出典マスター表から
+- id: SRC-8200
+  legacy_id: null
+  title: 厚生労働省. 2024（令和6）年国民生活基礎調査の概況（令和7年7月4日公表）
+  citation: 厚生労働省. 2024（令和6）年国民生活基礎調査の概況（令和7年7月4日公表）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 政府標準利用規約（厚生労働省ホームページ）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-07'
+    by: claude-code
+    change: 取り込み：raw/NS4a_nursing_primary.md の出典マスター表から
+- id: SRC-8201
+  legacy_id: null
+  title: 厚生労働省. 2022（令和4）年国民生活基礎調査の概況（介護の状況を含む大規模調査年）
+  citation: 厚生労働省. 2022（令和4）年国民生活基礎調査の概況（介護の状況を含む大規模調査年）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 政府標準利用規約（厚生労働省ホームページ）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-07'
+    by: claude-code
+    change: 取り込み：raw/NS4a_nursing_primary.md の出典マスター表から
+- id: SRC-8202
+  legacy_id: null
+  title: 総務省統計局. 令和2年国勢調査 人口等基本集計結果 結果の概要（令和3年11月30日公表）
+  citation: 総務省統計局. 令和2年国勢調査 人口等基本集計結果 結果の概要（令和3年11月30日公表）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 政府標準利用規約（総務省統計局ホームページ）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-07'
+    by: claude-code
+    change: 取り込み：raw/NS4a_nursing_primary.md の出典マスター表から
+- id: SRC-8220
+  legacy_id: null
+  title: Massimi A, De Vito C, Brufola I, Corsaro A, Marzuillo C, Migliara G, Rega ML, Ricciardi W, Villari P, Damiani G. Are community-based nurse-led self-management support interventions effective in chronic patients? Results of a systematic review and meta-analysis. PLoS One. 2017;12(3):e0173617
+  citation: Massimi A, De Vito C, Brufola I, Corsaro A, Marzuillo C, Migliara G, Rega ML, Ricciardi W, Villari P, Damiani G. Are community-based nurse-led self-management support interventions effective in chronic patients? Results of a systematic review and meta-analysis. PLoS One. 2017;12(3):e0173617
+  doi: 10.1371/journal.pone.0173617
+  pmid: '28282465'
+  pmcid: null
+  license_note: CC BY 4.0（PMC 掲載ページの表示で確認）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-07'
+    by: claude-code
+    change: 取り込み：raw/NS4a_nursing_primary.md の出典マスター表から
+- id: SRC-8221
+  legacy_id: null
+  title: 'Dineen-Griffin S, Garcia-Cardenas V, Williams K, Benrimoj SI. Helping patients help themselves: A systematic review of self-management support strategies in primary health care practice. PLoS One. 2019;14(8):e0220116'
+  citation: 'Dineen-Griffin S, Garcia-Cardenas V, Williams K, Benrimoj SI. Helping patients help themselves: A systematic review of self-management support strategies in primary health care practice. PLoS One. 2019;14(8):e0220116'
+  doi: 10.1371/journal.pone.0220116
+  pmid: '31369582'
+  pmcid: null
+  license_note: CC BY 4.0（PMC 掲載ページの表示で確認）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-07'
+    by: claude-code
+    change: 取り込み：raw/NS4a_nursing_primary.md の出典マスター表から
+- id: SRC-8222
+  legacy_id: null
+  title: 厚生労働省 慢性疾患対策の更なる充実に向けた検討会. 検討概要（平成21年）
+  citation: 厚生労働省 慢性疾患対策の更なる充実に向けた検討会. 検討概要（平成21年）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 政府標準利用規約（厚生労働省ホームページ）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-07'
+    by: claude-code
+    change: 取り込み：raw/NS4a_nursing_primary.md の出典マスター表から
+- id: SRC-8223
+  legacy_id: null
+  title: 'Tanlaka EF, McIntyre A, Connelly D, Guitar N, Nguyen A, Snobelen N. The Role and Contributions of Nurses in Stroke Rehabilitation Units: An Integrative Review. West J Nurs Res. 2023;45(8):764-776'
+  citation: 'Tanlaka EF, McIntyre A, Connelly D, Guitar N, Nguyen A, Snobelen N. The Role and Contributions of Nurses in Stroke Rehabilitation Units: An Integrative Review. West J Nurs Res. 2023;45(8):764-776'
+  doi: 10.1177/01939459231178495
+  pmid: '37272719'
+  pmcid: null
+  license_note: CC BY-NC 4.0（PMC 掲載ページの表示で確認）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-07'
+    by: claude-code
+    change: 取り込み：raw/NS4a_nursing_primary.md の出典マスター表から
+- id: SRC-8240
+  legacy_id: null
+  title: 厚生労働省老健局. 介護保険制度の概要. 令和7年7月
+  citation: 厚生労働省老健局. 介護保険制度の概要. 令和7年7月
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 政府標準利用規約（厚生労働省ホームページ）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-07'
+    by: claude-code
+    change: 取り込み：raw/NS4a_nursing_primary.md の出典マスター表から
+- id: SRC-8241
+  legacy_id: null
+  title: 指定介護老人福祉施設の人員、設備及び運営に関する基準（平成11年厚生省令第39号、現行法）
+  citation: 指定介護老人福祉施設の人員、設備及び運営に関する基準（平成11年厚生省令第39号、現行法）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 法令（著作権法13条により権利の目的とならない）
+  legacy_basis_tag: null
+  legal_basis: C
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-07'
+    by: claude-code
+    change: 取り込み：raw/NS4a_nursing_primary.md の出典マスター表から
+- id: SRC-8242
+  legacy_id: null
+  title: 介護老人保健施設の人員、施設及び設備並びに運営に関する基準（平成11年厚生省令第40号、現行法）
+  citation: 介護老人保健施設の人員、施設及び設備並びに運営に関する基準（平成11年厚生省令第40号、現行法）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 法令（著作権法13条により権利の目的とならない）
+  legacy_basis_tag: null
+  legal_basis: C
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-07'
+    by: claude-code
+    change: 取り込み：raw/NS4a_nursing_primary.md の出典マスター表から
+- id: SRC-8243
+  legacy_id: null
+  title: 介護医療院の人員、施設及び設備並びに運営に関する基準（平成30年厚生労働省令第5号、現行法）
+  citation: 介護医療院の人員、施設及び設備並びに運営に関する基準（平成30年厚生労働省令第5号、現行法）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 法令（著作権法13条により権利の目的とならない）
+  legacy_basis_tag: null
+  legal_basis: C
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-07'
+    by: claude-code
+    change: 取り込み：raw/NS4a_nursing_primary.md の出典マスター表から
+- id: SRC-8244
+  legacy_id: null
+  title: 日本小児アレルギー学会食物アレルギー委員会. 食物アレルギー診療ガイドライン2021. 協和企画, 2021
+  citation: 日本小児アレルギー学会食物アレルギー委員会. 食物アレルギー診療ガイドライン2021. 協和企画, 2021
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: ライセンス表示を確認できず（学会の著作物）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-07'
+    by: claude-code
+    change: 取り込み：raw/NS4a_nursing_primary.md の出典マスター表から
+- id: SRC-8245
+  legacy_id: null
+  title: 文部科学省. 学校給食における食物アレルギー対応指針. 平成27年3月
+  citation: 文部科学省. 学校給食における食物アレルギー対応指針. 平成27年3月
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 政府標準利用規約（文部科学省ホームページ）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-07'
+    by: claude-code
+    change: 取り込み：raw/NS4a_nursing_primary.md の出典マスター表から
+- id: SRC-8246
+  legacy_id: null
+  title: 厚生労働省. 保育所におけるアレルギー対応ガイドライン（2019年改訂版）. 平成31年4月
+  citation: 厚生労働省. 保育所におけるアレルギー対応ガイドライン（2019年改訂版）. 平成31年4月
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 政府標準利用規約（厚生労働省ホームページ）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-07'
+    by: claude-code
+    change: 取り込み：raw/NS4a_nursing_primary.md の出典マスター表から
+- id: SRC-8260
+  legacy_id: null
+  title: 日本腎臓学会 編. エビデンスに基づくCKD診療ガイドライン2023. 東京医学社. 2023（ISBN 978-4-88563-741-4。学会サイトで公開版PDFの全文を確認）
+  citation: 日本腎臓学会 編. エビデンスに基づくCKD診療ガイドライン2023. 東京医学社. 2023（ISBN 978-4-88563-741-4。学会サイトで公開版PDFの全文を確認）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 学会の著作物（CC表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-07'
+    by: claude-code
+    change: 取り込み：raw/NS4a_nursing_primary.md の出典マスター表から
+- id: SRC-8261
+  legacy_id: null
+  title: 厚生労働省. 腎疾患対策検討会報告書 ～腎疾患対策の更なる推進を目指して～. 平成30年7月
+  citation: 厚生労働省. 腎疾患対策検討会報告書 ～腎疾患対策の更なる推進を目指して～. 平成30年7月
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 政府標準利用規約（厚生労働省ホームページ）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-07'
+    by: claude-code
+    change: 取り込み：raw/NS4a_nursing_primary.md の出典マスター表から
+- id: SRC-8280
+  legacy_id: null
+  title: 一般社団法人 日本助産学会. エビデンスに基づく助産ガイドライン―妊娠期・分娩期・産褥期 2024. 日本助産学会、2024（学会サイトで原版 PDF を無償公開）
+  citation: 一般社団法人 日本助産学会. エビデンスに基づく助産ガイドライン―妊娠期・分娩期・産褥期 2024. 日本助産学会、2024（学会サイトで原版 PDF を無償公開）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: ライセンス表示を確認できず（学会ガイドライン。原版 PDF は日本助産学会サイトで無償公開）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-07'
+    by: claude-code
+    change: 取り込み：raw/NS4a_nursing_primary.md の出典マスター表から
+- id: SRC-8310
+  legacy_id: null
+  title: McCarney RW, Brinkhaus B, Lasserson TJ, Linde K. Acupuncture for chronic asthma. Cochrane Database Syst Rev. 2003;(1):CD000008
+  citation: McCarney RW, Brinkhaus B, Lasserson TJ, Linde K. Acupuncture for chronic asthma. Cochrane Database Syst Rev. 2003;(1):CD000008
+  doi: 10.1002/14651858.CD000008.pub2
+  pmid: '14973944'
+  pmcid: null
+  license_note: © The Cochrane Collaboration（Wiley、CC 表示なし。PMC に全文を収載）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-07'
+    by: claude-code
+    change: 取り込み：raw/AK4_acupuncture_common.md の出典マスター表から
+- id: SRC-8311
+  legacy_id: null
+  title: Armour M, Ee CC, Hao J, Wilson TM, Yao SS, Smith CA. Acupuncture and acupressure for premenstrual syndrome. Cochrane Database Syst Rev. 2018;8(8):CD005290
+  citation: Armour M, Ee CC, Hao J, Wilson TM, Yao SS, Smith CA. Acupuncture and acupressure for premenstrual syndrome. Cochrane Database Syst Rev. 2018;8(8):CD005290
+  doi: 10.1002/14651858.CD005290.pub2
+  pmid: '30105749'
+  pmcid: null
+  license_note: © 2018 The Cochrane Collaboration（Wiley、CC 表示なし。PMC に全文を収載）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-07'
+    by: claude-code
+    change: 取り込み：raw/AK4_acupuncture_common.md の出典マスター表から
+- id: SRC-8312
+  legacy_id: null
+  title: Zhu X, Hamilton KD, McNicol ED. Acupuncture for pain in endometriosis. Cochrane Database Syst Rev. 2011;(9):CD007864
+  citation: Zhu X, Hamilton KD, McNicol ED. Acupuncture for pain in endometriosis. Cochrane Database Syst Rev. 2011;(9):CD007864
+  doi: 10.1002/14651858.CD007864.pub2
+  pmid: '21901713'
+  pmcid: null
+  license_note: © 2011 The Cochrane Collaboration（Wiley、CC 表示なし。PMC に全文を収載）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-07'
+    by: claude-code
+    change: 取り込み：raw/AK4_acupuncture_common.md の出典マスター表から
+- id: SRC-8313
+  legacy_id: null
+  title: Zhang GS, Lim ECN, Cheng NCL, Lim CED. Acupuncture for polycystic ovary syndrome. Cochrane Database Syst Rev. 2025;10(10):CD007689
+  citation: Zhang GS, Lim ECN, Cheng NCL, Lim CED. Acupuncture for polycystic ovary syndrome. Cochrane Database Syst Rev. 2025;10(10):CD007689
+  doi: 10.1002/14651858.CD007689.pub5
+  pmid: '41147529'
+  pmcid: null
+  license_note: © 2025 The Cochrane Collaboration（Wiley、CC 表示なし。PMC に全文を収載）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-07'
+    by: claude-code
+    change: 取り込み：raw/AK4_acupuncture_common.md の出典マスター表から
+- id: SRC-8314
+  legacy_id: null
+  title: Dodin S, Blanchet C, Marc I, Ernst E, Wu T, Vaillancourt C, Paquette J, Maunsell E. Acupuncture for menopausal hot flushes. Cochrane Database Syst Rev. 2013;(7):CD007410
+  citation: Dodin S, Blanchet C, Marc I, Ernst E, Wu T, Vaillancourt C, Paquette J, Maunsell E. Acupuncture for menopausal hot flushes. Cochrane Database Syst Rev. 2013;(7):CD007410
+  doi: 10.1002/14651858.CD007410.pub2
+  pmid: '23897589'
+  pmcid: null
+  license_note: © 2013 The Cochrane Collaboration（Wiley、CC 表示なし。PMC に全文を収載）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-07'
+    by: claude-code
+    change: 取り込み：raw/AK4_acupuncture_common.md の出典マスター表から
+- id: SRC-8315
+  legacy_id: null
+  title: Shen X, Xia J, Adams CE. Acupuncture for schizophrenia. Cochrane Database Syst Rev. 2014;(10):CD005475
+  citation: Shen X, Xia J, Adams CE. Acupuncture for schizophrenia. Cochrane Database Syst Rev. 2014;(10):CD005475
+  doi: 10.1002/14651858.CD005475.pub2
+  pmid: '25330045'
+  pmcid: null
+  license_note: © 2014 The Cochrane Collaboration（Wiley、CC 表示なし。PMC に全文を収載）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-07'
+    by: claude-code
+    change: 取り込み：raw/AK4_acupuncture_common.md の出典マスター表から
+- id: SRC-8316
+  legacy_id: null
+  title: Cheuk DKL, Wong V. Acupuncture for epilepsy. Cochrane Database Syst Rev. 2014;(5):CD005062
+  citation: Cheuk DKL, Wong V. Acupuncture for epilepsy. Cochrane Database Syst Rev. 2014;(5):CD005062
+  doi: 10.1002/14651858.CD005062.pub4
+  pmid: '24801225'
+  pmcid: null
+  license_note: © 2014 The Cochrane Collaboration（Wiley、CC 表示なし。PMC に全文を収載）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-07'
+    by: claude-code
+    change: 取り込み：raw/AK4_acupuncture_common.md の出典マスター表から
+- id: SRC-8317
+  legacy_id: null
+  title: Law SK, Wang L, Li T. Acupuncture for glaucoma. Cochrane Database Syst Rev. 2020;2(2):CD006030
+  citation: Law SK, Wang L, Li T. Acupuncture for glaucoma. Cochrane Database Syst Rev. 2020;2(2):CD006030
+  doi: 10.1002/14651858.CD006030.pub4
+  pmid: '32032457'
+  pmcid: null
+  license_note: © 2020 The Cochrane Collaboration（Wiley、CC 表示なし。PMC に全文を収載）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-07'
+    by: claude-code
+    change: 取り込み：raw/AK4_acupuncture_common.md の出典マスター表から
+- id: SRC-8318
+  legacy_id: null
+  title: Cui Y, Wang Y, Liu Z. Acupuncture for restless legs syndrome. Cochrane Database Syst Rev. 2008;(4):CD006457
+  citation: Cui Y, Wang Y, Liu Z. Acupuncture for restless legs syndrome. Cochrane Database Syst Rev. 2008;(4):CD006457
+  doi: 10.1002/14651858.CD006457.pub2
+  pmid: '18843716'
+  pmcid: null
+  license_note: © The Cochrane Collaboration（Wiley、CC 表示なし。PMC に全文を収載）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-07'
+    by: claude-code
+    change: 取り込み：raw/AK4_acupuncture_common.md の出典マスター表から
+- id: SRC-8319
+  legacy_id: null
+  title: Green S, Buchbinder R, Barnsley L, Hall S, White M, Smidt N, Assendelft WJJ. Acupuncture for lateral elbow pain. Cochrane Database Syst Rev. 2002;(1):CD003527
+  citation: Green S, Buchbinder R, Barnsley L, Hall S, White M, Smidt N, Assendelft WJJ. Acupuncture for lateral elbow pain. Cochrane Database Syst Rev. 2002;(1):CD003527
+  doi: 10.1002/14651858.CD003527
+  pmid: '11869671'
+  pmcid: null
+  license_note: © The Cochrane Collaboration（Wiley、CC 表示なし。PMC に全文を収載）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-07'
+    by: claude-code
+    change: 取り込み：raw/AK4_acupuncture_common.md の出典マスター表から
+- id: SRC-8340
+  legacy_id: null
+  title: 厚生労働省. 令和6年衛生行政報告例（就業医療関係者）の概況（令和7年7月29日公表）
+  citation: 厚生労働省. 令和6年衛生行政報告例（就業医療関係者）の概況（令和7年7月29日公表）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 政府標準利用規約（厚生労働省ホームページ）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-07'
+    by: claude-code
+    change: 取り込み：raw/AK4_acupuncture_common.md の出典マスター表から
