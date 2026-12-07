@@ -1,0 +1,21 @@
+# 受け入れ検査（scripts/accept_round.py）が読む仕様。依頼文は docs/tasks/round_OT3_request.md
+round: OT3
+name: 作業療法 第3陣
+id_start:
+  "OB": 6
+  "OD": 9
+  "OE": 8
+  "OI": 8
+  "OL": 7
+  "OM": 9
+  "ON": 9
+  "OP": 7
+  "OU": 6
+  "OW": 7
+src_range:
+- 7600
+- 7699
+target_cards:
+- 16
+- 35
+targets: []

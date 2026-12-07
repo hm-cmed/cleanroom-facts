@@ -1,0 +1,20 @@
+# 受け入れ検査（scripts/accept_round.py）が読む仕様。依頼文は docs/tasks/round_AM3_request.md
+round: AM3
+name: あん摩マッサージ指圧 第3陣
+id_start:
+  "AA": 7
+  "AC": 11
+  "AE": 8
+  "AZ": 8
+  "HO": 5
+  "MG": 6
+  "RL": 5
+  "SC": 7
+  "SU": 6
+src_range:
+- 7900
+- 7999
+target_cards:
+- 11
+- 24
+targets: []

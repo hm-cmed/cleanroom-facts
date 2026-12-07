@@ -1,0 +1,19 @@
+# 受け入れ検査（scripts/accept_round.py）が読む仕様。依頼文は docs/tasks/round_VT3_request.md
+round: VT3
+name: 視能訓練 第3陣
+id_start:
+  "LW": 7
+  "VB": 9
+  "VF": 7
+  "VG": 11
+  "VN": 10
+  "VO": 7
+  "VT": 10
+  "VW": 8
+src_range:
+- 8100
+- 8199
+target_cards:
+- 12
+- 27
+targets: []
