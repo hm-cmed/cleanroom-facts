@@ -208,3 +208,108 @@
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/NS2_nursing.md から（新形式。legal_basis・source_class は原本の値）
+- id: MA-009
+  domain: MA
+  subdomain: 更年期の女性への健康支援
+  assertion:
+    plain_statement_ja: 更年期は閉経前後の時期であり、この時期に現れる症状（更年期症状）には、顔のほてり・のぼせ・発汗などの血管運動神経症状のほか、易疲労感、めまい、動悸、頭痛、肩こり、腰痛、関節痛、不眠、イライラ、不安感、抑うつ気分など多様なものがある。症状が日常生活に支障をきたす状態が更年期障害であり、明確な診断基準はなく、症状と経過を総合的に評価して判断されるため、看護師は症状の種類・程度・生活への影響を丁寧に把握し、器質的疾患による症状の可能性も含めて受診につなぐ支援を行う。支援では、症状の記録や生活習慣（睡眠、運動、食事）の整え方を一緒に確認し、症状が強い場合や日常生活に支障がある場合は婦人科等への受診を勧める。更年期障害の診断とホルモン補充療法を含む治療の判断は医師が行うものであり、本カードでは扱わない。
+    condition:
+      region: 日本
+      対象: 看護師の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-7484
+    source: 厚生労働省. 女性の健康ポータルサイト（女性のライフステージと健康・更年期に関する情報提供、厚生労働省ホームページ）
+    doi: null
+    pmid: null
+    pmcid: null
+    url: null
+    source_license: 政府標準利用規約（厚生労働省ホームページ）
+    legal_basis: B
+    source_class: GOV_JP
+    corroboration: SRC-7485、SRC-7486
+  uncertainty: 3点の分担：更年期症状の把握と受診につなぐ支援の枠組みは SRC-7484（厚生労働省の公表資料）、更年期の定義（閉経前5年間と閉経後5年間を合わせた10年間）・症状の分類（血管運動神経症状、身体症状、精神症状）・明確な診断基準がなく症状と経過を総合的に評価することは SRC-7485（産婦人科診療ガイドライン婦人科外来編2023の CQ407・CQ408。令和7年度厚生労働科学研究費補助金分担研究報告書が同ガイドラインの記載として整理した内容で照合）、ホルモン補充療法が更年期障害の治療の選択肢として位置づけられることは SRC-7486（ホルモン補充療法ガイドライン2025年版）で確認したが、治療の適応・方法は本カードでは扱わない。SRC-7485 の PMID は同ガイドラインの英語版サマリー論文（J Obstet Gynaecol Res、PMID 38627197）のもので、書籍そのものの識別子ではない。更年期の生理と更年期障害の病態は医学カード RP-047 等（data/facts/RP.yaml に実在を確認）が担う。看護コアカリR6 の記号は原典で確かめられなかったため core_curriculum は null とした。
+  curriculum:
+    kokushi: 看護師国試R5 母性看護学 大項目3 女性のライフサイクル各期における看護
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-07'
+    by: claude-code
+    change: 取り込み：raw/NS3a_nursing_primary.md から（新形式。legal_basis・source_class は原本の値）
+- id: MA-010
+  domain: MA
+  subdomain: 母子を取り巻く社会の変化と支援の枠組み
+  assertion:
+    plain_statement_ja: 日本では出生数の減少が続く少子化が進行しており、こども・子育て支援は国の基本的な政策課題となっている。こども基本法は、こども施策の基本理念として、すべてのこどもが個人として尊重され基本的人権が保障されること、年齢や発達の程度に応じた意見表明の機会が確保されること、こどもの養育は家庭を基本としつつ国・地方公共団体・社会全体が連携して支援することなどを定め、こども施策を総合的に推進する枠組みを示している。周産期医療体制はこの枠組みの中で、妊娠・出産から新生児期までを通じた医療と保健・福祉の支援が切れ目なく提供される体制として位置づけられ、母子保健の実施主体である市町村の保健指導・訪問指導等と連携して母子を支える。看護師は、担当する母子だけでなく、少子化の現状とこども・子育て支援の理念と体制を背景として理解しておく必要がある。
+    condition:
+      region: 日本
+      対象: 看護師の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-7487
+    source: こども基本法（令和4年法律第77号、現行法）
+    doi: null
+    pmid: null
+    pmcid: null
+    url: https://laws.e-gov.go.jp/law/504AC0000000077
+    source_license: 法令（著作権法13条により権利の目的とならない）
+    legal_basis: C
+    source_class: GOV_JP
+    corroboration: SRC-7488、SRC-5835
+  uncertainty: 出典内の位置：こども基本法第1条（目的）、第3条（基本理念：こどもの権利の尊重、意見表明の機会の確保、家庭を基本とする養育と社会全体の支援等）、第9条（こども大綱）・第10条（こども家庭庁とこども政策推進会議の枠組み）を e-Gov 法令検索の現行条文で確認した。少子化の現状（出生数の減少傾向）は SRC-7488（令和6年版こども白書）の記載による定性的な記述にとどめ、具体的な出生数・合計特殊出生率の数値は版ごとに変わるため本カードでは書いていない。市町村による保健指導・訪問指導は SRC-5835（母子保健法第10条・第11条・第17条）による。周産期医療体制の具体的な整備指針（周産期母子医療センターの指定等）は医療計画に基づく都道府県の計画事項であり、本カードでは位置づけの総論にとどめた。看護コアカリR6 の記号は原典で確かめられなかったため core_curriculum は null とした。
+  curriculum:
+    kokushi: 看護師国試R5 母性看護学 大項目1 母性看護の対象を取り巻く環境や社会の変遷
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-07'
+    by: claude-code
+    change: 取り込み：raw/NS3a_nursing_primary.md から（新形式。legal_basis・source_class は原本の値）
+- id: MA-011
+  domain: MA
+  subdomain: 新生児マススクリーニングと早期新生児期の観察
+  assertion:
+    plain_statement_ja: 新生児マススクリーニングは、生まれて間もない新生児を対象に、治療可能な先天性の疾患を症状が出る前に見つけるための検査であり、日本では20疾患を対象として実施されてきた。近年は、早期治療で発症の抑制や改善が期待できる脊髄性筋萎縮症と、重い感染症にかかりやすい重症複合免疫不全症を対象に加える実証事業が国の主導で進められ、対象疾患の拡充に向けた検討が行われている。検査は早期新生児期に採血して行われ、結果に応じて再採血や精密検査へつなぐ流れになるため、看護師は採血の時期と流れを家族に分かりやすく説明し、結果への不安に寄り添い、精密検査が必要となった家族が受診を続けられるよう支援する。対象疾患それぞれの病態と治療は医学カードが担い、本カードでは扱わない。
+    condition:
+      region: 日本
+      対象: 看護師の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-3534
+    source: こども家庭庁「新生児マススクリーニングについて」（第2回こども家庭審議会成育医療等分科会 資料1-4、令和5年11月22日）
+    doi: null
+    pmid: null
+    pmcid: null
+    url: null
+    source_license: 政府標準利用規約（こども家庭庁ホームページ）
+    legal_basis: B
+    source_class: GOV_JP
+    corroboration: SRC-7489、SRC-5835
+  uncertainty: 3点の分担：検査の仕組みと20疾患を対象とする現行の実施状況は SRC-3534（こども家庭庁の審議会資料）、脊髄性筋萎縮症・重症複合免疫不全症を追加する実証事業と全国展開に向けた検討は SRC-7489（こども家庭庁の公表資料。実施主体の自治体の公表資料でも同じ事業内容を確認）、新生児の訪問指導など早期新生児期の母子への支援の法的枠組みは SRC-5835（母子保健法第11条）による。実証事業の対象疾患と実施地域は事業の進行により変わり得るため、主張は事業の存在と目的にとどめた。採血の具体的な日齢（生後4〜6日頃）は実施主体の案内で共通する運用であるが、国の原典の本文で一元的には確かめられなかったため主張に含めていない（§4）。疾患各論は医学カード（NB 区分等）を参照すること。看護コアカリR6 の記号は原典で確かめられなかったため core_curriculum は null とした。
+  curriculum:
+    kokushi: 看護師国試R5 母性看護学 大項目7 早期新生児期の看護
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-07'
+    by: claude-code
+    change: 取り込み：raw/NS3a_nursing_primary.md から（新形式。legal_basis・source_class は原本の値）

@@ -1,8 +1,8 @@
 # JH 後療法と外傷予防 の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-06
+[← 一覧に戻る](README.md)　更新：2026-12-07
 
-全 1 件のうち、監修済み 0 件。
+全 2 件のうち、監修済み 0 件。
 
 ## 外傷予防と競技復帰
 
@@ -17,6 +17,22 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20JH-004&card_id=JH-004&version=068e66aaf8)　（版 `068e66aaf8`）
 
 **[ここまでの 1 件（JH-004）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20JH-004&cards=JH-004%20068e66aaf8)**
+
+---
+
+## 高齢者の転倒予防と運動指導
+
+### JH-006　下書き（出典の照合前）
+
+> 高齢者の転倒予防の運動指導では、バランスを鍛える運動と、立つ・歩く・椅子から立ち上がるといった日常の動作に近い機能的な運動を中心に据え、必要に応じて筋力増強の運動を組み合わせる。地域で暮らす高齢者を対象とした系統的レビューでは、このような運動が転倒の発生率を下げることが示されている。柔道整復の施術に付随する指導では、転倒の既往、歩行とバランスの状態、筋力、生活環境を確かめたうえで、本人が自宅で続けられる形で運動の内容と進め方を示し、経過の中で実施状況と転倒の有無を確かめ直す。転倒予防の制度と総論は既存カードを参照し、本カードは柔道整復の指導の側に限る。
+
+- 条件：region: 日本／対象: 柔道整復師の学生
+- 不確実性：効果の主張は臨床研究に基づく：SRC-7857（Cochrane 系統的レビューの要約版、本文・抄録で確認）と SRC-7858（WHO ガイドライン策定のための更新版系統的レビュー、PMC全文）の2点で、運動（主にバランス・機能的運動）が転倒率を下げる方向が一致した。転倒率の低下の割合などの数値は、2点で示し方が異なるため主張には書いていない。指導の進め方（評価してから自宅で続けられる形で示す）は SRC-5834 の本文の枠組みで補った。総論は AG-004・DP-002〜004 を参照する。
+- 出典：Sherrington C, et al. Exercise for preventing falls in older people living in the community: an abridged Cochrane systematic review. Br J Sports Med. 2020;54(15):885-891　[DOI 10.1136/bjsports-2019-101512](https://doi.org/10.1136/bjsports-2019-101512)　[PMID 31792067](https://pubmed.ncbi.nlm.nih.gov/31792067/)（区分 RESTRICTED）
+- 出題基準：柔道整復師国試2022 柔道整復理論 総論15 高齢者の外傷予防／総論12 後療法　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20JH-006&card_id=JH-006&version=0e4c596fa8)　（版 `0e4c596fa8`）
+
+**[ここまでの 1 件（JH-006）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20JH-006&cards=JH-006%200e4c596fa8)**
 
 ---
 

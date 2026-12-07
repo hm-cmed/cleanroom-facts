@@ -1,8 +1,8 @@
 # JS 軟部組織損傷 の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-06
+[← 一覧に戻る](README.md)　更新：2026-12-07
 
-全 3 件のうち、監修済み 0 件。
+全 7 件のうち、監修済み 0 件。
 
 ## 足関節捻挫
 
@@ -49,6 +49,70 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20JS-005&card_id=JS-005&version=209687e38f)　（版 `209687e38f`）
 
 **[ここまでの 1 件（JS-005）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20JS-005&cards=JS-005%20209687e38f)**
+
+---
+
+## アキレス腱断裂の診察
+
+### JS-006　下書き（出典の照合前）
+
+> アキレス腱断裂の診察は、受傷のいきさつ（踏み切った・蹴られたような感覚があったかを含む）を聞き、腱の走行に沿って陥凹（へこみ）を触れて確かめ、つま先立ちや底屈の力が弱くなっていないかを見る。ふくらはぎ圧迫テスト（トンプソンテスト）は、うつ伏せで膝を曲げた状態でふくらはぎを握り、足が底屈するかを健側と比べるもので、断裂では底屈がみられなくなる。安静時の足の角度も健側と比べ、断裂側では背屈側に寄ることがある。補助の筋の働きで底屈が少し残ることがあるため、底屈ができることだけで断裂を否定しない。これらの所見を組み合わせて断裂が疑われる場合は、固定のうえ医師の診察につなげる。診断テストの妥当性の数値は TJ-067、手術と保存の比較は TJ-068 を参照し、本カードは診察の進め方に限る。
+
+- 条件：region: 日本／対象: 柔道整復師の学生
+- 不確実性：3点で一致を確認（検証メモ参照）。ふくらはぎ圧迫テストの感度・特異度などの妥当性の数値は TJ-067 の範囲とし、本カードでは書いていない。断裂部位が踵骨付着部から何 cm かという数値は資料間で表現がそろわなかったため、3点で一致した数値として主張に入れていない。
+- 出典：Garras DN, Raikin SM, Bhat SB, Taweel N, et al. MRI is unnecessary for diagnosing acute Achilles tendon ruptures: clinical diagnostic criteria. Clin Orthop Relat Res. 2012;470(8):2268-2273　[DOI 10.1007/s11999-012-2355-y](https://doi.org/10.1007/s11999-012-2355-y)　[PMID 22538958](https://pubmed.ncbi.nlm.nih.gov/22538958/)（区分 RESTRICTED）
+- 出題基準：柔道整復師国試2022 柔道整復理論 各論・軟部組織損傷　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20JS-006&card_id=JS-006&version=0882654f49)　（版 `0882654f49`）
+
+**[ここまでの 1 件（JS-006）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20JS-006&cards=JS-006%200882654f49)**
+
+---
+
+## 腱板損傷の診察
+
+### JS-007　下書き（出典の照合前）
+
+> 腱板損傷の診察は、肩の疼痛の部位と経過、夜間痛の有無を聞き、後ろから見て棘下筋などの萎縮がないか、肩甲骨の位置と動きに異常がないかを観察することから始める。次に、自動・他動の可動域、挙上や外転の途中で痛みが出る範囲（有痛弧）、腱板を構成する筋ごとの筋力と誘発テストを組み合わせて確かめる。代表的なテストには、棘上筋を見る Jobe テスト（エンプティカン）とドロップアームテスト、棘下筋を見る外旋ラグサイン、肩甲下筋を見るリフトオフやベリープレステストがある。1つのテストだけで断裂を断定せず、所見の組み合わせと、必要に応じて画像の結果と合わせて判断し、断裂が疑われる場合や筋力低下が明らかな場合は医師の診察につなげる。
+
+- 条件：region: 日本／対象: 柔道整復師の学生
+- 不確実性：3点で一致を確認（検証メモ参照）。各テストの感度・特異度・尤度比の数値は資料間で値が異なるため、3点で一致した数値として主張に入れず、テストは組み合わせて使うことだけを書いた。インピンジメント徴候（Neer・Hawkins）は腱板損傷そのもののテストではないため、本カードでは主張の中心に置いていない。
+- 出典：Itoi E. Rotator cuff tear: physical examination and conservative treatment. J Orthop Sci. 2013;18(2):197-204　[DOI 10.1007/s00776-012-0345-2](https://doi.org/10.1007/s00776-012-0345-2)　[PMID 23306597](https://pubmed.ncbi.nlm.nih.gov/23306597/)（区分 RESTRICTED）
+- 出題基準：柔道整復師国試2022 柔道整復理論 各論・軟部組織損傷　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20JS-007&card_id=JS-007&version=94b0e39e25)　（版 `94b0e39e25`）
+
+**[ここまでの 1 件（JS-007）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20JS-007&cards=JS-007%2094b0e39e25)**
+
+---
+
+## 手指の腱損傷の見分け
+
+### JS-008　下書き（出典の照合前）
+
+> 手指の腱損傷の見分けは、安静時の指の並び（自然な屈曲の連なり＝カスケード）が崩れていないかの観察と、指ごとの自動運動の確認から進める。屈筋腱は、浅指屈筋と深指屈筋を分けて確かめる：他の指を伸ばしたまま固定して近位指節間関節だけを曲げられれば浅指屈筋が働いており、遠位指節間関節の屈曲は深指屈筋を見る。伸筋腱は、指の自動伸展ができるかを見て、遠位指節間関節が伸ばせなくなる槌指（マレットフィンガー）は伸筋腱の終止部の損傷を疑う所見である。傷がある場合は傷の位置と深さ、感覚と血行（神経・血管の合併損傷）も合わせて確かめる。腱の断裂が疑われる場合や、傷を伴う場合は、固定のうえ手の外科・整形外科の診察につなげる。
+
+- 条件：region: 日本／対象: 柔道整復師の学生
+- 不確実性：3点で一致を確認（検証メモ参照）。屈筋腱・伸筋腱のゾーン分類の細部と、ゾーンごとの修復方法は、本文を読めた資料では診察の範囲を超えるため主張に入れていない。各テストの診断精度の数値は SRC-7850 で裏づけが限られるとされているため書いていない。
+- 出典：Cheung K, Hatchell A, Thoma A. Approach to traumatic hand injuries for primary care physicians. Can Fam Physician. 2013;59(6):614-618　[PMID 23766041](https://pubmed.ncbi.nlm.nih.gov/23766041/)（区分 RESTRICTED）
+- 出題基準：柔道整復師国試2022 柔道整復理論 各論・軟部組織損傷　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20JS-008&card_id=JS-008&version=edd5fa7c81)　（版 `edd5fa7c81`）
+
+**[ここまでの 1 件（JS-008）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20JS-008&cards=JS-008%20edd5fa7c81)**
+
+---
+
+## 膝の側副靱帯損傷の診察と固定
+
+### JS-009　下書き（出典の照合前）
+
+> 膝の側副靱帯損傷の診察では、受傷のいきさつ（膝の外側から当たったか、捻ったか）と、内側・外側の関節裂隙に沿った圧痛と腫脹を確かめる。ストレス検査は、外反ストレスで内側側副靱帯を、内反ストレスで外側側副靱帯を見て、膝を完全に伸ばした位置（0度）と30度曲げた位置の両方で行い、開き具合と終末感（エンドポイント）の有無を健側と比べる。30度でだけ開く場合は側副靱帯単独の損傷が中心で、0度でも開く場合は十字靱帯や関節包など他の構造の損傷を伴う可能性を考える。あわせて、神経・血管の状態（外側の損傷では総腓骨神経）も確かめる。単独の軽い損傷では、膝用の装具（ブレース）で保護しながら早期に動かす保存的な扱いが基本となり、複数の靱帯の損傷が疑われる場合や不安定性が大きい場合は固定のうえ医師の診察につなげる。十字靱帯と半月板の診察は JS-004 を参照する。
+
+- 条件：region: 日本／対象: 柔道整復師の学生
+- 不確実性：内側側副靱帯については3点、外側側副靱帯と複合損傷については SRC-7854 を加えた形で一致を確認（検証メモ参照）。開き具合の mm 単位の数値や重症度の境界値は資料間で基準が異なるため、3点で一致した数値として主張に入れていない。装具の種類や固定期間の具体は資料間で統一を確認できなかったため、「装具で保護しながら早期に動かす」範囲にとどめた。
+- 出典：Braaten JA, Banovetz MT, Rodriguez AN, Thomas P, et al. From Anatomy to Complex Reconstruction: A Modern Review on the Medial Collateral Ligament of the Knee. Arch Bone Jt Surg. 2022;10(10):818-826　[DOI 10.22038/ABJS.2022.66697.3179](https://doi.org/10.22038/ABJS.2022.66697.3179)　[PMID 36452420](https://pubmed.ncbi.nlm.nih.gov/36452420/)（区分 RESTRICTED）
+- 出題基準：柔道整復師国試2022 柔道整復理論 各論・軟部組織損傷　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20JS-009&card_id=JS-009&version=22c6ae9208)　（版 `22c6ae9208`）
+
+**[ここまでの 1 件（JS-009）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20JS-009&cards=JS-009%2022c6ae9208)**
 
 ---
 

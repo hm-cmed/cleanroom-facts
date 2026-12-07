@@ -176,3 +176,38 @@
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/NS2_nursing.md から（新形式。legal_basis・source_class は原本の値）
+- id: MH-007
+  domain: MH
+  subdomain: 精神疾患のある人の家族への支援
+  assertion:
+    plain_statement_ja: 精神疾患のある人の家族への支援の中心の一つが家族心理教育であり、専門職が家族に対して、疾患と症状の知識、症状への対応の仕方、再発の兆しと対処、利用できる制度や相談先を伝え、家族同士が体験を語り合う場も組み合わせて、家族の対処力を高める進め方をとる。家族だけで運営する自助グループとは異なり、参加を退院の条件とするものでもない。統合失調症のある人の家族介護者を対象とした心理教育の系統的レビューとメタ解析（ランダム化比較試験5件、家族介護者320人）では、対面の集団心理教育が家族介護者の負担を、介入1週後、6か月後、12か月後の各時点で軽減したことが示されている。地域では、保健所や精神保健福祉センター、大阪市の家族教室のように区の保健福祉センターが統合失調症の家族へ知識と情報を提供する家族教室が相談と学びの場になり、看護師は入院中から家族の負担感と困りごとに目を向け、家族心理教育や家族教室、家族会などの相談先へつなぐ。
+    condition:
+      region: 日本
+      対象: 看護師の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-7469
+    source: 'Okafor AJ, Monahan M. Effectiveness of Psychoeducation on Burden among Family Caregivers of Adults with Schizophrenia: A Systematic Review and Meta-Analysis. Nurs Res Pract. 2023;2023:2167096'
+    doi: 10.1155/2023/2167096
+    pmid: '37767330'
+    pmcid: PMC10522442
+    url: null
+    source_license: CC BY（論文の著作権表示）
+    legal_basis: B
+    source_class: OPEN
+    corroboration: SRC-7470、大阪市家族教室実施要領（未登録。裏づけとして本文で確認し、出典登録は (d) に記した）
+  uncertainty: 効果の主張の根拠は SRC-7469（Okafor と Monahan、2023年。統合失調症の家族介護者への心理教育の系統的レビューとメタ解析。含まれたランダム化比較試験は5件・家族介護者320人で、いずれもバイアスリスクが低いとはいえないとレビュー自身が記している。負担の軽減は対面集団形式で、1週後・6か月後・12か月後の平均差として報告された値に基づく）。国試の裏づけ：看護師国家試験第111回午前第119問（令和4年2月13日実施、状況設定問題118から120の一部）は、統合失調症で入院した人の夫へ家族心理教育を勧める声かけを問う問題で、正答は症状と対応について学ぶことができる旨を伝えるものである。厚生労働省の合格発表で、第111回の採点除外等の対象は午前第1問・第6問・第34問と午後第7問であり、第119問は含まれず、正答の訂正もないことを確認した。問題文・選択肢は写していない。家族教室の実施例は大阪市家族教室実施要領（各区保健福祉センターが実施主体、統合失調症者の家族が対象）で確認した地方自治体の公表資料によるもので、全国一律の制度ではない。リカバリーとストレングスは MH-003 が担い、本カードは家族支援に限る。
+  curriculum:
+    kokushi: 看護師国試R5 精神看護学 大項目4 精神疾患・障害がある者とその家族への看護
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-07'
+    by: claude-code
+    change: 取り込み：raw/NS3a_nursing_primary.md から（新形式。legal_basis・source_class は原本の値）

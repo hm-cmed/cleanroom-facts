@@ -68,3 +68,73 @@
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/JT2_judo_therapy.md から（新形式。legal_basis・source_class は原本の値）
+- id: JD-007
+  domain: JD
+  subdomain: 損傷の診察での神経の確認
+  assertion:
+    plain_statement_ja: 損傷の診察での神経の確認は、健側と比べて左右差を見る形で、感覚・運動・反射の3つを順に確かめる手技である。感覚は、触覚や痛覚が鈍い・ない範囲を、末梢神経の支配域と皮膚分節のどちらに沿うかを含めて確かめる。運動は、神経の走行に沿って近位から遠位へ、個々の筋の筋力を徒手で確かめ（徒手筋力テスト）、どの高さで弱いかを絞る。あわせて、神経が圧迫・障害されている部位の疼痛の有無を確かめる。反射は深部腱反射の左右差を見る。確認した感覚の範囲、筋力の程度、反射の状態は記録に残し、経過で繰り返し確かめる。神経の症状がある場合や経過で悪化する場合は、医師の診察につなげる。本カードは確認の手技そのものに限り、施術前に確かめる項目の一覧一般は扱わない。
+    condition:
+      region: 日本
+      対象: 柔道整復師の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-7839
+    source: 'Hagert E. The clinical triad: a structured approach to diagnosing peripheral nerve compressions. Int Orthop. 2025;49(4):899-909'
+    doi: 10.1007/s00264-025-06452-0
+    pmid: '40053068'
+    pmcid: PMC11971183
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11971183/
+    source_license: CC BY 4.0（© The Author(s) 2025）
+    legal_basis: B
+    source_class: OPEN
+    corroboration: SRC-7840（Tawa ら 2017。神経学的診察は感覚・運動・腱反射・神経伸張の各要素からなることの系統的レビュー）、SRC-7841（Bulutluöz ら 2025。外傷性末梢神経損傷の評価で筋力低下と感覚消失を記録し、筋電図所見を身体診察と統合すること）
+  uncertainty: 3点で一致を確認（検証メモ参照）。保留中の JD-002（施術前の確認）とは重ならないよう、本カードは神経の確認の手技（感覚・運動・反射の確かめ方と記録）に絞った。各検査の感度・特異度の数値は資料間で対象疾患が異なるため、3点で一致した数値として主張に入れていない。Tinel 徴候などの個別の誘発テストは、本文を読めた資料のうち複数で同じ手順を確認できなかったため主張に入れていない。
+  curriculum:
+    kokushi: 柔道整復師国試2022 柔道整復理論（総論）2 運動器損傷の診察
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-07'
+    by: claude-code
+    change: 取り込み：raw/JT3_judo_therapy.md から（新形式。legal_basis・source_class は原本の値）
+- id: JD-008
+  domain: JD
+  subdomain: 疼痛の評価と記録
+  assertion:
+    plain_statement_ja: 疼痛の評価は、本人の申告を基本に、痛みの部位・性質・始まりと経過に加えて、強さを尺度で数値化して記録する。強さの尺度には、0を「痛みなし」、10を「最悪の痛み」として数字で答える数値評価尺度（NRS）、両端を「痛みなし」と「最悪の痛み」とした直線上の位置で示す視覚的アナログ尺度（VAS）、言葉の段階で答える言語評価尺度（VRS）がある。部位は、人体図に痛みの範囲を書き入れる方法（ペインドローイング）でも残せる。経過の記録では、初めに使ったのと同じ尺度で繰り返し評価し、日時と、安静時か動作時かなどの条件とともに残すことで、痛みの変化と施術への反応を比べられるようにする。強さだけでなく、痛みが日常生活の動作をどれだけ妨げるかも合わせて確かめる。
+    condition:
+      region: 日本
+      対象: 柔道整復師の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-7842
+    source: Haefeli M, Elfering A. Pain assessment. Eur Spine J. 2006;15 Suppl 1:S17-S24
+    doi: 10.1007/s00586-005-1044-x
+    pmid: '16320034'
+    pmcid: PMC3454549
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC3454549/
+    source_license: © Springer-Verlag 2005（CC表示なし）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: SRC-7843（Safikhani ら 2018。成人の疼痛測定では NRS・VAS・VRS が単項目の尺度として使われ、11段階の NRS が最も推奨されることの文献レビュー）、SRC-7844（Baamer ら 2022。VAS・NRS など一次元の疼痛評価ツールの測定特性と、機能への妨げを測るツールの位置づけの系統的レビュー）
+  uncertainty: 3点で一致を確認（検証メモ参照）。NRS の 0〜10 の定義と VAS・VRS の形式は3点で一致した。変化を「臨床的に意味がある」とする割合などの数値は、資料ごとに急性痛か慢性痛かで前提が異なるため、3点で一致した数値として主張に入れていない。顔の表情で示すフェイススケールは、本文を読めた資料では小児・術後など対象が限られ、損傷の診察一般の3点には届かなかったため主張に入れていない。
+  curriculum:
+    kokushi: 柔道整復師国試2022 柔道整復理論（総論）2 運動器損傷の診察
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-07'
+    by: claude-code
+    change: 取り込み：raw/JT3_judo_therapy.md から（新形式。legal_basis・source_class は原本の値）

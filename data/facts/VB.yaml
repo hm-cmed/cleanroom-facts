@@ -208,3 +208,108 @@
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/VT2_orthoptics.md から（新形式。legal_basis・source_class は原本の値）
+- id: VB-009
+  domain: VB
+  subdomain: Maddox杆試験による眼位の測定
+  assertion:
+    plain_statement_ja: Maddox杆試験は、片眼の前に平行な円柱レンズを並べたMaddox杆を置き、点光源を見せる自覚的な眼位測定法である。杆を通した眼には点光源が杆の溝と垂直な方向の線（ストリーク）として見え、他眼には点として見えるため、両眼の像が似なくなり融像が働かなくなる。その状態で、線が点光源の上を通るかどうかで、その経線方向の偏位の有無を読み、ずれている場合は線と点が重なるまでプリズムを加えて偏位量を定量する。水平偏位をみるときは線が縦になる向きに、垂直偏位をみるときは線が横になる向きに杆を置く。両眼に杆を置く二重Maddox杆試験では、2本の線が水平にそろうよう試視力表のつまみを回してもらい、線の傾きから回旋偏位（内方・外方回旋のずれ）を度で測る。この試験は融像を外した状態での自覚的な偏位を測るものであり、結果は患者の応答に基づく。斜位か斜視かの区別は本試験だけではできないため、遮閉試験などの他覚的な所見と組み合わせて解釈する。
+    condition:
+      region: 日本
+      対象: 視能訓練士の学生
+    differential: null
+    common_misconception: Maddox杆試験で斜位と斜視を区別できると思われがちだが、本試験は融像を外した状態の自覚的な偏位量を測るもので、斜位・斜視の区別は遮閉試験と組み合わせて行う。また、杆の溝の方向に線が見えると思われがちだが、線は溝と垂直な方向に現れる。
+  provenance:
+    source_ref: SRC-8150
+    source: Liebermann L, Hatt SR, Leske DA, Klaehn LD, Kramer AM, Holmes JM. Comparison of Methods for Measuring Cyclodeviation. Am J Ophthalmol. 2021;224:332-342
+    doi: 10.1016/j.ajo.2020.11.005
+    pmid: '33253661'
+    pmcid: PMC8213196
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8213196/
+    source_license: American Journal of Ophthalmology（Elsevier、CC表示なし。PMC8213196 に著者原稿を収載）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: SRC-8151（Liebermann ら 2018。二重Maddox杆試験の手順：試視力枠に右眼は赤・左眼は白のレンズを入れ、わざとずらした線を患者自身が水平にそろえ、両眼の合計を正味の回旋偏位として度で読む）、SRC-8152（Metsing & Mathebula 2022。Maddox杆試験は融像を外した（解離した）斜位を自覚的に測る方法で、プリズム遮閉試験や von Graefe 法など他の測定法と比較された研究）
+  uncertainty: 3点の組み立て：Liebermann ら 2021（SRC-8150、本文で単・二重Maddox杆は感覚適応や回旋融像を含む患者の知覚を反映する自覚的測定であり、二重Maddox杆の手順［0.3mの光源、右眼に赤・左眼に白のレンズ、線が水平になるまで調整し度で読む］と単Maddox杆の手順を確認）、Liebermann ら 2018（SRC-8151、本文）、Metsing & Mathebula 2022（SRC-8152、本文で解離した近見水平斜位の測定法としてMaddox杆試験をプリズム遮閉試験等と比較）の3点で、自覚的測定であることと手順の骨格の一致を確かめた。水平・垂直偏位での杆の向き（溝を水平にすると縦の線で水平偏位を、溝を垂直にすると横の線で垂直偏位をみる）は、3点の論文本文では手順として明示されなかったため、主張文では「線が縦になる向き／横になる向き」という結果側の表現にとどめた。二重Maddox杆の再測定で実変化とみなす目安（5度以上）は SRC-8151 の単一資料の結果であるため主張文には書かなかった。回旋偏位の測定距離（0.3m）は SRC-8150・8151 の Mayo Clinic の実施条件であり、施設で異なる可能性がある。他覚的な眼位測定は VB-001・VB-006、赤レンズ試験は VB-008 が担う。
+  curriculum:
+    kokushi: 視能訓練士国試R9 VI 視能検査（眼位検査）
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-07'
+    by: claude-code
+    change: 取り込み：raw/VT3_orthoptics.md から（新形式。legal_basis・source_class は原本の値）
+- id: VB-010
+  domain: VB
+  subdomain: Parksの3ステップ法とBielschowsky頭部傾斜試験
+  assertion:
+    plain_statement_ja: 上下斜視で麻痺筋を推定する Parks の3ステップ法（Parks-Bielschowsky 3ステップ法）は、座位で頭をまっすぐにした状態から、上下偏位をプリズム遮閉試験で測りながら3段階で候補の筋を絞り込む方法である。第1ステップでは、第一眼位（正面視）でどちらの眼が上斜位（上方偏位）かを見る。麻痺筋の候補は、上方の眼の下転筋（上斜筋・下直筋）か、下方の眼の上転筋（下斜筋・上直筋）の4筋に絞られる。第2ステップでは、左右注視のどちらで上斜位が大きくなるかを見て、候補を2筋に絞る。第3ステップが Bielschowsky 頭部傾斜試験で、頭を左右の肩へ傾けたとき、どちらの傾斜で上斜位が大きくなるかを見る。上斜筋麻痺では、麻痺側への頭部傾斜で上斜位が大きくなり、反対側への傾斜で小さくなる。3ステップすべてで残る1筋が麻痺筋と推定される。ただし本法は、もともと1筋だけの麻痺を前提とした推定法であり、上斜筋麻痺でも3ステップすべてを満たさない例があるため、ステップがそろわないことをもって麻痺を否定せず、眼球運動の観察など他の所見と合わせて判断する。頭部傾斜の比較は、座って頭を起こした姿勢で行うことが前提で、仰臥位では傾斜による偏位の差は小さくなる。
+    condition:
+      region: 日本
+      対象: 視能訓練士の学生
+    differential: null
+    common_misconception: 3ステップがすべてそろわなければ上斜筋麻痺ではないと思われがちだが、MRIで上斜筋の萎縮が確認された上斜筋麻痺でも3ステップすべてを満たすのは一部にとどまるため、そろわない例でも麻痺は否定できない。また、Bielschowsky頭部傾斜試験は寝た姿勢でも同じに評価できると思われがちだが、現象は座位（頭を起こした姿勢）を前提とし、仰臥位では差が消える方向に変わる。
+  provenance:
+    source_ref: SRC-8153
+    source: Manchandia AM, Demer JL. Sensitivity of the three-step test in diagnosis of superior oblique palsy. J AAPOS. 2014;18(6):567-571
+    doi: 10.1016/j.jaapos.2014.08.007
+    pmid: '25459202'
+    pmcid: PMC4268244
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4268244/
+    source_license: © 2014 American Association for Pediatric Ophthalmology and Strabismus（PMC4268244 に著者原稿を収載）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: SRC-8154（Kono ら 2009。上斜筋麻痺の臨床診断基準として、同側の上斜位が反対側注視で大きく、座位で麻痺側への頭部傾斜で反対側への傾斜より大きくなること［Bielschowsky頭部傾斜試験］を用い、交代プリズム遮閉試験で左右30度の傾斜間の上下偏位の差として定量した研究）、SRC-8155（Souza-Dias ら 2014。Bielschowsky試験は座位・両肩への傾斜の3つの頭位で上斜位を測るもので、仰臥位では強制傾斜差が小さくなり・消失し、逆転位では反転することを示した研究）
+  uncertainty: 3点の組み立て：Manchandia & Demer 2014（SRC-8153、本文で3ステップの臨床像［①麻痺側の正面視での上斜位、②反対側注視で増大、③麻痺側への頭部傾斜で増大］と、MRIで上斜筋萎縮が確認された50例で3ステップすべてを満たしたのは35例［70％］で、28％は2ステップのみだったことを確認）、Kono ら 2009（SRC-8154、本文）、Souza-Dias ら 2014（SRC-8155、本文）の3点で、手順と読み方の一致を確かめた。第1・第2ステップで候補が4筋→2筋に絞られる論理の細目（各ステップで残る筋の組み合わせ）は、3点の論文では上斜筋麻痺の臨床像としての記載が中心だったため、主張文では絞り込みの骨格のみを書き、筋名の対応表は書かなかった。頭部傾斜の角度（30度）は SRC-8154 の実施条件である。Hess赤緑試験には本カードでは触れない（保留カード VB-003 の題材のため。なお SRC-8154 の診断基準には Hess スクリーンが含まれるが、本カードの主張には用いていない）。麻痺の原因論は EY-046・EY-055〜EY-057 を参照する。
+  curriculum:
+    kokushi: 視能訓練士国試R9 VI 視能検査（眼球運動検査）
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-07'
+    by: claude-code
+    change: 取り込み：raw/VT3_orthoptics.md から（新形式。legal_basis・source_class は原本の値）
+- id: VB-011
+  domain: VB
+  subdomain: 融像幅（融像性輻湊・開散）の測定
+  assertion:
+    plain_statement_ja: 融像幅（融像性輻湊・開散の幅）は、両眼単一視を保てる輻湊・開散の範囲をプリズムで測る検査である。進め方は、屈折矯正をした状態で調節性の固視標を見せ、片眼の前にプリズムバーを置き、度数を少しずつ上げていく。基底外方（BO）のプリズムは融像性輻湊を、基底内方（BI）のプリズムは融像性開散（負の融像性輻湊）を引き出す。読み方の要点は2つの点である。像がぼける点をぼけ点（ブラーポイント）、両眼単一視が保てなくなり複視になる点を分離点（ブレークポイント）として記録し、そこからプリズムを下げていき単一視に戻る点を回復点（リカバリーポイント）として記録する。測定は遠見と近見の両方で行い、開散（BI）側から先に測る進め方が、輻湊を先に強く刺激して開散の回復値へ影響が残るのを避けるために用いられる。結果は分離点／回復点の対で記録し、斜位量や輻湊近点と合わせて、輻湊不全などの両眼視異常の評価に使う。回復点が分離点に比べて著しく低い場合は、融像を立て直す力が弱いサインとして読む。
+    condition:
+      region: 日本
+      対象: 視能訓練士の学生
+    differential: null
+    common_misconception: 分離点だけを測れば融像幅が評価できると思われがちだが、融像幅の読み方では、分離した後に単一視へ戻れる回復点を対で記録することが要点であり、回復の弱さ自体が所見になる。また、ぼけ点と分離点は同じ点だと思われがちだが、ぼけは調節の限界、分離は融像の限界を示す別の点である。
+  provenance:
+    source_ref: SRC-8156
+    source: Vera J, Jiménez R, Cárdenas D, Redondo B, García JA. Visual function, performance, and processing of basketball players vs. sedentary individuals. J Sport Health Sci. 2020;9(6):587-594
+    doi: 10.1016/j.jshs.2017.05.001
+    pmid: '33308808'
+    pmcid: PMC7749222
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7749222/
+    source_license: Journal of Sport and Health Science（Elsevier、PMC7749222。本文のライセンス表示は © 2019 Published by Elsevier B.V. on behalf of Shanghai University of Sport で、CC 表示を確認できなかったため RESTRICTED として扱う）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: SRC-8157（Wajuihian 2019。高校生1,211人で負の融像性輻湊［開散］と正の融像性輻湊［輻湊］の分離点・回復点を測り、輻湊不全の臨床サインとして近見の融像性輻湊の不足［Sheardの基準を満たさない、または近見BOのぼけ・分離の低下］を用いた研究）、SRC-7389（CITT Study Group 2008。症候性輻湊不全の小児の臨床試験で、融像性輻湊などの両眼視機能の測定を評価項目に含めた研究。VT2 の VT-008 で登録済みの出典）
+  uncertainty: 3点の組み立て：Vera ら 2020（SRC-8156、本文で負の融像性輻湊を先に測る理由［輻湊の過剰な刺激で回復値へ影響が残るのを避ける］、プリズムバーを優位眼の前に置いて徐々に上げ、複視になった点を分離点、下げて再び融像した点を回復点として記録する手順を遠見・近見で確認）、Wajuihian 2019（SRC-8157、本文）、CITT 2008（SRC-7389）の3点で、手順と読み方の骨格の一致を確かめた。正常値の数値は3点で一致する単一の範囲が得られなかった（SRC-8156 の成人運動選手・非選手の近見BO分離点は平均20Δ台、SRC-8157 の高校生の正常範囲は近見BO分離16〜35Δ・回復11〜24Δ、近見BI分離12〜23Δ・回復8〜17Δと、対象と方法で幅が異なる）ため、主張文には正常値の数値を書かなかった。ぼけ点の記録は SRC-8157 が参照する基準側の記載が中心で、プリズムバー法ではぼけを自覚しない場合もあるため、主張文ではぼけ点を分離点・回復点の説明の範囲にとどめた。輻湊近点は VB-004、プリズムとバージェンスの理論は VF-003 が担う。
+  curriculum:
+    kokushi: 視能訓練士国試R9 VI 視能検査（輻湊検査）
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-07'
+    by: claude-code
+    change: 取り込み：raw/VT3_orthoptics.md から（新形式。legal_basis・source_class は原本の値）

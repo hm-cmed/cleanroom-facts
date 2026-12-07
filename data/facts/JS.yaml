@@ -103,3 +103,143 @@
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/JT2_judo_therapy.md から（新形式。legal_basis・source_class は原本の値）
+- id: JS-006
+  domain: JS
+  subdomain: アキレス腱断裂の診察
+  assertion:
+    plain_statement_ja: アキレス腱断裂の診察は、受傷のいきさつ（踏み切った・蹴られたような感覚があったかを含む）を聞き、腱の走行に沿って陥凹（へこみ）を触れて確かめ、つま先立ちや底屈の力が弱くなっていないかを見る。ふくらはぎ圧迫テスト（トンプソンテスト）は、うつ伏せで膝を曲げた状態でふくらはぎを握り、足が底屈するかを健側と比べるもので、断裂では底屈がみられなくなる。安静時の足の角度も健側と比べ、断裂側では背屈側に寄ることがある。補助の筋の働きで底屈が少し残ることがあるため、底屈ができることだけで断裂を否定しない。これらの所見を組み合わせて断裂が疑われる場合は、固定のうえ医師の診察につなげる。診断テストの妥当性の数値は TJ-067、手術と保存の比較は TJ-068 を参照し、本カードは診察の進め方に限る。
+    condition:
+      region: 日本
+      対象: 柔道整復師の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-7845
+    source: 'Garras DN, Raikin SM, Bhat SB, Taweel N, et al. MRI is unnecessary for diagnosing acute Achilles tendon ruptures: clinical diagnostic criteria. Clin Orthop Relat Res. 2012;470(8):2268-2273'
+    doi: 10.1007/s11999-012-2355-y
+    pmid: '22538958'
+    pmcid: PMC3392388
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC3392388/
+    source_license: © The Association of Bone and Joint Surgeons 2012（CC表示なし）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: SRC-1981（Maffulli ら 1998。触知できる陥凹、ふくらはぎ圧迫テスト、安静時張力の低下などの臨床所見の組み合わせによる診断の前向き研究）、SRC-7846（Rossie ら 2026。急性運動器損傷の系統的評価の中で、ふくらはぎ圧迫で底屈がなければ断裂を疑うこと、補助筋で底屈が残るため見逃しやすいこと）、TJ-067（診断テストの妥当性は既存カードを参照）、TJ-068（手術と保存の比較は既存カードを参照）
+  uncertainty: 3点で一致を確認（検証メモ参照）。ふくらはぎ圧迫テストの感度・特異度などの妥当性の数値は TJ-067 の範囲とし、本カードでは書いていない。断裂部位が踵骨付着部から何 cm かという数値は資料間で表現がそろわなかったため、3点で一致した数値として主張に入れていない。
+  curriculum:
+    kokushi: 柔道整復師国試2022 柔道整復理論 各論・軟部組織損傷
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-07'
+    by: claude-code
+    change: 取り込み：raw/JT3_judo_therapy.md から（新形式。legal_basis・source_class は原本の値）
+- id: JS-007
+  domain: JS
+  subdomain: 腱板損傷の診察
+  assertion:
+    plain_statement_ja: 腱板損傷の診察は、肩の疼痛の部位と経過、夜間痛の有無を聞き、後ろから見て棘下筋などの萎縮がないか、肩甲骨の位置と動きに異常がないかを観察することから始める。次に、自動・他動の可動域、挙上や外転の途中で痛みが出る範囲（有痛弧）、腱板を構成する筋ごとの筋力と誘発テストを組み合わせて確かめる。代表的なテストには、棘上筋を見る Jobe テスト（エンプティカン）とドロップアームテスト、棘下筋を見る外旋ラグサイン、肩甲下筋を見るリフトオフやベリープレステストがある。1つのテストだけで断裂を断定せず、所見の組み合わせと、必要に応じて画像の結果と合わせて判断し、断裂が疑われる場合や筋力低下が明らかな場合は医師の診察につなげる。
+    condition:
+      region: 日本
+      対象: 柔道整復師の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-7847
+    source: 'Itoi E. Rotator cuff tear: physical examination and conservative treatment. J Orthop Sci. 2013;18(2):197-204'
+    doi: 10.1007/s00776-012-0345-2
+    pmid: '23306597'
+    pmcid: PMC3607722
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC3607722/
+    source_license: © The Japanese Orthopaedic Association 2012（CC表示なし）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: SRC-7848（Jain ら 2017。15の肩のスペシャルテストの診断精度を調べたコホート研究で、テストごとの向き不向きが異なること）、SRC-7849（Gowda ら 2024。臨床診察と MRI・関節鏡所見の対応を調べ、診察所見を画像と合わせて判断すること）
+  uncertainty: 3点で一致を確認（検証メモ参照）。各テストの感度・特異度・尤度比の数値は資料間で値が異なるため、3点で一致した数値として主張に入れず、テストは組み合わせて使うことだけを書いた。インピンジメント徴候（Neer・Hawkins）は腱板損傷そのもののテストではないため、本カードでは主張の中心に置いていない。
+  curriculum:
+    kokushi: 柔道整復師国試2022 柔道整復理論 各論・軟部組織損傷
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-07'
+    by: claude-code
+    change: 取り込み：raw/JT3_judo_therapy.md から（新形式。legal_basis・source_class は原本の値）
+- id: JS-008
+  domain: JS
+  subdomain: 手指の腱損傷の見分け
+  assertion:
+    plain_statement_ja: 手指の腱損傷の見分けは、安静時の指の並び（自然な屈曲の連なり＝カスケード）が崩れていないかの観察と、指ごとの自動運動の確認から進める。屈筋腱は、浅指屈筋と深指屈筋を分けて確かめる：他の指を伸ばしたまま固定して近位指節間関節だけを曲げられれば浅指屈筋が働いており、遠位指節間関節の屈曲は深指屈筋を見る。伸筋腱は、指の自動伸展ができるかを見て、遠位指節間関節が伸ばせなくなる槌指（マレットフィンガー）は伸筋腱の終止部の損傷を疑う所見である。傷がある場合は傷の位置と深さ、感覚と血行（神経・血管の合併損傷）も合わせて確かめる。腱の断裂が疑われる場合や、傷を伴う場合は、固定のうえ手の外科・整形外科の診察につなげる。
+    condition:
+      region: 日本
+      対象: 柔道整復師の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-7036
+    source: Cheung K, Hatchell A, Thoma A. Approach to traumatic hand injuries for primary care physicians. Can Fam Physician. 2013;59(6):614-618
+    doi: null
+    pmid: '23766041'
+    pmcid: PMC3681444
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC3681444/
+    source_license: © The College of Family Physicians of Canada（CC表示なし）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: SRC-7850（Krastman ら 2020。手指・手・手関節の靱帯・腱損傷に対する問診・身体診察・画像の診断精度の系統的レビューで、身体診察の裏づけは限られること）、SRC-7851（Lamaris & Matthew 2017。槌指は伸筋腱終止部の損傷で遠位指節間関節の自動伸展が失われること、診断と紹介の判断）
+  uncertainty: 3点で一致を確認（検証メモ参照）。屈筋腱・伸筋腱のゾーン分類の細部と、ゾーンごとの修復方法は、本文を読めた資料では診察の範囲を超えるため主張に入れていない。各テストの診断精度の数値は SRC-7850 で裏づけが限られるとされているため書いていない。
+  curriculum:
+    kokushi: 柔道整復師国試2022 柔道整復理論 各論・軟部組織損傷
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-07'
+    by: claude-code
+    change: 取り込み：raw/JT3_judo_therapy.md から（新形式。legal_basis・source_class は原本の値）
+- id: JS-009
+  domain: JS
+  subdomain: 膝の側副靱帯損傷の診察と固定
+  assertion:
+    plain_statement_ja: 膝の側副靱帯損傷の診察では、受傷のいきさつ（膝の外側から当たったか、捻ったか）と、内側・外側の関節裂隙に沿った圧痛と腫脹を確かめる。ストレス検査は、外反ストレスで内側側副靱帯を、内反ストレスで外側側副靱帯を見て、膝を完全に伸ばした位置（0度）と30度曲げた位置の両方で行い、開き具合と終末感（エンドポイント）の有無を健側と比べる。30度でだけ開く場合は側副靱帯単独の損傷が中心で、0度でも開く場合は十字靱帯や関節包など他の構造の損傷を伴う可能性を考える。あわせて、神経・血管の状態（外側の損傷では総腓骨神経）も確かめる。単独の軽い損傷では、膝用の装具（ブレース）で保護しながら早期に動かす保存的な扱いが基本となり、複数の靱帯の損傷が疑われる場合や不安定性が大きい場合は固定のうえ医師の診察につなげる。十字靱帯と半月板の診察は JS-004 を参照する。
+    condition:
+      region: 日本
+      対象: 柔道整復師の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-7852
+    source: 'Braaten JA, Banovetz MT, Rodriguez AN, Thomas P, et al. From Anatomy to Complex Reconstruction: A Modern Review on the Medial Collateral Ligament of the Knee. Arch Bone Jt Surg. 2022;10(10):818-826'
+    doi: 10.22038/ABJS.2022.66697.3179
+    pmid: '36452420'
+    pmcid: PMC9702019
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9702019/
+    source_license: ライセンス表示を確認できず（PMC収載）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: SRC-7853（Vosoughi ら 2021。外反ストレスで30度でのみ不安定なら内側側副靱帯の損傷、0度でも不安定なら十字靱帯や後内側の構造の損傷を伴うこと、重症度の分類と保存的扱い）、SRC-7855（Andrews ら 2017。健側と比べて診察すること、30度屈曲で靱帯を単独に評価すること、軽い損傷は保存的に扱えること）、SRC-7854（Fortier ら 2022。内反は外側側副靱帯、外反は内側側副靱帯が主に受け止めること、複合靱帯損傷では総腓骨神経など神経・血管の確認が要ること）、JS-004（十字靱帯・半月板の診察は既存カードを参照）
+  uncertainty: 内側側副靱帯については3点、外側側副靱帯と複合損傷については SRC-7854 を加えた形で一致を確認（検証メモ参照）。開き具合の mm 単位の数値や重症度の境界値は資料間で基準が異なるため、3点で一致した数値として主張に入れていない。装具の種類や固定期間の具体は資料間で統一を確認できなかったため、「装具で保護しながら早期に動かす」範囲にとどめた。
+  curriculum:
+    kokushi: 柔道整復師国試2022 柔道整復理論 各論・軟部組織損傷
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-07'
+    by: claude-code
+    change: 取り込み：raw/JT3_judo_therapy.md から（新形式。legal_basis・source_class は原本の値）

@@ -33,3 +33,38 @@
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/JT2_judo_therapy.md から（新形式。legal_basis・source_class は原本の値）
+- id: JM-004
+  domain: JM
+  subdomain: 姿勢の観察と評価
+  assertion:
+    plain_statement_ja: 姿勢の観察は、立位で前・後ろ・横の3方向から行い、頭の位置、左右の肩と肩甲骨の高さ、骨盤の傾き（上前腸骨棘と上後腸骨棘の高さ）、脊柱の弯曲（頸部の前弯、胸部の後弯、腰部の前弯の程度と、側方への弯曲の有無）、膝と足部の向きと土踏まずの形を、左右を比べて確かめる。脚の長さの左右差も合わせて確かめる。前屈の姿勢（両手を合わせて腕を垂らして前にかがむ）では、背中や腰の片側の隆起（肋骨隆起など）の有無を見て、立位で見えた非対称が残るかどうかを確かめる。観察で得た非対称や弯曲の異常は、その部位と程度を記録し、必要に応じて医師の診察につなげる。本カードは姿勢の観察そのものに限り、体表の目印の位置（体表解剖）や関節の運動そのものは扱わない。
+    condition:
+      region: 日本
+      対象: 柔道整復師の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-7835
+    source: 'Houghton KM. Review for the generalist: evaluation of low back pain in children and adolescents. Pediatr Rheumatol. 2010;8:28'
+    doi: 10.1186/1546-0096-8-28
+    pmid: '21092217'
+    pmcid: PMC3001419
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC3001419/
+    source_license: CC BY 2.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: SRC-7836（Takatalo ら 2020。姿勢は観察で評価し、傾斜計などの測定と組み合わせる）、SRC-7837（Patel & Kinsella 2017。立位で前屈させて胸郭の隆起を見る Adam テスト、脚長の測定、上前・上後腸骨棘の水平の確認）、SRC-7838（Fortin ら 2012。側弯に伴う姿勢の変化を筋連鎖の観点から観察・評価する項目）
+  uncertainty: 3点で一致を確認（検証メモ参照）。保留中の JM-001（体表解剖）・JM-002（関節運動）とは題材が重ならないよう、本カードは立位姿勢の観察項目と異常の見分けに限った。各観察項目の正常値の角度などの数値は、資料間で統一した基準を確認できなかったため主張に入れていない。
+  curriculum:
+    kokushi: 柔道整復師国試2022 運動学
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-07'
+    by: claude-code
+    change: 取り込み：raw/JT3_judo_therapy.md から（新形式。legal_basis・source_class は原本の値）

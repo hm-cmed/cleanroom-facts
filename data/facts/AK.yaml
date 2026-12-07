@@ -68,3 +68,73 @@
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/AK2_acupuncture_common.md から（新形式。legal_basis・source_class は原本の値）
+- id: AK-004
+  domain: AK
+  subdomain: 鍼灸の国際的な位置づけ（WHO の実践ベンチマーク）
+  assertion:
+    plain_statement_ja: 世界保健機関（WHO）は2020年に『WHO benchmarks for the practice of acupuncture（鍼灸実践のベンチマーク）』を公表した。これは、実際の鍼施術を照らし合わせて比べ、評価するための段階的な手引きを示す文書であり、構成は、序説、手順（プロシージャ）、施設、安全の4部からなる。手順の部は施術の進め方を段階的に示し、施設の部は鍼灸サービスを提供するための最低限の基盤（施設・設備・廃棄物管理など）を示し、安全の部は安全な実践の要点（注意・禁忌・感染予防と管理・有害事象が起きたときの対応）を示す。位置づけとしては、1999年に WHO が公表した鍼の基礎教育と安全性に関するガイドラインを土台に、実践の標準が不足していた点を補うもので、政策立案者、医療従事者、教育提供者、一般の人々が実践を評価する際の参照点として使うことが想定されている。教育・訓練そのものの基準は、この実践ベンチマークと一体をなす別の文書（鍼灸の訓練に関するベンチマーク）が担う。日本の制度や資格の根拠になる文書ではなく、国際的な参照枠組みである。
+    condition:
+      region: 日本
+      対象: はり師・きゅう師の学生
+    differential: null
+    common_misconception: WHO のベンチマークが日本の免許制度や施術の許可の根拠になると思われがちだが、これは各国の実践を評価するための参照枠組みであり、日本の資格制度はあはき法に基づく。
+  provenance:
+    source_ref: SRC-6464
+    source: 'World Health Organization. WHO benchmarks for the practice of acupuncture. Geneva: World Health Organization; 2020. ISBN 978-92-4-001688-0'
+    doi: null
+    pmid: null
+    pmcid: null
+    url: https://www.who.int/publications/i/item/978-92-4-001688-0
+    source_license: CC BY-NC-SA 3.0 IGO
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: null
+  uncertainty: 出典内の位置：同ベンチマークの目次と Executive summary（4部の構成＝Introduction、Procedures、Facilities、Safety。1999年の Guidelines on basic training and safety in acupuncture を土台とすること、訓練のベンチマークと一体をなすこと）、WHO の公表ページの Overview（段階的な手引き、最低限の基盤、安全の要点を示し、政策立案者・医療従事者・教育提供者・一般の人々の参照点になること）を本文で確認した（2026-12-07）。AK2 の SF-007 では同文書の 4.4、2.3・4.1.3、Annex 2 を本文で確認済みである。分割案の題材は『教育・安全・実践の枠組み』とされていたが、教育・訓練の基準そのものは実践ベンチマーク本文ではなく併行文書（訓練のベンチマーク）の担当であるため、主張文ではその切り分けを明記した。訓練のベンチマーク本文の時間数などの細目は本カードでは扱わない。
+  curriculum:
+    kokushi: あはき国試2026 鍼灸総論
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-07'
+    by: claude-code
+    change: 取り込み：raw/AK3_acupuncture_common.md から（新形式。legal_basis・source_class は原本の値）
+- id: AK-005
+  domain: AK
+  subdomain: はり師・きゅう師の養成制度の概要
+  assertion:
+    plain_statement_ja: はり師・きゅう師の免許は、大学に入学できる資格を持つ者が、文部科学大臣の認定した学校または厚生労働大臣の認定した養成施設で3年以上、はり師・きゅう師となるのに必要な知識と技能を修得し、国家試験に合格した者に与えられる（あはき法第2条）。学校・養成施設の認定の基準は、あん摩マツサージ指圧師、はり師及びきゆう師に係る学校養成施設認定規則が定める。認定基準には、入学資格を大学入学資格を持つ者とすること、修業年限を3年以上とすること、教育の内容が別表第一に定めるもの以上であること、教員と専任教員の数、一学級の生徒の定員は30人以下（視覚障害者のみの学級は15人以下）とすること、普通教室と実習室の面積の基準などが含まれる。別表第一が定める教育内容の合計単位数は、はり師の課程で88単位、きゅう師の課程で86単位、はり師・きゅう師の両方を学ぶ課程で94単位であり、このうち臨床実習は4単位で、その3単位以上は附属の実習施設または施術所で行うこととされる。免許の仕組みそのもの（2免許が別であること）は AK-001、免許・名簿などの制度は KB-001 が担う。
+    condition:
+      region: 日本
+      対象: はり師・きゅう師の学生
+    differential: null
+    common_misconception: 養成施設の課程は学校ごとに自由に決められると思われがちだが、修業年限・教育内容の単位数・教員や施設の基準は省令で定められ、その基準を満たして認定を受ける必要がある。
+  provenance:
+    source_ref: SRC-5457
+    source: あん摩マツサージ指圧師、はり師、きゆう師等に関する法律（昭和22年法律第217号、現行法）
+    doi: null
+    pmid: null
+    pmcid: null
+    url: https://laws.e-gov.go.jp/law/322AC0000000217
+    source_license: 法令（著作権法13条により権利の目的とならない）
+    legal_basis: C
+    source_class: GOV_JP
+    corroboration: SRC-5460（あん摩マツサージ指圧師、はり師及びきゆう師に係る学校養成施設認定規則（昭和26年文部省・厚生省令第2号）。第1条（趣旨）、第2条（認定基準：入学資格、修業年限3年以上、教育内容は別表第一以上、教員・専任教員、一学級の定員30人以下、教室・実習室の面積など）、別表第一（教育内容と単位数））
+  uncertainty: 出典内の位置：あはき法第2条（免許の資格要件。AK1 の KB-001・AK-001 で e-Gov の現行条文により照合済みの範囲）と、認定規則第1条・第2条・別表第一。認定規則の条文は、文部科学省の『あはき関係条文』（学校の関係手続きの手引、令和4年10月）に再録された条文本文と、e-Gov の現行本文を引く公表資料で確認した。e-Gov 法令検索のページ自体は、本パートの取得ツールでは条文本文が描画されず直接の逐語照合ができなかったため、登録側で e-Gov 現行本文との最終照合を行われたい（(d) 参照）。単位数（はり師88・きゅう師86・両課程94、臨床実習4単位のうち3単位以上を附属の実習施設または施術所で行う）は別表第一による。視覚障害者に対する特例（認定規則第5条）の細目は本カードでは扱わない。養成施設の指定という言い方は、法令上は文部科学大臣の『認定』（学校）と厚生労働大臣の『認定』（養成施設）であり、主張文はその用語にそろえた。
+  curriculum:
+    kokushi: あはき国試2026 鍼灸総論／あはき国試2026 専門基礎分野 関係法規 I あはき法
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-07'
+    by: claude-code
+    change: 取り込み：raw/AK3_acupuncture_common.md から（新形式。legal_basis・source_class は原本の値）

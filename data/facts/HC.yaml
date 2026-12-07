@@ -278,3 +278,108 @@
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/NS2_nursing.md から（新形式。legal_basis・source_class は原本の値）
+- id: HC-009
+  domain: HC
+  subdomain: 訪問看護の対象となる人と状態
+  assertion:
+    plain_statement_ja: 医療保険の訪問看護（訪問看護療養費）の対象は、疾病・負傷により居宅で療養を要する者で、訪問看護ステーションの基準等を定める告示は、厚生労働大臣が定める疾病等の者と、厚生労働大臣が定める状態等の者を、特に訪問看護を必要とする対象として位置づけている。疾病等の一覧（いわゆる別表第7）には、末期の悪性腫瘍、多発性硬化症、重症筋無力症、筋萎縮性側索硬化症、脊髄小脳変性症、パーキンソン病関連疾患、多系統萎縮症、脊髄性筋萎縮症、頸髄損傷、人工呼吸器を使用している状態などが含まれる。状態等の一覧（いわゆる別表第8）には、在宅酸素療法・在宅人工呼吸などの指導管理を受けている状態、気管カニューレや留置カテーテルを使用している状態、人工肛門・人工膀胱を設置している状態、真皮を越える褥瘡の状態などが含まれる。要介護・要支援認定を受けた者への訪問看護は原則として介護保険が優先するが、別表第7の疾病等の者などは医療保険の対象となる点で、給付の優先関係（HC-002）と併せて理解する必要がある。
+    condition:
+      region: 日本
+      対象: 看護師の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-7490
+    source: 厚生労働省. 訪問看護療養費に係る訪問看護ステーションの基準等（平成18年厚生労働省告示第103号、現行版）
+    doi: null
+    pmid: null
+    pmcid: null
+    url: null
+    source_license: 法令（告示。著作権法13条により権利の目的とならない）
+    legal_basis: C
+    source_class: GOV_JP
+    corroboration: SRC-7491、SRC-5862
+  uncertainty: 出典内の位置：基準告示（SRC-7490）が対象として引く疾病等・状態等の具体的な一覧は SRC-7491（特掲診療料の施設基準等、平成20年厚生労働省告示第63号）の別表第7・別表第8による。別表第7のパーキンソン病はホーエン・ヤールの重症度分類ステージ3以上で生活機能障害度2度または3度のものに限る等の個別の限定は、本カードでは代表例の列挙にとどめ扱っていない。別表第8に当たるだけでは要介護認定者の訪問看護が医療保険になるわけではない（医療保険になる例外は基準告示が定める場合に限る）点は、留意事項通知の運用で共通する扱いである。給付の優先関係の総論は HC-002、提供体制は HC-005（いずれも data/facts/HC.yaml に実在を確認）が担い、本カードは対象の範囲に限る。健康保険法（SRC-5862）は療養の給付としての訪問看護の位置づけの裏づけ。告示の別表は診療報酬改定で変わり得るため、実務では現行版で確認すること。看護コアカリR6 の記号は原典で確かめられなかったため core_curriculum は null とした。
+  curriculum:
+    kokushi: 看護師国試R5 在宅看護論／地域・在宅看護論 大項目1 地域・在宅看護の対象
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-07'
+    by: claude-code
+    change: 取り込み：raw/NS3a_nursing_primary.md から（新形式。legal_basis・source_class は原本の値）
+- id: HC-010
+  domain: HC
+  subdomain: 在宅療養を支える医療機器・ケアの指導
+  assertion:
+    plain_statement_ja: 在宅酸素療法を受ける人への指導では、機器の扱いと日常生活の安全が中心になる。酸素は燃焼を強く助けるため、厚生労働省は、酸素濃縮装置・液化酸素・酸素ボンベを使用しているときは機器の周囲2m以内に火気を置かないこと、とくに酸素吸入中はたばこを絶対に吸わないことを求めており、喫煙やストーブなどが原因とみられる火災による死亡事故が繰り返し起きている。酸素濃縮装置は停電で停止するため、停電時には速やかに酸素ボンベへ切り替え、酸素の供給業者へ連絡し、できるだけ安静にして過ごす備えを、平時から本人・家族と確認しておく。看護師は、処方された流量と使用時間を守ること、火気との距離、停電・災害時の切り替え手順を、訪問のたびに実際の生活環境の中で一緒に確かめながら指導する。
+    condition:
+      region: 日本
+      対象: 看護師の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-7492
+    source: 厚生労働省. 在宅酸素療法における火気の取扱いについて（厚生労働省ホームページ、火災による死亡事故の発生を受けた注意喚起）
+    doi: null
+    pmid: null
+    pmcid: null
+    url: null
+    source_license: 政府標準利用規約（厚生労働省ホームページ）
+    legal_basis: B
+    source_class: GOV_JP
+    corroboration: SRC-7493、SRC-506
+  uncertainty: 3点の分担：火気の取扱い（機器の周囲2m以内に火気を置かない、吸入中はたばこを絶対に吸わない、火災死亡事故の発生）は SRC-7492（厚生労働省の注意喚起）、停電時に酸素ボンベへ切り替えること・供給業者への連絡・安静は SRC-7493（日本呼吸器学会と患者団体連合会のパンフレット）、在宅酸素療法が在宅療養指導管理の枠組みで提供される制度上の位置づけは SRC-506（在宅酸素療法指導管理料）による。在宅酸素療法の適応となる疾患と処方流量の決め方は医学カード（RO・RX 区分等）が担い、本カードは機器の扱いと日常生活の指導に限る。在宅人工呼吸・中心静脈栄養など他の在宅医療機器の指導は本カードでは扱わない。看護コアカリR6 の記号は原典で確かめられなかったため core_curriculum は null とした。
+  curriculum:
+    kokushi: 看護師国試R5 在宅看護論／地域・在宅看護論 大項目7 在宅療養生活を支える看護
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-07'
+    by: claude-code
+    change: 取り込み：raw/NS3a_nursing_primary.md から（新形式。legal_basis・source_class は原本の値）
+- id: HC-011
+  domain: HC
+  subdomain: 地域の多職種連携の進め方
+  assertion:
+    plain_statement_ja: 地域の多職種連携には、目的の異なる2つの会議の場がある。地域ケア会議は、市町村や地域包括支援センターが主催し、医療・介護等の多職種が協働して個別事例の検討を通じた地域課題の発見と解決、地域づくりや政策形成につなげる場であり、介護保険法は市町村が地域ケア会議を置くよう努めなければならないと定めている。サービス担当者会議は、居宅介護支援の介護支援専門員が主催し、居宅サービス計画の作成・変更に当たり、利用者と家族、実際にサービスを担当する事業者等が集まって計画の内容を検討する場である。訪問看護師は、サービス担当者会議では在宅療養者の状態と医療的ケアの見通しを共有し、地域ケア会議では個別事例から見える地域の課題を発信する役割を持つ。地域包括ケアシステムの総論は HC-001、地域包括支援センターそのものは HC-007 が担い、本カードは2つの会議の役割と看護職の関わりに限る。
+    condition:
+      region: 日本
+      対象: 看護師の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-5803
+    source: 介護保険法（平成9年法律第123号、現行法）
+    doi: null
+    pmid: null
+    pmcid: null
+    url: https://laws.e-gov.go.jp/law/409AC0000000123
+    source_license: 法令（著作権法13条により権利の目的とならない）
+    legal_basis: C
+    source_class: GOV_JP
+    corroboration: SRC-5860
+  uncertainty: 出典内の位置：介護保険法第115条の48（市町村は、被保険者の保健医療の向上と福祉の増進を包括的に支援するため、地域ケア会議を置くよう努めなければならないこと、会議は医療・介護等の関係者で構成されること）を e-Gov 法令検索の現行条文で確認した。地域支援事業の枠組みは同法第115条の45。地域ケア会議の機能（個別課題の解決、地域課題の発見、地域づくり、政策形成）の整理は SRC-5860（厚生労働省の地域包括ケアシステムの公表資料）と地域支援事業の公表資料で共通する説明による。サービス担当者会議の主催者と目的は、居宅介護支援の基準（指定居宅介護支援等の事業の人員及び運営に関する基準）に基づく運用であり、介護保険法そのものの条文ではない点に注意が要る（同基準の SRC 登録は本パートでは行っていない。§4）。HC-001・HC-007 は data/facts/HC.yaml に実在を確認した。看護コアカリR6 の記号は原典で確かめられなかったため core_curriculum は null とした。
+  curriculum:
+    kokushi: 看護師国試R5 在宅看護論／地域・在宅看護論 大項目8 地域ケアシステムにおける多職種連携
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-07'
+    by: claude-code
+    change: 取り込み：raw/NS3a_nursing_primary.md から（新形式。legal_basis・source_class は原本の値）

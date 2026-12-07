@@ -1,8 +1,8 @@
 # OE 作業療法評価学 の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-06
+[← 一覧に戻る](README.md)　更新：2026-12-07
 
-全 6 件のうち、監修済み 0 件。
+全 12 件のうち、監修済み 0 件。
 
 ## 作業遂行の評価
 
@@ -91,6 +91,102 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20OE-007&card_id=OE-007&version=8f9edb355d)　（版 `8f9edb355d`）
 
 **[ここまでの 1 件（OE-007）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20OE-007&cards=OE-007%208f9edb355d)**
+
+---
+
+## 作業療法評価の目的
+
+### OE-009　下書き（出典の照合前）
+
+> 作業療法の評価は、対象者が大切にしている作業と、現在の作業遂行の状態を把握し、作業遂行を妨げている問題と、それを支えている要素を特定するために行う。評価では、本人の語りから作業に関する経歴や希望、遂行への満足を聞き取ること（作業プロフィール）と、実際の作業遂行を観察して遂行の質を分析することの2つを組み合わせる。評価で得られた問題の整理が、そのまま目標設定と介入計画の土台になるため、評価は介入の前に置かれる独立した作業ではなく、目標と計画に直結する過程として位置づけられる。
+
+- 条件：region: 日本／対象: 作業療法士の学生
+- 不確実性：出典内の位置：協会ガイドライン2024年度版は、第2陣（OT2）の作業で本文全文が読めることを確認済みの文書であり、本カードでは評価の目的と進め方の総論部分を用いた（本パートでの評価目的に絞った逐語の再照合は未了で、未解決事項に残す）。評価が作業プロフィールと作業遂行の分析からなること、評価結果が目標設定・介入計画に接続することは、OTPF-4 本文（Process の章、Evaluation の節。本文全文を本作業で確認、2026-12-07）と OTIPM（SRC-6803、OT2 で本文確認済み）でも同じ内容であることを確かめ、合わせて3点とした。分割案の見込みにあった「出題基準の構成の一覧」は、評価の目的そのものは項目の一覧ではないため点に数えていない。国家試験の問題と正答は、特定の問題番号まで公式公表で照合できなかったため点に数えていない。
+- 出典：一般社団法人日本作業療法士協会. 作業療法ガイドライン2024年度版. 一般社団法人日本作業療法士協会; 2024（区分 RESTRICTED）
+- 出題基準：OT国試R6 専門分野 III 作業療法評価学 1 目的　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20OE-009&card_id=OE-009&version=051f6530f1)　（版 `051f6530f1`）
+
+**[ここまでの 1 件（OE-009）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20OE-009&cards=OE-009%20051f6530f1)**
+
+---
+
+## 作業療法評価の時期と手順
+
+### OE-010　下書き（出典の照合前）
+
+> 作業療法の評価は、介入の開始時だけでなく、介入の経過の中と終了の時点でも繰り返し行う。開始時の評価では、情報収集と作業プロフィールの把握、実際の作業遂行の観察による遂行分析を経て、問題を解釈し、本人中心の目標を設定する。介入の後は、作業遂行の質と満足度がどう変わったかを再評価で確かめ、目標が達成されなければ評価に戻って問題の捉え直しと計画の修正を行う。このように、評価、介入、再評価は一方向の手順ではなく、再評価の結果で評価に戻る循環として進める。
+
+- 条件：region: 日本／対象: 作業療法士の学生
+- 不確実性：出典内の位置：OTPF-4 本文の Process の章（pp. 17-28。過程の概要、Evaluation、Intervention、Outcomes の構成。本文全文を本作業で確認、2026-12-07）。評価・介入・成果の繰り返しと、再評価で評価に戻る循環は、OTIPM（SRC-6803）の3局面の構成でも同じ内容であることを確かめた（OT2 の OP-006 で本文確認済み）。「初期評価・経過の評価・終了時評価」という日本の実践での呼び分けそのものは、3点の本文で逐語が一致する形では確認できなかったため、カードでは過程の循環の記述にとどめ、呼び分けの定義としては書いていない。手順の細部（個々の評価法の実施手順）は書いていない。国家試験の問題と正答は点に数えていない（問題番号の特定と採点除外・正答訂正の公式確認が未了）。
+- 出典：American Occupational Therapy Association. Occupational Therapy Practice Framework: Domain and Process — Fourth Edition. Am J Occup Ther. 2020;74(Suppl 2):7412410010　[DOI 10.5014/ajot.2020.74S2001](https://doi.org/10.5014/ajot.2020.74S2001)（区分 RESTRICTED）
+- 出題基準：OT国試R6 専門分野 III 作業療法評価学 2 時期と手順　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20OE-010&card_id=OE-010&version=31313fece5)　（版 `31313fece5`）
+
+**[ここまでの 1 件（OE-010）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20OE-010&cards=OE-010%2031313fece5)**
+
+---
+
+## 義肢・装具・支援機器の適合評価
+
+### OE-012　下書き（出典の照合前）
+
+> 支援機器の適合を評価するときは、機器そのものの性能ではなく、本人の身体の状態、行いたい作業と生活の場面、使う環境に照らして、その機器が本人の作業の要求に合っているかを確かめることが出発点になる。車椅子の提供に関する世界保健機関（WHO）のガイドライン（2023年）では、提供は、個別の評価に基づく選択（Select）、評価結果に基づく準備と適合（Fit）、使い方の訓練（Train）、継続して合っているかを確かめる追跡（Follow-up）の4つの段階からなるサービスとして行うものとされ、選択の前提となる個別評価では、身体面、機能面、環境面、生活様式と本人の希望を合わせて把握する。作業療法の評価では、この個別評価の中で、本人がその機器を使って行いたい作業と、実際の使用場面の条件を具体的に確かめることが、適合を判断する視点になる。機器の給付や機種の選定そのものは本カードの範囲ではない。
+
+- 条件：region: 日本／対象: 作業療法士の学生
+- 不確実性：出典内の位置：WHO ガイドライン2023のサービス提供の4段階（Select、Fit、Train、Follow-up）と、Select の前提となる個別評価（身体面・機能面・環境面・生活様式と希望の把握）。4段階と個別評価の構成は、同ガイドライン本文に基づく公表解説でも同じ内容であることを本作業で確認した（2026-12-07）。WHO ガイドラインの ISBN と表紙のライセンス表示の逐語確認は未了で、未解決事項に残す。本カードは車椅子を例に適合評価の視点を述べたもので、義肢・装具一般への当てはめは補装具側の2点（SRC-5964、SRC-5963）の枠組みで補った。個別の機器の適合判定の手順や寸法の基準値は書いていない。補装具の給付・選定の制度そのものは OW-006・OW-008（第3陣の別候補）が扱う範囲であり、本カードでは扱わない。
+- 出典：World Health Organization. Wheelchair provision guidelines. Geneva: World Health Organization; 2023（区分 RESTRICTED）
+- 出題基準：OT国試R6 専門分野 III 作業療法評価学 7 義肢、装具、支援機器、自助具等　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20OE-012&card_id=OE-012&version=3fdc97c92b)　（版 `3fdc97c92b`）
+
+**[ここまでの 1 件（OE-012）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20OE-012&cards=OE-012%203fdc97c92b)**
+
+---
+
+## 脳卒中後の上肢機能の評価の組み立て
+
+### OE-013　下書き（出典の照合前）
+
+> 脳卒中後の上肢機能の評価は、心身機能の水準の評価と、活動の水準での課題遂行の評価を組み合わせて組み立てる。欧州の根拠に基づく推奨（CAULIN、2021年）では、系統的レビュー、診療ガイドライン、専門家の合意を統合し、臨床と研究の中心となる評価（コアセット）として、心身機能の水準では Fugl-Meyer 上肢評価（FMA-UE）、活動の水準では Action Research Arm Test（ARAT）を挙げている。脳卒中後の運動リハビリテーションの成果指標の合意研究（Delphi 法、2020年）でも、上肢については FMA-UE が心身機能の領域で、ARAT が活動の領域で最も高く位置づけられた。作業療法では、これらの標準化された評価による機能と活動の把握に、本人の生活で必要な作業の実際の遂行の観察を組み合わせ、どの水準に問題があるかを分けて捉えることが、評価の組み立ての考え方になる。
+
+- 条件：region: 日本／対象: 作業療法士の学生
+- 不確実性：出典内の位置：主出典の抄録と本文（12の評価法を心身機能と活動の水準に分けて整理し、コアセットとして FMA-UE と ARAT を推奨。妥当性・信頼性・反応性・臨床的有用性の強い根拠があり、少なくとも2つの情報源で推奨されるものをコアセットと定義）。FMA-UE と ARAT の組み合わせは SRC-7624 の本文でも一致した。書誌・DOI・PMID・PMCID は PMC 本文で照合した（2026-12-07）。各評価法の項目文・実施手順・得点の基準値は写していない。本カードは III 大項目8（疾患、障害）の部分被覆であり、疾患ごとの評価の総論ではない。脳卒中の病態・診断・治療そのものは医学カードと脳卒中治療ガイドラインを参照。実際の作業遂行の観察を組み合わせる部分は、作業療法の評価の一般原則（OE-009・OE-010）に基づく自作の接続であり、主出典の推奨そのものではない。
+- 出典：Prange-Lasonder GB, Alt Murphy M, Lamers I, Hughes AM, Buurke JH, Feys P, Keller T, Klamroth-Marganska V, Tarkka I, Timmermans A, Burridge JH. European evidence-based recommendations for clinical assessment of upper limb in neurorehabilitation (CAULIN): data synthesis from systematic reviews, clinical practice guidelines and expert consensus. J Neuroeng Rehabil. 2021;18:162　[DOI 10.1186/s12984-021-00951-y](https://doi.org/10.1186/s12984-021-00951-y)　[PMID 34749752](https://pubmed.ncbi.nlm.nih.gov/34749752/)（区分 OPEN）
+- 出題基準：OT国試R6 専門分野 III 作業療法評価学 8 疾患、障害　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20OE-013&card_id=OE-013&version=8b6d05aae3)　（版 `8b6d05aae3`）
+
+**[ここまでの 1 件（OE-013）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20OE-013&cards=OE-013%208b6d05aae3)**
+
+---
+
+## 介護予防・フレイルの評価
+
+### OE-014　下書き（出典の照合前）
+
+> 介護予防の場面で高齢者の生活機能の低下を捉える公的な道具として、基本チェックリストがある。これは高齢者の生活機能を評価し、要介護状態になる危険を予測することを目的に作られた25項目の質問票で、手段的日常生活活動、運動機能、栄養、口腔機能、閉じこもり、認知機能、うつの領域に分けて把握する。結果は領域ごとに見ることができ、低下している領域に合わせて、運動器の機能向上、栄養改善、口腔機能向上などの支援につなげる。作業療法では、このような領域別の把握を、本人の生活行為と参加の状態の評価と組み合わせ、予防の支援の目標を立てる際の出発点として用いる。項目の文そのものは本カードには写さない。
+
+- 条件：region: 日本／対象: 作業療法士の学生
+- 不確実性：出典内の位置：介護予防マニュアル第4版の序章（基本チェックリストは高齢者の生活機能を評価し要介護状態となるリスクを予測することを目的に開発された25項目の質問票であること、領域の内訳は No.1〜5が手段的日常生活活動、No.6〜10が運動機能、No.11・12が栄養、No.13〜15が口腔機能、No.16・17が閉じこもり、No.18〜20が認知機能、No.21〜25がうつであること。マニュアル本文（PDF 全文）で確認、2026-12-07）。25項目と領域構成は SRC-7625 の本文の表でも一致した。基本チェックリストの項目文は写していない。各領域の判定の目安となる該当数（マニュアルの図表に示される基準）は、2点目での一致確認ができていないためカードには書いていない。介護予防の定義と通所型サービスCは OL-003 が扱い、本カードは評価の枠組みに限る。フレイルの身体的側面の判定基準（改訂日本版CHS基準等）は本カードでは扱わない。
+- 出典：厚生労働省. 介護予防マニュアル第4版. 令和4年3月（区分 GOV_JP）
+- 出題基準：OT国試R6 専門分野 III 作業療法評価学 9 保健、予防　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20OE-014&card_id=OE-014&version=747f0870ff)　（版 `747f0870ff`）
+
+**[ここまでの 1 件（OE-014）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20OE-014&cards=OE-014%20747f0870ff)**
+
+---
+
+## 姿勢・バランスの観察評価
+
+### OE-015　下書き（出典の照合前）
+
+> 姿勢とバランスの評価は、座位や立位での姿勢の保持と、姿勢を変える課題の遂行を観察して行う評価が中心になる。脳卒中後のバランス障害の測定として広く使われる Berg Balance Scale（BBS）は、機能的な課題の遂行を観察して姿勢バランスを測る尺度で、脳卒中を対象とした系統的レビューでは、内的一貫性と検者間・検者内信頼性が高く、Barthel Index や Fugl-Meyer 評価のバランス部分など他の指標との相関も示され、測定特性の確かな尺度とされた。一方で、床効果と天井効果が報告されているため、BBS だけで判断せず、他のバランスの評価と組み合わせて使うことが勧められる。作業療法では、BBS のような観察評価の結果を、本人が生活行為を行う場面での姿勢の崩れや介助の必要性と結びつけて解釈する。
+
+- 条件：region: 日本／対象: 作業療法士の学生
+- 不確実性：出典内の位置：主出典の抄録（脳卒中を対象とした21研究の系統的レビュー。内的一貫性 Cronbach α 0.92〜0.98、検者間信頼性 ICC 0.95〜0.98 等の測定特性、Barthel Index・Fugl-Meyer バランス部分等との相関、床効果・天井効果の報告があり他のバランス評価との併用が勧められること）。数値は主出典の抄録で確認した範囲だけを書いた（2026-12-07）。BBS の項目数・満点・項目文は、3点でそろえた確認ができていないためカードには書いていない。SRC-7627 は測定特性の裏づけであり、姿勢・バランスの観察評価一般の総論ではない。本カードは III 大項目3（心身機能、身体構造）のうち姿勢・バランスに限る拡充であり、座位・立位の観察項目の一覧そのものは、成書の本文が確保できていないため書いていない。
+- 出典：Blum L, Korner-Bitensky N. Usefulness of the Berg Balance Scale in stroke rehabilitation: a systematic review. Phys Ther. 2008;88(5):559-566　[DOI 10.2522/ptj.20070205](https://doi.org/10.2522/ptj.20070205)　[PMID 18292215](https://pubmed.ncbi.nlm.nih.gov/18292215/)（区分 RESTRICTED）
+- 出題基準：OT国試R6 専門分野 III 作業療法評価学 3 心身機能、身体構造　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20OE-015&card_id=OE-015&version=b1c9ae5197)　（版 `b1c9ae5197`）
+
+**[ここまでの 1 件（OE-015）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20OE-015&cards=OE-015%20b1c9ae5197)**
 
 ---
 

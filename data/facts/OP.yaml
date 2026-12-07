@@ -208,3 +208,73 @@
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/OT2_occupational_therapy.md から（新形式。legal_basis・source_class は原本の値）
+- id: OP-007
+  domain: OP
+  subdomain: 作業療法の範囲
+  assertion:
+    plain_statement_ja: 作業療法の範囲は、法令上の定義だけでは具体像がつかみにくいため、厚生労働省医政局長通知（2010年）では、法第2条第2項の作業療法に含まれる業務として、日常生活活動に関する訓練、家事や外出等の手段的日常生活活動の訓練、作業耐久性の向上や作業手順の習得、就労環境への適応等の職業関連活動の訓練、福祉用具の使用等に関する訓練、退院後の住環境への適応訓練、発達障害や高次脳機能障害等に対するリハビリテーションが挙げられ、作業療法士を積極的に活用することが望まれるとされている。実践の場は、病院等の医療の場にとどまらず、介護、福祉、保健、教育、労働、司法などの領域に広がり、対象も身体、精神、発達、高齢期の障害や環境への不適応により日々の作業に困難が生じている、または生じることが予測される人や集団に及ぶ。
+    condition:
+      region: 日本
+      対象: 作業療法士の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-7600
+    source: 厚生労働省. 医療スタッフの協働・連携によるチーム医療の推進について（平成22年4月30日 医政発0430第1号 厚生労働省医政局長通知）
+    doi: null
+    pmid: null
+    pmcid: null
+    url: null
+    source_license: 政府標準利用規約（厚生労働省ホームページ）
+    legal_basis: B
+    source_class: GOV_JP
+    corroboration: SRC-6000（日本作業療法士協会「作業療法の定義」2018：医療・保健・福祉・教育・職業の各領域で行われること、対象は身体・精神・発達・高齢期の障害や環境への不適応により日々の作業に困難が生じている、または予測される人や集団であること）、SRC-7601（日本作業療法士協会「協会案内2024」：同通知の作業療法の範囲の抜粋と、医療・介護・福祉・保健・教育・労働・司法の活躍の場の一覧。協会の定義と同一団体の文書のため、協会側の確認は SRC-6000 と合わせて1点と数えた）、SRC-5900（理学療法士及び作業療法士法第2条第2項・第4項：定義の土台。OU-003 が扱う）
+  uncertainty: 出典内の位置：主出典の通知の「作業療法の範囲」の節（法第2条第2項の文言だけでは手工芸を行うこととの誤認が広がっているとし、作業療法に含まれる業務を列挙した部分）。業務の列挙は通知本文で確認し、同じ列挙は協会案内2024（SRC-7601）の抜粋とも一致した。場の広がり（医療・介護・福祉・保健・教育・労働・司法）は協会案内2024の「活躍をしています」の一覧で確認した。本カードは定義そのものを扱う OP-001（協会の定義文）と、法令の定義文を扱う OU-003 と主張を分け、通知による業務範囲の具体化と場・対象の広がりに限った。分割案の3点目だった国家試験の問題と正答は、作業療法の範囲を問う問題の回・午前午後・問題番号の特定と採点除外・正答訂正の公式確認まで至らなかったため点に数えず、本文を読める文書3点（通知、協会の定義、法令）で組んだ。通知の業務列挙の文は写さず、自作の文で記した。
+  curriculum:
+    kokushi: OT国試R6 専門分野 I 基礎作業療法学 2 作業療法の範囲
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-07'
+    by: claude-code
+    change: 取り込み：raw/OT3_occupational_therapy.md から（新形式。legal_basis・source_class は原本の値）
+- id: OP-008
+  domain: OP
+  subdomain: 理論・モデル
+  assertion:
+    plain_statement_ja: Kawa（川）モデルは、Iwama らが日本の作業療法士とともに作った作業療法の概念モデルで、人の生活を川の流れにたとえて捉える。川を流れる水は、その人の生活の流れ（生命の流れ）を表し、流れが深く滞りなく流れる状態が安寧（ウェルビーイング）に対応する。川の壁と川底は、その人をとりまく物理的・社会的な環境を、川の中の岩は、病気や障害、困難な出来事など流れを妨げる生活上の問題や状況を、流木は、その人の性格や価値観、技能、資源といった個人的な特性や持ち物を表し、流木は流れを助けることも妨げることもある。岩や流木の間のすき間は、水がなお流れ続ける余地であり、作業療法では、このすき間を広げて生活の流れを高めることが介入の考え方になる。このモデルは、西洋の個人主義的な前提とは異なる、集団や環境との調和を重んじる東洋的な世界観を土台に、文化に配慮した作業療法を行うために作られた。
+    condition:
+      region: 日本
+      対象: 作業療法士の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-7602
+    source: 'Lim KH, Iwama MK. Emerging models: an Asian perspective — the Kawa (River) Model. In: Duncan EAS (ed). Foundations for Practice in Occupational Therapy. 4th ed. Edinburgh: Elsevier Churchill Livingstone; 2006'
+    doi: null
+    pmid: null
+    pmcid: null
+    url: null
+    source_license: 書籍の章（Elsevier、CC表示なし）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: SRC-7603（Naidoo et al. 2023、PMC 全文：川が生活を、水が安寧と生活の流れを、川壁と川底が環境を、岩が生活上の状況を、流木が資産と負債を表すこと、2006年に Iwama らが提示したモデルであること）、SRC-7604（Ober et al. 2022、スコーピングレビュー全文：文化に配慮した作業療法の枠組みとして用いられ、クライエント中心の質的な情報を得ることや治療関係の構築に役立つとされたこと）
+  uncertainty: 出典内の位置：主出典の章のモデルの提示部分（川の比喩の成り立ち、水・岩・川壁と川底・流木・すき間の各要素の意味、調和を中心概念とすること）。各要素の意味は、本文を読める独立した論文2点（SRC-7603 の PMC 全文、SRC-7604 の全文）でも同じ内容であることを確かめた。成書としての原著は Iwama MK『The Kawa Model（副題 Culturally Relevant Occupational Therapy）』（Churchill Livingstone、2006）で、モデルの開発は1990年代に日本の作業療法士との共同作業で進められたとされる。本カードでは成書そのものの本文は読めていないため、主出典は原著者の章（SRC-7602）とした。モデルの図は写していない。効果の主張は含めていない（SRC-7604 はモデルの使い方に関するスコーピングレビューで、臨床効果の検証ではない）。
+  curriculum:
+    kokushi: OT国試R6 専門分野 I 基礎作業療法学 3 作業療法学の基礎
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-07'
+    by: claude-code
+    change: 取り込み：raw/OT3_occupational_therapy.md から（新形式。legal_basis・source_class は原本の値）

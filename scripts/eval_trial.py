@@ -22,6 +22,9 @@ from collections import Counter
 from pathlib import Path
 
 import yaml
+
+# 既存カードの読み込みを速くする（C 実装があれば使う。読み込み結果は safe_load と同じ）
+_FAST = getattr(yaml, "CSafeLoader", yaml.SafeLoader)
 from jsonschema import Draft202012Validator
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -48,9 +51,9 @@ def load_reference() -> dict:
                 core[r["index"]] = r["id"]
     existing = []
     for f in FACTS.glob("*.yaml"):
-        for c in yaml.safe_load(f.read_text(encoding="utf-8")) or []:
+        for c in yaml.load(f.read_text(encoding="utf-8"), Loader=_FAST) or []:
             existing.append((c["id"], c["assertion"]["plain_statement_ja"]))
-    sources = yaml.safe_load((ROOT / "data" / "sources" / "sources.yaml").read_text(encoding="utf-8"))
+    sources = yaml.load((ROOT / "data" / "sources" / "sources.yaml").read_text(encoding="utf-8"), Loader=_FAST)
     return {"kokushi": kok, "core": core, "existing": existing,
             "src_ids": {s["id"] for s in sources},
             # 同じ DOI の番号が複数ある（重複を整理して残した番号）ときは、小さい番号（統合先）を正とする
@@ -179,7 +182,18 @@ def evaluate(label: str, p: dict, spec: dict, ref: dict) -> dict:
     near = []
     for c in cards:
         s = c.get("assertion", {}).get("plain_statement_ja", "")
-        best = max(((difflib.SequenceMatcher(None, s, t).ratio(), i) for i, t in ref["existing"] if i != c.get("id")), default=(0, ""))
+        # 速くするため、上限値（real_quick_ratio・quick_ratio）で 0.6 に届かない組を先に除く。結果は従来と同じ。
+        best = (0, "")
+        sm = difflib.SequenceMatcher(None, s, "")
+        for i, t in ref["existing"]:
+            if i == c.get("id"):
+                continue
+            sm.set_seq2(t)
+            if sm.real_quick_ratio() < 0.6 or sm.quick_ratio() < 0.6:
+                continue
+            r = sm.ratio()
+            if r > best[0]:
+                best = (r, i)
         if best[0] >= 0.6:
             near.append(f"{c.get('id')} ≒ {best[1]}（{best[0]:.2f}）")
     m["near_dup"] = near

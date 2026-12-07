@@ -1,8 +1,8 @@
 # JG 判別のための臨床医学 の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-06
+[← 一覧に戻る](README.md)　更新：2026-12-07
 
-全 4 件のうち、監修済み 0 件。
+全 10 件のうち、監修済み 0 件。
 
 ## 骨腫瘍の警告所見と紹介判断
 
@@ -65,6 +65,102 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20JG-004&card_id=JG-004&version=397cecbc02)　（版 `397cecbc02`）
 
 **[ここまでの 1 件（JG-004）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20JG-004&cards=JG-004%20397cecbc02)**
+
+---
+
+## 炎症性関節疾患の警告所見と紹介判断
+
+### JG-005　下書き（出典の照合前）
+
+> 外傷の経過と合わない関節の腫脹が持続する場合は、関節リウマチなどの炎症性関節疾患を鑑別に入れて医師の診察につなげる。炎症性を疑う手がかりは、滑膜炎による関節の腫脹（特に手足の小関節）、30分以上続く朝のこわばり、中手指節関節や中足趾節関節を横から圧迫したときの疼痛（スクイーズの所見）である。複数の関節に腫脹がある、手足の小関節が侵されている、症状の発現から受診まで時間がたっている場合は、血液検査の結果を待たずに速やかに紹介する。炎症マーカーやリウマトイド因子が正常・陰性でも炎症性関節疾患は否定できない。単一の関節が熱を持って赤く腫れている場合は化膿性関節炎との判別が優先される（JG-002を参照）。
+
+- 条件：region: 日本／対象: 柔道整復師の学生
+- 不確実性：3点で一致を確認（検証メモ参照）。早期紹介の目安（腫脹関節の数、小関節の侵襲、朝のこわばり）は SRC-7859 の本文で、紹介を検査結果で遅らせない点は SRC-7860 で、典型的な分布とこわばりは SRC-7861 で確かめた。朝のこわばりの持続時間は資料により30分以上と1時間超の表記があり、紹介の目安として広く使われる30分以上の形で書いた。関節リウマチの診断・治療の各論は CT-002〜004 を参照する。
+- 出典：Emery P, et al. Early referral recommendation for newly diagnosed rheumatoid arthritis: evidence based development of a clinical guide. Ann Rheum Dis. 2002;61(4):290-297　[DOI 10.1136/ard.61.4.290](https://doi.org/10.1136/ard.61.4.290)　[PMID 11874828](https://pubmed.ncbi.nlm.nih.gov/11874828/)（区分 RESTRICTED）
+- 出題基準：柔道整復師国試2022 一般臨床医学／整形外科学（総論）　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20JG-005&card_id=JG-005&version=22b7da1a7d)　（版 `22b7da1a7d`）
+
+**[ここまでの 1 件（JG-005）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20JG-005&cards=JG-005%2022b7da1a7d)**
+
+---
+
+## 結晶性関節炎の警告所見と紹介判断
+
+### JG-006　下書き（出典の照合前）
+
+> 急に1つの関節が強く痛み、熱を持って腫れ上がる発作は、結晶性関節炎を鑑別に入れて医師の診察につなげる。痛風は尿酸一ナトリウム結晶によるもので、第1中足趾節関節に多いが、足関節や膝などにも生じ、繰り返す発作と痛風結節が手がかりになる。ピロリン酸カルシウム結晶による関節炎（偽痛風）は高齢者に多く、膝や手関節などの大きな関節に生じ、発熱を伴うことがある。どちらの結晶性関節炎も、見た目だけでは化膿性関節炎と区別できないため、発熱を伴う急性の単関節炎では化膿性関節炎を念頭に置いて緊急に紹介する。確定には関節液での結晶の確認が要るため、柔道整復では診断を確定せず、発作の様子と部位・経過を記録してつなげる。
+
+- 条件：region: 日本／対象: 柔道整復師の学生
+- 不確実性：3点で一致を確認（検証メモ参照）。痛風の発作の様子と好発部位、化膿性関節炎と紛らわしいことは SRC-7864 の本文で、偽痛風の年齢・部位・経過は SRC-7863 の本文で、全身の炎症を伴うことは SRC-7862 の本文で確かめた。血清尿酸値などの数値は、発作中は変動し3点で一致した判別の目安として書ける形ではなかったため書いていない。各論は SA-023・SA-024 を参照する。
+- 出典：Cohen-Rosenblum AR, Somogyi JR, Hynes KK, Guevara ME. Orthopaedic Management of Gout. J Am Acad Orthop Surg Glob Res Rev. 2022;6(11)　[DOI 10.5435/JAAOSGlobal-D-22-00216](https://doi.org/10.5435/JAAOSGlobal-D-22-00216)　[PMID 36346841](https://pubmed.ncbi.nlm.nih.gov/36346841/)（区分 OPEN）
+- 出題基準：柔道整復師国試2022 一般臨床医学／整形外科学（総論）　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20JG-006&card_id=JG-006&version=5378137f2c)　（版 `5378137f2c`）
+
+**[ここまでの 1 件（JG-006）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20JG-006&cards=JG-006%205378137f2c)**
+
+---
+
+## 小児の運動器疾患の警告所見と紹介判断
+
+### JG-007　下書き（出典の照合前）
+
+> 小児の跛行や下肢の痛みでは、年齢によって疑う疾患が異なるため、年齢と経過を必ず確かめて医師の診察につなげる。4〜10歳頃の跛行ではペルテス病（大腿骨頭の骨壊死）を、思春期の肥満のある児の股関節・大腿・膝の痛みと跛行では大腿骨頭すべり症を鑑別に入れる。膝の痛みを訴えても原因が股関節にあることがあるため、膝だけを見て判断しない。荷重できない跛行、発熱を伴う跛行、関節の熱感・腫脹を伴う場合は緊急性が高い所見として直ちに紹介し、夜間に強まる痛みや体重減少などの全身の所見がある場合も腫瘍などを含めて鑑別につなげる。大腿骨頭すべり症が疑われる場合は、荷重を避けて紹介する。
+
+- 条件：region: 日本／対象: 柔道整復師の学生
+- 不確実性：3点で一致を確認（検証メモ参照）。年齢別の原因の表（4〜10歳にペルテス病、11〜16歳に大腿骨頭すべり症）は SRC-7865 と SRC-7866 の本文で、股関節の痛みが膝に放散することと荷重できないすべり症では荷重を避けることは SRC-7867 と小児股関節疾患の総説の知見で確かめた。年齢の幅は資料により区切りが少し異なるため、好発の中心として書いた。発生頻度などの数値は書いていない。
+- 出典：The limping child — when to worry and when to refer: a GP's guide. Br J Gen Pract. 2020;70(698):467　[DOI 10.3399/bjgp20X712565](https://doi.org/10.3399/bjgp20X712565)　[PMID 32855147](https://pubmed.ncbi.nlm.nih.gov/32855147/)（区分 RESTRICTED）
+- 出題基準：柔道整復師国試2022 一般臨床医学／整形外科学（総論）　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20JG-007&card_id=JG-007&version=3bbd35595b)　（版 `3bbd35595b`）
+
+**[ここまでの 1 件（JG-007）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20JG-007&cards=JG-007%203bbd35595b)**
+
+---
+
+## 末梢神経損傷の見分けと紹介判断
+
+### JG-008　下書き（出典の照合前）
+
+> 外傷のあとに運動や感覚の異常がみられる場合は、どの神経の領域に異常があるかを見分けて記録し、医師の診察につなげる。見分けは、支配領域に沿った感覚の異常（しびれ・感覚の低下・痛み）、支配筋の筋力低下と萎縮、反射の変化を組み合わせて行い、健側と比べる。代表的な型として、手関節の背屈ができない下垂手は橈骨神経、母指の対立ができない猿手は正中神経、指の開閉ができない鷲手は尺骨神経、足関節の背屈ができない下垂足は腓骨神経の障害を示唆する。神経の走行に沿って叩くと末梢へ放散する痛みが出る所見（チネル徴候）は回復の経過の手がかりになる。開放創に伴う神経症状、進行する麻痺、区画の張りを伴う場合は緊急に紹介する。絞扼による慢性の経過（夜間に強まるしびれなど）も、筋の萎縮が進む前に紹介する。
+
+- 条件：region: 日本／対象: 柔道整復師の学生
+- 不確実性：3点で一致を確認（検証メモ参照）。評価が病歴と診察（運動・感覚・反射）を中心に進むことは SRC-1960 と SRC-7868 の本文で、分布と経過で見分ける枠組みは SRC-7869 の本文で確かめた。個々の神経の代表的な型（下垂手など）は診察の一般的な知見として3点の範囲で一致する範囲に限った。損傷の程度の分類の細目と回復の時期の数値は、資料間で扱いが異なるため書いていない。各論は PN 系の既存カードを参照する。
+- 出典：Campbell WW. Evaluation and management of peripheral nerve injury. Clin Neurophysiol. 2008;119(9):1951-1965　[DOI 10.1016/j.clinph.2008.03.018](https://doi.org/10.1016/j.clinph.2008.03.018)　[PMID 18482862](https://pubmed.ncbi.nlm.nih.gov/18482862/)（区分 RESTRICTED）
+- 出題基準：柔道整復師国試2022 一般臨床医学／整形外科学（総論）　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20JG-008&card_id=JG-008&version=3fc2cce51b)　（版 `3fc2cce51b`）
+
+**[ここまでの 1 件（JG-008）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20JG-008&cards=JG-008%203fc2cce51b)**
+
+---
+
+## 急性コンパートメント症候群の警告所見と紹介判断
+
+### JG-009　下書き（出典の照合前）
+
+> 骨折や打撲のあとに、損傷に釣り合わない強い疼痛が続く場合は、急性コンパートメント症候群を疑って直ちに医師の診察につなげる。手がかりは、釣り合わない強い疼痛、区画内の筋を他動的に伸ばしたときの疼痛、張った腫脹であり、痛みがないことだけでは否定できない。脈拍の消失は遅れて現れる所見とされるため、脈が触れることをもって安心しない。疑った場合は、固定や包帯が締め付けていないかを確認し、患部を安静にして、経過を待たずに緊急に紹介する。下腿骨骨折での観察の進め方は JF-012 を参照する。
+
+- 条件：region: 日本／対象: 柔道整復師の学生
+- 不確実性：3点で一致を確認：第2陣 JF-012 で本文確認済みの3点（SRC-7043、SRC-7044、SRC-7045）を再利用した。手がかりとなる所見（釣り合わない疼痛、他動伸張時の疼痛、張った区画、脈拍消失は遅い所見、痛みの欠如では否定できないこと）は3点の本文で一致している。区画内圧の数値の閾値は資料間で扱いが異なるため書いていない。本カードは判別の総論とし、骨折に伴う観察の具体は JF-012 を参照する。
+- 出典：Aleisawi H, Alsager G, Pasha A. Is It Compartment Syndrome? Two Case Reports and Literature Review. Cureus. 2021;13(10):e19083　[DOI 10.7759/cureus.19083](https://doi.org/10.7759/cureus.19083)　[PMID 34824949](https://pubmed.ncbi.nlm.nih.gov/34824949/)（区分 OPEN）
+- 出題基準：柔道整復師国試2022 一般臨床医学／整形外科学（総論）　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20JG-009&card_id=JG-009&version=06c506ac63)　（版 `06c506ac63`）
+
+**[ここまでの 1 件（JG-009）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20JG-009&cards=JG-009%2006c506ac63)**
+
+---
+
+## 脆弱性骨折と骨粗鬆症の判別
+
+### JG-010　下書き（出典の照合前）
+
+> 軽微な外力（立った高さからの転倒など）で生じた骨折は脆弱性骨折として捉え、骨粗鬆症の評価につなげる。判別では、既往の脆弱性骨折（特に椎体と大腿骨近位部）の有無に加えて、年齢、親の大腿骨近位部骨折の家族歴、現在の喫煙、飲酒、ステロイド薬の使用、関節リウマチなどの骨折の危険因子を確かめる。骨折リスクの評価には FRAX のような臨床的な危険因子を組み合わせた評価法が用いられ、骨密度の測定と合わせて医師が判断する。脆弱性骨折の既往がある人では次の骨折の危険が高いため、柔道整復では骨折そのものの経過だけでなく、骨の評価と再骨折の予防につながっているかを確認して紹介する。骨粗鬆症の診断と治療は既存カードを参照する。
+
+- 条件：region: 日本／対象: 柔道整復師の学生
+- 不確実性：3点で一致を確認（検証メモ参照）。FRAX に入る臨床的な危険因子の列挙（既往の脆弱性骨折、親の大腿骨近位部骨折、ステロイド使用、喫煙、飲酒、関節リウマチなど）は SRC-7870 の本文で、脆弱性骨折の部位と無症状に進む経過は SRC-7871 で、リスク評価法の位置づけは SRC-7872 で確かめた。FRAX の確率の数値や介入の閾値は国と版で異なるため書いていない。日本の骨粗鬆症の予防と治療ガイドラインの本文は本パートでは読めていないため点に数えていない（未解決事項参照）。診断・治療は BD-001〜006 を参照する。
+- 出典：UK clinical guideline for the prevention and treatment of osteoporosis（National Osteoporosis Guideline Group）. Arch Osteoporos. 2022;17(1):58　[DOI 10.1007/s11657-022-01061-5](https://doi.org/10.1007/s11657-022-01061-5)　[PMID 35378630](https://pubmed.ncbi.nlm.nih.gov/35378630/)（区分 OPEN）
+- 出題基準：柔道整復師国試2022 一般臨床医学／整形外科学（総論）　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20JG-010&card_id=JG-010&version=002419243e)　（版 `002419243e`）
+
+**[ここまでの 1 件（JG-010）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20JG-010&cards=JG-010%20002419243e)**
 
 ---
 

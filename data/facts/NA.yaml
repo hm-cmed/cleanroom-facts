@@ -249,3 +249,108 @@
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/NS2_nursing.md から（新形式。legal_basis・source_class は原本の値）
+- id: NA-009
+  domain: NA
+  subdomain: 与薬と注射の安全な実施
+  assertion:
+    plain_statement_ja: 与薬は、薬剤そのもの・対象患者・使用部位などを実施の前に確かめることが安全の土台になる場面である。厚生労働省の「医薬品の安全使用のための業務手順書」作成マニュアル（平成30年改訂版）は、医薬品の使用前に医薬品・対象患者・使用部位を確認することと、患者への確実な与薬を行うための手順を作成して周知することを、手順書に定める事項として示している。患者の取り違えを防ぐ確認では、名前だけでなく、患者が身につけているネームバンドと照合することが基本になる。公益財団法人日本医療機能評価機構の医療事故情報収集等事業では、医療機関から報告された医療事故情報とヒヤリ・ハット事例を集計・分析し、報告書・年報や医療安全情報として広く共有する仕組みが続いており、2020年年報では、2020年に報告された医療事故情報4,802件のうち、事故の概要が「薬剤」に区分されるものが387件（8.1％）であった。看護師は、実施直前の確認を省略せず、照合の結果が一致しないときは与薬を進めずに確かめ直す。
+    condition:
+      region: 日本
+      対象: 看護師の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-7426
+    source: 公益財団法人日本医療機能評価機構 医療事故防止事業部. 医療事故情報収集等事業 2020年年報
+    doi: null
+    pmid: null
+    pmcid: null
+    url: https://www.med-safe.jp/pdf/year_report_2020.pdf
+    source_license: ライセンス表示を確認できず（公益財団法人の公表資料）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: SRC-5815（医薬品の安全使用のための業務手順書作成マニュアル。使用前の確認事項と確実な与薬の手順）および SRC-7427（第106回看護師国家試験）による
+  uncertainty: 3点の分担：医療事故情報における薬剤関連の報告の規模と、事例を収集・分析して共有する仕組みは SRC-7426（2020年年報の集計。医療事故情報4,802件は同年報の序文と集計表、薬剤387件・8.1％は集計表「事故の概要」）で確認した。使用前の確認項目（医薬品・対象患者・使用部位）と確実な与薬の手順の作成・周知は SRC-5815（NA-002 の主出典として登録済みのマニュアル。本編の与薬・医薬品使用前の確認の項）による。名前とネームバンドの照合は SRC-7427（第106回看護師国家試験 午後 問題7。入院患者の与薬時に誤認を防止するために確認するのは患者の名前とネームバンドであることが正答）の正答の内容によるもので、問題文・選択肢の文は写していない。同回の採点除外等の取扱いは、採点対象からの除外が午後31問・午後54問、正解した受験者についてのみ採点対象とする取扱いが午前10問・午前15問、複数の選択肢を正答とする取扱いが午後33問・午後72問・午後93問・午後108問であり、午後7問は対象に含まれないことを、厚生労働省の公表資料に基づく整理で確認した。手順書の総論（手順書の設置と作成の考え方）は NA-002 が担い、本カードは実施場面の確認に限る。主張の末文（一致しないときは進めず確かめ直す）は確認手順の位置づけを示す枠組み文である。
+  curriculum:
+    kokushi: 看護師国試R5 基礎看護学 大項目5 診療に伴う看護技術
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-07'
+    by: claude-code
+    change: 取り込み：raw/NS3a_nursing_primary.md から（新形式。legal_basis・source_class は原本の値）
+- id: NA-010
+  domain: NA
+  subdomain: 血圧測定の正確さ
+  assertion:
+    plain_statement_ja: 血圧の値は、測定の条件によって変わるため、条件をそろえて測ることが正確さの前提になる。米国心臓協会（AHA）の科学的声明は、カフのゴム嚢の長さが上腕周囲の75〜100％、幅が37〜50％になるものを選ぶこととし、小さすぎるカフでは値が実際より高く、大きすぎるカフでは低く出るとしている。測定を受ける人は、測定前の少なくとも30分はカフェイン・運動・喫煙を避け、背もたれのある椅子に座って足底を床につけ、3〜5分安静にし、安静中も測定中も話さない。腕は衣服を脱いで出し、机などに支えて、カフの中央が心臓（右房）の高さに来るようにする。背もたれがないと収縮期血圧が5〜15mmHg、脚を組むと5〜8mmHg高くなることがある。推奨される体位と通常の診察台での体位を比べた研究（CORRECT BP、150人）では、足底を床につけ背もたれと腕の支持のある椅子での測定に比べ、診察台での測定は収縮期で7.0mmHg、拡張期で4.5mmHg高かった。
+    condition:
+      region: 日本
+      対象: 看護師の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-7428
+    source: 'Muntner P, Shimbo D, Carey RM, et al. Measurement of Blood Pressure in Humans: A Scientific Statement From the American Heart Association. Hypertension. 2019;73(5):e35-e66'
+    doi: 10.1161/HYP.0000000000000087
+    pmid: '30827125'
+    pmcid: PMC11409525
+    url: https://doi.org/10.1161/HYP.0000000000000087
+    source_license: © American Heart Association（著者原稿が PMC に掲載。Crossref に CC 表示なし）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: SRC-7429（CORRECT BP。推奨体位と通常測定の比較）および SRC-7430（第112回看護師国家試験）による
+  uncertainty: 3点の分担：推奨される測定手順と条件による値の動き（カフの選択、測定前の条件、体位）は SRC-7428 の本文（カフ選択の要点の表、体位と血圧の表、座位測定の手順の表）で確認した。推奨体位と通常の体位での値の差は SRC-7429（eClinicalMedicine 2023 年。診察台での測定が椅子での測定より収縮期7.0mmHg・拡張期4.5mmHg高く、いずれも統計学的に有意。対象150人）による。カフの装着部位と心臓を同じ高さにすることは SRC-7430（第112回看護師国家試験 午後 問題17。上腕動脈で行う聴診法による血圧測定で、カフの装着部位と心臓が同じ高さになるようにすることが正答）の正答の内容によるもので、問題文・選択肢の文は写していない。同回の採点除外等の取扱いをした問題は午後35問・午後95問であり、午後17問は対象に含まれないことを、厚生労働省の合格発表に基づく整理で確認した。数値は3点のうち主出典と研究で一致する範囲だけを書き、国試の数値（成人のカフ幅の目安など）は主張に含めていない。高血圧の診断基準と治療は医学カード（HT 区分）が担い、本カードは測定の正確さに限る。
+  curriculum:
+    kokushi: 看護師国試R5 基礎看護学 大項目3 看護における基本技術
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-07'
+    by: claude-code
+    change: 取り込み：raw/NS3a_nursing_primary.md から（新形式。legal_basis・source_class は原本の値）
+- id: NA-011
+  domain: NA
+  subdomain: 口腔ケアと誤嚥の予防
+  assertion:
+    plain_statement_ja: 施設で暮らす高齢者の肺炎には、口腔内の細菌を含む唾液や分泌物が気道に入ることが関わるため、口腔内を清潔に保つケアが予防の関わりの一つになる。口腔ケアの効果をまとめた系統的レビュー（Cochrane、2022年更新）では、介護施設等の入所者を対象とする無作為化比較試験6件（6,244人）で、専門的な口腔ケアと通常の口腔ケアが比べられた。肺炎の発生そのものに差があるかは、証拠が十分でなく結論づけられなかった。一方、肺炎に関連する死亡については、24か月の追跡で専門的な口腔ケアの方が低い可能性を示す結果（リスク比0.43、95％信頼区間0.25〜0.76）が、確実性の低い証拠として2件（454人）の統合から得られている。口腔ケアは、口から食べているかどうかに関係なく行うものであり、食べていない人では唾液による口腔内の自浄作用が働きにくく細菌が増えやすいため、食事をしていない場面でも観察とケアを続ける。
+    condition:
+      region: 日本
+      対象: 看護師の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-7431
+    source: Cao Y, Liu C, Lin J, Ng L, Needleman I, Walsh T, Li C. Oral care measures for preventing nursing home-acquired pneumonia. Cochrane Database of Systematic Reviews. 2022;(11):CD012416
+    doi: 10.1002/14651858.CD012416.pub3
+    pmid: '36383760'
+    pmcid: PMC9668328
+    url: https://doi.org/10.1002/14651858.CD012416.pub3
+    source_license: © 2022 The Cochrane Collaboration. Published by John Wiley & Sons, Ltd.（PMC 掲載版の表示）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: SRC-7432（介護施設入所者への専門的口腔ケア介入の研究）および SRC-7433（第105回看護師国家試験）による
+  uncertainty: 3点の分担：効果の主張は SRC-7431（Cochrane レビューの2022年更新版。2018年版の更新で、採用は無作為化比較試験6件・6,244人、全件バイアスリスクが高いと判定されている）の結果による。肺炎の発生率については差を示す証拠が不十分であり、本カードは「肺炎を予防できる」とは書かず、肺炎関連死亡についての確実性の低い結果だけを、その確実性とともに書いた。専門的な口腔ケアの内容（歯と歯肉のブラッシング、義歯の清掃、洗口、歯科受診の組み合わせ）も同レビューによる。口腔ケアで口腔内の汚れや細菌が減ることは SRC-7432（台湾の介護施設入所者を対象に、週1回の専門的口腔ケアの前後と対照を比べた準実験研究。歯垢・歯肉・舌苔の指標と口腔内細菌量の改善）で裏づけた。口腔ケアを経口摂取の有無に関係なく実施することは SRC-7433（第105回看護師国家試験 午前 問題19。口腔ケアは経口摂取の有無に関係なく実施することが正答）の正答の内容によるもので、問題文・選択肢の文は写していない。同回の採点除外等の取扱いは、採点対象からの除外が午前20問・午後41問・午後95問、複数の選択肢を正答とする取扱いが午前66問であり、午前19問は対象に含まれないことを、厚生労働省の公表資料に基づく整理で確認した。人工呼吸器関連肺炎の予防（人工呼吸中の患者の口腔ケア）は本カードでは扱わない。
+  curriculum:
+    kokushi: 看護師国試R5 基礎看護学 大項目4 日常生活援助技術
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-07'
+    by: claude-code
+    change: 取り込み：raw/NS3a_nursing_primary.md から（新形式。legal_basis・source_class は原本の値）

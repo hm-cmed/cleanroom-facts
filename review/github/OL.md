@@ -1,8 +1,8 @@
 # OL 高齢期・認知症の作業療法 の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-06
+[← 一覧に戻る](README.md)　更新：2026-12-07
 
-全 5 件のうち、監修済み 0 件。
+全 7 件のうち、監修済み 0 件。
 
 ## BPSDへの非薬物療法
 
@@ -81,6 +81,38 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20OL-006&card_id=OL-006&version=581c6d6ac1)　（版 `581c6d6ac1`）
 
 **[ここまでの 1 件（OL-006）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20OL-006&cards=OL-006%20581c6d6ac1)**
+
+---
+
+## 認知症のある人の家族介護者への支援
+
+### OL-007　下書き（出典の照合前）
+
+> 認知症のある人の家族介護者への作業療法の支援は、本人と介護者を一組として自宅で関わる形で行われる。地域で暮らす軽度から中等度の認知症の人とその介護者135組を対象とした無作為化比較試験では、5週間に10回の作業療法（認知面の低下を補う補助具の使い方を本人に練習してもらい、介護者には対処の仕方と見守り方を指導する）により、本人の日常生活の機能が改善し、介護者の負担が減り、その効果は3か月時点でも残った。在宅の認知症の人と介護者を対象とする COPE でも、本人の能力と困難を評価したうえで、家族に住まいの安全対策、課題の単純化、ストレス軽減の方法を指導する関わりで、介護者のウェルビーイングの改善が示されている。国の認知症施策でも、介護者の負担軽減の推進は施策の柱の一つに置かれている。
+
+- 条件：region: 日本／対象: 作業療法士の学生
+- 不確実性：出典内の位置：主出典の抄録（135組、5週10回、本人の機能と介護者の力量感（sense of competence）の改善、3か月時点でも有意）。3点の構成は、地域作業療法の無作為化比較試験（SRC-7667）、COPE の無作為化比較試験（SRC-6044）、住環境改修の系統的レビュー（SRC-7670）の3点に、国の施策文書（SRC-7671）を加えた。認知症疾患診療ガイドライン2026（既存登録 SRC-6043）は書籍で、介護者支援の記載を本文で逐語確認できなかったため点に数えず、本カードの出典にも使っていない。いずれの試験も海外で実施されたもので、日本の介護保険の場での実施形態は異なる。認知症そのものの診断・治療は医学カードを、本人の活動への介入は OL-001・OL-002 を参照する。
+- 出典：Graff MJL, Vernooij-Dassen MJM, Thijssen M, Dekker J, Hoefnagels WHL, Olde Rikkert MGM. Community based occupational therapy for patients with dementia and their care givers: randomised controlled trial. BMJ. 2006;333(7580):1196　[DOI 10.1136/bmj.39001.688843.BE](https://doi.org/10.1136/bmj.39001.688843.BE)　[PMID 17114212](https://pubmed.ncbi.nlm.nih.gov/17114212/)（区分 RESTRICTED）
+- 出題基準：OT国試R6 専門分野 IV 作業療法治療学 5 背景因子等　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20OL-007&card_id=OL-007&version=37d9936ea4)　（版 `37d9936ea4`）
+
+**[ここまでの 1 件（OL-007）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20OL-007&cards=OL-007%2037d9936ea4)**
+
+---
+
+## 高齢者の転倒予防への作業療法の関わり
+
+### OL-008　下書き（出典の照合前）
+
+> 高齢者の転倒予防における作業療法の関わりは、自宅の転倒の危険（段差、散らかり、滑りやすい場所など）を評価し、環境の安全面の調整や行動面の工夫につなげる住環境の介入が中心になる。環境介入のコクランレビュー（2023年、22研究・8,463人）では、自宅の危険を減らす介入は転倒の発生率をおそらく26パーセント減らし（発生率比0.74、中程度の確実性）、転倒のリスクが高い人に対象を絞った場合は38パーセント減った（発生率比0.62、高い確実性）が、リスクで選んでいない人では減少の根拠はなかった。先行するコクランレビューでも、住まいの安全の評価と改修は転倒の発生率と転倒する人の割合を減らし、その効果は作業療法士が行う場合と、重い視覚障害のある人など転倒のリスクが高い人で大きかったとされている。
+
+- 条件：region: 日本／対象: 作業療法士の学生
+- 不確実性：出典内の位置：主出典の抄録（22研究・8,463人。自宅の危険低減は12研究・5,293人で発生率比0.74［95パーセント信頼区間0.61〜0.91、中程度の確実性］、高リスクに絞った9研究・1,513人で発生率比0.62［0.56〜0.70、高い確実性］、リスクで選んでいない6研究・3,780人では発生率比1.05で減少の根拠なし）。3点の構成は、環境介入のレビュー（SRC-7668）、転倒予防のレビュー（SRC-7669）、住環境改修のレビュー（SRC-7670）の3点で、いずれも本文（抄録・全文）を読んで確かめた。効果は対象を転倒リスクで選んだ場合に限られることを主張文に含めた。運動による転倒予防そのものは理学療法の DP-009 等が扱い、本カードは住環境と生活行為の行い方の側に限る。退院前訪問指導の制度は OI-007 を参照する。
+- 出典：Clemson L, Stark S, Pighills AC, Fairhall NJ, Lamb SE, Ali J, Sherrington C. Environmental interventions for preventing falls in older people living in the community. Cochrane Database Syst Rev. 2023;2023(3):CD013258　[DOI 10.1002/14651858.CD013258.pub2](https://doi.org/10.1002/14651858.CD013258.pub2)　[PMID 36893804](https://pubmed.ncbi.nlm.nih.gov/36893804/)（区分 RESTRICTED）
+- 出題基準：OT国試R6 専門分野 IV 作業療法治療学 8 保健、予防　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20OL-008&card_id=OL-008&version=e008ed4721)　（版 `e008ed4721`）
+
+**[ここまでの 1 件（OL-008）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20OL-008&cards=OL-008%20e008ed4721)**
 
 ---
 

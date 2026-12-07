@@ -278,3 +278,108 @@
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/VT2_orthoptics.md から（新形式。legal_basis・source_class は原本の値）
+- id: VN-010
+  domain: VN
+  subdomain: 動的量的視野検査（Goldmann視野計）の進め方と読み方
+  assertion:
+    plain_statement_ja: Goldmann 視野計による動的量的視野検査は、白色の半球ドームの中心に片眼を置き、中心の固視標を見続ける被検者に、検者が周辺の見えていない領域から中心へ向けて光視標を動かし、被検者が初めて見えた時点で合図（ブザー）してもらい、その位置を記録用紙にプロットしていく手動の動的検査である。非検眼は遮閉する。視標の大きさと明るさを変えながら複数の方向から同じ操作を繰り返し、同じ視標で見えた点をつないだ線がイソプター（等感度線）になる。視標は3文字の記号で表し、最初のローマ数字（I〜V）が大きさ、次の数字（1〜4）が明るさ、最後の英字（a〜e）が明るさの細かい段階を示す（例：V4e、I2e）。通常は、最も大きく明るい視標で周辺のイソプターを、弱い視標で中心側のイソプターを描き、盲点と暗点の縁も、見えない領域から見える領域へ視標を動かして描く。記録の読み方では、イソプターが滑らかで間隔がそろっているか、線が交差していないか（交差は信頼できない記録のサイン）、盲点の大きさと位置、中心部の静的検査の結果、固視や注意力についての検者のコメントを合わせて確認する。
+    condition:
+      region: 日本
+      対象: 視能訓練士の学生
+    differential: null
+    common_misconception: イソプターは視野の輪郭を1本描けばよいと思われがちだが、視標の大きさと明るさを変えた複数のイソプターで感度の丘の形を表すもので、線の交差や間隔の異常は記録の信頼性や病態を読む手がかりになる。
+  provenance:
+    source_ref: SRC-8126
+    source: Wong SH, Plant GT. How to interpret visual fields. Pract Neurol. 2015;15(5):374-381
+    doi: 10.1136/practneurol-2015-001155
+    pmid: '26141298'
+    pmcid: null
+    url: https://pn.bmj.com/content/15/5/374
+    source_license: Practical Neurology（BMJ、CC表示なし。誌のサイトで全文を公開）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: SRC-8127（Christoforidis 2011。Goldmann 視野計で I4e、I3e、I2e、I1e の視標を用いて動的検査を行い、各イソプターの範囲で視野を量的に表したこと）、SRC-8128（Dersu ら 2006。周辺は I4e、中心は I2e が常用の視標であること、視標を見えない領域から見える領域へ動かしてイソプターを描く手順、中心30度では年齢に応じた加入を入れた矯正レンズを使うこと）
+  uncertainty: 出典内の位置：SRC-8126 の「Goldmann field test」と「Interpreting the Goldmann field test」の節（固視距離、視標記号の読み方、慣例として3本のイソプターを描くこと、イソプターの交差は信頼できないこと）。視標を動かす速さは SRC-8128 のみに具体的な幅の記載があり、他の資料で一致を確認できなかったため、カードには速さの数値を書かなかった。正常視野の広がりの角度（鼻側・耳側・上方・下方）は SRC-8126 に記載があるが、本カードは手順と記録の読み方に絞ったため数値は入れなかった。静的量的視野検査は VN-003、疾患別のパターンは VN-006 が担う。国家試験の問題と正答は、個別の問題番号を原典で特定できなかったため点に数えていない。
+  curriculum:
+    kokushi: 視能訓練士国試R9 VI 視能検査（視野検査）
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-07'
+    by: claude-code
+    change: 取り込み：raw/VT3_orthoptics.md から（新形式。legal_basis・source_class は原本の値）
+- id: VN-011
+  domain: VN
+  subdomain: 視力検査の測定条件
+  assertion:
+    plain_statement_ja: 視力の値は、測る条件が変わると同じ眼でも変わるため、条件をそろえて測ることが前提になる。視力表の明るさ（照度・輝度）が変わると視力値は動き、照度が上がる範囲では視力は良く出て、近視性のぼけがある眼ではその影響が大きくなる。国際規格（ISO 8596）では、視標の周囲の背景輝度は80〜320 cd/m2の範囲（推奨は200 cd/m2）とされ、視標そのものの輝度は背景の15%以下、視野内にグレア源がないことが条件とされる。使う視力表の種類によっても値は異なり、表を替えた測定値はそのまま比べられない。検査距離は視標の大きさの前提になっているため、決められた距離で測り、距離を変えた場合はその補正や記録が必要になる。単眼視力は他眼を遮閉して片眼ずつ測るもので、遮閉が不十分だと他眼で見た値が混ざる。したがって、経過を比べる視力測定では、表の種類、明るさ、距離、遮閉と矯正の条件を前回とそろえ、条件が違った場合はその旨を記録に残す。
+    condition:
+      region: 日本
+      対象: 視能訓練士の学生
+    differential: null
+    common_misconception: 視力値は眼だけの性質で決まると思われがちだが、表の明るさや種類、距離、遮閉の条件でも値が動くため、条件の違う測定値をそのまま経過比較に使うことはできない。
+  provenance:
+    source_ref: SRC-8129
+    source: 'Tidbury LP, Czanner G, Newsham D. Fiat Lux: the effect of illuminance on acuity testing. Graefes Arch Clin Exp Ophthalmol. 2016;254(6):1091-1097'
+    doi: 10.1007/s00417-016-3329-7
+    pmid: '27106623'
+    pmcid: PMC4884565
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4884565/
+    source_license: CC BY 4.0（Graefe's Archive for Clinical and Experimental Ophthalmology、PMC4884565）
+    legal_basis: B
+    source_class: OPEN
+    corroboration: SRC-8130（Chen ら 2012。3種類の文字視力表で値が異なり表の種類が値の差の要因になったこと、室内照明の有無の条件をそろえて比較したこと）、SRC-8131（ISO 8596:2017。背景輝度80〜320 cd/m2・推奨200 cd/m2、視標の輝度は背景の15%以下、グレア源を視野内に置かないこと）
+  uncertainty: 出典内の位置：SRC-8129 の本文（照度を50〜8000ルクスの範囲で変えると視力が動き、照度の対数1単位の変化で0.06 logMARの変化、近視性のぼけで影響が増すこと。ただしこの数値は本研究の条件での値であり、他の資料で同じ値を確認できなかったためカードには入れなかった）。SRC-8131 の輝度の数値（80〜320 cd/m2）は規格の公開サンプルで条項（4.6 Luminance）を読んで確認したもので、規格本文全体の購入確認は登録側への申し送りとする。日本の臨床で標準とされる検査距離（5メートル）そのものは、本パートで読んだ3点の本文では共通の根拠を確認できなかったため、カードには距離の数値を書かず、距離が視標の前提である旨にとどめた。視力値の表記間の読み替えは VN-001、心因性を疑うときの検査は VN-009 が担う。国家試験の問題と正答は、個別の問題番号を原典で特定できなかったため点に数えていない。
+  curriculum:
+    kokushi: 視能訓練士国試R9 VI 視能検査（視力検査）
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-07'
+    by: claude-code
+    change: 取り込み：raw/VT3_orthoptics.md から（新形式。legal_basis・source_class は原本の値）
+- id: VN-012
+  domain: VN
+  subdomain: 視野検査による緑内障の進行判定
+  assertion:
+    plain_statement_ja: 緑内障の視野の進行判定には、大きく分けてイベント解析とトレンド解析の2つの考え方がある。イベント解析は、ベースラインの検査と比べて、感度の低下があらかじめ決めた基準を超えた測定点があるかどうかで、進行が起きたかどうかを判定する方法で、Humphrey 視野計の Guided Progression Analysis（GPA）がその代表である。GPA では、ベースラインから有意に悪化した点が、連続する2回の検査で再現されれば「進行の可能性あり」、3回連続で再現されれば「進行の可能性が高い」と段階づけて表示される。トレンド解析は、MD（mean deviation）や VFI（visual field index）などの指標の経時的な傾き（1年あたりの変化量）を回帰で求め、悪化の速さそのものを量として示す方法である。イベント解析は「起きたかどうか」は示すが速さは示さず、トレンド解析は速さを示す代わりに十分な回数の検査がそろうまで傾きが安定しないため、両者は補い合う関係にあり、判定では一方だけに頼らず、検査の信頼性と再現性を確認しながら合わせ読む。緑内障診療ガイドラインでも、視野は緑内障の病期と進行の評価に用いる検査として位置づけられている。
+    condition:
+      region: 日本
+      対象: 視能訓練士の学生
+    differential: null
+    common_misconception: 進行判定は1回の視野の悪化で決められると思われがちだが、視野には測定ごとのばらつきがあるため、イベント解析では悪化の再現が連続する検査で確認されることを段階の条件とし、トレンド解析では複数回の検査から傾きを求める。
+  provenance:
+    source_ref: SRC-1266
+    source: Kiuchi Y, Inoue T, Shoji N, Nakamura M, Tanito M; Glaucoma Guideline Preparation Committee, Japan Glaucoma Society. The Japan Glaucoma Society guidelines for glaucoma 5th edition. Jpn J Ophthalmol. 2023;67(2):189-254
+    doi: 10.1007/s10384-022-00970-9
+    pmid: '36780040'
+    pmcid: null
+    url: null
+    source_license: 日本緑内障学会ガイドライン英語版（CC表示なし）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: SRC-8132（Medeiros ら 2012。イベント解析はベースラインとの差が基準を超えたかどうかで進行の有無を判定し GPA がその方法であること、トレンド解析は VFI の傾きで変化の速さを求めること、両者を統合する方法が単独より良かったこと）、SRC-8133（Wu & Medeiros 2018。GPA の「進行の可能性あり」は2回連続、「進行の可能性が高い」は3回連続で有意な変化が再現される段階であること、MD と VFI による全体のトレンド解析と特異度をそろえると検出能は同程度だったこと）
+  uncertainty: 出典内の位置：主出典は緑内障診療ガイドライン第5版（SRC-1266）の視野検査の項で、視野が病期・進行の評価に用いられる位置づけを確認した。イベント解析とトレンド解析の定義そのものは SRC-8132 と SRC-8133 の本文で一致を確認した。進行とみなす傾きの具体的なカットオフ値（1年あたりの VFI 低下幅など）は資料によって基準が異なり3点で一致しなかったため、カードには書かなかった。VN-006 は進行判定の基準を範囲外としており、本カードがその残りを担う。緑内障の検査の診断精度は EY-029 を参照する。国家試験の問題と正答は、個別の問題番号を原典で特定できなかったため点に数えていない。
+  curriculum:
+    kokushi: 視能訓練士国試R9 VI 視能検査（視野検査）
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-07'
+    by: claude-code
+    change: 取り込み：raw/VT3_orthoptics.md から（新形式。legal_basis・source_class は原本の値）

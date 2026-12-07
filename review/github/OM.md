@@ -1,8 +1,8 @@
 # OM 精神障害の作業療法 の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-06
+[← 一覧に戻る](README.md)　更新：2026-12-07
 
-全 6 件のうち、監修済み 0 件。
+全 7 件のうち、監修済み 0 件。
 
 ## 精神科作業療法の施設基準
 
@@ -97,6 +97,22 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20OM-008&card_id=OM-008&version=16cab49586)　（版 `16cab49586`）
 
 **[ここまでの 1 件（OM-008）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20OM-008&cards=OM-008%2016cab49586)**
+
+---
+
+## うつ病のある人への作業療法
+
+### OM-010　下書き（出典の照合前）
+
+> うつ病のある人への作業療法は、症状そのものではなく、日常生活の機能と活動・参加の回復を対象とする。系統的レビューでは、作業療法の復職（仕事への復帰）を支える介入については、うつ症状の改善を支持する強い根拠がある一方、生活様式に働きかける介入の根拠は限られ、作業療法全体の根拠はまだ限られているとされている。進め方の一つである行動活性化は、本人が意味を見いだせる活動を再び始められるよう、活動の予定を立てて環境との関わり方を変えていく短い心理療法的アプローチで、コクランレビュー（53研究・5,495人）では、通常治療と比べて短期の効果が高いという中程度の確実性の根拠が示されたが、認知行動療法との差はなく、感度分析では通常治療との差が残らなかった。作業療法では、この考え方を、活動の記録と段階づけによる生活行為の再構築に用いる。
+
+- 条件：region: 日本／対象: 作業療法士の学生
+- 不確実性：出典内の位置：主出典の抄録（対象6研究。復職介入への強い根拠、生活様式介入への限られた根拠、全体の根拠は限られるとの結論）。3点の構成は、作業療法の系統的レビュー（SRC-7660）、作業療法の社会参加の系統的レビュー（SRC-7661）、行動活性化のコクランレビュー（SRC-7662）の3点で、いずれも本文（抄録・全文）を読んで確かめた。うつ病診療ガイドライン2025（既存登録 SRC-3629）は書籍で本文を読める形で確保できなかったため、点に数えず本カードの出典にも使っていない。効果の主張は各レビューの範囲に限り、個別化したクライエント中心の作業療法を評価した研究は主出典でも「なかった」とされている点に注意する。うつ病の診断・薬物治療は医学カードを参照する。
+- 出典：Christie L, Inman J, Davys D, Cook PA. A systematic review into the effectiveness of occupational therapy for improving function and participation in activities of everyday life in adults with a diagnosis of depression. J Affect Disord. 2021;282:962-973　[DOI 10.1016/j.jad.2020.12.080](https://doi.org/10.1016/j.jad.2020.12.080)　[PMID 33601741](https://pubmed.ncbi.nlm.nih.gov/33601741/)（区分 RESTRICTED）
+- 出題基準：OT国試R6 専門分野 IV 作業療法治療学 7 疾患、障害　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20OM-010&card_id=OM-010&version=3554ac32f7)　（版 `3554ac32f7`）
+
+**[ここまでの 1 件（OM-010）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20OM-010&cards=OM-010%203554ac32f7)**
 
 ---
 

@@ -1,8 +1,8 @@
 # OP 作業療法の基礎・理論・モデル の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-06
+[← 一覧に戻る](README.md)　更新：2026-12-07
 
-全 6 件のうち、監修済み 0 件。
+全 8 件のうち、監修済み 0 件。
 
 ## 作業療法の定義
 
@@ -62,7 +62,17 @@
 - 出題基準：OT国試R6 専門分野 I 基礎作業療法学 3 作業療法学の基礎　コアカリ：－
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20OP-006&card_id=OP-006&version=912fbb4fee)　（版 `912fbb4fee`）
 
-**[ここまでの 4 件（OP-002〜OP-006）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20OP-002%E3%80%9COP-006&cards=OP-002%2011916742c4%0AOP-003%204e22158758%0AOP-005%208bbb74f50b%0AOP-006%20912fbb4fee)**
+### OP-008　下書き（出典の照合前）
+
+> Kawa（川）モデルは、Iwama らが日本の作業療法士とともに作った作業療法の概念モデルで、人の生活を川の流れにたとえて捉える。川を流れる水は、その人の生活の流れ（生命の流れ）を表し、流れが深く滞りなく流れる状態が安寧（ウェルビーイング）に対応する。川の壁と川底は、その人をとりまく物理的・社会的な環境を、川の中の岩は、病気や障害、困難な出来事など流れを妨げる生活上の問題や状況を、流木は、その人の性格や価値観、技能、資源といった個人的な特性や持ち物を表し、流木は流れを助けることも妨げることもある。岩や流木の間のすき間は、水がなお流れ続ける余地であり、作業療法では、このすき間を広げて生活の流れを高めることが介入の考え方になる。このモデルは、西洋の個人主義的な前提とは異なる、集団や環境との調和を重んじる東洋的な世界観を土台に、文化に配慮した作業療法を行うために作られた。
+
+- 条件：region: 日本／対象: 作業療法士の学生
+- 不確実性：出典内の位置：主出典の章のモデルの提示部分（川の比喩の成り立ち、水・岩・川壁と川底・流木・すき間の各要素の意味、調和を中心概念とすること）。各要素の意味は、本文を読める独立した論文2点（SRC-7603 の PMC 全文、SRC-7604 の全文）でも同じ内容であることを確かめた。成書としての原著は Iwama MK『The Kawa Model（副題 Culturally Relevant Occupational Therapy）』（Churchill Livingstone、2006）で、モデルの開発は1990年代に日本の作業療法士との共同作業で進められたとされる。本カードでは成書そのものの本文は読めていないため、主出典は原著者の章（SRC-7602）とした。モデルの図は写していない。効果の主張は含めていない（SRC-7604 はモデルの使い方に関するスコーピングレビューで、臨床効果の検証ではない）。
+- 出典：Lim KH, Iwama MK. Emerging models: an Asian perspective — the Kawa (River) Model. In: Duncan EAS (ed). Foundations for Practice in Occupational Therapy. 4th ed. Edinburgh: Elsevier Churchill Livingstone; 2006（区分 RESTRICTED）
+- 出題基準：OT国試R6 専門分野 I 基礎作業療法学 3 作業療法学の基礎　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20OP-008&card_id=OP-008&version=c49158c358)　（版 `c49158c358`）
+
+**[ここまでの 5 件（OP-002〜OP-008）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20OP-002%E3%80%9COP-008&cards=OP-002%2011916742c4%0AOP-003%204e22158758%0AOP-005%208bbb74f50b%0AOP-006%20912fbb4fee%0AOP-008%20c49158c358)**
 
 ---
 
@@ -79,6 +89,22 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20OP-004&card_id=OP-004&version=c76fac72fd)　（版 `c76fac72fd`）
 
 **[ここまでの 1 件（OP-004）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20OP-004&cards=OP-004%20c76fac72fd)**
+
+---
+
+## 作業療法の範囲
+
+### OP-007　下書き（出典の照合前）
+
+> 作業療法の範囲は、法令上の定義だけでは具体像がつかみにくいため、厚生労働省医政局長通知（2010年）では、法第2条第2項の作業療法に含まれる業務として、日常生活活動に関する訓練、家事や外出等の手段的日常生活活動の訓練、作業耐久性の向上や作業手順の習得、就労環境への適応等の職業関連活動の訓練、福祉用具の使用等に関する訓練、退院後の住環境への適応訓練、発達障害や高次脳機能障害等に対するリハビリテーションが挙げられ、作業療法士を積極的に活用することが望まれるとされている。実践の場は、病院等の医療の場にとどまらず、介護、福祉、保健、教育、労働、司法などの領域に広がり、対象も身体、精神、発達、高齢期の障害や環境への不適応により日々の作業に困難が生じている、または生じることが予測される人や集団に及ぶ。
+
+- 条件：region: 日本／対象: 作業療法士の学生
+- 不確実性：出典内の位置：主出典の通知の「作業療法の範囲」の節（法第2条第2項の文言だけでは手工芸を行うこととの誤認が広がっているとし、作業療法に含まれる業務を列挙した部分）。業務の列挙は通知本文で確認し、同じ列挙は協会案内2024（SRC-7601）の抜粋とも一致した。場の広がり（医療・介護・福祉・保健・教育・労働・司法）は協会案内2024の「活躍をしています」の一覧で確認した。本カードは定義そのものを扱う OP-001（協会の定義文）と、法令の定義文を扱う OU-003 と主張を分け、通知による業務範囲の具体化と場・対象の広がりに限った。分割案の3点目だった国家試験の問題と正答は、作業療法の範囲を問う問題の回・午前午後・問題番号の特定と採点除外・正答訂正の公式確認まで至らなかったため点に数えず、本文を読める文書3点（通知、協会の定義、法令）で組んだ。通知の業務列挙の文は写さず、自作の文で記した。
+- 出典：厚生労働省. 医療スタッフの協働・連携によるチーム医療の推進について（平成22年4月30日 医政発0430第1号 厚生労働省医政局長通知）（区分 GOV_JP）
+- 出題基準：OT国試R6 専門分野 I 基礎作業療法学 2 作業療法の範囲　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20OP-007&card_id=OP-007&version=3e0d4214f3)　（版 `3e0d4214f3`）
+
+**[ここまでの 1 件（OP-007）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20OP-007&cards=OP-007%203e0d4214f3)**
 
 ---
 

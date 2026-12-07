@@ -1,8 +1,8 @@
 # ON 神経・高次脳機能障害の作業療法 の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-06
+[← 一覧に戻る](README.md)　更新：2026-12-07
 
-全 7 件のうち、監修済み 0 件。
+全 10 件のうち、監修済み 0 件。
 
 ## 半側空間無視の評価
 
@@ -113,6 +113,54 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ON-008&card_id=ON-008&version=09fafc2cc5)　（版 `09fafc2cc5`）
 
 **[ここまでの 1 件（ON-008）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20ON-008&cards=ON-008%2009fafc2cc5)**
+
+---
+
+## 半側空間無視への環境調整と家族指導
+
+### ON-009　下書き（出典の照合前）
+
+> 半側空間無視（視覚性不注意）のある人への作業療法では、まず標準化された評価と行動観察で、移動、更衣、食事、車椅子の使用などの機能的な課題に無視がどう影響しているかを確かめる。介入は、もとにある障害を踏まえながら、関係する機能的な課題そのものに焦点を当てて行い、無視された側へ走査（スキャン）するのを助ける工夫（ページの端に色のついた線やマーカーを引くなど）、音で注意を向ける合図、更衣のような課題の繰り返し、視野を広げるプリズム眼鏡などが例として挙げられる。本人だけでなく家族・介護者も支援の対象であり、認知の問題の程度と影響を理解できるよう教育と支援を行い、家族が治療に参加することや、車椅子の使用場面での空間的な手がかり付けも、作業遂行を高める介入として位置づけられている。
+
+- 条件：region: 日本／対象: 作業療法士の学生
+- 不確実性：出典内の位置：主出典の推奨1.5.2（本人と家族・介護者への教育と支援）、1.5.3（標準化された評価と行動観察による機能的課題への影響の評価）、1.5.4（機能的課題に焦点を当てた介入の例）。いずれも NICE のウェブサイトの本文で確かめた（2026-12-07）。本カードは第2陣で作らなかった ON-007 の復帰分であり、第2陣で不足したガイドライン本文は、本陣では NICE NG236 と英国・アイルランド脳卒中ガイドライン2023 の本文で組めた。生活場面の物品の配置そのもの（無視側への段階的な配置替え等）を直接に述べた本文は、今回確かめた範囲ではガイドラインの推奨文にはなかったため、主張は手がかり付けと機能的課題への介入、家族への教育・参加の範囲に限った。無視の評価法そのものは OE-004（BIT）と ON-001（CBS）が扱う。国家試験の問題と正答は点に数えていない。
+- 出典：National Institute for Health and Care Excellence. Stroke rehabilitation in adults. NICE guideline NG236. 2023　[リンク](https://www.nice.org.uk/guidance/ng236/chapter/recommendations)（区分 RESTRICTED）
+- 出題基準：OT国試R6 専門分野 IV 作業療法治療学 7 疾患、障害　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ON-009&card_id=ON-009&version=c0ffa0d594)　（版 `c0ffa0d594`）
+
+**[ここまでの 1 件（ON-009）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20ON-009&cards=ON-009%20c0ffa0d594)**
+
+---
+
+## 失行への対応
+
+### ON-010　下書き（出典の照合前）
+
+> 脳卒中後の失行のある人への対応では、身ぶり（ジェスチャー）の訓練や方略訓練が用いられる。左半球の脳卒中後の失行については、急性期のリハビリテーションの時期に、特定の身ぶり訓練や代償的な方略訓練を行うことが実践標準（Practice Standard）とされている。作業療法の方略訓練は、日常生活活動そのものを題材に、代償の方略を本人に教えることで活動の遂行を高める進め方で、行動の計画を立てる段階（開始）、計画を実行する段階（実行）、行った結果を確かめる段階（統制）の3つの段階で組み立てられる。脳卒中後の上肢失行への介入の系統的レビューでは、方略訓練単独、または身ぶり訓練と組み合わせた方略訓練が作業遂行の改善に結びついたとする質の低い根拠が示され、別の系統的レビューでも方略訓練と身ぶり訓練の効果は有望とされたにとどまる。
+
+- 条件：region: 日本／対象: 作業療法士の学生
+- 不確実性：出典内の位置：主出典の視知覚障害の治療に関する推奨（左半球脳卒中後の失行への特定の身ぶり訓練・方略訓練が実践標準）。推奨文の内容は、主出典の本文を再掲した ASHA のエビデンスマップとカナダ脳卒中ベストプラクティス推奨のエビデンス表でも照合した（2026-12-07）。Cicerone らの推奨が指す失行には、発話に伴う身ぶり・言語面の失行を含む整理があり、肢の失行に限った効果の大きさは主張していない。方略訓練の3段階は SRC-7650 の PMC 全文で確かめた。国家試験の問題と正答は点に数えていない。高次脳機能障害そのものの病態・診断は医学カードを参照。
+- 出典：Cicerone KD, Goldin Y, Ganci K, et al. Evidence-based cognitive rehabilitation: systematic review of the literature from 2009 through 2014. Arch Phys Med Rehabil. 2019;100(8):1515-1533　[DOI 10.1016/j.apmr.2019.02.011](https://doi.org/10.1016/j.apmr.2019.02.011)　[PMID 30926291](https://pubmed.ncbi.nlm.nih.gov/30926291/)（区分 RESTRICTED）
+- 出題基準：OT国試R6 専門分野 IV 作業療法治療学 7 疾患、障害　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ON-010&card_id=ON-010&version=e4936943cc)　（版 `e4936943cc`）
+
+**[ここまでの 1 件（ON-010）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20ON-010&cards=ON-010%20e4936943cc)**
+
+---
+
+## 遂行機能障害への代償と環境支援
+
+### ON-011　下書き（出典の照合前）
+
+> 遂行機能障害のある人への作業療法では、メタ認知方略訓練が中心になる。外傷性脳損傷後の軽度から中等度の遂行機能障害に対しては、自己監視と自己調整を教えるメタ認知方略訓練が、亜急性期以降の回復段階における実践標準（Practice Standard）とされ、その中には問題解決や目標管理の定式化された進め方と、日常生活の場面や機能的な活動への当てはめが含まれる。目標管理訓練（GMT）については、系統的レビューで、単独では根拠が不十分であり、問題解決療法、本人の目標設定、現在の課題に訓練を当てはめるための外的な手がかりや促し、日常生活の活動を用いた訓練などと組み合わせた包括的なプログラムとして行うときに効果が大きいとされた。外的な手がかりのような環境側の支えは、本人が段取りを保つための代償として、この組み合わせの中で位置づけられる。
+
+- 条件：region: 日本／対象: 作業療法士の学生
+- 不確実性：出典内の位置：主出典の遂行機能障害の治療に関する推奨（メタ認知方略訓練が実践標準。問題解決・目標管理の定式化された進め方と日常生活への当てはめを含む）。推奨文の内容は ASHA のエビデンスマップでも照合した（2026-12-07）。主出典の実践標準は主として外傷性脳損傷後の知見に基づくため、脳卒中後にそのまま当てはめる範囲には限界があり、SRC-7645 では脳卒中後の遂行機能への根拠は限られるとされている点を併記した。遂行機能障害への対応の総論は RB-011 に置き、本カードは作業療法の個別対応に限る。日課の構造化そのものを直接に述べた本文は今回確かめた範囲では限られたため、主張は外的な手がかりと目標管理の組み合わせの範囲に寄せた。国家試験の問題と正答は点に数えていない。
+- 出典：Cicerone KD, Goldin Y, Ganci K, et al. Evidence-based cognitive rehabilitation: systematic review of the literature from 2009 through 2014. Arch Phys Med Rehabil. 2019;100(8):1515-1533　[DOI 10.1016/j.apmr.2019.02.011](https://doi.org/10.1016/j.apmr.2019.02.011)　[PMID 30926291](https://pubmed.ncbi.nlm.nih.gov/30926291/)（区分 RESTRICTED）
+- 出題基準：OT国試R6 専門分野 IV 作業療法治療学 7 疾患、障害　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ON-011&card_id=ON-011&version=f86c99b9c9)　（版 `f86c99b9c9`）
+
+**[ここまでの 1 件（ON-011）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20ON-011&cards=ON-011%20f86c99b9c9)**
 
 ---
 

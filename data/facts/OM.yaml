@@ -208,3 +208,38 @@
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/OT2_occupational_therapy.md から（新形式。legal_basis・source_class は原本の値）
+- id: OM-010
+  domain: OM
+  subdomain: うつ病のある人への作業療法
+  assertion:
+    plain_statement_ja: うつ病のある人への作業療法は、症状そのものではなく、日常生活の機能と活動・参加の回復を対象とする。系統的レビューでは、作業療法の復職（仕事への復帰）を支える介入については、うつ症状の改善を支持する強い根拠がある一方、生活様式に働きかける介入の根拠は限られ、作業療法全体の根拠はまだ限られているとされている。進め方の一つである行動活性化は、本人が意味を見いだせる活動を再び始められるよう、活動の予定を立てて環境との関わり方を変えていく短い心理療法的アプローチで、コクランレビュー（53研究・5,495人）では、通常治療と比べて短期の効果が高いという中程度の確実性の根拠が示されたが、認知行動療法との差はなく、感度分析では通常治療との差が残らなかった。作業療法では、この考え方を、活動の記録と段階づけによる生活行為の再構築に用いる。
+    condition:
+      region: 日本
+      対象: 作業療法士の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-7660
+    source: Christie L, Inman J, Davys D, Cook PA. A systematic review into the effectiveness of occupational therapy for improving function and participation in activities of everyday life in adults with a diagnosis of depression. J Affect Disord. 2021;282:962-973
+    doi: 10.1016/j.jad.2020.12.080
+    pmid: '33601741'
+    pmcid: null
+    url: null
+    source_license: 出版社（Elsevier）の標準的な利用条件（CC等のオープンライセンスではない）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: SRC-7661（Phadsri et al. 2021、うつ病の社会参加への非薬物療法の系統的レビュー。作業に基づく介入と認知行動療法に基づく介入の双方に、肯定的な行動変容と抑うつ症状の軽減による社会参加の促進について強い確実性・低いバイアスリスクのプログラムがあったこと）、SRC-7662（Uphoff et al. 2020、行動活性化のコクランレビュー。53研究・5,495人、通常治療より短期の効果が高い中程度の確実性の根拠と、認知行動療法との差がないこと、感度分析の留保）
+  uncertainty: 出典内の位置：主出典の抄録（対象6研究。復職介入への強い根拠、生活様式介入への限られた根拠、全体の根拠は限られるとの結論）。3点の構成は、作業療法の系統的レビュー（SRC-7660）、作業療法の社会参加の系統的レビュー（SRC-7661）、行動活性化のコクランレビュー（SRC-7662）の3点で、いずれも本文（抄録・全文）を読んで確かめた。うつ病診療ガイドライン2025（既存登録 SRC-3629）は書籍で本文を読める形で確保できなかったため、点に数えず本カードの出典にも使っていない。効果の主張は各レビューの範囲に限り、個別化したクライエント中心の作業療法を評価した研究は主出典でも「なかった」とされている点に注意する。うつ病の診断・薬物治療は医学カードを参照する。
+  curriculum:
+    kokushi: OT国試R6 専門分野 IV 作業療法治療学 7 疾患、障害
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-07'
+    by: claude-code
+    change: 取り込み：raw/OT3_occupational_therapy.md から（新形式。legal_basis・source_class は原本の値）

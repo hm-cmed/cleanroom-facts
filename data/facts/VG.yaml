@@ -348,3 +348,143 @@
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/VT2_orthoptics.md から（新形式。legal_basis・source_class は原本の値）
+- id: VG-011
+  domain: VG
+  subdomain: 眼底自発蛍光検査
+  assertion:
+    plain_statement_ja: 眼底自発蛍光（FAF）検査は、造影剤を注射せず、眼底にもともとある蛍光物質（内因性フルオロフォア）が励起光で発する蛍光を画像化する非侵襲的な検査である。短波長の自発蛍光の主な発生源は、網膜色素上皮（RPE）細胞内に蓄積したリポフスチンで、その主成分は視覚サイクルの副産物であるビスレチノイド（A2Eなど）である。リポフスチンは、視細胞外節をRPEが貪食・分解する過程の残渣として加齢とともに蓄積する。したがってFAFの画像は、リポフスチンの分布を通してRPEの状態（蓄積の過多や細胞の脱落）を面として表す。読み方の基本は信号の強さである。信号が著しく低下した領域（低自発蛍光）は、RPEの萎縮・脱落により蛍光物質そのものが失われた部位に対応し、地図状萎縮はこの形で描かれる。信号が増強した領域（過自発蛍光）は、リポフスチンの蓄積が進んだ、障害を受けつつあるRPEに対応することが多い。正常眼では、視神経乳頭は蛍光物質がないため暗く、中心窩は黄斑色素が励起光を吸収するため暗く見え、血管も血液が蛍光を遮るため暗く見える。ただし、信号の低下は出血・色素・滲出物などが蛍光を遮ることでも起こるため、低下＝萎縮と即断せず、眼底写真やOCTの所見と照らして読む。
+    condition:
+      region: 日本
+      対象: 視能訓練士の学生
+    differential: null
+    common_misconception: 眼底自発蛍光は造影剤を使う検査だと思われがちだが、使うのは眼内にもともとある蛍光物質であり、注射は不要である。また、暗く見える部位はすべてRPEの萎縮だと思われがちだが、出血や色素による遮蔽でも信号は低下するため、他の画像と照らして読む必要がある。
+  provenance:
+    source_ref: SRC-8159
+    source: Calvo-Maroto AM, Cerviño A. Spotlight on fundus autofluorescence. Clin Optom (Auckl). 2018;10:25-32
+    doi: 10.2147/OPTO.S134637
+    pmid: '30214339'
+    pmcid: PMC6095574
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6095574/
+    source_license: © 2018 Calvo-Maroto and Cerviño（Dove Medical Press、PMC6095574。CC の版までは本文で確認できなかったため RESTRICTED として扱う）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: SRC-8158（Sparrow 2010。眼底自発蛍光の信号はRPEのリポフスチンのビスレチノイドに主に由来し、地図状萎縮は著しく低下した蛍光の領域として認められ、増強した信号はリポフスチンの増加のほか光酸化や視細胞側のビスレチノイド過剰でも起こりうること）、SRC-8160（Gabai ら 2015。FAFは色素注射なしに網膜の代謝と健康状態をみる検査で、信号低下はRPE細胞の減少・リポフスチン低下を、線維化・網膜内液・色素・血液も信号を下げうること、信号増強はリポフスチンの蓄積に対応すること）
+  uncertainty: 3点の組み立て：Calvo-Maroto & Cerviño 2018（SRC-8159、本文で短波長FAFは主にRPEのリポフスチン［主成分A2E］に由来し、RPEの健康状態とリポフスチン／メラニンの分布の情報を与える非侵襲的検査であることを確認）、Sparrow 2010（SRC-8158、本文）、Gabai ら 2015（SRC-8160、本文）の3点で、原理と読み方の一致を確かめた。近赤外自発蛍光（メラニン由来）の細目は本カードでは扱わず、短波長FAFを軸にした。励起・発光の波長の数値は資料間で表現の幅がある（リポフスチンの励起300〜600nm・発光480〜800nmなど）ため主張文には書かなかった。個別疾患のFAFパターンの細目は疾患ごとの医学カードが担う。眼底写真撮影は VG-002、蛍光眼底造影は VG-009 が担う。
+  curriculum:
+    kokushi: 視能訓練士国試R9 VI 視能検査（眼底検査・画像検査）
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-07'
+    by: claude-code
+    change: 取り込み：raw/VT3_orthoptics.md から（新形式。legal_basis・source_class は原本の値）
+- id: VG-012
+  domain: VG
+  subdomain: 前眼部OCT
+  assertion:
+    plain_statement_ja: 前眼部OCT（AS-OCT）は、低コヒーレンス干渉法を用い、非接触で前眼部（角膜・前房・隅角・虹彩）の断層像を短時間に得る画像検査である。進め方では、患者に座位で固視させ、角膜や隅角を横切る断面を撮影する。接触が要らないため、角膜を圧迫して隅角の形を変えてしまうことがなく、明室・暗室など照明条件をそろえた撮影もできる。読み方の要点は2つある。第1に角膜では、断層像から角膜の厚み（パキメトリ）や層の状態を読み、屈折矯正手術後のフラップや残存実質の厚みの計測にも使う。第2に隅角では、強膜岬（scleral spur）を目印に隅角の開き具合を断面で読み、前房深度や虹彩の形（プラトー虹彩の形など）と合わせて、隅角が開いているか・接触（虹彩線維柱帯接触）があるかを評価し、数値として定量することもできる。隅角鏡検査との違いとして、AS-OCTは客観的で定量的な記録が残る一方、隅角鏡のように隅角の構造を直接見て動的に（圧迫で開くかなど）評価する検査ではなく、毛様体より後ろの構造は虹彩色素上皮に遮られて映らないため、プラトー虹彩の原因の評価などでは超音波生体顕微鏡（UBM）と使い分ける。
+    condition:
+      region: 日本
+      対象: 視能訓練士の学生
+    differential: null
+    common_misconception: 前眼部OCTで隅角鏡検査が不要になると思われがちだが、AS-OCTは断層像による客観的・定量的な評価であり、隅角構造の直接観察や動的な評価は隅角鏡が担い、虹彩の後ろの構造はUBMが担うため、検査ごとに役割が異なる。
+  provenance:
+    source_ref: SRC-8161
+    source: 'Maslin JS, Barkana Y, Dorairaj SK. Anterior segment imaging in glaucoma: An updated review. Indian J Ophthalmol. 2015;63(8):630-640'
+    doi: 10.4103/0301-4738.169787
+    pmid: '26576519'
+    pmcid: PMC4687188
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4687188/
+    source_license: CC BY-NC-SA 3.0（Indian Journal of Ophthalmology、PMC4687188）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: SRC-8162（Kalev-Landoy ら 2007。OCTで前房隅角を撮影し、狭隅角・閉塞隅角やプラトー虹彩の虹彩の形が高分解能で描かれ、非接触で迅速な前房評価ができること）、SRC-8163（Avila ら 2006。高速OCTによる角膜の断層撮影で、角膜・フラップ・後方実質の厚みを非接触で測り、LASIK後の管理と合併症の評価に使えること）
+  uncertainty: 3点の組み立て：Maslin ら 2015（SRC-8161、本文でAS-OCTは低コヒーレンス干渉法による非接触・迅速な断層撮影で、角膜が透明で座位が取れる場合に用い、隅角の客観的・定量的な評価ができること、UBMは角膜混濁時やプラトー虹彩・毛様体の評価に用いることを確認）、Kalev-Landoy ら 2007（SRC-8162、本文）、Avila ら 2006（SRC-8163、本文）の3点で、原理・進め方・読み方の一致を確かめた。隅角の定量パラメータ（AOD・TISAなど）の定義と基準値の細目は資料・機器で扱いが異なるため主張文には書かなかった。SRC-8162 は後眼部用OCTを前眼部に応用した初期の研究であり、現行の前眼部専用機の性能とは異なる点に注意する。網膜のOCTは VG-001、隅角鏡による隅角検査は VG-004 が担う。
+  curriculum:
+    kokushi: 視能訓練士国試R9 VI 視能検査（画像検査）
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-07'
+    by: claude-code
+    change: 取り込み：raw/VT3_orthoptics.md から（新形式。legal_basis・source_class は原本の値）
+- id: VG-013
+  domain: VG
+  subdomain: 角膜内皮細胞検査（スペキュラーマイクロスコピー）
+  assertion:
+    plain_statement_ja: 角膜内皮細胞検査（スペキュラーマイクロスコピー）は、角膜内皮と前房水の境界面からの鏡面反射を捉えて内皮細胞の像を撮影し、細胞の数と形を定量する非接触の検査である。内皮細胞は角膜の透明性を保つ働きを担い、生後はほとんど再生しないため、細胞が減ると残った細胞が広がって覆う形で補われる。読み方の指標は主に3つある。細胞密度（ECD／CD）は1平方ミリメートル当たりの細胞数で、内皮の予備力の基本指標である。変動係数（CV）は細胞面積のばらつき（標準偏差÷平均面積）で、値が大きいほど細胞の大きさが不ぞろい（多形性・polymegethism）であることを示す。六角形細胞率（HEX）は六角形の細胞の割合で、値が低いほど細胞の形が不規則（pleomorphism）であることを示す。進め方では、非接触式の機器で角膜中央部を撮影し、十分な数（解析に足る連続した細胞）が写った像を選んで自動解析し、密度・CV・六角形細胞率を合わせて読む。密度の低下にCVの上昇と六角形細胞率の低下が伴う場合は、細胞数の減少に形の不規則化が進んでいる状態として評価する。密度は加齢でも低下するため、値の解釈では年齢を考慮する。
+    condition:
+      region: 日本
+      対象: 視能訓練士の学生
+    differential: null
+    common_misconception: 内皮細胞は減っても再生して戻ると思われがちだが、内皮はほとんど再生せず、減少は残った細胞の拡大と形の不規則化で補われるため、密度だけでなくCVと六角形細胞率を合わせて読む。また、細胞密度だけを見ればよいと思われがちだが、密度が保たれていても形の指標が悪化していることがある。
+  provenance:
+    source_ref: SRC-8164
+    source: Vigueras-Guillén JP, van Rooij J, Engel A, Lemij HG, van Vliet LJ, Vermeer KA. Deep Learning for Assessing the Corneal Endothelium from Specular Microscopy Images up to 1 Year after Ultrathin-DSAEK Surgery. Transl Vis Sci Technol. 2020;9(2):49
+    doi: 10.1167/tvst.9.2.49
+    pmid: '32884856'
+    pmcid: PMC7445361
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7445361/
+    source_license: CC BY-NC-ND 4.0（Translational Vision Science & Technology、PMC7445361）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: SRC-8165（Duman ら 2016。健常者564眼の非接触スペキュラーマイクロスコピーで、細胞密度・平均細胞面積・CV・六角形細胞率・角膜中心厚を測り、加齢とともに細胞密度と六角形細胞率が下がること）、SRC-7359（Martin 2018。細隙灯・スペキュラーマイクロスコピーなどによる角膜・前眼部の評価の総説。VT2 の VG-006［細隙灯顕微鏡検査］の裏づけにも使われた出典で、本カードでは内皮の定量評価の側から再利用した）
+  uncertainty: 3点の組み立て：Vigueras-Guillén ら 2020（SRC-8164、本文でスペキュラーマイクロスコピーは内皮と前房水の境界面の鏡面反射を捉える非接触・非侵襲の撮影法で、ECDは1平方ミリメートル当たりの細胞数、CVは細胞の大きさの変動係数［polymegethism］、HEXは六角形細胞の割合［pleomorphism］であることを確認）、Duman ら 2016（SRC-8165、本文）、Martin 2018（SRC-7359、本文）の3点で、原理と3指標の読み方の一致を確かめた。細胞密度などの正常値の数値は対象集団（年齢・人種・疾患）で大きく異なる（例：SRC-8165 の健常成人では平均およそ2,700細胞/mm2台、SRC-8164 の移植後眼では1年で平均1,377細胞/mm2）ため、主張文には基準値の数値を書かなかった。解析に必要な細胞数（像の選定基準）は機器・解析法で異なるため、主張文では「解析に足る連続した細胞」という表現にとどめた。細隙灯による前眼部観察は VG-006 が担い、本カードは内皮の定量評価に限る。
+  curriculum:
+    kokushi: 視能訓練士国試R9 VI 視能検査（前眼部検査・角膜検査）
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-07'
+    by: claude-code
+    change: 取り込み：raw/VT3_orthoptics.md から（新形式。legal_basis・source_class は原本の値）
+- id: VG-014
+  domain: VG
+  subdomain: 光学式眼軸長測定
+  assertion:
+    plain_statement_ja: 光学式眼軸長測定は、赤外光の干渉（部分コヒーレンス干渉法［PCI］など）を用いて、角膜前面から網膜色素上皮までの光学的な距離を非接触で測る方法で、白内障手術の眼内レンズ度数計算に使う眼軸長の測定の第一選択として広く用いられる。進め方は、座位で機器の固視標を見せた状態で測定し、角膜曲率・前房深度なども同じ機器で合わせて測ることができる。超音波式（Aモード）と比べた特徴は、角膜に触れないため圧迫による眼軸長の短縮がなく、点眼麻酔も不要で、再現性が高いことである。一方で、光を使う測定のため、中間透光体の混濁が強いと信号が網膜まで届かず測定できないことがある。とくに部分コヒーレンス干渉法では、成熟白内障や強い後嚢下白内障で測定不能になる割合が高く、より新しい掃引光源式（スウェプトソースOCT式）の光学式機器では測れる割合が上がるが、それでも測れない場合は、混濁を透過する超音波式（浸漬法など）に切り替える。したがって使い分けは、まず光学式で測り、信号が得られない・質が悪い場合に超音波式で補うのが基本であり、両方式の値はよく一致するが、完全に同一ではないため、方式を変えたときは値の出所を記録に残す。
+    condition:
+      region: 日本
+      対象: 視能訓練士の学生
+    differential: null
+    common_misconception: 光学式で測れない眼はないと思われがちだが、強い白内障など光が網膜まで届かない条件では測定できず、その場合は超音波式が必要になる。また、超音波式は古い方法で劣ると思われがちだが、接触による圧迫の影響を除けば光学式とよく一致し、光学式が使えない場面を担う相補的な方法である。
+  provenance:
+    source_ref: SRC-8166
+    source: Khorrami-Nejad M, Khodair AM, Khodaparast M, Babapour Mofrad F, Dehghanian Nasrabadi F. Comparison of the ocular ultrasonic and optical biometry devices in the different quality measurements. J Optom. 2023;16(4):284-295
+    doi: 10.1016/j.optom.2023.05.001
+    pmid: '37567838'
+    pmcid: PMC10518768
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10518768/
+    source_license: CC BY 4.0（Journal of Optometry、PMC10518768。本文に CC BY license の明記を確認）
+    legal_basis: B
+    source_class: OPEN
+    corroboration: SRC-8167（Nakhli 2014。光学式生体計測と圧平超音波の眼軸長は強く一致し再現性も高いが、短眼軸では差が出やすく光学式が望ましいこと）、SRC-8168（González-Godínez ら 2022。濃い白内障では眼軸長の測定不能率がPCIで高く［68.57％］、スウェプトソースOCT式では低く［21.43％］、浸漬超音波との比較でも光学式の位置づけを示した研究）
+  uncertainty: 3点の組み立て：Khorrami-Nejad ら 2023（SRC-8166、本文で光学式［IOLMaster 700］と超音波式の眼軸長・前房深度の一致は優れ互換的に使えること、接触式超音波は角膜への圧迫で眼軸長・前房深度を短く測る問題があること、PCIの原理を確認）、Nakhli 2014（SRC-8167、本文）、González-Godínez ら 2022（SRC-8168、本文）の3点で、進め方と使い分けの一致を確かめた。測定不能率の数値（PCI 68.57％など）は SRC-8168 の濃い白内障に限った単一研究の結果であり、一般の白内障全体の値ではないため主張文には書かず、本メモの範囲にとどめた。光学式の測定対象（網膜色素上皮まで）と超音波式（内境界膜まで）の基準面の違いによる系統的な差の細目は、3点で表現がそろわなかったため主張文には書かなかった。超音波Aモードによる計測そのものは VG-007 が担う。
+  curriculum:
+    kokushi: 視能訓練士国試R9 VI 視能検査（画像検査）
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-07'
+    by: claude-code
+    change: 取り込み：raw/VT3_orthoptics.md から（新形式。legal_basis・source_class は原本の値）

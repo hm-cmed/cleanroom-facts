@@ -33,3 +33,38 @@
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/JT2_judo_therapy.md から（新形式。legal_basis・source_class は原本の値）
+- id: JH-006
+  domain: JH
+  subdomain: 高齢者の転倒予防と運動指導
+  assertion:
+    plain_statement_ja: 高齢者の転倒予防の運動指導では、バランスを鍛える運動と、立つ・歩く・椅子から立ち上がるといった日常の動作に近い機能的な運動を中心に据え、必要に応じて筋力増強の運動を組み合わせる。地域で暮らす高齢者を対象とした系統的レビューでは、このような運動が転倒の発生率を下げることが示されている。柔道整復の施術に付随する指導では、転倒の既往、歩行とバランスの状態、筋力、生活環境を確かめたうえで、本人が自宅で続けられる形で運動の内容と進め方を示し、経過の中で実施状況と転倒の有無を確かめ直す。転倒予防の制度と総論は既存カードを参照し、本カードは柔道整復の指導の側に限る。
+    condition:
+      region: 日本
+      対象: 柔道整復師の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-7857
+    source: 'Sherrington C, et al. Exercise for preventing falls in older people living in the community: an abridged Cochrane systematic review. Br J Sports Med. 2020;54(15):885-891'
+    doi: 10.1136/bjsports-2019-101512
+    pmid: '31792067'
+    pmcid: null
+    url: https://bjsm.bmj.com/content/54/15/885
+    source_license: British Journal of Sports Medicine（CC表示を確認できず）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: SRC-7858（Sherrington ら 2020 の更新版系統的レビュー。バランス・機能的運動が転倒率を下げ、複合的な運動も転倒率を下げる）、SRC-5834（厚生労働省 介護予防マニュアル第4版。転倒予防の評価と運動の進め方の公的資料）、AG-004・DP-002・DP-003・DP-004（転倒予防と老年の理学療法の総論は既存カードを参照）
+  uncertainty: 効果の主張は臨床研究に基づく：SRC-7857（Cochrane 系統的レビューの要約版、本文・抄録で確認）と SRC-7858（WHO ガイドライン策定のための更新版系統的レビュー、PMC全文）の2点で、運動（主にバランス・機能的運動）が転倒率を下げる方向が一致した。転倒率の低下の割合などの数値は、2点で示し方が異なるため主張には書いていない。指導の進め方（評価してから自宅で続けられる形で示す）は SRC-5834 の本文の枠組みで補った。総論は AG-004・DP-002〜004 を参照する。
+  curriculum:
+    kokushi: 柔道整復師国試2022 柔道整復理論 総論15 高齢者の外傷予防／総論12 後療法
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-07'
+    by: claude-code
+    change: 取り込み：raw/JT3_judo_therapy.md から（新形式。legal_basis・source_class は原本の値）

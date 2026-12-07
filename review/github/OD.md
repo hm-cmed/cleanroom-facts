@@ -1,8 +1,8 @@
 # OD 発達障害・小児の作業療法 の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-06
+[← 一覧に戻る](README.md)　更新：2026-12-07
 
-全 8 件のうち、監修済み 0 件。
+全 11 件のうち、監修済み 0 件。
 
 ## 感覚統合療法
 
@@ -129,6 +129,54 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20OD-008&card_id=OD-008&version=cfb46568e7)　（版 `cfb46568e7`）
 
 **[ここまでの 1 件（OD-008）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20OD-008&cards=OD-008%20cfb46568e7)**
+
+---
+
+## 自閉スペクトラム症のある子どもへの環境調整
+
+### OD-009　下書き（出典の照合前）
+
+> 感覚の特徴のある子どもへの作業療法では、感覚処理の知識を、家庭や学校などの自然な生活の場面と日常の流れ（ルーティン）の中で使うことが基本になる。子ども・青年を対象とする感覚に基づく介入の系統的レビュー（2025年、21研究）では、感覚方略の使い方を介護者に教えること（介護者トレーニング）と、深い圧迫による触覚入力については、機能的な成果を支持する強い根拠があるとされた。一方、感覚面の環境調整（照明や音などの物理的環境の変更）そのものの効果については、根拠が不足しているとされた。そのため、場面と日課の調整は、介護者と共有する感覚方略の一部として位置づけ、環境だけを変える介入の効果を単独で主張しない。
+
+- 条件：region: 日本／対象: 作業療法士の学生
+- 不確実性：出典内の位置：主出典の抄録（21研究。介護者トレーニングと深圧触覚入力への強い根拠、代替座席は注意を改善しない中程度の根拠、複数の感覚系を対象とする方が単一より有効という中程度の根拠、感覚面の環境調整の効果は根拠不足）。主出典の対象は感覚統合・処理の困難のある子ども・青年全般で、自閉スペクトラム症に限らないため、自閉スペクトラム症そのものへの適用は裏づけ SRC-6060（同症の子どもを対象とした無作為化比較試験）で補った。本カードは介入・環境調整側に限り、感覚処理の評価そのものは OD-005 が扱う。環境調整単独の効果は根拠不足であることを主張文に含めた。
+- 出典：Piller A, McHugh Conlin J, Glennon TJ, Andelin L, Auld-Wright K, Teng K, Tarver T. Systematic review of sensory-based interventions for children and youth (2015–2024). Front Pediatr. 2025;13:1720179　[DOI 10.3389/fped.2025.1720179](https://doi.org/10.3389/fped.2025.1720179)　[PMID 41321460](https://pubmed.ncbi.nlm.nih.gov/41321460/)（区分 OPEN）
+- 出題基準：OT国試R6 専門分野 IV 作業療法治療学 7 疾患、障害　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20OD-009&card_id=OD-009&version=6067c21614)　（版 `6067c21614`）
+
+**[ここまでの 1 件（OD-009）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20OD-009&cards=OD-009%206067c21614)**
+
+---
+
+## 脳性麻痺のある子どもへの両手使用の支援
+
+### OD-010　下書き（出典の照合前）
+
+> 脳性麻痺のある子どもへの両手使用の支援では、両手を一緒に使う課題そのものを練習する両手訓練（バイマニュアル訓練）が有効な介入の一つとされている。脳性麻痺の介入の裏づけを整理した系統的レビューの総説（2019年版）では、両手訓練と、目標指向型訓練を用いる家庭プログラムが、有効な関連職種の介入（グリーンライト）に含まれる。片側性脳性麻痺の子どもで両手訓練と拘束誘導性運動療法を比べた研究の系統的レビューでは、両者は麻痺側上肢の両手・片手の能力と全体の機能に同じような改善をもたらし、両手訓練では両手の遂行と本人が決めた生活目標の改善がみられやすいとされた。家庭プログラムは、家族と一緒に決めた目標の課題を家庭で練習する形で、日常生活での両手使用を促す進め方になる。
+
+- 条件：region: 日本／対象: 作業療法士の学生
+- 不確実性：出典内の位置：主出典の抄録（有効な関連職種の介入の一覧に両手訓練と家庭プログラムが含まれること）と本文の信号分類。3点の構成は、2019年版の総説（SRC-7664）、2013年版の総説（SRC-6062、OD-003 の出典系）、両手訓練の比較レビュー（SRC-7672）の3点。主出典と SRC-6062 は同じ研究グループの版違いの総説であるため、独立した裏づけとして SRC-7672 を加えた。分割案の主出典候補だった脳性麻痺リハビリテーションガイドラインは、本文を読める形で確保できなかったため点に数えていない。訓練の量や頻度の数値は資料間で条件が異なるため書いていない。脳性麻痺の病態そのものは医学カードを参照する。
+- 出典：Novak I, Morgan C, Fahey M, Finch-Edmondson M, Galea C, Hines A, et al. State of the Evidence Traffic Lights 2019: Systematic Review of Interventions for Preventing and Treating Children with Cerebral Palsy. Curr Neurol Neurosci Rep. 2020;20(2):3　[DOI 10.1007/s11910-020-1022-z](https://doi.org/10.1007/s11910-020-1022-z)　[PMID 32086598](https://pubmed.ncbi.nlm.nih.gov/32086598/)（区分 OPEN）
+- 出題基準：OT国試R6 専門分野 IV 作業療法治療学 7 疾患、障害　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20OD-010&card_id=OD-010&version=4d91d931fa)　（版 `4d91d931fa`）
+
+**[ここまでの 1 件（OD-010）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20OD-010&cards=OD-010%204d91d931fa)**
+
+---
+
+## 学校生活における書字・学習活動への支援
+
+### OD-011　下書き（出典の照合前）
+
+> 学校生活における書字への作業療法の支援は、書字そのものの練習を中心に置く。書字介入の系統的レビューでは、書字の練習を含まない介入と、練習の回数が20回に満たない介入は効果がなかったとされ、書字を改善する作業療法には十分な書字練習が要るとされた。教室で行うカリキュラム型の書字プログラム（就学前から小学校低学年を対象とした系統的レビュー、13研究）では、読みやすさ（判読性）に小さめから中程度の改善がみられたが、速さへの効果は結果が分かれ、流暢さへの効果は根拠が不十分だった。学校では、作業療法士は外部専門家として教員への助言等を行う立場で関わり、授業場面の活動への参加を支える。
+
+- 条件：region: 日本／対象: 作業療法士の学生
+- 不確実性：出典内の位置：主出典の抄録（13研究、判読性への小〜中程度の改善、速さは結果が混在、流暢さは根拠不十分）と本文（書字の困難は学校の作業療法への相談の主な理由の一つであること）。3点の構成は、カリキュラム型プログラムのレビュー（SRC-7665）、書字介入のレビュー（SRC-7666）、文部科学省の手引（SRC-6063）の3点。分割案の題材にあった姿勢・道具・課題の調整の個別の進め方は、本文で3点一致を確認できなかったため主張に含めず、練習を中心とする支援の枠組みに限った。学校機能の評価そのものは OE-007、学校における作業療法士の制度上の位置づけは OD-004 が扱う。
+- 出典：Engel C, Lillie AK, Zurawski S, Travers BG. Curriculum-Based Handwriting Programs: A Systematic Review With Effect Sizes. Am J Occup Ther. 2018;72(3):7203205010p1-7203205010p8　[DOI 10.5014/ajot.2018.027110](https://doi.org/10.5014/ajot.2018.027110)　[PMID 29689170](https://pubmed.ncbi.nlm.nih.gov/29689170/)（区分 RESTRICTED）
+- 出題基準：OT国試R6 専門分野 IV 作業療法治療学 5 背景因子等　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20OD-011&card_id=OD-011&version=6c5a87eb8b)　（版 `6c5a87eb8b`）
+
+**[ここまでの 1 件（OD-011）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20OD-011&cards=OD-011%206c5a87eb8b)**
 
 ---
 

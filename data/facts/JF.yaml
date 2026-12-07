@@ -334,3 +334,193 @@
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/JT2_judo_therapy.md から（新形式。legal_basis・source_class は原本の値）
+- id: JF-015
+  domain: JF
+  subdomain: 骨折各論
+  assertion:
+    plain_statement_ja: 骨盤骨折の見分けでは、受傷のいきさつ（加わった力の向き）、骨盤部の疼痛・圧痛と変形、会陰部や側腹部の傷や皮下出血、下肢の長さや向きの異常を確かめ、あわせて脈拍・皮膚の循環など出血性ショックの徴候と、尿道口の血液など泌尿器損傷の手がかりを観察する。骨盤は輪（リング）の構造のため、恥骨枝の骨折だけが単独で生じることは少なく、X線で前方の骨折を見つけたら後方の損傷をCTで確かめる。分類では、後方の仙腸関節複合体の安定性で分けるTile分類（Aは安定、Bは回旋方向に不安定で上下方向には安定、Cは回旋・上下の両方向に不安定）と、力の向きで分けるYoung-Burgess分類（側方圧迫・前後圧迫・垂直剪断）が用いられる。不安定な骨盤骨折では出血による循環の不安定が最も危険であり、柔道整復の施術の対象ではなく、骨盤バインダーなどによる応急の安定化を含め、直ちに救急・医師の診察につなげる。
+    condition:
+      region: 日本
+      対象: 柔道整復師の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-7801
+    source: 'Halawi MJ. Pelvic ring injuries: Emergency assessment and management. J Clin Orthop Trauma. 2015;6(4):252-258'
+    doi: 10.1016/j.jcot.2015.08.002
+    pmid: '26566339'
+    pmcid: PMC4600881
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4600881/
+    source_license: © 2015 Delhi Orthopedic Association（CC表示なし）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration:
+    - SRC-7802
+    - SRC-7803
+  uncertainty: 3点で一致を確認：骨盤がリング構造で恥骨枝骨折では後方損傷をCTで確かめる点、Tile分類（A安定・B回旋不安定・C回旋＋上下不安定）とYoung-Burgess分類（側方圧迫・前後圧迫・垂直剪断）の枠組みは SRC-7801（J Clin Orthop Trauma 2015、PMC全文）と SRC-7802（EFORT Open Rev 2024、PMC全文）の本文で一致した。不安定な骨折ほど出血と循環不安定の危険が高く、循環動態と骨盤輪の安定性が初期評価の中心である点、骨盤バインダーや創外固定が応急の安定化に用いられる点は SRC-7801、SRC-7802、SRC-7803（Can J Surg 2005、PMC全文）の本文で一致した。死亡率や出血性ショックの頻度などの数値は資料間で値と対象が異なるため主張に入れていない。骨盤を手で圧迫・離開して安定性を試す手技は、SRC-7803 が出血を悪化させ得るため画像で明らかな不安定がある場合には行わない考え方を示す一方、SRC-7801 では身体所見の感度・特異度の検討にとどまるため、主張には含めていない。柔道整復の整復・固定の型は本文を読める資料で裏づけられなかったため書いていない。
+  curriculum:
+    kokushi: 柔道整復師国試2022 必修 定型的損傷／柔道整復理論 各論・骨折
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-07'
+    by: claude-code
+    change: 取り込み：raw/JT3_judo_therapy.md から（新形式。legal_basis・source_class は原本の値）
+- id: JF-016
+  domain: JF
+  subdomain: 骨折各論
+  assertion:
+    plain_statement_ja: 脊椎（胸腰椎）骨折の診察では、受傷のいきさつと背部・腰部の疼痛に加えて、下肢の筋力・感覚、会陰部の感覚、膀胱・直腸の働きといった神経学的な状態を確かめて記録し、経過の中で繰り返し評価する。画像はX線とCTで骨折の形を確かめ、後方の靱帯複合体の損傷や脊髄・神経の状態が問題になる場合はMRIで評価する。分類では、骨折の形、後方靱帯複合体の保たれ方、神経学的な状態の3要素で評価するTLICSと、骨折の形を中心に分けるAOSpine分類が用いられ、安定性の判断と保存療法か手術かの判断材料になる。神経症状がある場合や不安定な骨折が疑われる場合は、柔道整復の施術の対象とせず、脊椎を動かさないよう配慮して直ちに医師の診察につなげる。脊椎疾患一般の警告所見（レッドフラッグ）と紹介の判断は JG-004 を参照する。
+    condition:
+      region: 日本
+      対象: 柔道整復師の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-7806
+    source: 'Joaquim AF, de Almeida Bastos DC, Torres HHJ, Patel AA. Thoracolumbar Injury Classification and Injury Severity Score System: A Literature Review of Its Safety. Global Spine J. 2016;6(1):80-85'
+    doi: 10.1055/s-0035-1554775
+    pmid: '26835205'
+    pmcid: PMC4733384
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4733384/
+    source_license: © Thieme Medical Publishers（CC表示なし）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration:
+    - SRC-7804
+    - SRC-7805
+  uncertainty: 3点で一致を確認：TLICSが骨折の形・後方靱帯複合体の完全性・神経学的な状態の3要素からなる点は SRC-7806（Global Spine J 2016、PMC全文）、SRC-7804（Cureus 2023、PMC全文）、SRC-7805（TLICSとAOSpineの比較の系統的レビュー、PMC全文）の本文で一致した。TLICSとAOSpineが現在主に用いられる分類である点、MRIを加えるとTLICSの評価が変わり得る点は SRC-7805 と SRC-7806 で一致した。TLICSの点数の閾値（4点未満は保存的、4点超は手術、4点は術者の判断という形）は SRC-7806 に明記され SRC-7804 の群分け（3以下・4・5以上）とも整合するが、3点目の資料で同じ形の閾値を確認できなかったため、数値としての閾値は主張に入れていない。脊椎疾患の警告所見そのものは取り込み済みの JG-004（data/facts/JG.yaml に実在を確認、2026-12-07）が担うため、本カードは骨折の診察と分類に限って参照にとどめた。頸椎骨折の細目と、柔道整復のコルセット等の固定の型は、本文を読める資料で3点の一致を確認できなかったため書いていない。
+  curriculum:
+    kokushi: 柔道整復師国試2022 必修 定型的損傷／柔道整復理論 各論・骨折
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-07'
+    by: claude-code
+    change: 取り込み：raw/JT3_judo_therapy.md から（新形式。legal_basis・source_class は原本の値）
+- id: JF-017
+  domain: JF
+  subdomain: 骨折各論
+  assertion:
+    plain_statement_ja: 足の骨折は部位を分けてみる。踵骨骨折は高所からの転落などで踵に軸方向の力が加わって生じることが多く、足根骨の骨折で最も多い。踵の腫脹・皮下出血・圧痛と荷重できないことを確かめ、同じ軸方向の力で生じる脊椎などの合併損傷と、反対側の踵の損傷がないかも確かめる。画像は踵骨の側面・軸位のX線が基本で、関節内の骨折では後距踵関節面の状態をCTで確かめる。側面像ではBöhler角の低下が関節内骨折と踵骨の高さの喪失の手がかりになる。中足骨骨折では第5中足骨基部の骨折が代表的で、結節部の裂離骨折（ゾーン1）、骨幹端と骨幹の移行部の骨折（Jones骨折、ゾーン2）、近位骨幹の疲労骨折（ゾーン3）に分けられ、ゾーン2・3は血流の乏しい部位に当たるため骨癒合が遅れやすい。足趾の骨折は、ぶつける軸方向の力や圧挫で生じ、骨折部の限局した圧痛と、趾を軸方向に軽く押したときの疼痛が手がかりになる。転位のない小趾側の骨折は隣の趾と一緒に固定するバディテーピングと硬い靴底の靴で扱い、母趾の骨折、開放骨折、循環の障害、骨折・脱臼や転位した関節内骨折は医師の診察につなげる。
+    condition:
+      region: 日本
+      対象: 柔道整復師の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-7807
+    source: 'Bernstein J, Ahn J. In Brief: Fractures in Brief: Calcaneal Fractures. Clin Orthop Relat Res. 2010;468(12):3432-3434'
+    doi: 10.1007/s11999-010-1345-1
+    pmid: '20387018'
+    pmcid: PMC2974888
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC2974888/
+    source_license: © The Association of Bone and Joint Surgeons（CC表示なし）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration:
+    - SRC-7808
+    - SRC-7809
+    - SRC-7810
+    - SRC-7811
+    - SRC-7812
+    - SRC-7820
+  uncertainty: 部位ごとに2点以上、全体で6点の一致を確認：踵骨骨折が足根骨で最も多く軸方向の力で生じ、両側性や脊椎などの合併損傷を確かめる点、関節内骨折では細かいCTで後距踵関節面を評価する点は SRC-7807（Clin Orthop Relat Res 2010、PMC全文）と SRC-7808（Foot Ankle Orthop 2020、PMC全文）で、踵骨骨折に脊椎の椎体骨折が伴う点は SRC-7809（Perm J 2009、PMC全文）でも一致した。第5中足骨基部の3ゾーンの分け方と、ゾーン2・3が血流の乏しい分水嶺の部位で癒合が遅れやすい点は SRC-7810（World J Orthop 2016、PMC全文）と SRC-7812（Arch Trauma Res 2016、PMC全文）で一致した。足趾骨折の受傷の形、限局した圧痛と軸圧での疼痛、バディテーピングと硬い靴底、紹介の対象（母趾の骨折、開放骨折、循環障害、骨折・脱臼、転位した関節内骨折）は SRC-7820（Am Fam Physician 2003、本文）と SRC-7811（J Fam Pract 2018、本文）で一致した。Böhler角の正常値は SRC-7807 と SRC-7808 では約25〜40度で一致するが、SRC-7809 では20〜40度とされ3点で一致しないため、数値は主張に入れず「低下が手がかり」とだけ書いた。第5中足骨の転位や角度の手術基準の数値も資料間で表現が異なるため書いていない。足関節（果部）骨折は JF-013、足関節捻挫は JS-002 を参照する。
+  curriculum:
+    kokushi: 柔道整復師国試2022 必修 定型的損傷／柔道整復理論 各論・骨折
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-07'
+    by: claude-code
+    change: 取り込み：raw/JT3_judo_therapy.md から（新形式。legal_basis・source_class は原本の値）
+- id: JF-018
+  domain: JF
+  subdomain: 骨折各論
+  assertion:
+    plain_statement_ja: 膝蓋骨骨折の診察では、受傷のいきさつ（膝前面への直接の打撃か、大腿四頭筋の強い収縮による間接の力か）、膝の疼痛・腫脹と関節血腫、触れて分かる骨折部の段差や間隙を確かめ、膝の伸展機構が保たれているかを下肢をまっすぐ挙げられるか（伸展挙上）で評価する。画像は膝の正面・側面のX線が基本で、骨折の形が複雑な場合はCTが助けになる。転位が小さく伸展機構が保たれた骨折は、固定による保存療法の対象になる。転位した骨折や伸展機構が断たれた骨折は、伸展機構と関節面を回復するための手術の判断につなげるため、医師の診察へ紹介する。膝蓋骨は膝の伸展機構の働きを高める種子骨であり、骨折を放置すると伸展の弱さや膝の硬さ、膝蓋大腿関節の変形性変化につながることがある。
+    condition:
+      region: 日本
+      対象: 柔道整復師の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-7813
+    source: 'Gwinner C, et al. Current concepts review: Fractures of the patella. GMS Interdiscip Plast Reconstr Surg DGPW. 2016;5:Doc01'
+    doi: 10.3205/iprs000080
+    pmid: '26816667'
+    pmcid: PMC4717300
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4717300/
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration:
+    - SRC-7814
+    - SRC-7815
+  uncertainty: 3点で一致を確認：診断が受傷機転・身体所見・画像の組合せによる点、直接の打撃と四頭筋の収縮による間接の力の両方で生じる点、疼痛・関節血腫・触知できる間隙と伸展機構の障害（伸展挙上ができないこと）が所見になる点、転位が小さく伸展機構が保たれた骨折は保存的に、転位した骨折は手術で扱う点は SRC-7813（GMS Interdiscip Plast Reconstr Surg DGPW 2016、PMC全文）、SRC-7814（J Clin Med 2024、PMC全文）、SRC-7815（Cureus 2025、PMC全文）の本文で一致した。手術の対象とする転位や関節面の段差の数値（ミリ数）は資料間で範囲の書き方が異なるため主張に入れていない。固定の期間や角度の型は本文を読める資料で3点の一致を確認できなかったため書いていない。膝蓋骨脱臼は JL-007 を参照する。
+  curriculum:
+    kokushi: 柔道整復師国試2022 必修 定型的損傷／柔道整復理論 各論・骨折
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-07'
+    by: claude-code
+    change: 取り込み：raw/JT3_judo_therapy.md から（新形式。legal_basis・source_class は原本の値）
+- id: JF-019
+  domain: JF
+  subdomain: 骨折各論
+  assertion:
+    plain_statement_ja: 肘の近位の骨折では、肘頭骨折と橈骨頭骨折を分けてみる。肘頭骨折は肘への直接の打撃や転倒で生じ、肘の疼痛・腫脹と、重力に抗して肘を伸ばせないことが手がかりになる。肘頭は皮下にあるため皮膚の傷の有無を確かめ、肘の正面・側面のX線（特に真の側面像）で転位と粉砕、関節面への広がりを評価し、あわせて鉤状突起の骨折、肘関節脱臼、橈骨頭の損傷がないかを確かめる。分類では転位と肘関節の安定性で分けるMayo分類が用いられ、転位のない型は固定による保存療法、転位した型は手術による固定の判断につなげる。単純な横骨折の手術では、上腕三頭筋の引く力を関節面への圧迫に変える締結（テンションバンド）が用いられる。橈骨頭骨折は手をついた転倒で生じることが多く、肘の外側の疼痛と前腕の回内・回外の制限を確かめる。分類ではMason分類が用いられ、転位のない型は短期間の固定と早期の運動、転位した型で回旋の妨げになるものや粉砕した型は手術の判断につなげる。どちらの骨折でも、整復や固定の前後に神経・血管の状態を確かめて記録する。
+    condition:
+      region: 日本
+      対象: 柔道整復師の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-7816
+    source: 'Wiegand L, Bernstein J, Ahn J. Fractures in Brief: Olecranon Fractures. Clin Orthop Relat Res. 2012;470(12):3637-3641'
+    doi: 10.1007/s11999-012-2393-5
+    pmid: '22723241'
+    pmcid: PMC3492613
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC3492613/
+    source_license: © The Association of Bone and Joint Surgeons（CC表示なし）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration:
+    - SRC-7817
+    - SRC-7818
+    - SRC-7819
+  uncertainty: 部位ごとに2点以上、全体で4点の一致を確認：肘頭骨折の受傷の形、肘を重力に抗して伸ばせない所見、皮下の骨であるため皮膚の傷を確かめる点、真の側面像で転位・粉砕・関節面への広がりを評価し鉤状突起骨折・脱臼・橈骨頭損傷を探す点、Mayo分類（転位のないI型は保存的、転位したII・III型は手術）で治療を分ける点、単純な横骨折へのテンションバンドの考え方は SRC-7816（Clin Orthop Relat Res 2012、PMC全文）と SRC-7817（J Clin Orthop Trauma 2021、PMC全文。近位尺骨骨折として肘頭・鉤状突起・橈骨頭脱臼の合併を扱う）の本文で一致した。橈骨頭骨折が手をついた転倒で生じる点、Mason分類（転位のない型、転位した部分骨折、粉砕した型、脱臼を伴う型）で分ける点、転位のない型は保存的に、回旋を妨げる転位した型や粉砕した型は手術の判断になる点は SRC-7818（Shoulder Elbow 2020、PMC全文）と SRC-7819（Indian J Orthop 2013、PMC全文。Mason III型の扱い）の本文で一致した。橈骨頭骨折で保存的としてよい転位の数値（ミリ数）は資料間で扱いが定まっていないと SRC-7818 が述べるため主張に入れていない。肘頭骨折の保存的固定の肢位・期間（約90度屈曲で約3週間という形）は SRC-7816 の1点にしか出ないため主張に入れていない。肘関節脱臼は JL-004、Monteggia骨折脱臼は JF-009 を参照する。
+  curriculum:
+    kokushi: 柔道整復師国試2022 必修 定型的損傷／柔道整復理論 各論・骨折
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-07'
+    by: claude-code
+    change: 取り込み：raw/JT3_judo_therapy.md から（新形式。legal_basis・source_class は原本の値）

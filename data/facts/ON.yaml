@@ -243,3 +243,108 @@
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/OT2_occupational_therapy.md から（新形式。legal_basis・source_class は原本の値）
+- id: ON-009
+  domain: 'ON'
+  subdomain: 半側空間無視への環境調整と家族指導
+  assertion:
+    plain_statement_ja: 半側空間無視（視覚性不注意）のある人への作業療法では、まず標準化された評価と行動観察で、移動、更衣、食事、車椅子の使用などの機能的な課題に無視がどう影響しているかを確かめる。介入は、もとにある障害を踏まえながら、関係する機能的な課題そのものに焦点を当てて行い、無視された側へ走査（スキャン）するのを助ける工夫（ページの端に色のついた線やマーカーを引くなど）、音で注意を向ける合図、更衣のような課題の繰り返し、視野を広げるプリズム眼鏡などが例として挙げられる。本人だけでなく家族・介護者も支援の対象であり、認知の問題の程度と影響を理解できるよう教育と支援を行い、家族が治療に参加することや、車椅子の使用場面での空間的な手がかり付けも、作業遂行を高める介入として位置づけられている。
+    condition:
+      region: 日本
+      対象: 作業療法士の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-7643
+    source: National Institute for Health and Care Excellence. Stroke rehabilitation in adults. NICE guideline NG236. 2023
+    doi: null
+    pmid: null
+    pmcid: null
+    url: https://www.nice.org.uk/guidance/ng236/chapter/recommendations
+    source_license: NICE（© NICE、ガイドライン本文は NICE のウェブサイトで全文公開）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: SRC-7644（英国・アイルランド脳卒中ガイドライン2023、第4章。認知の問題について本人と家族・介護者へ情報提供と教育を行うこと、家族・介護者が本人の自立を助ける方法の訓練を含むこと）、SRC-7645（Gillen et al. 2015、AOTA のエビデンスレビュー本文。無視への介入の根拠と、代償的な進め方・方略訓練に共通点があること。AOTA 実践ガイドラインの推奨では家族の治療への参加と空間的手がかり付けが無視への介入に含まれる）
+  uncertainty: 出典内の位置：主出典の推奨1.5.2（本人と家族・介護者への教育と支援）、1.5.3（標準化された評価と行動観察による機能的課題への影響の評価）、1.5.4（機能的課題に焦点を当てた介入の例）。いずれも NICE のウェブサイトの本文で確かめた（2026-12-07）。本カードは第2陣で作らなかった ON-007 の復帰分であり、第2陣で不足したガイドライン本文は、本陣では NICE NG236 と英国・アイルランド脳卒中ガイドライン2023 の本文で組めた。生活場面の物品の配置そのもの（無視側への段階的な配置替え等）を直接に述べた本文は、今回確かめた範囲ではガイドラインの推奨文にはなかったため、主張は手がかり付けと機能的課題への介入、家族への教育・参加の範囲に限った。無視の評価法そのものは OE-004（BIT）と ON-001（CBS）が扱う。国家試験の問題と正答は点に数えていない。
+  curriculum:
+    kokushi: OT国試R6 専門分野 IV 作業療法治療学 7 疾患、障害
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-07'
+    by: claude-code
+    change: 取り込み：raw/OT3_occupational_therapy.md から（新形式。legal_basis・source_class は原本の値）
+- id: ON-010
+  domain: 'ON'
+  subdomain: 失行への対応
+  assertion:
+    plain_statement_ja: 脳卒中後の失行のある人への対応では、身ぶり（ジェスチャー）の訓練や方略訓練が用いられる。左半球の脳卒中後の失行については、急性期のリハビリテーションの時期に、特定の身ぶり訓練や代償的な方略訓練を行うことが実践標準（Practice Standard）とされている。作業療法の方略訓練は、日常生活活動そのものを題材に、代償の方略を本人に教えることで活動の遂行を高める進め方で、行動の計画を立てる段階（開始）、計画を実行する段階（実行）、行った結果を確かめる段階（統制）の3つの段階で組み立てられる。脳卒中後の上肢失行への介入の系統的レビューでは、方略訓練単独、または身ぶり訓練と組み合わせた方略訓練が作業遂行の改善に結びついたとする質の低い根拠が示され、別の系統的レビューでも方略訓練と身ぶり訓練の効果は有望とされたにとどまる。
+    condition:
+      region: 日本
+      対象: 作業療法士の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-6023
+    source: 'Cicerone KD, Goldin Y, Ganci K, et al. Evidence-based cognitive rehabilitation: systematic review of the literature from 2009 through 2014. Arch Phys Med Rehabil. 2019;100(8):1515-1533'
+    doi: 10.1016/j.apmr.2019.02.011
+    pmid: '30926291'
+    pmcid: null
+    url: null
+    source_license: 出版社（Elsevier）の標準的な利用条件（Crossref のライセンス情報はテキスト・データマイニング用のみ）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: SRC-7650（Moinuddin et al. 2022、PMC 全文。方略訓練の3段階と、代償の方略を教える標準化された作業療法プログラムとしての位置づけ）、SRC-7651（Alashram et al. 2022、抄録。方略訓練と身ぶり訓練の効果が有望とされたこと）
+  uncertainty: 出典内の位置：主出典の視知覚障害の治療に関する推奨（左半球脳卒中後の失行への特定の身ぶり訓練・方略訓練が実践標準）。推奨文の内容は、主出典の本文を再掲した ASHA のエビデンスマップとカナダ脳卒中ベストプラクティス推奨のエビデンス表でも照合した（2026-12-07）。Cicerone らの推奨が指す失行には、発話に伴う身ぶり・言語面の失行を含む整理があり、肢の失行に限った効果の大きさは主張していない。方略訓練の3段階は SRC-7650 の PMC 全文で確かめた。国家試験の問題と正答は点に数えていない。高次脳機能障害そのものの病態・診断は医学カードを参照。
+  curriculum:
+    kokushi: OT国試R6 専門分野 IV 作業療法治療学 7 疾患、障害
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-07'
+    by: claude-code
+    change: 取り込み：raw/OT3_occupational_therapy.md から（新形式。legal_basis・source_class は原本の値）
+- id: ON-011
+  domain: 'ON'
+  subdomain: 遂行機能障害への代償と環境支援
+  assertion:
+    plain_statement_ja: 遂行機能障害のある人への作業療法では、メタ認知方略訓練が中心になる。外傷性脳損傷後の軽度から中等度の遂行機能障害に対しては、自己監視と自己調整を教えるメタ認知方略訓練が、亜急性期以降の回復段階における実践標準（Practice Standard）とされ、その中には問題解決や目標管理の定式化された進め方と、日常生活の場面や機能的な活動への当てはめが含まれる。目標管理訓練（GMT）については、系統的レビューで、単独では根拠が不十分であり、問題解決療法、本人の目標設定、現在の課題に訓練を当てはめるための外的な手がかりや促し、日常生活の活動を用いた訓練などと組み合わせた包括的なプログラムとして行うときに効果が大きいとされた。外的な手がかりのような環境側の支えは、本人が段取りを保つための代償として、この組み合わせの中で位置づけられる。
+    condition:
+      region: 日本
+      対象: 作業療法士の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-6023
+    source: 'Cicerone KD, Goldin Y, Ganci K, et al. Evidence-based cognitive rehabilitation: systematic review of the literature from 2009 through 2014. Arch Phys Med Rehabil. 2019;100(8):1515-1533'
+    doi: 10.1016/j.apmr.2019.02.011
+    pmid: '30926291'
+    pmcid: null
+    url: null
+    source_license: 出版社（Elsevier）の標準的な利用条件（Crossref のライセンス情報はテキスト・データマイニング用のみ）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: SRC-7652（Krasny-Pacini et al. 2014、抄録。GMT は他の介入と組み合わせたときに効果が大きく、単独使用を支持する根拠は不十分なこと、外的な手がかりや促しとの組み合わせが有効な介入に含まれること）、SRC-7645（Gillen et al. 2015、AOTA のエビデンスレビュー本文。脳卒中後の遂行機能障害への介入の根拠は限られること）
+  uncertainty: 出典内の位置：主出典の遂行機能障害の治療に関する推奨（メタ認知方略訓練が実践標準。問題解決・目標管理の定式化された進め方と日常生活への当てはめを含む）。推奨文の内容は ASHA のエビデンスマップでも照合した（2026-12-07）。主出典の実践標準は主として外傷性脳損傷後の知見に基づくため、脳卒中後にそのまま当てはめる範囲には限界があり、SRC-7645 では脳卒中後の遂行機能への根拠は限られるとされている点を併記した。遂行機能障害への対応の総論は RB-011 に置き、本カードは作業療法の個別対応に限る。日課の構造化そのものを直接に述べた本文は今回確かめた範囲では限られたため、主張は外的な手がかりと目標管理の組み合わせの範囲に寄せた。国家試験の問題と正答は点に数えていない。
+  curriculum:
+    kokushi: OT国試R6 専門分野 IV 作業療法治療学 7 疾患、障害
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-07'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-07'
+    by: claude-code
+    change: 取り込み：raw/OT3_occupational_therapy.md から（新形式。legal_basis・source_class は原本の値）
