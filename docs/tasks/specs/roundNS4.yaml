@@ -1,0 +1,16 @@
+# 受け入れ検査（scripts/accept_round.py）が読む仕様。依頼文は docs/tasks/round_NS4_request.md
+round: NS4
+name: 看護 第4陣
+id_start:
+  "AD": 17
+  "AG": 12
+  "CD": 12
+  "MA": 12
+  "SW": 15
+src_range:
+- 8200
+- 8299
+target_cards:
+- 4
+- 11
+targets: []

@@ -1,0 +1,19 @@
+# 受け入れ検査（scripts/accept_round.py）が読む仕様。依頼文は docs/tasks/round_AK4_request.md
+round: AK4
+name: 鍼灸・あはき共通 第4陣
+id_start:
+  "AK": 6
+  "EL": 21
+  "KB": 14
+  "KK": 7
+  "KY": 8
+  "LG": 7
+  "SF": 10
+  "TU": 24
+src_range:
+- 8300
+- 8399
+target_cards:
+- 15
+- 32
+targets: []
