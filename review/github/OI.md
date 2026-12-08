@@ -2,7 +2,7 @@
 
 [← 一覧に戻る](README.md)　更新：2026-12-08
 
-全 8 件のうち、監修済み 0 件。
+全 9 件のうち、監修済み 0 件。
 
 ## IADL評価
 
@@ -16,7 +16,16 @@
 - 出題基準：OT国試R6 専門分野 作業療法評価学 活動、参加　コアカリ：－
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20OI-001&card_id=OI-001&version=302e3ded2e)　（版 `302e3ded2e`）
 
-**[ここまでの 1 件（OI-001）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20OI-001&cards=OI-001%20302e3ded2e)**
+### OI-011　下書き（出典の照合前）
+
+> Frenchay Activities Index（FAI）は、生活行為の広がりを頻度の面から測る評価で、食事の支度、食後の片付け、洗濯、軽い家事と重い家事、近所での買い物、社交的な外出、外での歩行、趣味、乗り物の利用、外出やドライブ、庭仕事、家の維持、読書、仕事の15項目について、最近3か月または6か月の実施頻度を面接でたずね、各項目を0点から3点で評定する。基本的なADLよりも、応用的な日常生活活動と社会参加の頻度を捉える尺度である。
+
+- 条件：region: 日本／対象: 作業療法士・理学療法士の学生
+- 不確実性：出典内の位置：Methods（FAI は15項目の質問紙で、面接により3か月または6か月の活動頻度を0〜3点で評定する）と Introduction（買い物、食事の支度、外での歩行、趣味などの項目を含む応用的ADLの評価）。原版（Holbrook & Skilbeck 1983）は抄録の範囲で確認し、項目の列挙は尺度の公表票でも照合した。
+- 出典：Yamada M, Teranishi T, Suzuki M, Ohtsuka K, Ito M, Maeda A, Kanada Y. Examination of the lifestyle of head injury patients using the Frenchay Activities Index. Fujita Medical Journal. 2023;9(4):282-287　[DOI 10.20407/fmj.2022-036](https://doi.org/10.20407/fmj.2022-036)　[PMID 38077959](https://pubmed.ncbi.nlm.nih.gov/38077959/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20OI-011&card_id=OI-011&version=0529cefdcb)　（版 `0529cefdcb`）
+
+**[ここまでの 2 件（OI-001〜OI-011）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20OI-001%E3%80%9COI-011&cards=OI-001%20302e3ded2e%0AOI-011%200529cefdcb)**
 
 ---
 

@@ -456,3 +456,38 @@
   - date: '2026-12-02'
     by: claude-code
     change: 取り込み：raw/EB013_ai_screening_20261202.md から（新形式。legal_basis・source_class は原本の値）
+- id: EB-014
+  domain: EB
+  subdomain: 疫学指標（相対危険度）
+  assertion:
+    plain_statement_ja: 相対危険度（リスク比）は、ある曝露を受けた群の罹患率（リスク）を、曝露を受けていない群の罹患率で割った比である。相対危険度が1であれば両群のリスクは等しく、1より大きければ曝露群のリスクが高く、1より小さければ曝露群のリスクが低いことを示す。両群の罹患率が直接得られるコホート研究などで算出できる指標であり、関連の強さを表す基本的なものさしである。
+    condition:
+      region: 日本
+      study: 米国CDCの疫学教材「Principles of Epidemiology in Public Health Practice」第3版 Lesson 3
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-8704
+    source: 'Centers for Disease Control and Prevention. Principles of Epidemiology in Public Health Practice, Third Edition. Lesson 3: Measures of Risk（Section 5: Measures of Association）'
+    doi: null
+    pmid: null
+    pmcid: null
+    url: https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson3/section5.html
+    source_license: 米国政府著作物（17 U.S.C. §105により著作権の対象とならない）
+    legal_basis: B
+    source_class: GOV_US
+    corroboration: SRC-8700（第120回医師国家試験）による
+  uncertainty: 3点のうち2点までを確認した。(1) 主出典 SRC-8704 の本文（Lesson 3, Section 5）で、リスク比（相対危険度）は一方の群のリスク（罹患割合）を他方の群のリスクで割ったものであること、1.0は両群のリスクが等しいこと、1.0より大きい場合は分子の群（通常は曝露群）のリスクが高いことを確認した。(2) 国家試験：SRC-8700（第120回医師国家試験 B問題第17問。相対危険度の定義を問う問題）で裏づけた。問題文・選択肢の文は写していない。本回に採点除外・正答の訂正の公表はなく、同問は通常採点である。国試は主出典にせず裏づけの1点としてのみ使う。3点目は登録時に追加する。米国政府著作物の legal_basis・source_class の置き方は本試行の判断（C・OPEN）で、登録時にマスターの既存のCDC出典の扱いとそろえてほしい。kokushi は登録時に医師国家試験出題基準で照合する。
+  curriculum:
+    core_curriculum: null
+    kokushi: null
+  publication_info:
+    created: '2026-12-08'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1Ma_physician_ingest.md から（新形式。legal_basis・source_class は原本の値）

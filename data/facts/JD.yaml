@@ -278,3 +278,38 @@
   - date: '2026-12-08'
     by: claude-code
     change: 取り込み：raw/HOLD1a_judo_ingest.md から（新形式。legal_basis・source_class は原本の値）
+- id: JD-009
+  domain: JD
+  subdomain: 評価・記録
+  assertion:
+    plain_statement_ja: 施術録などの経過記録の形式の一つに SOAP がある。S は主観的情報（患者が訴える症状や経過）、O は客観的情報（診察や検査で得られた所見）、A は評価（主観的情報と客観的情報を合わせた判断）、P は計画（今後の施術や対応の方針）を記録する欄である。問題指向型の記録の考え方に基づく形式で、情報をこの順に整理することで、記録が判断の過程をたどれる形になる。
+    condition:
+      region: 日本
+      対象: 柔道整復師の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-8608
+    source: Lenert LA. Toward Medical Documentation That Enhances Situational Awareness Learning. AMIA Annu Symp Proc. 2016:763-771（2017年公表）
+    doi: null
+    pmid: '28269872'
+    pmcid: PMC5333306
+    url: null
+    source_license: Open Access（verbatim copying and redistribution permitted）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: SRC-8609（Sapkota B、2022。地域薬局での記録に同じ4要素の SOAP を用いる研究）、SRC-8600（国家試験 第34回 午後 問68。O が客観的情報を指すこと）
+  uncertainty: Lenert（2017、SRC-8608）は SOAP を主観的・客観的・評価・計画の枠組みとして概説し、主観的情報は患者の経験に由来する情報、評価は主観と客観の統合による判断と述べる。A が評価を指すことは国家試験 第32回 午後 問70でも確認できる（JD-004 の uncertainty 参照）。第34回 午後 問68の採点上の取扱いはない。
+  curriculum:
+    kokushi: 柔道整復師国試2022 柔道整復理論 総論10 評価・施術録
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-08'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1a_exam_facts_ingest.md から（新形式。legal_basis・source_class は原本の値）

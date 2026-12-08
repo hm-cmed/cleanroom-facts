@@ -1245,3 +1245,38 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-4895 の区分の訂正にあわせて provenance.source_class を UNKNOWN から RESTRICTED にした。三原の承認（2026-11-11）による
+- id: PL-034
+  domain: PL
+  subdomain: 睡眠時無呼吸症候群の関連疾患
+  assertion:
+    plain_statement_ja: 睡眠時無呼吸症候群は、高血圧、2型糖尿病、冠動脈疾患、脳卒中、心不全、心房細動などの疾患と関連し、これらを合併しやすい。関連疾患（合併症）の存在は診断の手がかりにもなり、国際的な診断基準では、眠気などの症状がある場合に加えて、これらの合併症がある場合も、睡眠検査で呼吸イベントの頻度が基準を満たせば診断に至る枠組みになっている。
+    condition:
+      region: 日本
+      study: 日本呼吸器学会ほか「睡眠時無呼吸症候群（SAS）の診療ガイドライン2020」
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-495
+    source: 日本呼吸器学会・厚生労働科学研究費補助金難治性疾患政策研究事業「難治性呼吸器疾患・肺高血圧症に関する調査研究」班（監修）. 睡眠時無呼吸症候群（SAS）の診療ガイドライン2020
+    doi: null
+    pmid: null
+    pmcid: null
+    url: https://www.jrs.or.jp/publication/file/guidelines_sas2020.pdf
+    source_license: 取得範囲に著作権表示なし（学会の著作物と考えられる）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: SRC-8706（Platon AL, et al. Medicina (Kaunas). 2023;59(8):1459。ICSD-3の診断基準の再掲として、合併症に高血圧・冠動脈疾患・脳卒中・心不全・心房細動・2型糖尿病が挙がること）および SRC-8700（第120回医師国家試験）による
+  uncertainty: 3点の分担は次のとおり。(1) 主出典 SRC-495 は既存カード（PL-019〜024ほか）が睡眠時無呼吸症候群の診断・治療の主出典として使っているガイドラインで、本カードの関連疾患の範囲はその合併症の扱いに沿う。個別の関連疾患ごとの本文の文言は、登録時にガイドライン本文で再確認してほしい。(2) SRC-8706 の本文で、合併症として高血圧・冠動脈疾患・脳卒中・心不全・心房細動・2型糖尿病が並ぶことが独立に一致した。(3) 国家試験：SRC-8700（第120回医師国家試験 A問題第4問。睡眠時無呼吸と関連する疾患を問う問題で、肥大型心筋症は関連疾患に当たらないことが正答の前提）で、高血圧・糖尿病・脳卒中・心房細動との関連を裏づけた。問題文・選択肢の文は写していない。本回に採点除外・正答の訂正の公表はなく、同問は通常採点である。国試は主出典にせず裏づけの1点としてのみ使う。主張文には正の関連だけを書き、「関連しない疾患」の列挙はしていない。kokushi は登録時に医師国家試験出題基準で照合する。
+  curriculum:
+    core_curriculum: null
+    kokushi: null
+  publication_info:
+    created: '2026-12-08'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1Ma_physician_ingest.md から（新形式。legal_basis・source_class は原本の値）

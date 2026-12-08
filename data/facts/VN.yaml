@@ -418,3 +418,38 @@
   - date: '2026-12-08'
     by: claude-code
     change: 取り込み：raw/HOLD1d_orthoptics_rehab_nursing_ingest.md から（新形式。legal_basis・source_class は原本の値）
+- id: VN-013
+  domain: VN
+  subdomain: 中心フリッカ値に影響する因子
+  assertion:
+    plain_statement_ja: 中心フリッカ値（臨界フリッカ値、CFF）は、刺激の条件と測る人の状態の両方で変わる。刺激光の平均的な明るさが高いほど値は高くなり、加齢では値が下がり、疲労や覚醒の状態でも値が変動する。加齢による低下の一部は、網膜に届く光の量（網膜照度）の低下による。瞳孔の大きさや中間透光体の混濁も、網膜照度を変えることを通じて値に影響しうる。一方、軽度の近視のような軽微な屈折異常そのものは、CFF 値を左右する主な因子とはされていない。CFF の定義と視神経障害での読み方は VN-005 が担う。
+    condition:
+      region: 日本
+      対象: 視能訓練士の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-8681
+    source: 'Mankowska ND, Marcinkowska AB, Waskow M, Sharma RI, Kot J, Winklewski PJ. Critical Flicker Fusion Frequency: A Narrative Review. Medicina. 2021;57(10):1096'
+    doi: 10.3390/medicina57101096
+    pmid: '34684133'
+    pmcid: PMC8537539
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8537539/
+    source_license: Creative Commons Attribution (CC BY) license（CC BY 4.0、PMC の表示）
+    legal_basis: B
+    source_class: OPEN
+    corroboration: SRC-8682（Muth ら 2023。CFF の交絡因子の総説で、加齢で CFF が下がることの一部は網膜照度の低下によるとし、参加者特性・光学的因子などを交絡因子に分類する）、SRC-6574（第56回視能訓練士国家試験。午前第41問＝CFF 値に影響しないものとして軽度近視を問う）
+  uncertainty: 確認の内訳：論文2点（SRC-8681 の本文＝CFF は刺激の平均照度と、年齢・疲労などの個人内因子に依存する。SRC-8682 の本文＝交絡因子の分類と、加齢による低下の一部は網膜照度の低下によるという説明）と国家試験1点（SRC-6574、第56回午前第41問）の一致を確かめた。留保：SRC-8682 は、眼疾患を対象とする研究の文脈では屈折異常や中間透光体の混濁が CFF の変化の原因になりうることも挙げており、「軽度の近視は影響しない」は軽微な屈折異常に限った前提として読む。第56回の採点除外は午前第1問・午前第37問のみで午前第41問は含まれず、正答の訂正の公表もない。
+  curriculum:
+    kokushi: 視能訓練士国試R9 Ⅵ 視能検査（中心フリッカ検査、変視症の検査）
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-08'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1a_exam_facts_ingest.md から（新形式。legal_basis・source_class は原本の値）

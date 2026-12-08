@@ -2,7 +2,7 @@
 
 [← 一覧に戻る](README.md)　更新：2026-12-08
 
-全 9 件のうち、監修済み 0 件。
+全 10 件のうち、監修済み 0 件。
 
 ## 関節可動域測定
 
@@ -139,6 +139,21 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AS-012&card_id=AS-012&version=02a0346ba6)　（版 `02a0346ba6`）
 
 **[ここまでの 1 件（AS-012）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20AS-012&cards=AS-012%2002a0346ba6)**
+
+---
+
+## 脳卒中の評価
+
+### AS-013　下書き（出典の照合前）
+
+> NIHSS（National Institutes of Health Stroke Scale）は、脳卒中の重症度を測る15項目の評価尺度である。項目は、意識水準、眼球運動、視野、顔面運動、腕と脚の筋力、感覚、協調運動に加えて、言語、発話、無視といった高次脳機能に関わる領域を含む。各項目を順序尺度で採点し、合計は0点から42点で、点数が高いほど重症である。
+
+- 条件：region: 日本／対象: 理学療法士・作業療法士の学生
+- 不確実性：出典内の位置：Description の段落（15項目であること、含まれる領域の列挙、合計0〜42点）。日本語版 NIHSS の運用や、項目ごとの採点基準の細部は扱っていない。
+- 出典：Kwah LK, Diong J. National Institutes of Health Stroke Scale (NIHSS). Journal of Physiotherapy. 2014;60(1):61　[DOI 10.1016/j.jphys.2013.12.012](https://doi.org/10.1016/j.jphys.2013.12.012)　[PMID 24856948](https://pubmed.ncbi.nlm.nih.gov/24856948/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AS-013&card_id=AS-013&version=cebb813363)　（版 `cebb813363`）
+
+**[ここまでの 1 件（AS-013）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20AS-013&cards=AS-013%20cebb813363)**
 
 ---
 

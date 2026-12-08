@@ -1,0 +1,19 @@
+# 受け入れ検査の仕様。医師国家試験分（依頼外の追加試行。枠組みは round_KQ1_request.md）
+round: KQ1M
+name: 国家試験の公開問題から事実票（医師国家試験の追加試行）
+id_start:
+  "PL": 34
+  "LC": 56
+  "ES": 96
+  "HV": 27
+  "ME": 125
+  "EB": 14
+  "NX": 18
+  "MY": 7
+src_range:
+- 8700
+- 8799
+target_cards:
+- 1
+- 20
+targets: []

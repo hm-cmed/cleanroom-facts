@@ -2,7 +2,7 @@
 
 [← 一覧に戻る](README.md)　更新：2026-12-08
 
-全 13 件のうち、監修済み 0 件。
+全 14 件のうち、監修済み 0 件。
 
 ## EBMの基礎
 
@@ -142,6 +142,21 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-012&card_id=EB-012&version=a7c7381056)　（版 `a7c7381056`）
 
 **[ここまでの 2 件（EB-011〜EB-012）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20EB-011%E3%80%9CEB-012&cards=EB-011%2001c79bb999%0AEB-012%20a7c7381056)**
+
+---
+
+## 疫学指標（相対危険度）
+
+### EB-014　下書き（出典の照合前）
+
+> 相対危険度（リスク比）は、ある曝露を受けた群の罹患率（リスク）を、曝露を受けていない群の罹患率で割った比である。相対危険度が1であれば両群のリスクは等しく、1より大きければ曝露群のリスクが高く、1より小さければ曝露群のリスクが低いことを示す。両群の罹患率が直接得られるコホート研究などで算出できる指標であり、関連の強さを表す基本的なものさしである。
+
+- 条件：region: 日本／study: 米国CDCの疫学教材「Principles of Epidemiology in Public Health Practice」第3版 Lesson 3
+- 不確実性：3点のうち2点までを確認した。(1) 主出典 SRC-8704 の本文（Lesson 3, Section 5）で、リスク比（相対危険度）は一方の群のリスク（罹患割合）を他方の群のリスクで割ったものであること、1.0は両群のリスクが等しいこと、1.0より大きい場合は分子の群（通常は曝露群）のリスクが高いことを確認した。(2) 国家試験：SRC-8700（第120回医師国家試験 B問題第17問。相対危険度の定義を問う問題）で裏づけた。問題文・選択肢の文は写していない。本回に採点除外・正答の訂正の公表はなく、同問は通常採点である。国試は主出典にせず裏づけの1点としてのみ使う。3点目は登録時に追加する。米国政府著作物の legal_basis・source_class の置き方は本試行の判断（C・OPEN）で、登録時にマスターの既存のCDC出典の扱いとそろえてほしい。kokushi は登録時に医師国家試験出題基準で照合する。
+- 出典：Centers for Disease Control and Prevention. Principles of Epidemiology in Public Health Practice, Third Edition. Lesson 3: Measures of Risk（Section 5: Measures of Association）　[リンク](https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson3/section5.html)（区分 GOV_US）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-014&card_id=EB-014&version=560c02718d)　（版 `560c02718d`）
+
+**[ここまでの 1 件（EB-014）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20EB-014&cards=EB-014%20560c02718d)**
 
 ---
 

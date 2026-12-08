@@ -278,3 +278,38 @@
   - date: '2026-12-08'
     by: claude-code
     change: 取り込み：raw/HOLD1b_anma_ingest.md から（新形式。legal_basis・source_class は原本の値）
+- id: AZ-010
+  domain: AZ
+  subdomain: 体性-内臓反射（体性自律反射）
+  assertion:
+    plain_statement_ja: 体表や筋などの体性組織への刺激が、自律神経を介して内臓の働きに反射性の変化を引き起こす現象を、体性-内臓反射（体性自律反射）という。動物実験では、腹部の皮膚への機械的な刺激で胃の交感神経の活動が高まり、胃の運動が抑えられることが示されており、この胃運動の抑制は脊髄を介する反射で、内臓神経を切断すると消失する。あん摩・マッサージ・指圧や鍼灸の作用の説明では、体性感覚の刺激が自律神経の経路を通じて消化管の運動などの内臓機能を調節するという、この反射の枠組みが用いられる。
+    condition:
+      region: 日本
+      対象: あん摩マッサージ指圧師の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-8632
+    source: Kametani H, Sato A, Sato Y, Simpson A. Neural mechanisms of reflex facilitation and inhibition of gastric motility to stimulation of various skin areas in rats. J Physiol. 1979;294:407-418
+    doi: 10.1113/jphysiol.1979.sp012937
+    pmid: '512950'
+    pmcid: PMC1280564
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC1280564/
+    source_license: © The Physiological Society 1979（PMC 収載）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: SRC-8633（Ma 2020。体性-自律反射の総説。体表の刺激が自律神経の経路を介して消化管運動などの内臓機能を調節するという枠組み）、SRC-8630（第34回あん摩マッサージ指圧師国家試験）
+  uncertainty: 3点の内訳：(1) 論文＝SRC-8632（Kametani・Sato ら 1979。腹部の皮膚への刺激で胃の交感神経の遠心性活動が増し胃運動が抑えられること、この抑制が脊髄反射で内臓神経の切断により消失することを、PMC 全文で確認した）。(2) 論文（独立した系統）＝SRC-8633（Ma 2020。体性-自律反射の総説で、Sato らの研究系統とは独立した著者による。PMC 全文で確認した）。(3) 国家試験＝SRC-8630 第34回午後 Q157（腹部の皮膚刺激で胃運動が抑制される反射の分類）。欠番候補 AZ-003（反射の整理）は反射の種類全体を扱うもので、本カードはそのうち体性-内臓反射に限った部分的なカードであり、AZ-003 そのものを置き換えるものではない。胃運動の抑制の知見はラットの動物実験によるもので、ヒトでの施術の効果を主張するものではない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-08'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1a_exam_facts_ingest.md から（新形式。legal_basis・source_class は原本の値）

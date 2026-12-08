@@ -278,3 +278,38 @@
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/OT3_occupational_therapy.md から（新形式。legal_basis・source_class は原本の値）
+- id: OI-011
+  domain: OI
+  subdomain: IADL評価
+  assertion:
+    plain_statement_ja: Frenchay Activities Index（FAI）は、生活行為の広がりを頻度の面から測る評価で、食事の支度、食後の片付け、洗濯、軽い家事と重い家事、近所での買い物、社交的な外出、外での歩行、趣味、乗り物の利用、外出やドライブ、庭仕事、家の維持、読書、仕事の15項目について、最近3か月または6か月の実施頻度を面接でたずね、各項目を0点から3点で評定する。基本的なADLよりも、応用的な日常生活活動と社会参加の頻度を捉える尺度である。
+    condition:
+      region: 日本
+      対象: 作業療法士・理学療法士の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-8549
+    source: Yamada M, Teranishi T, Suzuki M, Ohtsuka K, Ito M, Maeda A, Kanada Y. Examination of the lifestyle of head injury patients using the Frenchay Activities Index. Fujita Medical Journal. 2023;9(4):282-287
+    doi: 10.20407/fmj.2022-036
+    pmid: '38077959'
+    pmcid: PMC10701225
+    url: https://fujita-hu.repo.nii.ac.jp/record/2000031/files/fmj_9_4_282_287.pdf
+    source_license: CC BY（本文に Creative Commons Attribution License の表示）
+    legal_basis: B
+    source_class: OPEN
+    corroboration: SRC-8541（第61回作業療法士国家試験 午後25。FAI が IADL の評価法であることを確認。同じ問題で挙がる老研式活動能力指標は既存の OI-002）
+  uncertainty: 出典内の位置：Methods（FAI は15項目の質問紙で、面接により3か月または6か月の活動頻度を0〜3点で評定する）と Introduction（買い物、食事の支度、外での歩行、趣味などの項目を含む応用的ADLの評価）。原版（Holbrook & Skilbeck 1983）は抄録の範囲で確認し、項目の列挙は尺度の公表票でも照合した。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-08'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1a_exam_facts_ingest.md から（新形式。legal_basis・source_class は原本の値）

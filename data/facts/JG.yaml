@@ -350,3 +350,38 @@
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/JT3_judo_therapy.md から（新形式。legal_basis・source_class は原本の値）
+- id: JG-011
+  domain: JG
+  subdomain: 静脈血栓塞栓症の警告所見と紹介判断
+  assertion:
+    plain_statement_ja: 長時間足を動かさずに同じ姿勢でいること（車の中で寝泊まりする場合など）は、深部静脈に血栓ができやすくなる条件である。深部静脈血栓症では下肢の発赤・腫脹・痛みがみられ、血栓の一部が肺の血管を閉塞する肺塞栓症では、歩行時の息切れや胸の痛み、一時的な意識消失などが起こり、生命の危険を生じることがある。予防には、長時間同じ姿勢を避けること、足を動かす運動を行うこと、適度な水分を取ることが勧められる。片側の足のむくみや痛み、息切れ、胸の痛みが出た場合は、早急に医療機関の受診につなげる。
+    condition:
+      region: 日本
+      対象: 柔道整復師の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-8607
+    source: 厚生労働省. 深部静脈血栓症/肺塞栓症（いわゆるエコノミークラス症候群）の予防Q＆A（一般の方々のために）改訂版（厚生労働省厚生労働科学研究事業 血液凝固異常症研究班作成、厚生労働省ホームページ公表）
+    doi: null
+    pmid: null
+    pmcid: null
+    url: null
+    source_license: 政府標準利用規約（厚生労働省ホームページ）
+    legal_basis: B
+    source_class: GOV_JP
+    corroboration: SRC-8600（国家試験 第34回 午後 問103。車内生活の後に下肢の痛みと腫れ、胸の痛みなどが生じた症例でエコノミークラス症候群を考えること）
+  uncertainty: 厚生労働省の予防Q＆A（SRC-8607）の本文で、発症の条件、症状、予防、疑われる場合の対応を確認した。第34回 午後 問103の採点上の取扱いはない。
+  curriculum:
+    kokushi: 柔道整復師国試2022 一般臨床医学／整形外科学（総論）
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-08'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1a_exam_facts_ingest.md から（新形式。legal_basis・source_class は原本の値）

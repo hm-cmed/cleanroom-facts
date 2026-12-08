@@ -2,7 +2,7 @@
 
 [← 一覧に戻る](README.md)　更新：2026-12-08
 
-全 8 件のうち、監修済み 0 件。
+全 9 件のうち、監修済み 0 件。
 
 ## 両眼視の成立条件と Panum の融像感覚圏
 
@@ -133,6 +133,23 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VF-009&card_id=VF-009&version=156dade27a)　（版 `156dade27a`）
 
 **[ここまでの 1 件（VF-009）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20VF-009&cards=VF-009%20156dade27a)**
+
+---
+
+## 縮瞳薬ピロカルピンの作用と閉塞隅角緑内障への使用
+
+### VF-010　下書き（出典の照合前）
+
+> ピロカルピンは副交感神経作動薬で、瞳孔括約筋に働いて瞳孔を縮小させる（縮瞳）。あわせて房水の流出を促して眼圧を下げる働きがあるため、閉塞隅角緑内障の治療に点眼で用いられる。抗コリン作用で瞳孔を散大させる散瞳薬・調節麻痺薬とは反対の作用を持つ薬として位置づけられる。なお、ピロカルピン自体が水晶体と虹彩の隔膜を前方へ押し出して閉塞隅角発作を誘発することもある。
+
+- 条件：region: 日本／対象: 視能訓練士の学生
+- よくある誤解：ピロカルピンを散瞳薬の一種と混同しがちだが、ピロカルピンは瞳孔を縮小させる縮瞳薬である。
+- 不確実性：主出典の本文（Cholinergic agents の節）で、ピロカルピンは副交感神経作動薬として縮瞳を起こし、閉塞隅角緑内障の治療にその縮瞳作用で用いられ、房水流出を促して眼圧を下げること、およびピロカルピン自体が水晶体・虹彩隔膜の前方移動によって発作を誘発しうることを確認した。国内ではピロカルピン塩酸塩の点眼液が緑内障の治療薬として承認され、保険適用されている（添付文書は根拠に数えていない）。第56回の採点除外は午前第1問・午前第37問のみで午後第28問は含まれず、正答の訂正の公表もない（厚生労働省の合格発表で確認）。散瞳薬・調節麻痺薬の一般論は VF-004 が担う。
+- 出典：Ah-Kee EY, Egong E, Shafi A, Lim LT, Li Yim J. A review of drug-induced acute angle closure glaucoma for non-ophthalmologists. Qatar Med J. 2015;2015(1):6　[DOI 10.5339/qmj.2015.6](https://doi.org/10.5339/qmj.2015.6)　[PMID 26535174](https://pubmed.ncbi.nlm.nih.gov/26535174/)（区分 OPEN）
+- 出題基準：視能訓練士国試R9 III 眼薬理学　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VF-010&card_id=VF-010&version=6887fb0126)　（版 `6887fb0126`）
+
+**[ここまでの 1 件（VF-010）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20VF-010&cards=VF-010%206887fb0126)**
 
 ---
 

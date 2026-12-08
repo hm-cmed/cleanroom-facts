@@ -223,3 +223,38 @@
   - date: '2026-11-01'
     by: claude-code
     change: 提案F：uncertainty の末尾に承認状況の再点検の結果を追記（主張文は変えていない。三原の承認）
+- id: MY-007
+  domain: MY
+  subdomain: 結核の標準治療
+  assertion:
+    plain_statement_ja: 肺結核の標準治療は、複数の抗結核薬を組み合わせる多剤併用療法であり、治療の開始時はイソニアジド、リファンピシン、ピラジナミドにエタンブトール（またはストレプトマイシン）を加えた4剤を2か月間、その後はイソニアジドとリファンピシンの2剤を4か月間、合わせて6か月間投与する進め方が標準とされる。単一の薬剤だけで治療すると薬剤耐性菌が現れやすいため、単剤治療は行わず、決められた組合せと期間を守って治療する。
+    condition:
+      region: 日本
+      study: 結核医療の基準（平成21年厚生労働省告示第16号、令和3年一部改正時点）
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-364
+    source: 厚生労働省健康局結核感染症課長. 「結核医療の基準」の一部改正について（健感発1018第1号、令和3年10月18日）。新旧対照（結核医療の基準：平成21年厚生労働省告示第16号）を含む
+    doi: null
+    pmid: null
+    pmcid: null
+    url: https://www.mhlw.go.jp/content/000844766.pdf
+    source_license: 政府標準利用規約（第2.0版）に準拠する厚生労働省のコンテンツ。告示の内容は著作権法第13条により権利の目的とならない
+    legal_basis: B
+    source_class: GOV_JP
+    corroboration: SRC-8700（第120回医師国家試験）による
+  uncertainty: 3点のうち2点までを確認した。(1) 主出典 SRC-364 は国の定める「結核医療の基準」（告示）で、標準治療の薬剤の組合せと期間（開始時4剤2か月、その後2剤4か月）はこの基準の定める進め方である。個別の用法・用量の数値は主張文に入れていない。(2) 国家試験：SRC-8700（第120回医師国家試験 B問題第23問。結核治療の原則を問う問題で、多剤併用が正答の前提）で裏づけた。問題文・選択肢の文は写していない。本回に採点除外・正答の訂正の公表はなく、同問は通常採点である。国試は主出典にせず裏づけの1点としてのみ使う。3点目は登録時に追加する（例：日本結核・非結核性抗酸菌症学会の診療ガイドライン）。薬剤名のあるカードとしての注記：イソニアジド・リファンピシン・ピラジナミド・エタンブトール・ストレプトマイシンはいずれも国内で承認され保険適用がある抗結核薬である。なお SRC-364 の legal_basis は出典マスターの値（B）にそろえたが、取り込み済みの既存カードには C と記録しているものがあり、登録時に統一の要否を確認してほしい。kokushi は登録時に医師国家試験出題基準で照合する。
+  curriculum:
+    core_curriculum: null
+    kokushi: null
+  publication_info:
+    created: '2026-12-08'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1Ma_physician_ingest.md から（新形式。legal_basis・source_class は原本の値）

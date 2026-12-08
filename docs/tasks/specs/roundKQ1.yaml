@@ -1,0 +1,37 @@
+# 受け入れ検査（scripts/accept_round.py）が読む仕様。依頼文は docs/tasks/round_KQ1_request.md
+round: KQ1
+name: 国家試験の公開問題から事実票（新しい8職種の横断試行）
+id_start:
+  "PP": 8
+  "SW": 16
+  "NA": 12
+  "AD": 22
+  "CD": 13
+  "AS": 13
+  "CP": 9
+  "ON": 12
+  "OI": 11
+  "OU": 10
+  "RB": 19
+  "JU": 7
+  "JM": 5
+  "JD": 9
+  "JL": 13
+  "JB": 7
+  "JH": 7
+  "JG": 11
+  "AZ": 10
+  "TU": 38
+  "KK": 8
+  "VF": 10
+  "VN": 13
+  "VB": 12
+  "VT": 13
+  "LW": 10
+src_range:
+- 8500
+- 8699
+target_cards:
+- 1
+- 60
+targets: []

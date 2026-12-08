@@ -2,7 +2,7 @@
 
 [← 一覧に戻る](README.md)　更新：2026-12-08
 
-全 10 件のうち、監修済み 0 件。
+全 11 件のうち、監修済み 0 件。
 
 ## 半側空間無視の評価
 
@@ -161,6 +161,21 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ON-011&card_id=ON-011&version=f86c99b9c9)　（版 `f86c99b9c9`）
 
 **[ここまでの 1 件（ON-011）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20ON-011&cards=ON-011%20f86c99b9c9)**
+
+---
+
+## 失語症
+
+### ON-012　下書き（出典の照合前）
+
+> 失語症の古典的な分類は、発話の流暢さ、言語理解、復唱の3つの軸の組み合わせで型を分ける。伝導失語は、発話が流暢で言語理解が保たれる一方、復唱の障害が目立つ型である。運動性（Broca）失語は発話が非流暢で、言語理解は比較的保たれるが復唱は障害される。感覚性（Wernicke）失語は発話が流暢だが、言語理解と復唱が障害される。
+
+- 条件：region: 日本／対象: 作業療法士・理学療法士の学生
+- 不確実性：出典内の位置：Discussion の Table 1（型ごとの流暢さ・理解・復唱の対応）と、伝導失語の説明文。分類は古典的な枠組みによるもので、病巣部位との対応には個人差がある。主出典は症例報告に付随する総説部分であり、分類表の内容に限って用いた。
+- 出典：Ananth G, Cuddapah GV, Shukla A, Shighakolli R. An Atypical Presentation of Motor Aphasia: A Case Report and Review of Literature. Cureus. 2021;13(11):e19495　[DOI 10.7759/cureus.19495](https://doi.org/10.7759/cureus.19495)　[PMID 34912635](https://pubmed.ncbi.nlm.nih.gov/34912635/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ON-012&card_id=ON-012&version=a4cec7d516)　（版 `a4cec7d516`）
+
+**[ここまでの 1 件（ON-012）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20ON-012&cards=ON-012%20a4cec7d516)**
 
 ---
 

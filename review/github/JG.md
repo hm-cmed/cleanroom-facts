@@ -2,7 +2,7 @@
 
 [← 一覧に戻る](README.md)　更新：2026-12-08
 
-全 10 件のうち、監修済み 0 件。
+全 11 件のうち、監修済み 0 件。
 
 ## 骨腫瘍の警告所見と紹介判断
 
@@ -161,6 +161,22 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20JG-010&card_id=JG-010&version=002419243e)　（版 `002419243e`）
 
 **[ここまでの 1 件（JG-010）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20JG-010&cards=JG-010%20002419243e)**
+
+---
+
+## 静脈血栓塞栓症の警告所見と紹介判断
+
+### JG-011　下書き（出典の照合前）
+
+> 長時間足を動かさずに同じ姿勢でいること（車の中で寝泊まりする場合など）は、深部静脈に血栓ができやすくなる条件である。深部静脈血栓症では下肢の発赤・腫脹・痛みがみられ、血栓の一部が肺の血管を閉塞する肺塞栓症では、歩行時の息切れや胸の痛み、一時的な意識消失などが起こり、生命の危険を生じることがある。予防には、長時間同じ姿勢を避けること、足を動かす運動を行うこと、適度な水分を取ることが勧められる。片側の足のむくみや痛み、息切れ、胸の痛みが出た場合は、早急に医療機関の受診につなげる。
+
+- 条件：region: 日本／対象: 柔道整復師の学生
+- 不確実性：厚生労働省の予防Q＆A（SRC-8607）の本文で、発症の条件、症状、予防、疑われる場合の対応を確認した。第34回 午後 問103の採点上の取扱いはない。
+- 出典：厚生労働省. 深部静脈血栓症/肺塞栓症（いわゆるエコノミークラス症候群）の予防Q＆A（一般の方々のために）改訂版（厚生労働省厚生労働科学研究事業 血液凝固異常症研究班作成、厚生労働省ホームページ公表）（区分 GOV_JP）
+- 出題基準：柔道整復師国試2022 一般臨床医学／整形外科学（総論）　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20JG-011&card_id=JG-011&version=fe2a59846a)　（版 `fe2a59846a`）
+
+**[ここまでの 1 件（JG-011）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20JG-011&cards=JG-011%20fe2a59846a)**
 
 ---
 

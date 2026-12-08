@@ -404,3 +404,38 @@
   - date: '2026-12-08'
     by: claude-code
     change: 取り込み：raw/HOLD1a_judo_ingest.md から（新形式。legal_basis・source_class は原本の値）
+- id: JL-013
+  domain: JL
+  subdomain: 脱臼各論
+  assertion:
+    plain_statement_ja: 外傷性の肩関節前方脱臼では、前方関節唇の損傷（Bankart損傷）や上腕骨頭の Hill–Sachs 損傷を伴うことが多い。系統的レビューでは、Bankart損傷の割合は反復性脱臼で66%、初回脱臼で59%、Hill–Sachs損傷は反復性脱臼で85%、初回脱臼で71%とされ、いずれも反復性脱臼で高かった。関節窩側の骨性の Bankart 損傷などでは、初回脱臼と反復性脱臼で割合の差はみられなかった。
+    condition:
+      region: 日本
+      対象: 柔道整復師の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-8604
+    source: 'Rutgers C, Verweij LPE, Priester-Vink S, van Deurzen DFP, Maas M, van den Bekerom MPJ. Recurrence in traumatic anterior shoulder dislocations increases the prevalence of Hill–Sachs and Bankart lesions: a systematic review and meta-analysis. Knee Surg Sports Traumatol Arthrosc. 2022'
+    doi: 10.1007/s00167-021-06847-7
+    pmid: '34988633'
+    pmcid: PMC9165262
+    url: null
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: SRC-8600（国家試験 第34回 午前 問17。前方関節窩の損傷が烏口下脱臼の反復性の要因であること）
+  uncertainty: 割合は Rutgers ら（2022、SRC-8604。22研究・1920肩の系統的レビューとメタ解析）の本文で確認した。原著は研究間の異質性が大きいことへの注意を述べている。試験の前提にある「前方関節窩損傷」は関節唇・関節窩側の損傷を広く指す表現のため、カードでは原著で検証できる関節唇損傷を中心に書いた。第34回 午前 問17の採点上の取扱いはない。出典の巻・号・ページは登録時に原典で補うこと（未解決事項参照）。
+  curriculum:
+    kokushi: 柔道整復師国試2022 必修 定型的損傷／柔道整復理論 各論・脱臼
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-08'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1a_exam_facts_ingest.md から（新形式。legal_basis・source_class は原本の値）

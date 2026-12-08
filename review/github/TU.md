@@ -2,7 +2,7 @@
 
 [← 一覧に戻る](README.md)　更新：2026-12-08
 
-全 37 件のうち、監修済み 0 件。
+全 38 件のうち、監修済み 0 件。
 
 ## 肺兪（BL13）と背部兪穴の部位と気胸のリスク
 
@@ -583,6 +583,21 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20TU-003&card_id=TU-003&version=cc168b164c)　（版 `cc168b164c`）
 
 **[ここまでの 1 件（TU-003）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20TU-003&cards=TU-003%20cc168b164c)**
+
+---
+
+## 瘂門（GV15）の部位と刺鍼上の注意
+
+### TU-038　下書き（出典の照合前）
+
+> 瘂門（GV15）は督脈の経穴である。部位は、頸部の後面で、後正中線上、第2頸椎棘突起の上方の陥凹部に取る。風府（GV16）の下方0.5寸（骨度寸）に当たる。瘂門の深部には延髄が近接しているため、深く刺すと延髄を損傷する危険があり、経穴の中でも深刺による延髄損傷の危険が最も高いものの一つとされる。安全な刺入の深さは性別や体格によって異なることが MRI を用いた研究で示されており、刺入の方向と深さに特に注意する。
+
+- 条件：region: 日本／対象: はり師・きゅう師の学生
+- 不確実性：出典内の位置：WHO 標準の Governor Vessel の部、GV15 の項（211頁）で部位を確認した（第2頸椎棘突起の上方の陥凹部、後正中線。Note に、風府（GV16）の下方0.5寸に取ることがある）。延髄への近接と安全深度は SRC-8631（Park ら 2014。MRI で皮膚表面から脊髄硬膜までの距離を危険深度とし、その75％を安全深度として、性別・BMI などとの関連を検討した。PMC 全文で確認した）。後頸部の刺鍼で延髄の損傷に注意することは、SRC-6425 の後頸部に関する注意（TU-007 の照合記録）とも一致する。国家試験では SRC-6469 第34回午後 Q126 で、深刺により延髄損傷の危険性が最も高い経穴として問われた。主治は、3点を組めなかったため入れていない。
+- 出典：World Health Organization. WHO Standard Acupuncture Point Locations in the Western Pacific Region. Manila: WHO Regional Office for the Western Pacific; 2008（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20TU-038&card_id=TU-038&version=b94c12072f)　（版 `b94c12072f`）
+
+**[ここまでの 1 件（TU-038）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20TU-038&cards=TU-038%20b94c12072f)**
 
 ---
 

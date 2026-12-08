@@ -103,3 +103,73 @@
   - date: '2026-12-08'
     by: claude-code
     change: 取り込み：raw/HOLD1a_judo_ingest.md から（新形式。legal_basis・source_class は原本の値）
+- id: JH-007
+  domain: JH
+  subdomain: 後療法
+  assertion:
+    plain_statement_ja: 足関節外側靱帯損傷の後療法では、運動を中心としたリハビリテーションを行う。系統的レビューとメタ解析では、運動を中心としたリハビリテーションを行った群は、通常のケアと比べて12か月時点の再受傷の割合が低かった（オッズ比0.60）。ただし、運動の具体的な内容や量の最適な組み合わせは、まだ確立していない。
+    condition:
+      region: 日本
+      対象: 柔道整復師の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-8605
+    source: 'Wagemans J, Bleakley C, Taeymans J, Schurz AP, Kuppens K, Baur H, Vissers D. Exercise-based rehabilitation reduces reinjury following acute lateral ankle sprain: A systematic review update with meta-analysis. PLoS One. 2022;17(2):e0262023'
+    doi: 10.1371/journal.pone.0262023
+    pmid: '35134061'
+    pmcid: PMC8824326
+    url: null
+    source_license: CC BY（Creative Commons Attribution License）
+    legal_basis: B
+    source_class: OPEN
+    corroboration: SRC-8600（国家試験 第34回 午前 問37。後療法で腓骨筋群の強化を図ること）
+  uncertainty: Wagemans ら（2022、SRC-8605。無作為化試験14件・2182人の系統的レビューとメタ解析）の本文で、運動を中心としたリハビリテーションの再受傷予防（12か月、オッズ比0.60）と、最適な内容は未確立であることを確認した。腓骨筋群の強化は 第34回 午前 問37が後療法の要素として示すもので、系統的レビューは個別の運動要素の優劣を示していないため、主張は運動療法全体の範囲に書いた。後療法の進め方の順序そのもの（欠番候補 JH-001 の本来の題材）は、本カードでは扱っていない。第34回 午前 問37の採点上の取扱いはない。
+  curriculum:
+    kokushi: 柔道整復師国試2022 柔道整復理論 総論12 後療法
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-08'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1a_exam_facts_ingest.md から（新形式。legal_basis・source_class は原本の値）
+- id: JH-008
+  domain: JH
+  subdomain: 高齢者の外傷予防と運動指導
+  assertion:
+    plain_statement_ja: 骨粗鬆症のある人への運動指導では、筋力増強やバランス訓練、背筋の訓練などを勧める一方で、脊柱に負荷のかかる屈曲や回旋の運動は避けるよう指導する。体幹を強く前屈させる運動は適切ではなく、物の持ち上げ方などの日常生活では、股関節を蝶番のように使う脊柱を守る動かし方を教える。
+    condition:
+      region: 日本
+      対象: 柔道整復師の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-8606
+    source: 'Giangregorio LM, Papaioannou A, MacIntyre NJ, et al. Too Fit To Fracture: exercise recommendations for individuals with osteoporosis or osteoporotic vertebral fracture. Osteoporos Int. 2014;25(3):821-835'
+    doi: 10.1007/s00198-013-2523-2
+    pmid: '24281053'
+    pmcid: PMC5112023
+    url: null
+    source_license: © International Osteoporosis Foundation and National Osteoporosis Foundation（CC表示なし）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: SRC-8600（国家試験 第34回 午後 問70。骨粗鬆症患者の運動指導で体幹前屈運動が適切でないこと）
+  uncertainty: Giangregorio ら（2014、SRC-8606。Too Fit To Fracture の運動推奨）の本文で、負荷のかかる脊柱の屈曲・回旋を避けることと、脊柱を守る動作（ヒップヒンジなど）の指導が推奨の要点であることを確認した。第34回 午後 問70の採点上の取扱いはない。出典のライセンス表示は登録時に原典の表示で再確認すること（未解決事項参照）。
+  curriculum:
+    kokushi: 柔道整復師国試2022 柔道整復理論 総論15 高齢者の外傷予防
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-08'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1a_exam_facts_ingest.md から（新形式。legal_basis・source_class は原本の値）

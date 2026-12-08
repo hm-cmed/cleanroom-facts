@@ -2,7 +2,7 @@
 
 [← 一覧に戻る](README.md)　更新：2026-12-08
 
-全 7 件のうち、監修済み 0 件。
+全 8 件のうち、監修済み 0 件。
 
 ## 地域包括ケアと作業療法士
 
@@ -113,6 +113,21 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20OU-007&card_id=OU-007&version=5655b35e74)　（版 `5655b35e74`）
 
 **[ここまでの 1 件（OU-007）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20OU-007&cards=OU-007%205655b35e74)**
+
+---
+
+## 医療情報管理
+
+### OU-010　下書き（出典の照合前）
+
+> 医療情報システムの安全管理では、情報の種別・重要性と利用形態に応じて利用権限を区分し、利用者に付与する権限は必要最小限にとどめる。知る必要のない情報は知らせず、必要のない権限は付与しないことが原則であり、アクセス権限は人事異動などによる担当業務の変更に合わせて見直す（厚生労働省「医療情報システムの安全管理に関するガイドライン第6.0版」システム運用編）。
+
+- 条件：region: 日本／対象: 作業療法士・理学療法士の学生
+- 不確実性：出典内の位置：システム運用編 14.2「アクセス権限の管理」。利用者認証の方式（二要素認証の導入時期など）の細部は扱っていない。第6.0版に基づく記載で、改訂があれば登録時に照合されたい。
+- 出典：厚生労働省. 医療情報システムの安全管理に関するガイドライン 第6.0版 システム運用編. 2023　[リンク](https://www.mhlw.go.jp/content/10808000/001582980.pdf)（区分 GOV_JP）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20OU-010&card_id=OU-010&version=8c798d9993)　（版 `8c798d9993`）
+
+**[ここまでの 1 件（OU-010）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20OU-010&cards=OU-010%208c798d9993)**
 
 ---
 

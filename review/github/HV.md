@@ -2,7 +2,7 @@
 
 [← 一覧に戻る](README.md)　更新：2026-12-08
 
-全 26 件のうち、監修済み 0 件。
+全 27 件のうち、監修済み 0 件。
 
 ## 単純ヘルペスウイルス感染症
 
@@ -339,6 +339,21 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20HV-026&card_id=HV-026&version=9110f7911c)　（版 `9110f7911c`）
 
 **[ここまでの 1 件（HV-026）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20HV-026&cards=HV-026%209110f7911c)**
+
+---
+
+## HIV感染症の診断（検査の進め方）
+
+### HV-027　下書き（出典の照合前）
+
+> HIV感染症の診断は、まずHIV抗原抗体同時スクリーニング検査を行い、陽性（判定保留を含む）の場合に確認検査へ進む手順で行う。確認検査では、HIV-1/2抗体確認検査法とHIV-1核酸増幅検査（NAT法）を同時に行い、その結果の組合せで診断する。スクリーニング検査の陽性だけではHIV感染と診断できない。抗体確認検査が陰性または判定保留でも、NAT法でHIV-1 RNAが検出されれば急性HIV-1感染と考えられ、後日に抗体確認検査で陽性への転換を確認する。
+
+- 条件：region: 日本／study: 日本エイズ学会・日本臨床検査医学会「診療におけるHIV-1/2感染症の診断ガイドライン2020版」
+- 不確実性：3点のうち2点までを確認した。(1) 主出典 SRC-8701 の本文で、スクリーニング検査には抗原抗体同時スクリーニング検査法を用いること、陽性・判定保留では確認検査を行うこと、確認検査として抗体確認検査法とHIV-1 NAT法を同時に行うこと、NAT法でRNAが検出され抗体確認が陰性・保留の場合は急性感染と考え後日に抗体の陽転を確認すること、を確認した。(2) 国家試験：SRC-8700（第120回医師国家試験 A問題第25問。HIVスクリーニング陽性時の次の検査を問う問題）で裏づけた。問題文・選択肢の文は写していない。本回に採点除外・正答の訂正の公表はなく、同問は通常採点である。国試は主出典にせず裏づけの1点としてのみ使う。3点目は登録時に追加する（例：厚生労働省のHIV検査に関する公表資料）。kokushi は登録時に医師国家試験出題基準で照合する。
+- 出典：日本エイズ学会・日本臨床検査医学会. 診療におけるHIV-1/2感染症の診断ガイドライン2020版（標準推奨法）. 2020　[リンク](https://jaids.jp/wpsystem/wp-content/uploads/2020/10/guidelines.pdf)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20HV-027&card_id=HV-027&version=486f03867d)　（版 `486f03867d`）
+
+**[ここまでの 1 件（HV-027）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20HV-027&cards=HV-027%20486f03867d)**
 
 ---
 

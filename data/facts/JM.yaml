@@ -103,3 +103,73 @@
   - date: '2026-12-08'
     by: claude-code
     change: 取り込み：raw/HOLD1a_judo_ingest.md から（新形式。legal_basis・source_class は原本の値）
+- id: JM-005
+  domain: JM
+  subdomain: 体表解剖
+  assertion:
+    plain_statement_ja: 解剖学的嗅ぎタバコ窩（タバチエール）は、母指の付け根の背側にある三角形のくぼみである。橈側は長母指外転筋と短母指伸筋、尺側は長母指伸筋が境を作り、底は舟状骨と大菱形骨が作る。このくぼみの中を、橈骨動脈の遠位部、橈側皮静脈、橈骨神経の浅枝が通る。舟状骨骨折の診察でこの部位の圧痛をみる位置づけは JF-010 を参照する。
+    condition:
+      region: 日本
+      対象: 柔道整復師の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-8603
+    source: 'Nairoukh Z, Jahangir S, Adjepong D, Malik BH. Distal Radial Artery Access: The Future of Cardiovascular Intervention. Cureus. 2020;12(3):e7201'
+    doi: 10.7759/cureus.7201
+    pmid: '32269880'
+    pmcid: PMC7137675
+    url: null
+    source_license: CC BY（Creative Commons Attribution License）
+    legal_basis: B
+    source_class: OPEN
+    corroboration: SRC-8600（国家試験 第34回 午前 問78。長母指伸筋が嗅ぎタバコ窩を構成すること）
+  uncertainty: 主出典は遠位橈骨動脈アプローチのレビュー（Nairoukh ら、2020、SRC-8603）の解剖の記述で、境・底・内容物を本文で確認した。第34回 午前 問78の採点上の取扱いはない。kokushi の表記（解剖学 体表解剖）は登録表（SRC-6200）との照合が登録時の確認事項。
+  curriculum:
+    kokushi: 柔道整復師国試2022 解剖学 体表解剖
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-08'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1a_exam_facts_ingest.md から（新形式。legal_basis・source_class は原本の値）
+- id: JM-006
+  domain: JM
+  subdomain: 歩行
+  assertion:
+    plain_statement_ja: 歩行周期は、片方の足が接地してから同じ足が再び接地するまでを1周期とし、足が地面についている立脚相と、足が離れて前方へ進む遊脚相に分けられる。通常の歩行では立脚相が周期の約60%、遊脚相が約40%を占め、立脚相の始めと終わりには両足が接地する二重支持の時期が含まれる。
+    condition:
+      region: 日本
+      対象: 柔道整復師の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-8610
+    source: Vu HTT, Dong D, Cao HL, Verstraten T, Lefeber D, Vanderborght B, Geeroms J. A Review of Gait Phase Detection Algorithms for Lower Limb Prostheses. Sensors. 2020;20(14):3972
+    doi: 10.3390/s20143972
+    pmid: '32708924'
+    pmcid: PMC7411778
+    url: null
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: SRC-8600（国家試験 第34回 午前 問114。立脚相が歩行周期の60%を占めること）
+  uncertainty: Vu ら（2020、SRC-8610）のレビューの歩行相の概説で、立脚相が約60%、遊脚相が約40%であることを確認した。割合は通常歩行の目安であり、歩行速度によって変わる。第34回 午前 問114の採点上の取扱いはない。
+  curriculum:
+    kokushi: 柔道整復師国試2022 運動学
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-08'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1a_exam_facts_ingest.md から（新形式。legal_basis・source_class は原本の値）

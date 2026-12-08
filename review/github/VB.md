@@ -2,7 +2,7 @@
 
 [← 一覧に戻る](README.md)　更新：2026-12-08
 
-全 11 件のうち、監修済み 0 件。
+全 12 件のうち、監修済み 0 件。
 
 ## 遮閉試験による斜位と斜視の判定手順
 
@@ -188,6 +188,22 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VB-003&card_id=VB-003&version=196ed57409)　（版 `196ed57409`）
 
 **[ここまでの 1 件（VB-003）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20VB-003&cards=VB-003%20196ed57409)**
+
+---
+
+## 4Δ基底外方試験による微小斜視の検出
+
+### VB-012　下書き（出典の照合前）
+
+> 4Δ基底外方試験（Irvine のプリズム試験）は、微小斜視の検出に用いる検査で、もともとは小さな中心抑制暗点の有無をみるために考案された。基底を外方に向けた4Δのプリズムを眼前に置いたときの眼球運動の反応をみるもので、内斜視の例（微小斜視を含む）では陽性の反応がみられ、斜視のない不同視弱視では陰性だったと報告されている。ただし、陽性の反応が抑制暗点そのものを意味するかには異論があり、固視の状態を直接評価する方法とは結果が一致しないこともある。そのため、微小斜視の判定は1つの検査の1回の結果だけで決めず、複数の所見を組み合わせ、繰り返し評価して行う。
+
+- 条件：region: 日本／対象: 視能訓練士の学生
+- 不確実性：主出典は出版社版ではなく公開された全文 PDF で本文を確認した（4Δ基底外方試験は Irvine が考案し、小さな抑制暗点の検出に主に使われてきたこと、内斜視の全例で陽性、斜視のない不同視弱視では全例陰性だったこと、陽性反応が抑制暗点を示すかは議論があること）。巻の頁と PMID はその PDF では確定できなかったため作成時は null としたが、納品前の独立検証で PubMed の原典レコードにより 26(1-2):67-72・PMID 16786178 と確認して補った。第56回の採点除外は午前第1問・午前第37問のみで午後第35問は含まれず、正答の訂正の公表もない。
+- 出典：Tomac S. The Irvine prism test: does the positive response indicate suppression scotoma? Int Ophthalmol. 2006;26(1-2):67-72　[DOI 10.1007/s10792-006-0004-8](https://doi.org/10.1007/s10792-006-0004-8)　[PMID 16786178](https://pubmed.ncbi.nlm.nih.gov/16786178/)（区分 RESTRICTED）
+- 出題基準：視能訓練士国試R9 Ⅵ 視能検査（両眼視機能検査）　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VB-012&card_id=VB-012&version=b4d87c1bfe)　（版 `b4d87c1bfe`）
+
+**[ここまでの 1 件（VB-012）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20VB-012&cards=VB-012%20b4d87c1bfe)**
 
 ---
 

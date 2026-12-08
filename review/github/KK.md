@@ -2,7 +2,7 @@
 
 [← 一覧に戻る](README.md)　更新：2026-12-08
 
-全 3 件のうち、監修済み 0 件。
+全 5 件のうち、監修済み 0 件。
 
 ## 骨度法と同身寸法による取穴
 
@@ -48,6 +48,36 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20KK-001&card_id=KK-001&version=79cb0d70a3)　（版 `79cb0d70a3`）
 
 **[ここまでの 1 件（KK-001）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20KK-001&cards=KK-001%2079cb0d70a3)**
+
+---
+
+## 奇経八脈の構成と働き
+
+### KK-008　下書き（出典の照合前）
+
+> 東洋医学では、奇経八脈は、正経十二経脈とは別に立てられる8本の経脈で、督脈・任脈・衝脈・帯脈・陽蹻脈・陰蹻脈・陽維脈・陰維脈からなるとされる。奇経八脈は正経十二経脈と交わり、十二経脈を流れる気血を蓄え、調整する働きがあるとされる。督脈は背部の正中を上行する経脈で、その病証では脊柱のこわばりなどが現れるとされる。
+
+- 条件：region: 日本／対象: あはき3資格の学生
+- 不確実性：3点の内訳：(1) 公的資料・専門書＝SRC-6424（Deadman ら『A Manual of Acupuncture』第2版の奇経八脈の章。8脈の構成、十二経脈との交わり、気血の調整の働き）。KK-003 でも同じ資料を経穴の分類の裏づけに使っている。(2) WHO 用語集＝SRC-6446（奇経八脈の用語。用語集の項目番号の対照は登録側で実施する）。(3) 国家試験＝SRC-6469 第34回午後 Q108（奇経八脈は正経十二経脈と交会している）、Q103（奇経八脈の病証として督脈の病証）。各脈の流注の細部は本カードでは扱わず、八脈交会穴は KK-003 が担う。本カードは東洋医学の体系の記述である。
+- 出典：Deadman P, Al-Khafaji M, Baker K. A Manual of Acupuncture. 2nd ed. Journal of Chinese Medicine Publications. 2007. ISBN 978-0-9510546-5-9（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20KK-008&card_id=KK-008&version=49bd59ea4b)　（版 `49bd59ea4b`）
+
+**[ここまでの 1 件（KK-008）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20KK-008&cards=KK-008%2049bd59ea4b)**
+
+---
+
+## 阿是穴（天応穴）
+
+### KK-009　下書き（出典の照合前）
+
+> 東洋医学では、阿是穴は、経脈の上に定まった部位を持たず、病態に関連して現れる圧痛などの反応のある部位をそのまま取穴する穴とされる。天応穴とも呼ばれる。定まった主治はなく、現れた部位とそのときの病態に応じて用いられるとされる。
+
+- 条件：region: 日本／対象: あはき3資格の学生
+- 不確実性：3点の内訳：(1) 公的資料・専門書＝SRC-6424（Deadman ら『A Manual of Acupuncture』第2版。阿是穴（ashi point）は定まった部位を持たず、圧痛などの反応のある部位を取る穴とする記述）。(2) WHO 用語集＝SRC-6446（阿是穴の用語。用語集の項目番号の対照は登録側で実施する）。(3) 国家試験＝SRC-6469 第34回午後 Q110（天応穴は病態と関連して出現する）。十四経脈の上に定まった経穴ではない点が、通常の経穴との違いである。本カードは東洋医学の体系の記述である。
+- 出典：Deadman P, Al-Khafaji M, Baker K. A Manual of Acupuncture. 2nd ed. Journal of Chinese Medicine Publications. 2007. ISBN 978-0-9510546-5-9（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20KK-009&card_id=KK-009&version=73c61642ec)　（版 `73c61642ec`）
+
+**[ここまでの 1 件（KK-009）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20KK-009&cards=KK-009%2073c61642ec)**
 
 ---
 

@@ -354,3 +354,38 @@
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/NS3a_nursing_primary.md から（新形式。legal_basis・source_class は原本の値）
+- id: NA-012
+  domain: NA
+  subdomain: クリティカルシンキング
+  assertion:
+    plain_statement_ja: 看護におけるクリティカルシンキングは、患者の情報をそのまま受け取らず、根拠に基づいて分析・解釈・評価し、臨床的な判断と意思決定につなげる思考の働きである。看護の文献を対象とした概念分析では、その中核の技能として分析、評価、推論、解釈が最もよく挙げられ、自分の偏見に向き合う誠実さ、知的な好奇心、開かれた態度といった心の習慣が伴うものと整理されている。別の整理では、観察・経験・コミュニケーションから得た情報を能動的に捉え、分析・統合・評価して行動の判断に至る過程と定義される。看護過程で集めた情報を看護上の問題へ結びつける分析の場面は、この思考が働く代表的な場面であり、クリティカルシンキングは教育と訓練によって高められる技能と位置づけられる。
+    condition:
+      region: 日本
+      対象: 看護師の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-8509
+    source: 'Carbogim FC, Oliveira LB, Püschel VAA. Critical thinking: concept analysis from the perspective of Rodger''s evolutionary method of concept analysis. Rev Lat Am Enfermagem. 2016;24:e2785'
+    doi: 10.1590/1518-8345.1191.2785
+    pmid: '27598376'
+    pmcid: PMC5016005
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5016005/
+    source_license: CC BY（PMC 掲載ページの表示で確認）
+    legal_basis: B
+    source_class: OPEN
+    corroboration: SRC-8510（Papathanasiou ら 2014。看護学生に必要なクリティカルシンキングの定義と技能）および SRC-8500（第115回看護師国家試験）による
+  uncertainty: 3点の分担は次のとおり。(1) 主出典 SRC-8509 は Rodgers の進化モデルによる概念分析（看護の文献42件）で、本文の Table 2（属性）で分析・評価・推論・解釈が中核の技能として、偏見に向き合う誠実さや好奇心、開かれた態度が性向として挙げられること、結論として分析・論理的推論・臨床判断を含む認知的技能とされることを確認した。(2) SRC-8510 の本文（抄録と第1節・第2節）で、観察・経験・コミュニケーションから集めた情報の知覚・分析・統合・評価を経て行動の判断に至るという定義と、批判的分析、事実と意見の区別、情報源の信頼性の評価などの技能が独立に示された。(3) 国家試験：SRC-8500（第115回看護師国家試験 午後第33問。一般問題。クリティカルシンキングの思考過程を問う問題で、正答は患者の情報を根拠に基づいて解釈すること）で、根拠に基づく解釈がこの思考の中核であることを裏づけた。問題文・選択肢の文は写していない。同回の採点除外等の取扱いは午前第32問と午前第80問のみで、午後第33問は含まれず、正答の訂正の公表もない。国試は主出典にせず裏づけの1点としてのみ使う。看護過程そのものの段階と進め方は既存カード NA-001 が担い、本カードは大項目2の思考過程の総論に限った。kokushi は、被覆表で「覆えない」とされた基礎看護学 大項目2（看護の展開）の中項目「基盤となる思考過程」に置いた。
+  curriculum:
+    core_curriculum: null
+    kokushi: 看護師国試R5 基礎看護学 大項目2 看護の展開
+  publication_info:
+    created: '2026-12-08'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1a_exam_facts_ingest.md から（新形式。legal_basis・source_class は原本の値）

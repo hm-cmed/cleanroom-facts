@@ -2,7 +2,7 @@
 
 [← 一覧に戻る](README.md)　更新：2026-12-08
 
-全 3 件のうち、監修済み 0 件。
+全 5 件のうち、監修済み 0 件。
 
 ## 異常歩行
 
@@ -49,6 +49,38 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20JM-002&card_id=JM-002&version=0df3cacee7)　（版 `0df3cacee7`）
 
 **[ここまでの 1 件（JM-002）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20JM-002&cards=JM-002%200df3cacee7)**
+
+---
+
+## 体表解剖
+
+### JM-005　下書き（出典の照合前）
+
+> 解剖学的嗅ぎタバコ窩（タバチエール）は、母指の付け根の背側にある三角形のくぼみである。橈側は長母指外転筋と短母指伸筋、尺側は長母指伸筋が境を作り、底は舟状骨と大菱形骨が作る。このくぼみの中を、橈骨動脈の遠位部、橈側皮静脈、橈骨神経の浅枝が通る。舟状骨骨折の診察でこの部位の圧痛をみる位置づけは JF-010 を参照する。
+
+- 条件：region: 日本／対象: 柔道整復師の学生
+- 不確実性：主出典は遠位橈骨動脈アプローチのレビュー（Nairoukh ら、2020、SRC-8603）の解剖の記述で、境・底・内容物を本文で確認した。第34回 午前 問78の採点上の取扱いはない。kokushi の表記（解剖学 体表解剖）は登録表（SRC-6200）との照合が登録時の確認事項。
+- 出典：Nairoukh Z, Jahangir S, Adjepong D, Malik BH. Distal Radial Artery Access: The Future of Cardiovascular Intervention. Cureus. 2020;12(3):e7201　[DOI 10.7759/cureus.7201](https://doi.org/10.7759/cureus.7201)　[PMID 32269880](https://pubmed.ncbi.nlm.nih.gov/32269880/)（区分 OPEN）
+- 出題基準：柔道整復師国試2022 解剖学 体表解剖　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20JM-005&card_id=JM-005&version=59e1d4d075)　（版 `59e1d4d075`）
+
+**[ここまでの 1 件（JM-005）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20JM-005&cards=JM-005%2059e1d4d075)**
+
+---
+
+## 歩行
+
+### JM-006　下書き（出典の照合前）
+
+> 歩行周期は、片方の足が接地してから同じ足が再び接地するまでを1周期とし、足が地面についている立脚相と、足が離れて前方へ進む遊脚相に分けられる。通常の歩行では立脚相が周期の約60%、遊脚相が約40%を占め、立脚相の始めと終わりには両足が接地する二重支持の時期が含まれる。
+
+- 条件：region: 日本／対象: 柔道整復師の学生
+- 不確実性：Vu ら（2020、SRC-8610）のレビューの歩行相の概説で、立脚相が約60%、遊脚相が約40%であることを確認した。割合は通常歩行の目安であり、歩行速度によって変わる。第34回 午前 問114の採点上の取扱いはない。
+- 出典：Vu HTT, Dong D, Cao HL, Verstraten T, Lefeber D, Vanderborght B, Geeroms J. A Review of Gait Phase Detection Algorithms for Lower Limb Prostheses. Sensors. 2020;20(14):3972　[DOI 10.3390/s20143972](https://doi.org/10.3390/s20143972)　[PMID 32708924](https://pubmed.ncbi.nlm.nih.gov/32708924/)（区分 OPEN）
+- 出題基準：柔道整復師国試2022 運動学　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20JM-006&card_id=JM-006&version=196334d403)　（版 `196334d403`）
+
+**[ここまでの 1 件（JM-006）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20JM-006&cards=JM-006%20196334d403)**
 
 ---
 

@@ -2,7 +2,7 @@
 
 [← 一覧に戻る](README.md)　更新：2026-12-08
 
-全 55 件のうち、監修済み 0 件。
+全 56 件のうち、監修済み 0 件。
 
 ## 肺癌
 
@@ -665,6 +665,21 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20LC-055&card_id=LC-055&version=a2bc3bfcf4)　（版 `a2bc3bfcf4`）
 
 **[ここまでの 1 件（LC-055）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20LC-055&cards=LC-055%20a2bc3bfcf4)**
+
+---
+
+## EGFR阻害薬の皮膚障害
+
+### LC-056　下書き（出典の照合前）
+
+> 上皮成長因子受容体（EGFR）阻害薬（チロシンキナーゼ阻害薬を含む）では皮膚障害が高頻度に起こり、代表的なものは丘疹膿疱性皮疹（痤瘡様皮疹）である。皮疹は顔面・頭皮・体幹上部などの脂漏部位に好発し、投与開始後の早い時期に現れる。このほか、皮膚の乾燥（乾皮症）、そう痒、爪囲炎、毛髪の変化などもみられる。チロシンキナーゼ阻害薬では薬剤により頻度が異なり、ゲフィチニブでおおむね半数前後、エルロチニブでそれより高頻度に皮疹が報告されている。
+
+- 条件：region: 日本／study: EGFR阻害薬の皮膚有害事象に関する総説（Owczarek W, et al. 2017）
+- 不確実性：3点のうち2点までを確認した。(1) 主出典 SRC-8702 の本文で、EGFR阻害薬の皮膚障害として丘疹膿疱性皮疹が最もよくみられるものの一つであること、乾皮症・そう痒・爪囲炎・毛髪の変化を伴うこと、チロシンキナーゼ阻害薬での皮疹の頻度（ゲフィチニブ43〜54％、エルロチニブ75％）を確認した。主張文の頻度は「おおむね半数前後」「それより高頻度」と丸めて書いた。(2) 国家試験：SRC-8700（第120回医師国家試験 A問題第6問。EGFRチロシンキナーゼ阻害薬の有害事象を問う問題で、痤瘡様皮疹が正答の前提）で裏づけた。問題文・選択肢の文は写していない。本回に採点除外・正答の訂正の公表はなく、同問は通常採点である。国試は主出典にせず裏づけの1点としてのみ使う。3点目は登録時に追加する（例：国内の肺癌診療ガイドラインや支持療法の資料）。薬剤名のあるカードとしての注記：ゲフィチニブ・エルロチニブをはじめEGFRチロシンキナーゼ阻害薬は国内で承認され保険適用がある薬剤群であり、本カードは薬剤群としての有害事象の記載で、個別製剤の適応・用法は添付文書で確認する。kokushi は登録時に医師国家試験出題基準で照合する。
+- 出典：Owczarek W, et al. The incidence and management of cutaneous adverse events of the epidermal growth factor receptor inhibitors. Postepy Dermatol Alergol. 2017;34(5):418-428　[DOI 10.5114/ada.2017.71106](https://doi.org/10.5114/ada.2017.71106)　[PMID 29507555](https://pubmed.ncbi.nlm.nih.gov/29507555/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20LC-056&card_id=LC-056&version=d1a5792033)　（版 `d1a5792033`）
+
+**[ここまでの 1 件（LC-056）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20LC-056&cards=LC-056%20d1a5792033)**
 
 ---
 

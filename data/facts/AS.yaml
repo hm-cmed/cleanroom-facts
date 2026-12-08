@@ -313,3 +313,38 @@
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/PT3a_physical_therapy_primary.md から（新形式。legal_basis・source_class は原本の値）
+- id: AS-013
+  domain: AS
+  subdomain: 脳卒中の評価
+  assertion:
+    plain_statement_ja: NIHSS（National Institutes of Health Stroke Scale）は、脳卒中の重症度を測る15項目の評価尺度である。項目は、意識水準、眼球運動、視野、顔面運動、腕と脚の筋力、感覚、協調運動に加えて、言語、発話、無視といった高次脳機能に関わる領域を含む。各項目を順序尺度で採点し、合計は0点から42点で、点数が高いほど重症である。
+    condition:
+      region: 日本
+      対象: 理学療法士・作業療法士の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-8546
+    source: Kwah LK, Diong J. National Institutes of Health Stroke Scale (NIHSS). Journal of Physiotherapy. 2014;60(1):61
+    doi: 10.1016/j.jphys.2013.12.012
+    pmid: '24856948'
+    pmcid: null
+    url: https://doi.org/10.1016/j.jphys.2013.12.012
+    source_license: ライセンス表示を確認できず（Journal of Physiotherapy は全記事オープンアクセスで、本文を誌のサイトで確認）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: SRC-8540（第61回理学療法士国家試験 午後37。高次脳機能の評価が含まれる尺度として NIHSS が挙がることを確認）
+  uncertainty: 出典内の位置：Description の段落（15項目であること、含まれる領域の列挙、合計0〜42点）。日本語版 NIHSS の運用や、項目ごとの採点基準の細部は扱っていない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-08'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1a_exam_facts_ingest.md から（新形式。legal_basis・source_class は原本の値）

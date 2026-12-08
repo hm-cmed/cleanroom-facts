@@ -103,3 +103,73 @@
   - date: '2026-12-08'
     by: claude-code
     change: 取り込み：raw/HOLD1c_acupuncture_norm_ingest.md から（新形式。legal_basis・source_class は原本の値）
+- id: KK-008
+  domain: KK
+  subdomain: 奇経八脈の構成と働き
+  assertion:
+    plain_statement_ja: 東洋医学では、奇経八脈は、正経十二経脈とは別に立てられる8本の経脈で、督脈・任脈・衝脈・帯脈・陽蹻脈・陰蹻脈・陽維脈・陰維脈からなるとされる。奇経八脈は正経十二経脈と交わり、十二経脈を流れる気血を蓄え、調整する働きがあるとされる。督脈は背部の正中を上行する経脈で、その病証では脊柱のこわばりなどが現れるとされる。
+    condition:
+      region: 日本
+      対象: あはき3資格の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-6424
+    source: Deadman P, Al-Khafaji M, Baker K. A Manual of Acupuncture. 2nd ed. Journal of Chinese Medicine Publications. 2007. ISBN 978-0-9510546-5-9
+    doi: null
+    pmid: null
+    pmcid: null
+    url: null
+    source_license: 書籍（CC 表示なし）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: SRC-6446（WHO 国際標準用語集2022年版。奇経八脈の用語）、SRC-6469（第34回はり師・きゅう師国家試験）
+  uncertainty: 3点の内訳：(1) 公的資料・専門書＝SRC-6424（Deadman ら『A Manual of Acupuncture』第2版の奇経八脈の章。8脈の構成、十二経脈との交わり、気血の調整の働き）。KK-003 でも同じ資料を経穴の分類の裏づけに使っている。(2) WHO 用語集＝SRC-6446（奇経八脈の用語。用語集の項目番号の対照は登録側で実施する）。(3) 国家試験＝SRC-6469 第34回午後 Q108（奇経八脈は正経十二経脈と交会している）、Q103（奇経八脈の病証として督脈の病証）。各脈の流注の細部は本カードでは扱わず、八脈交会穴は KK-003 が担う。本カードは東洋医学の体系の記述である。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-08'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1a_exam_facts_ingest.md から（新形式。legal_basis・source_class は原本の値）
+- id: KK-009
+  domain: KK
+  subdomain: 阿是穴（天応穴）
+  assertion:
+    plain_statement_ja: 東洋医学では、阿是穴は、経脈の上に定まった部位を持たず、病態に関連して現れる圧痛などの反応のある部位をそのまま取穴する穴とされる。天応穴とも呼ばれる。定まった主治はなく、現れた部位とそのときの病態に応じて用いられるとされる。
+    condition:
+      region: 日本
+      対象: あはき3資格の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-6424
+    source: Deadman P, Al-Khafaji M, Baker K. A Manual of Acupuncture. 2nd ed. Journal of Chinese Medicine Publications. 2007. ISBN 978-0-9510546-5-9
+    doi: null
+    pmid: null
+    pmcid: null
+    url: null
+    source_license: 書籍（CC 表示なし）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: SRC-6446（WHO 国際標準用語集2022年版。阿是穴の用語）、SRC-6469（第34回はり師・きゅう師国家試験）
+  uncertainty: 3点の内訳：(1) 公的資料・専門書＝SRC-6424（Deadman ら『A Manual of Acupuncture』第2版。阿是穴（ashi point）は定まった部位を持たず、圧痛などの反応のある部位を取る穴とする記述）。(2) WHO 用語集＝SRC-6446（阿是穴の用語。用語集の項目番号の対照は登録側で実施する）。(3) 国家試験＝SRC-6469 第34回午後 Q110（天応穴は病態と関連して出現する）。十四経脈の上に定まった経穴ではない点が、通常の経穴との違いである。本カードは東洋医学の体系の記述である。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-08'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1a_exam_facts_ingest.md から（新形式。legal_basis・source_class は原本の値）

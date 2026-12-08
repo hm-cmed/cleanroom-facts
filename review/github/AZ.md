@@ -2,7 +2,7 @@
 
 [← 一覧に戻る](README.md)　更新：2026-12-08
 
-全 8 件のうち、監修済み 0 件。
+全 9 件のうち、監修済み 0 件。
 
 ## 関連学説：ゲートコントロール説
 
@@ -129,6 +129,21 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AZ-002&card_id=AZ-002&version=8a58fcfff8)　（版 `8a58fcfff8`）
 
 **[ここまでの 1 件（AZ-002）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20AZ-002&cards=AZ-002%208a58fcfff8)**
+
+---
+
+## 体性-内臓反射（体性自律反射）
+
+### AZ-010　下書き（出典の照合前）
+
+> 体表や筋などの体性組織への刺激が、自律神経を介して内臓の働きに反射性の変化を引き起こす現象を、体性-内臓反射（体性自律反射）という。動物実験では、腹部の皮膚への機械的な刺激で胃の交感神経の活動が高まり、胃の運動が抑えられることが示されており、この胃運動の抑制は脊髄を介する反射で、内臓神経を切断すると消失する。あん摩・マッサージ・指圧や鍼灸の作用の説明では、体性感覚の刺激が自律神経の経路を通じて消化管の運動などの内臓機能を調節するという、この反射の枠組みが用いられる。
+
+- 条件：region: 日本／対象: あん摩マッサージ指圧師の学生
+- 不確実性：3点の内訳：(1) 論文＝SRC-8632（Kametani・Sato ら 1979。腹部の皮膚への刺激で胃の交感神経の遠心性活動が増し胃運動が抑えられること、この抑制が脊髄反射で内臓神経の切断により消失することを、PMC 全文で確認した）。(2) 論文（独立した系統）＝SRC-8633（Ma 2020。体性-自律反射の総説で、Sato らの研究系統とは独立した著者による。PMC 全文で確認した）。(3) 国家試験＝SRC-8630 第34回午後 Q157（腹部の皮膚刺激で胃運動が抑制される反射の分類）。欠番候補 AZ-003（反射の整理）は反射の種類全体を扱うもので、本カードはそのうち体性-内臓反射に限った部分的なカードであり、AZ-003 そのものを置き換えるものではない。胃運動の抑制の知見はラットの動物実験によるもので、ヒトでの施術の効果を主張するものではない。
+- 出典：Kametani H, Sato A, Sato Y, Simpson A. Neural mechanisms of reflex facilitation and inhibition of gastric motility to stimulation of various skin areas in rats. J Physiol. 1979;294:407-418　[DOI 10.1113/jphysiol.1979.sp012937](https://doi.org/10.1113/jphysiol.1979.sp012937)　[PMID 512950](https://pubmed.ncbi.nlm.nih.gov/512950/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AZ-010&card_id=AZ-010&version=205af7a867)　（版 `205af7a867`）
+
+**[ここまでの 1 件（AZ-010）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20AZ-010&cards=AZ-010%20205af7a867)**
 
 ---
 

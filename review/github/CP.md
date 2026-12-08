@@ -2,7 +2,7 @@
 
 [← 一覧に戻る](README.md)　更新：2026-12-08
 
-全 6 件のうち、監修済み 0 件。
+全 8 件のうち、監修済み 0 件。
 
 ## 糖尿病
 
@@ -97,6 +97,36 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20CP-008&card_id=CP-008&version=188344d273)　（版 `188344d273`）
 
 **[ここまでの 1 件（CP-008）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20CP-008&cards=CP-008%20188344d273)**
+
+---
+
+## リンパ浮腫
+
+### CP-009　下書き（出典の照合前）
+
+> リンパ浮腫の保存的治療の中心である複合的治療（複合的理学療法）は2期からなる治療で、第1期はスキンケア、用手的リンパドレナージ、筋ポンプ作用を使う運動、圧迫を組み合わせて浮腫の軽減を図る。あわせて、体重の管理（食事と運動による減量を含む）もリンパ浮腫のケアの要素とされる。
+
+- 条件：region: 日本／対象: がんのリハビリテーションに携わる理学療法士・作業療法士の学生
+- 不確実性：出典内の位置：ISL コンセンサス文書の「A. Non-Operative Treatment 1. Physical therapy and adjuvants a. Complex Decongestive Therapy」（2期構成と第1期の構成要素）と、予防・食事に関する記載（運動と減量、食事の考え方）。国内の診療報酬上の実施体制や、弾性着衣の療養費の扱いには触れていない。
+- 出典：Executive Committee of the International Society of Lymphology. The diagnosis and treatment of peripheral lymphedema: 2020 Consensus Document of the International Society of Lymphology. Lymphology. 2020;53(1):3-19　[PMID 32521126](https://pubmed.ncbi.nlm.nih.gov/32521126/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20CP-009&card_id=CP-009&version=e058cc4a77)　（版 `e058cc4a77`）
+
+**[ここまでの 1 件（CP-009）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20CP-009&cards=CP-009%20e058cc4a77)**
+
+---
+
+## がん疼痛
+
+### CP-010　下書き（出典の照合前）
+
+> がんの痛みは、身体的な痛みだけでなく、心理的・社会的・スピリチュアルな苦痛が重なった全人的苦痛（トータルペイン）として捉えられる。がん疼痛のマネジメントには、薬物療法などの身体面への対応と並んで、心理的・社会的・スピリチュアルな側面へのケアが含まれ、多職種で対応することが求められる。
+
+- 条件：region: 日本／対象: がんのリハビリテーションに携わる理学療法士・作業療法士の学生
+- 不確実性：出典内の位置：序論（がん疼痛が身体面だけでなく心理・認知・社会・スピリチュアルの領域に影響すること、トータルペインの概念）と「Psychological, social and spiritual pain management」の節。具体的な薬物療法の手順（WHO方式カナダ式など）や、痛みの強さに応じた薬剤の選択は扱っていない。効果の主張には国家試験を使っていない。
+- 出典：Kettyle G. Multidisciplinary Approach to Cancer Pain Management. Ulster Medical Journal. 2023;92(1):55-58　[PMID 36762129](https://pubmed.ncbi.nlm.nih.gov/36762129/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20CP-010&card_id=CP-010&version=085409d2d5)　（版 `085409d2d5`）
+
+**[ここまでの 1 件（CP-010）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20CP-010&cards=CP-010%20085409d2d5)**
 
 ---
 

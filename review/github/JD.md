@@ -2,7 +2,7 @@
 
 [← 一覧に戻る](README.md)　更新：2026-12-08
 
-全 8 件のうち、監修済み 0 件。
+全 9 件のうち、監修済み 0 件。
 
 ## 救急法
 
@@ -116,7 +116,17 @@
 - 出題基準：柔道整復師国試2022 柔道整復理論 総論10 評価・施術録　コアカリ：－
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20JD-004&card_id=JD-004&version=4c263236ba)　（版 `4c263236ba`）
 
-**[ここまでの 1 件（JD-004）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20JD-004&cards=JD-004%204c263236ba)**
+### JD-009　下書き（出典の照合前）
+
+> 施術録などの経過記録の形式の一つに SOAP がある。S は主観的情報（患者が訴える症状や経過）、O は客観的情報（診察や検査で得られた所見）、A は評価（主観的情報と客観的情報を合わせた判断）、P は計画（今後の施術や対応の方針）を記録する欄である。問題指向型の記録の考え方に基づく形式で、情報をこの順に整理することで、記録が判断の過程をたどれる形になる。
+
+- 条件：region: 日本／対象: 柔道整復師の学生
+- 不確実性：Lenert（2017、SRC-8608）は SOAP を主観的・客観的・評価・計画の枠組みとして概説し、主観的情報は患者の経験に由来する情報、評価は主観と客観の統合による判断と述べる。A が評価を指すことは国家試験 第32回 午後 問70でも確認できる（JD-004 の uncertainty 参照）。第34回 午後 問68の採点上の取扱いはない。
+- 出典：Lenert LA. Toward Medical Documentation That Enhances Situational Awareness Learning. AMIA Annu Symp Proc. 2016:763-771（2017年公表）　[PMID 28269872](https://pubmed.ncbi.nlm.nih.gov/28269872/)（区分 RESTRICTED）
+- 出題基準：柔道整復師国試2022 柔道整復理論 総論10 評価・施術録　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20JD-009&card_id=JD-009&version=0190f9b7fc)　（版 `0190f9b7fc`）
+
+**[ここまでの 2 件（JD-004〜JD-009）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20JD-004%E3%80%9CJD-009&cards=JD-004%204c263236ba%0AJD-009%200190f9b7fc)**
 
 ---
 

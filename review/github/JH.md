@@ -2,7 +2,7 @@
 
 [← 一覧に戻る](README.md)　更新：2026-12-08
 
-全 3 件のうち、監修済み 0 件。
+全 5 件のうち、監修済み 0 件。
 
 ## 外傷予防と競技復帰
 
@@ -48,7 +48,33 @@
 - 出題基準：柔道整復師国試2022 柔道整復理論 総論13 後療法　コアカリ：－
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20JH-003&card_id=JH-003&version=e9d4e64ce1)　（版 `e9d4e64ce1`）
 
-**[ここまでの 1 件（JH-003）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20JH-003&cards=JH-003%20e9d4e64ce1)**
+### JH-007　下書き（出典の照合前）
+
+> 足関節外側靱帯損傷の後療法では、運動を中心としたリハビリテーションを行う。系統的レビューとメタ解析では、運動を中心としたリハビリテーションを行った群は、通常のケアと比べて12か月時点の再受傷の割合が低かった（オッズ比0.60）。ただし、運動の具体的な内容や量の最適な組み合わせは、まだ確立していない。
+
+- 条件：region: 日本／対象: 柔道整復師の学生
+- 不確実性：Wagemans ら（2022、SRC-8605。無作為化試験14件・2182人の系統的レビューとメタ解析）の本文で、運動を中心としたリハビリテーションの再受傷予防（12か月、オッズ比0.60）と、最適な内容は未確立であることを確認した。腓骨筋群の強化は 第34回 午前 問37が後療法の要素として示すもので、系統的レビューは個別の運動要素の優劣を示していないため、主張は運動療法全体の範囲に書いた。後療法の進め方の順序そのもの（欠番候補 JH-001 の本来の題材）は、本カードでは扱っていない。第34回 午前 問37の採点上の取扱いはない。
+- 出典：Wagemans J, Bleakley C, Taeymans J, Schurz AP, Kuppens K, Baur H, Vissers D. Exercise-based rehabilitation reduces reinjury following acute lateral ankle sprain: A systematic review update with meta-analysis. PLoS One. 2022;17(2):e0262023　[DOI 10.1371/journal.pone.0262023](https://doi.org/10.1371/journal.pone.0262023)　[PMID 35134061](https://pubmed.ncbi.nlm.nih.gov/35134061/)（区分 OPEN）
+- 出題基準：柔道整復師国試2022 柔道整復理論 総論12 後療法　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20JH-007&card_id=JH-007&version=858dbf37ff)　（版 `858dbf37ff`）
+
+**[ここまでの 2 件（JH-003〜JH-007）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20JH-003%E3%80%9CJH-007&cards=JH-003%20e9d4e64ce1%0AJH-007%20858dbf37ff)**
+
+---
+
+## 高齢者の外傷予防と運動指導
+
+### JH-008　下書き（出典の照合前）
+
+> 骨粗鬆症のある人への運動指導では、筋力増強やバランス訓練、背筋の訓練などを勧める一方で、脊柱に負荷のかかる屈曲や回旋の運動は避けるよう指導する。体幹を強く前屈させる運動は適切ではなく、物の持ち上げ方などの日常生活では、股関節を蝶番のように使う脊柱を守る動かし方を教える。
+
+- 条件：region: 日本／対象: 柔道整復師の学生
+- 不確実性：Giangregorio ら（2014、SRC-8606。Too Fit To Fracture の運動推奨）の本文で、負荷のかかる脊柱の屈曲・回旋を避けることと、脊柱を守る動作（ヒップヒンジなど）の指導が推奨の要点であることを確認した。第34回 午後 問70の採点上の取扱いはない。出典のライセンス表示は登録時に原典の表示で再確認すること（未解決事項参照）。
+- 出典：Giangregorio LM, Papaioannou A, MacIntyre NJ, et al. Too Fit To Fracture: exercise recommendations for individuals with osteoporosis or osteoporotic vertebral fracture. Osteoporos Int. 2014;25(3):821-835　[DOI 10.1007/s00198-013-2523-2](https://doi.org/10.1007/s00198-013-2523-2)　[PMID 24281053](https://pubmed.ncbi.nlm.nih.gov/24281053/)（区分 RESTRICTED）
+- 出題基準：柔道整復師国試2022 柔道整復理論 総論15 高齢者の外傷予防　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20JH-008&card_id=JH-008&version=78e794e5cc)　（版 `78e794e5cc`）
+
+**[ここまでの 1 件（JH-008）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20JH-008&cards=JH-008%2078e794e5cc)**
 
 ---
 

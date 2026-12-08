@@ -208,3 +208,38 @@
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/NS3a_nursing_primary.md から（新形式。legal_basis・source_class は原本の値）
+- id: PP-008
+  domain: PP
+  subdomain: 染色体異常と病因
+  assertion:
+    plain_statement_ja: ダウン症候群は、21番染色体が通常の2本ではなく3本あること（21トリソミー）によって起こる、最も頻度の高い常染色体の数の異常である。細胞遺伝学的な型は、すべての細胞に余分な21番染色体がある遊離型が大半を占め、ほかに、正常な細胞とトリソミーの細胞が混在するモザイク型、21番染色体の長腕が他の染色体（14番が多い）に付着した転座型がある。余分な21番染色体は多くの場合、母親の減数分裂における分離の誤りに由来し、母親の年齢が高いほど起こりやすくなる。21番染色体にある遺伝子の量が増えることで、特徴的な顔貌、筋緊張の低下、知的発達の遅れがみられ、先天性心疾患（房室中隔欠損が多い）を伴うことが少なくない。確定には染色体検査（核型分析）が用いられ、型の判定は再発リスクの評価に関わるため、看護では検査の意味を押さえ、遺伝カウンセリングへの橋渡しを視点に入れる。
+    condition:
+      region: 日本
+      対象: 看護師の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-8501
+    source: Plaiasu V. Down Syndrome – Genetics and Cardiogenetics. Maedica (Buchar). 2017;12(3):208-213
+    doi: null
+    pmid: '29218069'
+    pmcid: PMC5706761
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5706761/
+    source_license: PMC 掲載ページに CC 表示なし（全文公開）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: SRC-8502（Al-Nbaheen 2018。ダウン症候群が21トリソミーによる遺伝性疾患であること、臨床所見と染色体分析で同定すること）および SRC-8500（第115回看護師国家試験）による
+  uncertainty: 3点の分担は次のとおり。(1) 主出典 SRC-8501 の本文（Background、Cytogenetics、Genetic counselling の各節）で、ダウン症候群の遺伝学的基盤が21トリソミーであること、3つの細胞遺伝学的型（遊離型・モザイク型・ロバートソン転座型）、遊離型の約9割が母親の減数分裂の誤りに由来すること、先天性心疾患の合併（約半数、房室中隔欠損が最多）、核型分析による確定と遺伝カウンセリングの位置づけを確認した。(2) SRC-8502 の本文（抄録と序文）で、ダウン症候群が21番染色体のトリソミーによること、臨床症状と染色体分析で同定されることが独立に一致した。(3) 国家試験：SRC-8500（第115回看護師国家試験 午前第7問。必修問題。ダウン症候群の原因となる染色体を問う問題で、正答は21番染色体）で、病因としての21番染色体を裏づけた。問題文・選択肢の文は写していない。同回の採点除外等の取扱いは午前第32問（採点対象から除外）と午前第80問（複数の選択肢を正解として採点）のみで、午前第7問は含まれず、正答の訂正の公表もない。国試は主出典にせず裏づけの1点としてのみ使う。発生頻度の数値（出生650〜1000当たり1という主出典の記載）は集団により幅があるため、主張文には入れていない。薬剤名は挙げていないため、国内の承認・保険適用の注記は該当しない。
+  curriculum:
+    core_curriculum: null
+    kokushi: 看護師国試R5 疾病の成り立ちと回復の促進 大項目3 基本的な病因とその成り立ち
+  publication_info:
+    created: '2026-12-08'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1a_exam_facts_ingest.md から（新形式。legal_basis・source_class は原本の値）

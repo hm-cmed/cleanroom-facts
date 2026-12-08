@@ -2,7 +2,7 @@
 
 [← 一覧に戻る](README.md)　更新：2026-12-08
 
-全 11 件のうち、監修済み 0 件。
+全 12 件のうち、監修済み 0 件。
 
 ## 脱臼各論
 
@@ -120,7 +120,17 @@
 - 出題基準：柔道整復師国試2022 必修14 肩鎖関節上方脱臼の診察および整復、必修15 肩鎖関節上方脱臼の固定　コアカリ：－
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20JL-003&card_id=JL-003&version=3c30587d2a)　（版 `3c30587d2a`）
 
-**[ここまでの 1 件（JL-003）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20JL-003&cards=JL-003%203c30587d2a)**
+### JL-013　下書き（出典の照合前）
+
+> 外傷性の肩関節前方脱臼では、前方関節唇の損傷（Bankart損傷）や上腕骨頭の Hill–Sachs 損傷を伴うことが多い。系統的レビューでは、Bankart損傷の割合は反復性脱臼で66%、初回脱臼で59%、Hill–Sachs損傷は反復性脱臼で85%、初回脱臼で71%とされ、いずれも反復性脱臼で高かった。関節窩側の骨性の Bankart 損傷などでは、初回脱臼と反復性脱臼で割合の差はみられなかった。
+
+- 条件：region: 日本／対象: 柔道整復師の学生
+- 不確実性：割合は Rutgers ら（2022、SRC-8604。22研究・1920肩の系統的レビューとメタ解析）の本文で確認した。原著は研究間の異質性が大きいことへの注意を述べている。試験の前提にある「前方関節窩損傷」は関節唇・関節窩側の損傷を広く指す表現のため、カードでは原著で検証できる関節唇損傷を中心に書いた。第34回 午前 問17の採点上の取扱いはない。出典の巻・号・ページは登録時に原典で補うこと（未解決事項参照）。
+- 出典：Rutgers C, Verweij LPE, Priester-Vink S, van Deurzen DFP, Maas M, van den Bekerom MPJ. Recurrence in traumatic anterior shoulder dislocations increases the prevalence of Hill–Sachs and Bankart lesions: a systematic review and meta-analysis. Knee Surg Sports Traumatol Arthrosc. 2022　[DOI 10.1007/s00167-021-06847-7](https://doi.org/10.1007/s00167-021-06847-7)　[PMID 34988633](https://pubmed.ncbi.nlm.nih.gov/34988633/)（区分 OPEN）
+- 出題基準：柔道整復師国試2022 必修 定型的損傷／柔道整復理論 各論・脱臼　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20JL-013&card_id=JL-013&version=407bd50721)　（版 `407bd50721`）
+
+**[ここまでの 2 件（JL-003〜JL-013）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20JL-003%E3%80%9CJL-013&cards=JL-003%203c30587d2a%0AJL-013%20407bd50721)**
 
 ---
 

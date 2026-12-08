@@ -2,7 +2,7 @@
 
 [← 一覧に戻る](README.md)　更新：2026-12-08
 
-全 91 件のうち、監修済み 0 件。
+全 92 件のうち、監修済み 0 件。
 
 ## GERD・NERD・Barrett食道
 
@@ -1153,6 +1153,21 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ES-095&card_id=ES-095&version=3f4284b5cb)　（版 `3f4284b5cb`）
 
 **[ここまでの 1 件（ES-095）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20ES-095&cards=ES-095%203f4284b5cb)**
+
+---
+
+## 胃食道逆流症の食道外症状
+
+### ES-096　下書き（出典の照合前）
+
+> 胃食道逆流症（GERD）は、胸やけや呑酸といった食道症状だけでなく、食道の外の症状（食道外症状）の原因となることがある。代表的な食道外症状に慢性咳嗽があり、長く続く咳の鑑別では、胃食道逆流が原因の一つとして考えられる。ほかに、喉頭炎や喘息、歯の酸蝕なども食道外症状として挙げられる。
+
+- 条件：region: 日本／study: 日本消化器病学会「胃食道逆流症（GERD）診療ガイドライン2021」
+- 不確実性：3点のうち2点までを確認した。(1) 主出典 SRC-5201 は既存のES章のカードがGERD診療の主出典として使っているガイドライン（日本消化器病学会 GERD診療ガイドライン2021の英語版）で、食道外症状を扱う章立てがある。食道外症状の個別項目（慢性咳嗽・喉頭炎・喘息・歯の酸蝕）の文言は、登録時に日本語版ガイドライン本文で再確認してほしい。(2) 国家試験：SRC-8700（第120回医師国家試験 A問題第12問。GERDの食道外症状を問う問題で、咳嗽が正答の前提）で裏づけた。問題文・選択肢の文は写していない。本回に採点除外・正答の訂正の公表はなく、同問は通常採点である。国試は主出典にせず裏づけの1点としてのみ使う。3点目は登録時に追加する。kokushi は登録時に医師国家試験出題基準で照合する。
+- 出典：Iwakiri K, et al. Evidence-based clinical practice guidelines for gastroesophageal reflux disease 2021. J Gastroenterol 2022;57:267-285　[DOI 10.1007/s00535-022-01861-z](https://doi.org/10.1007/s00535-022-01861-z)　[PMID 35226174](https://pubmed.ncbi.nlm.nih.gov/35226174/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ES-096&card_id=ES-096&version=893cf05a72)　（版 `893cf05a72`）
+
+**[ここまでの 1 件（ES-096）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20ES-096&cards=ES-096%20893cf05a72)**
 
 ---
 

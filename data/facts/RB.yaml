@@ -593,3 +593,73 @@
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/RR3_rehabilitation_common.md から（新形式。legal_basis・source_class は原本の値）
+- id: RB-019
+  domain: RB
+  subdomain: 研究倫理
+  assertion:
+    plain_statement_ja: 人を対象とする生命科学・医学系研究に関する倫理指針では、研究者等が研究対象者への事前の十分な説明を行い、自由な意思に基づく同意を得ることが基本方針の一つとされている。インフォームド・コンセントの説明事項には、研究で取得する試料・情報の内容、同意を随時撤回できること、同意しないことや同意を撤回することによって研究対象者が不利益な取扱いを受けないことが含まれる。同指針は、死者に係る試料・情報の取扱いについても章を設けて規定している。
+    condition:
+      region: 日本
+      対象: 理学療法士・作業療法士の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-8542
+    source: 文部科学省・厚生労働省・経済産業省. 人を対象とする生命科学・医学系研究に関する倫理指針（令和3年文部科学省・厚生労働省・経済産業省告示第1号、令和5年3月27日一部改正）
+    doi: null
+    pmid: null
+    pmcid: null
+    url: https://www.mhlw.go.jp/content/001077424.pdf
+    source_license: 政府標準利用規約（厚生労働省ホームページ）
+    legal_basis: B
+    source_class: GOV_JP
+    corroboration: SRC-8540（第61回理学療法士国家試験 午後50。前向き研究の倫理として、取得するデータの事前説明と、中止しても不利益を受けないことの2点を確認）、SRC-8541（第61回作業療法士国家試験 午前23。倫理指針が死者に係る情報も対象とすることを確認）
+  uncertainty: 出典内の位置：基本方針は第1章第1の2の⑤、説明事項は第8の5（⑦が同意の随時撤回、⑧が不利益な取扱いを受けない旨）、死者に係る情報は第3の2と第18の3。本文は厚生労働省ホームページ掲載の令和5年3月27日一部改正版（試験実施時点の現行版）で確認した。厚生労働省のページには令和8年8月27日一部改正版も掲載されており、登録時に説明事項の記載が変わっていないか照合されたい。国家試験は裏づけとしてのみ使用し、主出典にはしていない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-08'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1a_exam_facts_ingest.md から（新形式。legal_basis・source_class は原本の値）
+- id: RB-020
+  domain: RB
+  subdomain: 医療安全
+  assertion:
+    plain_statement_ja: 医療安全の取り組みでは、患者に健康被害が及んだ事故だけでなく、被害に至らなかったヒヤリ・ハット（インシデント）も収集・報告の対象とし、集めた事例を分析して再発防止と安全対策に生かす。スタッフ間の伝達の行き違いのような、結果ではなく過程で生じた不具合も報告対象に含まれる。国の事業として、日本医療機能評価機構の医療事故情報収集等事業が、医療事故情報とヒヤリ・ハット事例を参加医療機関から収集し、分析結果を報告書や医療安全情報として提供している。
+    condition:
+      region: 日本
+      対象: 理学療法士・作業療法士の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-8543
+    source: 公益財団法人日本医療機能評価機構 医療事故防止事業部. 医療事故情報収集等事業の概要. 2025年9月
+    doi: null
+    pmid: null
+    pmcid: null
+    url: https://www.med-safe.jp/pdf/BusinessSummary.pdf
+    source_license: ライセンス表示を確認できず（公益財団法人の公表資料）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: SRC-7426（医療事故情報収集等事業 2020年年報。既存の登録出典で、同事業の収集・分析の実績報告）、SRC-8541（第61回作業療法士国家試験 午前25。インシデントレポートが伝達ミスも対象とすることを確認）
+  uncertainty: 出典内の位置：事業概要 I（事業は医療事故情報の収集・分析・提供事業とヒヤリ・ハット事例の収集・分析・提供事業の2事業からなる）と II・III（収集と分析・提供の目的）。個別施設のインシデントレポート制度の様式や期限は施設ごとに定めるもので、国の事業の収集範囲と同一ではない。伝達の行き違いが報告対象に含まれることは、国家試験の前提と医療安全の一般的な考え方による部分が大きく、事業概要の本文で事例分類の細部までは確認していない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-08'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1a_exam_facts_ingest.md から（新形式。legal_basis・source_class は原本の値）

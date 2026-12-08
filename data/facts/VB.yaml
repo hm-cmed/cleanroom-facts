@@ -383,3 +383,38 @@
   - date: '2026-12-08'
     by: claude-code
     change: 取り込み：raw/HOLD1d_orthoptics_rehab_nursing_ingest.md から（新形式。legal_basis・source_class は原本の値）
+- id: VB-012
+  domain: VB
+  subdomain: 4Δ基底外方試験による微小斜視の検出
+  assertion:
+    plain_statement_ja: 4Δ基底外方試験（Irvine のプリズム試験）は、微小斜視の検出に用いる検査で、もともとは小さな中心抑制暗点の有無をみるために考案された。基底を外方に向けた4Δのプリズムを眼前に置いたときの眼球運動の反応をみるもので、内斜視の例（微小斜視を含む）では陽性の反応がみられ、斜視のない不同視弱視では陰性だったと報告されている。ただし、陽性の反応が抑制暗点そのものを意味するかには異論があり、固視の状態を直接評価する方法とは結果が一致しないこともある。そのため、微小斜視の判定は1つの検査の1回の結果だけで決めず、複数の所見を組み合わせ、繰り返し評価して行う。
+    condition:
+      region: 日本
+      対象: 視能訓練士の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-8683
+    source: 'Tomac S. The Irvine prism test: does the positive response indicate suppression scotoma? Int Ophthalmol. 2006;26(1-2):67-72'
+    doi: 10.1007/s10792-006-0004-8
+    pmid: '16786178'
+    pmcid: null
+    url: null
+    source_license: International Ophthalmology（Springer、CC 表示なし）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: SRC-8688（Garretty 2021。4ΔPT と固視評価は微小斜視の診断に最もよく用いられる方法で、両者の一致は中等度にとどまり、1つの検査の1回の結果だけに頼るべきでないとする）、SRC-6574（第56回視能訓練士国家試験。午後第35問＝微小斜視の検出に有用な検査として4Δ基底外方試験を問う）
+  uncertainty: 主出典は出版社版ではなく公開された全文 PDF で本文を確認した（4Δ基底外方試験は Irvine が考案し、小さな抑制暗点の検出に主に使われてきたこと、内斜視の全例で陽性、斜視のない不同視弱視では全例陰性だったこと、陽性反応が抑制暗点を示すかは議論があること）。巻の頁と PMID はその PDF では確定できなかったため作成時は null としたが、納品前の独立検証で PubMed の原典レコードにより 26(1-2):67-72・PMID 16786178 と確認して補った。第56回の採点除外は午前第1問・午前第37問のみで午後第35問は含まれず、正答の訂正の公表もない。
+  curriculum:
+    kokushi: 視能訓練士国試R9 Ⅵ 視能検査（両眼視機能検査）
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-08'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1a_exam_facts_ingest.md から（新形式。legal_basis・source_class は原本の値）

@@ -2,7 +2,7 @@
 
 [← 一覧に戻る](README.md)　更新：2026-12-08
 
-全 12 件のうち、監修済み 0 件。
+全 13 件のうち、監修済み 0 件。
 
 ## 小数視力と logMAR 値・ETDRS チャートの読み替え
 
@@ -205,6 +205,22 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VN-002&card_id=VN-002&version=6a7b8a194d)　（版 `6a7b8a194d`）
 
 **[ここまでの 1 件（VN-002）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20VN-002&cards=VN-002%206a7b8a194d)**
+
+---
+
+## 中心フリッカ値に影響する因子
+
+### VN-013　下書き（出典の照合前）
+
+> 中心フリッカ値（臨界フリッカ値、CFF）は、刺激の条件と測る人の状態の両方で変わる。刺激光の平均的な明るさが高いほど値は高くなり、加齢では値が下がり、疲労や覚醒の状態でも値が変動する。加齢による低下の一部は、網膜に届く光の量（網膜照度）の低下による。瞳孔の大きさや中間透光体の混濁も、網膜照度を変えることを通じて値に影響しうる。一方、軽度の近視のような軽微な屈折異常そのものは、CFF 値を左右する主な因子とはされていない。CFF の定義と視神経障害での読み方は VN-005 が担う。
+
+- 条件：region: 日本／対象: 視能訓練士の学生
+- 不確実性：確認の内訳：論文2点（SRC-8681 の本文＝CFF は刺激の平均照度と、年齢・疲労などの個人内因子に依存する。SRC-8682 の本文＝交絡因子の分類と、加齢による低下の一部は網膜照度の低下によるという説明）と国家試験1点（SRC-6574、第56回午前第41問）の一致を確かめた。留保：SRC-8682 は、眼疾患を対象とする研究の文脈では屈折異常や中間透光体の混濁が CFF の変化の原因になりうることも挙げており、「軽度の近視は影響しない」は軽微な屈折異常に限った前提として読む。第56回の採点除外は午前第1問・午前第37問のみで午前第41問は含まれず、正答の訂正の公表もない。
+- 出典：Mankowska ND, Marcinkowska AB, Waskow M, Sharma RI, Kot J, Winklewski PJ. Critical Flicker Fusion Frequency: A Narrative Review. Medicina. 2021;57(10):1096　[DOI 10.3390/medicina57101096](https://doi.org/10.3390/medicina57101096)　[PMID 34684133](https://pubmed.ncbi.nlm.nih.gov/34684133/)（区分 OPEN）
+- 出題基準：視能訓練士国試R9 Ⅵ 視能検査（中心フリッカ検査、変視症の検査）　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VN-013&card_id=VN-013&version=dd9aa30469)　（版 `dd9aa30469`）
+
+**[ここまでの 1 件（VN-013）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20VN-013&cards=VN-013%20dd9aa30469)**
 
 ---
 

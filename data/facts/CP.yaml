@@ -208,3 +208,73 @@
   - date: '2026-12-08'
     by: claude-code
     change: 取り込み：raw/HOLD1d_orthoptics_rehab_nursing_ingest.md から（新形式。legal_basis・source_class は原本の値）
+- id: CP-009
+  domain: CP
+  subdomain: リンパ浮腫
+  assertion:
+    plain_statement_ja: リンパ浮腫の保存的治療の中心である複合的治療（複合的理学療法）は2期からなる治療で、第1期はスキンケア、用手的リンパドレナージ、筋ポンプ作用を使う運動、圧迫を組み合わせて浮腫の軽減を図る。あわせて、体重の管理（食事と運動による減量を含む）もリンパ浮腫のケアの要素とされる。
+    condition:
+      region: 日本
+      対象: がんのリハビリテーションに携わる理学療法士・作業療法士の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-8544
+    source: 'Executive Committee of the International Society of Lymphology. The diagnosis and treatment of peripheral lymphedema: 2020 Consensus Document of the International Society of Lymphology. Lymphology. 2020;53(1):3-19'
+    doi: null
+    pmid: '32521126'
+    pmcid: null
+    url: https://isl.arizona.edu/sites/default/files/2021-09/Consensus%20Document-SM.pdf
+    source_license: 本文に「Permission granted for single print for individual use. Reproduction not permitted without permission of Journal LYMPHOLOGY」と表示
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: SRC-8540（第61回理学療法士国家試験 午後43。リンパ浮腫の複合的治療で体重管理を行うことを確認）、SRC-4391（日本リンパ浮腫学会 編. リンパ浮腫診療ガイドライン 2024年版 第4版。既存の登録出典。書籍のため本文は未確認で、主張の裏づけには使っていない）
+  uncertainty: 出典内の位置：ISL コンセンサス文書の「A. Non-Operative Treatment 1. Physical therapy and adjuvants a. Complex Decongestive Therapy」（2期構成と第1期の構成要素）と、予防・食事に関する記載（運動と減量、食事の考え方）。国内の診療報酬上の実施体制や、弾性着衣の療養費の扱いには触れていない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-08'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1a_exam_facts_ingest.md から（新形式。legal_basis・source_class は原本の値）
+- id: CP-010
+  domain: CP
+  subdomain: がん疼痛
+  assertion:
+    plain_statement_ja: がんの痛みは、身体的な痛みだけでなく、心理的・社会的・スピリチュアルな苦痛が重なった全人的苦痛（トータルペイン）として捉えられる。がん疼痛のマネジメントには、薬物療法などの身体面への対応と並んで、心理的・社会的・スピリチュアルな側面へのケアが含まれ、多職種で対応することが求められる。
+    condition:
+      region: 日本
+      対象: がんのリハビリテーションに携わる理学療法士・作業療法士の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-8545
+    source: Kettyle G. Multidisciplinary Approach to Cancer Pain Management. Ulster Medical Journal. 2023;92(1):55-58
+    doi: null
+    pmid: '36762129'
+    pmcid: PMC9899029
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9899029/
+    source_license: CC BY-NC-SA 4.0（PMC 掲載ページの表示。Ulster Medical Society が同ライセンスで許諾）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: SRC-8540（第61回理学療法士国家試験 午後35。がん性疼痛のマネジメントに精神的ケアが含まれることを確認）
+  uncertainty: 出典内の位置：序論（がん疼痛が身体面だけでなく心理・認知・社会・スピリチュアルの領域に影響すること、トータルペインの概念）と「Psychological, social and spiritual pain management」の節。具体的な薬物療法の手順（WHO方式カナダ式など）や、痛みの強さに応じた薬剤の選択は扱っていない。効果の主張には国家試験を使っていない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-08'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1a_exam_facts_ingest.md から（新形式。legal_basis・source_class は原本の値）

@@ -243,3 +243,38 @@
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/OT3_occupational_therapy.md から（新形式。legal_basis・source_class は原本の値）
+- id: OU-010
+  domain: OU
+  subdomain: 医療情報管理
+  assertion:
+    plain_statement_ja: 医療情報システムの安全管理では、情報の種別・重要性と利用形態に応じて利用権限を区分し、利用者に付与する権限は必要最小限にとどめる。知る必要のない情報は知らせず、必要のない権限は付与しないことが原則であり、アクセス権限は人事異動などによる担当業務の変更に合わせて見直す（厚生労働省「医療情報システムの安全管理に関するガイドライン第6.0版」システム運用編）。
+    condition:
+      region: 日本
+      対象: 作業療法士・理学療法士の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-8548
+    source: 厚生労働省. 医療情報システムの安全管理に関するガイドライン 第6.0版 システム運用編. 2023
+    doi: null
+    pmid: null
+    pmcid: null
+    url: https://www.mhlw.go.jp/content/10808000/001582980.pdf
+    source_license: 政府標準利用規約（厚生労働省ホームページ）
+    legal_basis: B
+    source_class: GOV_JP
+    corroboration: SRC-8541（第61回作業療法士国家試験 午後22。アクセスは業務上の必要性がある場合に限り許可されることを確認）
+  uncertainty: 出典内の位置：システム運用編 14.2「アクセス権限の管理」。利用者認証の方式（二要素認証の導入時期など）の細部は扱っていない。第6.0版に基づく記載で、改訂があれば登録時に照合されたい。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-08'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1a_exam_facts_ingest.md から（新形式。legal_basis・source_class は原本の値）

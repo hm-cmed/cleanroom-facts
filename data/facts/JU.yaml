@@ -173,3 +173,38 @@
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/JT3_judo_therapy.md から（新形式。legal_basis・source_class は原本の値）
+- id: JU-007
+  domain: JU
+  subdomain: 医療の安全
+  assertion:
+    plain_statement_ja: 医療の安全で使う用語は、厚生労働省の医療安全対策の文書で次のように整理されている。医療事故は、医療に関わる場所で医療の全過程において発生する人身事故の一切を指し、過失の有無は問わない。医療過誤は、医療事故のうち、発生の原因に医療機関や医療従事者に過失があるものをいう。ヒヤリ・ハット（インシデント）は、誤った医療行為などが患者に実施される前に発見されたもの、あるいは実施されたが結果として患者に影響を及ぼすに至らなかったものをいう。医療事故情報収集等事業では、誤った医療または管理に起因して患者が死亡した事例などが事故等事案として、誤りが患者に実施される前に発見された事例などがヒヤリ・ハット事例として、それぞれ報告と収集の対象になっている。
+    condition:
+      region: 日本
+      対象: 柔道整復師の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-8601
+    source: 総務省. 医療安全対策に関する行政評価・監視 結果報告書（厚生労働省 医療安全対策検討会議「医療安全推進総合対策」平成14年の用語定義を引用）
+    doi: null
+    pmid: null
+    pmcid: null
+    url: null
+    source_license: 政府標準利用規約（総務省ホームページ）
+    legal_basis: B
+    source_class: GOV_JP
+    corroboration: SRC-8602（厚生労働省「医療事故情報収集等事業について」令和3年。医療法施行規則第9条の20の2に基づく事故等事案の範囲とヒヤリ・ハット事例の範囲）、SRC-8600（国家試験 第34回 午前 問41。過失による事故が医療過誤に当たることの区別）
+  uncertainty: 用語の定義は、厚生労働省 医療安全対策検討会議「医療安全推進総合対策」（平成14年）の概念整理を、総務省の行政評価・監視結果報告書（SRC-8601）が引用した本文で確認した。事故等事案とヒヤリ・ハット事例の範囲は、医療法施行規則第9条の20の2に基づく厚生労働省の事業資料（SRC-8602）で確認した。第34回 午前 問41の採点上の取扱いはなく、本問は対象外であることを合格発表で確認した。施術所で事故が起きた際の報告先や対応手順そのものを定めた公的資料は確保できなかったため、カードは用語の整理の範囲にとどめた（欠番候補 JU-003 の残りの課題）。
+  curriculum:
+    kokushi: 柔道整復師国試2022 必修2 医療の安全／柔道整復理論 総論17 患者安全と施術
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-08'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1a_exam_facts_ingest.md から（新形式。legal_basis・source_class は原本の値）

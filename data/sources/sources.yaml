@@ -56555,3 +56555,768 @@
   - date: '2026-12-08'
     by: claude-code
     change: 取り込み：raw/HOLD1d_orthoptics_rehab_nursing_ingest.md の出典マスター表から
+- id: SRC-8500
+  legacy_id: null
+  title: 厚生労働省. 第115回看護師国家試験の問題および正答（令和8年2月15日実施）
+  citation: 厚生労働省. 第115回看護師国家試験の問題および正答（令和8年2月15日実施）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 政府標準利用規約（厚生労働省ホームページ）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1a_exam_facts_ingest.md の出典マスター表から
+- id: SRC-8501
+  legacy_id: null
+  title: Plaiasu V. Down Syndrome – Genetics and Cardiogenetics. Maedica (Buchar). 2017;12(3):208-213
+  citation: Plaiasu V. Down Syndrome – Genetics and Cardiogenetics. Maedica (Buchar). 2017;12(3):208-213
+  doi: null
+  pmid: '29218069'
+  pmcid: null
+  license_note: PMC 掲載ページに CC 表示なし（全文公開）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1a_exam_facts_ingest.md の出典マスター表から
+- id: SRC-8502
+  legacy_id: null
+  title: Al-Nbaheen MS. Analysis of Downs syndrome with molecular techniques for future diagnoses. Saudi J Biol Sci. 2018;25(3):558-562
+  citation: Al-Nbaheen MS. Analysis of Downs syndrome with molecular techniques for future diagnoses. Saudi J Biol Sci. 2018;25(3):558-562
+  doi: 10.1016/j.sjbs.2016.01.044
+  pmid: '29686519'
+  pmcid: null
+  license_note: CC BY-NC-ND 4.0（PMC 掲載ページの表示で確認）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1a_exam_facts_ingest.md の出典マスター表から
+- id: SRC-8503
+  legacy_id: null
+  title: 障害者虐待の防止、障害者の養護者に対する支援等に関する法律（平成23年法律第79号、現行法）
+  citation: 障害者虐待の防止、障害者の養護者に対する支援等に関する法律（平成23年法律第79号、現行法）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 法令（著作権法13条により権利の目的とならない）
+  legacy_basis_tag: null
+  legal_basis: C
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1a_exam_facts_ingest.md の出典マスター表から
+- id: SRC-8504
+  legacy_id: null
+  title: 文部科学省. 障害者虐待の防止と対応（研修教材モジュール12）
+  citation: 文部科学省. 障害者虐待の防止と対応（研修教材モジュール12）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 政府標準利用規約（文部科学省ホームページ）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1a_exam_facts_ingest.md の出典マスター表から
+- id: SRC-8505
+  legacy_id: null
+  title: 'Hunter RW, Bailey MA. Hyperkalemia: pathophysiology, risk factors and consequences. Nephrol Dial Transplant. 2019;34(Suppl 3):iii2-iii11'
+  citation: 'Hunter RW, Bailey MA. Hyperkalemia: pathophysiology, risk factors and consequences. Nephrol Dial Transplant. 2019;34(Suppl 3):iii2-iii11'
+  doi: 10.1093/ndt/gfz206
+  pmid: '31800080'
+  pmcid: null
+  license_note: CC BY 4.0（PMC 掲載ページの表示で確認）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1a_exam_facts_ingest.md の出典マスター表から
+- id: SRC-8506
+  legacy_id: null
+  title: 'Horne R, Chapman SCE, Parham R, Freemantle N, Forbes A, Cooper V. Understanding patients'' adherence-related beliefs about medicines prescribed for long-term conditions: a meta-analytic review of the necessity-concerns framework. PLoS One. 2013;8(12):e80633'
+  citation: 'Horne R, Chapman SCE, Parham R, Freemantle N, Forbes A, Cooper V. Understanding patients'' adherence-related beliefs about medicines prescribed for long-term conditions: a meta-analytic review of the necessity-concerns framework. PLoS One. 2013;8(12):e80633'
+  doi: 10.1371/journal.pone.0080633
+  pmid: '24312488'
+  pmcid: null
+  license_note: CC BY（PMC 掲載ページの表示で確認）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1a_exam_facts_ingest.md の出典マスター表から
+- id: SRC-8507
+  legacy_id: null
+  title: 'Shahin W, Kennedy GA, Stupans I. The consequences of general medication beliefs measured by the Beliefs about Medicines Questionnaire on medication adherence: a systematic review. Pharmacy. 2020;8(3):147'
+  citation: 'Shahin W, Kennedy GA, Stupans I. The consequences of general medication beliefs measured by the Beliefs about Medicines Questionnaire on medication adherence: a systematic review. Pharmacy. 2020;8(3):147'
+  doi: 10.3390/pharmacy8030147
+  pmid: '32824492'
+  pmcid: null
+  license_note: CC BY 4.0（PMC 掲載ページの表示で確認）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1a_exam_facts_ingest.md の出典マスター表から
+- id: SRC-8508
+  legacy_id: null
+  title: Ortiz-Alvarez O, Mikrogianakis A; Canadian Paediatric Society, Acute Care Committee. Managing the paediatric patient with an acute asthma exacerbation. Paediatr Child Health. 2012;17(5):251-262
+  citation: Ortiz-Alvarez O, Mikrogianakis A; Canadian Paediatric Society, Acute Care Committee. Managing the paediatric patient with an acute asthma exacerbation. Paediatr Child Health. 2012;17(5):251-262
+  doi: 10.1093/pch/17.5.251
+  pmid: '23633900'
+  pmcid: null
+  license_note: PMC 掲載ページに CC 表示なし（Canadian Paediatric Society の著作物、全文公開）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1a_exam_facts_ingest.md の出典マスター表から
+- id: SRC-8509
+  legacy_id: null
+  title: 'Carbogim FC, Oliveira LB, Püschel VAA. Critical thinking: concept analysis from the perspective of Rodger''s evolutionary method of concept analysis. Rev Lat Am Enfermagem. 2016;24:e2785'
+  citation: 'Carbogim FC, Oliveira LB, Püschel VAA. Critical thinking: concept analysis from the perspective of Rodger''s evolutionary method of concept analysis. Rev Lat Am Enfermagem. 2016;24:e2785'
+  doi: 10.1590/1518-8345.1191.2785
+  pmid: '27598376'
+  pmcid: null
+  license_note: CC BY（PMC 掲載ページの表示で確認）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1a_exam_facts_ingest.md の出典マスター表から
+- id: SRC-8510
+  legacy_id: null
+  title: 'Papathanasiou IV, Kleisiaris CF, Fradelos EC, Kakou K, Kourkouta L. Critical thinking: the development of an essential skill for nursing students. Acta Inform Med. 2014;22(4):283-286'
+  citation: 'Papathanasiou IV, Kleisiaris CF, Fradelos EC, Kakou K, Kourkouta L. Critical thinking: the development of an essential skill for nursing students. Acta Inform Med. 2014;22(4):283-286'
+  doi: 10.5455/aim.2014.22.283-286
+  pmid: '25395733'
+  pmcid: null
+  license_note: CC BY-NC-SA 3.0（PMC 掲載ページの表示で確認）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1a_exam_facts_ingest.md の出典マスター表から
+- id: SRC-8511
+  legacy_id: null
+  title: 厚生労働省. 障害のある人に対する相談支援について（厚生労働省ホームページ）
+  citation: 厚生労働省. 障害のある人に対する相談支援について（厚生労働省ホームページ）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 政府標準利用規約（厚生労働省ホームページ）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1a_exam_facts_ingest.md の出典マスター表から
+- id: SRC-8512
+  legacy_id: null
+  title: 民生委員法（昭和23年法律第198号、現行法）
+  citation: 民生委員法（昭和23年法律第198号、現行法）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 法令（著作権法13条により権利の目的とならない）
+  legacy_basis_tag: null
+  legal_basis: C
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1a_exam_facts_ingest.md の出典マスター表から
+- id: SRC-8513
+  legacy_id: null
+  title: Abraham P, Acharya S. Current and emerging treatment options for Graves' hyperthyroidism. Ther Clin Risk Manag. 2010;6:29-40
+  citation: Abraham P, Acharya S. Current and emerging treatment options for Graves' hyperthyroidism. Ther Clin Risk Manag. 2010;6:29-40
+  doi: 10.2147/tcrm.s5229
+  pmid: '20169034'
+  pmcid: null
+  license_note: Dove Medical Press のオープンアクセス（非商用利用可の表示。PMC 掲載ページで確認）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1a_exam_facts_ingest.md の出典マスター表から
+- id: SRC-8514
+  legacy_id: null
+  title: 'André D, et al. Acute iatrogenic agranulocytosis: a rare and dire case of an adverse drug reaction to be aware. Case Rep Med. 2020;2020:6125626'
+  citation: 'André D, et al. Acute iatrogenic agranulocytosis: a rare and dire case of an adverse drug reaction to be aware. Case Rep Med. 2020;2020:6125626'
+  doi: 10.1155/2020/6125626
+  pmid: '33294235'
+  pmcid: null
+  license_note: CC BY（PMC 掲載ページの表示で確認）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1a_exam_facts_ingest.md の出典マスター表から
+- id: SRC-8540
+  legacy_id: null
+  title: 厚生労働省. 第61回理学療法士国家試験の問題および正答（令和8年2月23日実施）
+  citation: 厚生労働省. 第61回理学療法士国家試験の問題および正答（令和8年2月23日実施）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 政府標準利用規約（厚生労働省ホームページ）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1a_exam_facts_ingest.md の出典マスター表から
+- id: SRC-8541
+  legacy_id: null
+  title: 厚生労働省. 第61回作業療法士国家試験の問題および正答（令和8年2月23日実施）
+  citation: 厚生労働省. 第61回作業療法士国家試験の問題および正答（令和8年2月23日実施）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 政府標準利用規約（厚生労働省ホームページ）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1a_exam_facts_ingest.md の出典マスター表から
+- id: SRC-8542
+  legacy_id: null
+  title: 文部科学省・厚生労働省・経済産業省. 人を対象とする生命科学・医学系研究に関する倫理指針（令和3年告示第1号、令和5年3月27日一部改正）
+  citation: 文部科学省・厚生労働省・経済産業省. 人を対象とする生命科学・医学系研究に関する倫理指針（令和3年告示第1号、令和5年3月27日一部改正）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 政府標準利用規約（厚生労働省ホームページ）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1a_exam_facts_ingest.md の出典マスター表から
+- id: SRC-8543
+  legacy_id: null
+  title: 公益財団法人日本医療機能評価機構 医療事故防止事業部. 医療事故情報収集等事業の概要. 2025年9月
+  citation: 公益財団法人日本医療機能評価機構 医療事故防止事業部. 医療事故情報収集等事業の概要. 2025年9月
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: ライセンス表示を確認できず（公益財団法人の公表資料）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1a_exam_facts_ingest.md の出典マスター表から
+- id: SRC-8544
+  legacy_id: null
+  title: 'Executive Committee of the International Society of Lymphology. The diagnosis and treatment of peripheral lymphedema: 2020 Consensus Document of the International Society of Lymphology. Lymphology. 2020;53(1):3-19'
+  citation: 'Executive Committee of the International Society of Lymphology. The diagnosis and treatment of peripheral lymphedema: 2020 Consensus Document of the International Society of Lymphology. Lymphology. 2020;53(1):3-19'
+  doi: null
+  pmid: '32521126'
+  pmcid: null
+  license_note: 本文に「Permission granted for single print for individual use. Reproduction not permitted without permission of Journal LYMPHOLOGY」と表示
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1a_exam_facts_ingest.md の出典マスター表から
+- id: SRC-8545
+  legacy_id: null
+  title: Kettyle G. Multidisciplinary Approach to Cancer Pain Management. Ulster Medical Journal. 2023;92(1):55-58
+  citation: Kettyle G. Multidisciplinary Approach to Cancer Pain Management. Ulster Medical Journal. 2023;92(1):55-58
+  doi: null
+  pmid: '36762129'
+  pmcid: null
+  license_note: CC BY-NC-SA 4.0（PMC 掲載ページの表示。Ulster Medical Society が同ライセンスで許諾）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1a_exam_facts_ingest.md の出典マスター表から
+- id: SRC-8546
+  legacy_id: null
+  title: Kwah LK, Diong J. National Institutes of Health Stroke Scale (NIHSS). Journal of Physiotherapy. 2014;60(1):61
+  citation: Kwah LK, Diong J. National Institutes of Health Stroke Scale (NIHSS). Journal of Physiotherapy. 2014;60(1):61
+  doi: 10.1016/j.jphys.2013.12.012
+  pmid: '24856948'
+  pmcid: null
+  license_note: ライセンス表示を確認できず（Journal of Physiotherapy は全記事オープンアクセスで、本文を誌のサイトで確認）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1a_exam_facts_ingest.md の出典マスター表から
+- id: SRC-8547
+  legacy_id: null
+  title: 'Ananth G, Cuddapah GV, Shukla A, Shighakolli R. An Atypical Presentation of Motor Aphasia: A Case Report and Review of Literature. Cureus. 2021;13(11):e19495'
+  citation: 'Ananth G, Cuddapah GV, Shukla A, Shighakolli R. An Atypical Presentation of Motor Aphasia: A Case Report and Review of Literature. Cureus. 2021;13(11):e19495'
+  doi: 10.7759/cureus.19495
+  pmid: '34912635'
+  pmcid: null
+  license_note: CC BY 4.0
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1a_exam_facts_ingest.md の出典マスター表から
+- id: SRC-8548
+  legacy_id: null
+  title: 厚生労働省. 医療情報システムの安全管理に関するガイドライン 第6.0版 システム運用編. 2023
+  citation: 厚生労働省. 医療情報システムの安全管理に関するガイドライン 第6.0版 システム運用編. 2023
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 政府標準利用規約（厚生労働省ホームページ）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1a_exam_facts_ingest.md の出典マスター表から
+- id: SRC-8549
+  legacy_id: null
+  title: Yamada M, Teranishi T, Suzuki M, Ohtsuka K, Ito M, Maeda A, Kanada Y. Examination of the lifestyle of head injury patients using the Frenchay Activities Index. Fujita Medical Journal. 2023;9(4):282-287
+  citation: Yamada M, Teranishi T, Suzuki M, Ohtsuka K, Ito M, Maeda A, Kanada Y. Examination of the lifestyle of head injury patients using the Frenchay Activities Index. Fujita Medical Journal. 2023;9(4):282-287
+  doi: 10.20407/fmj.2022-036
+  pmid: '38077959'
+  pmcid: null
+  license_note: CC BY（本文に Creative Commons Attribution License の表示）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1a_exam_facts_ingest.md の出典マスター表から
+- id: SRC-8600
+  legacy_id: null
+  title: 厚生労働省. 第34回柔道整復師国家試験 問題および正答番号（2026年実施、厚生労働省公表）
+  citation: 厚生労働省. 第34回柔道整復師国家試験 問題および正答番号（2026年実施、厚生労働省公表）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 政府標準利用規約（厚生労働省ホームページ）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1a_exam_facts_ingest.md の出典マスター表から
+- id: SRC-8601
+  legacy_id: null
+  title: 総務省. 医療安全対策に関する行政評価・監視 結果報告書（厚生労働省 医療安全対策検討会議「医療安全推進総合対策」平成14年の用語定義を引用）
+  citation: 総務省. 医療安全対策に関する行政評価・監視 結果報告書（厚生労働省 医療安全対策検討会議「医療安全推進総合対策」平成14年の用語定義を引用）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 政府標準利用規約（総務省ホームページ）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1a_exam_facts_ingest.md の出典マスター表から
+- id: SRC-8602
+  legacy_id: null
+  title: 厚生労働省. 医療事故情報収集等事業について（令和3年4月1日、厚生労働省医政局資料。事故等事案とヒヤリ・ハット事例の範囲は医療法施行規則第9条の20の2に基づく）
+  citation: 厚生労働省. 医療事故情報収集等事業について（令和3年4月1日、厚生労働省医政局資料。事故等事案とヒヤリ・ハット事例の範囲は医療法施行規則第9条の20の2に基づく）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 政府標準利用規約（厚生労働省ホームページ）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1a_exam_facts_ingest.md の出典マスター表から
+- id: SRC-8603
+  legacy_id: null
+  title: 'Nairoukh Z, Jahangir S, Adjepong D, Malik BH. Distal Radial Artery Access: The Future of Cardiovascular Intervention. Cureus. 2020;12(3):e7201'
+  citation: 'Nairoukh Z, Jahangir S, Adjepong D, Malik BH. Distal Radial Artery Access: The Future of Cardiovascular Intervention. Cureus. 2020;12(3):e7201'
+  doi: 10.7759/cureus.7201
+  pmid: '32269880'
+  pmcid: null
+  license_note: CC BY（Creative Commons Attribution License）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1a_exam_facts_ingest.md の出典マスター表から
+- id: SRC-8604
+  legacy_id: null
+  title: 'Rutgers C, Verweij LPE, Priester-Vink S, van Deurzen DFP, Maas M, van den Bekerom MPJ. Recurrence in traumatic anterior shoulder dislocations increases the prevalence of Hill–Sachs and Bankart lesions: a systematic review and meta-analysis. Knee Surg Sports Traumatol Arthrosc. 2022'
+  citation: 'Rutgers C, Verweij LPE, Priester-Vink S, van Deurzen DFP, Maas M, van den Bekerom MPJ. Recurrence in traumatic anterior shoulder dislocations increases the prevalence of Hill–Sachs and Bankart lesions: a systematic review and meta-analysis. Knee Surg Sports Traumatol Arthrosc. 2022'
+  doi: 10.1007/s00167-021-06847-7
+  pmid: '34988633'
+  pmcid: null
+  license_note: CC BY 4.0
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1a_exam_facts_ingest.md の出典マスター表から
+- id: SRC-8605
+  legacy_id: null
+  title: 'Wagemans J, Bleakley C, Taeymans J, Schurz AP, Kuppens K, Baur H, Vissers D. Exercise-based rehabilitation reduces reinjury following acute lateral ankle sprain: A systematic review update with meta-analysis. PLoS One. 2022;17(2):e0262023'
+  citation: 'Wagemans J, Bleakley C, Taeymans J, Schurz AP, Kuppens K, Baur H, Vissers D. Exercise-based rehabilitation reduces reinjury following acute lateral ankle sprain: A systematic review update with meta-analysis. PLoS One. 2022;17(2):e0262023'
+  doi: 10.1371/journal.pone.0262023
+  pmid: '35134061'
+  pmcid: null
+  license_note: CC BY（Creative Commons Attribution License）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1a_exam_facts_ingest.md の出典マスター表から
+- id: SRC-8606
+  legacy_id: null
+  title: 'Giangregorio LM, Papaioannou A, MacIntyre NJ, et al. Too Fit To Fracture: exercise recommendations for individuals with osteoporosis or osteoporotic vertebral fracture. Osteoporos Int. 2014;25(3):821-835'
+  citation: 'Giangregorio LM, Papaioannou A, MacIntyre NJ, et al. Too Fit To Fracture: exercise recommendations for individuals with osteoporosis or osteoporotic vertebral fracture. Osteoporos Int. 2014;25(3):821-835'
+  doi: 10.1007/s00198-013-2523-2
+  pmid: '24281053'
+  pmcid: null
+  license_note: © International Osteoporosis Foundation and National Osteoporosis Foundation（CC表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1a_exam_facts_ingest.md の出典マスター表から
+- id: SRC-8607
+  legacy_id: null
+  title: 厚生労働省. 深部静脈血栓症/肺塞栓症（いわゆるエコノミークラス症候群）の予防Q＆A（一般の方々のために）改訂版（厚生労働省厚生労働科学研究事業 血液凝固異常症研究班作成、厚生労働省ホームページ公表）
+  citation: 厚生労働省. 深部静脈血栓症/肺塞栓症（いわゆるエコノミークラス症候群）の予防Q＆A（一般の方々のために）改訂版（厚生労働省厚生労働科学研究事業 血液凝固異常症研究班作成、厚生労働省ホームページ公表）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 政府標準利用規約（厚生労働省ホームページ）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1a_exam_facts_ingest.md の出典マスター表から
+- id: SRC-8608
+  legacy_id: null
+  title: Lenert LA. Toward Medical Documentation That Enhances Situational Awareness Learning. AMIA Annu Symp Proc. 2016:763-771（2017年公表）
+  citation: Lenert LA. Toward Medical Documentation That Enhances Situational Awareness Learning. AMIA Annu Symp Proc. 2016:763-771（2017年公表）
+  doi: null
+  pmid: '28269872'
+  pmcid: null
+  license_note: Open Access（verbatim copying and redistribution permitted）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1a_exam_facts_ingest.md の出典マスター表から
+- id: SRC-8609
+  legacy_id: null
+  title: Sapkota B. Community pharmacy-based SOAP notes documentation. Medicine (Baltimore). 2022;101(30):e29495
+  citation: Sapkota B. Community pharmacy-based SOAP notes documentation. Medicine (Baltimore). 2022;101(30):e29495
+  doi: 10.1097/MD.0000000000029495
+  pmid: '35905260'
+  pmcid: null
+  license_note: CC BY-NC 4.0
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1a_exam_facts_ingest.md の出典マスター表から
+- id: SRC-8610
+  legacy_id: null
+  title: Vu HTT, Dong D, Cao HL, Verstraten T, Lefeber D, Vanderborght B, Geeroms J. A Review of Gait Phase Detection Algorithms for Lower Limb Prostheses. Sensors. 2020;20(14):3972
+  citation: Vu HTT, Dong D, Cao HL, Verstraten T, Lefeber D, Vanderborght B, Geeroms J. A Review of Gait Phase Detection Algorithms for Lower Limb Prostheses. Sensors. 2020;20(14):3972
+  doi: 10.3390/s20143972
+  pmid: '32708924'
+  pmcid: null
+  license_note: CC BY 4.0
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1a_exam_facts_ingest.md の出典マスター表から
+- id: SRC-8630
+  legacy_id: null
+  title: 第34回あん摩マッサージ指圧師国家試験（東洋療法研修試験財団の公表問題・正答）
+  citation: 第34回あん摩マッサージ指圧師国家試験（東洋療法研修試験財団の公表問題・正答）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 東洋療法研修試験財団の公表資料（CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1a_exam_facts_ingest.md の出典マスター表から
+- id: SRC-8631
+  legacy_id: null
+  title: Park SJ, Jin M, Joo JC, Kwon YM. Assessment of Factors Associated with the Safety Depth of GV15 Yamen. J Pharmacopuncture. 2014;17(1)
+  citation: Park SJ, Jin M, Joo JC, Kwon YM. Assessment of Factors Associated with the Safety Depth of GV15 Yamen. J Pharmacopuncture. 2014;17(1)
+  doi: null
+  pmid: '25780692'
+  pmcid: null
+  license_note: CC BY-NC 3.0
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1a_exam_facts_ingest.md の出典マスター表から
+- id: SRC-8632
+  legacy_id: null
+  title: Kametani H, Sato A, Sato Y, Simpson A. Neural mechanisms of reflex facilitation and inhibition of gastric motility to stimulation of various skin areas in rats. J Physiol. 1979;294:407-418
+  citation: Kametani H, Sato A, Sato Y, Simpson A. Neural mechanisms of reflex facilitation and inhibition of gastric motility to stimulation of various skin areas in rats. J Physiol. 1979;294:407-418
+  doi: 10.1113/jphysiol.1979.sp012937
+  pmid: '512950'
+  pmcid: null
+  license_note: © The Physiological Society 1979（PMC 収載）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1a_exam_facts_ingest.md の出典マスター表から
+- id: SRC-8633
+  legacy_id: null
+  title: Ma Q. Somato-Autonomic Reflexes of Acupuncture. Med Acupunct. 2020;32(6):362-366
+  citation: Ma Q. Somato-Autonomic Reflexes of Acupuncture. Med Acupunct. 2020;32(6):362-366
+  doi: 10.1089/acu.2020.1488
+  pmid: '33362888'
+  pmcid: null
+  license_note: © Mary Ann Liebert, Inc. 2020
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1a_exam_facts_ingest.md の出典マスター表から
+- id: SRC-8680
+  legacy_id: null
+  title: Ah-Kee EY, Egong E, Shafi A, Lim LT, Li Yim J. A review of drug-induced acute angle closure glaucoma for non-ophthalmologists. Qatar Med J. 2015;2015(1):6
+  citation: Ah-Kee EY, Egong E, Shafi A, Lim LT, Li Yim J. A review of drug-induced acute angle closure glaucoma for non-ophthalmologists. Qatar Med J. 2015;2015(1):6
+  doi: 10.5339/qmj.2015.6
+  pmid: '26535174'
+  pmcid: null
+  license_note: Creative Commons Attribution license CC BY 4.0（PMC の表示）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1a_exam_facts_ingest.md の出典マスター表から
+- id: SRC-8681
+  legacy_id: null
+  title: 'Mankowska ND, Marcinkowska AB, Waskow M, Sharma RI, Kot J, Winklewski PJ. Critical Flicker Fusion Frequency: A Narrative Review. Medicina. 2021;57(10):1096'
+  citation: 'Mankowska ND, Marcinkowska AB, Waskow M, Sharma RI, Kot J, Winklewski PJ. Critical Flicker Fusion Frequency: A Narrative Review. Medicina. 2021;57(10):1096'
+  doi: 10.3390/medicina57101096
+  pmid: '34684133'
+  pmcid: null
+  license_note: Creative Commons Attribution (CC BY) license（CC BY 4.0、PMC の表示）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1a_exam_facts_ingest.md の出典マスター表から
+- id: SRC-8682
+  legacy_id: null
+  title: 'Muth T, Schipke JD, Brebeck A-K, Dreyer S. Assessing Critical Flicker Fusion Frequency: Which Confounders? A Narrative Review. Medicina. 2023;59(4):800'
+  citation: 'Muth T, Schipke JD, Brebeck A-K, Dreyer S. Assessing Critical Flicker Fusion Frequency: Which Confounders? A Narrative Review. Medicina. 2023;59(4):800'
+  doi: 10.3390/medicina59040800
+  pmid: '37109758'
+  pmcid: null
+  license_note: Creative Commons Attribution (CC BY) license（CC BY 4.0、PMC の表示）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1a_exam_facts_ingest.md の出典マスター表から
+- id: SRC-8683
+  legacy_id: null
+  title: 'Tomac S. The Irvine prism test: does the positive response indicate suppression scotoma? Int Ophthalmol. 2006;26(1-2):67-72'
+  citation: 'Tomac S. The Irvine prism test: does the positive response indicate suppression scotoma? Int Ophthalmol. 2006;26(1-2):67-72'
+  doi: 10.1007/s10792-006-0004-8
+  pmid: '16786178'
+  pmcid: null
+  license_note: International Ophthalmology（Springer、CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1a_exam_facts_ingest.md の出典マスター表から
+- id: SRC-8688
+  legacy_id: null
+  title: Garretty T. The agreement between the Irvine 4 diopter prism test and assessment of ocular fixation in microtropia with identity. Strabismus. 2021;29(2):81-85
+  citation: Garretty T. The agreement between the Irvine 4 diopter prism test and assessment of ocular fixation in microtropia with identity. Strabismus. 2021;29(2):81-85
+  doi: 10.1080/09273972.2021.1914675
+  pmid: '33886409'
+  pmcid: null
+  license_note: Strabismus（Taylor & Francis、CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1a_exam_facts_ingest.md の出典マスター表から
+- id: SRC-8700
+  legacy_id: null
+  title: 厚生労働省. 第120回医師国家試験の問題および正答（令和8年2月7日・8日実施）
+  citation: 厚生労働省. 第120回医師国家試験の問題および正答（令和8年2月7日・8日実施）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 政府標準利用規約（厚生労働省ホームページ）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1Ma_physician_ingest.md の出典マスター表から
+- id: SRC-8701
+  legacy_id: null
+  title: 日本エイズ学会・日本臨床検査医学会. 診療におけるHIV-1/2感染症の診断ガイドライン2020版（標準推奨法）. 2020
+  citation: 日本エイズ学会・日本臨床検査医学会. 診療におけるHIV-1/2感染症の診断ガイドライン2020版（標準推奨法）. 2020
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 学会の著作物（CC表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1Ma_physician_ingest.md の出典マスター表から
+- id: SRC-8702
+  legacy_id: null
+  title: Owczarek W, et al. The incidence and management of cutaneous adverse events of the epidermal growth factor receptor inhibitors. Postepy Dermatol Alergol. 2017;34(5):418-428
+  citation: Owczarek W, et al. The incidence and management of cutaneous adverse events of the epidermal growth factor receptor inhibitors. Postepy Dermatol Alergol. 2017;34(5):418-428
+  doi: 10.5114/ada.2017.71106
+  pmid: '29507555'
+  pmcid: null
+  license_note: CC BY-NC-SA 4.0（PMC5831275の表示で確認。独立検証で確定）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1Ma_physician_ingest.md の出典マスター表から
+- id: SRC-8704
+  legacy_id: null
+  title: 'Centers for Disease Control and Prevention. Principles of Epidemiology in Public Health Practice, Third Edition. Lesson 3: Measures of Risk（Section 5: Measures of Association）'
+  citation: 'Centers for Disease Control and Prevention. Principles of Epidemiology in Public Health Practice, Third Edition. Lesson 3: Measures of Risk（Section 5: Measures of Association）'
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 米国政府著作物（17 U.S.C. §105により著作権の対象とならない）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_US
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1Ma_physician_ingest.md の出典マスター表から
+- id: SRC-8705
+  legacy_id: null
+  title: 厚生労働省. 死亡診断書（死体検案書）の様式（「死因の種類」の区分を含む現行様式）
+  citation: 厚生労働省. 死亡診断書（死体検案書）の様式（「死因の種類」の区分を含む現行様式）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 政府標準利用規約（厚生労働省ホームページ）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1Ma_physician_ingest.md の出典マスター表から
+- id: SRC-8706
+  legacy_id: null
+  title: Platon AL, et al. An Update on Obstructive Sleep Apnea Syndrome — A Literature Review. Medicina (Kaunas). 2023;59(8):1459
+  citation: Platon AL, et al. An Update on Obstructive Sleep Apnea Syndrome — A Literature Review. Medicina (Kaunas). 2023;59(8):1459
+  doi: 10.3390/medicina59081459
+  pmid: '37629749'
+  pmcid: null
+  license_note: CC BY 4.0
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1Ma_physician_ingest.md の出典マスター表から
