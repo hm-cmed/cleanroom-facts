@@ -524,3 +524,178 @@
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/JT3_judo_therapy.md から（新形式。legal_basis・source_class は原本の値）
+- id: JF-001
+  domain: JF
+  subdomain: 骨折総論
+  assertion:
+    plain_statement_ja: 骨折は、骨折線の向きや骨片の数といった形態によって分類される。骨幹部の骨折の形態は、単純な横骨折・斜骨折・螺旋骨折と、より複雑な粉砕骨折（多骨片骨折）に分けられる。
+    condition:
+      region: 日本
+      対象: 柔道整復師の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-8400
+    source: Meinberg EG, Agel J, Roberts CS, Karam MD, Kellam JF. Fracture and Dislocation Classification Compendium—2018. J Orthop Trauma. 2018;32 Suppl 1:S1-S170
+    doi: 10.1097/BOT.0000000000001063
+    pmid: '29256945'
+    pmcid: null
+    url: null
+    source_license: © 2018 AO Foundation／Orthopaedic Trauma Association（CC表示なし）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: SRC-8401（Patel NK ら 2018。骨折パターンを単純な横・斜・螺旋と、より複雑な粉砕・関節内骨折に分ける記述）、SRC-6214（国家試験 第31回 午後 問69・問90。横骨折・斜骨折・螺旋骨折が骨折の型として扱われている）
+  uncertainty: 3点で一致を確認：AO/OTA 分類コンペンディウム2018（SRC-8400）の骨幹部骨折の形態の節（simple の下位に spiral・oblique・transverse を置き、多骨片のものを multifragmentary とする）、Patel NK ら（Indian J Orthop、2018、SRC-8401）の分類の段落、国家試験 第31回 午後 問69・問90（SRC-6214）の3点で、形態による分類の一致を確かめた。第31回 午後 問69 は厚生労働省が複数の選択肢を正解として採点した問題であり（同回合格発表で確認。採点上の取扱いの対象は他に午前 問123・午後 問57）、型の存在の傍証としてのみ使った。もとのカードにあった成り立ちによる分類（外傷性・疲労・病的）と皮膚の損傷の有無による分類（開放・閉鎖）は、疲労骨折の傍証（第31回 午後 問70）が国試にあるだけで論文側の正面の裏づけがそろわず、3点に届かなかったため主張に入れていない。Patel らは小児の脛骨骨幹部骨折の総説であり、部位と年代が限られる。
+  curriculum:
+    kokushi: 柔道整復師国試2022 柔道整復理論 総論6 骨折
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-08'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1a_judo_ingest.md から（新形式。legal_basis・source_class は原本の値）
+- id: JF-002
+  domain: JF
+  subdomain: 骨折総論
+  assertion:
+    plain_statement_ja: 骨折の診察では、疼痛、腫脹、皮下出血斑、機能障害といった症状に加えて、変形、異常可動性、軋轢音の有無を確かめる。
+    condition:
+      region: 日本
+      対象: 柔道整復師の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-8410
+    source: 'Dent JA (validator: Tibrewal S). Fractures—Long Bones, Upper Limb. Synopsis of Causation. Ministry of Defence (United Kingdom). 2008'
+    doi: null
+    pmid: null
+    pmcid: null
+    url: null
+    source_license: 英国政府（国防省）の公表文書（ライセンス表示を確認できず）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: SRC-8411（Whiteing NL 2008。骨折の身体所見の一覧に異常運動・軋轢音・変形・出血斑・圧痛・機能障害・腫脹を挙げる）、SRC-6212（国家試験 第28回 午後 問68。骨折に固有の症状は骨片の転位）、SRC-6210（国家試験 第25回 午前 問17。異常可動性を確認する際は神経・血管の損傷に注意する）
+  uncertainty: 3点で一致を確認：英国防省の公的文書（SRC-8410）の Clinical Features の節（疼痛・腫脹・機能喪失を急性骨折の特徴とし、変形と軋轢音を挙げる）、Whiteing（Nurs Stand、2008、SRC-8411）の骨折の身体所見の一覧、国家試験（第28回 午後 問68、第25回 午前 問17）の3点で、確かめる所見の範囲の一致を確かめた。第28回の採点上の取扱いは午前 問109のみ、第25回は午前 問4のみで、いずれも本カードの問題は対象外（厚生労働省の各回合格発表で確認）。もとのカードにあった、一般的な外傷の症状と骨折に固有の所見の区別は、国家試験では確認できるが論文・公的資料側の明示が弱く、異常可動性や軋轢音を無理に引き起こそうとしない注意も、国家試験（第25回 午前 問17）と英国防省文書（軋轢音は故意に引き起こすべきでないとする）の2点にとどまったため、いずれも主張には入れず、未解決事項に残した。
+  curriculum:
+    kokushi: 柔道整復師国試2022 柔道整復理論 総論6 骨折
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-08'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1a_judo_ingest.md から（新形式。legal_basis・source_class は原本の値）
+- id: JF-003
+  domain: JF
+  subdomain: 骨折総論
+  assertion:
+    plain_statement_ja: 骨折の治癒は、骨折部に血腫ができて炎症が起きる時期から始まり、軟らかい仮骨（軟性仮骨）ができて骨折部がつながり、やがて硬い骨の仮骨（硬性仮骨）に置き換わり、最後に骨の形と内部構造がもとの状態へ作り替えられるリモデリングの時期へ進む。治癒の進み方は、年齢、固定の安定性、骨折部の血行などに左右される。
+    condition:
+      region: 日本
+      対象: 柔道整復師の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-1953
+    source: 'Beeharry MW, Ahmad B. Principles of Fracture Healing and Fixation: A Literature Review. Cureus. 2024'
+    doi: 10.7759/cureus.76250
+    pmid: '39717521'
+    pmcid: PMC11665253
+    url: null
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: SRC-1952（Einhorn & Gerstenfeld 2015。治癒の各相と固定の安定性の節）、SRC-8402（ElHawary ら 2021。二次性治癒の4段階を軟性仮骨・硬性仮骨の語で述べる）、SRC-8428（Saul & Khosla 2022。治癒の4期と加齢による治癒障害）、SRC-6214（国家試験 第31回 午後 問68。治癒過程の順序）、SRC-6210（国家試験 第25回 午後 問70。血腫形成が治癒の起点）、SRC-6212（国家試験 第28回 午後 問72・問76。年齢がリモデリングに関与する側の所見とリモデリング期の段階名）
+  uncertainty: 3点で一致を確認：治癒の順序は、Beeharry & Ahmad（Cureus、2024、SRC-1953）の Stages of Fracture Healing の段落（血腫形成から肉芽組織・仮骨形成を経てリモデリングへ）、Einhorn & Gerstenfeld（Nat Rev Rheumatol、2015、SRC-1952）の Phases of fracture healing の節、ElHawary ら（Semin Plast Surg、2021、SRC-8402）の二次性治癒の4段階、国家試験（第31回 午後 問68、第25回 午後 問70）の4資料で一致を確かめた。軟性仮骨・硬性仮骨の語は ElHawary らがそのまま使い、Beeharry らは線維軟骨性仮骨から織骨への置き換えとして対応する過程を述べる。因子については、固定の安定性と血行は SRC-1952・SRC-1953・SRC-8402 で、年齢は SRC-1953（炎症反応と年齢）と Saul & Khosla（Endocr Rev、2022、SRC-8428）と国家試験 第28回 午後 問72で、それぞれ3点の一致を確かめた。第31回の採点上の取扱いは午前 問123・午後 問57・問69、第25回は午前 問4のみ、第28回は午前 問109のみで、本カードの問題はいずれも対象外。もとのカードにあった骨折の部位と形という因子は、国家試験 第28回 午後 問72 の1点しか正面の裏づけがなく、主張に入れていない。各段階の時期の数値は資料間で表記に幅があり書いていない。治癒の枠組み全体（治癒障害を含む）は TJ-035 を参照する。
+  curriculum:
+    kokushi: 柔道整復師国試2022 柔道整復理論 総論6 骨折
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-08'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1a_judo_ingest.md から（新形式。legal_basis・source_class は原本の値）
+- id: JF-004
+  domain: JF
+  subdomain: 骨折各論
+  assertion:
+    plain_statement_ja: Colles骨折は、手をついて転倒したときに生じる橈骨遠位端の骨折で、遠位骨片が背側へ転位し、手関節部がフォーク状に変形する。診察では、疼痛、腫脹、変形に加えて、橈骨動脈の拍動、手指の感覚と運動など神経血管の状態を確かめる。
+    condition:
+      region: 日本
+      対象: 柔道整復師の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-8404
+    source: Lim JA, Loh BLC, Sylvestor G, Khan W. Perioperative management of distal radius fractures. J Perioper Pract. 2021;31(10)
+    doi: 10.1177/1750458920949463
+    pmid: '32894999'
+    pmcid: PMC8474299
+    url: null
+    source_license: CC BY-NC 4.0
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: SRC-7030（Patel DS ら 2021。受傷機序は手をついて転ぶことが最も多く、神経血管障害の評価が必要）、SRC-8403（Abraham & Scott 2010。背側転位によるフォーク状変形と、正中神経障害に注意した神経血管診察）
+  uncertainty: 3点で一致を確認：Lim ら（J Perioper Pract、2021、SRC-8404）の Colles 骨折の節と診察の節（手をついた転倒による受傷、遠位骨片の背側転位と背側への傾き、フォーク状変形、橈骨動脈の拍動・感覚・手指の運動の確認）、Patel DS ら（Am Fam Physician、2021、SRC-7030）、Abraham & Scott（Emerg Med Clin North Am、2010、SRC-8403）の3点で一致を確かめた。もとのカードにあった固定の肢位（整復後に前腕を回内位にし、手関節を軽度に掌屈・尺屈させた肢位で固定するとされる）は、国家試験の正答では確認できる（第31回 午前 問10＝SRC-6214 は手関節の軽度掌屈・尺屈、第30回 午前 問14 は前腕回内を含む組合せ。いずれも採点上の取扱いの対象外）が、論文側は整復後の中間位の固定を基本とし、強い掌屈位の固定は現在の診療では避けられる方向であり、3点がそろわないため主張に入れていない。
+  curriculum:
+    kokushi: 柔道整復師国試2022 必修10 コーレス（Colles）骨折の診察および整復、必修11 コーレス（Colles）骨折の固定
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-08'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1a_judo_ingest.md から（新形式。legal_basis・source_class は原本の値）
+- id: JF-005
+  domain: JF
+  subdomain: 骨折各論
+  assertion:
+    plain_statement_ja: 鎖骨骨折の保存的な固定法の一つに背8字帯（8字包帯）があり、両肩を後方へ引いた姿勢を保つ。無作為化試験の系統的レビューでは、8字包帯とスリングで肩の機能に差はなく、8字包帯の方が治療中の痛みや不快感が多かったとする試験がある。
+    condition:
+      region: 日本
+      対象: 柔道整復師の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-8405
+    source: Waldmann S, Benninger E, Meier C. Nonoperative Treatment of Midshaft Clavicle Fractures in Adults. Open Orthop J. 2018;12:1-6
+    doi: 10.2174/1874325001812010001
+    pmid: '29430265'
+    pmcid: PMC5791205
+    url: null
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: SRC-8406（Lenza & Faloppa 2016、Cochrane 系統的レビュー。8字包帯とスリングで肩機能に差がなく、8字包帯で痛み・不快感が多いとした試験がある）、SRC-8427（国家試験 第26回 午前 問21。背8字帯が鎖骨骨折の固定法として扱われている）、SRC-6216（国家試験 第33回 午前 問5。定型的鎖骨骨折の固定で肩甲帯を後方へ引く方向が正答）
+  uncertainty: 3点で一致を確認：Waldmann ら（Open Orthop J、2018、SRC-8405）の保存療法の実際（8字包帯が初期治療に一般的に使われること、スリングとの間で治癒期間・偽関節率に差がないこと、8字包帯で不快感・痛みが強いこと）、Lenza & Faloppa の Cochrane 系統的レビュー（2016、SRC-8406）、国家試験（第26回 午前 問21、第33回 午前 問5）の3点で一致を確かめた。第26回の採点上の取扱いは午後 問36のみ、第33回は午前 問39のみで、本カードの問題はいずれも対象外。Waldmann らには、8字包帯による神経圧迫で一過性の腕神経叢麻痺や静脈還流の制限が報告されている旨の記載もある。もとのカードにあった症状（患側の肩が下がって前方へ落ち込む、骨折部の変形・圧痛・異常可動性、肩を動かすときの疼痛）と固定後の確認項目は、Pecci & Kreher（Am Fam Physician、2008）で変形・圧痛・軋轢音の一部を確認したにとどまり、論文・国試の3点がそろわなかったため主張に入れていない（未解決事項参照）。
+  curriculum:
+    kokushi: 柔道整復師国試2022 必修6 定型的鎖骨骨折の診察および整復、必修7 定型的鎖骨骨折の固定
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-08'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1a_judo_ingest.md から（新形式。legal_basis・source_class は原本の値）

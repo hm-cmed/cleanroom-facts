@@ -1,8 +1,8 @@
 # KK 経絡経穴概論 の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-07
+[← 一覧に戻る](README.md)　更新：2026-12-08
 
-全 2 件のうち、監修済み 0 件。
+全 3 件のうち、監修済み 0 件。
 
 ## 骨度法と同身寸法による取穴
 
@@ -33,6 +33,21 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20KK-003&card_id=KK-003&version=cceb454115)　（版 `cceb454115`）
 
 **[ここまでの 1 件（KK-003）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20KK-003&cards=KK-003%20cceb454115)**
+
+---
+
+## 正経十二経脈の流注の順序
+
+### KK-001　下書き（出典の照合前）
+
+> 東洋医学では、正経十二経脈は、手の太陰肺経、手の陽明大腸経、足の陽明胃経、足の太陰脾経、手の少陰心経、手の太陽小腸経、足の太陽膀胱経、足の少陰腎経、手の厥陰心包経、手の少陽三焦経、足の少陽胆経、足の厥陰肝経の順に並ぶ（流注の順序）とされる。陰経と陽経は表裏の対をなすとされ、対は肺経―大腸経、胃経―脾経、心経―小腸経、膀胱経―腎経、心包経―三焦経、胆経―肝経である。
+
+- 条件：region: 日本／対象: あはき3資格の学生
+- 不確実性：3点の内訳：(1) WHO 用語集＝SRC-6446 の #2909（十二経脈。本カードと同じ順序で12経脈を列挙）、#2910〜#2921（各経脈。表裏の接続への言及）。用語集が裏づけるのは順序の列挙であり、流注という循環そのものの説明ではない。WHO 経穴部位の標準（SRC-6420）も同じ配列で、合わせて1点の扱い。(2) 論文＝SRC-8471（Schroeder ら 2012）。(3) 国家試験＝SRC-8463 第33回あん摩マッサージ指圧師国家試験午後 Q96（表裏の接続）、SRC-8470 第10回はり師・きゅう師国家試験午後 Q114（小腸経から膀胱経、肝経から肺経、大腸経から胃経などの接続。胆経の次は肝経で三焦経ではないこと）。国家試験の裏づけは接続の断片の積み重ねであり、順序全体を1問で問う問題ではない（この点は限界として記録する）。第10回の午前・午後と問題番号は転載資料に基づく報告であり、採点除外の有無は未確認（未解決事項参照）。主張文から外した部分：「肝経から肺経に戻って循環する」という明示（2点のみ）、流注の4つの方向の原則（論文の裏づけなし）、3つの接続部位の決まり（国家試験のみ）。本カードは東洋医学の体系の記述である。
+- 出典：World Health Organization. WHO International Standard Terminologies on Traditional Chinese Medicine. Geneva: World Health Organization; 2022　[リンク](https://www.who.int/publications/i/item/9789240042322)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20KK-001&card_id=KK-001&version=79cb0d70a3)　（版 `79cb0d70a3`）
+
+**[ここまでの 1 件（KK-001）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20KK-001&cards=KK-001%2079cb0d70a3)**
 
 ---
 

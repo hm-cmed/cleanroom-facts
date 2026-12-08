@@ -1,8 +1,8 @@
 # RL 関連手技療法 の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-07
+[← 一覧に戻る](README.md)　更新：2026-12-08
 
-全 5 件のうち、監修済み 0 件。
+全 6 件のうち、監修済み 0 件。
 
 ## カイロプラクティック
 
@@ -81,6 +81,22 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20RL-006&card_id=RL-006&version=fa674bedbc)　（版 `fa674bedbc`）
 
 **[ここまでの 1 件（RL-006）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20RL-006&cards=RL-006%20fa674bedbc)**
+
+---
+
+## その他の関連手技療法
+
+### RL-003　下書き（出典の照合前）
+
+> あん摩マッサージ指圧の関連手技療法として学ぶ3つの体系は、それぞれ異なる原理を置く。スポンディロセラピーは、米国の医師アルバート・エイブラムズが提唱した体系で、脊髄から出る神経への刺激が反射を介して内臓に作用するという考えに基づき、棘突起への叩打などの刺激で内臓の働きに影響を与えるとした（著書『Spondylotherapy』、1910年）。関節モビリゼーションは、関節に他動的な振動運動を加えて関節の遊び（関節包内運動）の回復を図る手技で、Maitland の体系では振動の大きさと動かす範囲によってグレードI〜IVに分け、低いグレードは痛みの軽減に、高いグレードは組織の伸張と可動域の改善に用いる。足の反射療法は、足にある反射区が身体の各部に対応するという考えに基づき、足への圧刺激で対応する部位に影響を与えるとする体系である。
+
+- 条件：region: 日本／対象: あん摩マッサージ指圧師の学生
+- 不確実性：3点の内訳：スポンディロセラピーは、国家試験（SRC-8454 第32回問題154）、論文2点（SRC-8447 Abrams 本人の原著論文 1911年。棘突起への叩打と反射、1910年の著書への言及を確認。SRC-8448 JAMA 1922年。提唱者が米国の医師であること、反射を誘発して診断・治療するという体系の定義、1910年の著書を確認）の3点。関節モビリゼーションは、論文2点（SRC-8444、SRC-8445。いずれも本文でグレードI〜IVの定義と、低いグレードは痛みの軽減・高いグレードは可動域の改善という用途を確認）と国家試験（SRC-6307 第16回問題145）の3点。足の反射療法は、論文3点（SRC-8446、SRC-6349、SRC-7923。いずれも足の反射区と身体各部の対応を確認）と国家試験（SRC-6308 第18回問題144）の3点（論文だけでも3点）。元のカードにあった次の部分は主張から外した：関節モビリゼーションの「持続的な伸張を加える」という定義（確かめた論文は振動運動としての記述が中心で、持続伸張の定義文は確認できなかった。高いグレードの伸張効果の範囲で書いた）、足の反射療法の「身体を縦の10のゾーンに分ける」という考えと Fitzgerald（1917年）・Ingham の系譜（SRC-8446 の1点のみで、年代は同論文の本文にも明示がない）。本カードは3体系の記述であり、いずれの効果も主張しない。SRC-8447 は提唱者本人の論文であり、独立した裏づけとしての扱いは登録側の判断に委ねる。
+- 出典：Gorrell LM, Nyirö L, Pasquier M, Pagé I, Heneghan NR, Schweinhardt P, Descarreaux M. Spinal mobilization force-time characteristics: a scoping literature review. PLoS One. 2023;18(11):e0289462　[DOI 10.1371/journal.pone.0289462](https://doi.org/10.1371/journal.pone.0289462)　[PMID 37963125](https://pubmed.ncbi.nlm.nih.gov/37963125/)（区分 OPEN）
+- 出題基準：あはき国試2026 あん摩マッサージ指圧理論 4-A-c・d・e　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20RL-003&card_id=RL-003&version=cbba2bc18e)　（版 `cbba2bc18e`）
+
+**[ここまでの 1 件（RL-003）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20RL-003&cards=RL-003%20cbba2bc18e)**
 
 ---
 

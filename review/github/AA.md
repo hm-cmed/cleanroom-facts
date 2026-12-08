@@ -1,8 +1,8 @@
 # AA あん摩の手技 の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-07
+[← 一覧に戻る](README.md)　更新：2026-12-08
 
-全 1 件のうち、監修済み 0 件。
+全 3 件のうち、監修済み 0 件。
 
 ## あん摩の手技の圧力・速度の定量化研究の知見
 
@@ -17,6 +17,38 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AA-007&card_id=AA-007&version=e7740d881f)　（版 `e7740d881f`）
 
 **[ここまでの 1 件（AA-007）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20AA-007&cards=AA-007%20e7740d881f)**
+
+---
+
+## あん摩の生理的作用
+
+### AA-002　下書き（出典の照合前）
+
+> 軽擦法や揉捏法などの手技による施術には、施術した部位の皮膚の血行を促す作用がある。運動後の大腿への施術では皮膚血流と皮膚温の上昇が測定され、腰部への施術でも皮膚血流の増加が報告されている。一方、筋の血流が増えるかどうかについては研究の結果が一致しておらず、筋血流は変わらなかったとする報告もある。これらは施術の生理的作用の研究知見であり、個々の疾患に対する効果の主張ではない。
+
+- 条件：region: 日本／対象: あん摩マッサージ指圧師の学生
+- 不確実性：3点の内訳：論文2点（SRC-8435 Hinds et al. 2004、本文で施術後の皮膚血流・皮膚温の上昇と、大腿の筋血流には有意差がなかったことを確認。SRC-8436 Mori et al. 2004、抄録で腰部施術による皮膚血流の増加を確認）と、国家試験1点（SRC-6304 第4回問題125。軽擦法の皮膚への作用として皮膚血管の収縮は不適切）の3点で、皮膚血行の促進の部分が一致した。元のカードにあった次の部分は3点に届かず主張から外した：軽擦法が皮脂腺や汗腺の働きを高める（論文なし）、揉捏法が筋内の血行を増やし代謝を高める（SRC-8435 では筋血流の増加が認められず、研究間で一致しないため、一致しない旨のみ主張に残した）、間歇圧迫が静脈やリンパの還流を促す（手技の圧迫法についての論文なし。間欠的空気圧迫装置の文献は機器の話であり使っていない）、叩打法の興奮と鎮静の二分（査読論文なし）、持続圧迫が筋のけいれんを鎮める（論文は一般的な反射興奮性の低下までで、持続圧迫・けいれんへの適用は未確認）。数値は抄録・本文のいずれでも主張に使っていない。
+- 出典：Hinds T, McEwan I, Perkes J, Dawson E, Ball D, George K. Effects of massage on limb and skin blood flow after quadriceps exercise. Med Sci Sports Exerc. 2004;36(8):1308-1313　[DOI 10.1249/01.MSS.0000135789.47716.DB](https://doi.org/10.1249/01.MSS.0000135789.47716.DB)　[PMID 15292737](https://pubmed.ncbi.nlm.nih.gov/15292737/)（区分 RESTRICTED）
+- 出題基準：あはき国試2026 あん摩マッサージ指圧理論 1-A-c 生理的作用　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AA-002&card_id=AA-002&version=5c280bdc5c)　（版 `5c280bdc5c`）
+
+**[ここまでの 1 件（AA-002）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20AA-002&cards=AA-002%205c280bdc5c)**
+
+---
+
+## 刺激量と感受性
+
+### AA-004　下書き（出典の照合前）
+
+> 施術の刺激量は、1回の施術時間の長短によって変わる。用量を比較した無作為化試験では、慢性頸部痛への施術で60分の施術を週2回以上行った場合に症状の改善が認められ、30分の施術では頻度を増やしても改善が認められなかったこと、変形性膝関節症への施術で効果が総施術時間とともに増えたことが報告されている。
+
+- 条件：region: 日本／対象: あん摩マッサージ指圧師の学生
+- 不確実性：3点の内訳：論文2点（SRC-8437 Sherman et al. 2014、PMC全文で用量（時間と頻度）の設定と結果を確認。SRC-8438 Perlman et al. 2012、全文で用量反応を確認）と、国家試験1点（SRC-8452 第11回問題146。刺激量を決定する要因を問う問題）の3点で、刺激量が施術時間で変わる部分が一致した。元のカードにあった次の部分は3点に届かず主張から外した：刺激量が手技の種類の選択や力の強弱でも決まること（力については圧の強さで効果が変わるとする論文はあるが、国家試験と合わせて3点に届く組み合わせを確認できなかった）、施術者の体格は因子にならないこと（国家試験のみ）、感受性の要因の列挙（論文なし）、初めての人には弱く・高齢者は時間を長くしないという進め方（論文なし。高齢者を対象に含む SRC-8438 は長時間側で効果が増えたとしており、裏づけにならない）、部位による力の目安の違い（論文なし）、揉み返しと同一部位の反復施術の関係（施術後の痛みの増強という事象自体は調査報告があるが、原因が同一部位の反復であることは示されていない）。主張に数値は使っていない（時間と頻度の具体値は試験の条件の記述としてのみ記した）。
+- 出典：Sherman KJ, Cook AJ, Wellman RD, Hawkes RJ, Kahn JR, Deyo RA, Cherkin DC. Five-week outcomes from a dosing trial of therapeutic massage for chronic neck pain. Ann Fam Med. 2014;12(2):112-120　[DOI 10.1370/afm.1602](https://doi.org/10.1370/afm.1602)　[PMID 24615306](https://pubmed.ncbi.nlm.nih.gov/24615306/)（区分 RESTRICTED）
+- 出題基準：あはき国試2026 あん摩マッサージ指圧理論 5-A 刺激量　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AA-004&card_id=AA-004&version=219cf9f8a6)　（版 `219cf9f8a6`）
+
+**[ここまでの 1 件（AA-004）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20AA-004&cards=AA-004%20219cf9f8a6)**
 
 ---
 

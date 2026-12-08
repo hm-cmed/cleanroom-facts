@@ -68,3 +68,38 @@
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/JT3_judo_therapy.md から（新形式。legal_basis・source_class は原本の値）
+- id: JM-002
+  domain: JM
+  subdomain: 運動学
+  assertion:
+    plain_statement_ja: 関節の運動は、骨の運動（骨運動）として、屈曲・伸展、外転・内転、回旋、分回しなどの名称で表される。屈曲は体節同士のなす角度が小さくなる運動であり、外転は体節が正中線から遠ざかる運動、分回しは体節が円錐形を描く運動である。
+    condition:
+      region: 日本
+      対象: 柔道整復師の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-5902
+    source: 日本整形外科学会・日本リハビリテーション医学会・日本足の外科学会. 関節可動域表示ならびに測定法（2022年4月改訂）. 日本整形外科学会雑誌. 2022;96:75-86
+    doi: null
+    pmid: null
+    pmcid: null
+    url: null
+    source_license: ライセンス表示を確認できず
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: SRC-8416（Mangus BC ら 2002。骨運動は四肢を構成する骨の運動であり、関節面の運動と区別される）、SRC-6214（国家試験 第31回 午前 問106。分回し・屈曲・外転・回旋の定義）
+  uncertainty: 3点で一致を確認：関節可動域表示ならびに測定法（2022年4月改訂、SRC-5902）の総則（関節の運動は3つの平面を基本面とする運動として名称が定められている）、Mangus ら（J Sport Rehabil、2002、SRC-8416）の Joint Biomechanics の節、国家試験 第31回 午前 問106（SRC-6214）の3点で、運動の名称と定義の一致を確かめた。第31回の採点上の取扱いは午前 問123・午後 問57・問69で、本カードの問題は対象外。もとのカードにあった可動域の表示・測定の原則（原則として他動運動の測定値により、基本肢位を0度として表す）は、SRC-5902 と Pickenbrock ら（Dtsch Arztebl Int、2015）の2点で確認したが3点に届かなかったため主張に入れていない（未解決事項参照）。自動運動と他動運動の区別、関節面の運動（関節包内運動）の詳細も同様に主張に入れていない。
+  curriculum:
+    kokushi: 柔道整復師国試2022 解剖学8 運動器系、柔道整復理論 総論4 損傷の診療、総論9 運動学
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-08'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1a_judo_ingest.md から（新形式。legal_basis・source_class は原本の値）

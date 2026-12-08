@@ -313,3 +313,73 @@
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/VT3_orthoptics.md から（新形式。legal_basis・source_class は原本の値）
+- id: VB-002
+  domain: VB
+  subdomain: Worth 4灯試験と Bagolini 線条検査による網膜対応の評価
+  assertion:
+    plain_statement_ja: Worth 4灯試験は、赤緑眼鏡を通して赤1つ・緑2つ・白1つの4つの灯を見せる検査で、4つの灯が（白が赤緑の混色に）見えれば融像が働いていること、赤側の2つか緑側の3つだけが見えれば他眼の像が抑制されていること、5つの灯が見えれば複視があることを示す。Bagolini 線条検査は、細かい線条の入ったレンズを通して点光源を見せる検査で、光源を通る十字の線が見えることが正常な対応の目安になる。顕性の斜視がないのに十字が見えれば正常網膜対応、顕性の斜視があるのに光源のところで十字が交われば調和性の異常網膜対応と判定する。線が1本だけ見えれば抑制、線の一部が欠ければその範囲の抑制暗点を示す。Bagolini 線条検査は両眼を分離する度合いが弱く、日常の見え方に近い条件で網膜対応を評価できる点が特徴で、2つの検査を組み合わせて対応の状態を判断する。
+    condition:
+      region: 日本
+      対象: 視能訓練士の学生
+    differential: null
+    common_misconception: Worth 4灯試験で4つの灯が見えれば網膜対応が正常と決められると思われがちだが、この試験は融像と抑制をみるもので、斜視がある状態で4つ見える場合は異常対応の可能性があり、Bagolini 線条検査など対応を直接みる検査と合わせて判断する。
+  provenance:
+    source_ref: SRC-8480
+    source: Lin C-Y, Lin G-C, Chen K-S, Yin L-T. Comparison of Worth Four Dots (W4D) and Bagolini Striated Lenses in adult suppression detection. BMC Ophthalmol. 2025;25:571
+    doi: 10.1186/s12886-025-04416-x
+    pmid: '41088021'
+    pmcid: PMC12522216
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12522216/
+    source_license: Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License（CC BY-NC-ND 4.0、PMC の表示）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: SRC-7356（Morya ら 2019。Bagolini 線条検査の解釈＝十字は対応の成立、顕性斜視で十字なら調和性の異常網膜対応、1本だけなら抑制、線の中央の欠けは中心抑制暗点）、SRC-6536（Bagolini & Capobianco 1965。線条レンズによる主観的な空間の検討で、斜視があっても十字が見える調和性異常対応を示した原著系の報告）、SRC-6535（Worth 1903。Four-dot test の原典）、SRC-6574（第56回視能訓練士国家試験。午前第26問＝Worth 4灯試験で5灯が見え抑制がなく正常対応と判定する問題）
+  uncertainty: 3点確認の内訳（教科書は点に数えない）：論文（SRC-8480 の Methods＝Worth 4灯で4つ見え最下点が白なら抑制なし、赤2つだけは左眼の抑制、緑3つだけは右眼の抑制。Bagolini では抑制があれば線の一部または全部が欠ける）、論文・書籍章（SRC-7356 の Bagolini 線条検査の解釈の節＝十字・調和性異常対応・1本だけの抑制・中央の欠けは中心抑制暗点）、国家試験（SRC-6574、第56回午前第26問＝Worth 4灯試験で5つの灯が見え抑制がないことから正常対応と判定する）の3点で、両検査の読み方の一致を確かめた。第56回の採点除外は午前第1問・午前第37問のみで午前第26問は含まれず、正答の訂正の公表もない。留保：SRC-8480 は研究上の操作的定義として、最下点が白でなく赤・緑に見える場合は4つ見えても抑制ありに分類しており、4灯＝融像の判定はこの留保と併せて読む。SRC-7356 は Worth 4灯の赤緑フィルタの左右配置が SRC-8480 および通常の慣例と逆に書かれているため、Worth の左右判定は SRC-8480 の配置（赤＝右眼）を正とし、SRC-7356 は Bagolini の対応解釈の裏づけに限って使った。もとのカードで点に数えていた『視能学』第3版（SRC-6522）は教科書のため点から外した。残像法や大型弱視鏡による対応の評価は本カードでは扱わない。
+  curriculum:
+    kokushi: 視能訓練士国試R9 Ⅵ 視能検査（両眼視機能検査）
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-08'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1d_orthoptics_rehab_nursing_ingest.md から（新形式。legal_basis・source_class は原本の値）
+- id: VB-003
+  domain: VB
+  subdomain: Hess 赤緑試験の読み方と麻痺筋の同定
+  assertion:
+    plain_statement_ja: Hess 赤緑試験は、赤緑眼鏡で両眼を分離し、画面上の各方向の点に固視眼の像を重ねさせることで、両眼それぞれの眼球運動の範囲を記録する検査である。右眼と左眼の記録（チャート）を比べ、小さい方のチャートが記録された眼に運動の制限（麻痺筋）があり、大きい方のチャートでは、麻痺筋と共同して働く反対眼の共同筋（yoke 筋）が過動して記録される（Hering の法則）。両眼のチャートの大きさが等しければ共同性（comitant）と判断する手がかりになる。記録は数値化して残せるため、同じ条件で繰り返し測ることで麻痺の経過を追うことができる。
+    condition:
+      region: 日本
+      対象: 視能訓練士の学生
+    differential: null
+    common_misconception: 大きい方のチャートの眼に麻痺があると思われがちだが、麻痺筋があるのは小さい方のチャートの眼で、大きい方は共同筋の過動を記録している。
+  provenance:
+    source_ref: SRC-6538
+    source: Roper-Hall G. The Hess screen test. Am Orthopt J. 2006;56:166-174
+    doi: 10.3368/aoj.56.1.166
+    pmid: null
+    pmcid: null
+    url: null
+    source_license: 書誌情報のみ確認（CC 表示なし）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: SRC-8481（Yagasaki ら 2023。Discussion で、小さいチャートは作用低下した筋のある眼（第1偏位）、大きいチャートは過動筋のある眼（第2偏位）を示すと Hering の法則を根拠に明記）、SRC-8482（Orduna-Hospital ら 2023。Hess Lancaster スクリーンは結果を記録でき前後の検査と比較できる）、SRC-6537（Hess 1908。眼球運動の測定法を提示した原著）、SRC-6574（第56回視能訓練士国家試験。午前第66問＝Hess 赤緑試験で小さい方が麻痺眼で麻痺筋とともむき筋の過動を読み取る問題）
+  uncertainty: 3点確認の内訳（教科書は点に数えない）：論文3点（SRC-6538＝Hess スクリーン試験の方法と読み方の総説、SRC-8481 の Discussion＝小さいチャートは作用低下筋のある眼・大きいチャートは過動筋のある眼という Hering の法則に基づく読み方、SRC-8482＝記録して前後の検査と比較できること）と、国家試験1点（SRC-6574、第56回午前第66問＝チャートの小さい方が麻痺眼で、麻痺筋とともむき筋の過動を読み取る）の一致を確かめた。第56回の採点除外は午前第1問・午前第37問のみで午前第66問は含まれず、正答の訂正の公表もない。Hess の原著（1908）の書誌は SRC-6538 の引用文献に拠り、原著の題名は引用文献に記載がないため本カードでは題名を書かなかった。もとのカードにあった「最も縮んだ方向が麻痺筋の作用方向」「同眼の拮抗筋の過動や反対眼の拮抗筋の低下」という細目は、本文を読める論文では定式化を確認できなかったため主張文から外した（EyeWiki の解説にはあるが、論文ではないため点に数えていない）。もとのカードで点に数えていた『視能学』第3版（SRC-6522）は教科書のため点から外した。麻痺の原因の鑑別は EY-046・EY-055〜057 が担い、本カードでは扱わない。Lees スクリーンなど類似の記録法との違いは本カードでは扱わない。
+  curriculum:
+    kokushi: 視能訓練士国試R9 Ⅵ 視能検査（眼球運動検査）
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-08'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1d_orthoptics_rehab_nursing_ingest.md から（新形式。legal_basis・source_class は原本の値）

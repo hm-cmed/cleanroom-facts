@@ -138,3 +138,143 @@
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/JT3_judo_therapy.md から（新形式。legal_basis・source_class は原本の値）
+- id: JD-001
+  domain: JD
+  subdomain: 診察
+  assertion:
+    plain_statement_ja: 運動器損傷の診察は、医療面接と病歴聴取で主訴や受傷のいきさつを把握することから始める。身体診察は視診を最初に行い、触診、運動と機能の評価、徒手検査（特殊テスト）へと進め、面接で得た主観的な訴えを身体診察の客観的な所見で確かめる。
+    condition:
+      region: 日本
+      対象: 柔道整復師の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-8412
+    source: 'Alazzawi S, Sukeik M, King D, Vemulapalli K. Foot and ankle history and clinical examination: A guide to everyday practice. World J Orthop. 2017;8(1):21-29'
+    doi: 10.5312/wjo.v8.i1.21
+    pmid: '28144575'
+    pmcid: PMC5241541
+    url: null
+    source_license: CC BY-NC 4.0
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: SRC-8413（Vomer RP 2nd ら 2023。病歴聴取を診察の出発点とし、視診・触診・可動域・筋力・機能・歩行・特殊テストの順に進める）、SRC-6216（国家試験 第33回 午後 問24。損傷の身体診察は視診から始める）、SRC-6213（国家試験 第29回 午後 問24。面接で得る情報は主観的情報、身体診察で得る情報は客観的情報）
+  uncertainty: 3点で一致を確認：Alazzawi ら（World J Orthop、2017、SRC-8412）の病歴聴取の節と臨床診察の節（病歴聴取の後に視診・触診・運動の順で進める）、Vomer ら（Cureus、2023、SRC-8413）の股関節診察の手順、国家試験（第33回 午後 問24、第29回 午後 問24）の3点で一致を確かめた。第33回の採点上の取扱いは午前 問39のみ、第29回は午後 問38のみで、本カードの問題はいずれも対象外。もとのカードにあった全身の観察を独立した段階とすること、計測を独立した段階とすること、所見を適否の判断と治療計画につなげることは、部位が限定された2論文では一般論として確認できず、主張に入れていない。Alazzawi らは足・足関節、Vomer らは股関節の遠隔診療が対象であり、部位が限られる点に留意する。
+  curriculum:
+    kokushi: 柔道整復師国試2022 柔道整復理論 総論3 診察の基本
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-08'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1a_judo_ingest.md から（新形式。legal_basis・source_class は原本の値）
+- id: JD-002
+  domain: JD
+  subdomain: 診察
+  assertion:
+    plain_statement_ja: 整復・固定を行う前には、皮膚の状態と神経血管の状態を確認する。神経血管の確認では、末梢の脈拍、皮膚の色、感覚と運動の状態を確かめる。固定を行った後にも同じ確認を繰り返し、経過の中で繰り返し評価する。拍動性の出血、拡大する血腫、脈拍の消失、遠位の虚血徴候（疼痛、蒼白、知覚異常、麻痺、冷感）といった所見がある場合は、施術を進めず、直ちに医師の診察につなげる。
+    condition:
+      region: 日本
+      対象: 柔道整復師の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-7071
+    source: 'Boyd AS, Benjamin HJ, Asplund C. Splints and Casts: Indications and Methods. Am Fam Physician. 2009;80(5):491-499'
+    doi: null
+    pmid: '19725490'
+    pmcid: null
+    url: null
+    source_license: © American Academy of Family Physicians（CC表示なし）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: SRC-7044（Taylor RM ら 2012。神経血管の反復評価と、疼痛・知覚異常・麻痺・脈なし・蒼白の徴候）、SRC-7043（Aleisawi H ら 2021。整復・固定の後に脈拍を確認し、神経血管の評価を繰り返す）、SRC-1962（Kobayashi L ら 2020、末梢血管損傷の診療ガイドライン。血管損傷の硬徴候と直ちに確定治療へ進む方針）、SRC-6206（保険発第57号通知 第五の1の(6)。神経障害や臓器出血の疑いがあるときは必ず医師の診療を受けさせる）、SRC-6212（国家試験 第28回 午後 問106・問67。区画症候群の徴候）
+  uncertainty: 3点で一致を確認：固定前の皮膚と神経血管の評価と固定後の再評価は、Boyd ら（Am Fam Physician、2009、SRC-7071）の固定前の評価と合併症の節、Taylor ら（Curr Rev Musculoskelet Med、2012、SRC-7044）の反復評価の記述、Aleisawi ら（Cureus、2021、SRC-7043）の症例2の3点で一致を確かめた。医師の診察へ直ちにつなげる所見については、末梢血管損傷ガイドライン（SRC-1962）の硬徴候の定義、保険発第57号通知（SRC-6206）第五の1の(6)（神経障害や臓器出血の疑いがあるときは必ず医師の診療を受けさせる）、Taylor らの区画症候群の徴候の記述で一致を確かめた。第28回の採点上の取扱いは午前 問109のみで、本カードの問題は対象外。もとのカードにあった臓器損傷の確認は通知の1点のみ、全身状態の確認と適否の判断は手順を示す資料がなく、主張の列挙には含めていない（臓器出血の疑いがあるとき医師の診察を受けさせることは通知にある）。
+  curriculum:
+    kokushi: 柔道整復師国試2022 柔道整復理論 総論3 診察の基本
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-08'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1a_judo_ingest.md から（新形式。legal_basis・source_class は原本の値）
+- id: JD-003
+  domain: JD
+  subdomain: 診察
+  assertion:
+    plain_statement_ja: 医療を提供するに当たっては、適切な説明を行い、医療を受ける者の理解を得るよう努めなければならない。これは医療法第1条の4第2項が医師、歯科医師、薬剤師、看護師その他の医療の担い手に求めるもので、柔道整復師もこの「その他の医療の担い手」に含まれる。説明と同意（インフォームド・コンセント）は、患者の知る権利と自己決定権を支える考え方として位置づけられる。
+    condition:
+      region: 日本
+      対象: 柔道整復師の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-5865
+    source: 医療法（昭和23年法律第205号、現行法）
+    doi: null
+    pmid: null
+    pmcid: null
+    url: null
+    source_license: 法令本文（著作権法第13条により著作権の目的とならない）
+    legal_basis: C
+    source_class: GOV_JP
+    corroboration: SRC-6216（国家試験 第33回 午前 問1。インフォームド・コンセントは説明と同意と訳される）、SRC-6211（国家試験 第27回 午後 問1。患者の権利に知る権利と自己決定権が含まれる）、SRC-8414（Masaki S ら 2014。「説明と同意」がインフォームド・コンセントの日本語訳であり、選択肢を含む説明が求められることを裁判例の検討から述べる）
+  uncertainty: 3点で一致を確認：医療法第1条の4第2項の現行条文（適切な説明を行い、医療を受ける者の理解を得るよう努めなければならない）、国家試験（第33回 午前 問1、第27回 午後 問1）、Masaki ら（BMC Med Ethics、2014、SRC-8414）の3点で一致を確かめた。第33回の採点上の取扱いは午前 問39のみ、第27回は午前 問12・午後 問43・問50で、本カードの問題はいずれも対象外。条文は努力義務の形であり、説明と理解を得ることを求めるもので、同意そのものを直接の文言とはしていない。柔道整復師が「その他の医療の担い手」に含まれることは条文の文言からの解釈である。Masaki らは、日本ではインフォームド・コンセントに関する法的な規範が明確でない面があることも指摘している。もとのカードにあった説明の項目（損傷や疾患の状態、経過の見通し、応急的治療の必要性、治療法）は、出題基準の細目に由来し、論文・公的資料の独立した裏づけがそろわなかったため主張に入れていない。
+  curriculum:
+    kokushi: 柔道整復師国試2022 柔道整復理論 総論2 医療と倫理
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-08'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1a_judo_ingest.md から（新形式。legal_basis・source_class は原本の値）
+- id: JD-004
+  domain: JD
+  subdomain: 評価・記録
+  assertion:
+    plain_statement_ja: 療養費の支給対象となる施術については、患者ごとに施術録を作成し、負傷の状況・程度・症状、負傷名、施術の内容と経過、所見などを記載する。受領委任に係る施術の施術録は、その他の施術録と区別して作成し、医師の同意を得て行った施術についてはその旨を記載する。施術録は療養費請求の根拠となる記録であり、施術が完結した日から5年間保管する。
+    condition:
+      region: 日本
+      対象: 柔道整復師の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-6206
+    source: 厚生労働省保険局医療課長通知. 柔道整復師の施術に係る療養費の算定基準の実施上の留意事項等について（平成9年4月17日 保険発第57号、最終改正 令和8年6月1日）
+    doi: null
+    pmid: null
+    pmcid: null
+    url: null
+    source_license: 政府標準利用規約（厚生労働省ホームページ）
+    legal_basis: B
+    source_class: GOV_JP
+    corroboration: SRC-8415（厚生労働省通知「柔道整復師の施術に係る療養費について」平成11年10月20日 保発第144号・老発第682号、第三章一七・一八。受領委任に係る施術録を区別して作成し必要な事項を記載して施術完結の日から5年間保存すること、医師の同意を得て行った施術はその旨を施術録に記載すること）、SRC-6211（国家試験 第27回 午後 問70。施術録の5年間の保管）
+  uncertainty: 3点で一致を確認：保険発第57号通知（SRC-6206）の第六と別添（患者ごとに施術録を作成すること、負傷の状況・程度・症状、負傷名、施術の内容・経過、施術所見の記載、療養費請求の根拠であること、5年間の保管）、協定・受領委任の取扱規程を収載する厚生労働省通知（平成11年10月20日、SRC-8415）の第三章一七・一八、国家試験 第27回 午後 問70の3点で一致を確かめた。第27回の採点上の取扱いは午前 問12・午後 問43・問50で、本カードの問題は対象外。記載項目の一覧そのものは SRC-6206 の別添に由来し、SRC-8415 は項目の一覧を含まない（区別作成・必要事項の記載・5年保存・医師同意の記載を定める）。もとのカードにあった「評価は目的と時期を定めて、負傷の経過と治療の過程で行う」という部分は、出題基準の細目に由来し、論文・公的資料の裏づけがなかったため主張に入れていない。SOAP の A は評価を指すことは国家試験 第32回 午後 問70（SRC-6215）で確認できるが、記録形式の一般論としては国試の1点のみであり、主張には含めていない。SRC-6206 の最終改正の日付（令和8年6月1日）は、今回開いた厚生労働省の法令データベースのテキストでは直接確認できなかった（未解決事項参照）。
+  curriculum:
+    kokushi: 柔道整復師国試2022 柔道整復理論 総論10 評価・施術録
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-08'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1a_judo_ingest.md から（新形式。legal_basis・source_class は原本の値）

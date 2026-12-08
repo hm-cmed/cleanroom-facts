@@ -68,3 +68,38 @@
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/AK1a_acupuncture_primary.md から（新形式。legal_basis・source_class は原本の値）
+- id: KK-001
+  domain: KK
+  subdomain: 正経十二経脈の流注の順序
+  assertion:
+    plain_statement_ja: 東洋医学では、正経十二経脈は、手の太陰肺経、手の陽明大腸経、足の陽明胃経、足の太陰脾経、手の少陰心経、手の太陽小腸経、足の太陽膀胱経、足の少陰腎経、手の厥陰心包経、手の少陽三焦経、足の少陽胆経、足の厥陰肝経の順に並ぶ（流注の順序）とされる。陰経と陽経は表裏の対をなすとされ、対は肺経―大腸経、胃経―脾経、心経―小腸経、膀胱経―腎経、心包経―三焦経、胆経―肝経である。
+    condition:
+      region: 日本
+      対象: あはき3資格の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-6446
+    source: 'World Health Organization. WHO International Standard Terminologies on Traditional Chinese Medicine. Geneva: World Health Organization; 2022'
+    doi: null
+    pmid: null
+    pmcid: null
+    url: https://www.who.int/publications/i/item/9789240042322
+    source_license: CC BY-NC-SA 3.0 IGO（© World Health Organization 2022）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: SRC-6420（WHO 経穴部位の標準2008年版。経脈の配列が同じ順序）、SRC-8471（Schroeder ら 2012。§1 の循環する気の流れ、§3.1.1 の表裏の対と3つの循環）、SRC-8463（第33回あん摩マッサージ指圧師国家試験）、SRC-8470（第10回はり師・きゅう師国家試験）
+  uncertainty: '3点の内訳：(1) WHO 用語集＝SRC-6446 の #2909（十二経脈。本カードと同じ順序で12経脈を列挙）、#2910〜#2921（各経脈。表裏の接続への言及）。用語集が裏づけるのは順序の列挙であり、流注という循環そのものの説明ではない。WHO 経穴部位の標準（SRC-6420）も同じ配列で、合わせて1点の扱い。(2) 論文＝SRC-8471（Schroeder ら 2012）。(3) 国家試験＝SRC-8463 第33回あん摩マッサージ指圧師国家試験午後 Q96（表裏の接続）、SRC-8470 第10回はり師・きゅう師国家試験午後 Q114（小腸経から膀胱経、肝経から肺経、大腸経から胃経などの接続。胆経の次は肝経で三焦経ではないこと）。国家試験の裏づけは接続の断片の積み重ねであり、順序全体を1問で問う問題ではない（この点は限界として記録する）。第10回の午前・午後と問題番号は転載資料に基づく報告であり、採点除外の有無は未確認（未解決事項参照）。主張文から外した部分：「肝経から肺経に戻って循環する」という明示（2点のみ）、流注の4つの方向の原則（論文の裏づけなし）、3つの接続部位の決まり（国家試験のみ）。本カードは東洋医学の体系の記述である。'
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-08'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1c_acupuncture_norm_ingest.md から（新形式。legal_basis・source_class は原本の値）

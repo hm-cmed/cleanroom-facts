@@ -33,3 +33,38 @@
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/AM3_anma_massage_shiatsu.md から（新形式。legal_basis・source_class は原本の値）
+- id: SU-003
+  domain: SU
+  subdomain: 歴史
+  assertion:
+    plain_statement_ja: 指圧は、浪越徳治郎によって体系化された手技療法として位置づけられる。指圧は1955年に、あん摩師、はり師、きゆう師及び柔道整復師法の一部を改正する法律（昭和30年法律第161号）によって法律の第1条に「指圧」が加えられ、あん摩の範囲に含まれるものとして法制度の枠組みに位置づけられた。厚生省の施行通知でも、指圧は原理の上からも施術方法の上からもあん摩の業務に含めることができ、含めることが妥当であるとして、あん摩に含めて取り扱うこととされた。
+    condition:
+      region: 日本
+      対象: あん摩マッサージ指圧師の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-8442
+    source: あん摩師、はり師、きゆう師及び柔道整復師法の一部を改正する法律（昭和30年法律第161号、昭和30年8月12日公布）
+    doi: null
+    pmid: null
+    pmcid: null
+    url: null
+    source_license: 法令（著作権法13条により権利の目的とならない）
+    legal_basis: C
+    source_class: GOV_JP
+    corroboration: SRC-8443（厚生省通知 発医第125号。指圧をあん摩の業務に含めて取り扱うこととした施行通知）、SRC-8441（第22回国会 参議院社会労働委員会 第29号。改正法案の審議記録で、浪越徳治郎が参考人として証言している）、SRC-8432（Cabo et al. 2018。指圧は日本で成立し、浪越らが流派の基礎を置いたとする論文）、SRC-7146（Robinson et al. 2011。浪越指圧を指圧の流派として挙げる系統的レビュー）、SRC-6310（国家試験 第33回問題153。指圧の成立に関する問題）
+  uncertainty: 3点の内訳：1955年の法的位置づけは、公的資料3点（主出典の改正法 SRC-8442、厚生省の施行通知 SRC-8443、国会の審議記録 SRC-8441）で一致を確認した。浪越による体系化は、国家試験（SRC-6310 第33回問題153）と論文2点（SRC-8432、SRC-7146）で支えた。ただし SRC-8432 は SRC-7146 を批判的に検討した論文であり、両者の独立性の扱いは登録側の判断に委ねる。元のカードにあった次の部分は主張から外した：浪越の生没年（1905〜2000）・香川県生まれ・1925年の室蘭開業（学術論文・公的資料では確認できず、伝記と人名事典のみ）、1940年の日本指圧学院の設立（国会会議録の浪越本人の証言と SRC-8432 の記述の2点はあるが3点に届かない）、1946年の日本指圧協会の設立（国会会議録で浪越本人は日本指圧協会の結成を昭和23年（1948年）1月10日と証言しており、元のカードの1946年と食い違うため書かない。未解決事項に記録した）。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-08'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1b_anma_ingest.md から（新形式。legal_basis・source_class は原本の値）

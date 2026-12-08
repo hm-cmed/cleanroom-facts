@@ -1,8 +1,8 @@
 # TU 経穴各論 の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-07
+[← 一覧に戻る](README.md)　更新：2026-12-08
 
-全 34 件のうち、監修済み 0 件。
+全 37 件のうち、監修済み 0 件。
 
 ## 肺兪（BL13）と背部兪穴の部位と気胸のリスク
 
@@ -538,6 +538,51 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20TU-037&card_id=TU-037&version=f8e1704e89)　（版 `f8e1704e89`）
 
 **[ここまでの 1 件（TU-037）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20TU-037&cards=TU-037%20f8e1704e89)**
+
+---
+
+## 足三里（ST36）の部位と主治
+
+### TU-001　下書き（出典の照合前）
+
+> 足三里（ST36）は足の陽明胃経の経穴で、合穴であり、胃の下合穴とされる。部位は下腿の前面で、犢鼻（ST35）の下3寸、前脛骨筋の上にある。四総穴の一つで、腹部を主とする経穴とされる。
+
+- 条件：region: 日本／対象: はり師・きゅう師の学生
+- 不確実性：3点の内訳：(1) 公的資料＝SRC-6420（WHO 経穴部位の標準。足三里の部位）と SRC-6446（用語集。合穴・下合穴の定義）。WHO の2資料は合わせて1点の扱いに準じて数えた。(2) 論文＝SRC-8472（Yong ら 2016）。(3) 国家試験＝SRC-6467 第32回午後 Q110（下合穴。足三里が胃の下合穴であること）、SRC-6468 第33回午後 Q159（四総穴。足三里は肚腹を主る）。主張文から外した部分：主治の列挙（胃痛・嘔吐・下痢・便秘・消化不良など。3点でそろわなかった）、膝や下腿の痛み、保健の穴という位置づけ、「犢鼻と解谿を結ぶ線上」という表現（WHO 標準で確認した部位の文言の範囲外）。サブドメイン名は「足三里（ST36）の部位と主治」だが、主治は主張から外したため、登録時にサブドメイン名の見直しが要る。
+- 出典：World Health Organization. WHO Standard Acupuncture Point Locations in the Western Pacific Region. Manila: WHO Regional Office for the Western Pacific; 2008（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20TU-001&card_id=TU-001&version=b0d3050c32)　（版 `b0d3050c32`）
+
+**[ここまでの 1 件（TU-001）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20TU-001&cards=TU-001%20b0d3050c32)**
+
+---
+
+## 合谷（LI4）の部位と刺鍼上の注意
+
+### TU-002　下書き（出典の照合前）
+
+> 合谷（LI4）は手の陽明大腸経の経穴で、原穴とされる。部位は手背で、第2中手骨の中点の橈側にある。四総穴の一つで、顔面と口（面口）を主とする経穴とされる。合谷は、伝統的に妊娠中に刺鍼を避ける経穴とされ、用いる場合も強い刺激は行わないとされる（ただし、実際に害があるという客観的な証拠は確認されていない）。
+
+- 条件：region: 日本／対象: はり師・きゅう師の学生
+- 不確実性：3点の内訳（部位・原穴・四総穴）：(1) 公的資料＝SRC-6420（部位）と SRC-6446 #2975（原穴の定義）。(2) 論文＝SRC-8474（Umemoto ら 2019）。(3) 国家試験＝SRC-6468 第33回午後 Q113（部位を前提とする問題）、Q159（四総穴。面口は合谷）。妊娠中の注意については国家試験の点はなく、裏づけは公的資料（SRC-6426）と論文2件（SRC-8473・SRC-8478）で、伝統的な扱いの記述として「とされる」の形で書いた。WHO 診療ベンチマーク2020（SRC-6464）§4.2 は妊娠中の下腹部・腰仙部への施術を禁忌とするが経穴名は挙げていないため、この部分の出典には使っていない。主張文から外した部分：主治の列挙（頭痛・歯痛・顔面の痛みや麻痺・鼻の症状など。3点でそろわなかった）。
+- 出典：World Health Organization. WHO Standard Acupuncture Point Locations in the Western Pacific Region. Manila: WHO Regional Office for the Western Pacific; 2008（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20TU-002&card_id=TU-002&version=8dd93ad9fd)　（版 `8dd93ad9fd`）
+
+**[ここまでの 1 件（TU-002）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20TU-002&cards=TU-002%208dd93ad9fd)**
+
+---
+
+## 三陰交（SP6）の部位と主治
+
+### TU-003　下書き（出典の照合前）
+
+> 三陰交（SP6）は足の太陰脾経の経穴とされる。部位は下腿の内側で、脛骨内側縁の後方、内果の尖の上3寸にある。足の三陰経（脾経・肝経・腎経）が交わる交会穴とされる。三陰交は、月経困難症（月経痛）に対する鍼治療の臨床研究で最もよく使われる経穴の一つである（なお、月経困難症への鍼治療の効果については、根拠は十分でないと評価されている）。三陰交は、伝統的に妊娠中に刺鍼を避ける経穴とされ、用いる場合も強い刺激は行わないとされる（ただし、実際に害があるという客観的な証拠は確認されていない）。
+
+- 条件：region: 日本／対象: はり師・きゅう師の学生
+- 不確実性：3点の内訳（部位・所属・交会穴）：(1) 公的資料＝SRC-6420（部位。3寸は本標準による）と SRC-6446 #2983（交会穴）。(2) 論文＝SRC-8475（Chen ら 2025、§3.2）。ただし同論文は内果からの距離を「3 cm」と印刷しており、WHO 標準の3寸と食い違う（誤記の疑い。未解決事項に残し、本カードは WHO 標準に従った）。(3) 国家試験＝第32〜34回のはり・きゅう試験では交会・部位を問う問題を確認できなかった（三陰交の問題は第33回のあん摩試験にあったが本カードの点には数えていない）。このため本カードの3点は、WHO 標準（公的資料）、WHO 用語集、論文で構成した。月経困難症の研究での使用頻度は SRC-7261 による使用実態の記述であり、効果の主張ではない（同レビューの結論は根拠不十分）。妊娠中の注意は TU-002 と同じ構成（公的資料 SRC-6426 と論文 SRC-8473・SRC-8478）で、国家試験の点はない。主張文から外した部分：主治の列挙（月経不順・帯下・排尿異常・下痢・不眠など。3点でそろわなかった）。サブドメイン名は「三陰交（SP6）の部位と主治」だが、主治は主張から外したため、登録時にサブドメイン名の見直しが要る。
+- 出典：World Health Organization. WHO Standard Acupuncture Point Locations in the Western Pacific Region. Manila: WHO Regional Office for the Western Pacific; 2008（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20TU-003&card_id=TU-003&version=cc168b164c)　（版 `cc168b164c`）
+
+**[ここまでの 1 件（TU-003）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20TU-003&cards=TU-003%20cc168b164c)**
 
 ---
 

@@ -1,8 +1,8 @@
 # JH 後療法と外傷予防 の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-07
+[← 一覧に戻る](README.md)　更新：2026-12-08
 
-全 2 件のうち、監修済み 0 件。
+全 3 件のうち、監修済み 0 件。
 
 ## 外傷予防と競技復帰
 
@@ -33,6 +33,22 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20JH-006&card_id=JH-006&version=0e4c596fa8)　（版 `0e4c596fa8`）
 
 **[ここまでの 1 件（JH-006）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20JH-006&cards=JH-006%200e4c596fa8)**
+
+---
+
+## 後療法
+
+### JH-003　下書き（出典の照合前）
+
+> 施術の終了は、損傷の治癒と機能の回復を確認して判断する。骨折の治癒（骨癒合）の確認は、臨床所見（荷重時に骨折部に疼痛や圧痛がないことなど）と画像所見（仮骨や皮質の連続性など）をあわせて行う。治癒が遅れる場合や合併症が疑われる場合は、施術を中止して医師へ紹介する。脱臼と骨折の施術は、応急手当の場合を除いて医師の同意のもとで行われ、同意を得たことは施術録に記載する。
+
+- 条件：region: 日本／対象: 柔道整復師の学生
+- 不確実性：3点で一致を確認：終了の判断の基準は、Morshed（Adv Med、2014、SRC-8425）の骨癒合の判定の節（画像・力学・血清・臨床診察を組み合わせて判定し、標準化された方法はない）、Corrales ら（J Bone Joint Surg Am、2008、SRC-8426）の骨癒合の定義の調査、Ardern らの復帰の合意声明（Br J Sports Med、2016、SRC-7074）の3点で一致を確かめた。紹介については、国家試験 第28回 午後 問71、Boyd ら（SRC-7071）の紹介の基準、Beeharry & Ahmad（SRC-1953）の治癒を妨げる因子で一致を確かめた。医師の同意については、柔道整復師法第17条、保険発第57号通知 第一の2・4、厚生労働省通知（平成11年、SRC-8415）第三章一八、国家試験（第33回 午前 問43、第29回 午前 問45）で一致を確かめた。第28回の採点上の取扱いは午前 問109のみ、第33回は午前 問39のみ、第29回は午後 問38のみで、本カードの問題はいずれも対象外。骨癒合の判定に関する論文は骨折についてのものであり、脱臼や軟部組織損傷の治癒の判定への当てはめは類推になる。もとのカードにあった、経過の区切りごとに固定の継続を判断するという部分は、正面の裏づけがそろわず主張に入れていない。
+- 出典：Morshed S. Current Options for Determining Fracture Union. Adv Med. 2014;2014:708574　[DOI 10.1155/2014/708574](https://doi.org/10.1155/2014/708574)　[PMID 26556422](https://pubmed.ncbi.nlm.nih.gov/26556422/)（区分 OPEN）
+- 出題基準：柔道整復師国試2022 柔道整復理論 総論13 後療法　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20JH-003&card_id=JH-003&version=e9d4e64ce1)　（版 `e9d4e64ce1`）
+
+**[ここまでの 1 件（JH-003）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20JH-003&cards=JH-003%20e9d4e64ce1)**
 
 ---
 

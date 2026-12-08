@@ -1,8 +1,8 @@
 # MG マッサージ の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-07
+[← 一覧に戻る](README.md)　更新：2026-12-08
 
-全 1 件のうち、監修済み 0 件。
+全 3 件のうち、監修済み 0 件。
 
 ## リンパ浮腫への徒手リンパドレナージの臨床研究の知見
 
@@ -17,6 +17,38 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20MG-006&card_id=MG-006&version=325a463005)　（版 `325a463005`）
 
 **[ここまでの 1 件（MG-006）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20MG-006&cards=MG-006%20325a463005)**
+
+---
+
+## 運動法
+
+### MG-003　下書き（出典の照合前）
+
+> 運動法は、マッサージに併用される関節や筋の運動の総称で、術者が患者の関節を動かす他動運動法、患者の自発的な運動を術者が助ける自動介助運動法、患者が自分の力で動かす自動運動法、運動に抵抗を加える抵抗運動法に分けられる。
+
+- 条件：region: 日本／対象: あん摩マッサージ指圧師の学生
+- 不確実性：3点の内訳：論文2点（SRC-8449 Choong et al. 2018、PMC全文の表で他動・自動介助・自動の関節可動域運動と抵抗を加える運動の定義を確認。SRC-8450 Li et al. 2023、PMC全文で他動・自動介助・自動の分類と抵抗の段階づけを確認）と、国家試験1点（SRC-6306 第10回問題149。4つの運動法を前提に筋力に応じた選択を問う問題）の3点で、4分類の実質が一致した。両論文とも分類の文脈はリハビリテーション一般であり、「マッサージに併用される運動法」という位置づけ自体は、あん摩マッサージ指圧理論の出題範囲（運動法の概要）に基づく。治療体操は元のカードでも位置づけが資料により異なるとして主張に含めておらず、本カードでも扱わない。
+- 出典：Choong K, Canci F, Clark H, et al. Practice recommendations for early mobilization in critically ill children. J Pediatr Intensive Care. 2018;7(1):14-26　[DOI 10.1055/s-0037-1601424](https://doi.org/10.1055/s-0037-1601424)　[PMID 31073462](https://pubmed.ncbi.nlm.nih.gov/31073462/)（区分 RESTRICTED）
+- 出題基準：あはき国試2026 あん摩マッサージ指圧理論 2-B（運動法の概要：種類・方法・生理的作用）　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20MG-003&card_id=MG-003&version=5c712d0579)　（版 `5c712d0579`）
+
+**[ここまでの 1 件（MG-003）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20MG-003&cards=MG-003%205c712d0579)**
+
+---
+
+## 結合織マッサージ
+
+### MG-004　下書き（出典の照合前）
+
+> 結合織マッサージは、ドイツの理学療法士エリザベート・ディッケが創始した手技で、皮下の結合織に引くような擦過刺激を加え、反射を介する作用を期待するものとして位置づけられる。
+
+- 条件：region: 日本／対象: あん摩マッサージ指圧師の学生
+- 不確実性：3点の内訳：論文2点（SRC-8440 Goats & Keir 1991、PMCで抄録を確認し、本文で創始者と引くような擦過操作、神経反射を介する作用を確認。SRC-8453 Holey 2000、本文で創始者と経緯、剪断力による操作を確認）と、国家試験1点（SRC-6304 第4回問題126、SRC-6306 第10回問題147）の3点で、創始者・牽引刺激・反射を介する作用の部分が一致した。元のカードにあった次の部分は主張から外した：開始年（元のカードは1929年としたが、SRC-8440 は1928年とし、他のレビューには1930年代からとする記述もあり、論文の間で一致しないため年は書かない）、基本手技の名称（擦過軽擦法・カギ型軽擦法は国家試験の正答で確認できるが論文側の裏づけがなく1点にとどまる）、リンパドレナージの部分全体（フォッダーが1930年代にフランスで開発したことは Williams 2010 と Vairo 2009 の論文2点で確認できたが、国家試験では支えられず3点に届かないため、部分として欠番候補に回した）。治療目標の具体的内容は、追加分の記録のとおり国家試験でも論文でも確認できなかった。
+- 出典：Goats GC, Keir KA. Connective tissue massage. Br J Sports Med. 1991;25(3):131-133　[DOI 10.1136/bjsm.25.3.131](https://doi.org/10.1136/bjsm.25.3.131)　[PMID 1777777](https://pubmed.ncbi.nlm.nih.gov/1777777/)（区分 RESTRICTED）
+- 出題基準：あはき国試2026 あん摩マッサージ指圧理論 2-C（結合織マッサージ）　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20MG-004&card_id=MG-004&version=663d0dc54c)　（版 `663d0dc54c`）
+
+**[ここまでの 1 件（MG-004）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20MG-004&cards=MG-004%20663d0dc54c)**
 
 ---
 

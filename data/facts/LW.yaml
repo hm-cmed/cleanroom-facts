@@ -278,3 +278,38 @@
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/VT3_orthoptics.md から（新形式。legal_basis・source_class は原本の値）
+- id: LW-001
+  domain: LW
+  subdomain: ロービジョン評価と視覚補助具の選定と指導
+  assertion:
+    plain_statement_ja: ロービジョンケアの評価では、矯正視力と視野に加えて、コントラスト感度、まぶしさ（羞明）、色覚などの残っている視機能を測り、読み書きや移動など、日常生活で困っていること（本人のニーズ）を聞き取る。視覚補助具は、光学的なもの（拡大鏡、単眼鏡、遮光眼鏡などの光吸収フィルタ）と、光学によらないもの（照明の調整、大きな活字、コントラストの強調など）に大きく分けられ、拡大読書器のような電子式の補助具もある。選定では、候補の補助具を実際に試して、見え方と使い勝手を確認してから決める。決めた後は、使い方の指導と訓練を行い、実際に使えているかを確認する。
+    condition:
+      region: 日本
+      対象: 視能訓練士の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-8486
+    source: Agarwal R, Tripathi A. Current Modalities for Low Vision Rehabilitation. Cureus. 2021;13(7):e16561
+    doi: 10.7759/cureus.16561
+    pmid: '34466307'
+    pmcid: PMC8396411
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8396411/
+    source_license: Creative Commons Attribution License（CC BY 4.0、PMC の表示）
+    legal_basis: B
+    source_class: OPEN
+    corroboration: SRC-6571（日本ロービジョン学会『ロービジョン関連用語ガイドライン』。視覚補助具を光学的視覚補助具（レンズ、光吸収フィルタ、その他）と非光学的視覚補助具に分類する）、SRC-8485（Vaishali & Vijayalakshmi 2020。機能的視覚の評価は視力のほかに視野・色覚・立体視・眼球運動・コントラスト感度・まぶしさへの感度・夜間視を含む）、SRC-8487（Shah ら 2018。補助具の分類表と、補助具の効果的な使い方を教える訓練を含む実践）、SRC-8488（Mahalingam ら 2023。遮光の選定で複数の色を屋外で試して羞明が改善するものを選ぶ手続き）、SRC-6574（第56回視能訓練士国家試験。午前第61問＝ロービジョンケアの用具、午後第51問＝遮光眼鏡は短波長光を遮断して羞明を軽減する）
+  uncertainty: 3点確認の内訳（教科書は点に数えない）：公的資料1点（SRC-6571＝補助具の分類を学会サイトの本文で確認）と論文3点（SRC-8486＝補助具を光学的・非光学的・電子式に分け、残存視機能の評価・補助具の処方・使用訓練から成ることを本文で確認、SRC-8485＝評価項目に視野・色覚・コントラスト感度・まぶしさへの感度を含むことを本文で確認、SRC-8487＝補助具の分類表と訓練を含む実践を本文で確認。いずれも独立した著者グループ）と国家試験1点（SRC-6574、第56回午前第61問・午後第51問）の一致を確かめた。第56回の採点除外は午前第1問・午前第37問のみで対象の2問は含まれず、正答の訂正の公表もない。「実際に試してから選定する」は、総説の一般原則としての明記は確認できなかったため、SRC-8488 の遮光選定の実施手続き（複数の色を屋外で試用して決める）に基づく範囲で書いた。もとのカードにあった「補装具や日常生活用具などの福祉制度の利用につなげる」記述は、今回の3点ではそろわなかったため主張文から外した（福祉制度は LW-003 等が担う）。もとのカードで点に数えていた成書2冊（SRC-6570・SRC-6522）は教科書のため点から外した。日本眼科学会の名義によるロービジョンケアの診療ガイドラインや手引きは、調査（2026-12-06）では確認できなかった。補助具の具体的な倍率の選び方のような数値は本カードでは書かなかった。kokushi は、分割案の対応付けがあるが出題基準（令和9年版）の原典での項目単位の照合が未実施のため null とした（対応案は原本 §3 に記録）。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-08'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1d_orthoptics_rehab_nursing_ingest.md から（新形式。legal_basis・source_class は原本の値）

@@ -1,8 +1,8 @@
 # JL 脱臼 の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-07
+[← 一覧に戻る](README.md)　更新：2026-12-08
 
-全 9 件のうち、監修済み 0 件。
+全 11 件のうち、監修済み 0 件。
 
 ## 脱臼各論
 
@@ -96,7 +96,31 @@
 - 出題基準：柔道整復師国試2022 必修 定型的損傷／柔道整復理論 各論・脱臼　コアカリ：－
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20JL-012&card_id=JL-012&version=14f276924d)　（版 `14f276924d`）
 
-**[ここまでの 9 件（JL-004〜JL-012）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20JL-004%E3%80%9CJL-012&cards=JL-004%20c0f902f28b%0AJL-005%2098f6e5afde%0AJL-006%20b9ba17900a%0AJL-007%200f1266bac5%0AJL-008%203683a41de1%0AJL-009%207ec16ce894%0AJL-010%202111032fe3%0AJL-011%20a2269b5dfb%0AJL-012%2014f276924d)**
+### JL-002　下書き（出典の照合前）
+
+> 肩関節の前方脱臼（烏口下脱臼）では、上腕骨頭が烏口突起の下、前方へ転位し、上腕骨頭を前方に触れることができ、後方（肩峰の下）に陥凹がみられる。整復の前後には、腋窩神経の働き（三角筋の収縮と肩の外側の感覚）を中心に、神経血管の状態を確かめる。
+
+- 条件：region: 日本／対象: 柔道整復師の学生
+- 不確実性：3点で一致を確認：Skelley ら（Sports Health、2014、SRC-7053）の Shoulder の Evaluation と Reduction の節（前方に転位した上腕骨頭を触れること、すべての肩脱臼で整復の前後に腋窩神経を評価すること）、Watson ら（Sports Health、2016、SRC-8407）の Presentation と Reduction の節、国家試験 第29回 午前 問14・問16（SRC-6213）の3点で一致を確かめた。第29回の採点上の取扱いは午後 問38のみで、本カードの問題は対象外。もとのカードにあった固定の肢位と期間（上腕を下垂させ内旋位で固定し、高齢者は約3週間）は、国家試験の正答では確認できる（第33回 午前 問21＝SRC-6216、第31回 午前 問18＝SRC-6214、第32回 午前 問19＝SRC-6215）が、論文側は整復後の固定を内旋位にするか外旋位にするかは決着していないとし、期間の数値も資料により幅があるため、3点がそろわず主張に入れていない。
+- 出典：Skelley NW, McCormick JJ, Smith MV. In-game Management of Common Joint Dislocations. Sports Health. 2014;6(3):246-255　[DOI 10.1177/1941738113499721](https://doi.org/10.1177/1941738113499721)　[PMID 24790695](https://pubmed.ncbi.nlm.nih.gov/24790695/)（区分 RESTRICTED）
+- 出題基準：柔道整復師国試2022 必修16 肩関節前方脱臼の診察および整復、必修17 肩関節前方脱臼の固定　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20JL-002&card_id=JL-002&version=d2a444728f)　（版 `d2a444728f`）
+
+**[ここまでの 10 件（JL-004〜JL-002）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20JL-004%E3%80%9CJL-002&cards=JL-004%20c0f902f28b%0AJL-005%2098f6e5afde%0AJL-006%20b9ba17900a%0AJL-007%200f1266bac5%0AJL-008%203683a41de1%0AJL-009%207ec16ce894%0AJL-010%202111032fe3%0AJL-011%20a2269b5dfb%0AJL-012%2014f276924d%0AJL-002%20d2a444728f)**
+
+---
+
+### JL-003　下書き（出典の照合前）
+
+> 肩鎖関節の上方脱臼では、鎖骨の遠位端が上方へ転位し、肩鎖関節部の変形と疼痛がみられ、鎖骨の遠位端を押すとばねのように沈んで戻るピアノキー徴候がみられることがある。
+
+- 条件：region: 日本／対象: 柔道整復師の学生
+- 不確実性：3点で一致を確認：Babhulkar & Pawaskar（Curr Rev Musculoskelet Med、2014、SRC-8408）の Clinical features の節（鎖骨遠位端を押して沈ませるピアノ徴候、圧痛、変形と非対称）、de Groot ら（Orthop Res Rev、2023、SRC-8409）の症状の節（上方転位、変形、下方への圧迫後に戻るピアノキー徴候）、国家試験 第32回 午前 問16（SRC-6215）の3点で一致を確かめた。第32回の合格発表には採点上の取扱いの掲載がなく、本カードの問題は対象外と扱った。もとのカードにあった整復法とロバート・ジョーンズ絆創膏固定（鎖骨の遠位端を下方へ押し下げる方向に貼る）は、国家試験 第29回 午前 問12・問13（SRC-6213）の正答で確認できるが、論文側に同じ方法の一致した記述がなく、3点がそろわないため主張に入れていない。
+- 出典：Babhulkar A, Pawaskar A. Acromioclavicular joint dislocations. Curr Rev Musculoskelet Med. 2014;7(1):33-39　[DOI 10.1007/s12178-013-9199-2](https://doi.org/10.1007/s12178-013-9199-2)　[PMID 24431027](https://pubmed.ncbi.nlm.nih.gov/24431027/)（区分 RESTRICTED）
+- 出題基準：柔道整復師国試2022 必修14 肩鎖関節上方脱臼の診察および整復、必修15 肩鎖関節上方脱臼の固定　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20JL-003&card_id=JL-003&version=3c30587d2a)　（版 `3c30587d2a`）
+
+**[ここまでの 1 件（JL-003）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20JL-003&cards=JL-003%203c30587d2a)**
 
 ---
 

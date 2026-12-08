@@ -1,8 +1,8 @@
 # JS 軟部組織損傷 の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-07
+[← 一覧に戻る](README.md)　更新：2026-12-08
 
-全 7 件のうち、監修済み 0 件。
+全 9 件のうち、監修済み 0 件。
 
 ## 足関節捻挫
 
@@ -113,6 +113,32 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20JS-009&card_id=JS-009&version=22c6ae9208)　（版 `22c6ae9208`）
 
 **[ここまでの 1 件（JS-009）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20JS-009&cards=JS-009%2022c6ae9208)**
+
+---
+
+## 軟部組織損傷
+
+### JS-001　下書き（出典の照合前）
+
+> 急性の軟部組織損傷の初期管理では、患部を保護し、患肢を挙上し、圧迫することが、従来の RICE・PRICE の枠組みで基本とされてきた。ただし、各要素の有効性についての無作為化試験の根拠は乏しい。冷却については、従来は構成要素の一つとされてきたが、修復の過程への影響を理由に疑問を呈する提案もあり、扱いは分かれている。安静は初期の短期間にとどめ、早期の可動化と最適な負荷への移行が提案されている。
+
+- 条件：region: 日本／対象: 柔道整復師の学生
+- 不確実性：3点で一致を確認：van den Bekerom ら（J Athl Train、2012、SRC-8418）の RICE の各要素の定義と結論（全体として無作為化試験の根拠は不十分）、Dubois & Esculier（Br J Sports Med、2020、SRC-1957）の PEACE の構成要素、Bleakley ら（Br J Sports Med、2012、SRC-6360）の POLICE の基本原則、国家試験 第31回 午後 問77の4資料で、保護・挙上・圧迫が初期管理の基本とされてきたことと、根拠が乏しいことの一致を確かめた。冷却については、Bleakley らが構成要素に含める一方で Dubois & Esculier は修復への影響を理由に疑問を呈しており、資料間で扱いが分かれるため、両論を併記した。冷却で腫脹を抑えるという目的は、論文側の裏づけが鎮痛を中心とするため主張に書いていない。安静については、van den Bekerom らが受傷直後の可動化の有益性を示し、Bleakley らの最適な負荷、Dubois & Esculier の負荷の考え方と合わせて、初期の短期間にとどめる方向で一致を確かめた。固定は、保護に含まれる動きの制限として扱った。第31回の採点上の取扱いは午前 問123・午後 問57・問69で、本カードの問題は対象外。van den Bekerom らは成人の足関節捻挫を対象とする系統的レビューである。
+- 出典：van den Bekerom MPJ, Struijs PAA, Blankevoort L, Welling L, van Dijk CN, Kerkhoffs GMMJ. What is the evidence for rest, ice, compression, and elevation therapy in the treatment of ankle sprains in adults? J Athl Train. 2012;47(4):435-443　[DOI 10.4085/1062-6050-47.4.14](https://doi.org/10.4085/1062-6050-47.4.14)　[PMID 22889660](https://pubmed.ncbi.nlm.nih.gov/22889660/)（区分 RESTRICTED）
+- 出題基準：柔道整復師国試2022 柔道整復理論 総論8 軟部組織損傷　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20JS-001&card_id=JS-001&version=e64804ee35)　（版 `e64804ee35`）
+
+### JS-003　下書き（出典の照合前）
+
+> 肉ばなれ（筋損傷）では、受傷直後に疼痛、腫脹、筋力低下の程度を確かめ、組織損傷と機能喪失の程度によって損傷の程度を見立てる。初期は短期間の保護と安静で経過をみて、治癒の進みに合わせて、基準を確かめながら段階的に負荷と運動を戻していく。
+
+- 条件：region: 日本／対象: 柔道整復師の学生
+- 不確実性：3点で一致を確認：損傷の程度の見立ては、Järvinen ら（Am J Sports Med、2005、SRC-1964）の重症度と治療の節、Mueller-Wohlfahrt らのミュンヘン合意声明（Br J Sports Med、2013、SRC-8419）の分類、Ernlund & Vieira（Rev Bras Ortop、2017、SRC-8420）の程度ごとの所見の3点で一致を確かめた。初期の保護・安静から段階的な負荷への進め方は、Järvinen ら、Ernlund & Vieira、Heiderscheit ら（J Orthop Sports Phys Ther、2010、SRC-8421）のリハビリテーションの手順の3点で一致を確かめた。国家試験は好発部位や検査の出題が中心で（第32回 午前 問32・問26、第29回 午前 問22・問23、第33回 午前 問35、第31回 午前 問26・問31）、初期管理の手順は問われていないため、国試は点に数えていない。Ernlund & Vieira と Heiderscheit らはハムストリングの損傷を中心とする総説であり、部位が限られる点に留意する。固定期間の具体的な日数は資料間で幅があるため書いていない。
+- 出典：Järvinen TAH, Järvinen TLN, Kääriäinen M, Kalimo H, Järvinen M. Muscle injuries: biology and treatment. Am J Sports Med. 2005;33(5):745-764　[DOI 10.1177/0363546505274714](https://doi.org/10.1177/0363546505274714)　[PMID 15851777](https://pubmed.ncbi.nlm.nih.gov/15851777/)（区分 RESTRICTED）
+- 出題基準：柔道整復師国試2022 柔道整復理論 総論8 軟部組織損傷　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20JS-003&card_id=JS-003&version=066811e0d8)　（版 `066811e0d8`）
+
+**[ここまでの 2 件（JS-001〜JS-003）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20JS-001%E3%80%9CJS-003&cards=JS-001%20e64804ee35%0AJS-003%20066811e0d8)**
 
 ---
 

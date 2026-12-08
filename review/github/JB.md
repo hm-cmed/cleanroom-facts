@@ -1,8 +1,8 @@
 # JB 固定と包帯法 の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-07
+[← 一覧に戻る](README.md)　更新：2026-12-08
 
-全 2 件のうち、監修済み 0 件。
+全 4 件のうち、監修済み 0 件。
 
 ## 固定材料
 
@@ -33,6 +33,32 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20JB-006&card_id=JB-006&version=cdd3d1441d)　（版 `cdd3d1441d`）
 
 **[ここまでの 1 件（JB-006）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20JB-006&cards=JB-006%20cdd3d1441d)**
+
+---
+
+## 固定法
+
+### JB-001　下書き（出典の照合前）
+
+> 固定では、損傷した部位を安静に保ち、損傷していない関節の固定は最小限にとどめる。固定の材料と方法は、損傷の部位と程度に合わせて選ぶ。固定の間も、固定した部位より末梢の循環と神経の状態を確認する。
+
+- 条件：region: 日本／対象: 柔道整復師の学生
+- 不確実性：3点で一致を確認：安静と固定は、国家試験 第32回 午前 問35、Boyd ら（Am Fam Physician、2009、SRC-7071）の固定の方法の節、Beeharry & Ahmad（Cureus、2024、SRC-1953）の固定の原則、日本赤十字社の応急手当（SRC-7082）で一致を確かめた。損傷していない関節の固定を最小限にとどめることは、Boyd ら（過度の固定の害）、Grabau ら（JPOSNA、2025、SRC-8422）の Key Concepts、Ramalingam & Lamer（JPOSNA、2025、SRC-8423）の短下肢ギプスと長下肢ギプスの比較の紹介の3点で一致を確かめた。材料と方法の選択は、Boyd ら（部位・急性度・安定性による選択）と国家試験の正答（部位に応じた当て物）などで確認した。末梢の循環と神経の確認は、国家試験（第32回 午前 問35、第33回 午前 問11）、Boyd ら、日本赤十字社の3点で一致を確かめた。第32回の合格発表には採点上の取扱いの掲載がなく、第33回の取扱いは午前 問39のみで、本カードの問題はいずれも対象外。もとのカードにあった機能的肢位（機能位）は、Boyd らと Grabau らの論文2点で確認できるが3点に届かなかったため主張に入れていない。Grabau らと Ramalingam & Lamer は小児整形外科の総説であり、対象が限られる点に留意する。
+- 出典：Boyd AS, Benjamin HJ, Asplund C. Splints and Casts: Indications and Methods. Am Fam Physician. 2009;80(5):491-499　[PMID 19725490](https://pubmed.ncbi.nlm.nih.gov/19725490/)（区分 RESTRICTED）
+- 出題基準：柔道整復師国試2022 柔道整復理論 総論11 包帯・固定の基本　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20JB-001&card_id=JB-001&version=4731f4e3f1)　（版 `4731f4e3f1`）
+
+### JB-002　下書き（出典の照合前）
+
+> 固定の後には、固定した部位より末梢の皮膚の色、温度（健側と比べて冷たくないか）、腫脹、感覚（しびれや感覚の低下）と運動（指や趾が動かせるか）の状態を確認する。圧迫による疼痛の増加、皮膚の状態、固定の適合（ゆるみやずれ）にも注意し、異常があれば固定を調整し、必要に応じて医師へ相談する。
+
+- 条件：region: 日本／対象: 柔道整復師の学生
+- 不確実性：3点で一致を確認：観察の項目のそろいは、国家試験（第33回 午前 問11、第32回 午前 問31・問13）、Boyd ら（Am Fam Physician、2009、SRC-7071）の合併症と固定後の評価の節、Kingston and Richmond NHS Foundation Trust の患者向け案内（SRC-8424）の3点で一致を確かめた。皮膚の温度については、案内が「健側より冷たい」ことを症状として挙げる形であり、表現をそれに合わせた。疼痛の増加を調べるべき徴候とすることと、固定の適合の再評価は、Boyd らと Ramalingam & Lamer（JPOSNA、2025、SRC-8423）でも確認した。第33回の採点上の取扱いは午前 問39のみ、第32回の合格発表には取扱いの掲載がなく、本カードの問題はいずれも対象外。SRC-8424 は英国の公的医療機関の患者向け案内であり、査読論文ではない。Ramalingam & Lamer は小児の下腿ギプスが対象である。
+- 出典：Boyd AS, Benjamin HJ, Asplund C. Splints and Casts: Indications and Methods. Am Fam Physician. 2009;80(5):491-499　[PMID 19725490](https://pubmed.ncbi.nlm.nih.gov/19725490/)（区分 RESTRICTED）
+- 出題基準：柔道整復師国試2022 柔道整復理論 総論11 包帯・固定の基本　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20JB-002&card_id=JB-002&version=6b77add018)　（版 `6b77add018`）
+
+**[ここまでの 2 件（JB-001〜JB-002）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20JB-001%E3%80%9CJB-002&cards=JB-001%204731f4e3f1%0AJB-002%206b77add018)**
 
 ---
 

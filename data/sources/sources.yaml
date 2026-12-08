@@ -54980,3 +54980,1578 @@
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/AK4_acupuncture_common.md の出典マスター表から
+- id: SRC-6206
+  legacy_id: null
+  title: 厚生労働省保険局医療課長通知. 柔道整復師の施術に係る療養費の算定基準の実施上の留意事項等について（平成9年4月17日 保険発第57号、最終改正 令和8年6月1日）
+  citation: 厚生労働省保険局医療課長通知. 柔道整復師の施術に係る療養費の算定基準の実施上の留意事項等について（平成9年4月17日 保険発第57号、最終改正 令和8年6月1日）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 政府標準利用規約（厚生労働省ホームページ）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1a_judo_ingest.md の出典マスター表から
+- id: SRC-8400
+  legacy_id: null
+  title: Meinberg EG, Agel J, Roberts CS, Karam MD, Kellam JF. Fracture and Dislocation Classification Compendium—2018. J Orthop Trauma. 2018;32 Suppl 1:S1-S170
+  citation: Meinberg EG, Agel J, Roberts CS, Karam MD, Kellam JF. Fracture and Dislocation Classification Compendium—2018. J Orthop Trauma. 2018;32 Suppl 1:S1-S170
+  doi: 10.1097/BOT.0000000000001063
+  pmid: '29256945'
+  pmcid: null
+  license_note: © 2018 AO Foundation／Orthopaedic Trauma Association（CC表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1a_judo_ingest.md の出典マスター表から
+- id: SRC-8401
+  legacy_id: null
+  title: Patel NK, Horstman J, Kuester V, Sambandam S, Mounasamy V. Pediatric Tibial Shaft Fractures. Indian J Orthop. 2018;52(5):522-528
+  citation: Patel NK, Horstman J, Kuester V, Sambandam S, Mounasamy V. Pediatric Tibial Shaft Fractures. Indian J Orthop. 2018;52(5):522-528
+  doi: 10.4103/ortho.IJOrtho_486_17
+  pmid: '30237610'
+  pmcid: null
+  license_note: CC BY-NC-SA 4.0
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1a_judo_ingest.md の出典マスター表から
+- id: SRC-8402
+  legacy_id: null
+  title: 'ElHawary H, Baradaran A, Abi-Rafeh J, Vorstenbosch J, Xu L, Efanov JI. Bone Healing and Inflammation: Principles of Fracture and Repair. Semin Plast Surg. 2021;35(3):198-203'
+  citation: 'ElHawary H, Baradaran A, Abi-Rafeh J, Vorstenbosch J, Xu L, Efanov JI. Bone Healing and Inflammation: Principles of Fracture and Repair. Semin Plast Surg. 2021;35(3):198-203'
+  doi: 10.1055/s-0041-1732334
+  pmid: '34526868'
+  pmcid: null
+  license_note: Thieme（CC表示なし、全権利留保型）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1a_judo_ingest.md の出典マスター表から
+- id: SRC-8403
+  legacy_id: null
+  title: Abraham MK, Scott S. The emergent evaluation and treatment of hand and wrist injuries. Emerg Med Clin North Am. 2010;28(4):789-809
+  citation: Abraham MK, Scott S. The emergent evaluation and treatment of hand and wrist injuries. Emerg Med Clin North Am. 2010;28(4):789-809
+  doi: 10.1016/j.emc.2010.06.004
+  pmid: '20971392'
+  pmcid: null
+  license_note: Elsevier（CC表示なし、全権利留保型）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1a_judo_ingest.md の出典マスター表から
+- id: SRC-8404
+  legacy_id: null
+  title: Lim JA, Loh BLC, Sylvestor G, Khan W. Perioperative management of distal radius fractures. J Perioper Pract. 2021;31(10)
+  citation: Lim JA, Loh BLC, Sylvestor G, Khan W. Perioperative management of distal radius fractures. J Perioper Pract. 2021;31(10)
+  doi: 10.1177/1750458920949463
+  pmid: '32894999'
+  pmcid: null
+  license_note: CC BY-NC 4.0
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1a_judo_ingest.md の出典マスター表から
+- id: SRC-8405
+  legacy_id: null
+  title: Waldmann S, Benninger E, Meier C. Nonoperative Treatment of Midshaft Clavicle Fractures in Adults. Open Orthop J. 2018;12:1-6
+  citation: Waldmann S, Benninger E, Meier C. Nonoperative Treatment of Midshaft Clavicle Fractures in Adults. Open Orthop J. 2018;12:1-6
+  doi: 10.2174/1874325001812010001
+  pmid: '29430265'
+  pmcid: null
+  license_note: CC BY 4.0
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1a_judo_ingest.md の出典マスター表から
+- id: SRC-8406
+  legacy_id: null
+  title: Lenza M, Faloppa F. Conservative interventions for treating middle third clavicle fractures in adolescents and adults. Cochrane Database Syst Rev. 2016;(12):CD007121
+  citation: Lenza M, Faloppa F. Conservative interventions for treating middle third clavicle fractures in adolescents and adults. Cochrane Database Syst Rev. 2016;(12):CD007121
+  doi: 10.1002/14651858.CD007121.pub4
+  pmid: '27977849'
+  pmcid: null
+  license_note: © 2016 The Cochrane Collaboration（CC表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1a_judo_ingest.md の出典マスター表から
+- id: SRC-8407
+  legacy_id: null
+  title: Watson S, Allen B, Grant JA. A Clinical Review of Return-to-Play Considerations After Anterior Shoulder Dislocation. Sports Health. 2016;8(4):336-341
+  citation: Watson S, Allen B, Grant JA. A Clinical Review of Return-to-Play Considerations After Anterior Shoulder Dislocation. Sports Health. 2016;8(4):336-341
+  doi: 10.1177/1941738116651956
+  pmid: '27255423'
+  pmcid: null
+  license_note: © The Author(s)（CC 表示を確認できず）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1a_judo_ingest.md の出典マスター表から
+- id: SRC-8408
+  legacy_id: null
+  title: Babhulkar A, Pawaskar A. Acromioclavicular joint dislocations. Curr Rev Musculoskelet Med. 2014;7(1):33-39
+  citation: Babhulkar A, Pawaskar A. Acromioclavicular joint dislocations. Curr Rev Musculoskelet Med. 2014;7(1):33-39
+  doi: 10.1007/s12178-013-9199-2
+  pmid: '24431027'
+  pmcid: null
+  license_note: © Springer Science+Business Media New York 2014（CC表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1a_judo_ingest.md の出典マスター表から
+- id: SRC-8409
+  legacy_id: null
+  title: de Groot C, Verstift DE, Heisen J, van Deurzen DFP, van den Bekerom MPJ. Management of Acromioclavicular Injuries – Current Concepts. Orthop Res Rev. 2023;15:1-12
+  citation: de Groot C, Verstift DE, Heisen J, van Deurzen DFP, van den Bekerom MPJ. Management of Acromioclavicular Injuries – Current Concepts. Orthop Res Rev. 2023;15:1-12
+  doi: 10.2147/ORR.S340531
+  pmid: '36814992'
+  pmcid: null
+  license_note: CC BY-NC 3.0
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1a_judo_ingest.md の出典マスター表から
+- id: SRC-8410
+  legacy_id: null
+  title: 'Dent JA (validator: Tibrewal S). Fractures—Long Bones, Upper Limb. Synopsis of Causation. Ministry of Defence (United Kingdom). 2008'
+  citation: 'Dent JA (validator: Tibrewal S). Fractures—Long Bones, Upper Limb. Synopsis of Causation. Ministry of Defence (United Kingdom). 2008'
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 英国政府（国防省）の公表文書（ライセンス表示を確認できず）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1a_judo_ingest.md の出典マスター表から
+- id: SRC-8411
+  legacy_id: null
+  title: 'Whiteing NL. Fractures: pathophysiology, treatment and nursing care. Nurs Stand. 2008;23(2):49-57'
+  citation: 'Whiteing NL. Fractures: pathophysiology, treatment and nursing care. Nurs Stand. 2008;23(2):49-57'
+  doi: 10.7748/ns2008.09.23.2.49.c6671
+  pmid: '18828294'
+  pmcid: null
+  license_note: Nursing Standard（CC表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1a_judo_ingest.md の出典マスター表から
+- id: SRC-8412
+  legacy_id: null
+  title: 'Alazzawi S, Sukeik M, King D, Vemulapalli K. Foot and ankle history and clinical examination: A guide to everyday practice. World J Orthop. 2017;8(1):21-29'
+  citation: 'Alazzawi S, Sukeik M, King D, Vemulapalli K. Foot and ankle history and clinical examination: A guide to everyday practice. World J Orthop. 2017;8(1):21-29'
+  doi: 10.5312/wjo.v8.i1.21
+  pmid: '28144575'
+  pmcid: null
+  license_note: CC BY-NC 4.0
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1a_judo_ingest.md の出典マスター表から
+- id: SRC-8413
+  legacy_id: null
+  title: Vomer RP 2nd, York E, DeMatas K, Shah NP, Larick RS, Punj M, Rosario-Concepcion RA, Pujalte GGA. Telemedicine Evaluation of Hip Ailments. Cureus. 2023;15(5):e38900
+  citation: Vomer RP 2nd, York E, DeMatas K, Shah NP, Larick RS, Punj M, Rosario-Concepcion RA, Pujalte GGA. Telemedicine Evaluation of Hip Ailments. Cureus. 2023;15(5):e38900
+  doi: 10.7759/cureus.38900
+  pmid: '37303331'
+  pmcid: null
+  license_note: CC BY 4.0
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1a_judo_ingest.md の出典マスター表から
+- id: SRC-8414
+  legacy_id: null
+  title: Masaki S, Ishimoto H, Asai A. Contemporary issues concerning informed consent in Japan based on a review of court decisions and characteristics of Japanese culture. BMC Med Ethics. 2014;15:8
+  citation: Masaki S, Ishimoto H, Asai A. Contemporary issues concerning informed consent in Japan based on a review of court decisions and characteristics of Japanese culture. BMC Med Ethics. 2014;15:8
+  doi: 10.1186/1472-6939-15-8
+  pmid: '24495473'
+  pmcid: null
+  license_note: CC BY 2.0
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1a_judo_ingest.md の出典マスター表から
+- id: SRC-8415
+  legacy_id: null
+  title: 厚生労働省. 柔道整復師の施術に係る療養費について（平成11年10月20日 保発第144号・老発第682号、厚生省保険局長・厚生省老人保健福祉局長通知。別添に協定書・受領委任の取扱規程を収載）
+  citation: 厚生労働省. 柔道整復師の施術に係る療養費について（平成11年10月20日 保発第144号・老発第682号、厚生省保険局長・厚生省老人保健福祉局長通知。別添に協定書・受領委任の取扱規程を収載）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 政府標準利用規約（厚生労働省ホームページ）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1a_judo_ingest.md の出典マスター表から
+- id: SRC-8416
+  legacy_id: null
+  title: Mangus BC, Hoffman LA, Hoffman MA, Altenburger P. Basic principles of extremity joint mobilization using a Kaltenborn approach. J Sport Rehabil. 2002;11(4):235-250
+  citation: Mangus BC, Hoffman LA, Hoffman MA, Altenburger P. Basic principles of extremity joint mobilization using a Kaltenborn approach. J Sport Rehabil. 2002;11(4):235-250
+  doi: 10.1123/jsr.11.4.235
+  pmid: null
+  pmcid: null
+  license_note: © 2002 Human Kinetics Publishers, Inc.（CC表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1a_judo_ingest.md の出典マスター表から
+- id: SRC-8418
+  legacy_id: null
+  title: van den Bekerom MPJ, Struijs PAA, Blankevoort L, Welling L, van Dijk CN, Kerkhoffs GMMJ. What is the evidence for rest, ice, compression, and elevation therapy in the treatment of ankle sprains in adults? J Athl Train. 2012;47(4):435-443
+  citation: van den Bekerom MPJ, Struijs PAA, Blankevoort L, Welling L, van Dijk CN, Kerkhoffs GMMJ. What is the evidence for rest, ice, compression, and elevation therapy in the treatment of ankle sprains in adults? J Athl Train. 2012;47(4):435-443
+  doi: 10.4085/1062-6050-47.4.14
+  pmid: '22889660'
+  pmcid: null
+  license_note: © by the National Athletic Trainers' Association, Inc（CC表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1a_judo_ingest.md の出典マスター表から
+- id: SRC-8419
+  legacy_id: null
+  title: 'Mueller-Wohlfahrt HW, Haensel L, Mithoefer K, Ekstrand J, English P, McNally S, Orchard J, Dijk CN, Kerkhoffs GM, Schamasch P, Blottner D, Swaerd L, Goedhart E, Ueblacker P. Terminology and classification of muscle injuries in sport: The Munich consensus statement. Br J Sports Med. 2013;47(6):342-350'
+  citation: 'Mueller-Wohlfahrt HW, Haensel L, Mithoefer K, Ekstrand J, English P, McNally S, Orchard J, Dijk CN, Kerkhoffs GM, Schamasch P, Blottner D, Swaerd L, Goedhart E, Ueblacker P. Terminology and classification of muscle injuries in sport: The Munich consensus statement. Br J Sports Med. 2013;47(6):342-350'
+  doi: 10.1136/bjsports-2012-091448
+  pmid: '23080315'
+  pmcid: null
+  license_note: CC BY-NC 3.0
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1a_judo_ingest.md の出典マスター表から
+- id: SRC-8420
+  legacy_id: null
+  title: 'Ernlund L, Vieira LA. Hamstring injuries: update article. Rev Bras Ortop. 2017;52(4):373-382'
+  citation: 'Ernlund L, Vieira LA. Hamstring injuries: update article. Rev Bras Ortop. 2017;52(4):373-382'
+  doi: 10.1016/j.rboe.2017.05.005
+  pmid: '28884093'
+  pmcid: null
+  license_note: CC BY-NC-ND 4.0
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1a_judo_ingest.md の出典マスター表から
+- id: SRC-8421
+  legacy_id: null
+  title: 'Heiderscheit BC, Sherry MA, Silder A, Chumanov ES, Thelen DG. Hamstring strain injuries: recommendations for diagnosis, rehabilitation, and injury prevention. J Orthop Sports Phys Ther. 2010;40(2):67-81'
+  citation: 'Heiderscheit BC, Sherry MA, Silder A, Chumanov ES, Thelen DG. Hamstring strain injuries: recommendations for diagnosis, rehabilitation, and injury prevention. J Orthop Sports Phys Ther. 2010;40(2):67-81'
+  doi: 10.2519/jospt.2010.3047
+  pmid: '20118524'
+  pmcid: null
+  license_note: PMC 収載は著者原稿（CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1a_judo_ingest.md の出典マスター表から
+- id: SRC-8422
+  legacy_id: null
+  title: Grabau JD, Hoopes HT, Ho C. Upper Extremity Splint Application. J Pediatr Soc North Am (JPOSNA). 2025;12:100239
+  citation: Grabau JD, Hoopes HT, Ho C. Upper Extremity Splint Application. J Pediatr Soc North Am (JPOSNA). 2025;12:100239
+  doi: 10.1016/j.jposna.2025.100239
+  pmid: '40799458'
+  pmcid: null
+  license_note: CC BY-NC-ND 4.0
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1a_judo_ingest.md の出典マスター表から
+- id: SRC-8423
+  legacy_id: null
+  title: Ramalingam W, Lamer S. Lower Extremity Cast Application. J Pediatr Soc North Am (JPOSNA). 2025;12:100236
+  citation: Ramalingam W, Lamer S. Lower Extremity Cast Application. J Pediatr Soc North Am (JPOSNA). 2025;12:100236
+  doi: 10.1016/j.jposna.2025.100236
+  pmid: '40809517'
+  pmcid: null
+  license_note: CC BY-NC-ND 4.0
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1a_judo_ingest.md の出典マスター表から
+- id: SRC-8424
+  legacy_id: null
+  title: Kingston and Richmond NHS Foundation Trust. Caring for your cast（Kingston Hospital の患者向け案内、同トラストのホームページで公表）
+  citation: Kingston and Richmond NHS Foundation Trust. Caring for your cast（Kingston Hospital の患者向け案内、同トラストのホームページで公表）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: ライセンス表示を確認できず（英国の公的医療機関の公表ページ）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1a_judo_ingest.md の出典マスター表から
+- id: SRC-8425
+  legacy_id: null
+  title: Morshed S. Current Options for Determining Fracture Union. Adv Med. 2014;2014:708574
+  citation: Morshed S. Current Options for Determining Fracture Union. Adv Med. 2014;2014:708574
+  doi: 10.1155/2014/708574
+  pmid: '26556422'
+  pmcid: null
+  license_note: CC BY（Creative Commons Attribution License）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1a_judo_ingest.md の出典マスター表から
+- id: SRC-8426
+  legacy_id: null
+  title: Corrales LA, Morshed S, Bhandari M, Miclau T 3rd. Variability in the assessment of fracture-healing in orthopaedic trauma studies. J Bone Joint Surg Am. 2008;90(9):1862-1868
+  citation: Corrales LA, Morshed S, Bhandari M, Miclau T 3rd. Variability in the assessment of fracture-healing in orthopaedic trauma studies. J Bone Joint Surg Am. 2008;90(9):1862-1868
+  doi: 10.2106/JBJS.G.01580
+  pmid: '18762645'
+  pmcid: null
+  license_note: The Journal of Bone and Joint Surgery（CC表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1a_judo_ingest.md の出典マスター表から
+- id: SRC-8427
+  legacy_id: null
+  title: 厚生労働省. 第26回柔道整復師国家試験 問題および正答番号（2018年実施、厚生労働省公表）
+  citation: 厚生労働省. 第26回柔道整復師国家試験 問題および正答番号（2018年実施、厚生労働省公表）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 政府標準利用規約（厚生労働省ホームページ）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1a_judo_ingest.md の出典マスター表から
+- id: SRC-8428
+  legacy_id: null
+  title: Saul D, Khosla S. Fracture Healing in the Setting of Endocrine Diseases, Aging, and Cellular Senescence. Endocr Rev. 2022;43(6):984-1002
+  citation: Saul D, Khosla S. Fracture Healing in the Setting of Endocrine Diseases, Aging, and Cellular Senescence. Endocr Rev. 2022;43(6):984-1002
+  doi: 10.1210/endrev/bnac008
+  pmid: '35182420'
+  pmcid: null
+  license_note: © The Author(s) 2022, Oxford University Press（Standard Journals Publication Model、CC表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1a_judo_ingest.md の出典マスター表から
+- id: SRC-6304
+  legacy_id: null
+  title: 東洋療法研修試験財団. 第4回あん摩マッサージ指圧師国家試験 問題と正答（1996年実施）
+  citation: 東洋療法研修試験財団. 第4回あん摩マッサージ指圧師国家試験 問題と正答（1996年実施）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 東洋療法研修試験財団・厚生労働省の公表資料（CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1b_anma_ingest.md の出典マスター表から
+- id: SRC-6306
+  legacy_id: null
+  title: 東洋療法研修試験財団. 第10回あん摩マッサージ指圧師国家試験 問題と正答（2002年実施）
+  citation: 東洋療法研修試験財団. 第10回あん摩マッサージ指圧師国家試験 問題と正答（2002年実施）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 東洋療法研修試験財団・厚生労働省の公表資料（CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1b_anma_ingest.md の出典マスター表から
+- id: SRC-6307
+  legacy_id: null
+  title: 東洋療法研修試験財団. 第16回あん摩マッサージ指圧師国家試験 問題と正答（2008年実施）
+  citation: 東洋療法研修試験財団. 第16回あん摩マッサージ指圧師国家試験 問題と正答（2008年実施）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 東洋療法研修試験財団・厚生労働省の公表資料（CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1b_anma_ingest.md の出典マスター表から
+- id: SRC-6308
+  legacy_id: null
+  title: 東洋療法研修試験財団. 第18回あん摩マッサージ指圧師国家試験 問題と正答（2010年実施）
+  citation: 東洋療法研修試験財団. 第18回あん摩マッサージ指圧師国家試験 問題と正答（2010年実施）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 東洋療法研修試験財団・厚生労働省の公表資料（CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1b_anma_ingest.md の出典マスター表から
+- id: SRC-6310
+  legacy_id: null
+  title: 東洋療法研修試験財団. 第33回あん摩マッサージ指圧師国家試験 問題と正答（2025年実施）
+  citation: 東洋療法研修試験財団. 第33回あん摩マッサージ指圧師国家試験 問題と正答（2025年実施）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 東洋療法研修試験財団・厚生労働省の公表資料（CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1b_anma_ingest.md の出典マスター表から
+- id: SRC-6349
+  legacy_id: null
+  title: Ernst E. Is reflexology an effective intervention? A systematic review of randomised controlled trials. Med J Aust. 2009;191(5):263-266
+  citation: Ernst E. Is reflexology an effective intervention? A systematic review of randomised controlled trials. Med J Aust. 2009;191(5):263-266
+  doi: 10.5694/j.1326-5377.2009.tb02780.x
+  pmid: '19740047'
+  pmcid: null
+  license_note: The Medical Journal of Australia（CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1b_anma_ingest.md の出典マスター表から
+- id: SRC-8430
+  legacy_id: null
+  title: Donoyama N. Introduction of Traditional Japanese Massage, Anma, and Its Education for the Visually Impaired, the Past and the Present. TCT Education of Disabilities. 2004;3(1)
+  citation: Donoyama N. Introduction of Traditional Japanese Massage, Anma, and Its Education for the Visually Impaired, the Past and the Present. TCT Education of Disabilities. 2004;3(1)
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 筑波技術大学紀要（CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1b_anma_ingest.md の出典マスター表から
+- id: SRC-8431
+  legacy_id: null
+  title: 厚生労働省. 第2回あん摩マッサージ指圧師、はり師、きゅう師及び柔道整復師等の広告に関する検討会 議事録
+  citation: 厚生労働省. 第2回あん摩マッサージ指圧師、はり師、きゅう師及び柔道整復師等の広告に関する検討会 議事録
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 政府標準利用規約（厚生労働省ホームページ）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1b_anma_ingest.md の出典マスター表から
+- id: SRC-8432
+  legacy_id: null
+  title: 'Cabo F, Baskwill A, Aguaristi I, Christophe-Tchakaloff S, Guichard JP. Shiatsu and Acupressure: Two Different and Distinct Techniques. Int J Ther Massage Bodywork. 2018;11(2):4-10'
+  citation: 'Cabo F, Baskwill A, Aguaristi I, Christophe-Tchakaloff S, Guichard JP. Shiatsu and Acupressure: Two Different and Distinct Techniques. Int J Ther Massage Bodywork. 2018;11(2):4-10'
+  doi: 10.3822/ijtmb.v11i2.391
+  pmid: '29881477'
+  pmcid: null
+  license_note: CC BY-NC-ND 3.0
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1b_anma_ingest.md の出典マスター表から
+- id: SRC-8433
+  legacy_id: null
+  title: Abraira VE, Ginty DD. The sensory neurons of touch. Neuron. 2013;79(4):618-639
+  citation: Abraira VE, Ginty DD. The sensory neurons of touch. Neuron. 2013;79(4):618-639
+  doi: 10.1016/j.neuron.2013.07.051
+  pmid: '23972592'
+  pmcid: null
+  license_note: Neuron（Cell Press、CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1b_anma_ingest.md の出典マスター表から
+- id: SRC-8434
+  legacy_id: null
+  title: 'Proske U, Gandevia SC. The proprioceptive senses: their roles in signaling body shape, body position and movement, and muscle force. Physiol Rev. 2012;92(4):1651-1697'
+  citation: 'Proske U, Gandevia SC. The proprioceptive senses: their roles in signaling body shape, body position and movement, and muscle force. Physiol Rev. 2012;92(4):1651-1697'
+  doi: 10.1152/physrev.00048.2011
+  pmid: '23073629'
+  pmcid: null
+  license_note: Physiological Reviews（American Physiological Society、CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1b_anma_ingest.md の出典マスター表から
+- id: SRC-8435
+  legacy_id: null
+  title: Hinds T, McEwan I, Perkes J, Dawson E, Ball D, George K. Effects of massage on limb and skin blood flow after quadriceps exercise. Med Sci Sports Exerc. 2004;36(8):1308-1313
+  citation: Hinds T, McEwan I, Perkes J, Dawson E, Ball D, George K. Effects of massage on limb and skin blood flow after quadriceps exercise. Med Sci Sports Exerc. 2004;36(8):1308-1313
+  doi: 10.1249/01.MSS.0000135789.47716.DB
+  pmid: '15292737'
+  pmcid: null
+  license_note: Medicine & Science in Sports & Exercise（CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1b_anma_ingest.md の出典マスター表から
+- id: SRC-8436
+  legacy_id: null
+  title: Mori H, Ohsawa H, Tanaka TH, Taniwaki E, Leisman G, Nishijo K. Effect of massage on blood flow and muscle fatigue following isometric lumbar exercise. Med Sci Monit. 2004;10(5):CR173-178
+  citation: Mori H, Ohsawa H, Tanaka TH, Taniwaki E, Leisman G, Nishijo K. Effect of massage on blood flow and muscle fatigue following isometric lumbar exercise. Med Sci Monit. 2004;10(5):CR173-178
+  doi: null
+  pmid: '15114265'
+  pmcid: null
+  license_note: Medical Science Monitor（CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1b_anma_ingest.md の出典マスター表から
+- id: SRC-8437
+  legacy_id: null
+  title: Sherman KJ, Cook AJ, Wellman RD, Hawkes RJ, Kahn JR, Deyo RA, Cherkin DC. Five-week outcomes from a dosing trial of therapeutic massage for chronic neck pain. Ann Fam Med. 2014;12(2):112-120
+  citation: Sherman KJ, Cook AJ, Wellman RD, Hawkes RJ, Kahn JR, Deyo RA, Cherkin DC. Five-week outcomes from a dosing trial of therapeutic massage for chronic neck pain. Ann Fam Med. 2014;12(2):112-120
+  doi: 10.1370/afm.1602
+  pmid: '24615306'
+  pmcid: null
+  license_note: Annals of Family Medicine（CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1b_anma_ingest.md の出典マスター表から
+- id: SRC-8438
+  legacy_id: null
+  title: 'Perlman AI, Ali A, Njike VY, Hom D, Davidi A, Gould-Fogerite S, Milak C, Katz DL. Massage therapy for osteoarthritis of the knee: a randomized dose-finding trial. PLoS One. 2012;7(2):e30248'
+  citation: 'Perlman AI, Ali A, Njike VY, Hom D, Davidi A, Gould-Fogerite S, Milak C, Katz DL. Massage therapy for osteoarthritis of the knee: a randomized dose-finding trial. PLoS One. 2012;7(2):e30248'
+  doi: 10.1371/journal.pone.0030248
+  pmid: '22347369'
+  pmcid: null
+  license_note: CC BY
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1b_anma_ingest.md の出典マスター表から
+- id: SRC-8439
+  legacy_id: null
+  title: 東洋療法研修試験財団. 第12回あん摩マッサージ指圧師国家試験 問題と正答（2004年実施）
+  citation: 東洋療法研修試験財団. 第12回あん摩マッサージ指圧師国家試験 問題と正答（2004年実施）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 東洋療法研修試験財団・厚生労働省の公表資料（CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1b_anma_ingest.md の出典マスター表から
+- id: SRC-8440
+  legacy_id: null
+  title: Goats GC, Keir KA. Connective tissue massage. Br J Sports Med. 1991;25(3):131-133
+  citation: Goats GC, Keir KA. Connective tissue massage. Br J Sports Med. 1991;25(3):131-133
+  doi: 10.1136/bjsm.25.3.131
+  pmid: '1777777'
+  pmcid: null
+  license_note: British Journal of Sports Medicine（BMJ、CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1b_anma_ingest.md の出典マスター表から
+- id: SRC-8441
+  legacy_id: null
+  title: 第22回国会 参議院 社会労働委員会 第29号（昭和30年7月21日）. 国立国会図書館 国会会議録検索システム
+  citation: 第22回国会 参議院 社会労働委員会 第29号（昭和30年7月21日）. 国立国会図書館 国会会議録検索システム
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 国会会議録（公的記録）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1b_anma_ingest.md の出典マスター表から
+- id: SRC-8442
+  legacy_id: null
+  title: あん摩師、はり師、きゆう師及び柔道整復師法の一部を改正する法律（昭和30年法律第161号）
+  citation: あん摩師、はり師、きゆう師及び柔道整復師法の一部を改正する法律（昭和30年法律第161号）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 法令（著作権法13条により権利の目的とならない）
+  legacy_basis_tag: null
+  legal_basis: C
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1b_anma_ingest.md の出典マスター表から
+- id: SRC-8443
+  legacy_id: null
+  title: 厚生省. あん摩師、はり師、きゆう師及び柔道整復師法の一部を改正する法律の施行について（昭和30年11月22日 発医第125号）
+  citation: 厚生省. あん摩師、はり師、きゆう師及び柔道整復師法の一部を改正する法律の施行について（昭和30年11月22日 発医第125号）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 政府公表資料（厚生労働省ホームページ掲載）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1b_anma_ingest.md の出典マスター表から
+- id: SRC-8444
+  legacy_id: null
+  title: 'Gorrell LM, Nyirö L, Pasquier M, Pagé I, Heneghan NR, Schweinhardt P, Descarreaux M. Spinal mobilization force-time characteristics: a scoping literature review. PLoS One. 2023;18(11):e0289462'
+  citation: 'Gorrell LM, Nyirö L, Pasquier M, Pagé I, Heneghan NR, Schweinhardt P, Descarreaux M. Spinal mobilization force-time characteristics: a scoping literature review. PLoS One. 2023;18(11):e0289462'
+  doi: 10.1371/journal.pone.0289462
+  pmid: '37963125'
+  pmcid: null
+  license_note: CC BY 4.0
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1b_anma_ingest.md の出典マスター表から
+- id: SRC-8445
+  legacy_id: null
+  title: 'Gorgos KS, Wasylyk NT, Van Lunen BL, Hoch MC. Inter-clinician and intra-clinician reliability of force application during joint mobilization: a systematic review. Man Ther. 2014;19(2):90-96'
+  citation: 'Gorgos KS, Wasylyk NT, Van Lunen BL, Hoch MC. Inter-clinician and intra-clinician reliability of force application during joint mobilization: a systematic review. Man Ther. 2014;19(2):90-96'
+  doi: 10.1016/j.math.2013.12.003
+  pmid: '24405786'
+  pmcid: null
+  license_note: Manual Therapy（Elsevier、CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1b_anma_ingest.md の出典マスター表から
+- id: SRC-8446
+  legacy_id: null
+  title: 'Embong NH, Soh YC, Ming LC, Wong TW. Revisiting reflexology: concept, evidence, current practice, and practitioner training. J Tradit Complement Med. 2015;5(4):197-206'
+  citation: 'Embong NH, Soh YC, Ming LC, Wong TW. Revisiting reflexology: concept, evidence, current practice, and practitioner training. J Tradit Complement Med. 2015;5(4):197-206'
+  doi: 10.1016/j.jtcme.2015.08.008
+  pmid: '26587391'
+  pmcid: null
+  license_note: CC BY-NC-ND 4.0
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1b_anma_ingest.md の出典マスター表から
+- id: SRC-8447
+  legacy_id: null
+  title: Abrams A. The treatment of aortic aneurysms. Br Med J. 1911;2(2636):70-71
+  citation: Abrams A. The treatment of aortic aneurysms. Br Med J. 1911;2(2636):70-71
+  doi: 10.1136/bmj.2.2636.70
+  pmid: '20765717'
+  pmcid: null
+  license_note: BMJ（CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1b_anma_ingest.md の出典マスター表から
+- id: SRC-8448
+  legacy_id: null
+  title: Albert Abrams, A.M., M.D., LL.D., F.R.M.S. J Am Med Assoc. 1922;78(12):913-914
+  citation: Albert Abrams, A.M., M.D., LL.D., F.R.M.S. J Am Med Assoc. 1922;78(12):913-914
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: JAMA（© American Medical Association）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1b_anma_ingest.md の出典マスター表から
+- id: SRC-8449
+  legacy_id: null
+  title: Choong K, Canci F, Clark H, et al. Practice recommendations for early mobilization in critically ill children. J Pediatr Intensive Care. 2018;7(1):14-26
+  citation: Choong K, Canci F, Clark H, et al. Practice recommendations for early mobilization in critically ill children. J Pediatr Intensive Care. 2018;7(1):14-26
+  doi: 10.1055/s-0037-1601424
+  pmid: '31073462'
+  pmcid: null
+  license_note: Journal of Pediatric Intensive Care（Thieme、CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1b_anma_ingest.md の出典マスター表から
+- id: SRC-8450
+  legacy_id: null
+  title: Li H, Chen J, Wang J, Zhang T, Chen Z. Review of rehabilitation protocols for brachial plexus injury. Front Neurol. 2023;14:1084223
+  citation: Li H, Chen J, Wang J, Zhang T, Chen Z. Review of rehabilitation protocols for brachial plexus injury. Front Neurol. 2023;14:1084223
+  doi: 10.3389/fneur.2023.1084223
+  pmid: '37139070'
+  pmcid: null
+  license_note: CC BY
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1b_anma_ingest.md の出典マスター表から
+- id: SRC-8451
+  legacy_id: null
+  title: 東洋療法研修試験財団. 第5回あん摩マッサージ指圧師国家試験 問題と正答（1997年実施）
+  citation: 東洋療法研修試験財団. 第5回あん摩マッサージ指圧師国家試験 問題と正答（1997年実施）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 東洋療法研修試験財団・厚生労働省の公表資料（CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1b_anma_ingest.md の出典マスター表から
+- id: SRC-8452
+  legacy_id: null
+  title: 東洋療法研修試験財団. 第11回あん摩マッサージ指圧師国家試験 問題と正答（2003年実施）
+  citation: 東洋療法研修試験財団. 第11回あん摩マッサージ指圧師国家試験 問題と正答（2003年実施）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 東洋療法研修試験財団・厚生労働省の公表資料（CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1b_anma_ingest.md の出典マスター表から
+- id: SRC-8453
+  legacy_id: null
+  title: 'Holey EA. Connective tissue massage: a bridge between complementary and orthodox approaches. J Bodyw Mov Ther. 2000;4(1):72-80'
+  citation: 'Holey EA. Connective tissue massage: a bridge between complementary and orthodox approaches. J Bodyw Mov Ther. 2000;4(1):72-80'
+  doi: 10.1054/jbmt.1999.0125
+  pmid: null
+  pmcid: null
+  license_note: Journal of Bodywork and Movement Therapies（Elsevier、CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1b_anma_ingest.md の出典マスター表から
+- id: SRC-8454
+  legacy_id: null
+  title: 東洋療法研修試験財団. 第32回あん摩マッサージ指圧師国家試験 問題と正答（2024年実施）
+  citation: 東洋療法研修試験財団. 第32回あん摩マッサージ指圧師国家試験 問題と正答（2024年実施）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 東洋療法研修試験財団・厚生労働省の公表資料（CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1b_anma_ingest.md の出典マスター表から
+- id: SRC-6468
+  legacy_id: null
+  title: 第33回はり師・きゅう師国家試験（同上。AK1 付記で提案済みの番号）
+  citation: 第33回はり師・きゅう師国家試験（同上。AK1 付記で提案済みの番号）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 東洋療法研修試験財団の公表資料（CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1c_acupuncture_norm_ingest.md の出典マスター表から
+- id: SRC-6469
+  legacy_id: null
+  title: 第34回はり師・きゅう師国家試験（同上。AK1 付記で提案済みの番号）
+  citation: 第34回はり師・きゅう師国家試験（同上。AK1 付記で提案済みの番号）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 東洋療法研修試験財団の公表資料（CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1c_acupuncture_norm_ingest.md の出典マスター表から
+- id: SRC-8455
+  legacy_id: null
+  title: Chiu JH. How Does Moxibustion Possibly Work? Evid Based Complement Alternat Med. 2013;2013:198584
+  citation: Chiu JH. How Does Moxibustion Possibly Work? Evid Based Complement Alternat Med. 2013;2013:198584
+  doi: 10.1155/2013/198584
+  pmid: '23606872'
+  pmcid: null
+  license_note: CC BY
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1c_acupuncture_norm_ingest.md の出典マスター表から
+- id: SRC-8456
+  legacy_id: null
+  title: 第30回はり師・きゅう師国家試験（公表問題・正答）
+  citation: 第30回はり師・きゅう師国家試験（公表問題・正答）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 東洋療法研修試験財団の公表資料（CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1c_acupuncture_norm_ingest.md の出典マスター表から
+- id: SRC-8457
+  legacy_id: null
+  title: 第13回はり師・きゅう師国家試験（公表問題・正答）
+  citation: 第13回はり師・きゅう師国家試験（公表問題・正答）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 東洋療法研修試験財団の公表資料（CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1c_acupuncture_norm_ingest.md の出典マスター表から
+- id: SRC-8458
+  legacy_id: null
+  title: 第19回はり師・きゅう師国家試験（公表問題・正答）
+  citation: 第19回はり師・きゅう師国家試験（公表問題・正答）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 東洋療法研修試験財団の公表資料（CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1c_acupuncture_norm_ingest.md の出典マスター表から
+- id: SRC-8459
+  legacy_id: null
+  title: 'Marshall AC. Traditional Chinese Medicine and Clinical Pharmacology. In: Drug Discovery and Evaluation: Methods in Clinical Pharmacology. Springer; 2020:455–482'
+  citation: 'Marshall AC. Traditional Chinese Medicine and Clinical Pharmacology. In: Drug Discovery and Evaluation: Methods in Clinical Pharmacology. Springer; 2020:455–482'
+  doi: 10.1007/978-3-319-68864-0_60
+  pmid: null
+  pmcid: null
+  license_note: © Springer Nature Switzerland AG 2020（PMC Open Access Subset 収載、CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1c_acupuncture_norm_ingest.md の出典マスター表から
+- id: SRC-8460
+  legacy_id: null
+  title: Liao W, Dang C, Pan W. The Brief Theory of Viscus and Its Manifestations in Traditional Chinese Medicine. Integr Med Int. 2017;4(1-2):13–18
+  citation: Liao W, Dang C, Pan W. The Brief Theory of Viscus and Its Manifestations in Traditional Chinese Medicine. Integr Med Int. 2017;4(1-2):13–18
+  doi: 10.1159/000455853
+  pmid: null
+  pmcid: null
+  license_note: CC BY-NC-ND 4.0
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1c_acupuncture_norm_ingest.md の出典マスター表から
+- id: SRC-8461
+  legacy_id: null
+  title: Seki K, et al. Biomed Pharmacother. 2005;59 Suppl 1:S132–S140
+  citation: Seki K, et al. Biomed Pharmacother. 2005;59 Suppl 1:S132–S140
+  doi: 10.1016/S0753-3322(05)80021-6
+  pmid: '16275482'
+  pmcid: null
+  license_note: ライセンス表示は未確認（PMC の著者原稿。未解決事項参照）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1c_acupuncture_norm_ingest.md の出典マスター表から
+- id: SRC-8462
+  legacy_id: null
+  title: Dashtdar M, et al. The Concept of Wind in Traditional Chinese Medicine. J Pharmacopuncture. 2016;19(4):293–302
+  citation: Dashtdar M, et al. The Concept of Wind in Traditional Chinese Medicine. J Pharmacopuncture. 2016;19(4):293–302
+  doi: 10.3831/KPI.2016.19.030
+  pmid: '28097039'
+  pmcid: null
+  license_note: CC BY-NC（3.0 と 4.0 の表示が資料間で食い違う。未解決事項参照）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1c_acupuncture_norm_ingest.md の出典マスター表から
+- id: SRC-8463
+  legacy_id: null
+  title: 第33回あん摩マッサージ指圧師国家試験（公表問題・正答）
+  citation: 第33回あん摩マッサージ指圧師国家試験（公表問題・正答）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 東洋療法研修試験財団の公表資料（CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1c_acupuncture_norm_ingest.md の出典マスター表から
+- id: SRC-8464
+  legacy_id: null
+  title: 'Zhao C, et al. Advances in Patient Classification for Traditional Chinese Medicine: A Machine Learning Perspective. Evid Based Complement Alternat Med. 2015;2015:376716'
+  citation: 'Zhao C, et al. Advances in Patient Classification for Traditional Chinese Medicine: A Machine Learning Perspective. Evid Based Complement Alternat Med. 2015;2015:376716'
+  doi: 10.1155/2015/376716
+  pmid: '26246834'
+  pmcid: null
+  license_note: CC BY
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1c_acupuncture_norm_ingest.md の出典マスター表から
+- id: SRC-8465
+  legacy_id: null
+  title: Xie J, Jing C, Zhang Z, Xu J, Duan Y, Xu D. Digital tongue image analyses for health assessment. Med Rev
+  citation: Xie J, Jing C, Zhang Z, Xu J, Duan Y, Xu D. Digital tongue image analyses for health assessment. Med Rev
+  doi: 10.1515/mr-2021-0018
+  pmid: '37724302'
+  pmcid: null
+  license_note: ライセンス表示は未確認（未解決事項参照）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1c_acupuncture_norm_ingest.md の出典マスター表から
+- id: SRC-8466
+  legacy_id: null
+  title: Anastasi JK, et al. Tongue Inspection in TCM. Med Acupunct. 2014;26(1):15–22
+  citation: Anastasi JK, et al. Tongue Inspection in TCM. Med Acupunct. 2014;26(1):15–22
+  doi: 10.1089/acu.2013.1011
+  pmid: '24761186'
+  pmcid: null
+  license_note: © Mary Ann Liebert, Inc.
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1c_acupuncture_norm_ingest.md の出典マスター表から
+- id: SRC-8467
+  legacy_id: null
+  title: 第32回あん摩マッサージ指圧師国家試験（公表問題・正答）
+  citation: 第32回あん摩マッサージ指圧師国家試験（公表問題・正答）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 東洋療法研修試験財団の公表資料（CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1c_acupuncture_norm_ingest.md の出典マスター表から
+- id: SRC-8469
+  legacy_id: null
+  title: Cen W, et al. J Int Med Res. 2019;47(4):1580–1591
+  citation: Cen W, et al. J Int Med Res. 2019;47(4):1580–1591
+  doi: 10.1177/0300060518824247
+  pmid: '30832524'
+  pmcid: null
+  license_note: CC BY-NC 4.0
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1c_acupuncture_norm_ingest.md の出典マスター表から
+- id: SRC-8470
+  legacy_id: null
+  title: 第10回はり師・きゅう師国家試験（公表問題・正答）
+  citation: 第10回はり師・きゅう師国家試験（公表問題・正答）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 東洋療法研修試験財団の公表資料（CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1c_acupuncture_norm_ingest.md の出典マスター表から
+- id: SRC-8471
+  legacy_id: null
+  title: Schroeder S, Epplée S, Zhang J, Meyer-Hamme G, Friedemann T, Hu W. Mathematical Reflections on Acupoint Combinations in the Traditional Meridian Systems. Evid Based Complement Alternat Med. 2012;2012:268237
+  citation: Schroeder S, Epplée S, Zhang J, Meyer-Hamme G, Friedemann T, Hu W. Mathematical Reflections on Acupoint Combinations in the Traditional Meridian Systems. Evid Based Complement Alternat Med. 2012;2012:268237
+  doi: 10.1155/2012/268237
+  pmid: '22701505'
+  pmcid: null
+  license_note: CC BY
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1c_acupuncture_norm_ingest.md の出典マスター表から
+- id: SRC-8472
+  legacy_id: null
+  title: Yong CY, et al. Central neuromechanisms underlying control of intragastric pressure through acupuncture at Zusanli (ST36) in rats. Neural Regen Res. 2016;11(6):971–976
+  citation: Yong CY, et al. Central neuromechanisms underlying control of intragastric pressure through acupuncture at Zusanli (ST36) in rats. Neural Regen Res. 2016;11(6):971–976
+  doi: 10.4103/1673-5374.184497
+  pmid: '27482227'
+  pmcid: null
+  license_note: ライセンス表示は未確認（未解決事項参照）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1c_acupuncture_norm_ingest.md の出典マスター表から
+- id: SRC-8473
+  legacy_id: null
+  title: 'Carr DJ. The safety of obstetric acupuncture: forbidden points revisited. Acupunct Med. 2015;33(5):413–419'
+  citation: 'Carr DJ. The safety of obstetric acupuncture: forbidden points revisited. Acupunct Med. 2015;33(5):413–419'
+  doi: 10.1136/acupmed-2015-010936
+  pmid: '26362792'
+  pmcid: null
+  license_note: CC BY-NC 4.0
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1c_acupuncture_norm_ingest.md の出典マスター表から
+- id: SRC-8474
+  legacy_id: null
+  title: Umemoto K, et al. Acupuncture Point "Hegu" (LI4) Is Close to the Vascular Branch from the Superficial Branch of the Radial Nerve. Evid Based Complement Alternat Med. 2019;2019:6879076
+  citation: Umemoto K, et al. Acupuncture Point "Hegu" (LI4) Is Close to the Vascular Branch from the Superficial Branch of the Radial Nerve. Evid Based Complement Alternat Med. 2019;2019:6879076
+  doi: 10.1155/2019/6879076
+  pmid: '31341499'
+  pmcid: null
+  license_note: CC BY
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1c_acupuncture_norm_ingest.md の出典マスター表から
+- id: SRC-8475
+  legacy_id: null
+  title: 'Chen G, An L, Lu G, Huang J. Acupuncture for benign prostatic hyperplasia in the elderly: A systematic review of acupoints. Medicine (Baltimore). 2025;104(32):e43802'
+  citation: 'Chen G, An L, Lu G, Huang J. Acupuncture for benign prostatic hyperplasia in the elderly: A systematic review of acupoints. Medicine (Baltimore). 2025;104(32):e43802'
+  doi: 10.1097/MD.0000000000043802
+  pmid: '40797416'
+  pmcid: null
+  license_note: CC BY 4.0
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1c_acupuncture_norm_ingest.md の出典マスター表から
+- id: SRC-8476
+  legacy_id: null
+  title: Peng X, et al. Front Immunol. 2022;13:994053（陰陽の概念に関する総説）
+  citation: Peng X, et al. Front Immunol. 2022;13:994053（陰陽の概念に関する総説）
+  doi: 10.3389/fimmu.2022.994053
+  pmid: '36211357'
+  pmcid: null
+  license_note: CC BY
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1c_acupuncture_norm_ingest.md の出典マスター表から
+- id: SRC-8477
+  legacy_id: null
+  title: Tang ACY, Chung JWY, Wong TKS. Evid Based Complement Alternat Med. 2012;2012:685094（脈診に関する論文）
+  citation: Tang ACY, Chung JWY, Wong TKS. Evid Based Complement Alternat Med. 2012;2012:685094（脈診に関する論文）
+  doi: 10.1155/2012/685094
+  pmid: '21918652'
+  pmcid: null
+  license_note: CC BY
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1c_acupuncture_norm_ingest.md の出典マスター表から
+- id: SRC-8478
+  legacy_id: null
+  title: 'Park J, et al. The safety of acupuncture during pregnancy: a systematic review. Acupunct Med. 2014;32(3):257–266'
+  citation: 'Park J, et al. The safety of acupuncture during pregnancy: a systematic review. Acupunct Med. 2014;32(3):257–266'
+  doi: 10.1136/acupmed-2013-010480
+  pmid: '24554789'
+  pmcid: null
+  license_note: CC BY-NC 3.0
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1c_acupuncture_norm_ingest.md の出典マスター表から
+- id: SRC-6524
+  legacy_id: null
+  title: Morton M, Lee A, Morjaria P. Practical tips for managing myopia. Community Eye Health. 2019;32(105):15-16
+  citation: Morton M, Lee A, Morjaria P. Practical tips for managing myopia. Community Eye Health. 2019;32(105):15-16
+  doi: 10.56920/cehj.51
+  pmid: null
+  pmcid: null
+  license_note: Community Eye Health Journal（CC 表示は未確認）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: UNKNOWN
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1d_orthoptics_rehab_nursing_ingest.md の出典マスター表から
+- id: SRC-6525
+  legacy_id: null
+  title: Sainani A. Special considerations for prescription of glasses in children. J Clin Ophthalmol Res. 2013;1(3):169-173
+  citation: Sainani A. Special considerations for prescription of glasses in children. J Clin Ophthalmol Res. 2013;1(3):169-173
+  doi: 10.4103/2320-3897.116861
+  pmid: null
+  pmcid: null
+  license_note: Journal of Clinical Ophthalmology and Research（CC 表示は未確認）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: UNKNOWN
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1d_orthoptics_rehab_nursing_ingest.md の出典マスター表から
+- id: SRC-6536
+  legacy_id: null
+  title: Bagolini B, Capobianco NM. Subjective space in comitant squint. Am J Ophthalmol. 1965;59:430-442
+  citation: Bagolini B, Capobianco NM. Subjective space in comitant squint. Am J Ophthalmol. 1965;59:430-442
+  doi: 10.1016/0002-9394(65)93740-2
+  pmid: '14265577'
+  pmcid: null
+  license_note: 書誌情報のみ確認（CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1d_orthoptics_rehab_nursing_ingest.md の出典マスター表から
+- id: SRC-6537
+  legacy_id: null
+  title: Hess WR. Archiv für Augenheilkunde. 1908;62:233-（眼球運動の測定法を提示した原著。書誌は Roper-Hall 2006 の引用文献で確認）
+  citation: Hess WR. Archiv für Augenheilkunde. 1908;62:233-（眼球運動の測定法を提示した原著。書誌は Roper-Hall 2006 の引用文献で確認）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 1908年刊の論文（著作権保護期間満了）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1d_orthoptics_rehab_nursing_ingest.md の出典マスター表から
+- id: SRC-6538
+  legacy_id: null
+  title: Roper-Hall G. The Hess screen test. Am Orthopt J. 2006;56:166-174
+  citation: Roper-Hall G. The Hess screen test. Am Orthopt J. 2006;56:166-174
+  doi: 10.3368/aoj.56.1.166
+  pmid: null
+  pmcid: null
+  license_note: 書誌情報のみ確認（CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1d_orthoptics_rehab_nursing_ingest.md の出典マスター表から
+- id: SRC-6562
+  legacy_id: null
+  title: 厚生省医務局長通知. 視能訓練士法の施行について（昭和46年7月30日 医発第939号）
+  citation: 厚生省医務局長通知. 視能訓練士法の施行について（昭和46年7月30日 医発第939号）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 政府公表資料（CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1d_orthoptics_rehab_nursing_ingest.md の出典マスター表から
+- id: SRC-6567
+  legacy_id: null
+  title: 後関利明. 麻痺性斜視の非観血的治療. 神経眼科. 2016;33(1):16-22
+  citation: 後関利明. 麻痺性斜視の非観血的治療. 神経眼科. 2016;33(1):16-22
+  doi: 10.11476/shinkeiganka.33.16
+  pmid: null
+  pmcid: null
+  license_note: 神経眼科（日本神経眼科学会、CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1d_orthoptics_rehab_nursing_ingest.md の出典マスター表から
+- id: SRC-8262
+  legacy_id: null
+  title: 日本乳癌学会. 患者さんのための乳癌診療ガイドライン2019年版 Q25「上肢リンパ浮腫や痛みなど手術後の後遺症について教えてください」（学会サイトで本文を公開）
+  citation: 日本乳癌学会. 患者さんのための乳癌診療ガイドライン2019年版 Q25「上肢リンパ浮腫や痛みなど手術後の後遺症について教えてください」（学会サイトで本文を公開）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 学会の著作物（CC表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1d_orthoptics_rehab_nursing_ingest.md の出典マスター表から
+- id: SRC-8480
+  legacy_id: null
+  title: Lin C-Y, Lin G-C, Chen K-S, Yin L-T. Comparison of Worth Four Dots (W4D) and Bagolini Striated Lenses in adult suppression detection. BMC Ophthalmol. 2025;25:571
+  citation: Lin C-Y, Lin G-C, Chen K-S, Yin L-T. Comparison of Worth Four Dots (W4D) and Bagolini Striated Lenses in adult suppression detection. BMC Ophthalmol. 2025;25:571
+  doi: 10.1186/s12886-025-04416-x
+  pmid: '41088021'
+  pmcid: null
+  license_note: Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License（CC BY-NC-ND 4.0、PMC の表示）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1d_orthoptics_rehab_nursing_ingest.md の出典マスター表から
+- id: SRC-8481
+  legacy_id: null
+  title: 'Yagasaki A, Miyase T, Sakai S, Mochizuki K, Sakaguchi H, Yagasaki T, Ohe N, Yasue S, Endo S, Ozeki M. Two Pediatric Patients with Acute Acquired Comitant Esotropia as the First Symptom of Brainstem Tumor: A Case Report. Case Rep Ophthalmol. 2023;14(1):613-619'
+  citation: 'Yagasaki A, Miyase T, Sakai S, Mochizuki K, Sakaguchi H, Yagasaki T, Ohe N, Yasue S, Endo S, Ozeki M. Two Pediatric Patients with Acute Acquired Comitant Esotropia as the First Symptom of Brainstem Tumor: A Case Report. Case Rep Ophthalmol. 2023;14(1):613-619'
+  doi: 10.1159/000534709
+  pmid: '37946847'
+  pmcid: null
+  license_note: Creative Commons Attribution-NonCommercial 4.0 International License（CC BY-NC 4.0、PMC の表示）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1d_orthoptics_rehab_nursing_ingest.md の出典マスター表から
+- id: SRC-8482
+  legacy_id: null
+  title: 'Orduna-Hospital E, Maurain-Orera L, Lopez-de-la-Fuente C, Sanchez-Cano A. Hess Lancaster Screen Test with Eye Tracker: An Objective Method for the Measurement of Binocular Gaze Direction. Life. 2023;13(3):668'
+  citation: 'Orduna-Hospital E, Maurain-Orera L, Lopez-de-la-Fuente C, Sanchez-Cano A. Hess Lancaster Screen Test with Eye Tracker: An Objective Method for the Measurement of Binocular Gaze Direction. Life. 2023;13(3):668'
+  doi: 10.3390/life13030668
+  pmid: '36983824'
+  pmcid: null
+  license_note: Creative Commons Attribution (CC BY) license（CC BY 4.0、PMC の表示）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1d_orthoptics_rehab_nursing_ingest.md の出典マスター表から
+- id: SRC-8483
+  legacy_id: null
+  title: 厚生労働省. 第54回視能訓練士国家試験問題および正答（令和6年2月15日実施）
+  citation: 厚生労働省. 第54回視能訓練士国家試験問題および正答（令和6年2月15日実施）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 厚生労働省ウェブサイト（政府標準利用規約）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1d_orthoptics_rehab_nursing_ingest.md の出典マスター表から
+- id: SRC-8484
+  legacy_id: null
+  title: Akbari MR, Mirmohammadsadeghi A, Mahmoudzadeh R, Veisi A. Management of Thyroid Eye Disease-Related Strabismus. J Curr Ophthalmol. 2020;32(1):1-13
+  citation: Akbari MR, Mirmohammadsadeghi A, Mahmoudzadeh R, Veisi A. Management of Thyroid Eye Disease-Related Strabismus. J Curr Ophthalmol. 2020;32(1):1-13
+  doi: 10.1016/j.joco.2019.10.002
+  pmid: '32510007'
+  pmcid: null
+  license_note: © 2020 Journal of Current Ophthalmology（PMC の表示。CC ライセンス表記なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1d_orthoptics_rehab_nursing_ingest.md の出典マスター表から
+- id: SRC-8485
+  legacy_id: null
+  title: Vaishali KV, Vijayalakshmi P. Understanding definitions of visual impairment and functional vision. Community Eye Health. 2020;33(110):S16-S17
+  citation: Vaishali KV, Vijayalakshmi P. Understanding definitions of visual impairment and functional vision. Community Eye Health. 2020;33(110):S16-S17
+  doi: null
+  pmid: '34007122'
+  pmcid: null
+  license_note: Creative Commons Attribution Non-Commercial License（PMC の表示）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1d_orthoptics_rehab_nursing_ingest.md の出典マスター表から
+- id: SRC-8486
+  legacy_id: null
+  title: Agarwal R, Tripathi A. Current Modalities for Low Vision Rehabilitation. Cureus. 2021;13(7):e16561
+  citation: Agarwal R, Tripathi A. Current Modalities for Low Vision Rehabilitation. Cureus. 2021;13(7):e16561
+  doi: 10.7759/cureus.16561
+  pmid: '34466307'
+  pmcid: null
+  license_note: Creative Commons Attribution License（CC BY 4.0、PMC の表示）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1d_orthoptics_rehab_nursing_ingest.md の出典マスター表から
+- id: SRC-8487
+  legacy_id: null
+  title: 'Shah P, Schwartz SG, Gartner S, Scott IU, Flynn HW Jr. Low vision services: a practical guide for the clinician. Ther Adv Ophthalmol. 2018;10:2515841418776264'
+  citation: 'Shah P, Schwartz SG, Gartner S, Scott IU, Flynn HW Jr. Low vision services: a practical guide for the clinician. Ther Adv Ophthalmol. 2018;10:2515841418776264'
+  doi: 10.1177/2515841418776264
+  pmid: '29998224'
+  pmcid: null
+  license_note: Creative Commons Attribution-NonCommercial 4.0 License（CC BY-NC 4.0、PMC の表示）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1d_orthoptics_rehab_nursing_ingest.md の出典マスター表から
+- id: SRC-8488
+  legacy_id: null
+  title: Mahalingam M, Gopalakrishnan S, Parasuraman D, Jayaraj PJ, Raman R. Prescribing patterns of low vision devices in patients with cone-related dystrophies. Indian J Ophthalmol. 2023;71(1):195-201
+  citation: Mahalingam M, Gopalakrishnan S, Parasuraman D, Jayaraj PJ, Raman R. Prescribing patterns of low vision devices in patients with cone-related dystrophies. Indian J Ophthalmol. 2023;71(1):195-201
+  doi: 10.4103/ijo.IJO_1198_22
+  pmid: '36588235'
+  pmcid: null
+  license_note: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 License（CC BY-NC-SA 4.0、PMC の表示）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1d_orthoptics_rehab_nursing_ingest.md の出典マスター表から
+- id: SRC-8489
+  legacy_id: null
+  title: McNeely ML, Campbell K, Ospina M, Rowe BH, Dabbs K, Klassen TP, Mackey J, Courneya K. Exercise interventions for upper-limb dysfunction due to breast cancer treatment. Cochrane Database Syst Rev. 2010;(6):CD005211
+  citation: McNeely ML, Campbell K, Ospina M, Rowe BH, Dabbs K, Klassen TP, Mackey J, Courneya K. Exercise interventions for upper-limb dysfunction due to breast cancer treatment. Cochrane Database Syst Rev. 2010;(6):CD005211
+  doi: 10.1002/14651858.CD005211.pub2
+  pmid: '20556760'
+  pmcid: null
+  license_note: © 2010 The Cochrane Collaboration（PMC の表示。CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1d_orthoptics_rehab_nursing_ingest.md の出典マスター表から
+- id: SRC-8490
+  legacy_id: null
+  title: 'Weller S, Hart NH, Bolam KA, et al. Exercise for individuals with bone metastases: A systematic review. Crit Rev Oncol Hematol. 2021;166:103433'
+  citation: 'Weller S, Hart NH, Bolam KA, et al. Exercise for individuals with bone metastases: A systematic review. Crit Rev Oncol Hematol. 2021;166:103433'
+  doi: 10.1016/j.critrevonc.2021.103433
+  pmid: '34358650'
+  pmcid: null
+  license_note: 著者版全文が大学リポジトリで CC BY-NC-ND で公開（出版社版は CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1d_orthoptics_rehab_nursing_ingest.md の出典マスター表から
+- id: SRC-8491
+  legacy_id: null
+  title: 'Duong H, Walker M, Maugham-Macan M. Exercise Intervention for Bone Metastasis: Safety, Efficacy and Method of Delivery. Cancers. 2023;15(6):1786'
+  citation: 'Duong H, Walker M, Maugham-Macan M. Exercise Intervention for Bone Metastasis: Safety, Efficacy and Method of Delivery. Cancers. 2023;15(6):1786'
+  doi: 10.3390/cancers15061786
+  pmid: '36980672'
+  pmcid: null
+  license_note: Creative Commons Attribution (CC BY) license（CC BY 4.0、本文の表示）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1d_orthoptics_rehab_nursing_ingest.md の出典マスター表から

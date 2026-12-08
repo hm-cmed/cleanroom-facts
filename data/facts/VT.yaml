@@ -278,3 +278,73 @@
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/VT3_orthoptics.md から（新形式。legal_basis・source_class は原本の値）
+- id: VT-003
+  domain: VT
+  subdomain: 医師の具体的な指示が必要な矯正訓練と検査
+  assertion:
+    plain_statement_ja: 視能訓練士法第 18 条は、厚生労働省令で定める矯正訓練と検査については、医師の具体的な指示を受けなければ行ってはならないと定める。視能訓練士法施行規則第 15 条が定める矯正訓練は、抑制除去訓練法、異常対応矯正法、眩惑刺激法、残像法の 4 つで、検査は、散瞳薬の使用、眼底写真撮影、網膜電図検査、眼球電図検査、眼振電図検査、視覚誘発脳波検査の 6 つである。施行の通知（医発第 939 号）は、この列挙された矯正訓練と検査は特に医師の個別具体的な指示のもとに行なわれなければならないとする。
+    condition:
+      region: 日本
+      対象: 視能訓練士の学生
+    differential: null
+    common_misconception: 視能訓練士の業務は全て「医師の指示の下」で一様に扱われると思われがちだが、規則第 15 条に列挙された矯正訓練と検査には、より具体的な個別の指示が法律上求められる。
+  provenance:
+    source_ref: SRC-6500
+    source: 視能訓練士法施行規則（昭和46年厚生省令第28号、現行）
+    doi: null
+    pmid: null
+    pmcid: null
+    url: https://laws.e-gov.go.jp/law/346M50000100028
+    source_license: 法令（著作権法13条により権利の目的とならない）
+    legal_basis: C
+    source_class: GOV_JP
+    corroboration: SRC-5453（視能訓練士法第 18 条。具体的な指示の要件）、SRC-6562（視能訓練士法の施行について（医発第 939 号）。規則第 15 条の矯正訓練・検査は「特に医師の個別具体的な指示のもとに行なわれなければならない」）、SRC-8483（第54回視能訓練士国家試験。午前第39問＝医師の具体的指示が必要な業務として散瞳薬の使用が問われている）
+  uncertainty: 出典内の位置：視能訓練士法第 18 条と施行規則第 15 条の現行条文を e-Gov 法令検索と厚生労働省の公表条文で確認した（2026-12-06、補強時に再確認）。3点確認の内訳：公的資料2点（施行規則第 15 条の列挙、施行通知（SRC-6562）による位置づけ）と国家試験1点（SRC-8483、第54回午前第39問＝医師の具体的指示が必要な業務の理解を問う問題）で、列挙と要件の一致を確かめた。第54回の採点除外は午前第34問のみで午前第39問は含まれず、正答の訂正の公表もない（厚生労働省の合格発表で確認）。施行規則第 14 条の 2（法第 17 条第 1 項の除外検査は涙道通水通色素検査（色素を点眼するものを除く））は本カードの対象外とした。もとのカードにあった各訓練法の技術的な説明（抑制除去訓練・異常対応矯正法・眩惑刺激法・残像法の内容）は、教科書以外の資料で3点がそろわなかったため主張文から外し、法令の列挙と要件に限った。kokushi は、分割案の対応付けがあるが出題基準（令和9年版）の原典での項目単位の照合が未実施のため null とした（対応案は原本 §3 に記録）。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-08'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1d_orthoptics_rehab_nursing_ingest.md から（新形式。legal_basis・source_class は原本の値）
+- id: VT-005
+  domain: VT
+  subdomain: 後天眼球運動障害（複視）のリハビリテーション
+  assertion:
+    plain_statement_ja: 後天の眼球運動障害（脳神経麻痺など）による複視への対応は、手術によらない方法が中心になる時期がある。主な方法は、プリズム療法（眼鏡にプリズムを組み込む、または膜プリズムを用いて、複視の消失や軽減を図る方法で、小さい角度の偏位や手術後の微調整にも使われる）、遮閉療法（片眼を遮閉して複視を避ける方法で、症状が固定するまでの期間や手術までの待機期間に使われる）、ボツリヌス療法（麻痺性斜視で、麻痺した筋の拮抗筋を弱めて眼位を調整する目的などで用いられる）の 3 つである。進め方では、原因の治療と経過観察と並行して行い、偏位の大きさの変化に合わせてプリズムの量を調整する。自然な回復が見込まれる間は手術を急がず、非観血的な治療でつなぐことが多い。麻痺の原因そのものは EY-046、EY-055〜057 が担う。
+    condition:
+      region: 日本
+      対象: 視能訓練士の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-7358
+    source: Iliescu DA, Timaru CM, Alexe N, Gosav E, De Simone A, Batras M, Stefan C. Management of diplopia. Rom J Ophthalmol. 2017;61(3):166-170
+    doi: 10.22336/rjo.2017.31
+    pmid: '29450393'
+    pmcid: PMC5710033
+    url: null
+    source_license: Romanian Journal of Ophthalmology（CC 表示なし）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: SRC-6567（後関利明「麻痺性斜視の非観血的治療」神経眼科 2016。非観血的治療としてプリズム療法・遮閉療法・ボツリヌス療法を挙げる）、SRC-8484（Akbari ら 2020。Non-surgical management の節で、偏位が安定するまでの方法としてプリズム（組み込みと膜プリズム）、ボツリヌス毒素注射、片眼遮閉を列挙）、SRC-6574（第56回視能訓練士国家試験。午前第63問＝プリズム療法の目的、午後第63問＝ボツリヌス療法の適応は12歳以上）
+  uncertainty: 3点確認の内訳（教科書は点に数えない）：論文2点（SRC-7358＝虚血性脳神経麻痺では自然回復まで一時的な単眼遮閉を用い、Fresnel プリズムと麻痺筋の拮抗筋へのボツリヌス注射が選択肢で、手術は偏位が長期に不変な場合に限るという枠組みを本文で確認、SRC-6567＝非観血的治療の3方法の列挙を抄録で確認）と、論文1点（SRC-8484＝甲状腺眼症の制限性斜視を対象に、手術を偏位の安定まで延期し、その間プリズム・ボツリヌス毒素・遮閉で対応する枠組みを本文で確認。対象疾患は異なるため枠組みの裏づけに限る）、国家試験1点（SRC-6574、第56回午前第63問・午後第63問）の一致を確かめた。第56回の採点除外は午前第1問・午前第37問のみで対象の2問は含まれず、正答の訂正の公表もない。もとのカードのボツリヌス療法の目的「拮抗筋の拘縮を防ぐ目的」は、本文を読める論文ではその定式化を確認できなかったため、「拮抗筋を弱めて眼位を調整する目的」に改めた。もとのカードで点に数えていた成書2冊（SRC-6565・SRC-6522）は教科書のため点から外した。眼球運動そのものの訓練（運動訓練）の位置づけは資料により扱いが異なるため、本カードでは方法として挙げなかった。kokushi は、分割案の対応付けがあるが出題基準（令和9年版）の原典での項目単位の照合が未実施のため null とした（対応案は原本 §3 に記録）。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-08'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1d_orthoptics_rehab_nursing_ingest.md から（新形式。legal_basis・source_class は原本の値）

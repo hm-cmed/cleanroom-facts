@@ -1,8 +1,8 @@
 # JM 運動器の基礎医学 の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-07
+[← 一覧に戻る](README.md)　更新：2026-12-08
 
-全 2 件のうち、監修済み 0 件。
+全 3 件のうち、監修済み 0 件。
 
 ## 異常歩行
 
@@ -33,6 +33,22 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20JM-004&card_id=JM-004&version=d6ab48e06d)　（版 `d6ab48e06d`）
 
 **[ここまでの 1 件（JM-004）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20JM-004&cards=JM-004%20d6ab48e06d)**
+
+---
+
+## 運動学
+
+### JM-002　下書き（出典の照合前）
+
+> 関節の運動は、骨の運動（骨運動）として、屈曲・伸展、外転・内転、回旋、分回しなどの名称で表される。屈曲は体節同士のなす角度が小さくなる運動であり、外転は体節が正中線から遠ざかる運動、分回しは体節が円錐形を描く運動である。
+
+- 条件：region: 日本／対象: 柔道整復師の学生
+- 不確実性：3点で一致を確認：関節可動域表示ならびに測定法（2022年4月改訂、SRC-5902）の総則（関節の運動は3つの平面を基本面とする運動として名称が定められている）、Mangus ら（J Sport Rehabil、2002、SRC-8416）の Joint Biomechanics の節、国家試験 第31回 午前 問106（SRC-6214）の3点で、運動の名称と定義の一致を確かめた。第31回の採点上の取扱いは午前 問123・午後 問57・問69で、本カードの問題は対象外。もとのカードにあった可動域の表示・測定の原則（原則として他動運動の測定値により、基本肢位を0度として表す）は、SRC-5902 と Pickenbrock ら（Dtsch Arztebl Int、2015）の2点で確認したが3点に届かなかったため主張に入れていない（未解決事項参照）。自動運動と他動運動の区別、関節面の運動（関節包内運動）の詳細も同様に主張に入れていない。
+- 出典：日本整形外科学会・日本リハビリテーション医学会・日本足の外科学会. 関節可動域表示ならびに測定法（2022年4月改訂）. 日本整形外科学会雑誌. 2022;96:75-86（区分 RESTRICTED）
+- 出題基準：柔道整復師国試2022 解剖学8 運動器系、柔道整復理論 総論4 損傷の診療、総論9 運動学　コアカリ：－
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20JM-002&card_id=JM-002&version=0df3cacee7)　（版 `0df3cacee7`）
+
+**[ここまでの 1 件（JM-002）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20JM-002&cards=JM-002%200df3cacee7)**
 
 ---
 

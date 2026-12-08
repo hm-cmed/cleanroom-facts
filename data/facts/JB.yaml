@@ -68,3 +68,73 @@
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/JT3_judo_therapy.md から（新形式。legal_basis・source_class は原本の値）
+- id: JB-001
+  domain: JB
+  subdomain: 固定法
+  assertion:
+    plain_statement_ja: 固定では、損傷した部位を安静に保ち、損傷していない関節の固定は最小限にとどめる。固定の材料と方法は、損傷の部位と程度に合わせて選ぶ。固定の間も、固定した部位より末梢の循環と神経の状態を確認する。
+    condition:
+      region: 日本
+      対象: 柔道整復師の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-7071
+    source: 'Boyd AS, Benjamin HJ, Asplund C. Splints and Casts: Indications and Methods. Am Fam Physician. 2009;80(5):491-499'
+    doi: null
+    pmid: '19725490'
+    pmcid: null
+    url: null
+    source_license: © American Academy of Family Physicians（CC表示なし）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: SRC-8422（Grabau JD ら 2025。損傷していない関節の固定を最小限にすべきとする）、SRC-8423（Ramalingam W、Lamer S 2025。固定の範囲を使い分ける比較研究を紹介）、SRC-1953（Beeharry & Ahmad 2024。固定の原則として安定した固定が治癒を助ける）、SRC-7082（日本赤十字社の応急手当。安静と固定、末梢を観察できるようにすること）、SRC-6215（国家試験 第32回 午前 問35。固定時の注意）、SRC-6216（国家試験 第33回 午前 問11。末梢の循環と運動の確認）
+  uncertainty: 3点で一致を確認：安静と固定は、国家試験 第32回 午前 問35、Boyd ら（Am Fam Physician、2009、SRC-7071）の固定の方法の節、Beeharry & Ahmad（Cureus、2024、SRC-1953）の固定の原則、日本赤十字社の応急手当（SRC-7082）で一致を確かめた。損傷していない関節の固定を最小限にとどめることは、Boyd ら（過度の固定の害）、Grabau ら（JPOSNA、2025、SRC-8422）の Key Concepts、Ramalingam & Lamer（JPOSNA、2025、SRC-8423）の短下肢ギプスと長下肢ギプスの比較の紹介の3点で一致を確かめた。材料と方法の選択は、Boyd ら（部位・急性度・安定性による選択）と国家試験の正答（部位に応じた当て物）などで確認した。末梢の循環と神経の確認は、国家試験（第32回 午前 問35、第33回 午前 問11）、Boyd ら、日本赤十字社の3点で一致を確かめた。第32回の合格発表には採点上の取扱いの掲載がなく、第33回の取扱いは午前 問39のみで、本カードの問題はいずれも対象外。もとのカードにあった機能的肢位（機能位）は、Boyd らと Grabau らの論文2点で確認できるが3点に届かなかったため主張に入れていない。Grabau らと Ramalingam & Lamer は小児整形外科の総説であり、対象が限られる点に留意する。
+  curriculum:
+    kokushi: 柔道整復師国試2022 柔道整復理論 総論11 包帯・固定の基本
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-08'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1a_judo_ingest.md から（新形式。legal_basis・source_class は原本の値）
+- id: JB-002
+  domain: JB
+  subdomain: 固定法
+  assertion:
+    plain_statement_ja: 固定の後には、固定した部位より末梢の皮膚の色、温度（健側と比べて冷たくないか）、腫脹、感覚（しびれや感覚の低下）と運動（指や趾が動かせるか）の状態を確認する。圧迫による疼痛の増加、皮膚の状態、固定の適合（ゆるみやずれ）にも注意し、異常があれば固定を調整し、必要に応じて医師へ相談する。
+    condition:
+      region: 日本
+      対象: 柔道整復師の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-7071
+    source: 'Boyd AS, Benjamin HJ, Asplund C. Splints and Casts: Indications and Methods. Am Fam Physician. 2009;80(5):491-499'
+    doi: null
+    pmid: '19725490'
+    pmcid: null
+    url: null
+    source_license: © American Academy of Family Physicians（CC表示なし）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: SRC-8424（Kingston and Richmond NHS Foundation Trust の患者向け案内「Caring for your cast」。指・趾の色、健側より冷たいこと、腫脹の増加、しびれや感覚の喪失、動かしにくさを連絡すべき症状として列挙）、SRC-8423（Ramalingam W、Lamer S 2025。疼痛の増加は調べるべき徴候であり、圧迫による皮膚の障害や整復位の喪失を合併症に挙げる）、SRC-6216（国家試験 第33回 午前 問11。爪を圧迫して循環をみること、指の運動の確認、包帯がきついときの症状への対応指導）、SRC-6215（国家試験 第32回 午前 問31・問13。固定後の疼痛への対応と局所圧迫による疼痛）
+  uncertainty: 3点で一致を確認：観察の項目のそろいは、国家試験（第33回 午前 問11、第32回 午前 問31・問13）、Boyd ら（Am Fam Physician、2009、SRC-7071）の合併症と固定後の評価の節、Kingston and Richmond NHS Foundation Trust の患者向け案内（SRC-8424）の3点で一致を確かめた。皮膚の温度については、案内が「健側より冷たい」ことを症状として挙げる形であり、表現をそれに合わせた。疼痛の増加を調べるべき徴候とすることと、固定の適合の再評価は、Boyd らと Ramalingam & Lamer（JPOSNA、2025、SRC-8423）でも確認した。第33回の採点上の取扱いは午前 問39のみ、第32回の合格発表には取扱いの掲載がなく、本カードの問題はいずれも対象外。SRC-8424 は英国の公的医療機関の患者向け案内であり、査読論文ではない。Ramalingam & Lamer は小児の下腿ギプスが対象である。
+  curriculum:
+    kokushi: 柔道整復師国試2022 柔道整復理論 総論11 包帯・固定の基本
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-08'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1a_judo_ingest.md から（新形式。legal_basis・source_class は原本の値）

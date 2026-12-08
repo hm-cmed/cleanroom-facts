@@ -138,3 +138,73 @@
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/PT2_physical_therapy.md から（新形式。legal_basis・source_class は原本の値）
+- id: CP-007
+  domain: CP
+  subdomain: 乳がん術後
+  assertion:
+    plain_statement_ja: 乳がん術後の理学療法では、患側の肩関節可動域訓練などの運動療法が、肩関節可動域の回復を助ける。理学療法を含む構造化された運動プログラムは、通常のケアに比べて術後の早い時期の肩屈曲の可動域の改善が大きい。開始時期については、術後1〜3日から始める早期の実施は、短期の肩屈曲の可動域の回復が早い一方で、創部からのドレナージ（排液）の量と期間が増える。開始を約1週間遅らせるとドレナージは少なくなるが、可動域の回復は遅れるという、益と害のトレードオフがあるため、開始時期は一律に決めず、創部の状態と合わせて判断する。運動療法によってリンパ浮腫のリスクが増えるという証拠は、検討された範囲では認められなかった。がんのリハビリテーションの時期と目的の4分類は既存カード CP-002 を参照し、本カードは乳がん術後の理学療法の進め方に限る。
+    condition:
+      region: 日本
+      対象: 理学療法士の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-8489
+    source: McNeely ML, Campbell K, Ospina M, Rowe BH, Dabbs K, Klassen TP, Mackey J, Courneya K. Exercise interventions for upper-limb dysfunction due to breast cancer treatment. Cochrane Database Syst Rev. 2010;(6):CD005211
+    doi: 10.1002/14651858.CD005211.pub2
+    pmid: '20556760'
+    pmcid: PMC12861582
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12861582/
+    source_license: © 2010 The Cochrane Collaboration（PMC の表示。CC 表示なし）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: SRC-5941（がんのリハビリテーション診療ガイドライン第3版（2026）。第6章に BQ01「乳がん手術を行った患者への術後リハビリテーション治療（肩関節可動域訓練など）」が置かれていることを出版社の電子版の目次で確認。推奨文そのものは本文で確認できていないため、主張の裏づけには使っていない）
+  uncertainty: 組み直しの経緯：もとのカードの推奨文とグレード（第6章 CQ01 グレード1A、CQ02「術後5〜8日目から開始」グレード1B）は、がんのリハビリテーション診療ガイドライン第2版（2019）のもので、現行の第3版（2026、SRC-5941）の本文は有料で読めず（Minds は第2版の掲載、医書.jp 電子版は有料閲覧）、第3版で同じ推奨が維持されているか確認できなかった。そのため、依頼文の指示により、本文を読める系統的レビュー（SRC-8489、PMC 全文）で組み直し、第2版の「術後5〜8日目」という開始時期とグレードは主張文から外した。SRC-8489 の本文（Main results と Authors' conclusions）で確認した範囲：早期（術後1〜3日）対 遅延（約1週間後）の比較10研究で、早期は短期の肩屈曲可動域の回復に有利だが創部ドレナージの量と期間が増えること、構造化プログラム14研究で術後の短期の肩屈曲可動域が改善すること、運動でリンパ浮腫のリスクが増える証拠がないこと。数値（効果量）は主張文には入れていない。第3版の推奨文が本文で確認できた場合は、本カードを第3版に合わせて差し替えることが望ましい（未解決事項に記録）。
+  curriculum:
+    kokushi: PT国試R6 専門分野 Ⅳ 理学療法治療学 疾患、障害
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-08'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1d_orthoptics_rehab_nursing_ingest.md から（新形式。legal_basis・source_class は原本の値）
+- id: CP-008
+  domain: CP
+  subdomain: 骨転移
+  assertion:
+    plain_statement_ja: 骨転移のある患者の理学療法は、運動療法の前に、病的骨折や脊髄圧迫による麻痺のリスクを含む安全性の評価を行うことから始める。実際の試験では、実施前のスクリーニングとして、全身状態の指標（ECOG や KPS）による評価、骨の痛みの評価、脊椎の病変では脊柱の不安定性の評価（SINS）などが用いられてきた。骨転移のある患者への運動療法を集めたスコーピングレビュー（26試験）では、骨転移のみを対象とした試験で骨に関連する有害事象は報告されず、報告された重篤な有害事象は骨転移とは関連しにくいものだった。系統的レビューでも、監督の下で行う運動は安全で実施可能と結論づけられている。すなわち、骨転移があっても一律に安静とするのではなく、転移の部位ごとに骨折と脊髄圧迫のリスクを評価し、その結果に応じて個別化した運動療法を行うのが進め方である。リハビリテーション実施前に病的骨折や脊髄圧迫のリスクを評価する原則は既存カード CP-002 も参照する。
+    condition:
+      region: 日本
+      対象: 理学療法士の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-8491
+    source: 'Duong H, Walker M, Maugham-Macan M. Exercise Intervention for Bone Metastasis: Safety, Efficacy and Method of Delivery. Cancers. 2023;15(6):1786'
+    doi: 10.3390/cancers15061786
+    pmid: '36980672'
+    pmcid: null
+    url: https://www.mdpi.com/2072-6694/15/6/1786
+    source_license: Creative Commons Attribution (CC BY) license（CC BY 4.0、本文の表示）
+    legal_basis: B
+    source_class: OPEN
+    corroboration: 'SRC-8490（Weller S, Hart NH, Bolam KA, et al. Exercise for individuals with bone metastases: A systematic review. Crit Rev Oncol Hematol. 2021;166:103433。17試験の系統的レビューで、監督下の指導を含む場合に運動は安全で実施可能と結論。著者版全文が大学リポジトリで CC BY-NC-ND で公開）、SRC-5941（がんのリハビリテーション診療ガイドライン第3版（2026）。第7章に BQ01（脊椎転移へのリスク評価）・BQ02（長管骨・骨盤骨転移への病的骨折のリスク評価）・CQ02（骨転移を有する患者へのリハビリテーション治療）が置かれていることを目次で確認。推奨文は本文で確認できていないため主張の裏づけには使っていない）'
+  uncertainty: 組み直しの経緯：もとのカードの推奨グレード（第7章 CQ03 グレード1C、CQ07 グレード2C）は第2版（2019）のもので、二次的な公表資料での確認にとどまっていた。現行の第3版（2026、SRC-5941）の本文は有料で読めないため、依頼文の指示により、本文を読める系統的レビュー等（SRC-8491 の本文、SRC-8490）で組み直し、第2版のグレードは主張文から外した。SRC-8491 の本文（Safety of Exercise Intervention の節）で確認した範囲：26試験中、実施前の安全性スクリーニングを定めた試験では ECOG・KPS による評価が用いられ、SINS を用いた試験が2件、骨痛の評価を行った試験が6件あったこと、重篤な有害事象は2試験で3件（腓骨骨折2件、アキレス腱部分断裂1件）で、骨転移のみを対象とした12試験では骨関連事象の報告がなかったこと。長管骨の病的骨折リスクの評価法（Mirels のスコア等）の個別の閾値は、本文を読める資料で確認できなかったため本カードでは扱わない。骨転移そのものの診断・治療（手術、放射線療法、薬物療法）は医学カードと骨転移診療ガイドラインを参照し、本カードは運動療法の進め方とリスク評価に限る。
+  curriculum:
+    kokushi: PT国試R6 専門分野 Ⅳ 理学療法治療学 疾患、障害
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-08'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1d_orthoptics_rehab_nursing_ingest.md から（新形式。legal_basis・source_class は原本の値）

@@ -33,3 +33,73 @@
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/AM3_anma_massage_shiatsu.md から（新形式。legal_basis・source_class は原本の値）
+- id: AA-002
+  domain: AA
+  subdomain: あん摩の生理的作用
+  assertion:
+    plain_statement_ja: 軽擦法や揉捏法などの手技による施術には、施術した部位の皮膚の血行を促す作用がある。運動後の大腿への施術では皮膚血流と皮膚温の上昇が測定され、腰部への施術でも皮膚血流の増加が報告されている。一方、筋の血流が増えるかどうかについては研究の結果が一致しておらず、筋血流は変わらなかったとする報告もある。これらは施術の生理的作用の研究知見であり、個々の疾患に対する効果の主張ではない。
+    condition:
+      region: 日本
+      対象: あん摩マッサージ指圧師の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-8435
+    source: Hinds T, McEwan I, Perkes J, Dawson E, Ball D, George K. Effects of massage on limb and skin blood flow after quadriceps exercise. Med Sci Sports Exerc. 2004;36(8):1308-1313
+    doi: 10.1249/01.MSS.0000135789.47716.DB
+    pmid: '15292737'
+    pmcid: null
+    url: https://doi.org/10.1249/01.MSS.0000135789.47716.DB
+    source_license: Medicine & Science in Sports & Exercise（CC 表示なし）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: SRC-8436（Mori et al. 2004。腰部への施術で皮膚血流の増加を報告。SRC-8435 とは独立の研究グループ）、SRC-6304（国家試験 第4回問題125。軽擦法の皮膚への作用）
+  uncertainty: 3点の内訳：論文2点（SRC-8435 Hinds et al. 2004、本文で施術後の皮膚血流・皮膚温の上昇と、大腿の筋血流には有意差がなかったことを確認。SRC-8436 Mori et al. 2004、抄録で腰部施術による皮膚血流の増加を確認）と、国家試験1点（SRC-6304 第4回問題125。軽擦法の皮膚への作用として皮膚血管の収縮は不適切）の3点で、皮膚血行の促進の部分が一致した。元のカードにあった次の部分は3点に届かず主張から外した：軽擦法が皮脂腺や汗腺の働きを高める（論文なし）、揉捏法が筋内の血行を増やし代謝を高める（SRC-8435 では筋血流の増加が認められず、研究間で一致しないため、一致しない旨のみ主張に残した）、間歇圧迫が静脈やリンパの還流を促す（手技の圧迫法についての論文なし。間欠的空気圧迫装置の文献は機器の話であり使っていない）、叩打法の興奮と鎮静の二分（査読論文なし）、持続圧迫が筋のけいれんを鎮める（論文は一般的な反射興奮性の低下までで、持続圧迫・けいれんへの適用は未確認）。数値は抄録・本文のいずれでも主張に使っていない。
+  curriculum:
+    kokushi: あはき国試2026 あん摩マッサージ指圧理論 1-A-c 生理的作用
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-08'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1b_anma_ingest.md から（新形式。legal_basis・source_class は原本の値）
+- id: AA-004
+  domain: AA
+  subdomain: 刺激量と感受性
+  assertion:
+    plain_statement_ja: 施術の刺激量は、1回の施術時間の長短によって変わる。用量を比較した無作為化試験では、慢性頸部痛への施術で60分の施術を週2回以上行った場合に症状の改善が認められ、30分の施術では頻度を増やしても改善が認められなかったこと、変形性膝関節症への施術で効果が総施術時間とともに増えたことが報告されている。
+    condition:
+      region: 日本
+      対象: あん摩マッサージ指圧師の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-8437
+    source: Sherman KJ, Cook AJ, Wellman RD, Hawkes RJ, Kahn JR, Deyo RA, Cherkin DC. Five-week outcomes from a dosing trial of therapeutic massage for chronic neck pain. Ann Fam Med. 2014;12(2):112-120
+    doi: 10.1370/afm.1602
+    pmid: '24615306'
+    pmcid: PMC3948757
+    url: https://doi.org/10.1370/afm.1602
+    source_license: Annals of Family Medicine（CC 表示なし）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: SRC-8438（Perlman et al. 2012。用量設定の無作為化試験で、効果が総施術時間とともに増えた。SRC-8437 とは独立の研究グループ）、SRC-8452（国家試験 第11回問題146。刺激量を決定する要因でないのは施術者の体格）
+  uncertainty: 3点の内訳：論文2点（SRC-8437 Sherman et al. 2014、PMC全文で用量（時間と頻度）の設定と結果を確認。SRC-8438 Perlman et al. 2012、全文で用量反応を確認）と、国家試験1点（SRC-8452 第11回問題146。刺激量を決定する要因を問う問題）の3点で、刺激量が施術時間で変わる部分が一致した。元のカードにあった次の部分は3点に届かず主張から外した：刺激量が手技の種類の選択や力の強弱でも決まること（力については圧の強さで効果が変わるとする論文はあるが、国家試験と合わせて3点に届く組み合わせを確認できなかった）、施術者の体格は因子にならないこと（国家試験のみ）、感受性の要因の列挙（論文なし）、初めての人には弱く・高齢者は時間を長くしないという進め方（論文なし。高齢者を対象に含む SRC-8438 は長時間側で効果が増えたとしており、裏づけにならない）、部位による力の目安の違い（論文なし）、揉み返しと同一部位の反復施術の関係（施術後の痛みの増強という事象自体は調査報告があるが、原因が同一部位の反復であることは示されていない）。主張に数値は使っていない（時間と頻度の具体値は試験の条件の記述としてのみ記した）。
+  curriculum:
+    kokushi: あはき国試2026 あん摩マッサージ指圧理論 5-A 刺激量
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-08'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/HOLD1b_anma_ingest.md から（新形式。legal_basis・source_class は原本の値）
