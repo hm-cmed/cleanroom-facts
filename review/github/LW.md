@@ -2,7 +2,7 @@
 
 [← 一覧に戻る](README.md)　更新：2026-12-08
 
-全 9 件のうち、監修済み 0 件。
+全 10 件のうち、監修済み 0 件。
 
 ## 3歳児健診での視機能スクリーニングと精密検査へのつなぎ方
 
@@ -148,6 +148,21 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20LW-001&card_id=LW-001&version=87c1456042)　（版 `87c1456042`）
 
 **[ここまでの 1 件（LW-001）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20LW-001&cards=LW-001%2087c1456042)**
+
+---
+
+## アイフレイルの概念と自己チェック
+
+### LW-010　下書き（出典の照合前）
+
+> アイフレイルは、加齢に伴って目の機能が低下した状態を指す概念で、日本眼科啓発会議が提唱した。その背景には、白内障、緑内障、糖尿病網膜症、加齢黄斑変性などの眼疾患が隠れていることがある。啓発の道具として10項目の自己チェックリストが示され、2項目以上に当てはまればアイフレイルの可能性があるとして、眼科で検査を受けるきっかけにする。失明予防の健診・検診の枠組みは LW-004 が担う。
+
+- 条件：region: 日本／対象: 視能訓練士の学生
+- 不確実性：主出典は日本眼科啓発会議の公式サイトで、アイフレイルの定義、背景になりうる疾患（白内障・緑内障・糖尿病網膜症・加齢黄斑変性）、10項目の自己チェックリストと「2項目以上でアイフレイルの可能性」という目安を確認した。なお、初版にあった「2024年の検証研究でチェックリストの該当と眼疾患との有意な関連が示された」という文は、その検証研究（山田昌和ら、日本眼科学会雑誌 2024、旧 SRC-8687）を論文本文ではなく二次資料での引用でしか確かめられていなかったため、受け入れ時の保留を受けて、出し直しにあたって主張文から除き、同出典は corroboration と出典表からも外した。第56回の採点除外は午前第1問・午前第37問のみで午前第10問は含まれず、正答の訂正の公表もない。kokushi は LW-001・LW-004 の扱いに倣って null とした。
+- 出典：日本眼科啓発会議. アイフレイル啓発公式サイト（eye-frail.jp）　[リンク](https://www.eye-frail.jp/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20LW-010&card_id=LW-010&version=2ff611cc12)　（版 `2ff611cc12`）
+
+**[ここまでの 1 件（LW-010）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20LW-010&cards=LW-010%202ff611cc12)**
 
 ---
 

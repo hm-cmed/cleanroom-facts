@@ -348,3 +348,38 @@
   - date: '2026-12-08'
     by: claude-code
     change: 取り込み：raw/HOLD1d_orthoptics_rehab_nursing_ingest.md から（新形式。legal_basis・source_class は原本の値）
+- id: VT-014
+  domain: VT
+  subdomain: Fusion lock 訓練の位置づけ
+  assertion:
+    plain_statement_ja: Fusion lock 訓練は、後天の眼球運動障害に対する視能訓練の一つで、眼球運動の改善が得られた段階で行う融像の訓練である。部分的な融像が残っている例に最も適し、第一眼位で安定した融像が得られるようになることで、融像の範囲（融像野）の拡大が期待できる。眼球運動そのものの改善が得られていない時期に行う訓練ではなく、衝動性眼球運動訓練などで運動の改善を図った後に置かれる。
+    condition:
+      region: 日本
+      対象: 視能訓練士の学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-8685
+    source: 深井小久子. 科学研究費助成事業 研究成果報告書「新しい視能矯正学の開発（Development of New Orthoptics）」（課題番号 08672045、川崎医療福祉大学、1996〜1997年度）
+    doi: null
+    pmid: null
+    pmcid: null
+    url: https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-08672045/
+    source_license: KAKEN データベースで公開（CC 表示なし）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: SRC-8684（岡真由美・米田剛 2024。後天眼球運動障害による複視への視能訓練の総説）、SRC-6574（第56回視能訓練士国家試験。午後第47問＝Fusion lock 訓練について誤っているものとして、発症後長期間が経過した慢性の後天眼球運動障害に適しているという記述を問う）
+  uncertainty: 主出典の報告書概要（KAKEN データベースで公開）で、後天眼球運動障害のプログラムでは眼球運動の改善が得られた後に Fusion lock 訓練が有効だったこと、部分的な融像の例に最も適していたこと、第一眼位で安定した融像が得られれば融像範囲が拡大しうることを確認した。なお、初版にあった「発症から長期間が経過して固定した慢性の例では、この訓練の適応は限られる」という文は、主出典の報告書に明記がなく、国試の前提と訓練の段階づけからの読みにとどまっていたため、受け入れ時の保留を受けて、出し直しにあたって主張文から除いた。第56回の採点除外は午前第1問・午前第37問のみで午後第47問は含まれず、正答の訂正の公表もない。kokushi は VT-003・VT-005 の扱いに倣って null とした。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-08'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1b_fix_ingest.md から（新形式。legal_basis・source_class は原本の値）

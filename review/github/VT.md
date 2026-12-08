@@ -2,7 +2,7 @@
 
 [← 一覧に戻る](README.md)　更新：2026-12-08
 
-全 10 件のうち、監修済み 0 件。
+全 11 件のうち、監修済み 0 件。
 
 ## 弱視訓練の遮閉法の実施法
 
@@ -163,6 +163,21 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VT-005&card_id=VT-005&version=acad2ca993)　（版 `acad2ca993`）
 
 **[ここまでの 1 件（VT-005）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20VT-005&cards=VT-005%20acad2ca993)**
+
+---
+
+## Fusion lock 訓練の位置づけ
+
+### VT-014　下書き（出典の照合前）
+
+> Fusion lock 訓練は、後天の眼球運動障害に対する視能訓練の一つで、眼球運動の改善が得られた段階で行う融像の訓練である。部分的な融像が残っている例に最も適し、第一眼位で安定した融像が得られるようになることで、融像の範囲（融像野）の拡大が期待できる。眼球運動そのものの改善が得られていない時期に行う訓練ではなく、衝動性眼球運動訓練などで運動の改善を図った後に置かれる。
+
+- 条件：region: 日本／対象: 視能訓練士の学生
+- 不確実性：主出典の報告書概要（KAKEN データベースで公開）で、後天眼球運動障害のプログラムでは眼球運動の改善が得られた後に Fusion lock 訓練が有効だったこと、部分的な融像の例に最も適していたこと、第一眼位で安定した融像が得られれば融像範囲が拡大しうることを確認した。なお、初版にあった「発症から長期間が経過して固定した慢性の例では、この訓練の適応は限られる」という文は、主出典の報告書に明記がなく、国試の前提と訓練の段階づけからの読みにとどまっていたため、受け入れ時の保留を受けて、出し直しにあたって主張文から除いた。第56回の採点除外は午前第1問・午前第37問のみで午後第47問は含まれず、正答の訂正の公表もない。kokushi は VT-003・VT-005 の扱いに倣って null とした。
+- 出典：深井小久子. 科学研究費助成事業 研究成果報告書「新しい視能矯正学の開発（Development of New Orthoptics）」（課題番号 08672045、川崎医療福祉大学、1996〜1997年度）　[リンク](https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-08672045/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VT-014&card_id=VT-014&version=91ded62ee7)　（版 `91ded62ee7`）
+
+**[ここまでの 1 件（VT-014）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20VT-014&cards=VT-014%2091ded62ee7)**
 
 ---
 

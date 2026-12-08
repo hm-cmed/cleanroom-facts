@@ -57320,3 +57320,78 @@
   - date: '2026-12-08'
     by: claude-code
     change: 取り込み：raw/KQ1Ma_physician_ingest.md の出典マスター表から
+- id: SRC-8703
+  legacy_id: null
+  title: Doherty CM, Forbes RB. Diagnostic Lumbar Puncture. Ulster Med J. 2014;83(2):93-102
+  citation: Doherty CM, Forbes RB. Diagnostic Lumbar Puncture. Ulster Med J. 2014;83(2):93-102
+  doi: null
+  pmid: '25075138'
+  pmcid: null
+  license_note: © The Ulster Medical Society 2014（全文はPMC4113153に収載）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1b_fix_ingest.md の出典マスター表から
+- id: SRC-8803
+  legacy_id: null
+  title: Nakashima H, Ito K, Katayama Y, et al. The Level of Conus Medullaris in 629 Healthy Japanese Individuals. J Clin Med. 2021;10(14):3182
+  citation: Nakashima H, Ito K, Katayama Y, et al. The Level of Conus Medullaris in 629 Healthy Japanese Individuals. J Clin Med. 2021;10(14):3182
+  doi: 10.3390/jcm10143182
+  pmid: '34300348'
+  pmcid: null
+  license_note: CC BY 4.0（PMC 掲載ページの表示）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1b_fix_ingest.md の出典マスター表から
+- id: SRC-8684
+  legacy_id: null
+  title: 岡真由美, 米田剛. 後天眼球運動障害による複視の視能訓練. 理学療法ジャーナル. 2024;58(7):768-772
+  citation: 岡真由美, 米田剛. 後天眼球運動障害による複視の視能訓練. 理学療法ジャーナル. 2024;58(7):768-772
+  doi: 10.11477/mf.1551203513
+  pmid: null
+  pmcid: null
+  license_note: 理学療法ジャーナル（医学書院、CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1b_fix_ingest.md の出典マスター表から
+- id: SRC-8685
+  legacy_id: null
+  title: 深井小久子. 科学研究費助成事業 研究成果報告書「新しい視能矯正学の開発（Development of New Orthoptics）」（課題番号 08672045、川崎医療福祉大学、1996〜1997年度）
+  citation: 深井小久子. 科学研究費助成事業 研究成果報告書「新しい視能矯正学の開発（Development of New Orthoptics）」（課題番号 08672045、川崎医療福祉大学、1996〜1997年度）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: KAKEN データベースで公開（CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1b_fix_ingest.md の出典マスター表から
+- id: SRC-8686
+  legacy_id: null
+  title: 日本眼科啓発会議. アイフレイル啓発公式サイト（eye-frail.jp）
+  citation: 日本眼科啓発会議. アイフレイル啓発公式サイト（eye-frail.jp）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 日本眼科啓発会議の公表資料（CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-08'
+    by: claude-code
+    change: 取り込み：raw/KQ1b_fix_ingest.md の出典マスター表から
