@@ -57680,3 +57680,33 @@
   - date: '2026-12-09'
     by: claude-code
     change: 取り込み：raw/EB2a_evidence_methods_renum.md の出典マスター表から
+- id: SRC-8900
+  legacy_id: null
+  title: 'Singal AK, Wong RJ, Dasarathy S, et al. ACG Clinical Guideline: Malnutrition and Nutritional Recommendations in Liver Disease. Am J Gastroenterol 2025;120(5):950-972'
+  citation: 'Singal AK, Wong RJ, Dasarathy S, et al. ACG Clinical Guideline: Malnutrition and Nutritional Recommendations in Liver Disease. Am J Gastroenterol 2025;120(5):950-972'
+  doi: 10.14309/ajg.0000000000003379
+  pmid: '40314389'
+  pmcid: null
+  license_note: Copyright © 2025 by The American College of Gastroenterology
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-09'
+    by: claude-code
+    change: 取り込み：raw/CIRR_supplement_LV113_114.md の出典マスター表から
+- id: SRC-8901
+  legacy_id: null
+  title: 'Bischoff SC, Bernal W, Dasarathy S, et al. ESPEN practical guideline: Clinical nutrition in liver disease. Clin Nutr 2020;39(12):3533-3562'
+  citation: 'Bischoff SC, Bernal W, Dasarathy S, et al. ESPEN practical guideline: Clinical nutrition in liver disease. Clin Nutr 2020;39(12):3533-3562'
+  doi: 10.1016/j.clnu.2020.09.001
+  pmid: '33213977'
+  pmcid: null
+  license_note: © 2020 European Society for Clinical Nutrition and Metabolism. Published by Elsevier Ltd. All rights reserved.
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-09'
+    by: claude-code
+    change: 取り込み：raw/CIRR_supplement_LV113_114.md の出典マスター表から

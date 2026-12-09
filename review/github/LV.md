@@ -2,7 +2,7 @@
 
 [← 一覧に戻る](README.md)　更新：2026-12-09
 
-全 112 件のうち、監修済み 0 件。
+全 114 件のうち、監修済み 0 件。
 
 ## 肝硬変とその合併症
 
@@ -250,7 +250,25 @@
 - 出題基準：医学各論 Ⅵ-6-B-④（肝硬変、a）　コアカリ：PS-02-08-05 (id: JkxnuRY)；TBL-01-00-295 (id: Juyv1iM)；TBL-01-00-297 (id: Jlvnl6s)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20LV-022&card_id=LV-022&version=7223f26815)　（版 `7223f26815`）
 
-**[ここまでの 2 件（LV-021〜LV-022）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20LV-021%E3%80%9CLV-022&cards=LV-021%200e68fd1bc8%0ALV-022%207223f26815)**
+### LV-113　下書き（出典の照合前）
+
+> 米国のACGガイドライン（2025年）は、安定した外来の肝硬変患者への栄養カウンセリングとして、少量頻回の食事と午後7時から10時の間の夜間補食を挙げている。同ガイドラインは、肝硬変患者に夜間補食を取り入れることを、BMIと除脂肪筋肉量を改善し、腹水と肝性脳症のリスクを減らすために推奨している（強い推奨、根拠の質は中程度）。また、起きている間は3〜4時間ごとの少量の食事や間食が栄養の維持に役立つとしている。一方で、就寝直前の補食は血糖に影響し、胃食道逆流を悪化させる可能性があるとも述べている。
+
+- 条件：region: 米国／guideline: ACG Clinical Guideline 2025 Recommendation 9
+- 不確実性：国内では肝硬変診療ガイドライン2026（改訂第4版）が2026年10月に刊行済みだが、本カードは国際ガイドライン（ACG 2025）に基づく。夜間補食の時刻（午後7〜10時）は同ガイドライン抄録の記載による。同ガイドライン本文では、夜間補食の移植なし生存への効果は報告されていないとされている。
+- 出典：Singal AK, Wong RJ, Dasarathy S, et al. ACG Clinical Guideline: Malnutrition and Nutritional Recommendations in Liver Disease. Am J Gastroenterol 2025;120(5):950-972　[DOI 10.14309/ajg.0000000000003379](https://doi.org/10.14309/ajg.0000000000003379)　[PMID 40314389](https://pubmed.ncbi.nlm.nih.gov/40314389/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20LV-113&card_id=LV-113&version=3b6156853c)　（版 `3b6156853c`）
+
+### LV-114　下書き（出典の照合前）
+
+> ESPENの肝疾患の臨床栄養に関する実践ガイドラインは、肝硬変患者では絶食の時間帯を短くするため、1日3〜5回の食事と夜間補食をとることを推奨し、これにより全身の蛋白状態の改善が期待できるとしている（推奨58、グレードB、強いコンセンサス100%）。解説では、夜間の経口栄養補助食品の摂取が日中の摂取より全身の蛋白状態の改善に効果的だったとする前向き試験と、夜間補食がその組成によらず窒素バランスを改善したとする系統的レビューが引かれている。同ガイドラインは2019年のESPEN科学ガイドラインに基づいており、推奨の内容は元のガイドラインから変更されていない。
+
+- 条件：region: 欧州／guideline: ESPEN practical guideline 2020 Recommendation 58
+- 不確実性：本ガイドラインは2020年刊行（2019年の科学ガイドラインに基づく実践版）であり、2023年版は存在しない。国内では肝硬変診療ガイドライン2026（改訂第4版）が2026年10月に刊行済みだが、本カードは国際ガイドラインに基づく。
+- 出典：Bischoff SC, Bernal W, Dasarathy S, et al. ESPEN practical guideline: Clinical nutrition in liver disease. Clin Nutr 2020;39(12):3533-3562　[DOI 10.1016/j.clnu.2020.09.001](https://doi.org/10.1016/j.clnu.2020.09.001)　[PMID 33213977](https://pubmed.ncbi.nlm.nih.gov/33213977/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20LV-114&card_id=LV-114&version=cf36e991a8)　（版 `cf36e991a8`）
+
+**[ここまでの 4 件（LV-021〜LV-114）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20LV-021%E3%80%9CLV-114&cards=LV-021%200e68fd1bc8%0ALV-022%207223f26815%0ALV-113%203b6156853c%0ALV-114%20cf36e991a8)**
 
 ---
 

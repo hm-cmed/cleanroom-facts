@@ -1,0 +1,12 @@
+# 受け入れ検査の仕様。動画 CIRR_001（肝硬変の夜間補食）の補強カード
+round: CIRR1
+name: 肝硬変の夜間補食の補強（国際ガイドライン）
+id_start:
+  "LV": 113
+src_range:
+- 8900
+- 8999
+target_cards:
+- 1
+- 5
+targets: []

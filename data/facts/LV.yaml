@@ -5656,3 +5656,91 @@
   - date: '2026-11-01'
     by: claude-code
     change: 取り込み：raw/67_brushup_a.md から（新形式。legal_basis・source_class は原本の値）
+- id: LV-113
+  domain: LV
+  subdomain: 肝硬変とその合併症
+  assertion:
+    plain_statement_ja: 米国のACGガイドライン（2025年）は、安定した外来の肝硬変患者への栄養カウンセリングとして、少量頻回の食事と午後7時から10時の間の夜間補食を挙げている。同ガイドラインは、肝硬変患者に夜間補食を取り入れることを、BMIと除脂肪筋肉量を改善し、腹水と肝性脳症のリスクを減らすために推奨している（強い推奨、根拠の質は中程度）。また、起きている間は3〜4時間ごとの少量の食事や間食が栄養の維持に役立つとしている。一方で、就寝直前の補食は血糖に影響し、胃食道逆流を悪化させる可能性があるとも述べている。
+    condition:
+      region: 米国
+      guideline: ACG Clinical Guideline 2025 Recommendation 9
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-8900
+    source: 'Singal AK, Wong RJ, Dasarathy S, et al. ACG Clinical Guideline: Malnutrition and Nutritional Recommendations in Liver Disease. Am J Gastroenterol 2025;120(5):950-972'
+    doi: 10.14309/ajg.0000000000003379
+    pmid: '40314389'
+    pmcid: PMC12191863
+    url: https://journals.lww.com/ajg/fulltext/2025/05000/acg_clinical_guideline__malnutrition_and.13.aspx
+    source_license: Copyright © 2025 by The American College of Gastroenterology（PubMed の当該論文ページの表示。CC 表示なし）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: null
+    id_check:
+      checked_at: '2026-12-10'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: 全文は LWW の fulltext ページで確認（無料で全文閲覧可だが CC ライセンスではない）。Crossref にライセンス情報の登録なし。
+  uncertainty: 国内では肝硬変診療ガイドライン2026（改訂第4版）が2026年10月に刊行済みだが、本カードは国際ガイドライン（ACG 2025）に基づく。夜間補食の時刻（午後7〜10時）は同ガイドライン抄録の記載による。同ガイドライン本文では、夜間補食の移植なし生存への効果は報告されていないとされている。
+  curriculum:
+    core_curriculum: null
+    kokushi: null
+  publication_info:
+    created: '2026-12-10'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-10'
+    by: muse
+    change: 新規作成：CIRR_001 の補強。ACG 2025 の全文（LWW）で推奨9と抄録の記載を確認した。
+  - date: '2026-12-09'
+    by: claude-code
+    change: 取り込み：raw/CIRR_supplement_LV113_114.md から（新形式。legal_basis・source_class は原本の値）
+- id: LV-114
+  domain: LV
+  subdomain: 肝硬変とその合併症
+  assertion:
+    plain_statement_ja: ESPENの肝疾患の臨床栄養に関する実践ガイドラインは、肝硬変患者では絶食の時間帯を短くするため、1日3〜5回の食事と夜間補食をとることを推奨し、これにより全身の蛋白状態の改善が期待できるとしている（推奨58、グレードB、強いコンセンサス100%）。解説では、夜間の経口栄養補助食品の摂取が日中の摂取より全身の蛋白状態の改善に効果的だったとする前向き試験と、夜間補食がその組成によらず窒素バランスを改善したとする系統的レビューが引かれている。同ガイドラインは2019年のESPEN科学ガイドラインに基づいており、推奨の内容は元のガイドラインから変更されていない。
+    condition:
+      region: 欧州
+      guideline: ESPEN practical guideline 2020 Recommendation 58
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-8901
+    source: 'Bischoff SC, Bernal W, Dasarathy S, et al. ESPEN practical guideline: Clinical nutrition in liver disease. Clin Nutr 2020;39(12):3533-3562'
+    doi: 10.1016/j.clnu.2020.09.001
+    pmid: '33213977'
+    pmcid: null
+    url: https://www.espen.org/files/ESPEN-Guidelines/ESPEN_practical_guideline_Clinical_nutrition_in_liver_disease.pdf
+    source_license: © 2020 European Society for Clinical Nutrition and Metabolism. Published by Elsevier Ltd. All rights reserved.（本文1ページ目の表示）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: null
+    id_check:
+      checked_at: '2026-12-10'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: 全文は ESPEN 公式サイトの無料公開 PDF で確認。Crossref のライセンス登録は TDM（テキスト・データマイニング）用ライセンスのみで、CC ではない。
+  uncertainty: 本ガイドラインは2020年刊行（2019年の科学ガイドラインに基づく実践版）であり、2023年版は存在しない。国内では肝硬変診療ガイドライン2026（改訂第4版）が2026年10月に刊行済みだが、本カードは国際ガイドラインに基づく。
+  curriculum:
+    core_curriculum: null
+    kokushi: null
+  publication_info:
+    created: '2026-12-10'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-10'
+    by: muse
+    change: 新規作成：CIRR_001 の補強。ESPEN 公式 PDF の全文で推奨58とその解説を確認した。
+  - date: '2026-12-09'
+    by: claude-code
+    change: 取り込み：raw/CIRR_supplement_LV113_114.md から（新形式。legal_basis・source_class は原本の値）
