@@ -57395,3 +57395,288 @@
   - date: '2026-12-08'
     by: claude-code
     change: 取り込み：raw/KQ1b_fix_ingest.md の出典マスター表から
+- id: SRC-5518
+  legacy_id: null
+  title: 'Gardner MJ, Altman DG. Confidence intervals rather than P values: estimation rather than hypothesis testing. Br Med J (Clin Res Ed). 1986;292(6522):746-750'
+  citation: 'Gardner MJ, Altman DG. Confidence intervals rather than P values: estimation rather than hypothesis testing. Br Med J (Clin Res Ed). 1986;292(6522):746-750'
+  doi: 10.1136/bmj.292.6522.746
+  pmid: '3082422'
+  pmcid: null
+  license_note: © British Medical Journal（PMC1339793 の copyright 表示、CC表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-09'
+    by: claude-code
+    change: 取り込み：raw/EB2a_evidence_methods_renum.md の出典マスター表から
+- id: SRC-5519
+  legacy_id: null
+  title: 'Cook RJ, Sackett DL. The number needed to treat: a clinically useful measure of treatment effect. BMJ. 1995;310(6977):452-454'
+  citation: 'Cook RJ, Sackett DL. The number needed to treat: a clinically useful measure of treatment effect. BMJ. 1995;310(6977):452-454'
+  doi: 10.1136/bmj.310.6977.452
+  pmid: '7873954'
+  pmcid: null
+  license_note: © BMJ Publishing Group（PMC2548824 の copyright 表示、CC表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-09'
+    by: claude-code
+    change: 取り込み：raw/EB2a_evidence_methods_renum.md の出典マスター表から
+- id: SRC-5520
+  legacy_id: null
+  title: Altman DG. Confidence intervals for the number needed to treat. BMJ. 1998;317(7168):1309-1312
+  citation: Altman DG. Confidence intervals for the number needed to treat. BMJ. 1998;317(7168):1309-1312
+  doi: 10.1136/bmj.317.7168.1309
+  pmid: '9804726'
+  pmcid: null
+  license_note: © 1998 British Medical Journal（PMC1114210 の copyright 表示）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-09'
+    by: claude-code
+    change: 取り込み：raw/EB2a_evidence_methods_renum.md の出典マスター表から
+- id: SRC-5521
+  legacy_id: null
+  title: McGee S. Simplifying likelihood ratios. Journal of General Internal Medicine. 2002;17(8):647-650
+  citation: McGee S. Simplifying likelihood ratios. Journal of General Internal Medicine. 2002;17(8):647-650
+  doi: 10.1046/j.1525-1497.2002.10750.x
+  pmid: '12213147'
+  pmcid: null
+  license_note: © 2002 Society of General Internal Medicine（PMC1495095 の copyright 表示、CC表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-09'
+    by: claude-code
+    change: 取り込み：raw/EB2a_evidence_methods_renum.md の出典マスター表から
+- id: SRC-5522
+  legacy_id: null
+  title: 'Bossuyt PM, Reitsma JB, Bruns DE, et al. STARD 2015: an updated list of essential items for reporting diagnostic accuracy studies. BMJ. 2015;351:h5527'
+  citation: 'Bossuyt PM, Reitsma JB, Bruns DE, et al. STARD 2015: an updated list of essential items for reporting diagnostic accuracy studies. BMJ. 2015;351:h5527'
+  doi: 10.1136/bmj.h5527
+  pmid: '26511519'
+  pmcid: null
+  license_note: CC BY 4.0（BMJ 論文ページの CC BY Open access 表示）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-09'
+    by: claude-code
+    change: 取り込み：raw/EB2a_evidence_methods_renum.md の出典マスター表から
+- id: SRC-5523
+  legacy_id: null
+  title: Rich JT, Neely JG, Paniello RC, Voelker CCJ, Nussenbaum B, Wang EW. A practical guide to understanding Kaplan-Meier curves. Otolaryngology–Head and Neck Surgery. 2010;143(3):331-336
+  citation: Rich JT, Neely JG, Paniello RC, Voelker CCJ, Nussenbaum B, Wang EW. A practical guide to understanding Kaplan-Meier curves. Otolaryngology–Head and Neck Surgery. 2010;143(3):331-336
+  doi: 10.1016/j.otohns.2010.05.007
+  pmid: '20723767'
+  pmcid: null
+  license_note: © 2010 American Academy of Otolaryngology–Head and Neck Surgery Foundation（PMC3932959 は著者原稿、CC表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-09'
+    by: claude-code
+    change: 取り込み：raw/EB2a_evidence_methods_renum.md の出典マスター表から
+- id: SRC-5524
+  legacy_id: null
+  title: 'Pocock SJ, Clayton TC, Altman DG. Survival plots of time-to-event outcomes in clinical trials: good practice and pitfalls. The Lancet. 2002;359(9318):1686-1689'
+  citation: 'Pocock SJ, Clayton TC, Altman DG. Survival plots of time-to-event outcomes in clinical trials: good practice and pitfalls. The Lancet. 2002;359(9318):1686-1689'
+  doi: 10.1016/S0140-6736(02)08594-X
+  pmid: '12020548'
+  pmcid: null
+  license_note: © 2002 Elsevier（Lancet、CC表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-09'
+    by: claude-code
+    change: 取り込み：raw/EB2a_evidence_methods_renum.md の出典マスター表から
+- id: SRC-5525
+  legacy_id: null
+  title: 'Junqueira DR, Zorzela L, Golder S, et al. CONSORT Harms 2022 statement, explanation, and elaboration: updated guideline for the reporting of harms in randomized trials. Journal of Clinical Epidemiology. 2023;158:149-165'
+  citation: 'Junqueira DR, Zorzela L, Golder S, et al. CONSORT Harms 2022 statement, explanation, and elaboration: updated guideline for the reporting of harms in randomized trials. Journal of Clinical Epidemiology. 2023;158:149-165'
+  doi: 10.1016/j.jclinepi.2023.04.005
+  pmid: '37100738'
+  pmcid: null
+  license_note: CC BY-NC-ND 4.0（© 2023 The Authors. Published by Elsevier Inc.、論文の表示）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-09'
+    by: claude-code
+    change: 取り込み：raw/EB2a_evidence_methods_renum.md の出典マスター表から
+- id: SRC-5526
+  legacy_id: null
+  title: Sterne JAC, Sutton AJ, Ioannidis JPA, et al. Recommendations for examining and interpreting funnel plot asymmetry in meta-analyses of randomised controlled trials. BMJ. 2011;343:d4002
+  citation: Sterne JAC, Sutton AJ, Ioannidis JPA, et al. Recommendations for examining and interpreting funnel plot asymmetry in meta-analyses of randomised controlled trials. BMJ. 2011;343:d4002
+  doi: 10.1136/bmj.d4002
+  pmid: '21784880'
+  pmcid: null
+  license_note: CC表示なし（BMJ。PMC 未収載。Crossref の license は TDM のみ）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-09'
+    by: claude-code
+    change: 取り込み：raw/EB2a_evidence_methods_renum.md の出典マスター表から
+- id: SRC-5527
+  legacy_id: null
+  title: Moher D, Shamseer L, Clarke M, Ghersi D, Liberati A, Petticrew M, Shekelle P, Stewart LA; PRISMA-P Group. Preferred reporting items for systematic review and meta-analysis protocols (PRISMA-P) 2015 statement. Systematic Reviews. 2015;4:1
+  citation: Moher D, Shamseer L, Clarke M, Ghersi D, Liberati A, Petticrew M, Shekelle P, Stewart LA; PRISMA-P Group. Preferred reporting items for systematic review and meta-analysis protocols (PRISMA-P) 2015 statement. Systematic Reviews. 2015;4:1
+  doi: 10.1186/2046-4053-4-1
+  pmid: '25554246'
+  pmcid: null
+  license_note: CC BY 4.0（PMC4320440 の license 表示：Creative Commons Attribution License 4.0）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-09'
+    by: claude-code
+    change: 取り込み：raw/EB2a_evidence_methods_renum.md の出典マスター表から
+- id: SRC-5528
+  legacy_id: null
+  title: 'Centre for Reviews and Dissemination, University of York. PROSPERO: International prospective register of systematic reviews（公式サイト、crd.york.ac.uk/prospero）'
+  citation: 'Centre for Reviews and Dissemination, University of York. PROSPERO: International prospective register of systematic reviews（公式サイト、crd.york.ac.uk/prospero）'
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 確認できていないため UNKNOWN とし、RESTRICTED と同じ扱い（公式ページの本文・ライセンス表示を本作成時に取得できなかった）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: UNKNOWN
+  history:
+  - date: '2026-12-09'
+    by: claude-code
+    change: 取り込み：raw/EB2a_evidence_methods_renum.md の出典マスター表から
+- id: SRC-5529
+  legacy_id: null
+  title: 'AGREE Next Steps Consortium. The AGREE II Instrument: User Manual and 23-item Instrument. AGREE Research Trust; 2009（2017年12月更新版、agreetrust.org で公開）'
+  citation: 'AGREE Next Steps Consortium. The AGREE II Instrument: User Manual and 23-item Instrument. AGREE Research Trust; 2009（2017年12月更新版、agreetrust.org で公開）'
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: © AGREE Enterprise（2017年12月更新版。教育目的・品質保証プログラム・ガイドラインの批判的評価のための使用と複製は認められるが、商業目的・製品マーケティングには使用できない。CC表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-09'
+    by: claude-code
+    change: 取り込み：raw/EB2a_evidence_methods_renum.md の出典マスター表から
+- id: SRC-5530
+  legacy_id: null
+  title: 'Schünemann HJ, Al-Ansary LA, Forland F, et al; Board of Trustees of the Guidelines International Network. Guidelines International Network: Principles for Disclosure of Interests and Management of Conflicts in Guidelines. Annals of Internal Medicine. 2015;163(7):548-553'
+  citation: 'Schünemann HJ, Al-Ansary LA, Forland F, et al; Board of Trustees of the Guidelines International Network. Guidelines International Network: Principles for Disclosure of Interests and Management of Conflicts in Guidelines. Annals of Internal Medicine. 2015;163(7):548-553'
+  doi: 10.7326/M14-1885
+  pmid: '26436619'
+  pmcid: null
+  license_note: © American College of Physicians（CC表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-09'
+    by: claude-code
+    change: 取り込み：raw/EB2a_evidence_methods_renum.md の出典マスター表から
+- id: SRC-5531
+  legacy_id: null
+  title: 'Akl EA, Meerpohl JJ, Elliott J, Kahale LA, Schünemann HJ; Living Systematic Review Network. Living systematic reviews: 4. Living guideline recommendations. Journal of Clinical Epidemiology. 2017;91:47-53'
+  citation: 'Akl EA, Meerpohl JJ, Elliott J, Kahale LA, Schünemann HJ; Living Systematic Review Network. Living systematic reviews: 4. Living guideline recommendations. Journal of Clinical Epidemiology. 2017;91:47-53'
+  doi: 10.1016/j.jclinepi.2017.08.009
+  pmid: '28911999'
+  pmcid: null
+  license_note: © 2017 Elsevier Inc.（出版社サイトで Free article として全文が読めるが、CC表示なし。同シリーズ第1論文の PDF 脚注で確認）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-09'
+    by: claude-code
+    change: 取り込み：raw/EB2a_evidence_methods_renum.md の出典マスター表から
+- id: SRC-5532
+  legacy_id: null
+  title: 'Elliott JH, Synnot A, Turner T, Simmonds M, Akl EA, McDonald S, Salanti G, Meerpohl J, MacLehose H, Hilton J, Tovey D, Shemilt I, Thomas J; Living Systematic Review Network. Living systematic review: 1. Introduction—the why, what, when, and how. Journal of Clinical Epidemiology. 2017;91:23-30'
+  citation: 'Elliott JH, Synnot A, Turner T, Simmonds M, Akl EA, McDonald S, Salanti G, Meerpohl J, MacLehose H, Hilton J, Tovey D, Shemilt I, Thomas J; Living Systematic Review Network. Living systematic review: 1. Introduction—the why, what, when, and how. Journal of Clinical Epidemiology. 2017;91:23-30'
+  doi: 10.1016/j.jclinepi.2017.08.010
+  pmid: '28912002'
+  pmcid: null
+  license_note: © 2017 Elsevier Inc.（PDF脚注に All rights reserved とあり、CC表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-09'
+    by: claude-code
+    change: 取り込み：raw/EB2a_evidence_methods_renum.md の出典マスター表から
+- id: SRC-5533
+  legacy_id: null
+  title: 'Schünemann HJ, Wiercioch W, Brozek J, Etxeandia-Ikobaltzeta I, Mustafa RA, Manja V, Brignardello-Petersen R, Neumann I, Falavigna M, Alhazzani W, Santesso N, Zhang Y, Meerpohl JJ, Morgan RL, Rochwerg B, Darzi A, Rojas MX, Carrasco-Labra A, Adi Y, AlRayees Z, Riva J, Bollig C, Moore A, Yepes-Nuñez JJ, Cuello C, Waziry R, Akl EA. GRADE Evidence to Decision (EtD) frameworks for adoption, adaptation, and de novo development of trustworthy recommendations: GRADE-ADOLOPMENT. Journal of Clinical Epidemiology. 2017;81:101-110'
+  citation: 'Schünemann HJ, Wiercioch W, Brozek J, Etxeandia-Ikobaltzeta I, Mustafa RA, Manja V, Brignardello-Petersen R, Neumann I, Falavigna M, Alhazzani W, Santesso N, Zhang Y, Meerpohl JJ, Morgan RL, Rochwerg B, Darzi A, Rojas MX, Carrasco-Labra A, Adi Y, AlRayees Z, Riva J, Bollig C, Moore A, Yepes-Nuñez JJ, Cuello C, Waziry R, Akl EA. GRADE Evidence to Decision (EtD) frameworks for adoption, adaptation, and de novo development of trustworthy recommendations: GRADE-ADOLOPMENT. Journal of Clinical Epidemiology. 2017;81:101-110'
+  doi: 10.1016/j.jclinepi.2016.09.009
+  pmid: '27713072'
+  pmcid: null
+  license_note: CC BY-NC-ND（論文内に「© 2016 The Author(s). Published by Elsevier Inc. This is an open access article under the CC BY-NC-ND license」と表示）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-09'
+    by: claude-code
+    change: 取り込み：raw/EB2a_evidence_methods_renum.md の出典マスター表から
+- id: SRC-5534
+  legacy_id: null
+  title: Zhang Y, Alonso-Coello P, Brożek J, et al. Using patient values and preferences to inform the importance of health outcomes in practice guideline development following the GRADE approach. Health and Quality of Life Outcomes. 2017;15:52
+  citation: Zhang Y, Alonso-Coello P, Brożek J, et al. Using patient values and preferences to inform the importance of health outcomes in practice guideline development following the GRADE approach. Health and Quality of Life Outcomes. 2017;15:52
+  doi: 10.1186/s12955-017-0621-0
+  pmid: '28460638'
+  pmcid: null
+  license_note: CC BY 4.0（論文自体に「© The Author(s). 2017 Open Access This article is distributed under the terms of the Creative Commons Attribution 4.0 International License」と表示、PMC5412036 の license 表示と一致）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-09'
+    by: claude-code
+    change: 取り込み：raw/EB2a_evidence_methods_renum.md の出典マスター表から
+- id: SRC-5535
+  legacy_id: null
+  title: 'Guidelines International Network (G-I-N). The G-I-N PUBLIC Toolkit: Patient and Public Involvement in Guidelines. G-I-N; 2021（統合版PDF、g-i-n.net）'
+  citation: 'Guidelines International Network (G-I-N). The G-I-N PUBLIC Toolkit: Patient and Public Involvement in Guidelines. G-I-N; 2021（統合版PDF、g-i-n.net）'
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: © GIN 2021（各章に「© GIN [2021]. All rights reserved」と表示、CC表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-09'
+    by: claude-code
+    change: 取り込み：raw/EB2a_evidence_methods_renum.md の出典マスター表から
+- id: SRC-5536
+  legacy_id: null
+  title: National Institute for Health and Care Research (NIHR). Payment guidance for researchers and professionals. NIHR; 2021（文書番号 27392、nihr.ac.uk。現行版は2024年12月更新、支払い率は2025年12月に改定）
+  citation: National Institute for Health and Care Research (NIHR). Payment guidance for researchers and professionals. NIHR; 2021（文書番号 27392、nihr.ac.uk。現行版は2024年12月更新、支払い率は2025年12月に改定）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 文書・ページにライセンス表示なし（確認できていないため UNKNOWN とし、RESTRICTED と同じ扱い）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: UNKNOWN
+  history:
+  - date: '2026-12-09'
+    by: claude-code
+    change: 取り込み：raw/EB2a_evidence_methods_renum.md の出典マスター表から
