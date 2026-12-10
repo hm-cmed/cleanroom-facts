@@ -1,8 +1,8 @@
 # EB 根拠に基づく医療・研究方法（EBM、レビュー論文の作成、診療ガイドラインの作成、患者・市民参画） の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-09
+[← 一覧に戻る](README.md)　更新：2026-12-10
 
-全 28 件のうち、監修済み 0 件。
+全 29 件のうち、監修済み 0 件。
 
 ## EBMの基礎
 
@@ -78,7 +78,16 @@
 - 出典：Junqueira DR, Zorzela L, Golder S, et al. CONSORT Harms 2022 statement, explanation, and elaboration: updated guideline for the reporting of harms in randomized trials. Journal of Clinical Epidemiology. 2023;158:149-165　[DOI 10.1016/j.jclinepi.2023.04.005](https://doi.org/10.1016/j.jclinepi.2023.04.005)　[PMID 37100738](https://pubmed.ncbi.nlm.nih.gov/37100738/)（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-019&card_id=EB-019&version=fefabb2bd7)　（版 `fefabb2bd7`）
 
-**[ここまでの 8 件（EB-001〜EB-019）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20EB-001%E3%80%9CEB-019&cards=EB-001%2073af06a0c9%0AEB-002%208776a93afa%0AEB-003%2080e21e1da2%0AEB-015%2081a23ee082%0AEB-016%20bff5eb83b0%0AEB-017%20d4c34064a9%0AEB-018%20fb94ba4385%0AEB-019%20fefabb2bd7)**
+### EB-029　下書き（出典の照合前）
+
+> 信頼区間の読み方には、p値・信頼区間・検出力についての25項目の誤読を整理した論文が挙げる、典型的な誤りがある。第一に、「報告された95%信頼区間には、真の効果の大きさが95%の確率で含まれている」という読み方は誤りである。報告された個々の区間は真値を含むか含まないかのどちらかであり、95%とは、計算の前提がすべて正しい場合に、同じ手順で多数の研究から区間を繰り返し計算したときに真値を含む割合を指す。被覆の確率は区間の列についての性質であり、個々の区間についての確率ではない。第二に、区間の内外でデータとの両立の程度がくっきり分かれるわけではない。区間の中の値同士でも両立の程度は大きく異なり、点推定がデータと最も両立する。区間の外にある値が、データによって反証された・除外されたと言い切ることも誤りである。第三に、2つの信頼区間が重なっていても、両者の差の検定では有意になることがあり、区間の重なり具合で差の有無を判断してはならない。第四に、推定の精確さは区間の幅そのもので測るものであり、帰無値（効果なしの値）を含むかどうかで測るものではない。帰無値を外していても幅の広い区間より、帰無値を含んでいても幅の狭い区間の方が精確なことがある。第五に、観察された1つの区間に、将来の研究の推定値の95%が入るという予測も誤りである。
+
+- 条件：region: 国際／対象: 医療者・研究者
+- 不確実性：全文は PMC4877414 で確認した。本カードは、論文の25項目の誤読リストのうち信頼区間に関する項目（第19〜23項目）と、信頼区間の定義の説明（被覆確率は区間の列の性質であること、区間内の値の両立の程度は一様でないこと）に基づく。p値そのものや検出力の誤読（第1〜18・24・25項目）は本カードの範囲外とした。結論文の翻訳転載はせず、誤読とその否定を自作の文で記載した。
+- 出典：Greenland S, Senn SJ, Rothman KJ, Carlin JB, Poole C, Goodman SN, Altman DG. Statistical tests, P values, confidence intervals, and power: a guide to misinterpretations. Eur J Epidemiol. 2016;31(4):337-350　[DOI 10.1007/s10654-016-0149-3](https://doi.org/10.1007/s10654-016-0149-3)　[PMID 27209009](https://pubmed.ncbi.nlm.nih.gov/27209009/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-029&card_id=EB-029&version=5ea53862e8)　（版 `5ea53862e8`）
+
+**[ここまでの 9 件（EB-001〜EB-029）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20EB-001%E3%80%9CEB-029&cards=EB-001%2073af06a0c9%0AEB-002%208776a93afa%0AEB-003%2080e21e1da2%0AEB-015%2081a23ee082%0AEB-016%20bff5eb83b0%0AEB-017%20d4c34064a9%0AEB-018%20fb94ba4385%0AEB-019%20fefabb2bd7%0AEB-029%205ea53862e8)**
 
 ---
 

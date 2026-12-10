@@ -1,8 +1,8 @@
 # ME 医療者教育（卒前・卒後の養成制度、評価、教育手法、プロフェッショナリズム・安全・連携、教員と学習者） の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-09
+[← 一覧に戻る](README.md)　更新：2026-12-10
 
-全 115 件のうち、監修済み 0 件。
+全 116 件のうち、監修済み 0 件。
 
 ## コースディベロップメント
 
@@ -1093,7 +1093,16 @@
 - 出典：Frye AW, Hemmer PA. Program evaluation models and related theories: AMEE Guide No. 67. Med Teach. 2012;34(5):e288-99　[DOI 10.3109/0142159X.2012.668637](https://doi.org/10.3109/0142159X.2012.668637)　[PMID 22515309](https://pubmed.ncbi.nlm.nih.gov/22515309/)（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-061&card_id=ME-061&version=4a2a43a2bb)　（版 `4a2a43a2bb`）
 
-**[ここまでの 9 件（ME-017〜ME-061）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20ME-017%E3%80%9CME-061&cards=ME-017%20e730d45305%0AME-054%206f01b4a478%0AME-055%205af1931ed5%0AME-056%20ffa454da37%0AME-057%20d10c3b4979%0AME-058%202a671522f2%0AME-059%20b253a4dfbd%0AME-060%20bf94b0e9c4%0AME-061%204a2a43a2bb)**
+### ME-127　下書き（出典の照合前）
+
+> 医学教育における教員育成（FD）の取り組みについて、BEME Guide No. 8（2006年、対象は2002年までの文献）の10年アップデートにあたる系統的レビュー（BEME Guide No. 40、2016年）では、2002年から2012年に発表された111件の研究が選ばれた。参加者の満足度は引き続き高く、効果的な教育実践への自信・意欲・気づきの高まりが報告された。知識とスキルの獲得、自己申告による教育行動の変化も頻繁に報告された。観察で確かめられた行動の変化としては、教育実践の向上に加えて、新しい教育上の取り組みの開始、リーダーシップの役職への就任、学術的な成果の増加が具体的に挙げられた。組織レベルの変化は、このアップデートでもなお検討されることが少なかった。効果と関連する取り組みの特徴には、根拠に基づく教育設計、関連性の高い内容、体験型の学習、フィードバックと省察に加えて、新たに教育プロジェクト、意図的なコミュニティ形成、縦断的なプログラム設計、組織からの支援が挙げられた。著者らは今後の方向として、個人の教育力の向上を超えて対象を広げること、時間をかけて続くプログラム、職場での学習、コミュニティの育成、組織的支援の確保を挙げている。
+
+- 条件：region: 国際／対象: 教育者
+- 不確実性：数値（対象111件、対象期間2002〜2012年）は原著の抄録で確認した（全文は未確認で、本文の詳細な内訳は含んでいない）。既存の ME-017（BEME Guide No. 8、対象2002年まで）との違いは両論文の抄録の範囲で記載した。結論の文章の翻訳は転載せず、報告された効果と特徴の範囲を自作の文で記載した。
+- 出典：Steinert Y, Mann K, Anderson B, Barnett BM, Centeno A, Naismith L, Prideaux D, Spencer J, Tullo E, Viggiano T, Ward H, Dolmans D. A systematic review of faculty development initiatives designed to enhance teaching effectiveness: A 10-year update: BEME Guide No. 40. Med Teach. 2016;38(8):769-786　[DOI 10.1080/0142159X.2016.1181851](https://doi.org/10.1080/0142159X.2016.1181851)　[PMID 27420193](https://pubmed.ncbi.nlm.nih.gov/27420193/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-127&card_id=ME-127&version=58f1ce4f3d)　（版 `58f1ce4f3d`）
+
+**[ここまでの 10 件（ME-017〜ME-127）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20ME-017%E3%80%9CME-127&cards=ME-017%20e730d45305%0AME-054%206f01b4a478%0AME-055%205af1931ed5%0AME-056%20ffa454da37%0AME-057%20d10c3b4979%0AME-058%202a671522f2%0AME-059%20b253a4dfbd%0AME-060%20bf94b0e9c4%0AME-061%204a2a43a2bb%0AME-127%2058f1ce4f3d)**
 
 ---
 

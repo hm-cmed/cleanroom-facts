@@ -57710,3 +57710,33 @@
   - date: '2026-12-09'
     by: claude-code
     change: 取り込み：raw/CIRR_supplement_LV113_114.md の出典マスター表から
+- id: SRC-5537
+  legacy_id: null
+  title: 'Greenland S, Senn SJ, Rothman KJ, Carlin JB, Poole C, Goodman SN, Altman DG. Statistical tests, P values, confidence intervals, and power: a guide to misinterpretations. Eur J Epidemiol. 2016;31(4):337-350'
+  citation: 'Greenland S, Senn SJ, Rothman KJ, Carlin JB, Poole C, Goodman SN, Altman DG. Statistical tests, P values, confidence intervals, and power: a guide to misinterpretations. Eur J Epidemiol. 2016;31(4):337-350'
+  doi: 10.1007/s10654-016-0149-3
+  pmid: '27209009'
+  pmcid: null
+  license_note: CC BY 4.0（© The Author(s) 2016、PMC4877414 の Open Access 表示）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-10'
+    by: claude-code
+    change: 取り込み：raw/EB029_supplement.md の出典マスター表から
+- id: SRC-9000
+  legacy_id: null
+  title: 'Steinert Y, Mann K, Anderson B, Barnett BM, Centeno A, Naismith L, Prideaux D, Spencer J, Tullo E, Viggiano T, Ward H, Dolmans D. A systematic review of faculty development initiatives designed to enhance teaching effectiveness: A 10-year update: BEME Guide No. 40. Med Teach. 2016;38(8):769-786'
+  citation: 'Steinert Y, Mann K, Anderson B, Barnett BM, Centeno A, Naismith L, Prideaux D, Spencer J, Tullo E, Viggiano T, Ward H, Dolmans D. A systematic review of faculty development initiatives designed to enhance teaching effectiveness: A 10-year update: BEME Guide No. 40. Med Teach. 2016;38(8):769-786'
+  doi: 10.1080/0142159X.2016.1181851
+  pmid: '27420193'
+  pmcid: null
+  license_note: © Taylor & Francis（Medical Teacher、CC表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-10'
+    by: claude-code
+    change: 取り込み：raw/ME_FD_supplement_ME127.md の出典マスター表から

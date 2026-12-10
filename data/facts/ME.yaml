@@ -4140,3 +4140,47 @@
   - date: '2026-12-08'
     by: claude-code
     change: 取り込み：raw/KQ1Ma_physician_ingest.md から（新形式。legal_basis・source_class は原本の値）
+- id: ME-127
+  domain: ME
+  subdomain: 教育管理
+  assertion:
+    plain_statement_ja: 医学教育における教員育成（FD）の取り組みについて、BEME Guide No. 8（2006年、対象は2002年までの文献）の10年アップデートにあたる系統的レビュー（BEME Guide No. 40、2016年）では、2002年から2012年に発表された111件の研究が選ばれた。参加者の満足度は引き続き高く、効果的な教育実践への自信・意欲・気づきの高まりが報告された。知識とスキルの獲得、自己申告による教育行動の変化も頻繁に報告された。観察で確かめられた行動の変化としては、教育実践の向上に加えて、新しい教育上の取り組みの開始、リーダーシップの役職への就任、学術的な成果の増加が具体的に挙げられた。組織レベルの変化は、このアップデートでもなお検討されることが少なかった。効果と関連する取り組みの特徴には、根拠に基づく教育設計、関連性の高い内容、体験型の学習、フィードバックと省察に加えて、新たに教育プロジェクト、意図的なコミュニティ形成、縦断的なプログラム設計、組織からの支援が挙げられた。著者らは今後の方向として、個人の教育力の向上を超えて対象を広げること、時間をかけて続くプログラム、職場での学習、コミュニティの育成、組織的支援の確保を挙げている。
+    condition:
+      region: 国際
+      対象: 教育者
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9000
+    source: 'Steinert Y, Mann K, Anderson B, Barnett BM, Centeno A, Naismith L, Prideaux D, Spencer J, Tullo E, Viggiano T, Ward H, Dolmans D. A systematic review of faculty development initiatives designed to enhance teaching effectiveness: A 10-year update: BEME Guide No. 40. Med Teach. 2016;38(8):769-786'
+    doi: 10.1080/0142159X.2016.1181851
+    pmid: '27420193'
+    pmcid: null
+    url: https://doi.org/10.1080/0142159X.2016.1181851
+    source_license: © Taylor & Francis（Medical Teacher、CC表示なし）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: null
+    id_check:
+      checked_at: '2026-12-10'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: '書誌と抄録は出版社ページ（Taylor & Francis）と PubMed（PMID: 27420193）で確認。全文は未入手のため、主張の確認範囲は抄録まで（既存 ME-017 と同じ扱い）。出版社ページに CC・オープンアクセスの表示はなく、SRC-5121（同じ誌の No. 8）と同じく権利留保として扱った。'
+  uncertainty: 数値（対象111件、対象期間2002〜2012年）は原著の抄録で確認した（全文は未確認で、本文の詳細な内訳は含んでいない）。既存の ME-017（BEME Guide No. 8、対象2002年まで）との違いは両論文の抄録の範囲で記載した。結論の文章の翻訳は転載せず、報告された効果と特徴の範囲を自作の文で記載した。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-10'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-10'
+    by: muse
+    change: 新規作成：ME-017（BEME Guide No. 8）の補強。BEME Guide No. 40（2016）の抄録（出版社ページ・PubMed）で書誌と内容を確認した。
+  - date: '2026-12-10'
+    by: claude-code
+    change: 取り込み：raw/ME_FD_supplement_ME127.md から（新形式。legal_basis・source_class は原本の値）
