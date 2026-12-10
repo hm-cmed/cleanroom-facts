@@ -2,7 +2,7 @@
 
 [← 一覧に戻る](README.md)　更新：2026-12-10
 
-全 19 件のうち、監修済み 0 件。
+全 20 件のうち、監修済み 0 件。
 
 ## 急性アルコール中毒
 
@@ -26,7 +26,17 @@
 - 出題基準：医学各論 ⅩⅢ-2-A-①（急性アルコール中毒、a）　コアカリ：PS-03-05-08 (id: Jkxnubw)；GE-04-01-06 (id: JkxpswA)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20TX-002&card_id=TX-002&version=e70d6f2c1b)　（版 `e70d6f2c1b`）
 
-**[ここまでの 2 件（TX-001〜TX-002）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20TX-001%E3%80%9CTX-002&cards=TX-001%200f9665af2f%0ATX-002%20e70d6f2c1b)**
+### TX-020　下書き（出典の照合前）
+
+> お酒のエタノールは、まずアセトアルデヒドに変わり、次に主にALDH2（アルデヒド脱水素酵素2）によって酢酸に分解される。ALDH2の働きが遺伝的に弱い人（不活性型のALDH2*2を持つ人）ではアセトアルデヒドが体内にたまり、飲酒により顔の紅潮・吐き気・動悸が起こる。これがフラッシング反応で、東アジア人（日本人・中国人・韓国人）の約36%にみられる。不快な反応のため、ALDH2*2のホモ型の人は多量の飲酒ができず、ヘテロ型でも飲酒を抑える方向に働くが、ヘテロ型では慣れて飲み続けられるようになることもある。
+
+- 条件：region: 東アジア／対象: ALDH2不活性型（ALDH2*2保有者）の飲酒者
+- 不確実性：全文は原典（PLoS Medicine、PMC2659709）で確認した。約36%は出典が示す東アジア人の概数である。反応が起こる飲酒量の下限（少量で起こることの定量）は出典に明記がないため、主張文では量を特定していない。無理な飲酒で嘔吐や窒息の危険が上乗せされる点と、アルコール依存のリスクが低いことの定量は、本出典では確認できないため主張に含めていない。ライセンスは原典表示が CC0（Public Domain declaration）である一方、出典マスター SRC-012 の license_note は「CC BY」と記載されており食い違う。source_class はどちらでも OPEN で変わらないが、マスター側の記載の訂正要否は登録時に確認すること。
+- 出典：Brooks PJ, Enoch M-A, Goldman D, Li T-K, Yokoyama A. The alcohol flushing response: an unrecognized risk factor for esophageal cancer from alcohol consumption. PLoS Med. 2009;6(3):e1000050　[DOI 10.1371/journal.pmed.1000050](https://doi.org/10.1371/journal.pmed.1000050)　[PMID 19320537](https://pubmed.ncbi.nlm.nih.gov/19320537/)（区分 OPEN）
+- 出題基準：医学各論 ⅩⅢ-2-A-①（急性アルコール中毒、a）　コアカリ：PS-03-05-08 (id: Jkxnubw)；GE-04-01-06 (id: JkxpswA)
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20TX-020&card_id=TX-020&version=e074f02dbd)　（版 `e074f02dbd`）
+
+**[ここまでの 3 件（TX-001〜TX-020）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20TX-001%E3%80%9CTX-020&cards=TX-001%200f9665af2f%0ATX-002%20e70d6f2c1b%0ATX-020%20e074f02dbd)**
 
 ---
 

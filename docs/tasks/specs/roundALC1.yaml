@@ -1,0 +1,12 @@
+# 受け入れ検査の仕様。動画 ALC_001 の補強カード（フラッシング反応）
+round: ALC1
+name: フラッシング反応（ALDH2）の補強
+id_start:
+  "TX": 20
+src_range:
+- 9001
+- 9099
+target_cards:
+- 1
+- 3
+targets: []

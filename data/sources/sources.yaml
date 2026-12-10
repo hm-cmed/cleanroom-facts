@@ -177,9 +177,9 @@
   title: Brooks PJ, Alcohol flushing response
   citation: PLoS Med 2009, DOI 10.1371/journal.pmed.1000050
   doi: 10.1371/journal.pmed.1000050
-  pmid: null
-  pmcid: null
-  license_note: CC BY
+  pmid: '19320537'
+  pmcid: PMC2659709
+  license_note: CC0（Creative Commons Public Domain declaration。PMC の license 表示で確認、2026-12-11）
   legacy_basis_tag: A
   legal_basis: B
   source_class: OPEN
@@ -187,6 +187,10 @@
   - date: '2026-10-12'
     by: claude-code
     change: 取り込み：raw/01b_esophagus_v2.md の SRC表 SRC-12 から（IDを3桁に正規化、basis_tag A を CLAUDE.md 2-3 第1回規則で変換）
+  - date: '2026-12-11'
+    by: claude-code
+    change: PubMed・PMC の API で確認し、pmid・pmcid を補完。license_note を CC BY から CC0 に訂正（原典の表示は Creative Commons Public Domain declaration）。source_class は OPEN のまま
+
 - id: SRC-013
   legacy_id: SRC-13
   title: Lewis SJ, ALDH2メタ解析
