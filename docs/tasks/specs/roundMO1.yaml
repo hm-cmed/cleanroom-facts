@@ -1,0 +1,13 @@
+# 受け入れ検査の仕様。依頼文は docs/tasks/round_MO1_request.md
+round: MO1
+name: 関節の動きと筋のアニメーションアプリ用の事実票
+id_start:
+  "KN": 5
+  "HB": 5
+src_range:
+- 9100
+- 9299
+target_cards:
+- 20
+- 50
+targets: []
