@@ -190,7 +190,6 @@
   - date: '2026-12-11'
     by: claude-code
     change: PubMed・PMC の API で確認し、pmid・pmcid を補完。license_note を CC BY から CC0 に訂正（原典の表示は Creative Commons Public Domain declaration）。source_class は OPEN のまま
-
 - id: SRC-013
   legacy_id: SRC-13
   title: Lewis SJ, ALDH2メタ解析
@@ -57744,3 +57743,33 @@
   - date: '2026-12-10'
     by: claude-code
     change: 取り込み：raw/ME_FD_supplement_ME127.md の出典マスター表から
+- id: SRC-9001
+  legacy_id: null
+  title: Wald NJ, Morris JK. Two under-recognized limitations of number needed to treat. Int J Epidemiol. 2020;49(2):359-360
+  citation: Wald NJ, Morris JK. Two under-recognized limitations of number needed to treat. Int J Epidemiol. 2020;49(2):359-360
+  doi: 10.1093/ije/dyz267
+  pmid: '31965151'
+  pmcid: null
+  license_note: © The Author(s) 2020; all rights reserved（原典の表示、CC表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-11'
+    by: claude-code
+    change: 取り込み：raw/EB030_031_NNT_supplement.md の出典マスター表から
+- id: SRC-9002
+  legacy_id: null
+  title: 'Murad MH, Falck-Ytter Y, Ramachandran N, Davitkov P, Morgan RL. The number needed to treat: it is time to bow out gracefully. J Clin Epidemiol. 2025;187:111924'
+  citation: 'Murad MH, Falck-Ytter Y, Ramachandran N, Davitkov P, Morgan RL. The number needed to treat: it is time to bow out gracefully. J Clin Epidemiol. 2025;187:111924'
+  doi: 10.1016/j.jclinepi.2025.111924
+  pmid: '40782977'
+  pmcid: null
+  license_note: Copyright © 2025 Elsevier Inc. All rights reserved.（PubMed の表示）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-11'
+    by: claude-code
+    change: 取り込み：raw/EB030_031_NNT_supplement.md の出典マスター表から

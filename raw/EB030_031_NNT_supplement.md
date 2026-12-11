@@ -13,8 +13,8 @@
 
 | SRC | 出典 | DOI | PMID | ライセンス表示 | legal_basis | source_class | 使うカード |
 |---|---|---|---|---|---|---|---|
-| SRC-9001（仮） | Wald NJ, Morris JK. Two under-recognized limitations of number needed to treat. Int J Epidemiol. 2020;49(2):359-360 | 10.1093/ije/dyz267 | 31965151 | © The Author(s) 2020; all rights reserved（原典の表示、CC表示なし） | B | RESTRICTED | EB-030 |
-| SRC-9002（仮） | Murad MH, Falck-Ytter Y, Ramachandran N, Davitkov P, Morgan RL. The number needed to treat: it is time to bow out gracefully. J Clin Epidemiol. 2025;187:111924 | 10.1016/j.jclinepi.2025.111924 | 40782977 | Copyright © 2025 Elsevier Inc. All rights reserved.（PubMed の表示） | B | RESTRICTED | EB-031 |
+| SRC-9001 | Wald NJ, Morris JK. Two under-recognized limitations of number needed to treat. Int J Epidemiol. 2020;49(2):359-360 | 10.1093/ije/dyz267 | 31965151 | © The Author(s) 2020; all rights reserved（原典の表示、CC表示なし） | B | RESTRICTED | EB-030 |
+| SRC-9002 | Murad MH, Falck-Ytter Y, Ramachandran N, Davitkov P, Morgan RL. The number needed to treat: it is time to bow out gracefully. J Clin Epidemiol. 2025;187:111924 | 10.1016/j.jclinepi.2025.111924 | 40782977 | Copyright © 2025 Elsevier Inc. All rights reserved.（PubMed の表示） | B | RESTRICTED | EB-031 |
 
 ## 2. 事実カード（YAML）
 

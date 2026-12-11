@@ -2,7 +2,7 @@
 
 [← 一覧に戻る](README.md)　更新：2026-12-11
 
-全 29 件のうち、監修済み 0 件。
+全 31 件のうち、監修済み 0 件。
 
 ## EBMの基礎
 
@@ -87,7 +87,29 @@
 - 出典：Greenland S, Senn SJ, Rothman KJ, Carlin JB, Poole C, Goodman SN, Altman DG. Statistical tests, P values, confidence intervals, and power: a guide to misinterpretations. Eur J Epidemiol. 2016;31(4):337-350　[DOI 10.1007/s10654-016-0149-3](https://doi.org/10.1007/s10654-016-0149-3)　[PMID 27209009](https://pubmed.ncbi.nlm.nih.gov/27209009/)（区分 OPEN）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-029&card_id=EB-029&version=5ea53862e8)　（版 `5ea53862e8`）
 
-**[ここまでの 9 件（EB-001〜EB-029）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20EB-001%E3%80%9CEB-029&cards=EB-001%2073af06a0c9%0AEB-002%208776a93afa%0AEB-003%2080e21e1da2%0AEB-015%2081a23ee082%0AEB-016%20bff5eb83b0%0AEB-017%20d4c34064a9%0AEB-018%20fb94ba4385%0AEB-019%20fefabb2bd7%0AEB-029%205ea53862e8)**
+### EB-030　下書き（出典の照合前）
+
+> NNT（治療必要数）には見落とされがちな限界が2つある。1つ目は、評価する期間に強く依存することである。たとえば1年間でイベント割合が治療群5%・対照群10%ならNNTは20だが、同じ相対リスク減少50%のまま5年間で25%対50%になればNNTは4になり、期間を明示しないNNTは意味を持たない。2つ目は、NNTのもとになる絶対リスク減少が「イベントを避けられた人」と「まったく利益のない人」の二分を前提にしていることである。実際には、慢性疾患の予防では多くの人でイベントの発症が遅れる形で利益が生じており、発症を遅らせて得られた「イベントのない生存年数」はNNTでは数えられない。そのため、短い期間のNNTだけを見ると、予防的治療の利益を大きく過小評価することがある。
+
+- 条件：region: 国際／対象: 医療者
+- 不確実性：全文は原典（Oxford Academic、2020年1月21日オンライン公開）で確認した。数値例（1年で20、5年で4、相対リスク減少はいずれも50%）は出典の仮定例であり、実在の治療の実測値ではない。代替指標として出典が提案する「生涯で何らかの利益を受ける人の割合」と「その人たちの平均の、イベントなしで得られる生存年数」は、生命表解析による推定を前提とする提案であり、標準的な報告様式として確立したものではないため、主張文では提案として書いていない。PMID は登録時に PubMed で照合し 31965151 と確認した（2026-12-11）。
+- 出典：Wald NJ, Morris JK. Two under-recognized limitations of number needed to treat. Int J Epidemiol. 2020;49(2):359-360　[DOI 10.1093/ije/dyz267](https://doi.org/10.1093/ije/dyz267)　[PMID 31965151](https://pubmed.ncbi.nlm.nih.gov/31965151/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-030&card_id=EB-030&version=1848ede1e3)　（版 `1848ede1e3`）
+
+**[ここまでの 10 件（EB-001〜EB-030）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20EB-001%E3%80%9CEB-030&cards=EB-001%2073af06a0c9%0AEB-002%208776a93afa%0AEB-003%2080e21e1da2%0AEB-015%2081a23ee082%0AEB-016%20bff5eb83b0%0AEB-017%20d4c34064a9%0AEB-018%20fb94ba4385%0AEB-019%20fefabb2bd7%0AEB-029%205ea53862e8%0AEB-030%201848ede1e3)**
+
+---
+
+### EB-031　下書き（出典の照合前）
+
+> NNTは分かりやすい絶対効果の指標だが、ガイドライン作成・政策決定・医療技術評価のような意思決定の場面では使うのをやめるべきだ、という提案が2025年に出されている。理由は2つある。1つ目は、絶対リスク差の信頼区間が「差なし」を含む場合、NNTの信頼区間は無限大を挟んで分断され、利益側と害側にまたがる解釈しにくい形になることである。2つ目は、複数のアウトカムで利益と害を比べるとき、NNTの尺度では比較が複雑になることである。意思決定では、NNTではなく絶対リスク差そのもの（たとえば1000人あたり何件の差か）を使う方が適切だとされる。
+
+- 条件：region: 国際／対象: 医療者
+- 不確実性：全文は購読制で届かなかったため、主張は抄録（PubMed収載）で確認できる範囲に限った。「1000人あたり何件」という表し方は絶対リスク差の一般的な提示形式であり、出典抄録の文言そのものではない。著者らはGRADEの関係者を含むが、本論文はGRADE Working Groupの公式ガイダンスではなく、著者らの提案（proposal）である。ライセンスは登録時に PubMed の表示（Elsevier の権利留保）で確認し、RESTRICTED とした。
+- 出典：Murad MH, Falck-Ytter Y, Ramachandran N, Davitkov P, Morgan RL. The number needed to treat: it is time to bow out gracefully. J Clin Epidemiol. 2025;187:111924　[DOI 10.1016/j.jclinepi.2025.111924](https://doi.org/10.1016/j.jclinepi.2025.111924)　[PMID 40782977](https://pubmed.ncbi.nlm.nih.gov/40782977/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-031&card_id=EB-031&version=cc3784b043)　（版 `cc3784b043`）
+
+**[ここまでの 1 件（EB-031）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20EB-031&cards=EB-031%20cc3784b043)**
 
 ---
 

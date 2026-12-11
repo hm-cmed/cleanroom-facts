@@ -1016,3 +1016,73 @@
   - date: '2026-12-10'
     by: claude-code
     change: 取り込み：raw/EB029_supplement.md から（新形式。legal_basis・source_class は原本の値）
+- id: EB-030
+  domain: EB
+  subdomain: EBMの基礎
+  assertion:
+    plain_statement_ja: NNT（治療必要数）には見落とされがちな限界が2つある。1つ目は、評価する期間に強く依存することである。たとえば1年間でイベント割合が治療群5%・対照群10%ならNNTは20だが、同じ相対リスク減少50%のまま5年間で25%対50%になればNNTは4になり、期間を明示しないNNTは意味を持たない。2つ目は、NNTのもとになる絶対リスク減少が「イベントを避けられた人」と「まったく利益のない人」の二分を前提にしていることである。実際には、慢性疾患の予防では多くの人でイベントの発症が遅れる形で利益が生じており、発症を遅らせて得られた「イベントのない生存年数」はNNTでは数えられない。そのため、短い期間のNNTだけを見ると、予防的治療の利益を大きく過小評価することがある。
+    condition:
+      region: 国際
+      対象: 医療者
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9001
+    source: Wald NJ, Morris JK. Two under-recognized limitations of number needed to treat. Int J Epidemiol. 2020;49(2):359-360
+    doi: 10.1093/ije/dyz267
+    pmid: '31965151'
+    pmcid: null
+    url: https://doi.org/10.1093/ije/dyz267
+    source_license: © The Author(s) 2020; all rights reserved. Published by Oxford University Press（原典の表示、CC表示なし）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: NNTの定義と信頼区間の扱いは既存カード EB-016（Cook & Sackett 1995、裏づけ Altman 1998）で担われており、本カードは期間依存の具体例と「発症を遅らせる利益を数え落とす」限界を補う
+  uncertainty: 全文は原典（Oxford Academic、2020年1月21日オンライン公開）で確認した。数値例（1年で20、5年で4、相対リスク減少はいずれも50%）は出典の仮定例であり、実在の治療の実測値ではない。代替指標として出典が提案する「生涯で何らかの利益を受ける人の割合」と「その人たちの平均の、イベントなしで得られる生存年数」は、生命表解析による推定を前提とする提案であり、標準的な報告様式として確立したものではないため、主張文では提案として書いていない。PMID は登録時に PubMed で照合し 31965151 と確認した（2026-12-11）。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-11'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-11'
+    by: claude-code
+    change: 取り込み：raw/EB030_031_NNT_supplement.md から（新形式。legal_basis・source_class は原本の値）
+- id: EB-031
+  domain: EB
+  subdomain: EBMの基礎
+  assertion:
+    plain_statement_ja: NNTは分かりやすい絶対効果の指標だが、ガイドライン作成・政策決定・医療技術評価のような意思決定の場面では使うのをやめるべきだ、という提案が2025年に出されている。理由は2つある。1つ目は、絶対リスク差の信頼区間が「差なし」を含む場合、NNTの信頼区間は無限大を挟んで分断され、利益側と害側にまたがる解釈しにくい形になることである。2つ目は、複数のアウトカムで利益と害を比べるとき、NNTの尺度では比較が複雑になることである。意思決定では、NNTではなく絶対リスク差そのもの（たとえば1000人あたり何件の差か）を使う方が適切だとされる。
+    condition:
+      region: 国際
+      対象: 医療者
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9002
+    source: 'Murad MH, Falck-Ytter Y, Ramachandran N, Davitkov P, Morgan RL. The number needed to treat: it is time to bow out gracefully. J Clin Epidemiol. 2025;187:111924'
+    doi: 10.1016/j.jclinepi.2025.111924
+    pmid: '40782977'
+    pmcid: null
+    url: https://doi.org/10.1016/j.jclinepi.2025.111924
+    source_license: Copyright © 2025 Elsevier Inc. All rights reserved.（PubMed の表示、2026-12-11 登録時に確認）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: 信頼区間が無限大を挟む形になることは既存カード EB-016（Altman 1998 の裏づけ）でも扱われており、本カードはそれを意思決定の場面での使用中止提案として位置づけ直す2025年の議論を補う
+  uncertainty: 全文は購読制で届かなかったため、主張は抄録（PubMed収載）で確認できる範囲に限った。「1000人あたり何件」という表し方は絶対リスク差の一般的な提示形式であり、出典抄録の文言そのものではない。著者らはGRADEの関係者を含むが、本論文はGRADE Working Groupの公式ガイダンスではなく、著者らの提案（proposal）である。ライセンスは登録時に PubMed の表示（Elsevier の権利留保）で確認し、RESTRICTED とした。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-11'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-11'
+    by: claude-code
+    change: 取り込み：raw/EB030_031_NNT_supplement.md から（新形式。legal_basis・source_class は原本の値）
