@@ -1,0 +1,12 @@
+# 受け入れ検査の仕様。動画 EB_005（NNT）の補強カード
+round: NNT1
+name: NNT の限界の補強
+id_start:
+  "EB": 30
+src_range:
+- 9001
+- 9099
+target_cards:
+- 1
+- 3
+targets: []
