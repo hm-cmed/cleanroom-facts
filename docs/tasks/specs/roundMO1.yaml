@@ -1,4 +1,4 @@
-# 受け入れ検査の仕様。依頼文は docs/tasks/round_MO1_request.md
+# 受け入れ検査の仕様。依頼文は docs/tasks/round_MO1_request.md、分担は round_MO1_division_request.md（部品ごとの番号区間は分担の依頼文の表）
 round: MO1
 name: 関節の動きと筋のアニメーションアプリ用の事実票
 id_start:
