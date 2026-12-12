@@ -57773,3 +57773,93 @@
   - date: '2026-12-11'
     by: claude-code
     change: 取り込み：raw/EB030_031_NNT_supplement.md の出典マスター表から
+- id: SRC-9140
+  legacy_id: null
+  title: 'Gray H (Lewis WH, ed.). Anatomy of the Human Body. 20th ed. Philadelphia: Lea & Febiger; 1918. Section IV Myology, 7. The Fascia and Muscles of the Upper Extremity（7a 脊柱と上肢を結ぶ筋、7b 胸壁の前外側と上肢を結ぶ筋、7c 肩の筋と筋膜）。Internet Archive: https://archive.org/details/anatomyofhumanbo1918gray'
+  citation: 'Gray H (Lewis WH, ed.). Anatomy of the Human Body. 20th ed. Philadelphia: Lea & Febiger; 1918. Section IV Myology, 7. The Fascia and Muscles of the Upper Extremity（7a 脊柱と上肢を結ぶ筋、7b 胸壁の前外側と上肢を結ぶ筋、7c 肩の筋と筋膜）。Internet Archive: https://archive.org/details/anatomyofhumanbo1918gray'
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: パブリックドメイン（米国1918年刊。Internet Archive のメタデータに権利の記載なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-12'
+    by: claude-code
+    change: 取り込み：raw/MO1_P3_shoulder.md の出典マスター表から
+- id: SRC-9141
+  legacy_id: null
+  title: Muscle Atlas（Upper Extremity の各筋のページ）. Department of Radiology, University of Washington. https://rad.uw.edu/muscle-atlas/
+  citation: Muscle Atlas（Upper Extremity の各筋のページ）. Department of Radiology, University of Washington. https://rad.uw.edu/muscle-atlas/
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 図は © 1997 University of Washington（書面の許可なく複製不可）、サイトは © University of Washington。CC 表示なし
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-12'
+    by: claude-code
+    change: 取り込み：raw/MO1_P3_shoulder.md の出典マスター表から
+- id: SRC-9142
+  legacy_id: null
+  title: 'Anatomy Tables: Muscles of the Upper Limb. Department of Neurobiology and Developmental Sciences, University of Arkansas for Medical Sciences（Tank PW 編。一部は Gest TR, Schlesinger J. MedCharts Anatomy. ILOC; 1995 に基づく）. https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/muscle-tables/muscles-of-the-upper-limb/'
+  citation: 'Anatomy Tables: Muscles of the Upper Limb. Department of Neurobiology and Developmental Sciences, University of Arkansas for Medical Sciences（Tank PW 編。一部は Gest TR, Schlesinger J. MedCharts Anatomy. ILOC; 1995 に基づく）. https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/muscle-tables/muscles-of-the-upper-limb/'
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: Copyright Department of Neurobiology and Developmental Sciences, UAMS。Unauthorized use is prohibited。CC 表示なし
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-12'
+    by: claude-code
+    change: 取り込み：raw/MO1_P3_shoulder.md の出典マスター表から
+- id: SRC-9143
+  legacy_id: null
+  title: 'Betts JG, Young KA, Wise JA, et al. Anatomy and Physiology 2e. Section 11.5 Muscles of the Pectoral Girdle and Upper Limbs. Houston (TX): OpenStax, Rice University; 2022. https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs'
+  citation: 'Betts JG, Young KA, Wise JA, et al. Anatomy and Physiology 2e. Section 11.5 Muscles of the Pectoral Girdle and Upper Limbs. Houston (TX): OpenStax, Rice University; 2022. https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs'
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: CC BY-NC-SA 4.0（同書の Preface の表示で確認）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-12'
+    by: claude-code
+    change: 取り込み：raw/MO1_P3_shoulder.md の出典マスター表から
+- id: SRC-9144
+  legacy_id: null
+  title: 'La Rose J, Madrazo-Ibarra A, Varacallo MA. Anatomy, Rotator Cuff. StatPearls. Treasure Island (FL): StatPearls Publishing; 2026年6月18日更新. NBK441844. https://www.ncbi.nlm.nih.gov/books/NBK441844/'
+  citation: 'La Rose J, Madrazo-Ibarra A, Varacallo MA. Anatomy, Rotator Cuff. StatPearls. Treasure Island (FL): StatPearls Publishing; 2026年6月18日更新. NBK441844. https://www.ncbi.nlm.nih.gov/books/NBK441844/'
+  doi: null
+  pmid: '28722874'
+  pmcid: null
+  license_note: CC BY-NC-ND 4.0
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-12'
+    by: claude-code
+    change: 取り込み：raw/MO1_P3_shoulder.md の出典マスター表から
+- id: SRC-9145
+  legacy_id: null
+  title: 'Lung K, St Lucia K, Lui F. Anatomy, Thorax, Serratus Anterior Muscles. StatPearls. Treasure Island (FL): StatPearls Publishing; 2024年9月10日更新. NBK531457. https://www.ncbi.nlm.nih.gov/books/NBK531457/'
+  citation: 'Lung K, St Lucia K, Lui F. Anatomy, Thorax, Serratus Anterior Muscles. StatPearls. Treasure Island (FL): StatPearls Publishing; 2024年9月10日更新. NBK531457. https://www.ncbi.nlm.nih.gov/books/NBK531457/'
+  doi: null
+  pmid: '30285352'
+  pmcid: null
+  license_note: CC BY-NC-ND 4.0
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-12'
+    by: claude-code
+    change: 取り込み：raw/MO1_P3_shoulder.md の出典マスター表から
