@@ -1,8 +1,8 @@
 # ME 医療者教育（卒前・卒後の養成制度、評価、教育手法、プロフェッショナリズム・安全・連携、教員と学習者） の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-11
+[← 一覧に戻る](README.md)　更新：2026-12-15
 
-全 116 件のうち、監修済み 0 件。
+全 124 件のうち、監修済み 0 件。
 
 ## コースディベロップメント
 
@@ -672,7 +672,43 @@
 - 出典：Cruess RL, Cruess SR, Steinert Y. Amending Miller's Pyramid to Include Professional Identity Formation. Acad Med. 2016;91(2):180-185　[DOI 10.1097/ACM.0000000000000913](https://doi.org/10.1097/ACM.0000000000000913)　[PMID 26332429](https://pubmed.ncbi.nlm.nih.gov/26332429/)（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-124&card_id=ME-124&version=35daea641a)　（版 `35daea641a`）
 
-**[ここまでの 6 件（ME-086〜ME-124）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20ME-086%E3%80%9CME-124&cards=ME-086%200a08466ce3%0AME-089%200ac73b7e1b%0AME-090%200c51a5a165%0AME-093%206ccb0af206%0AME-105%202c407e8705%0AME-124%2035daea641a)**
+### ME-134　下書き（出典の照合前）
+
+> 卒後医学教育におけるポートフォリオ利用の系統的スコーピングレビュー（2023年）では、12,313件の抄録から76件の全文論文が対象となった。ポートフォリオは、時間・学習者・文脈に応じた小さな能力単位であるマイクロコンピテンシーを捉え、知識・技能・態度を評価する助けになるとされた。一方で、内容・質・構造のばらつきが、異なる場面での活用と効果を弱める要因として挙げられた。著者らは開発・実施・改善の3段階からなる6ステップの枠組みを提案した。
+
+- 条件：region: 国際／対象: 教育者
+- 不確実性：対象文献は2000年から2019年までの公表物で、レビュー自体の公表は2023年。 登録時（2026-12-16）に PubMed・原典で書誌とライセンスを照合した。
+- 出典：Lim AJS, Hong DZ, Pisupati A, Ong YT, Yeo JYH, Chong EJX, Koh YZ, Wang M, Tan R, Koh KK, Ting JJQ, Lam BKY, Chiam M, Lee ASI, Chin AMC, Fong W, Wijaya L, Tan LHS, Krishna LKR. Portfolio use in postgraduate medical education: a systematic scoping review. Postgrad Med J. 2023;99(1174):913-927　[DOI 10.1093/postmj/qgac007](https://doi.org/10.1093/postmj/qgac007)　[PMID 36961214](https://pubmed.ncbi.nlm.nih.gov/36961214/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-134&card_id=ME-134&version=d166fb1150)　（版 `d166fb1150`）
+
+### ME-135　下書き（出典の照合前）
+
+> コンピテンシー基盤型医学教育でポートフォリオとメンター制度を統合した2025年の実践報告では、成功の条件として、参加者への研修と支援、導入時期の適切さ、ポートフォリオ内容とメンター面談の進め方の標準化、利用者の使いやすさ、無理のない日程、省察の要素を重視することが挙げられた。内容の標準化、メンターに要する時間の最適化、評価中心の教育の枠組みの中でポートフォリオの価値を保つことが課題とされた。
+
+- 条件：region: 国際／対象: 教育者
+- 不確実性：単一施設の実践報告と文献検討に基づく。 登録時（2026-12-16）に PubMed・原典で書誌とライセンスを照合した。
+- 出典：Shadan M, Shalaby RH, Ziganshina A, Ahmed S. Integrating portfolio and mentorship in competency-based medical education: a Middle East experience. BMC Med Educ. 2025;25(1):36　[DOI 10.1186/s12909-024-06553-1](https://doi.org/10.1186/s12909-024-06553-1)　[PMID 39780167](https://pubmed.ncbi.nlm.nih.gov/39780167/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-135&card_id=ME-135&version=b0eca67e9d)　（版 `b0eca67e9d`）
+
+### ME-136　下書き（出典の照合前）
+
+> 日本の全国規模の電子ポートフォリオEPOC2は約800の臨床研修病院で使われている。2020年4月から2022年3月に研修した7,671人の初期研修医を対象とした縦断研究（2025年）では、評価項目ごとに成長の軌跡が6つの群に分かれ、項目の内容によって伸び方が異なることが示された。全国で統一した指標により、臨床教育の成果を国全体で分析できることが利点とされた。
+
+- 条件：region: 日本／対象: 初期研修医・教育者
+- 不確実性：自己評価と指導医評価に基づく形成的評価の軌跡であり、ポートフォリオ自体の効果を検証した研究ではない。 登録時（2026-12-16）に PubMed・原典で書誌とライセンスを照合した。
+- 出典：Nawa N, Okada E, Akaishi Y, Kashimada A, Okada H, Okuhara T, Kiuchi T, Takahashi M, Ohde S, Fukui T, Tanaka Y, Yamawaki M. Analysis of the growth trajectories of junior residents in Japan: a longitudinal cohort study using data from a nationwide e-portfolio system (EPOC2). BMJ Open. 2025;15(1):e087625　[DOI 10.1136/bmjopen-2024-087625](https://doi.org/10.1136/bmjopen-2024-087625)　[PMID 39819923](https://pubmed.ncbi.nlm.nih.gov/39819923/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-136&card_id=ME-136&version=68f7e7b3ba)　（版 `68f7e7b3ba`）
+
+### ME-137　下書き（出典の照合前）
+
+> 生成AIの時代に省察的記述が総括的評価として妥当かを検討した2026年のスコーピングレビューでは、18件の公表物が対象となった。無料の生成AIチャットボットでも高い学術水準の省察文を作成でき、人にもソフトウェアにも検出が難しいことが示された。一方で、生成AIは足場かけや対話相手として省察の過程を支え、評価の再設計にも使える可能性が挙げられた。著者らは、非同期の省察的記述は生成AIの存在下では総括的評価として脆弱だと結論づけた。
+
+- 条件：region: 国際／対象: 教育者
+- 不確実性：省察的記述全般のレビューであり、ポートフォリオ評価そのものの検証ではない。 登録時（2026-12-16）に PubMed・原典で書誌とライセンスを照合した。
+- 出典：Furzer E, Newton PM. Is reflective writing a valid summative assessment in the era of GenAI? A scoping review. Med Teach. 2026;48(11):1992-2005　[DOI 10.1080/0142159X.2026.2658172](https://doi.org/10.1080/0142159X.2026.2658172)　[PMID 42130240](https://pubmed.ncbi.nlm.nih.gov/42130240/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-137&card_id=ME-137&version=eca9c1e99a)　（版 `eca9c1e99a`）
+
+**[ここまでの 10 件（ME-086〜ME-137）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20ME-086%E3%80%9CME-137&cards=ME-086%200a08466ce3%0AME-089%200ac73b7e1b%0AME-090%200c51a5a165%0AME-093%206ccb0af206%0AME-105%202c407e8705%0AME-124%2035daea641a%0AME-134%20d166fb1150%0AME-135%20b0eca67e9d%0AME-136%2068f7e7b3ba%0AME-137%20eca9c1e99a)**
 
 ---
 
@@ -1133,6 +1169,48 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-126&card_id=ME-126&version=785a2d4288)　（版 `785a2d4288`）
 
 **[ここまでの 1 件（ME-126）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20ME-126&cards=ME-126%20785a2d4288)**
+
+---
+
+## 医療者教育
+
+### ME-128　下書き（出典の照合前）
+
+> 医師の燃え尽きへの介入の効果を、無作為化試験だけに絞って統合した2024年の系統的レビュー・メタ解析（2023年1月までの検索、38件）では、介入群と対照群の差は、情緒的消耗スコアで平均マイナス1.11ポイント（95%信頼区間マイナス2.14〜マイナス0.09、20件）、脱人格化スコアで平均マイナス0.32ポイント（マイナス0.63〜マイナス0.01、17件）にとどまった。個人的達成感の差は平均プラス1.11ポイントだったが、信頼区間は差なしを含んでいた。著者らは、数値上の改善が臨床的に意味のある燃え尽きの変化につながるかは疑わしく、追跡期間の短さ、評価の偏り、介入効果のばらつきから、燃え尽きの原因のより細かな理解が必要だと結論している。
+
+- 条件：region: 国際／対象: 医師・研修医・その他の医療者
+- 不確実性：主張は抄録（PubMed収載）で確認できる範囲に限った。対象は医師だけでなく研修医とその他の医療者を含み、38件中31件がMaslach Burnout Inventoryを用いていた。異質性は情緒的消耗でI2 74.5%、脱人格化で54.2%と大きい。West 2016の前後比較中心の低下幅と単純比較はできない（設計と estimand が異なる）。 登録時（2026-12-16）に PubMed・原典で書誌とライセンスを照合した。
+- 出典：Haslam A, Tuia J, Miller SL, Prasad V. Systematic Review and Meta-Analysis of Randomized Trials Testing Interventions to Reduce Physician Burnout. Am J Med. 2024;137(3):249-257.e1　[DOI 10.1016/j.amjmed.2023.10.003](https://doi.org/10.1016/j.amjmed.2023.10.003)　[PMID 37890569](https://pubmed.ncbi.nlm.nih.gov/37890569/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-128&card_id=ME-128&version=2eb554d804)　（版 `2eb554d804`）
+
+### ME-129　下書き（出典の照合前）
+
+> 2022年にNational Academy of Medicineが公表したNational Plan for Health Workforce Well-Beingは、医療者の燃え尽きをシステムの問題と位置づけ、個人の努力に委ねず、医療機関・政府・支払者・教育機関など複数主体の集団行動で取り組むことを求めている。優先領域は7つで、（1）前向きな職場・学習環境と文化の創出と維持、（2）測定・評価・戦略・研究への投資、（3）精神的健康の支援と偏見の解消、（4）日常業務の規制・法令・方針上の障壁への対処、（5）効果的なテクノロジー手段の活用、（6）ウェルビーイングを長期的な価値として制度化すること、（7）多様で包摂的な医療人材の確保と定着である。投資は複数の水準から行われるべきだとされている。
+
+- 条件：region: 米国／対象: 医療者全般
+- 不確実性：本計画は米国の医療制度を前提とした提言文書であり、介入効果を検証した研究ではない。優先領域の列挙は公式発表ページの記載に基づく。日本へのそのままの適用はできない。DOIは確認できなかったため null とし、登録時に再照合すること。 登録時（2026-12-16）に PubMed・原典で書誌とライセンスを照合した。
+- 出典：National Academy of Medicine. National Plan for Health Workforce Well-Being. 2022　[リンク](https://nam.edu/news-and-insights/national-academy-of-medicine-publishes-national-plan-for-health-workforce-well-being-and-calls-for-collective-movement-to-address-burnout-crisis/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-129&card_id=ME-129&version=6c58c8d280)　（版 `6c58c8d280`）
+
+### ME-131　下書き（出典の照合前）
+
+> 2026年度の専攻医採用は9,998人で、専門研修が開始された2018年度の8,410人から増え、2018〜2026年度の中で最も多い。専攻医採用実績数は2018年8,410人、2019年8,615人、2020年9,082人、2021年9,183人、2022年9,448人、2023年9,325人、2024年9,454人、2025年9,762人、2026年9,998人と推移している。
+
+- 条件：region: 日本／対象: 医師・専攻医
+- 不確実性：数値は資料中の「専攻医採用実績数 診療科別一覧表（令和8年3月2日時点 確定値）」の合計で確認した。「過去最多」は2018〜2026年度の範囲内での最大を指す。 登録時（2026-12-16）に PubMed・原典で書誌とライセンスを照合した。
+- 出典：厚生労働省. 令和8年度第1回 医道審議会医師分科会医師専門研修部会 資料1「令和8年度の専攻医採用と令和9年度の専攻医募集について」. 2026年7月15日　[リンク](https://www.mhlw.go.jp/content/10803000/001723771.pdf)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-131&card_id=ME-131&version=1301b822ac)　（版 `1301b822ac`）
+
+### ME-133　下書き（出典の照合前）
+
+> 2026年度の専攻医募集のシーリングは算出方法が見直され、通常プログラムの定員は当該診療科の全国専攻医採用数と都道府県人口を加味して算出されるようになった。あわせて、大学病院等の基幹病院から地域へ指導医を派遣した実績がある場合、その実績に応じて通常プログラムの定員数を増加させる仕組みが導入された。
+
+- 条件：region: 日本／対象: 医師・専攻医
+- 不確実性：見直しはパイロット的な実施として始まったもので、恒常的な制度として確定したとは言わない。指導医派遣による定員加算には上限がある。 登録時（2026-12-16）に PubMed・原典で書誌とライセンスを照合した。 ME-131 と同じ資料のため出典番号を共通化した。
+- 出典：厚生労働省. 令和8年度第1回 医道審議会医師分科会医師専門研修部会 資料1「令和8年度の専攻医採用と令和9年度の専攻医募集について」. 2026年7月15日　[リンク](https://www.mhlw.go.jp/content/10803000/001723771.pdf)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-133&card_id=ME-133&version=b79af60516)　（版 `b79af60516`）
+
+**[ここまでの 4 件（ME-128〜ME-133）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20ME-128%E3%80%9CME-133&cards=ME-128%202eb554d804%0AME-129%206c58c8d280%0AME-131%201301b822ac%0AME-133%20b79af60516)**
 
 ---
 

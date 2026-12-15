@@ -1,0 +1,13 @@
+# 受け入れ検査の仕様。動画補強カード（2026-12-16 納品分）
+round: VS1216
+name: 動画補強カード（ME_019・ME_020・ME_022・EB_006・EB_007）
+id_start:
+  "ME": 128
+  "EB": 32
+src_range:
+- 9003
+- 9306
+target_cards:
+- 1
+- 20
+targets: []

@@ -57773,3 +57773,183 @@
   - date: '2026-12-11'
     by: claude-code
     change: 取り込み：raw/EB030_031_NNT_supplement.md の出典マスター表から
+- id: SRC-9003
+  legacy_id: null
+  title: Morgan DJ, Pineles L, Owczarzak J, Magder L, Scherer L, Brown JP, Pfeiffer C, Terndrup C, Leykum L, Feldstein D, Foy A, Stevens D, Koch C, Masnick M, Weisenberg S, Korenstein D. Accuracy of Practitioner Estimates of Probability of Diagnosis Before and After Testing. JAMA Intern Med. 2021;181(6):747-755
+  citation: Morgan DJ, Pineles L, Owczarzak J, Magder L, Scherer L, Brown JP, Pfeiffer C, Terndrup C, Leykum L, Feldstein D, Foy A, Stevens D, Koch C, Masnick M, Weisenberg S, Korenstein D. Accuracy of Practitioner Estimates of Probability of Diagnosis Before and After Testing. JAMA Intern Med. 2021;181(6):747-755
+  doi: 10.1001/jamainternmed.2021.0269
+  pmid: '33818595'
+  pmcid: null
+  license_note: Copyright 2021 Morgan DJ et al. CC BY 4.0（PMC の表示、2026-12-16 登録時に確認）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-15'
+    by: claude-code
+    change: 取り込み：raw/video_supplement_20261216_ingest.md の出典マスター表から
+- id: SRC-9004
+  legacy_id: null
+  title: 'Kohn MA. Key concepts in clinical epidemiology: reporting on the accuracy of continuous tests. J Clin Epidemiol. 2022;141:157-160'
+  citation: 'Kohn MA. Key concepts in clinical epidemiology: reporting on the accuracy of continuous tests. J Clin Epidemiol. 2022;141:157-160'
+  doi: 10.1016/j.jclinepi.2021.07.012
+  pmid: '34298090'
+  pmcid: null
+  license_note: Copyright © 2021 Elsevier Inc. All rights reserved.（PubMed の表示）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-15'
+    by: claude-code
+    change: 取り込み：raw/video_supplement_20261216_ingest.md の出典マスター表から
+- id: SRC-9005
+  legacy_id: null
+  title: 'Morris TP, Jarvis CI, Cragg W, Phillips PPJ, Choodari-Oskooei B, Sydes MR. Proposals on Kaplan-Meier plots in medical research and a survey of stakeholder views: KMunicate. BMJ Open. 2019;9:e030215'
+  citation: 'Morris TP, Jarvis CI, Cragg W, Phillips PPJ, Choodari-Oskooei B, Sydes MR. Proposals on Kaplan-Meier plots in medical research and a survey of stakeholder views: KMunicate. BMJ Open. 2019;9:e030215'
+  doi: 10.1136/bmjopen-2019-030215
+  pmid: '31575572'
+  pmcid: null
+  license_note: © Author(s) (or their employer(s)) 2019. Re-use permitted under CC BY.（PubMed の表示、2026-12-16 登録時に確認）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-15'
+    by: claude-code
+    change: 取り込み：raw/video_supplement_20261216_ingest.md の出典マスター表から
+- id: SRC-9006
+  legacy_id: null
+  title: 'Han K, Jung I. Restricted Mean Survival Time for Survival Analysis: A Quick Guide for Clinical Researchers. Korean Journal of Radiology. 2022;23(5):495-499'
+  citation: 'Han K, Jung I. Restricted Mean Survival Time for Survival Analysis: A Quick Guide for Clinical Researchers. Korean Journal of Radiology. 2022;23(5):495-499'
+  doi: 10.3348/kjr.2022.0061
+  pmid: '35506526'
+  pmcid: null
+  license_note: Copyright © 2022 The Korean Society of Radiology. CC BY-NC 4.0（PMC の表示、2026-12-16 登録時に確認）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-15'
+    by: claude-code
+    change: 取り込み：raw/video_supplement_20261216_ingest.md の出典マスター表から
+- id: SRC-9007
+  legacy_id: null
+  title: Keene ON, Lynggaard H, Englert S, Lanius V, Wright D. Why estimands are needed to define treatment effects in clinical trials. BMC Medicine. 2023;21:276
+  citation: Keene ON, Lynggaard H, Englert S, Lanius V, Wright D. Why estimands are needed to define treatment effects in clinical trials. BMC Medicine. 2023;21:276
+  doi: 10.1186/s12916-023-02969-6
+  pmid: '37501156'
+  pmcid: null
+  license_note: © 2023. The Author(s).（PubMed の表示。CC の種別は API で確認できず、2026-12-16 登録時）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-15'
+    by: claude-code
+    change: 取り込み：raw/video_supplement_20261216_ingest.md の出典マスター表から
+- id: SRC-9300
+  legacy_id: null
+  title: Haslam A, Tuia J, Miller SL, Prasad V. Systematic Review and Meta-Analysis of Randomized Trials Testing Interventions to Reduce Physician Burnout. Am J Med. 2024;137(3):249-257.e1
+  citation: Haslam A, Tuia J, Miller SL, Prasad V. Systematic Review and Meta-Analysis of Randomized Trials Testing Interventions to Reduce Physician Burnout. Am J Med. 2024;137(3):249-257.e1
+  doi: 10.1016/j.amjmed.2023.10.003
+  pmid: '37890569'
+  pmcid: null
+  license_note: Copyright © 2023 Elsevier Inc. All rights reserved.（PubMed の表示、2026-12-16 登録時に確認）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-15'
+    by: claude-code
+    change: 取り込み：raw/video_supplement_20261216_ingest.md の出典マスター表から
+- id: SRC-9301
+  legacy_id: null
+  title: National Academy of Medicine. National Plan for Health Workforce Well-Being. 2022
+  citation: National Academy of Medicine. National Plan for Health Workforce Well-Being. 2022
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: Copyright © National Academy of Sciences. All rights reserved.（公式ページのフッター表示、2026-12-16 登録時に確認）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-15'
+    by: claude-code
+    change: 取り込み：raw/video_supplement_20261216_ingest.md の出典マスター表から
+- id: SRC-9302
+  legacy_id: null
+  title: 厚生労働省. 令和8年度第1回 医道審議会医師分科会医師専門研修部会 資料1「令和8年度の専攻医採用と令和9年度の専攻医募集について」. 2026年7月15日
+  citation: 厚生労働省. 令和8年度第1回 医道審議会医師分科会医師専門研修部会 資料1「令和8年度の専攻医採用と令和9年度の専攻医募集について」. 2026年7月15日
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 日本専門医機構資料（厚生労働省 医師専門研修部会の資料として掲載）。資料に権利表示なし。第三者（機構）の資料のため RESTRICTED（2026-12-16 登録時に確認）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-15'
+    by: claude-code
+    change: 取り込み：raw/video_supplement_20261216_ingest.md の出典マスター表から
+- id: SRC-9303
+  legacy_id: null
+  title: 'Lim AJS, Hong DZ, Pisupati A, Ong YT, Yeo JYH, Chong EJX, Koh YZ, Wang M, Tan R, Koh KK, Ting JJQ, Lam BKY, Chiam M, Lee ASI, Chin AMC, Fong W, Wijaya L, Tan LHS, Krishna LKR. Portfolio use in postgraduate medical education: a systematic scoping review. Postgrad Med J. 2023;99(1174):913-927'
+  citation: 'Lim AJS, Hong DZ, Pisupati A, Ong YT, Yeo JYH, Chong EJX, Koh YZ, Wang M, Tan R, Koh KK, Ting JJQ, Lam BKY, Chiam M, Lee ASI, Chin AMC, Fong W, Wijaya L, Tan LHS, Krishna LKR. Portfolio use in postgraduate medical education: a systematic scoping review. Postgrad Med J. 2023;99(1174):913-927'
+  doi: 10.1093/postmj/qgac007
+  pmid: '36961214'
+  pmcid: null
+  license_note: © The Author(s) 2023. Published by Oxford University Press on behalf of Postgraduate Medical Journal.（PubMed の表示、CC 表示なし、2026-12-16 登録時に確認）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-15'
+    by: claude-code
+    change: 取り込み：raw/video_supplement_20261216_ingest.md の出典マスター表から
+- id: SRC-9304
+  legacy_id: null
+  title: 'Shadan M, Shalaby RH, Ziganshina A, Ahmed S. Integrating portfolio and mentorship in competency-based medical education: a Middle East experience. BMC Med Educ. 2025;25(1):36'
+  citation: 'Shadan M, Shalaby RH, Ziganshina A, Ahmed S. Integrating portfolio and mentorship in competency-based medical education: a Middle East experience. BMC Med Educ. 2025;25(1):36'
+  doi: 10.1186/s12909-024-06553-1
+  pmid: '39780167'
+  pmcid: null
+  license_note: © 2025. The Author(s).（PubMed の表示。CC の種別は API で確認できず、2026-12-16 登録時）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-15'
+    by: claude-code
+    change: 取り込み：raw/video_supplement_20261216_ingest.md の出典マスター表から
+- id: SRC-9305
+  legacy_id: null
+  title: 'Nawa N, Okada E, Akaishi Y, Kashimada A, Okada H, Okuhara T, Kiuchi T, Takahashi M, Ohde S, Fukui T, Tanaka Y, Yamawaki M. Analysis of the growth trajectories of junior residents in Japan: a longitudinal cohort study using data from a nationwide e-portfolio system (EPOC2). BMJ Open. 2025;15(1):e087625'
+  citation: 'Nawa N, Okada E, Akaishi Y, Kashimada A, Okada H, Okuhara T, Kiuchi T, Takahashi M, Ohde S, Fukui T, Tanaka Y, Yamawaki M. Analysis of the growth trajectories of junior residents in Japan: a longitudinal cohort study using data from a nationwide e-portfolio system (EPOC2). BMJ Open. 2025;15(1):e087625'
+  doi: 10.1136/bmjopen-2024-087625
+  pmid: '39819923'
+  pmcid: null
+  license_note: © Author(s) (or their employer(s)) 2025. Re-use permitted under CC BY-NC.（PubMed の表示、2026-12-16 登録時に確認）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-15'
+    by: claude-code
+    change: 取り込み：raw/video_supplement_20261216_ingest.md の出典マスター表から
+- id: SRC-9306
+  legacy_id: null
+  title: Furzer E, Newton PM. Is reflective writing a valid summative assessment in the era of GenAI? A scoping review. Med Teach. 2026;48(11):1992-2005
+  citation: Furzer E, Newton PM. Is reflective writing a valid summative assessment in the era of GenAI? A scoping review. Med Teach. 2026;48(11):1992-2005
+  doi: 10.1080/0142159X.2026.2658172
+  pmid: '42130240'
+  pmcid: null
+  license_note: ライセンス表示を PubMed で確認できず（Taylor & Francis、2026-12-16 登録時）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-15'
+    by: claude-code
+    change: 取り込み：raw/video_supplement_20261216_ingest.md の出典マスター表から

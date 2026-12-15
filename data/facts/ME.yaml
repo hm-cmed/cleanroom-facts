@@ -4184,3 +4184,283 @@
   - date: '2026-12-10'
     by: claude-code
     change: 取り込み：raw/ME_FD_supplement_ME127.md から（新形式。legal_basis・source_class は原本の値）
+- id: ME-128
+  domain: ME
+  subdomain: 医療者教育
+  assertion:
+    plain_statement_ja: 医師の燃え尽きへの介入の効果を、無作為化試験だけに絞って統合した2024年の系統的レビュー・メタ解析（2023年1月までの検索、38件）では、介入群と対照群の差は、情緒的消耗スコアで平均マイナス1.11ポイント（95%信頼区間マイナス2.14〜マイナス0.09、20件）、脱人格化スコアで平均マイナス0.32ポイント（マイナス0.63〜マイナス0.01、17件）にとどまった。個人的達成感の差は平均プラス1.11ポイントだったが、信頼区間は差なしを含んでいた。著者らは、数値上の改善が臨床的に意味のある燃え尽きの変化につながるかは疑わしく、追跡期間の短さ、評価の偏り、介入効果のばらつきから、燃え尽きの原因のより細かな理解が必要だと結論している。
+    condition:
+      region: 国際
+      対象: 医師・研修医・その他の医療者
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9300
+    source: Haslam A, Tuia J, Miller SL, Prasad V. Systematic Review and Meta-Analysis of Randomized Trials Testing Interventions to Reduce Physician Burnout. Am J Med. 2024;137(3):249-257.e1
+    doi: 10.1016/j.amjmed.2023.10.003
+    pmid: '37890569'
+    pmcid: null
+    url: https://doi.org/10.1016/j.amjmed.2023.10.003
+    source_license: Copyright © 2023 Elsevier Inc. All rights reserved.（PubMed の表示、2026-12-16 登録時に確認）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: 介入で燃え尽きが下がる方向自体は既存カード ME-019（West et al. Lancet 2016）で担われており、本カードは無作為化試験のみの統合では効果量が小さいという更新を補う
+  uncertainty: 主張は抄録（PubMed収載）で確認できる範囲に限った。対象は医師だけでなく研修医とその他の医療者を含み、38件中31件がMaslach Burnout Inventoryを用いていた。異質性は情緒的消耗でI2 74.5%、脱人格化で54.2%と大きい。West 2016の前後比較中心の低下幅と単純比較はできない（設計と estimand が異なる）。 登録時（2026-12-16）に PubMed・原典で書誌とライセンスを照合した。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-12'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-15'
+    by: claude-code
+    change: 取り込み：raw/video_supplement_20261216_ingest.md から（新形式。legal_basis・source_class は原本の値）
+- id: ME-129
+  domain: ME
+  subdomain: 医療者教育
+  assertion:
+    plain_statement_ja: 2022年にNational Academy of Medicineが公表したNational Plan for Health Workforce Well-Beingは、医療者の燃え尽きをシステムの問題と位置づけ、個人の努力に委ねず、医療機関・政府・支払者・教育機関など複数主体の集団行動で取り組むことを求めている。優先領域は7つで、（1）前向きな職場・学習環境と文化の創出と維持、（2）測定・評価・戦略・研究への投資、（3）精神的健康の支援と偏見の解消、（4）日常業務の規制・法令・方針上の障壁への対処、（5）効果的なテクノロジー手段の活用、（6）ウェルビーイングを長期的な価値として制度化すること、（7）多様で包摂的な医療人材の確保と定着である。投資は複数の水準から行われるべきだとされている。
+    condition:
+      region: 米国
+      対象: 医療者全般
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9301
+    source: National Academy of Medicine. National Plan for Health Workforce Well-Being. 2022
+    doi: null
+    pmid: null
+    pmcid: null
+    url: https://nam.edu/news-and-insights/national-academy-of-medicine-publishes-national-plan-for-health-workforce-well-being-and-calls-for-collective-movement-to-address-burnout-crisis/
+    source_license: Copyright © National Academy of Sciences. All rights reserved.（公式ページのフッター表示、2026-12-16 登録時に確認）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: 組織向け介入の存在と効果は既存カード ME-019（West et al. Lancet 2016）で担われており、本カードは対策の重心がシステム全体の集団行動へ移ったという政策水準の更新を補う
+  uncertainty: 本計画は米国の医療制度を前提とした提言文書であり、介入効果を検証した研究ではない。優先領域の列挙は公式発表ページの記載に基づく。日本へのそのままの適用はできない。DOIは確認できなかったため null とし、登録時に再照合すること。 登録時（2026-12-16）に PubMed・原典で書誌とライセンスを照合した。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-12'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-15'
+    by: claude-code
+    change: 取り込み：raw/video_supplement_20261216_ingest.md から（新形式。legal_basis・source_class は原本の値）
+- id: ME-131
+  domain: ME
+  subdomain: 医療者教育
+  assertion:
+    plain_statement_ja: 2026年度の専攻医採用は9,998人で、専門研修が開始された2018年度の8,410人から増え、2018〜2026年度の中で最も多い。専攻医採用実績数は2018年8,410人、2019年8,615人、2020年9,082人、2021年9,183人、2022年9,448人、2023年9,325人、2024年9,454人、2025年9,762人、2026年9,998人と推移している。
+    condition:
+      region: 日本
+      対象: 医師・専攻医
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9302
+    source: 厚生労働省. 令和8年度第1回 医道審議会医師分科会医師専門研修部会 資料1「令和8年度の専攻医採用と令和9年度の専攻医募集について」. 2026年7月15日
+    doi: null
+    pmid: null
+    pmcid: null
+    url: https://www.mhlw.go.jp/content/10803000/001723771.pdf
+    source_license: 日本専門医機構資料（厚生労働省 医師専門研修部会の資料として掲載）。資料に権利表示なし。第三者（機構）の資料のため RESTRICTED（2026-12-16 登録時に確認）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: 新専門医制度の枠組み自体は既存カード ME-020（厚労省検討会報告書2013）で担われており、本カードは制度開始後の専攻医採用規模の現在値を補う
+  uncertainty: 数値は資料中の「専攻医採用実績数 診療科別一覧表（令和8年3月2日時点 確定値）」の合計で確認した。「過去最多」は2018〜2026年度の範囲内での最大を指す。 登録時（2026-12-16）に PubMed・原典で書誌とライセンスを照合した。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-13'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-15'
+    by: claude-code
+    change: 取り込み：raw/video_supplement_20261216_ingest.md から（新形式。legal_basis・source_class は原本の値）
+- id: ME-133
+  domain: ME
+  subdomain: 医療者教育
+  assertion:
+    plain_statement_ja: 2026年度の専攻医募集のシーリングは算出方法が見直され、通常プログラムの定員は当該診療科の全国専攻医採用数と都道府県人口を加味して算出されるようになった。あわせて、大学病院等の基幹病院から地域へ指導医を派遣した実績がある場合、その実績に応じて通常プログラムの定員数を増加させる仕組みが導入された。
+    condition:
+      region: 日本
+      対象: 医師・専攻医
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9302
+    source: 厚生労働省. 令和8年度第1回 医道審議会医師分科会医師専門研修部会 資料1「令和8年度の専攻医採用と令和9年度の専攻医募集について」. 2026年7月15日
+    doi: null
+    pmid: null
+    pmcid: null
+    url: https://www.mhlw.go.jp/content/10803000/001723771.pdf
+    source_license: 日本専門医機構資料（厚生労働省 医師専門研修部会の資料として掲載）。資料に権利表示なし。第三者（機構）の資料のため RESTRICTED（2026-12-16 登録時に確認）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: 日本専門医機構「令和6年度（2024年度）事業報告書」（2025年6月30日定時社員総会承認、https://jmsb.or.jp/wp-content/uploads/2025/10/report_r6.pdf）でも、2026年度シーリング見直し案が2024年12月と2025年1月の専門研修部会で提示され、19基本領域との協議を経てパイロット的に実施することになったと記録されている
+  uncertainty: 見直しはパイロット的な実施として始まったもので、恒常的な制度として確定したとは言わない。指導医派遣による定員加算には上限がある。 登録時（2026-12-16）に PubMed・原典で書誌とライセンスを照合した。 ME-131 と同じ資料のため出典番号を共通化した。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-13'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-15'
+    by: claude-code
+    change: 取り込み：raw/video_supplement_20261216_ingest.md から（新形式。legal_basis・source_class は原本の値）
+- id: ME-134
+  domain: ME
+  subdomain: アセスメント
+  assertion:
+    plain_statement_ja: 卒後医学教育におけるポートフォリオ利用の系統的スコーピングレビュー（2023年）では、12,313件の抄録から76件の全文論文が対象となった。ポートフォリオは、時間・学習者・文脈に応じた小さな能力単位であるマイクロコンピテンシーを捉え、知識・技能・態度を評価する助けになるとされた。一方で、内容・質・構造のばらつきが、異なる場面での活用と効果を弱める要因として挙げられた。著者らは開発・実施・改善の3段階からなる6ステップの枠組みを提案した。
+    condition:
+      region: 国際
+      対象: 教育者
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9303
+    source: 'Lim AJS, Hong DZ, Pisupati A, Ong YT, Yeo JYH, Chong EJX, Koh YZ, Wang M, Tan R, Koh KK, Ting JJQ, Lam BKY, Chiam M, Lee ASI, Chin AMC, Fong W, Wijaya L, Tan LHS, Krishna LKR. Portfolio use in postgraduate medical education: a systematic scoping review. Postgrad Med J. 2023;99(1174):913-927'
+    doi: 10.1093/postmj/qgac007
+    pmid: '36961214'
+    pmcid: null
+    url: https://doi.org/10.1093/postmj/qgac007
+    source_license: © The Author(s) 2023. Published by Oxford University Press on behalf of Postgraduate Medical Journal.（PubMed の表示、CC 表示なし、2026-12-16 登録時に確認）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: 既存カード ME-022（Driessen 2007）の卒前中心の知見を、卒後教育の2023年レビューで補う
+  uncertainty: 対象文献は2000年から2019年までの公表物で、レビュー自体の公表は2023年。 登録時（2026-12-16）に PubMed・原典で書誌とライセンスを照合した。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-15'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-15'
+    by: claude-code
+    change: 取り込み：raw/video_supplement_20261216_ingest.md から（新形式。legal_basis・source_class は原本の値）
+- id: ME-135
+  domain: ME
+  subdomain: アセスメント
+  assertion:
+    plain_statement_ja: コンピテンシー基盤型医学教育でポートフォリオとメンター制度を統合した2025年の実践報告では、成功の条件として、参加者への研修と支援、導入時期の適切さ、ポートフォリオ内容とメンター面談の進め方の標準化、利用者の使いやすさ、無理のない日程、省察の要素を重視することが挙げられた。内容の標準化、メンターに要する時間の最適化、評価中心の教育の枠組みの中でポートフォリオの価値を保つことが課題とされた。
+    condition:
+      region: 国際
+      対象: 教育者
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9304
+    source: 'Shadan M, Shalaby RH, Ziganshina A, Ahmed S. Integrating portfolio and mentorship in competency-based medical education: a Middle East experience. BMC Med Educ. 2025;25(1):36'
+    doi: 10.1186/s12909-024-06553-1
+    pmid: '39780167'
+    pmcid: PMC11715465
+    url: https://doi.org/10.1186/s12909-024-06553-1
+    source_license: © 2025. The Author(s).（PubMed の表示。CC の種別は API で確認できず、2026-12-16 登録時）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: 既存カード ME-022 のメンター支援という成功要因を、2025年の統合実践で補う
+  uncertainty: 単一施設の実践報告と文献検討に基づく。 登録時（2026-12-16）に PubMed・原典で書誌とライセンスを照合した。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-15'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-15'
+    by: claude-code
+    change: 取り込み：raw/video_supplement_20261216_ingest.md から（新形式。legal_basis・source_class は原本の値）
+- id: ME-136
+  domain: ME
+  subdomain: アセスメント
+  assertion:
+    plain_statement_ja: 日本の全国規模の電子ポートフォリオEPOC2は約800の臨床研修病院で使われている。2020年4月から2022年3月に研修した7,671人の初期研修医を対象とした縦断研究（2025年）では、評価項目ごとに成長の軌跡が6つの群に分かれ、項目の内容によって伸び方が異なることが示された。全国で統一した指標により、臨床教育の成果を国全体で分析できることが利点とされた。
+    condition:
+      region: 日本
+      対象: 初期研修医・教育者
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9305
+    source: 'Nawa N, Okada E, Akaishi Y, Kashimada A, Okada H, Okuhara T, Kiuchi T, Takahashi M, Ohde S, Fukui T, Tanaka Y, Yamawaki M. Analysis of the growth trajectories of junior residents in Japan: a longitudinal cohort study using data from a nationwide e-portfolio system (EPOC2). BMJ Open. 2025;15(1):e087625'
+    doi: 10.1136/bmjopen-2024-087625
+    pmid: '39819923'
+    pmcid: PMC11751934
+    url: https://doi.org/10.1136/bmjopen-2024-087625
+    source_license: © Author(s) (or their employer(s)) 2025. Re-use permitted under CC BY-NC.（PubMed の表示、2026-12-16 登録時に確認）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: 電子ポートフォリオの国内での大規模運用の現在値を補う
+  uncertainty: 自己評価と指導医評価に基づく形成的評価の軌跡であり、ポートフォリオ自体の効果を検証した研究ではない。 登録時（2026-12-16）に PubMed・原典で書誌とライセンスを照合した。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-15'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-15'
+    by: claude-code
+    change: 取り込み：raw/video_supplement_20261216_ingest.md から（新形式。legal_basis・source_class は原本の値）
+- id: ME-137
+  domain: ME
+  subdomain: アセスメント
+  assertion:
+    plain_statement_ja: 生成AIの時代に省察的記述が総括的評価として妥当かを検討した2026年のスコーピングレビューでは、18件の公表物が対象となった。無料の生成AIチャットボットでも高い学術水準の省察文を作成でき、人にもソフトウェアにも検出が難しいことが示された。一方で、生成AIは足場かけや対話相手として省察の過程を支え、評価の再設計にも使える可能性が挙げられた。著者らは、非同期の省察的記述は生成AIの存在下では総括的評価として脆弱だと結論づけた。
+    condition:
+      region: 国際
+      対象: 教育者
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9306
+    source: Furzer E, Newton PM. Is reflective writing a valid summative assessment in the era of GenAI? A scoping review. Med Teach. 2026;48(11):1992-2005
+    doi: 10.1080/0142159X.2026.2658172
+    pmid: '42130240'
+    pmcid: null
+    url: https://doi.org/10.1080/0142159X.2026.2658172
+    source_license: ライセンス表示を PubMed で確認できず（Taylor & Francis、2026-12-16 登録時）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: ポートフォリオの省察要素に対する生成AI時代の妥当性の論点を補う
+  uncertainty: 省察的記述全般のレビューであり、ポートフォリオ評価そのものの検証ではない。 登録時（2026-12-16）に PubMed・原典で書誌とライセンスを照合した。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-15'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-15'
+    by: claude-code
+    change: 取り込み：raw/video_supplement_20261216_ingest.md から（新形式。legal_basis・source_class は原本の値）

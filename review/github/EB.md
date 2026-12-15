@@ -1,8 +1,8 @@
 # EB 根拠に基づく医療・研究方法（EBM、レビュー論文の作成、診療ガイドラインの作成、患者・市民参画） の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-11
+[← 一覧に戻る](README.md)　更新：2026-12-15
 
-全 31 件のうち、監修済み 0 件。
+全 36 件のうち、監修済み 0 件。
 
 ## EBMの基礎
 
@@ -109,7 +109,52 @@
 - 出典：Murad MH, Falck-Ytter Y, Ramachandran N, Davitkov P, Morgan RL. The number needed to treat: it is time to bow out gracefully. J Clin Epidemiol. 2025;187:111924　[DOI 10.1016/j.jclinepi.2025.111924](https://doi.org/10.1016/j.jclinepi.2025.111924)　[PMID 40782977](https://pubmed.ncbi.nlm.nih.gov/40782977/)（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-031&card_id=EB-031&version=cc3784b043)　（版 `cc3784b043`）
 
-**[ここまでの 1 件（EB-031）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20EB-031&cards=EB-031%20cc3784b043)**
+### EB-032　下書き（出典の照合前）
+
+> 医療者は、病気の確率を検査前も検査後も系統的に過大評価する傾向がある。米国の外来診療に携わる医療者553人（研修医290人、指導医202人、ナースプラクティショナー・医師助手61人）が、肺炎・心臓虚血・乳がん検診・尿路感染症の4つの場面で確率を見積もった調査では、事前確率は4場面すべてで過大評価されていた。陽性結果の後の確率も大きく過大評価されており、たとえばマンモグラフィ陽性後の乳がんの確率は中央値50%と見積もられたが、根拠に基づく範囲は3〜9%だった。運動負荷試験陽性後の心臓虚血は70%（根拠の範囲2〜11%）、尿培養陽性後の尿路感染症は80%（同0〜8.3%）と見積もられていた。陰性結果の後の確率も過大評価されていた。著者らは、こうした広範な過大評価が過剰診断と過剰利用につながっている可能性を指摘している。つまり、事前確率と尤度比の枠組みを知っているだけでは不十分で、確率の見積もり自体がずれることを前提に、数値で確かめる習慣が要る。
+
+- 条件：region: 国際／対象: 医療者
+- 不確実性：書誌と数値はPubMed収載の抄録で確認した（全文はPMC8022260）。調査は2018〜2019年に米国の8州の外来診療施設で行われた仮想場面への回答であり、実際の診療での見積もりを直接測ったものではない。「根拠に基づく範囲」は専門家パネルが文献レビューで定めた正解範囲である。過大評価が過剰診断・過剰利用につながるという部分は著者らの考察（likely contribute）であり、因果を実証したものではない。 登録時（2026-12-16）に PubMed・原典で書誌とライセンスを照合した。
+- 出典：Morgan DJ, Pineles L, Owczarzak J, Magder L, Scherer L, Brown JP, Pfeiffer C, Terndrup C, Leykum L, Feldstein D, Foy A, Stevens D, Koch C, Masnick M, Weisenberg S, Korenstein D. Accuracy of Practitioner Estimates of Probability of Diagnosis Before and After Testing. JAMA Intern Med. 2021;181(6):747-755　[DOI 10.1001/jamainternmed.2021.0269](https://doi.org/10.1001/jamainternmed.2021.0269)　[PMID 33818595](https://pubmed.ncbi.nlm.nih.gov/33818595/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-032&card_id=EB-032&version=25606ac26d)　（版 `25606ac26d`）
+
+### EB-033　下書き（出典の照合前）
+
+> 関節液の白血球数やバイオマーカーのように連続量で出る検査結果は、「陽性か陰性か」の二分で扱うと情報が落ちる。カットオフをいくつか置いてそれぞれで陽性・陰性の尤度比を報告するやり方も、境界のすぐ上と極端な高値を同じ「陽性」として扱ってしまう。代わりに、結果の範囲を複数の区間に分け、区間ごとに尤度比を与える（区間尤度比、interval likelihood ratio）方が、事前確率から事後確率への更新をより正確にできる。たとえば関節液白血球数なら、0〜25,000、25,000超〜50,000、50,000超〜100,000、100,000超といった区間ごとに尤度比を示す形である。これは臨床の常識的な読み方（値が極端なほど意味が強い）とも一致する。つまり「陽性の意味」は、事前確率だけでなく、結果がどの程度の値かによっても変わる。
+
+- 条件：region: 国際／対象: 医療者
+- 不確実性：書誌（著者・誌名・2022年・141巻・157-160頁・DOI・PMID 34298090）はPubMed収載情報と誌の目次・引用情報で照合した。主張は抄録で確認できる範囲に限った（全文は購読制）。区間尤度比の考え方自体は以前からあるもので、本論文はそれを連続検査の報告様式として整理・提案したKey Concepts記事であり、新しい実証研究ではない。関節液白血球数の区間例は出典の例示である。 登録時（2026-12-16）に PubMed・原典で書誌とライセンスを照合した。
+- 出典：Kohn MA. Key concepts in clinical epidemiology: reporting on the accuracy of continuous tests. J Clin Epidemiol. 2022;141:157-160　[DOI 10.1016/j.jclinepi.2021.07.012](https://doi.org/10.1016/j.jclinepi.2021.07.012)　[PMID 34298090](https://pubmed.ncbi.nlm.nih.gov/34298090/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-033&card_id=EB-033&version=427191ac85)　（版 `427191ac85`）
+
+### EB-034　下書き（出典の照合前）
+
+> カプラン・マイヤー曲線の表示改善として、関係者1174人の調査で最も支持されたのは、曲線の下に時点ごとの at risk数・打ち切り数・イベント数を示す拡張表と、各曲線の周りの信頼区間の組み合わせだった。著者らは、曲線を作る・載せる側はまずこの2つの組み合わせを検討すべきだと結論している。
+
+- 条件：region: 国際／対象: 医療者・研究者
+- 不確実性：これは関係者調査に基づく提案であり、ガイドライン上の義務ではない。動画では「ほしいところです」程度の言い方にとどめる。 登録時（2026-12-16）に PubMed・原典で書誌とライセンスを照合した。
+- 出典：Morris TP, Jarvis CI, Cragg W, Phillips PPJ, Choodari-Oskooei B, Sydes MR. Proposals on Kaplan-Meier plots in medical research and a survey of stakeholder views: KMunicate. BMJ Open. 2019;9:e030215　[DOI 10.1136/bmjopen-2019-030215](https://doi.org/10.1136/bmjopen-2019-030215)　[PMID 31575572](https://pubmed.ncbi.nlm.nih.gov/31575572/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-034&card_id=EB-034&version=d3756ec448)　（版 `d3756ec448`）
+
+### EB-035　下書き（出典の照合前）
+
+> 制限付き平均生存時間（RMST）は、あらかじめ決めた時点までの生存曲線下の面積で、その期間内の平均生存時間として解釈でき、群間差は延びた／失われた時間の絶対量として読める。曲線が交差したり効果が遅れて開いたりして、ハザード比が全期間一定という比例ハザード仮定が成り立たない場合、ハザード比1つでは効果をまとめにくく、RMSTの差が併せて推奨される。RMSTは時点の選び方で結果が変わるため、臨床的に意味のある期間を事前に決める必要がある。
+
+- 条件：region: 国際／対象: 医療者・研究者
+- 不確実性：PMIDは登録時に PubMed で照合し 35506526 と確認した（PMCID PMC9081686 で全文確認）。主張は全文で確認できる範囲に限った。 登録時（2026-12-16）に PubMed・原典で書誌とライセンスを照合した。
+- 出典：Han K, Jung I. Restricted Mean Survival Time for Survival Analysis: A Quick Guide for Clinical Researchers. Korean Journal of Radiology. 2022;23(5):495-499　[DOI 10.3348/kjr.2022.0061](https://doi.org/10.3348/kjr.2022.0061)　[PMID 35506526](https://pubmed.ncbi.nlm.nih.gov/35506526/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-035&card_id=EB-035&version=34075e3d5e)　（版 `34075e3d5e`）
+
+### EB-036　下書き（出典の照合前）
+
+> 治療開始後に起きる治療中止や代替薬・救済薬の使用（中間事象）をどう扱うかで、推定したい治療効果の定義そのものが変わり、唯一の真の効果は存在しない。扱い方には、中止後もそのまま追跡する治療方針（treatment policy）など複数の戦略があり、臨床的な問いに合わせて選ぶ。したがって生存曲線を読むときは、中止の扱い方が明記されているかを確認することが大切である。
+
+- 条件：region: 国際／対象: 医療者・研究者
+- 不確実性：PMIDは登録時に PubMed で照合し 37501156 と確認した（PMCID PMC10375689 で全文確認）。 登録時（2026-12-16）に PubMed・原典で書誌とライセンスを照合した。
+- 出典：Keene ON, Lynggaard H, Englert S, Lanius V, Wright D. Why estimands are needed to define treatment effects in clinical trials. BMC Medicine. 2023;21:276　[DOI 10.1186/s12916-023-02969-6](https://doi.org/10.1186/s12916-023-02969-6)　[PMID 37501156](https://pubmed.ncbi.nlm.nih.gov/37501156/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-036&card_id=EB-036&version=c58245ea7a)　（版 `c58245ea7a`）
+
+**[ここまでの 6 件（EB-031〜EB-036）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20EB-031%E3%80%9CEB-036&cards=EB-031%20cc3784b043%0AEB-032%2025606ac26d%0AEB-033%20427191ac85%0AEB-034%20d3756ec448%0AEB-035%2034075e3d5e%0AEB-036%20c58245ea7a)**
 
 ---
 
