@@ -1,8 +1,8 @@
 # ME 医療者教育（卒前・卒後の養成制度、評価、教育手法、プロフェッショナリズム・安全・連携、教員と学習者） の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-15
+[← 一覧に戻る](README.md)　更新：2026-12-16
 
-全 124 件のうち、監修済み 0 件。
+全 125 件のうち、監修済み 0 件。
 
 ## コースディベロップメント
 
@@ -863,7 +863,16 @@
 - 出典：McGaghie WC, Issenberg SB, Barsuk JH, Wayne DB. A critical review of simulation-based mastery learning with translational outcomes. Med Educ. 2014;48(4):375-385　[DOI 10.1111/medu.12391](https://doi.org/10.1111/medu.12391)　[PMID 24606621](https://pubmed.ncbi.nlm.nih.gov/24606621/)（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-034&card_id=ME-034&version=70b5498385)　（版 `70b5498385`）
 
-**[ここまでの 6 件（ME-029〜ME-034）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20ME-029%E3%80%9CME-034&cards=ME-029%201023d1ce93%0AME-030%207f1474e5fa%0AME-031%20bc0f925b55%0AME-032%20d203b83af2%0AME-033%20c233a6eb9b%0AME-034%2070b5498385)**
+### ME-138　下書き（出典の照合前）
+
+> 医学教育でチーム基盤型学習（TBL）と講義型学習を比べた2025年の系統的レビュー・メタ解析では、2022年7月までの検索で33件の研究が解析された。事後テストのスコアはTBL群で高く（標準化平均差0.96、95%信頼区間0.70〜1.22）、保持・関与・満足度もTBL群で高かった。一方、学習者は読み物と事前課題に独力で取り組む時間をより多く要した。対象研究のうちランダム化研究は9件で残り24件は非ランダム化であり、著者らは非ランダム化研究や小規模研究によるバイアスの可能性、英語文献のみに限ったことによる出版バイアスの可能性を限界として挙げた。事前テストでもTBL群が高かった（標準化平均差0.51）点も、群間のもともとの差の可能性として注意が要る。
+
+- 条件：region: 国際／対象: 医学教育の学習者
+- 不確実性：数値は PMC 全文の抄録・本文・限界の記述で確認した。事前テストの群間差は本文の数値そのもので、その解釈（もともとの差の可能性）は作り手の注意喚起であり原著の結論ではない。検索は2022年7月までで、2025年公表でも対象文献はそれ以前のもの。 登録時（2026-12-16）に PMC 全文で数値を照合した（33件、ランダム化9件、事後テスト SMD 0.96〔0.70〜1.22〕、事前テスト SMD 0.51〔0.11〜0.92〕、検索は2022年7月まで）。なお原著は、事前テストの差を「チームでの事前準備を経た後の成績の差」と解釈しており（TBL では事前の読み物の後に準備確認テストを行う）、主張文の最後の文（もともとの差の可能性）は原著と異なる読み方である。扱いは proposals/ME138_pretest_sentence_20261216.md で判断を求めている。仮出典番号 SRC-9111 は SRC-9307 に振り直した。
+- 出典：Xie ZB, Cheng XY, Li XY, Zhang YF. Team based learning pedagogy enhances the education quality: a systematic review and meta-analysis. BMC Med Educ. 2025;25:580　[DOI 10.1186/s12909-025-07175-x](https://doi.org/10.1186/s12909-025-07175-x)　[PMID 40259292](https://pubmed.ncbi.nlm.nih.gov/40259292/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-138&card_id=ME-138&version=40291455e8)　（版 `40291455e8`）
+
+**[ここまでの 7 件（ME-029〜ME-138）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20ME-029%E3%80%9CME-138&cards=ME-029%201023d1ce93%0AME-030%207f1474e5fa%0AME-031%20bc0f925b55%0AME-032%20d203b83af2%0AME-033%20c233a6eb9b%0AME-034%2070b5498385%0AME-138%2040291455e8)**
 
 ---
 

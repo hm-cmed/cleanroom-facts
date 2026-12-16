@@ -1,0 +1,12 @@
+# 受け入れ検査の仕様。動画補強カード追補（ME-138、ME_023 用）
+round: VS1216b
+name: 動画補強カード追補（TBL）
+id_start:
+  "ME": 138
+src_range:
+- 9307
+- 9307
+target_cards:
+- 1
+- 1
+targets: []

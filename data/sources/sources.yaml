@@ -57953,3 +57953,18 @@
   - date: '2026-12-15'
     by: claude-code
     change: 取り込み：raw/video_supplement_20261216_ingest.md の出典マスター表から
+- id: SRC-9307
+  legacy_id: null
+  title: 'Xie ZB, Cheng XY, Li XY, Zhang YF. Team based learning pedagogy enhances the education quality: a systematic review and meta-analysis. BMC Med Educ. 2025;25:580'
+  citation: 'Xie ZB, Cheng XY, Li XY, Zhang YF. Team based learning pedagogy enhances the education quality: a systematic review and meta-analysis. BMC Med Educ. 2025;25:580'
+  doi: 10.1186/s12909-025-07175-x
+  pmid: '40259292'
+  pmcid: null
+  license_note: © 2025. The Author(s).（PubMed の表示。作り手は PMC の表示で CC BY-NC-ND 4.0 と確認。PubMed の API では CC の種別が返らなかった、2026-12-16 登録時）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-16'
+    by: claude-code
+    change: 取り込み：raw/video_supplement_ME138_ingest.md の出典マスター表から

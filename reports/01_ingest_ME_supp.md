@@ -1,11 +1,11 @@
-# Phase 1：取り込みレポート（ME、2026-12-10）
+# Phase 1：取り込みレポート（ME、2026-12-16）
 
-生成：`scripts/ingest_round.py raw/ME_FD_supplement_ME127.md ME`。主張文と数値は変更していない。
+生成：`scripts/ingest_round.py raw/video_supplement_ME138_ingest.md ME`。主張文と数値は変更していない。
 
 - 結果：書き込み済み
-- カード：1件（ME-127〜ME-127）、欠番：なし
+- カード：1件（ME-138〜ME-138）、欠番：なし
 - スキーマ違反：0件
-- 出典マスター：新規 1件（SRC-9000）、既存の再利用 0件（）
+- 出典マスター：新規 1件（SRC-9307）、既存の再利用 0件（）
 - uncertainty に記載のあるカード：1件
 
 ## 形式の検査
@@ -16,7 +16,7 @@
 
 | subdomain | 件数 |
 |---|---|
-| 教育管理 | 1 |
+| ティーチング＆ラーニング | 1 |
 
 ## source_class 別（原本の値。Phase 3 で Crossref により確定）
 
@@ -28,4 +28,4 @@
 
 | SRC | 件数 |
 |---|---|
-| SRC-9000 | 1 |
+| SRC-9307 | 1 |
