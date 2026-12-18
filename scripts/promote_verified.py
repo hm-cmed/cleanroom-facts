@@ -134,6 +134,10 @@ def main() -> None:
     L += ["\n## 4. 昇格したカード\n"]
     L += [f"- {d}：{'、'.join(ids)}" for d, ids in sorted(promoted.items())]
     out = REPORTS / f"03_promotions_{TODAY.replace('-', '')}.md"
+    n = 2
+    while out.exists():  # 同じ日の既存レポートを上書きしない
+        out = REPORTS / f"03_promotions_{TODAY.replace('-', '')}_{n}.md"
+        n += 1
     out.write_text("\n".join(L) + "\n", encoding="utf-8", newline="\n")
     print(f"昇格 {n_p} 件、draft のまま {sum(reasons.values())} 件 → {out.relative_to(ROOT)}")
 

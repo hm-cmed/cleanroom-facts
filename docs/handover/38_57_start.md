@@ -203,3 +203,4 @@
 - 2026-12-17: ME_024 補強（ME-139 WHO A78/34、ME-140 Eloranta 2026）の納品文書を受領。カードの YAML が含まれていないため取り込み待ち。出典は照合済み（WHO A78/34 第68項で約20%・essentials course 開発中・カリキュラムガイド改訂中を確認、Eloranta は CC BY）。登録時は SRC-9112・9113 を SRC-9308・9309 に振り直す
 - 2026-12-18: 全領域に Phase 3（verify_ids.py）を実行し、3,025件を verified_sources に昇格（計3,366件・157領域）。識別子のない1,193件は三原の判断待ち（proposals/verified_sources_pending_20261218.md）。idconv を E-utilities に置き換え、空の mailto を送らないよう修正
 - 2026-12-18: ME_025 補強（ME-141 IPEC 第3版、ME-142 Wu 2026）の納品文書を受領。YAML なしのため取り込み待ち。出典は照合済み。登録時は SRC-9114・9115 を SRC-9310・9311 に振り直す（9308・9309 は ME-139・140 用）
+- 2026-12-18：ME_024・ME_025 補強カード（YAML 入りの再納品）を登録。ME-139〜142、出典 SRC-9308〜9311（仮番号 SRC-9112〜9115 から振り直し）。原典と照合（WHO 原版と WHO ニュース、Eloranta の PMC 全文、IPEC 第3版、Wu の PubMed 抄録）。新ルールで ME-140・142 を verified_sources に昇格（reports/03_promotions_20261218_2.md）。ME-139・141 は識別子なしのため draft（三原の判断待ちの1,193枚と同じ扱い）。promote_verified.py を、同じ日のレポートを上書きしないよう修正。

@@ -57968,3 +57968,63 @@
   - date: '2026-12-16'
     by: claude-code
     change: 取り込み：raw/video_supplement_ME138_ingest.md の出典マスター表から
+- id: SRC-9308
+  legacy_id: null
+  title: 'World Health Organization. Progress reports: Report by the Director-General. Seventy-eighth World Health Assembly, A78/34 Rev.1. 2025'
+  citation: 'World Health Organization. Progress reports: Report by the Director-General. Seventy-eighth World Health Assembly, A78/34 Rev.1. 2025'
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: CC の表示を確認できず（WHO 総会文書。登録側は Rev.1 の PDF を開けなかった、2026-12-18 登録時）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-18'
+    by: claude-code
+    change: 取り込み：raw/ME139_142_supplement_ingest.md の出典マスター表から
+- id: SRC-9309
+  legacy_id: null
+  title: Eloranta S, Ketola S, Ikonen T. Integration of patient safety into educational curricula and continuing professional training - comparison of patient safety competency models. Front Health Serv. 2026;6:1757601
+  citation: Eloranta S, Ketola S, Ikonen T. Integration of patient safety into educational curricula and continuing professional training - comparison of patient safety competency models. Front Health Serv. 2026;6:1757601
+  doi: 10.3389/frhs.2026.1757601
+  pmid: '41993936'
+  pmcid: null
+  license_note: CC BY 4.0（Crossref の license 欄で確認、2026-12-18 登録時）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-18'
+    by: claude-code
+    change: 取り込み：raw/ME139_142_supplement_ingest.md の出典マスター表から
+- id: SRC-9310
+  legacy_id: null
+  title: 'Interprofessional Education Collaborative. IPEC Core Competencies for Interprofessional Collaborative Practice: Version 3. Washington, DC: Interprofessional Education Collaborative; 2023'
+  citation: 'Interprofessional Education Collaborative. IPEC Core Competencies for Interprofessional Collaborative Practice: Version 3. Washington, DC: Interprofessional Education Collaborative; 2023'
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: CC の表示なし（第3版本文で確認、2026-12-18 登録時）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-18'
+    by: claude-code
+    change: 取り込み：raw/ME139_142_supplement_ingest.md の出典マスター表から
+- id: SRC-9311
+  legacy_id: null
+  title: 'Wu A, Hong Y, Li M, Yang J, Lin G, Ou W, Ruan Y, Chen Z, Lin Q, Lin C, Liang Y. Evaluation of the effectiveness of interprofessional education among health professions students: An umbrella review. Nurse Educ Today. 2026;156:106909'
+  citation: 'Wu A, Hong Y, Li M, Yang J, Lin G, Ou W, Ruan Y, Chen Z, Lin Q, Lin C, Liang Y. Evaluation of the effectiveness of interprofessional education among health professions students: An umbrella review. Nurse Educ Today. 2026;156:106909'
+  doi: 10.1016/j.nedt.2025.106909
+  pmid: '41192144'
+  pmcid: null
+  license_note: © 2025 Elsevier Ltd. All rights reserved.（PubMed の表示で確認、2026-12-18 登録時）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-18'
+    by: claude-code
+    change: 取り込み：raw/ME139_142_supplement_ingest.md の出典マスター表から

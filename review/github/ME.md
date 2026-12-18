@@ -2,7 +2,7 @@
 
 [← 一覧に戻る](README.md)　更新：2026-12-18
 
-全 125 件のうち、監修済み 0 件。
+全 129 件のうち、監修済み 0 件。
 
 ## コースディベロップメント
 
@@ -164,7 +164,25 @@
 - 出典：文部科学省. 薬学教育モデル・コア・カリキュラム（令和4年度改訂版）. 令和5年2月　[リンク](https://www.mext.go.jp/a_menu/01_d/08091815.htm)（区分 GOV_JP）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-091&card_id=ME-091&version=fee66d26dd)　（版 `fee66d26dd`）
 
-**[ここまでの 7 件（ME-052〜ME-091）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20ME-052%E3%80%9CME-091&cards=ME-052%209da5cd0696%0AME-053%20db344fbbe5%0AME-072%203b17438d40%0AME-075%20d66c1655bd%0AME-078%20c36be165eb%0AME-087%20b108542b41%0AME-091%20fee66d26dd)**
+### ME-139　下書き（出典の照合前）
+
+> 世界保健機関（WHO）の2025年の進捗報告では、患者安全を学部教育と卒後教育のカリキュラムに組み込んでいる国は約20%にとどまり、医療専門職の教育への統合は世界的に限られているとされた。WHO事務局は、WHOアカデミーの患者安全基礎課程を開発中であり、患者安全カリキュラムガイドの改訂も進めている。
+
+- 条件：region: 国際／対象: 医療専門職の学生と医療専門職
+- 不確実性：約20%と改訂中であることは同報告の患者安全の節（第58項）で確認した。改訂版の公表時期は同報告に示されていない。登録時（2026-12-18）に、同じ報告書の原版（A78/34、2025-04-15、患者安全の節）と WHO のニュース（2025-05-23）で、約20%・WHOアカデミーの患者安全基礎課程の開発・カリキュラムガイドの改訂を確かめた。作り手の示した Rev.1 第58項は、登録側では PDF を開けず項番号を照合していない。 仮出典番号 SRC-9112 は SRC-9308 に振り直した。
+- 出典：World Health Organization. Progress reports: Report by the Director-General. Seventy-eighth World Health Assembly, A78/34 Rev.1. 2025　[リンク](https://apps.who.int/gb/ebwha/pdf_files/WHA78/A78_34Rev1-en.pdf)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-139&card_id=ME-139&version=328b54a103)　（版 `328b54a103`）
+
+### ME-140　出典照合済み・監修待ち
+
+> 2026年に公表された比較レビューでは、WHOの患者安全カリキュラムガイド（多職種版）と高所得地域の4つの患者安全コンピテンシーモデルが比べられた。共通する核の領域は、安全文化、システム思考、チームワーク、コミュニケーション、リスク管理、ヒューマンファクターズ、継続的な学習であった。一方で、WHOのガイドは概念的には堅固だが、現在の医療環境をよりよく反映するための更新が必要であると指摘された。
+
+- 条件：region: 国際／対象: 医療専門職の学生と医療専門職
+- 不確実性：比較対象は高所得地域のモデルであり、低・中所得国への一般化には注意が要る。共通領域は抄録、更新の必要性は本文の比較分析で確認した。登録時（2026-12-18）に、共通領域を PubMed の抄録で、WHOガイドが概念的には堅固だが更新が必要との指摘を PMC 全文（PMC13079276）の比較分析で確かめた。 仮出典番号 SRC-9113 は SRC-9309 に振り直した。
+- 出典：Eloranta S, Ketola S, Ikonen T. Integration of patient safety into educational curricula and continuing professional training - comparison of patient safety competency models. Front Health Serv. 2026;6:1757601　[DOI 10.3389/frhs.2026.1757601](https://doi.org/10.3389/frhs.2026.1757601)　[PMID 41993936](https://pubmed.ncbi.nlm.nih.gov/41993936/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-140&card_id=ME-140&version=03b274790b)　（版 `03b274790b`）
+
+**[ここまでの 9 件（ME-052〜ME-140）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20ME-052%E3%80%9CME-140&cards=ME-052%209da5cd0696%0AME-053%20db344fbbe5%0AME-072%203b17438d40%0AME-075%20d66c1655bd%0AME-078%20c36be165eb%0AME-087%20b108542b41%0AME-091%20fee66d26dd%0AME-139%20328b54a103%0AME-140%2003b274790b)**
 
 ---
 
@@ -872,7 +890,25 @@
 - 出典：Xie ZB, Cheng XY, Li XY, Zhang YF. Team based learning pedagogy enhances the education quality: a systematic review and meta-analysis. BMC Med Educ. 2025;25:580　[DOI 10.1186/s12909-025-07175-x](https://doi.org/10.1186/s12909-025-07175-x)　[PMID 40259292](https://pubmed.ncbi.nlm.nih.gov/40259292/)（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-138&card_id=ME-138&version=40291455e8)　（版 `40291455e8`）
 
-**[ここまでの 7 件（ME-029〜ME-138）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20ME-029%E3%80%9CME-138&cards=ME-029%201023d1ce93%0AME-030%207f1474e5fa%0AME-031%20bc0f925b55%0AME-032%20d203b83af2%0AME-033%20c233a6eb9b%0AME-034%2070b5498385%0AME-138%2040291455e8)**
+### ME-141　下書き（出典の照合前）
+
+> 米国の多職種連携教育コンソーシアム（IPEC）は2023年、多職種連携実践のコア・コンピテンシーを第3版に改訂した。第3版は、協働という上位のコンピテンシーの下に、価値観と倫理、役割と責任、コミュニケーション、チームとチームワークの4領域を置き、合わせて33のサブコンピテンシーで構成される。初版は2011年、第2版は2016年に公表されており、第3版は現在の研究・政策・教育・実践の状況を反映した改訂とされる。
+
+- 条件：region: 米国／対象: 医療系の学生と医療専門職（全職種）
+- 不確実性：第3版の公表（2023-11-20）と4領域・33のサブコンピテンシーは、IPECのプレスリリースと第3版の本文で確認した。米国の枠組みであり、日本の制度や教育課程へそのまま当てはまるものではない。登録時（2026-12-18）に、4領域・33のサブコンピテンシー・公表日（2023-11-20）・初版2011年と第2版2016年を、第3版本文と関係機関の解説で確かめた。 仮出典番号 SRC-9114 は SRC-9310 に振り直した。
+- 出典：Interprofessional Education Collaborative. IPEC Core Competencies for Interprofessional Collaborative Practice: Version 3. Washington, DC: Interprofessional Education Collaborative; 2023　[リンク](https://www.ipecollaborative.org/ipec-core-competencies)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-141&card_id=ME-141&version=f44b80081b)　（版 `f44b80081b`）
+
+### ME-142　出典照合済み・監修待ち
+
+> 医療専門職の学生を対象とする多職種連携教育（IPE）の効果について、2014年から2024年までのレビュー29件を統合したアンブレラレビュー（Wuら、Nurse Education Today、2026年）では、態度や認識の改善と、知識・技能の改善を報告したレビューが86%（25件）であった。一方、行動の変化を評価したレビューは11件（38%）、組織の実践の変化は5件（17%）、患者の利益は7件（24%）にとどまったが、それらを評価したレビューではいずれも肯定的な効果が報告された。
+
+- 条件：region: 国際／対象: 医療専門職の学生
+- 不確実性：数値（29件、86%・25件、11件・38%、5件・17%、7件・24%）は抄録で確認した。同論文は2025-10-30にオンライン先行公表され、誌面は2026年1月号に収載。効果の評価は参加者の反応や自己報告を含む段階が中心で、行動や組織・患者への効果を評価したレビューは少数である点に注意が要る。登録時（2026-12-18）に、数値を PubMed の抄録で確かめた。 仮出典番号 SRC-9115 は SRC-9311 に振り直した。
+- 出典：Wu A, Hong Y, Li M, Yang J, Lin G, Ou W, Ruan Y, Chen Z, Lin Q, Lin C, Liang Y. Evaluation of the effectiveness of interprofessional education among health professions students: An umbrella review. Nurse Educ Today. 2026;156:106909　[DOI 10.1016/j.nedt.2025.106909](https://doi.org/10.1016/j.nedt.2025.106909)　[PMID 41192144](https://pubmed.ncbi.nlm.nih.gov/41192144/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-142&card_id=ME-142&version=288f832891)　（版 `288f832891`）
+
+**[ここまでの 9 件（ME-029〜ME-142）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20ME-029%E3%80%9CME-142&cards=ME-029%201023d1ce93%0AME-030%207f1474e5fa%0AME-031%20bc0f925b55%0AME-032%20d203b83af2%0AME-033%20c233a6eb9b%0AME-034%2070b5498385%0AME-138%2040291455e8%0AME-141%20f44b80081b%0AME-142%20288f832891)**
 
 ---
 

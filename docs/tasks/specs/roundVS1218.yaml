@@ -1,0 +1,12 @@
+# 受け入れ検査の仕様。動画補強カード（ME-139〜142、ME_024・ME_025 用）
+round: VS1218
+name: 動画補強カード（患者安全・IPE）
+id_start:
+  "ME": 139
+src_range:
+- 9308
+- 9311
+target_cards:
+- 4
+- 4
+targets: []

@@ -30,3 +30,77 @@
 ## 未登録バックログの確認
 
 - ME-128〜138、EB-032〜036 等の仮番号カードは依然レポジトリ登録前（各キュー・納品文書v2と追補に記録済み）。本カード ME-139・ME-140 も同じく未登録として扱い、未登録は18枚になる。
+
+## カード本体（YAML全文）
+
+以下は作業コピー `~/workspace/video_studio/data/facts/ME.yaml` にある該当カードのYAMLブロック全文を、そのまま（要約・抜粋・改変なし）で埋め込んだものです。Claude側はこの納品文書だけでダブルチェック→受け入れ検査→登録に進めます。
+
+### ME-139
+
+```yaml
+- id: ME-139
+  domain: ME
+  subdomain: コースディベロップメント
+  assertion:
+    plain_statement_ja: 世界保健機関（WHO）の2025年の進捗報告では、患者安全を学部教育と卒後教育のカリキュラムに組み込んでいる国は約20%にとどまり、医療専門職の教育への統合は世界的に限られているとされた。WHO事務局は、WHOアカデミーの患者安全基礎課程を開発中であり、患者安全カリキュラムガイドの改訂も進めている。
+    condition:
+      region: 国際
+      対象: 医療専門職の学生と医療専門職
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9112
+    source: 'World Health Organization. Progress reports: Report by the Director-General. Seventy-eighth World Health Assembly, A78/34 Rev.1. 2025'
+    doi: null
+    pmid: null
+    pmcid: null
+    url: https://apps.who.int/gb/ebwha/pdf_files/WHA78/A78_34Rev1-en.pdf
+    source_license: 未確認（仮。WHO文書の権利表示を登録時に実際の表示で確認すること）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: null
+  uncertainty: '仮番号 ME-139・仮出典 SRC-9112（レポジトリ登録時に正式番号へ振り直し）。約20%と改訂中であることは同報告の患者安全の節（第58項）で確認した。ライセンスは未確認のため仮に RESTRICTED とした。改訂版の公表時期は同報告に示されていない。'
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-17'
+    verifier: null
+    verified_at: null
+    status: draft
+```
+
+### ME-140
+
+```yaml
+- id: ME-140
+  domain: ME
+  subdomain: コースディベロップメント
+  assertion:
+    plain_statement_ja: 2026年に公表された比較レビューでは、WHOの患者安全カリキュラムガイド（多職種版）と高所得地域の4つの患者安全コンピテンシーモデルが比べられた。共通する核の領域は、安全文化、システム思考、チームワーク、コミュニケーション、リスク管理、ヒューマンファクターズ、継続的な学習であった。一方で、WHOのガイドは概念的には堅固だが、現在の医療環境をよりよく反映するための更新が必要であると指摘された。
+    condition:
+      region: 国際
+      対象: 医療専門職の学生と医療専門職
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9113
+    source: 'Eloranta S, Ketola S, Ikonen T. Integration of patient safety into educational curricula and continuing professional training - comparison of patient safety competency models. Front Health Serv. 2026;6:1757601'
+    doi: 10.3389/frhs.2026.1757601
+    pmid: null
+    pmcid: null
+    url: https://doi.org/10.3389/frhs.2026.1757601
+    source_license: CC BY（Frontiers の記事ページのライセンス表示文で確認、2026-12-17）
+    legal_basis: B
+    source_class: OPEN
+    corroboration: null
+  uncertainty: '仮番号 ME-140・仮出典 SRC-9113（レポジトリ登録時に正式番号へ振り直し）。比較対象は高所得地域のモデルであり、低・中所得国への一般化には注意が要る。共通領域は抄録、更新の必要性は本文の比較分析で確認した。'
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-17'
+    verifier: null
+    verified_at: null
+    status: draft
+```

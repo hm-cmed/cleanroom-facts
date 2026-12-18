@@ -4,13 +4,13 @@
 
 ## 1. 概要
 
-- 照合したカード：125 件（retired を除く）
-- DOI を Crossref で解決：54 件
-- 識別子を API で補完：1 件
+- 照合したカード：129 件（retired を除く）
+- DOI を Crossref で解決：56 件
+- 識別子を API で補完：0 件
 - 食い違い：0 件
 - source_class の判定差：1 件
 - unresolved（API 失敗）：0 件
-- 識別子なしで候補を出したもの：8 件
+- 識別子なしで候補を出したもの：10 件
 
 ## 2. 食い違い（書き換えていない）
 
@@ -30,7 +30,7 @@ ES・GD・IN・LV は人間の委任により判定値を反映済み。HP・UG 
 
 | ID | 項目 | 値 | 経路 |
 |---|---|---|---|
-| ME-014 | doi | 10.1097/00001888-199301000-00012 | PMID 8447896 の esummary |
+| — | | | なし |
 
 ## 5. unresolved
 
@@ -165,3 +165,7 @@ ES・GD・IN・LV は人間の委任により判定値を反映済み。HP・UG 
 | ME-136 | True | True | http://creativecommons.org/licenses/by-nc/4.0/ |  |
 | ME-137 | True | True | http://creativecommons.org/licenses/by-nc-nd/4.0/ |  |
 | ME-138 | True | True | https://creativecommons.org/licenses/by-nc-nd/4.0 |  |
+| ME-139 | False | None | — | 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力 |
+| ME-140 | True | True | https://creativecommons.org/licenses/by/4.0/ |  |
+| ME-141 | False | None | — | 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力 |
+| ME-142 | True | True | https://www.elsevier.com/tdm/userlicense/1.0/ |  |
