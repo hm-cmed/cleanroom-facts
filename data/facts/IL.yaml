@@ -12,13 +12,19 @@
     source_ref: SRC-411
     source: 'Ryerson CJ, Adegunsoye A, Piciucchi S, et al. Update of the International Multidisciplinary Classification of the Interstitial Pneumonias: An ERS/ATS Statement. Eur Respir J 2025;2500158'
     doi: 10.1183/13993003.00158-2025
-    pmid: null
+    pmid: '40774805'
     pmcid: null
     url: null
     source_license: 未確認
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://publications.ersnet.org/user-licence
+      notes: null
   uncertainty: 抄録（ERS の配信ページ）で確認。本文は未確認。PMID 未確認。出題基準（令和6年版）と国内の教科書的分類は2013年分類にもとづくため、用語の切り替え時期は国内の動向を見て判断する。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-218 (id: JlvnlyY)'
@@ -27,7 +33,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -36,6 +42,12 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-411 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 40774805 に設定（DOI 10.1183/13993003.00158-2025 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IL-002
   domain: IL
   subdomain: 特発性間質性肺炎
@@ -57,6 +69,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://academic.oup.com/pages/standard-publication-reuse-rights
+      notes: null
   uncertainty: 抄録（Weill Cornell の書誌ページ）で確認。2025年に ERS/ATS の改訂（SRC-411）が出ており、こちらは旧版。出題基準の病型名（NSIP・COP）との対応のために残す。頁は書誌ページに記載がなく、733-748 は API 照合で確認する。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-218 (id: JlvnlyY)'
@@ -65,7 +83,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -74,6 +92,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-412 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IL-003
   domain: IL
   subdomain: 特発性肺線維症
@@ -89,12 +110,18 @@
     source: 'Raghu G, Remy-Jardin M, Richeldi L, et al. Idiopathic Pulmonary Fibrosis (an Update) and Progressive Pulmonary Fibrosis in Adults: An Official ATS/ERS/JRS/ALAT Clinical Practice Guideline. Am J Respir Crit Care Med 2022;205:e18-e47'
     doi: 10.1164/rccm.202202-0399ST
     pmid: '35486072'
-    pmcid: null
+    pmcid: PMC9851481
     url: null
     source_license: 未確認
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: 抄録の要約で確認（本文は未確認）。DOI・PMID は検索結果の URL（qxmd・Weill Cornell）で確認。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-218 (id: JlvnlyY)；TBL-02-06-024 (id: JlAKpic)'
@@ -103,7 +130,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -112,6 +139,12 @@
   - date: '2026-11-23'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-410 の照合結果に合わせる）。作り手（Muse）のライセンス照合 第1回（reports/license_check_01_muse.md、2026-11-23）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC9851481 に設定（DOI 10.1164/rccm.202202-0399ST から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IL-004
   domain: IL
   subdomain: 特発性肺線維症
@@ -127,12 +160,18 @@
     source: 'Raghu G, Remy-Jardin M, Richeldi L, et al. Idiopathic Pulmonary Fibrosis (an Update) and Progressive Pulmonary Fibrosis in Adults: An Official ATS/ERS/JRS/ALAT Clinical Practice Guideline. Am J Respir Crit Care Med 2022;205:e18-e47'
     doi: 10.1164/rccm.202202-0399ST
     pmid: '35486072'
-    pmcid: null
+    pmcid: PMC9851481
     url: null
     source_license: 未確認
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: 抄録の要約で確認（本文は未確認）。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-218 (id: JlvnlyY)'
@@ -141,7 +180,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -150,6 +189,12 @@
   - date: '2026-11-23'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-410 の照合結果に合わせる）。作り手（Muse）のライセンス照合 第1回（reports/license_check_01_muse.md、2026-11-23）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC9851481 に設定（DOI 10.1164/rccm.202202-0399ST から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IL-005
   domain: IL
   subdomain: 進行性肺線維症
@@ -165,12 +210,18 @@
     source: 'Raghu G, Remy-Jardin M, Richeldi L, et al. Idiopathic Pulmonary Fibrosis (an Update) and Progressive Pulmonary Fibrosis in Adults: An Official ATS/ERS/JRS/ALAT Clinical Practice Guideline. Am J Respir Crit Care Med 2022;205:e18-e47'
     doi: 10.1164/rccm.202202-0399ST
     pmid: '35486072'
-    pmcid: null
+    pmcid: PMC9851481
     url: null
     source_license: 未確認
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: 抄録の要約で確認。肺機能上の進行の具体的な閾値（FVC・DLco の低下幅）は本文で確認していないため書いていない。出題基準 Ⅳ に PPF の項目はないため kokushi は null。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-218 (id: JlvnlyY)；TBL-01-00-219 (id: Jlvnlyc)'
@@ -179,7 +230,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -188,6 +239,12 @@
   - date: '2026-11-23'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-410 の照合結果に合わせる）。作り手（Muse）のライセンス照合 第1回（reports/license_check_01_muse.md、2026-11-23）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC9851481 に設定（DOI 10.1164/rccm.202202-0399ST から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IL-006
   domain: IL
   subdomain: 進行性肺線維症
@@ -203,12 +260,18 @@
     source: 'Raghu G, Remy-Jardin M, Richeldi L, et al. Idiopathic Pulmonary Fibrosis (an Update) and Progressive Pulmonary Fibrosis in Adults: An Official ATS/ERS/JRS/ALAT Clinical Practice Guideline. Am J Respir Crit Care Med 2022;205:e18-e47'
     doi: 10.1164/rccm.202202-0399ST
     pmid: '35486072'
-    pmcid: null
+    pmcid: PMC9851481
     url: null
     source_license: 未確認
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: 抄録の要約で確認。国内での PPF（進行性線維化を伴う間質性肺疾患）へのニンテダニブの承認時期は添付文書で確認していない。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-218 (id: JlvnlyY)；TBL-01-00-219 (id: Jlvnlyc)'
@@ -217,7 +280,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -226,6 +289,12 @@
   - date: '2026-11-23'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-410 の照合結果に合わせる）。作り手（Muse）のライセンス照合 第1回（reports/license_check_01_muse.md、2026-11-23）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC9851481 に設定（DOI 10.1164/rccm.202202-0399ST から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IL-007
   domain: IL
   subdomain: 特発性肺線維症
@@ -240,13 +309,19 @@
     source_ref: SRC-414
     source: Richeldi L, du Bois RM, Raghu G, et al. Efficacy and safety of nintedanib in idiopathic pulmonary fibrosis. N Engl J Med 2014;370:2071-2082
     doi: 10.1056/NEJMoa1402584
-    pmid: null
+    pmid: '24836310'
     pmcid: null
     url: null
     source_license: 未確認
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 抄録（リポジトリ掲載の書誌ページまたは本文 PDF）で確認。PMID は本チャットで確認できず null（API 照合で確定する）。下痢の割合はニンテダニブ群で61.5%（INPULSIS-1）と63.2%（INPULSIS-2）、プラセボ群で18.6%と18.3%。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-218 (id: JlvnlyY)'
@@ -255,7 +330,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -264,6 +339,12 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-414 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 24836310 に設定（DOI 10.1056/NEJMoa1402584 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IL-008
   domain: IL
   subdomain: 特発性肺線維症
@@ -278,13 +359,19 @@
     source_ref: SRC-415
     source: King TE Jr, Bradford WZ, Castro-Bernardini S, et al. A phase 3 trial of pirfenidone in patients with idiopathic pulmonary fibrosis. N Engl J Med 2014;370(22):2083-2092
     doi: 10.1056/NEJMoa1402582
-    pmid: null
+    pmid: '24836312'
     pmcid: null
     url: null
     source_license: 未確認
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 抄録（リポジトリ掲載の書誌ページまたは本文 PDF）で確認。PMID は本チャットで確認できず null（API 照合で確定する）。国内でのピルフェニドンの承認状況は添付文書で確認していない。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-218 (id: JlvnlyY)'
@@ -293,7 +380,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -302,6 +389,12 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-415 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 24836312 に設定（DOI 10.1056/NEJMoa1402582 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IL-009
   domain: IL
   subdomain: 特発性肺線維症
@@ -323,6 +416,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.nejmgroup.org/legal/terms-of-use.htm
+      notes: null
   uncertainty: 抄録（UFG のリポジトリ）で確認。PMID は検索結果の URL（Weill Cornell）で確認。下痢は18 mg 群41.3%、9 mg 群31.1%、プラセボ群16.0%。抗線維化薬の併用の有無による効果の差は抄録では確認していない。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-218 (id: JlvnlyY)'
@@ -331,7 +430,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -340,6 +439,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-416 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IL-010
   domain: IL
   subdomain: 特発性肺線維症
@@ -361,6 +463,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: PMDA 公開の審議結果報告書で確認（令和8年4月27日の医薬品第二部会、4月28日付の報告書）。承認日と薬価収載日は文書に明記がなく、添付文書で確認する。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-218 (id: JlvnlyY)；TBL-01-00-219 (id: Jlvnlyc)'
@@ -396,6 +504,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://academic.oup.com/pages/standard-publication-reuse-rights
+      notes: null
   uncertainty: リポジトリ（Imperial College）の書誌ページで確認。改訂後の定義の具体的な条件（期間、新たな両側の陰影、心不全・体液過剰の除外、誘因の有無による分類）は本文で確認していないため書いていない。補完回で本文を確認してカードを追加する。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-218 (id: JlvnlyY)'
@@ -404,12 +518,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/12_rs_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IL-012
   domain: IL
   subdomain: 進行性肺線維症
@@ -424,13 +541,19 @@
     source_ref: SRC-418
     source: Flaherty KR, Wells AU, Cottin V, et al. Nintedanib in Progressive Fibrosing Interstitial Lung Diseases. N Engl J Med 2019;381:1718-1727
     doi: 10.1056/NEJMoa1908681
-    pmid: null
+    pmid: '31566307'
     pmcid: null
     url: null
     source_license: 未確認
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.nejmgroup.org/legal/terms-of-use.htm
+      notes: null
   uncertainty: 抄録（リポジトリ掲載の書誌ページまたは本文 PDF）で確認。PMID は本チャットで確認できず null（API 照合で確定する）。UIP 様の画像所見をもつ群でも差は同様（-82.9 対 -211.1 mL/年）。下痢はニンテダニブ群66.9%、プラセボ群23.9%。出題基準 Ⅳ に PPF の項目はないため kokushi は null。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-218 (id: JlvnlyY)；TBL-01-00-219 (id: Jlvnlyc)'
@@ -439,7 +562,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -448,6 +571,12 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-418 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 31566307 に設定（DOI 10.1056/NEJMoa1908681 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IL-013
   domain: IL
   subdomain: 膠原病および類縁疾患に伴う肺病変
@@ -462,13 +591,19 @@
     source_ref: SRC-419
     source: Distler O, Highland KB, Gahlemann M, et al. Nintedanib for Systemic Sclerosis-Associated Interstitial Lung Disease. N Engl J Med 2019;380(26):2518-2528
     doi: 10.1056/NEJMoa1903076
-    pmid: null
+    pmid: '31112379'
     pmcid: null
     url: null
     source_license: 未確認
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.nejmgroup.org/legal/terms-of-use.htm
+      notes: null
   uncertainty: 抄録（リポジトリ掲載の書誌ページまたは本文 PDF）で確認。PMID は本チャットで確認できず null（API 照合で確定する）。多重代入による感度分析では P=0.06〜0.10 で、主解析ほど頑健ではない。下痢はニンテダニブ群75.7%、プラセボ群31.6%。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-219 (id: Jlvnlyc)'
@@ -477,7 +612,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -486,6 +621,12 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-419 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 31112379 に設定（DOI 10.1056/NEJMoa1903076 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IL-014
   domain: IL
   subdomain: 多発血管炎性肉芽腫症
@@ -500,13 +641,19 @@
     source_ref: SRC-420
     source: Robson JC, Grayson PC, Ponte C, et al. 2022 American College of Rheumatology/European Alliance of Associations for Rheumatology classification criteria for granulomatosis with polyangiitis. Arthritis Rheumatol 2022;74(3):393-399
     doi: 10.1002/art.41986
-    pmid: null
+    pmid: '35106964'
     pmcid: null
     url: https://rheumatology.org/api/asset/bltc07b08f3cb2e6bee
     source_license: 未確認
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: 表から読み取り（米国リウマチ学会掲載の基準の PDF）。分類基準は研究対象の均質化のためのもので、個々の患者の診断基準ではない。日本の厚生労働省研究班の診断基準とは別物。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-570 (id: JlvnmWg)'
@@ -515,7 +662,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -524,6 +671,12 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-420 の区分の訂正にあわせて provenance.source_class を UNKNOWN から RESTRICTED にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 35106964 に設定（DOI 10.1002/art.41986 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IL-015
   domain: IL
   subdomain: 顕微鏡的多発血管炎
@@ -545,6 +698,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 表から読み取り（UWE リポジトリ掲載の図）。書誌（雑誌名・巻・頁・DOI）は掲載ファイルに記載がなく未確認。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-569 (id: JlvnmWY)；TBL-01-00-219 (id: Jlvnlyc)'
@@ -576,13 +735,19 @@
     source_ref: SRC-422
     source: Grayson PC, Ponte C, Suppiah R, et al. 2022 American College of Rheumatology/European Alliance of Associations for Rheumatology classification criteria for eosinophilic granulomatosis with polyangiitis. Ann Rheum Dis 2022;81:309-314
     doi: 10.1136/annrheumdis-2021-221794
-    pmid: null
+    pmid: '35110334'
     pmcid: null
     url: null
     source_license: No commercial re-use（BMJ の権利表示）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 表から読み取り（抄録の重みづけ）。ほかの項目は、好酸球優位の血管外の炎症（+2）、多発単神経炎または運動神経障害（+1）、血尿（-1）。研究のための分類基準で、診断基準ではない。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-571 (id: JlvnmWk)'
@@ -591,12 +756,18 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/12_rs_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 35110334 に設定（DOI 10.1136/annrheumdis-2021-221794 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IL-017
   domain: IL
   subdomain: サルコイドーシス
@@ -611,13 +782,19 @@
     source_ref: SRC-423
     source: Crouser ED, Maier LA, Wilson KC, et al. Diagnosis and Detection of Sarcoidosis. An Official American Thoracic Society Clinical Practice Guideline. Am J Respir Crit Care Med 2020;201(8):e26-e51
     doi: 10.1164/rccm.202002-0251ST
-    pmid: null
-    pmcid: null
+    pmid: '32293205'
+    pmcid: PMC7159433
     url: https://escholarship.org/uc/item/35w6v8wz
     source_license: CC BY-NC 4.0
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by-nc/4.0/
+      notes: null
   uncertainty: 本文（eScholarship 掲載の PDF）で確認。日本サルコイドーシス／肉芽腫性疾患学会の診断基準とは照合していない。PMID 未確認。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-228 (id: Jlvnlzo)'
@@ -626,12 +803,21 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/12_rs_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 32293205 に設定（DOI 10.1164/rccm.202002-0251ST から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC7159433 に設定（DOI 10.1164/rccm.202002-0251ST から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IL-018
   domain: IL
   subdomain: サルコイドーシス
@@ -646,13 +832,19 @@
     source_ref: SRC-423
     source: Crouser ED, Maier LA, Wilson KC, et al. Diagnosis and Detection of Sarcoidosis. An Official American Thoracic Society Clinical Practice Guideline. Am J Respir Crit Care Med 2020;201(8):e26-e51
     doi: 10.1164/rccm.202002-0251ST
-    pmid: null
-    pmcid: null
+    pmid: '32293205'
+    pmcid: PMC7159433
     url: https://escholarship.org/uc/item/35w6v8wz
     source_license: CC BY-NC 4.0
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（バッチ2、作り手の調査 2026-11-11）：Establishing a Diagnosis of Pulmonary Sarcoidosis. J Clin Med 2023（CC BY レビュー）。lupus pernio・Heerfordt 症候群での生検回避と「EBUS を最初の手技とする」という ATS 推奨そのものは候補に載らず裏づけ対象外。ガイドライン抄録は条件付き推奨13件と述べるのみで個別内容は載らない。
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by-nc/4.0/
+      notes: null
   uncertainty: 本文で確認。いずれも条件付き推奨・エビデンスの質は非常に低い。無症状の両側肺門リンパ節腫脹では、生検の要否について推奨を出していない。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-228 (id: Jlvnlzo)；TBL-02-06-024 (id: JlAKpic)'
@@ -661,7 +853,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -670,6 +862,15 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（バッチ2、作り手の調査 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 32293205 に設定（DOI 10.1164/rccm.202002-0251ST から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC7159433 に設定（DOI 10.1164/rccm.202002-0251ST から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IL-019
   domain: IL
   subdomain: サルコイドーシス
@@ -684,13 +885,19 @@
     source_ref: SRC-423
     source: Crouser ED, Maier LA, Wilson KC, et al. Diagnosis and Detection of Sarcoidosis. An Official American Thoracic Society Clinical Practice Guideline. Am J Respir Crit Care Med 2020;201(8):e26-e51
     doi: 10.1164/rccm.202002-0251ST
-    pmid: null
-    pmcid: null
+    pmid: '32293205'
+    pmcid: PMC7159433
     url: https://escholarship.org/uc/item/35w6v8wz
     source_license: CC BY-NC 4.0
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（バッチ2、作り手の調査 2026-11-11）：Crouser ED, et al. Am J Respir Crit Care Med 2020（当該論文）の PubMed 抄録レコード＋ NHLBI Sa…。クレアチニン・ALP・血算・眼科診察・心電図を「条件付きで提案」という推奨の組み立て自体は抄録に列挙されず（抄録は条件付き推奨13件と総数のみ）、この部分は裏づけ対象外。カードに PMID が無く今回特定（32293205）。
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by-nc/4.0/
+      notes: null
   uncertainty: 本文で確認。エビデンスの質はいずれも非常に低い。トランスアミナーゼは推奨なし。ビタミン D を評価する場合は25-OH 体と1,25-OH 体の両方を測ることを提案。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-228 (id: Jlvnlzo)'
@@ -699,7 +906,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -708,6 +915,15 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（バッチ2、作り手の調査 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 32293205 に設定（DOI 10.1164/rccm.202002-0251ST から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC7159433 に設定（DOI 10.1164/rccm.202002-0251ST から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IL-020
   domain: IL
   subdomain: サルコイドーシス
@@ -722,13 +938,19 @@
     source_ref: SRC-423
     source: Crouser ED, Maier LA, Wilson KC, et al. Diagnosis and Detection of Sarcoidosis. An Official American Thoracic Society Clinical Practice Guideline. Am J Respir Crit Care Med 2020;201(8):e26-e51
     doi: 10.1164/rccm.202002-0251ST
-    pmid: null
-    pmcid: null
+    pmid: '32293205'
+    pmcid: PMC7159433
     url: https://escholarship.org/uc/item/35w6v8wz
     source_license: CC BY-NC 4.0
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（バッチ2、作り手の調査 2026-11-11）：NHLBI（NIH）Sarcoidosis - Diagnosis ページ。カードの核である推奨内容（心症状のない患者に心エコー/ホルターをルーチンに行わない、心病変が疑わしければ PET や心エコーより心臓MRIを優先）は政府ページに記載がなく裏づけ対象外。ガイドライン抄録にも個別の条件付き推奨は載らない。
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by-nc/4.0/
+      notes: null
   uncertainty: 本文で確認。いずれも条件付き推奨・エビデンスの質は非常に低い。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-228 (id: Jlvnlzo)；TBL-02-06-023 (id: JlAKpiY)'
@@ -737,7 +959,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -746,6 +968,15 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（バッチ2、作り手の調査 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 32293205 に設定（DOI 10.1164/rccm.202002-0251ST から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC7159433 に設定（DOI 10.1164/rccm.202002-0251ST から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IL-021
   domain: IL
   subdomain: サルコイドーシス
@@ -760,13 +991,19 @@
     source_ref: SRC-423
     source: Crouser ED, Maier LA, Wilson KC, et al. Diagnosis and Detection of Sarcoidosis. An Official American Thoracic Society Clinical Practice Guideline. Am J Respir Crit Care Med 2020;201(8):e26-e51
     doi: 10.1164/rccm.202002-0251ST
-    pmid: null
-    pmcid: null
+    pmid: '32293205'
+    pmcid: PMC7159433
     url: https://escholarship.org/uc/item/35w6v8wz
     source_license: CC BY-NC 4.0
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（バッチ2、作り手の調査 2026-11-11）：Establishing a Diagnosis of Pulmonary Sarcoidosis. J Clin Med 2023（CC BY レビュー）。「ATS 2020 が推奨の対象としていない」はガイドライン側の記載事項であり、候補では裏づけられない（ガイドライン抄録の推奨一覧にも BAL は含まれないことと整合するが、それ自体は本文確認のまま）。
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by-nc/4.0/
+      notes: null
   uncertainty: 本文で確認（支持的な所見としての記載）。CD4/CD8 比の具体的な閾値は書いていない。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-228 (id: Jlvnlzo)；TBL-02-06-024 (id: JlAKpic)'
@@ -775,7 +1012,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -784,6 +1021,15 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（バッチ2、作り手の調査 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 32293205 に設定（DOI 10.1164/rccm.202002-0251ST から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC7159433 に設定（DOI 10.1164/rccm.202002-0251ST から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IL-022
   domain: IL
   subdomain: サルコイドーシス
@@ -798,13 +1044,19 @@
     source_ref: SRC-423
     source: Crouser ED, Maier LA, Wilson KC, et al. Diagnosis and Detection of Sarcoidosis. An Official American Thoracic Society Clinical Practice Guideline. Am J Respir Crit Care Med 2020;201(8):e26-e51
     doi: 10.1164/rccm.202002-0251ST
-    pmid: null
-    pmcid: null
+    pmid: '32293205'
+    pmcid: PMC7159433
     url: https://escholarship.org/uc/item/35w6v8wz
     source_license: CC BY-NC 4.0
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（バッチ2、作り手の調査 2026-11-11）：NHLBI（NIH）Pulmonary Hypertension - Diagnosis ページ。サルコイドーシスに特化した手順（まず心エコー、心エコーで示唆されれば右心カテーテル）という順序の明記は政府ページになく、この点は裏づけ対象外。ガイドライン抄録にも個別推奨は載らない。
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by-nc/4.0/
+      notes: null
   uncertainty: 本文で確認。心エコーで示唆されない場合の右心カテーテルは個別に判断する（best practice statement）。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-228 (id: Jlvnlzo)；TBL-01-00-226 (id: JlvnlzQ)'
@@ -813,7 +1065,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -822,6 +1074,15 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（バッチ2、作り手の調査 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 32293205 に設定（DOI 10.1164/rccm.202002-0251ST から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC7159433 に設定（DOI 10.1164/rccm.202002-0251ST から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IL-023
   domain: IL
   subdomain: 過敏性肺炎
@@ -843,6 +1104,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 日本呼吸器学会が掲載した ATS のプレスリリースで確認（ガイドライン本文は未確認）。DOI・PMID 未確認。急性・慢性という従来の分類とは基準が異なる。日本呼吸器学会の過敏性肺炎診療指針とは照合していない。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-227 (id: Jlvnlzk)'
@@ -881,6 +1148,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: ATS のプレスリリースで確認（本文は未確認）。質問票は現時点では推奨せず、開発と検証を求めている。リンパ球分画の閾値は書いていない。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-227 (id: Jlvnlzk)；TBL-02-06-024 (id: JlAKpic)'
@@ -919,6 +1192,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: ATS のプレスリリースで確認（本文は未確認）。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-227 (id: Jlvnlzk)；TBL-02-06-024 (id: JlAKpic)'
@@ -949,7 +1228,7 @@
   provenance:
     source_ref: SRC-425
     source: Shorr AF, et al. Acute eosinophilic pneumonia among US military personnel deployed in or near Iraq. JAMA 2004（12月号）
-    doi: null
+    doi: 10.1001/jama.292.24.2997
     pmid: '15613668'
     pmcid: null
     url: null
@@ -957,6 +1236,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 抄録（QxMD の書誌ページ）で確認。PMID は同ページで確認、DOI・巻・頁は未確認。気管支肺胞洗浄を受けた6人の好酸球の中央値は40.5%、死亡は2人。急性好酸球性肺炎の診断基準（BAL 好酸球の閾値など）はこの出典では確認していない。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-229 (id: Jlvnlzw)'
@@ -965,7 +1250,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -974,6 +1259,12 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-425 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: doi を 10.1001/jama.292.24.2997 に設定（PMID 15613668 の esummary から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IL-027
   domain: IL
   subdomain: アレルギー性気管支肺真菌症
@@ -988,13 +1279,19 @@
     source_ref: SRC-426
     source: Agarwal R, et al（ISHAM-ABPA working group）. Revised ISHAM-ABPA working group clinical practice guidelines for diagnosing, classifying and treating allergic bronchopulmonary aspergillosis/mycoses. Eur Respir J 2024;63(4):2400061
     doi: 10.1183/13993003.00061-2024
-    pmid: null
-    pmcid: null
+    pmid: '38423624'
+    pmcid: PMC10991853
     url: null
     source_license: 未確認
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc/4.0/
+      notes: null
   uncertainty: 表から読み取り（ERS の掲載ページ）。好酸球数は過去の値でもよいとされる。胸部 X 線の一過性陰影も画像所見として扱う。日本の ABPM 診断基準（Asano ら）とは基準が異なり、照合していない。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-231 (id: Jlvnlz8)'
@@ -1003,7 +1300,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1012,6 +1309,15 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-426 の区分の訂正にあわせて provenance.source_class を UNKNOWN から RESTRICTED にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 38423624 に設定（DOI 10.1183/13993003.00061-2024 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC10991853 に設定（DOI 10.1183/13993003.00061-2024 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IL-028
   domain: IL
   subdomain: アレルギー性気管支肺真菌症
@@ -1026,13 +1332,19 @@
     source_ref: SRC-426
     source: Agarwal R, et al（ISHAM-ABPA working group）. Revised ISHAM-ABPA working group clinical practice guidelines for diagnosing, classifying and treating allergic bronchopulmonary aspergillosis/mycoses. Eur Respir J 2024;63(4):2400061
     doi: 10.1183/13993003.00061-2024
-    pmid: null
-    pmcid: null
+    pmid: '38423624'
+    pmcid: PMC10991853
     url: null
     source_license: 未確認
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc/4.0/
+      notes: null
   uncertainty: ERS の掲載ページで確認。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-231 (id: Jlvnlz8)；TBL-02-06-023 (id: JlAKpiY)'
@@ -1041,7 +1353,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1050,6 +1362,15 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-426 の区分の訂正にあわせて provenance.source_class を UNKNOWN から RESTRICTED にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 38423624 に設定（DOI 10.1183/13993003.00061-2024 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC10991853 に設定（DOI 10.1183/13993003.00061-2024 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IL-029
   domain: IL
   subdomain: アレルギー性気管支肺真菌症
@@ -1064,13 +1385,19 @@
     source_ref: SRC-426
     source: Agarwal R, et al（ISHAM-ABPA working group）. Revised ISHAM-ABPA working group clinical practice guidelines for diagnosing, classifying and treating allergic bronchopulmonary aspergillosis/mycoses. Eur Respir J 2024;63(4):2400061
     doi: 10.1183/13993003.00061-2024
-    pmid: null
-    pmcid: null
+    pmid: '38423624'
+    pmcid: PMC10991853
     url: null
     source_license: 未確認
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc/4.0/
+      notes: null
   uncertainty: ERS の掲載ページで確認。推奨はデルファイ法による合意（合意率70〜97%）で、GRADE の推奨の強さではない。用量は表から読み取り。併用療法は過去1〜2年に2回以上増悪した場合に推奨。国内での生物学的製剤の ABPA への保険適用は確認していない。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-231 (id: Jlvnlz8)'
@@ -1079,7 +1406,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1088,6 +1415,15 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-426 の区分の訂正にあわせて provenance.source_class を UNKNOWN から RESTRICTED にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 38423624 に設定（DOI 10.1183/13993003.00061-2024 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC10991853 に設定（DOI 10.1183/13993003.00061-2024 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IL-030
   domain: IL
   subdomain: 薬剤性肺障害
@@ -1102,13 +1438,19 @@
     source_ref: SRC-427
     source: 'Kudoh S, Kato H, Nishiwaki Y, et al. Interstitial lung disease in Japanese patients with lung cancer: a cohort and nested case-control study. Am J Respir Crit Care Med 2008;177(12):1348-1357'
     doi: 10.1164/rccm.200710-1501OC
-    pmid: null
+    pmid: '18337594'
     pmcid: null
     url: null
     source_license: 未確認
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://academic.oup.com/pages/standard-publication-reuse-rights
+      notes: null
   uncertainty: 抄録（藤田医科大学の書誌ページ）で確認。PMID は本チャットで確認できず null（API 照合で確定する）。最初の4週の調整オッズ比は3.8。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-230 (id: Jlvnlz0)'
@@ -1117,7 +1459,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1126,6 +1468,12 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-427 の照合結果に合わせる）。作り手（Muse）のライセンス照合 第2回（reports/license_check_02_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 18337594 に設定（DOI 10.1164/rccm.200710-1501OC から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IL-031
   domain: IL
   subdomain: 薬剤性肺障害
@@ -1140,13 +1488,19 @@
     source_ref: SRC-427
     source: 'Kudoh S, Kato H, Nishiwaki Y, et al. Interstitial lung disease in Japanese patients with lung cancer: a cohort and nested case-control study. Am J Respir Crit Care Med 2008;177(12):1348-1357'
     doi: 10.1164/rccm.200710-1501OC
-    pmid: null
+    pmid: '18337594'
     pmcid: null
     url: null
     source_license: 未確認
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://academic.oup.com/pages/standard-publication-reuse-rights
+      notes: null
   uncertainty: 抄録で確認。間質性肺疾患による死亡はゲフィチニブ群31.6%、化学療法群27.9%で、両群に有意差はなかった。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-230 (id: Jlvnlz0)'
@@ -1155,7 +1509,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1164,6 +1518,12 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-427 の照合結果に合わせる）。作り手（Muse）のライセンス照合 第2回（reports/license_check_02_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 18337594 に設定（DOI 10.1164/rccm.200710-1501OC から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IL-032
   domain: IL
   subdomain: 放射線肺炎
@@ -1178,13 +1538,19 @@
     source_ref: SRC-428
     source: Marks LB, Bentzen SM, Deasy JO, et al. Radiation Dose-Volume Effects in the Lung. Int J Radiat Oncol Biol Phys 2010;76(3 Suppl):S70-S76
     doi: 10.1016/j.ijrobp.2009.06.091
-    pmid: null
-    pmcid: null
+    pmid: '20171521'
+    pmcid: PMC3576042
     url: null
     source_license: 未確認
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 抄録（ワシントン大学の書誌ページ）で確認。V20 や平均肺線量などの具体的な目安は本文で確認していないため書いていない。PMID 未確認。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-223 (id: Jlvnlys)'
@@ -1193,7 +1559,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1202,6 +1568,15 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-428 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 20171521 に設定（DOI 10.1016/j.ijrobp.2009.06.091 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC3576042 に設定（DOI 10.1016/j.ijrobp.2009.06.091 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IL-033
   domain: IL
   subdomain: じん肺
@@ -1223,6 +1598,12 @@
     legal_basis: C
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 法令の条文を掲載するサイト（hourei.net）で確認。e-Gov 法令検索での照合は未了。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-220 (id: Jlvnlyw)；TBL-01-00-221 (id: Jlvnly4)'
@@ -1258,6 +1639,12 @@
     legal_basis: C
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 法令の条文を掲載するサイトで確認（第3条・第4条・第23条）。各型・各管理区分の具体的な要件と、合併症の種類（施行規則で定める）は条文で確認していない。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-220 (id: Jlvnlyw)；TBL-01-00-221 (id: Jlvnly4)；TBL-02-06-023 (id: JlAKpiY)'
@@ -1331,6 +1718,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 抄録（ミラノ大学のリポジトリ）で確認。定義の他の要件（発症1週間以内、両側陰影、心不全・体液過剰で説明できないこと、PEEP 5 cmH2O 以上での評価）は抄録に記載がなく、本文で確認していない。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-236 (id: JlvnlzE)'
@@ -1339,7 +1732,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1348,6 +1741,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-431 の照合結果に合わせる）。作り手（Muse）のライセンス照合 第2回（reports/license_check_02_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IL-037
   domain: IL
   subdomain: 急性呼吸窮迫症候群<ARDS>
@@ -1369,6 +1765,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 抄録で確認。「改善の幅は小さい」は数値からの評価で、抄録の表現ではない。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-236 (id: JlvnlzE)'
@@ -1377,7 +1779,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1386,6 +1788,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-431 の照合結果に合わせる）。作り手（Muse）のライセンス照合 第2回（reports/license_check_02_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IL-038
   domain: IL
   subdomain: 急性呼吸窮迫症候群<ARDS>
@@ -1407,6 +1812,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: ルワンダ大学のリポジトリの要約で確認（本文・抄録の全文は未確認）。DOI・PMID 未確認。資源の限られた地域での適用を想定した変更も含む。日本の ARDS 診療ガイドライン2021はベルリン定義を用いている（SRC-435）。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-236 (id: JlvnlzE)；TBL-02-06-023 (id: JlAKpiY)'
@@ -1437,7 +1848,7 @@
   provenance:
     source_ref: SRC-433
     source: The Acute Respiratory Distress Syndrome Network. Ventilation with lower tidal volumes as compared with traditional tidal volumes for acute lung injury and the acute respiratory distress syndrome. N Engl J Med 2000;342(18):1301-1308
-    doi: null
+    doi: 10.1056/NEJM200005043421801
     pmid: '10793162'
     pmcid: null
     url: null
@@ -1445,6 +1856,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 本文 PDF（コーネル大学のサイト）の抄録で確認。PMID は検索結果の URL（QxMD）で確認、DOI 未確認。主要評価項目は「補助呼吸なしで退院する前の死亡」。人工呼吸器を使わない日数も低換気量群で多かった。中間解析4回目で有効中止。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-236 (id: JlvnlzE)；TBL-02-06-027 (id: JlAKpio)'
@@ -1453,7 +1870,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1462,6 +1879,12 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-433 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: doi を 10.1056/NEJM200005043421801 に設定（PMID 10793162 の esummary から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IL-040
   domain: IL
   subdomain: 急性呼吸窮迫症候群<ARDS>
@@ -1476,13 +1899,19 @@
     source_ref: SRC-434
     source: Guérin C, Reignier J, Richard JC, et al（PROSEVA Study Group）. Prone positioning in severe acute respiratory distress syndrome. N Engl J Med 2013;368(23):2159-2168
     doi: 10.1056/NEJMoa1214103
-    pmid: null
+    pmid: '23688302'
     pmcid: null
     url: null
     source_license: 未確認
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 本文 PDF の抄録で確認。PMID は本チャットで確認できず null（API 照合で確定する）。90日死亡率も23.6% 対 41.0%で低下。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-236 (id: JlvnlzE)；TBL-02-06-027 (id: JlAKpio)'
@@ -1491,7 +1920,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1500,6 +1929,12 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-434 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 23688302 に設定（DOI 10.1056/NEJMoa1214103 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IL-041
   domain: IL
   subdomain: 急性呼吸窮迫症候群<ARDS>
@@ -1514,13 +1949,19 @@
     source_ref: SRC-435
     source: Tasaka S, Ohshimo S, Takeuchi M, et al. ARDS Clinical Practice Guideline 2021. J Intensive Care 2022;10(1):32
     doi: 10.1186/s40560-022-00615-6
-    pmid: null
-    pmcid: null
+    pmid: '35799288'
+    pmcid: PMC9263056
     url: null
     source_license: CC BY 4.0
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0
+      notes: null
   uncertainty: Springer の掲載ページ（英語版）で確認。体重が予測体重かどうかは掲載ページの範囲では確認できていない。PMID は本チャットで確認できず null（API 照合で確定する）。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-236 (id: JlvnlzE)；TBL-02-06-027 (id: JlAKpio)'
@@ -1529,7 +1970,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1538,6 +1979,15 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-435 の区分の訂正にあわせて provenance.source_class を UNKNOWN から OPEN にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 35799288 に設定（DOI 10.1186/s40560-022-00615-6 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC9263056 に設定（DOI 10.1186/s40560-022-00615-6 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IL-042
   domain: IL
   subdomain: 急性呼吸窮迫症候群<ARDS>
@@ -1552,13 +2002,19 @@
     source_ref: SRC-435
     source: Tasaka S, Ohshimo S, Takeuchi M, et al. ARDS Clinical Practice Guideline 2021. J Intensive Care 2022;10(1):32
     doi: 10.1186/s40560-022-00615-6
-    pmid: null
-    pmcid: null
+    pmid: '35799288'
+    pmcid: PMC9263056
     url: null
     source_license: CC BY 4.0
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0
+      notes: null
   uncertainty: Springer の掲載ページで確認。低用量・高用量の具体的な用量と投与期間は確認していない。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-236 (id: JlvnlzE)'
@@ -1567,7 +2023,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1576,6 +2032,15 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-435 の区分の訂正にあわせて provenance.source_class を UNKNOWN から OPEN にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 35799288 に設定（DOI 10.1186/s40560-022-00615-6 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC9263056 に設定（DOI 10.1186/s40560-022-00615-6 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IL-043
   domain: IL
   subdomain: 急性呼吸窮迫症候群<ARDS>
@@ -1590,13 +2055,19 @@
     source_ref: SRC-435
     source: Tasaka S, Ohshimo S, Takeuchi M, et al. ARDS Clinical Practice Guideline 2021. J Intensive Care 2022;10(1):32
     doi: 10.1186/s40560-022-00615-6
-    pmid: null
-    pmcid: null
+    pmid: '35799288'
+    pmcid: PMC9263056
     url: null
     source_license: CC BY 4.0
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0
+      notes: null
   uncertainty: Springer の掲載ページで確認。目標 SpO2 の具体的な範囲は確認していない。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-236 (id: JlvnlzE)；TBL-02-06-027 (id: JlAKpio)'
@@ -1605,7 +2076,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1614,6 +2085,15 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-435 の区分の訂正にあわせて provenance.source_class を UNKNOWN から OPEN にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 35799288 に設定（DOI 10.1186/s40560-022-00615-6 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC9263056 に設定（DOI 10.1186/s40560-022-00615-6 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IL-044
   domain: IL
   subdomain: 肺リンパ脈管筋腫症<LAM>
@@ -1629,12 +2109,18 @@
     source: 'McCormack FX, et al. Official American Thoracic Society/Japanese Respiratory Society Clinical Practice Guidelines: Lymphangioleiomyomatosis Diagnosis and Management. Am J Respir Crit Care Med 2016（9月15日号）'
     doi: 10.1164/rccm.201607-1384ST
     pmid: '27628078'
-    pmcid: null
+    pmcid: PMC5803656
     url: null
     source_license: 未確認
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://academic.oup.com/pages/standard-publication-reuse-rights
+      notes: null
   uncertainty: ATS のプレスリリース（newswise 掲載）で確認。ガイドライン本文・DOI・PMID は未確認。シロリムスの国内承認状況は添付文書で確認していない。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-238 (id: Jlvnl0o)'
@@ -1643,7 +2129,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1658,6 +2144,12 @@
   - date: '2026-11-23'
     by: claude-code
     change: PMID を補完（SRC-436 と同じ）。作り手（Muse）のライセンス照合 第1回（reports/license_check_01_muse.md、2026-11-23）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC5803656 に設定（DOI 10.1164/rccm.201607-1384ST から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IL-045
   domain: IL
   subdomain: 肺リンパ脈管筋腫症<LAM>
@@ -1673,12 +2165,18 @@
     source: 'McCormack FX, et al. Official American Thoracic Society/Japanese Respiratory Society Clinical Practice Guidelines: Lymphangioleiomyomatosis Diagnosis and Management. Am J Respir Crit Care Med 2016（9月15日号）'
     doi: 10.1164/rccm.201607-1384ST
     pmid: '27628078'
-    pmcid: null
+    pmcid: PMC5803656
     url: null
     source_license: 未確認
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://academic.oup.com/pages/standard-publication-reuse-rights
+      notes: null
   uncertainty: ATS のプレスリリースで確認。VEGF-D の診断閾値は確認していない。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-238 (id: Jlvnl0o)；TBL-02-06-023 (id: JlAKpiY)'
@@ -1687,7 +2185,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1702,6 +2200,12 @@
   - date: '2026-11-23'
     by: claude-code
     change: PMID を補完（SRC-436 と同じ）。作り手（Muse）のライセンス照合 第1回（reports/license_check_01_muse.md、2026-11-23）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC5803656 に設定（DOI 10.1164/rccm.201607-1384ST から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IL-046
   domain: IL
   subdomain: 肺リンパ脈管筋腫症<LAM>
@@ -1717,12 +2221,18 @@
     source: 'McCormack FX, et al. Official American Thoracic Society/Japanese Respiratory Society Clinical Practice Guidelines: Lymphangioleiomyomatosis Diagnosis and Management. Am J Respir Crit Care Med 2016（9月15日号）'
     doi: 10.1164/rccm.201607-1384ST
     pmid: '27628078'
-    pmcid: null
+    pmcid: PMC5803656
     url: null
     source_license: 未確認
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://academic.oup.com/pages/standard-publication-reuse-rights
+      notes: null
   uncertainty: ATS のプレスリリースで確認。乳び胸水が問題となる例では、侵襲的な処置の前にシロリムスを試すことを提案（条件付き）。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-238 (id: Jlvnl0o)'
@@ -1731,7 +2241,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1746,6 +2256,12 @@
   - date: '2026-11-23'
     by: claude-code
     change: PMID を補完（SRC-436 と同じ）。作り手（Muse）のライセンス照合 第1回（reports/license_check_01_muse.md、2026-11-23）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC5803656 に設定（DOI 10.1164/rccm.201607-1384ST から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IL-047
   domain: IL
   subdomain: 肺胞蛋白症
@@ -1760,13 +2276,19 @@
     source_ref: SRC-437
     source: Tazawa R, Ueda T, Abe M, et al. Inhaled GM-CSF for Pulmonary Alveolar Proteinosis. N Engl J Med 2019;381:923-932
     doi: 10.1056/NEJMoa1816216
-    pmid: null
+    pmid: '31483963'
     pmcid: null
     url: null
     source_license: Copyright © 2019 Massachusetts Medical Society
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.nejmgroup.org/legal/terms-of-use.htm
+      notes: null
   uncertainty: 本文 PDF（千葉大学のリポジトリ）の抄録で確認。PMID は本チャットで確認できず null（API 照合で確定する）。DLco・CT の肺野濃度も改善したが、肺活量・CAT スコア・6分間歩行距離には差がなく、著者は臨床的な利益は認めなかったとしている。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-239 (id: Jlvnl0s)'
@@ -1775,12 +2297,18 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/12_rs_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 31483963 に設定（DOI 10.1056/NEJMoa1816216 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IL-048
   domain: IL
   subdomain: 肺胞蛋白症
@@ -1802,6 +2330,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: PMDA 掲載の患者向医薬品ガイド（2024年4月作成）で確認。承認日は文書に記載がない（発売は2024年7月との報道あり）。超音波式（メッシュ式を除く）以外のネブライザーを使う。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-239 (id: Jlvnl0s)'
@@ -1836,6 +2370,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 割合はいずれもレビューが引用する複数報告の集約であり、単一コホートの値ではない。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)'
@@ -1844,7 +2384,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1853,6 +2393,9 @@
   - date: '2026-11-01'
     by: claude-code
     change: ブラッシュアップE：condition.region に「国際」を入れた（作り手の候補、確度中。condition が空だったので新設した）。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IL-050
   domain: IL
   subdomain: Langerhans細胞組織球症
@@ -1873,6 +2416,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: ライセンス表示を Crossref で確認できなかったため、source_class は UNKNOWN とした。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)'
@@ -1881,7 +2430,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1893,6 +2442,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-539 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IL-051
   domain: IL
   subdomain: アミロイドーシス
@@ -1914,6 +2466,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)'
@@ -1922,12 +2480,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/14_rs_supp.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IL-052
   domain: IL
   subdomain: 特発性器質化肺炎
@@ -1948,6 +2509,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-218 (id: JlvnlyY)'
@@ -1956,7 +2523,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1965,6 +2532,9 @@
   - date: '2026-11-01'
     by: claude-code
     change: ブラッシュアップE：condition.region に「国際」を入れた（作り手の候補、確度中。condition が空だったので新設した）。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IL-053
   domain: IL
   subdomain: 化学薬品、重金属などによる肺障害
@@ -1986,6 +2556,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: ライセンス表示を Crossref で確認できなかったため source_class は UNKNOWN とした。1992年の単一工場での調査であり、現在の曝露環境への一般化には限界がある。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)'
@@ -1994,7 +2570,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -2003,6 +2579,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-542 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IL-054
   domain: IL
   subdomain: 酸素中毒
@@ -2024,6 +2603,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: 吸入酸素分画と時間の値はレビューが引用する既報の集約であり、個々の患者での厳密な安全域を示すものではない。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)'
@@ -2032,7 +2617,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -2041,6 +2626,9 @@
   - date: '2026-11-01'
     by: claude-code
     change: ブラッシュアップE：condition.region に「国際」を入れた（作り手の候補、確度中）。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IL-055
   domain: IL
   subdomain: パラコート中毒
@@ -2061,6 +2649,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（バッチ2、作り手の調査 2026-11-11）：米国環境保護庁（EPA）. Recognition and Management of Pesticide Poisonings, Chapter 12: Pa…。現出典（Korean J Intern Med 2009）の抄録は総説的論説の短い要旨で数値を含まないため抄録レコードでは裏づけられない。同論文の全文（PMC2698628）にはカードの全数値が原文どおり載るが、ライセンスは CC BY-NC のため自由な出典にはならず、RESTRICTED は正し。'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc/3.0/
+      notes: null
   uncertainty: 本出典は総説的な論説であり、致死量と生存率は本稿自体の症例データではなく、引用された既報に基づく二次的な記述を含む。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)'
@@ -2069,7 +2663,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -2078,6 +2672,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（バッチ2、作り手の調査 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IL-056
   domain: IL
   subdomain: 肺胞微石症
@@ -2098,6 +2695,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: true
+      license_from_crossref: null
+      notes: null
   uncertainty: DOI は Crossref の検索と ID 変換のいずれでも確認できなかったため null とした。誌面のページ範囲も未確認。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)'
@@ -2106,7 +2709,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -2115,6 +2718,9 @@
   - date: '2026-11-01'
     by: claude-code
     change: ブラッシュアップE：condition.region に「国際」を入れた（作り手の候補、確度中。condition が空だったので新設した）。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IL-057
   domain: IL
   subdomain: 悪性リンパ腫、白血病
@@ -2130,13 +2736,19 @@
     source_ref: SRC-547
     source: Sapuppo G, Frazzetto S, Pirosa MC, Zucca E. Epidemiology, diagnosis, and treatment of primary pulmonary mucosa-associated lymphoid tissue lymphoma. Chin Clin Oncol 2026;15(3):46
     doi: 10.21037/cco-2025-1-134
-    pmid: null
+    pmid: '42425779'
     pmcid: null
     url: https://cco.amegroups.org/article/view/155714/html
     source_license: CC BY-NC-ND 4.0
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: レビューに引用された研究の数値で、一次資料は未照合（二次資料経由）。白血病の肺浸潤は扱っていない
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)'
@@ -2145,7 +2757,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -2154,6 +2766,12 @@
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/14_rs_supp.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 42425779 に設定（DOI 10.21037/cco-2025-1-134 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IL-058
   domain: IL
   subdomain: Langerhans細胞組織球症
@@ -2169,13 +2787,19 @@
     source_ref: SRC-561
     source: Radzikowska E. Update on Pulmonary Langerhans Cell Histiocytosis. Front Med 2020;7:582581
     doi: 10.3389/fmed.2020.582581
-    pmid: null
+    pmid: '33763431'
     pmcid: PMC7982411
     url: https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2020.582581/full
     source_license: 未確認（取得した本文にライセンス表示なし）
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: レビューの記載で、引用元の一次資料は未照合（二次資料経由）。経過中の気胸の頻度は本文内で30〜40%との記載もあり一致しない。クラドリビンの国内での適応は未確認
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)'
@@ -2184,7 +2808,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -2193,6 +2817,12 @@
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/14_rs_supp.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 33763431 に設定（DOI 10.3389/fmed.2020.582581 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IL-059
   domain: IL
   subdomain: アミロイドーシス
@@ -2209,13 +2839,19 @@
     source_ref: SRC-562
     source: Milani P, Basset M, Russo F, et al. The lung in amyloidosis. Eur Respir Rev 2017;26:170046
     doi: 10.1183/16000617.0046-2017
-    pmid: null
-    pmcid: null
+    pmid: '28877975'
+    pmcid: PMC9488920
     url: https://www.openaccessrepository.it/record/28159/files/fulltext.pdf
     source_license: CC BY-NC 4.0（© ERS 2017）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)'
@@ -2224,7 +2860,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -2233,6 +2869,15 @@
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/14_rs_supp.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 28877975 に設定（DOI 10.1183/16000617.0046-2017 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC9488920 に設定（DOI 10.1183/16000617.0046-2017 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IL-060
   domain: IL
   subdomain: 特発性器質化肺炎<COP>
@@ -2248,13 +2893,19 @@
     source_ref: SRC-563
     source: Saito Z, Kaneko Y, Hasegawa T, et al. Predictive factors for relapse of cryptogenic organizing pneumonia. BMC Pulm Med 2019;19
     doi: 10.1186/s12890-018-0764-8
-    pmid: null
+    pmid: '30626371'
     pmcid: PMC6327473
     url: https://doaj.org/article/ca859b396f4341c6b0efa7b045901985
     source_license: 未確認（BMC 誌。取得範囲にライセンス表示なし）
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 施設・国は取得範囲で確認していない。初期のステロイド量と減量方法は抄録に記載がない。ライセンスは未確認
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-218 (id: JlvnlyY)'
@@ -2263,7 +2914,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -2272,6 +2923,12 @@
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/14_rs_supp.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 30626371 に設定（DOI 10.1186/s12890-018-0764-8 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IL-061
   domain: IL
   subdomain: 化学薬品、重金属などによる肺障害
@@ -2295,6 +2952,12 @@
     legal_basis: B
     source_class: GOV_US
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 2014年10月に最終確認され、以後は更新されないアーカイブ資料。濃度と症状の対応は表から読み取り
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)'
@@ -2326,13 +2989,19 @@
     source_ref: SRC-4891
     source: 'Suzuki Y, Suda T. Eosinophilic pneumonia: A review of the previous literature, causes, diagnosis, and management. Allergol Int. 2019;68(4):413-419'
     doi: 10.1016/j.alit.2019.05.006
-    pmid: null
+    pmid: '31253537'
     pmcid: null
     url: https://doi.org/10.1016/j.alit.2019.05.006
     source_license: CC BY-NC-ND 4.0（論文の表示）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: 副腎皮質ステロイド（プレドニゾロン）は国内で承認されている薬剤だが、添付文書の効能・効果に好酸球性肺炎の明記は確認しておらず、本疾患への投与が適応外使用として位置づけられる可能性がある。用量と漸減期間は出典（Suzuki & Suda 2019）の記載に基づく。PMID は本作業では確認できなかったため null とした（DOI で文献は一意に特定できる）。既存の IL-026 は単一コホートの疫学のみであり、本カードは疾患の一般像を担う
   curriculum:
     kokushi: 医学各論 Ⅳ-3-A-③（好酸球性肺炎、a）
@@ -2341,7 +3010,7 @@
     created: '2026-11-01'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-01'
@@ -2350,3 +3019,9 @@
   - date: '2026-11-01'
     by: claude-code
     change: ブラッシュアップE：condition.region に「国際」を入れた（作り手の候補、確度中）。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 31253537 に設定（DOI 10.1016/j.alit.2019.05.006 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）

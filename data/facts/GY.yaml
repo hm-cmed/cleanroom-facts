@@ -19,6 +19,12 @@
     legal_basis: B
     source_class: GOV_US
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 本カードは米国のガイドラインに基づく。メトロニダゾールおよびクリンダマイシンの細菌性腟症に対する国内の承認・保険適用の状況は、本調査では添付文書等で確認していない。日本の診療では腟錠など剤形や用法が異なる場合がある。
   curriculum:
     core_curriculum: 'PS-02-10-05 (id: JkxnuSA)；TBL-01-00-359 (id: JlvnmBM)；TBL-02-09-025 (id: JlAKppg)；TBL-02-09-018 (id: JlAKppA)'
@@ -27,7 +33,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -36,6 +42,9 @@
   - date: '2026-10-28'
     by: claude-code
     change: provenance.source_ref を SRC-751 から SRC-703 に付け替え（同じ文献 CDC 性感染症治療ガイドライン2021 の二重登録の解消。受け入れ検査 reports/accept_18_ku_d.md、SRC-485 と同じ扱い。主張文・数値は変更なし）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GY-002
   domain: GY
   subdomain: 腟カンジダ症
@@ -57,6 +66,12 @@
     legal_basis: B
     source_class: GOV_US
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 本カードは米国のガイドラインに基づく。フルコナゾールおよびアゾール系腟剤の腟カンジダ症に対する国内の承認・保険適用の状況は、本調査では添付文書等で確認していない。
   curriculum:
     core_curriculum: 'PS-02-10-05 (id: JkxnuSA)；TBL-01-00-359 (id: JlvnmBM)；TBL-02-09-025 (id: JlAKppg)；TBL-02-09-018 (id: JlAKppA)'
@@ -65,7 +80,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -74,6 +89,9 @@
   - date: '2026-10-28'
     by: claude-code
     change: provenance.source_ref を SRC-751 から SRC-703 に付け替え（同じ文献 CDC 性感染症治療ガイドライン2021 の二重登録の解消。受け入れ検査 reports/accept_18_ku_d.md、SRC-485 と同じ扱い。主張文・数値は変更なし）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GY-003
   domain: GY
   subdomain: トリコモナス腟炎
@@ -95,6 +113,12 @@
     legal_basis: B
     source_class: GOV_US
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 本カードは米国のガイドラインに基づく。メトロニダゾールの腟トリコモナス症に対する国内の承認・保険適用の状況は、本調査では添付文書等で確認していない。
   curriculum:
     core_curriculum: 'PS-02-10-05 (id: JkxnuSA)；TBL-01-00-359 (id: JlvnmBM)；TBL-02-09-025 (id: JlAKppg)；TBL-02-09-018 (id: JlAKppA)'
@@ -103,7 +127,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -115,6 +139,9 @@
   - date: '2026-10-29'
     by: claude-code
     change: 分野をまたぐ項目：出題基準の番号 Ⅻ-4-A-⑪ を足した（医学各論 Ⅷ-5-C-①（腟炎、a） → 医学各論 Ⅷ-5-C-①（腟炎、a）；医学各論 Ⅻ-4-A-⑪（トリコモナス症、b））。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GY-004
   domain: GY
   subdomain: 骨盤内炎症性疾患（診断）
@@ -136,6 +163,12 @@
     legal_basis: B
     source_class: GOV_US
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 本カードは米国のガイドラインの診断基準であり、日本の診療現場での運用（画像検査や腹腔鏡の位置付け）とは異なる可能性がある。
   curriculum:
     core_curriculum: 'PS-02-10-05 (id: JkxnuSA)；TBL-01-00-359 (id: JlvnmBM)'
@@ -144,7 +177,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -153,6 +186,9 @@
   - date: '2026-10-28'
     by: claude-code
     change: provenance.source_ref を SRC-751 から SRC-703 に付け替え（同じ文献 CDC 性感染症治療ガイドライン2021 の二重登録の解消。受け入れ検査 reports/accept_18_ku_d.md、SRC-485 と同じ扱い。主張文・数値は変更なし）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GY-005
   domain: GY
   subdomain: 骨盤内炎症性疾患（治療）
@@ -174,6 +210,12 @@
     legal_basis: B
     source_class: GOV_US
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 本カードは米国のガイドラインのレジメンである。セフトリアキソン、ドキシサイクリン、メトロニダゾールの PID に対する国内の承認・保険適用の状況は、本調査では添付文書等で個別に確認していない。日本では淋菌の薬剤感受性の動向により選択が異なる場合がある。
   curriculum:
     core_curriculum: 'PS-02-10-05 (id: JkxnuSA)；TBL-01-00-359 (id: JlvnmBM)'
@@ -182,7 +224,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -191,6 +233,9 @@
   - date: '2026-10-28'
     by: claude-code
     change: provenance.source_ref を SRC-751 から SRC-703 に付け替え（同じ文献 CDC 性感染症治療ガイドライン2021 の二重登録の解消。受け入れ検査 reports/accept_18_ku_d.md、SRC-485 と同じ扱い。主張文・数値は変更なし）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GY-006
   domain: GY
   subdomain: 外陰炎
@@ -212,6 +257,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 本カードは抄録で確認できた範囲（対象疾患、主訴、生検の適応）に基づき、ガイドライン本文の個別の治療推奨は含めていない。用量や個別薬剤の推奨は有料本文を確認できていないため記載していない。
   curriculum:
     core_curriculum: 'PS-02-10-05 (id: JkxnuSA)；TBL-01-00-359 (id: JlvnmBM)'
@@ -220,12 +271,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/18_ku_d.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GY-007
   domain: GY
   subdomain: Bartholin腺嚢胞・腺炎
@@ -247,6 +301,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.karger.com/Services/SiteLicenses
+      notes: null
   uncertainty: 単一のレビュー論文に基づく記述であり、頻度（膿瘍が嚢胞の約3倍）はレビュー内の引用を含む。日本の診療での術式選択とは異なる場合がある。
   curriculum:
     core_curriculum: 'PS-02-10-05 (id: JkxnuSA)；TBL-01-00-359 (id: JlvnmBM)'
@@ -255,12 +315,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/18_ku_d.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GY-008
   domain: GY
   subdomain: 子宮頸管炎
@@ -282,6 +345,12 @@
     legal_basis: B
     source_class: GOV_US
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 本カードは米国のガイドラインに基づく。ドキシサイクリンの子宮頸管炎に対する国内の承認・保険適用の状況は、本調査では添付文書等で確認していない。
   curriculum:
     core_curriculum: 'PS-02-10-05 (id: JkxnuSA)；TBL-01-00-359 (id: JlvnmBM)'
@@ -290,7 +359,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -299,6 +368,9 @@
   - date: '2026-10-28'
     by: claude-code
     change: provenance.source_ref を SRC-751 から SRC-703 に付け替え（同じ文献 CDC 性感染症治療ガイドライン2021 の二重登録の解消。受け入れ検査 reports/accept_18_ku_d.md、SRC-485 と同じ扱い。主張文・数値は変更なし）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GY-009
   domain: GY
   subdomain: 子宮内膜炎・筋層炎
@@ -320,6 +392,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 出典のライセンスは PMC ページに Creative Commons Attribution License と表示されていたが、版（4.0 かどうか）まで本文表示で特定できなかったため、取り込み側で出版社ページの確認を要する。筋層炎そのものに特化した記述は出典に乏しく、本カードは子宮内膜炎の記述を中心としている。
   curriculum:
     core_curriculum: 'PS-02-10-05 (id: JkxnuSA)；TBL-01-00-359 (id: JlvnmBM)'
@@ -328,12 +406,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/18_ku_d.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GY-010
   domain: GY
   subdomain: 子宮留膿症
@@ -355,6 +436,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/3.0/
+      notes: null
   uncertainty: 単一の症例報告とその考察に基づく記述である。出典中で示される発生率の数値は他の文献からの引用値のため、本カードの主張文には含めていない。広域抗菌薬の具体的な薬剤名は出典に明示されておらず記載していない。
   curriculum:
     core_curriculum: 'PS-02-10-05 (id: JkxnuSA)；TBL-01-00-359 (id: JlvnmBM)'
@@ -363,12 +450,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/18_ku_d.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GY-011
   domain: GY
   subdomain: 卵管留膿症・卵管留水症
@@ -390,6 +480,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 単一の症例報告と文献レビューに基づく記述であり、画像所見の特異度はレビュー内の記述に依拠する。抗菌薬の具体的な薬剤名・用量は出典の主張範囲では確認しておらず記載していない。
   curriculum:
     core_curriculum: 'PS-02-10-05 (id: JkxnuSA)；TBL-01-00-359 (id: JlvnmBM)'
@@ -398,12 +494,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/18_ku_d.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GY-012
   domain: GY
   subdomain: 子宮頸部上皮内腫瘍（CIN）
@@ -425,6 +524,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: 本カードは米国のガイドラインの原則であり、リスク値ごとの個別の管理閾値は本カードには含めていない。日本の検診・精密検査の運用（日本産科婦人科学会等の指針）とは異なる可能性がある。
   curriculum:
     core_curriculum: 'PS-02-10-05 (id: JkxnuSA)；TBL-01-00-660 (id: Jlvnmdw)'
@@ -433,12 +538,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/18_ku_d.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GY-013
   domain: GY
   subdomain: HPV感染と子宮頸癌の発癌
@@ -460,6 +568,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 割合の数値（約70%、約90%）はレビュー本文の記述に基づく集計値であり、地域や年代により変動しうる。
   curriculum:
     core_curriculum: 'PS-02-10-05 (id: JkxnuSA)；TBL-01-00-660 (id: Jlvnmdw)'
@@ -468,12 +582,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/18_ku_d.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GY-014
   domain: GY
   subdomain: 子宮頸管ポリープ
@@ -495,6 +612,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc/4.0/
+      notes: null
   uncertainty: 数値はインド単施設の後方視的検討に基づくもので、対象が周閉経期・閉経後の女性に限られるため、若年女性への一般化には注意を要する。全例摘出の提案は著者らの見解であり、国際的な標準として確立したものかは本調査では確認していない。
   curriculum:
     core_curriculum: 'PS-02-10-05 (id: JkxnuSA)'
@@ -503,12 +626,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/18_ku_d.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GY-015
   domain: GY
   subdomain: 子宮頸がん検診（日本）
@@ -530,6 +656,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（作り手の調査バッチ16 2026-11-11）：現出典の抄録レコード＋厚労省指針・国民生活基礎調査（GOV_JP、新規 SRC 提案）（抄録レコードの部分は使わない）。裏づける部分：20〜69歳・2年ごと細胞診と受診率43.7%（2019年調査と一致）は裏づけ可。ASC-US トリアージの分岐は本文範囲。HPV 検査単独法は2024年4月に指針へ追加済み（発見4）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: 検診方式の記述は費用効果分析論文中の現行制度の要約に基づき、日本産科婦人科学会等のガイドライン原文そのものは本調査では直接確認していない。受診率43.7%は論文記載時点の値である。HPV 検査単独法の導入など制度変更の最新状況は未確認である。
   curriculum:
     core_curriculum: 'PS-02-10-05 (id: JkxnuSA)；TBL-01-00-660 (id: Jlvnmdw)'
@@ -538,7 +670,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -547,6 +679,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（作り手の調査バッチ16 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GY-016
   domain: GY
   subdomain: HPVワクチン（日本）
@@ -568,6 +703,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（作り手の調査バッチ16 2026-11-11）：現出典の抄録レコード＋厚労省 HPV ワクチン情報ページ（GOV_JP）（抄録レコードの部分は使わない）。裏づける部分：差し控え・再開・キャッチアップの骨格は両経路で一致。接種率0.3%は本文範囲。キャッチアップは2025年3月で終了（発見4）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: 出典の執筆時点では定期・キャッチアップ接種に用いられていたのは2価・4価ワクチンで9価ワクチンは未導入であったが、その後9価ワクチンが導入されたとする別資料があり、対象年齢や実施期間を含む制度の最新状況は取り込み側での再確認を要する。接種率0.3%は2016年の対象年齢女性における値である。
   curriculum:
     core_curriculum: 'PS-02-10-05 (id: JkxnuSA)；TBL-01-00-660 (id: Jlvnmdw)'
@@ -576,7 +717,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -585,6 +726,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（作り手の調査バッチ16 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GY-017
   domain: GY
   subdomain: 子宮頸癌の病期分類
@@ -606,6 +750,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（作り手の調査バッチ16 2026-11-11）：NCI PDQ『Cervical Cancer Treatment』（NBK66058、GOV_US、新規 SRC 提案）。裏づける部分：FIGO 2018 の IB 細分と IIIC1/IIIC2・r/p 付記を含む病期表。現出典の抄録は総論のみ。病期表の細部は登録時に目視確認
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: 本カードは2018年改訂の FIGO 分類に基づく。日本で用いられる日産婦の進行期分類との細部の対応は本調査では確認していない。
   curriculum:
     core_curriculum: 'PS-02-10-05 (id: JkxnuSA)；TBL-01-00-660 (id: Jlvnmdw)'
@@ -614,7 +764,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -623,6 +773,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（作り手の調査バッチ16 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GY-018
   domain: GY
   subdomain: 子宮頸癌の治療
@@ -644,6 +797,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（作り手の調査バッチ16 2026-11-11）：NCI PDQ『Cervical Cancer Treatment』（GOV_US、新規 SRC 提案）。裏づける部分：病期別の治療選択肢で原則の骨格を支持。C 型の術式指定や IB3〜IIA2 での CCRT 優先の細部は本文範囲
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: 本カードは国際的な総説に基づく病期別の原則である。CCRT に用いるシスプラチン等のプラチナ製剤の国内の承認・保険適用の状況は、本調査では添付文書等で個別に確認していない。日本では子宮頸癌治療ガイドラインに基づく個別の治療選択が行われる。
   curriculum:
     core_curriculum: 'PS-02-10-05 (id: JkxnuSA)；TBL-01-00-660 (id: Jlvnmdw)'
@@ -652,7 +811,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -661,6 +820,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（作り手の調査バッチ16 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GY-019
   domain: GY
   subdomain: 子宮内膜増殖症
@@ -682,6 +844,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: リスクは子宮摘出・死亡等で打ち切られた女性を除き、少なくとも1年以上経過観察できた集団での推定値である。単一の医療保険プランの集団であり、日本人集団への当てはめは未検証。
   curriculum:
     core_curriculum: 'PS-02-10-05 (id: JkxnuSA)；TBL-01-00-661 (id: Jlvnmd4)'
@@ -690,12 +858,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/18_ku_d.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GY-020
   domain: GY
   subdomain: 子宮内膜増殖症
@@ -717,6 +888,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 異型増殖症の19年時点の推定値は95%信頼区間が8.6〜42.5%と幅が広い。診断時点で既に併存していた癌の頻度は本研究の対象ではなく、本カードには含めていない。
   curriculum:
     core_curriculum: 'PS-02-10-05 (id: JkxnuSA)；TBL-01-00-661 (id: Jlvnmd4)'
@@ -725,12 +902,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/18_ku_d.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GY-021
   domain: GY
   subdomain: 子宮体癌
@@ -752,6 +932,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by-nc/4.0/
+      notes: null
   uncertainty: 病期の細分類と手術に関する記述は、論文の病期分類表とその脚注から読み取り。本文はJ Gynecol Oncol版で確認し、同内容はInt J Gynaecol Obstet版（DOI 10.1002/ijgo.14923）にも併載されているが、本カードの識別子はJ Gynecol Oncol版にそろえた。
   curriculum:
     core_curriculum: 'PS-02-10-05 (id: JkxnuSA)；TBL-01-00-661 (id: Jlvnmd4)'
@@ -760,12 +946,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/18_ku_d.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GY-022
   domain: GY
   subdomain: 子宮体癌
@@ -787,6 +976,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by-nc/4.0/
+      notes: null
   uncertainty: 分子分類の区分と修飾子の付け方は、論文の病期分類表から読み取り。各分子型の定量的な予後データは本論文の主対象ではなく、本カードには含めていない。
   curriculum:
     core_curriculum: 'PS-02-10-05 (id: JkxnuSA)；TBL-01-00-661 (id: Jlvnmd4)'
@@ -795,12 +990,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/18_ku_d.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GY-023
   domain: GY
   subdomain: 子宮体癌
@@ -822,6 +1020,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.nejmgroup.org/legal/terms-of-use.htm
+      notes: null
   uncertainty: レンバチニブとペムブロリズマブの併用療法の子宮内膜癌に対する国内の承認・保険適用の状況は、今回は確認していない（未確認）。
   curriculum:
     core_curriculum: 'PS-02-10-05 (id: JkxnuSA)；TBL-01-00-661 (id: Jlvnmd4)'
@@ -830,12 +1034,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/18_ku_d.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GY-024
   domain: GY
   subdomain: 子宮体癌
@@ -857,6 +1064,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://academic.oup.com/journals/pages/about_us/legal/notices
+      notes: null
   uncertainty: 本論文のライセンス表示は確認できなかったため source_class は UNKNOWN とした。肥満などの危険因子に関する定量データは本論文では確認していないため、主張には含めていない。
   curriculum:
     core_curriculum: 'PS-02-10-05 (id: JkxnuSA)；TBL-01-00-661 (id: Jlvnmd4)'
@@ -865,7 +1078,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -874,6 +1087,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-771 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GY-025
   domain: GY
   subdomain: 子宮筋腫
@@ -895,6 +1111,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（作り手の調査バッチ16 2026-11-11）：MedlinePlus『Uterine fibroids』（GOV_US、新規 SRC 提案）。裏づける部分：過多月経・頻尿・超音波による確認を収載。鉄欠乏性貧血との結びつきは現出典の症例提示にも現れる
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 50歳までの有病割合（黒人女性で80%超、白人女性で約70%）は著者の所属機関の広報資料に示された数値で、原著本文で直接確認できなかったため主張には含めていない。
   curriculum:
     core_curriculum: 'PS-02-10-05 (id: JkxnuSA)；TBL-01-00-357 (id: JlvnmBA)'
@@ -903,7 +1125,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -912,6 +1134,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（作り手の調査バッチ16 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GY-026
   domain: GY
   subdomain: 子宮筋腫
@@ -933,6 +1158,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.nejmgroup.org/legal/terms-of-use.htm
+      notes: null
   uncertainty: 本配合剤（レルゴリクス・エストラジオール・酢酸ノルエチンドロン配合剤）の国内の承認・保険適用の状況は未確認である。国内で子宮筋腫に用いられるレルゴリクス単剤とは別の製剤であり、同一視していない。
   curriculum:
     core_curriculum: 'PS-02-10-05 (id: JkxnuSA)；TBL-01-00-357 (id: JlvnmBA)'
@@ -941,12 +1172,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/18_ku_d.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GY-027
   domain: GY
   subdomain: 子宮筋腫
@@ -968,6 +1202,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.nejmgroup.org/legal/terms-of-use.htm
+      notes: null
   uncertainty: 主要評価項目のデータが得られたのは無作為化された254例のうち206例（81%）である。追加処置の頻度は抄録では確認できなかったため主張には含めていない。
   curriculum:
     core_curriculum: 'PS-02-10-05 (id: JkxnuSA)；TBL-01-00-357 (id: JlvnmBA)'
@@ -976,12 +1216,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/18_ku_d.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GY-028
   domain: GY
   subdomain: 子宮筋腫
@@ -1003,6 +1246,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0
+      notes: null
   uncertainty: 推定値の95%信用区間は全研究で1000件あたり0.16〜0.98件と幅がある。対象は筋腫関連の適応で手術を受けた集団であり、一般集団での頻度ではない。
   curriculum:
     core_curriculum: 'PS-02-10-05 (id: JkxnuSA)；TBL-01-00-357 (id: JlvnmBA)'
@@ -1011,12 +1260,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/18_ku_d.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GY-029
   domain: GY
   subdomain: 子宮内膜ポリープ
@@ -1038,6 +1290,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 対象は子宮鏡下ポリープ切除を受けた閉経後女性であり、ポリープを有する全女性への一般化には限界がある。数値は抄録および本文の表で確認した。
   curriculum:
     core_curriculum: 'PS-02-10-05 (id: JkxnuSA)；TBL-02-09-016 (id: JlAKpo4)'
@@ -1046,12 +1304,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/18_ku_d.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GY-030
   domain: GY
   subdomain: 子宮肉腫
@@ -1073,6 +1334,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（作り手の調査バッチ16 2026-11-11）：Rev Bras Ginecol Obstet 2014 の子宮肉腫総説（SciELO、CC BY、新規 SRC 提案）。裏づける部分：Abeler の内訳を引用（63%・21%・6%・6%）。両値記録：カードは62%・20%・6%・5.5%で丸めが異なる。原著抄録に百分率は載らない。ライセンスは登録時に SciELO ページで目視確認
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: 組織型の割合は原著抄録ではなく、原著データを引用した複数の総説で一致を確認した。分類は2003年WHO分類に基づいており、現在の分類とは区分が異なる場合がある。
   curriculum:
     core_curriculum: 'PS-02-10-05 (id: JkxnuSA)'
@@ -1081,7 +1348,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1090,6 +1357,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（作り手の調査バッチ16 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GY-031
   domain: GY
   subdomain: 外陰癌
@@ -1111,6 +1381,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 病期の定義は総説中の病期分類表から読み取り。原著のFIGO 2021改訂論文そのものは本カードの出典ではなく、改訂の根拠となった症例数（NCDB 12,063例）は総説経由の情報のため主張には含めていない。
   curriculum:
     core_curriculum: 'PS-02-10-05 (id: JkxnuSA)；TBL-02-09-023 (id: JlAKppY)'
@@ -1119,12 +1395,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/18_ku_d.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GY-032
   domain: GY
   subdomain: 外陰上皮内腫瘍
@@ -1146,6 +1425,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 本カードでは外陰のBowen病を上皮内腫瘍（VIN、上皮内癌の範疇）として扱い、原著の対象は多巣性を含むグレード2〜3のVINである。イミキモド5%クリームのVINに対する国内の承認・保険適用の状況は未確認である。
   curriculum:
     core_curriculum: 'PS-02-10-05 (id: JkxnuSA)'
@@ -1154,12 +1439,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/18_ku_d.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GY-033
   domain: GY
   subdomain: 外陰Paget病
@@ -1173,7 +1461,7 @@
   provenance:
     source_ref: SRC-780
     source: Cho A, Kim DY, Suh DS, Kim JH, Kim YM, Kim YT, Park JY. Outcomes and prognostic factors of surgically treated extramammary Paget's disease of the vulva. J Gynecol Oncol. 2023;34:e76.
-    doi: null
+    doi: 10.3802/jgo.2023.34.e76
     pmid: '37477099'
     pmcid: PMC10627755
     url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10627755/
@@ -1181,6 +1469,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by-nc/4.0/
+      notes: null
   uncertainty: 本論文のDOIはPMC本文・PubMed表示・出版社ページのいずれでも確認できなかったため null とした（PMID・PMCIDは確認済み）。単施設の後ろ向き研究であり、症例数は47例と少ない。
   curriculum:
     core_curriculum: 'PS-02-10-05 (id: JkxnuSA)'
@@ -1189,12 +1483,18 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/18_ku_d.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: doi を 10.3802/jgo.2023.34.e76 に設定（PMID 37477099 の esummary から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GY-034
   domain: GY
   subdomain: 腟癌
@@ -1216,6 +1516,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 症例集積型のレビューであり、母集団が定義できないため発生頻度は示せない。対象は良性疾患で子宮全摘を受けた後の腟癌に限られ、子宮を有する女性の原発性腟癌一般の像ではない。
   curriculum:
     core_curriculum: 'PS-02-10-05 (id: JkxnuSA)'
@@ -1224,12 +1530,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/18_ku_d.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GY-035
   domain: GY
   subdomain: 子宮体癌
@@ -1251,6 +1560,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 治療に用いられたメドロキシプロゲステロン酢酸エステル、メゲストロール酢酸エステル、レボノルゲストレル放出子宮内システムについて、妊孕性温存を目的とする使用の国内の承認・保険適用の状況は未確認である。集積された研究は後ろ向きの小規模研究が中心である。
   curriculum:
     core_curriculum: 'PS-02-10-05 (id: JkxnuSA)；TBL-01-00-661 (id: Jlvnmd4)'
@@ -1259,12 +1574,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/18_ku_d.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GY-036
   domain: GY
   subdomain: 子宮頸癌
@@ -1286,6 +1604,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.nejmgroup.org/legal/terms-of-use.htm
+      notes: null
   uncertainty: ペムブロリズマブの子宮頸癌に対する国内の承認・保険適用の状況は未確認である。初回解析の時点で、CPS 1以上の集団のペムブロリズマブ群の全生存期間中央値は未到達だった。
   curriculum:
     core_curriculum: 'PS-02-10-05 (id: JkxnuSA)；TBL-01-00-660 (id: Jlvnmdw)'
@@ -1294,12 +1618,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/18_ku_d.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GY-037
   domain: GY
   subdomain: 機能性卵巣囊胞
@@ -1321,6 +1648,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 経口避妊薬の国内承認・保険適用は本調査では未確認（本カードは嚢胞治療としての効果がなかったという結果の紹介であり、避妊目的の承認とは分けて確認が必要）。2014年のレビューに基づく。
   curriculum:
     core_curriculum: 'PS-02-10-05 (id: JkxnuSA)'
@@ -1329,12 +1662,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/18_ku_d.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GY-038
   domain: GY
   subdomain: 卵巣癌
@@ -1356,6 +1692,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（作り手の調査バッチ16 2026-11-11）：NCI PDQ『Ovarian Epithelial, Fallopian Tube, and Primary Peritoneal Cancers Treatment』（GOV_US、新規 SRC 提案）。裏づける部分：共通 FIGO 分類の病期定義（IC1〜IC3、IIIA1 の細分を含む）を収載する想定。現出典は抄録未収載。病期表は登録時に目視確認
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: 病期の定義と細分は論文の分類表から読み取り。外科治療（腫瘍減量術の意義や残存腫瘍と予後の関係）の詳細は本出典の対象外で、未確認事項に残した。
   curriculum:
     core_curriculum: 'PS-02-10-05 (id: JkxnuSA)；TBL-01-00-662 (id: JlvnmeA)'
@@ -1364,7 +1706,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1373,6 +1715,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（作り手の調査バッチ16 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GY-039
   domain: GY
   subdomain: 卵巣癌
@@ -1394,6 +1739,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 薬剤（パクリタキセル、カルボプラチン）の国内承認・保険適用は、本試験が国内の多施設共同試験である点までは確認したが、添付文書での個別確認は未実施のため、取り込み時に PMDA で確認が必要。2009年の試験であり、その後の併用療法（ベバシズマブ等）の進展は本カードに含まない。
   curriculum:
     core_curriculum: 'PS-02-10-05 (id: JkxnuSA)；TBL-01-00-662 (id: JlvnmeA)'
@@ -1402,12 +1753,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/18_ku_d.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GY-040
   domain: GY
   subdomain: 卵巣癌
@@ -1429,6 +1783,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.nejmgroup.org/legal/terms-of-use.htm
+      notes: null
   uncertainty: オラパリブの国内承認・保険適用（適応の範囲と投与期間の上限）は本調査では PMDA で未確認のため、取り込み時に添付文書で確認が必要。用量（300 mg を1日2回）は抄録の記載に基づく。
   curriculum:
     core_curriculum: 'PS-02-10-05 (id: JkxnuSA)；TBL-01-00-662 (id: JlvnmeA)'
@@ -1437,12 +1797,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/18_ku_d.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GY-041
   domain: GY
   subdomain: 卵巣腫瘍の組織分類
@@ -1464,6 +1827,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 分類は2010年時点の著者らの提唱モデルであり、現在の WHO 分類の表記や、卵管上皮内癌を起点とする説明とは必ずしも一致しない。腫瘍マーカー（CA125・HE4 等）の使い分けは本出典の抄録の範囲に含まれず、未確認事項に残した。
   curriculum:
     core_curriculum: 'PS-02-10-05 (id: JkxnuSA)；TBL-01-00-662 (id: JlvnmeA)'
@@ -1472,12 +1841,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/18_ku_d.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GY-042
   domain: GY
   subdomain: 遺伝性乳癌卵巣癌症候群
@@ -1499,6 +1871,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 推定値は主に英国・オランダ・フランス等のコホートに基づくため、日本人の保持者への当てはめには注意が必要。リスク低減卵管卵巣摘出の効果と推奨年齢は本出典の対象外で未確認。
   curriculum:
     core_curriculum: 'PS-02-10-05 (id: JkxnuSA)；TBL-01-00-662 (id: JlvnmeA)'
@@ -1507,12 +1885,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/18_ku_d.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GY-043
   domain: GY
   subdomain: 茎捻転
@@ -1534,6 +1915,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（作り手の調査バッチ16 2026-11-11）：Case Rep Obstet Gynecol 2022（CC BY、PMID 35531128、新規 SRC 提案）。裏づける部分：捻転解除による温存・超音波第一選択を支持。割合は「婦人科緊急症の2.7〜7.4%」と幅のある表現で、CMAJ の「外科的緊急症の2.7%」の切り分けは原典固有（両値記録）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 頻度2.7%はレビューが引用した文献に基づく数値であり、二次資料経由の値として扱うこと。出典のライセンス表示は未確認（取り込み時に出版社ページで確認が必要）。国内のガイドラインとの整合は未確認。
   curriculum:
     core_curriculum: 'PS-02-10-05 (id: JkxnuSA)'
@@ -1542,7 +1929,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1554,6 +1941,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-790 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GY-044
   domain: GY
   subdomain: 胚細胞腫瘍
@@ -1575,6 +1965,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 薬剤（BEP 療法を構成する各薬剤）の国内承認・保険適用は本調査では未確認で、取り込み時に確認が必要。2007年のレビューであり、早期例での経過観察（サーベイランス）戦略の詳細は発展途上として書かれている。
   curriculum:
     core_curriculum: 'PS-02-10-05 (id: JkxnuSA)；TBL-01-00-662 (id: JlvnmeA)'
@@ -1583,12 +1979,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/18_ku_d.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GY-045
   domain: GY
   subdomain: 卵巣・卵管・腹膜癌
@@ -1610,6 +2009,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（作り手の調査バッチ16 2026-11-11）：NCI PDQ（GY-038 と同一候補、GOV_US）。裏づける部分：卵巣癌・卵管癌・原発性腹膜癌を共通の FIGO 分類で扱う枠組み。現出典は抄録未収載
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: 3者を1つの分類に統合した根拠の詳細は論文本文の説明に基づいており、PubMed レコードに抄録は収載されていない。高悪性度漿液性癌の卵管起源説そのものは GY-041 の出典を参照。
   curriculum:
     core_curriculum: 'PS-02-10-05 (id: JkxnuSA)；TBL-01-00-662 (id: JlvnmeA)'
@@ -1618,7 +2023,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1627,6 +2032,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（作り手の調査バッチ16 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GY-046
   domain: GY
   subdomain: 二次性卵巣腫瘍
@@ -1648,6 +2056,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 米国の単一施設の症例集積（手術・剖検例を含む）であり、原発巣の内訳などの頻度は日本の症例分布と異なる可能性がある。印環細胞の割合（10%）は定義の表記であり、論文の記載から読み取り。
   curriculum:
     core_curriculum: 'PS-02-10-05 (id: JkxnuSA)；TBL-01-00-662 (id: JlvnmeA)'
@@ -1656,12 +2070,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/18_ku_d.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GY-047
   domain: GY
   subdomain: 性索間質性腫瘍
@@ -1683,6 +2100,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 2003年のレビューであり、FOXL2 変異などの分子診断やインヒビン等のマーカーの現在の位置づけは含まれない。晩期再発の頻度など、抄録で確認できなかった数値は書いていない。
   curriculum:
     core_curriculum: 'PS-02-10-05 (id: JkxnuSA)；TBL-01-00-662 (id: JlvnmeA)'
@@ -1691,12 +2114,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/18_ku_d.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GY-048
   domain: GY
   subdomain: 子宮内膜症
@@ -1718,6 +2144,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 有病割合（約10%）は総説の抄録の記載に基づく推定値である。逆行性月経などの病態仮説の詳細は本文の議論であり、本カードでは確立した機序として断定していない。薬剤名は主張文に含めていないため、国内承認の注記は GY-049 に集約した。
   curriculum:
     core_curriculum: 'PS-02-10-05 (id: JkxnuSA)；TBL-01-00-358 (id: JlvnmBE)'
@@ -1726,12 +2158,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/18_ku_d.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GY-049
   domain: GY
   subdomain: 子宮内膜症
@@ -1753,6 +2188,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by-nc/4.0/
+      notes: null
   uncertainty: 個別の薬剤（低用量エストロゲン・プロゲスチン配合薬、プロゲスチン製剤、GnRH アナログ・アンタゴニスト等）の国内承認・保険適用は本調査では未確認で、取り込み時に PMDA の添付文書で確認が必要。欧州のガイドラインであり、国内の推奨や保険適用の範囲と異なる場合がある。
   curriculum:
     core_curriculum: 'PS-02-10-05 (id: JkxnuSA)；TBL-01-00-358 (id: JlvnmBE)'
@@ -1761,12 +2202,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/18_ku_d.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GY-050
   domain: GY
   subdomain: 子宮内膜症
@@ -1788,6 +2232,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by-nc/4.0/
+      notes: null
   uncertainty: 手術による妊娠率の変化などの定量値は、本出典の抄録では確認できなかったため書いていない。国内の生殖補助医療の保険適用の範囲と年齢要件は未確認で、取り込み時に確認が必要。
   curriculum:
     core_curriculum: 'PS-02-10-05 (id: JkxnuSA)；TBL-01-00-358 (id: JlvnmBE)'
@@ -1796,12 +2246,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/18_ku_d.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GY-051
   domain: GY
   subdomain: 子宮腺筋症
@@ -1823,6 +2276,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 2016年のレビューであり、「確立した治療は子宮摘出」という位置づけは当時の記載である。子宮温存治療や薬物療法の現在の位置づけは別途確認が必要。画像診断の感度・特異度の定量値は抄録で確認していないため書いていない。
   curriculum:
     core_curriculum: 'PS-02-10-05 (id: JkxnuSA)；TBL-01-00-357 (id: JlvnmBA)'
@@ -1831,12 +2290,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/18_ku_d.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GY-052
   domain: GY
   subdomain: 胞状奇胎
@@ -1858,6 +2320,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 治癒率98%は悪性型を含む絨毛性疾患全体の数字であり、胞状奇胎そのものの転帰ではない。全奇胎と部分奇胎の遺伝学的成因（雄核発生等）の詳細は本カードに含めていない。国内の絨毛性疾患取扱い規約に基づく管理（hCG の判定値等）との対応は未確認。
   curriculum:
     core_curriculum: 'PS-02-10-05 (id: JkxnuSA)；TBL-01-00-664 (id: JlvnmeE)'
@@ -1866,12 +2334,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/18_ku_d.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GY-053
   domain: GY
   subdomain: 存続絨毛症
@@ -1893,6 +2364,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 薬剤（単剤・多剤併用の各レジメン）の国内承認・保険適用は本調査では未確認で、取り込み時に確認が必要。予後スコアの各項目と配点は FIGO の表から読み取りが必要なため本カードには含めていない。存続絨毛症の国内での診断基準（hCG の推移に基づく判定）との対応は未確認。
   curriculum:
     core_curriculum: 'PS-02-10-05 (id: JkxnuSA)'
@@ -1901,12 +2378,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/18_ku_d.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GY-054
   domain: GY
   subdomain: 絨毛癌
@@ -1928,6 +2408,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 治癒率98%は絨毛性疾患全体の数字であり、絨毛癌単独、とくに転移例の成績ではない。絨毛癌の好発転移部位や化学療法レジメンの詳細は本出典の抄録の範囲外で未確認であり、薬剤の国内承認・保険適用も未確認。
   curriculum:
     core_curriculum: 'PS-02-10-05 (id: JkxnuSA)；TBL-01-00-663 (id: JlvnmeM)'
@@ -1936,12 +2422,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/18_ku_d.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GY-055
   domain: GY
   subdomain: 子宮の奇形
@@ -1963,6 +2452,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 有病率4〜7%は、本コンセンサスの本文が先行研究を引用して整理した値であり、コンセンサス自体の調査値ではない。国内の診療での分類の使い分けは未確認。
   curriculum:
     core_curriculum: 'PS-02-10-05 (id: JkxnuSA)；TBL-01-00-353 (id: JlvnmAU)'
@@ -1971,12 +2466,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/18_ku_d.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GY-056
   domain: GY
   subdomain: 骨盤臓器脱
@@ -1998,6 +2496,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 米国の保険請求に基づく推計であり、日本の生涯リスクではない。手術に至らない軽症例は数値に含まれない。
   curriculum:
     core_curriculum: 'PS-02-10-05 (id: JkxnuSA)'
@@ -2006,12 +2510,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/18_ku_d.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GY-057
   domain: GY
   subdomain: 膀胱腟瘻
@@ -2033,6 +2540,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.springer.com/tdm
+      notes: null
   uncertainty: 単一施設の後方視研究で、比較相手は文献コホートであり無作為比較ではない。対象は単純性膀胱腟瘻で、放射線性などの複雑な瘻孔の成績は示されていない。
   curriculum:
     core_curriculum: 'PS-02-10-05 (id: JkxnuSA)'
@@ -2041,12 +2554,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/18_ku_d.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GY-058
   domain: GY
   subdomain: 直腸腟瘻・膀胱腸瘻
@@ -2068,6 +2584,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 膀胱腸瘻は本研究の対象に含まれておらず、その頻度や治療成績は本カードでは未確認（本カードは直腸腟瘻が中心）。単一施設の後方視研究であり、原因の内訳は紹介患者の構成に影響される。
   curriculum:
     core_curriculum: 'PS-02-10-05 (id: JkxnuSA)'
@@ -2076,12 +2598,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/18_ku_d.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GY-059
   domain: GY
   subdomain: 子宮腔癒着症（Asherman症候群）
@@ -2103,6 +2628,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 数値は流産後の集団での値で、一般集団の有病率ではない。子宮鏡下癒着剥離術などの治療成績は本出典の主な対象ではない。
   curriculum:
     core_curriculum: 'PS-02-10-05 (id: JkxnuSA)'
@@ -2111,12 +2642,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/18_ku_d.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GY-060
   domain: GY
   subdomain: 女性性器損傷
@@ -2138,6 +2672,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.springernature.com/gp/researchers/text-and-data-mining
+      notes: null
   uncertainty: 外傷登録に基づく解析で、分娩に伴う損傷や小児の外傷は対象ではない。性暴力被害者への評価・支援の国内の実務体制は本出典では未確認。
   curriculum:
     core_curriculum: 'PS-02-10-05 (id: JkxnuSA)'
@@ -2146,12 +2686,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/18_ku_d.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GY-061
   domain: GY
   subdomain: 尿管腟瘻
@@ -2173,6 +2716,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 20例と症例数が少ない単一施設の後方視研究である。国内での術式選択や紹介の実情は未確認。
   curriculum:
     core_curriculum: 'PS-02-10-05 (id: JkxnuSA)'
@@ -2181,12 +2730,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/18_ku_d.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GY-062
   domain: GY
   subdomain: 月経瘻（子宮膀胱瘻）
@@ -2208,6 +2760,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 治癒割合は症例報告を中心とした文献レビューの集計であり、比較試験の値ではない。月経を止める保存的治療に用いる薬剤（黄体ホルモン製剤、経口避妊薬、GnRH アナログなど）の国内承認・保険適用は未確認。
   curriculum:
     core_curriculum: 'PS-02-10-05 (id: JkxnuSA)'
@@ -2216,12 +2774,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/18_ku_d.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GY-063
   domain: GY
   subdomain: 子宮内膜増殖症
@@ -2243,6 +2804,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 薬剤（レボノルゲストレル放出子宮内システム、メドロキシプロゲステロン、ノルエチステロン）を含むカードである。レボノルゲストレル放出子宮内システム（ミレーナ52mg）は国内で承認されているが、効能・効果は避妊・過多月経・月経困難症であり、子宮内膜増殖症は含まれないため、本ガイドラインに基づく使用は適応外となる。経口プロゲスチン製剤も国内承認薬であるが、子宮内膜増殖症そのものは効能・効果に明記されていない（ノルエチステロンの添付文書で確認）。本ガイドラインは2016年の初版であり、RCOGの公式ページには改訂版が開発中である旨が記載されている（2026-11-01確認）。ガイドライン文書自体にはDOI・PMIDが付与されておらず、Crossref・PubMedで確認できなかったため null とした。出典内の位置：Executive summary of recommendations の分類・診断・異型のない増殖症の管理・異型増殖症の管理の各項。
   curriculum:
     kokushi: 医学各論 Ⅷ-7-C-①（子宮内膜増殖症、a）

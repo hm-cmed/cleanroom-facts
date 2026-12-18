@@ -19,6 +19,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 出典内の位置：日本作業療法士協会「作業療法の定義」（2018年改定）の定義文と註釈。定義文そのものは写さず、内容を自作の文で記した。2026-12-06 の確認では、協会の現在の公表資料（協会案内2024等）も2018年の定義をそのまま用いており、新しい改訂は確認できなかった。理学療法士及び作業療法士法による法定の定義は OU の回で扱う。
   curriculum:
     kokushi: OT国試R6 専門分野 基礎作業療法学 作業療法の基本
@@ -54,6 +60,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 出典内の位置：同書のモデル総論（意志・習慣化・遂行能力の3要素と環境の位置づけ）。現行版は第6版（2023、Taylor・Bowyer・Fisher 編、ISBN 9781975175184）で、本カードの出典は第6版とした。ただし3要素と環境の位置づけの内容確認は第5版（2017）に基づくもので、第6版の本文での逐語確認は未実施のため、取り込みの前に確認が要る。分割案が挙げた第4版（2008）は現行版ではない。モデルの初出は Kielhofner & Burke（1980）である。
   curriculum:
     kokushi: OT国試R6 専門分野 基礎作業療法学 作業療法学の基礎
@@ -89,6 +101,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: null
+      license_from_crossref: https://journals.sagepub.com/page/policies/text-and-data-mining-license
+      notes: PubMed に DOI の登録なし（PMID なし）
   uncertainty: 出典内の位置：同論文のモデル提示部分（人・環境・作業の相互作用と適合の概念）。書誌と DOI は Crossref で照合した（2026-12-06）。同論文は PubMed 未収載のため PMID は null とした（1999年の同モデルの適用論文は別文献であり、出典にはしていない）。
   curriculum:
     kokushi: OT国試R6 専門分野 基礎作業療法学 作業療法学の基礎
@@ -97,12 +115,15 @@
     created: '2026-12-06'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/OT1_occupational_therapy.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: OP-004
   domain: OP
   subdomain: 生活行為向上マネジメント
@@ -124,6 +145,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-6004（日本作業療法士協会 編. 生活行為向上マネジメント 改訂第4版（作業療法マニュアル75）. 2022）が現行のマニュアル
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: null
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）／PubMed に DOI の登録なし（PMID なし）
   uncertainty: 出典内の位置：同論文の「生活行為向上マネジメントとは」「生活行為向上マネジメントの進め方」の節（開発の経緯、シートの構成、聞き取りでの実行度・満足度の自己評価、ICFに沿ったアセスメント）。協会の手引き（2015、第1版）以外に、MTDLPの枠組みそのものを述べた原著としてこの論文を用いた。シートは6種類あるが、個別のシート名や記入項目は写していない。
   curriculum:
     kokushi: OT国試R6 専門分野 基礎作業療法学 作業療法学の基礎
@@ -132,12 +159,15 @@
     created: '2026-12-06'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/OT1_occupational_therapy.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: OP-005
   domain: OP
   subdomain: 理論・モデル
@@ -159,6 +189,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-6801（Wong & Fisher 2015、モデルの本文による比較検討）、SRC-6802（Robinson et al. 2016、本文で CMOP-E の構成を記述）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 出典内の位置：同書の CMOP-E の章（Polatajko・Townsend・Craik、pp. 22-36。人は認知的・情緒的・身体的要素と中心の精神性、作業はセルフケア・生産活動・レジャー、環境は文化的・制度的・物理的・社会的要素、2007年に参加の視点が加わり CMOP-E となった経緯）。モデルの構成の確認は、本文を読める独立した論文2点（SRC-6801 の本文、SRC-6802 の本文）でも同じ内容であることを確かめた。同書には2013年の第2版がある。COPM の原著は SRC-6005（第1陣 OE-001 の主出典）で、本カードでは関連参照にとどめ、裏づけの点には数えていない。モデルの図は写していない。
   curriculum:
     kokushi: OT国試R6 専門分野 I 基礎作業療法学 3 作業療法学の基礎
@@ -194,6 +230,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-6804（Coakley & Bryze 2018、本文で3局面と4つの介入アプローチを記述）、SRC-6805（Larsen et al. 2023、本文で3局面と遂行分析を記述）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 出典内の位置：同書のモデルの提示部分（3局面の構成、評価での課題遂行の観察と遂行分析、介入の4アプローチ、再評価）。3局面と介入アプローチの内容確認は、本文を読める独立した論文2点（SRC-6804、SRC-6805）でも同じ内容であることを確かめた。モデルの原型は Fisher の1998年の講演にさかのぼるとされ、成書としての提示は2009年版による。Fisher と Jones による改訂版の成書（2019年、Marterella との共著）があるが、本カードの出典は2009年版とした。モデルの図式は写していない。
   curriculum:
     kokushi: OT国試R6 専門分野 I 基礎作業療法学 3 作業療法学の基礎
@@ -229,6 +271,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: SRC-6000（日本作業療法士協会「作業療法の定義」2018：医療・保健・福祉・教育・職業の各領域で行われること、対象は身体・精神・発達・高齢期の障害や環境への不適応により日々の作業に困難が生じている、または予測される人や集団であること）、SRC-7601（日本作業療法士協会「協会案内2024」：同通知の作業療法の範囲の抜粋と、医療・介護・福祉・保健・教育・労働・司法の活躍の場の一覧。協会の定義と同一団体の文書のため、協会側の確認は SRC-6000 と合わせて1点と数えた）、SRC-5900（理学療法士及び作業療法士法第2条第2項・第4項：定義の土台。OU-003 が扱う）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 出典内の位置：主出典の通知の「作業療法の範囲」の節（法第2条第2項の文言だけでは手工芸を行うこととの誤認が広がっているとし、作業療法に含まれる業務を列挙した部分）。業務の列挙は通知本文で確認し、同じ列挙は協会案内2024（SRC-7601）の抜粋とも一致した。場の広がり（医療・介護・福祉・保健・教育・労働・司法）は協会案内2024の「活躍をしています」の一覧で確認した。本カードは定義そのものを扱う OP-001（協会の定義文）と、法令の定義文を扱う OU-003 と主張を分け、通知による業務範囲の具体化と場・対象の広がりに限った。分割案の3点目だった国家試験の問題と正答は、作業療法の範囲を問う問題の回・午前午後・問題番号の特定と採点除外・正答訂正の公式確認まで至らなかったため点に数えず、本文を読める文書3点（通知、協会の定義、法令）で組んだ。通知の業務列挙の文は写さず、自作の文で記した。
   curriculum:
     kokushi: OT国試R6 専門分野 I 基礎作業療法学 2 作業療法の範囲
@@ -264,6 +312,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-7603（Naidoo et al. 2023、PMC 全文：川が生活を、水が安寧と生活の流れを、川壁と川底が環境を、岩が生活上の状況を、流木が資産と負債を表すこと、2006年に Iwama らが提示したモデルであること）、SRC-7604（Ober et al. 2022、スコーピングレビュー全文：文化に配慮した作業療法の枠組みとして用いられ、クライエント中心の質的な情報を得ることや治療関係の構築に役立つとされたこと）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 出典内の位置：主出典の章のモデルの提示部分（川の比喩の成り立ち、水・岩・川壁と川底・流木・すき間の各要素の意味、調和を中心概念とすること）。各要素の意味は、本文を読める独立した論文2点（SRC-7603 の PMC 全文、SRC-7604 の全文）でも同じ内容であることを確かめた。成書としての原著は Iwama MK『The Kawa Model（副題 Culturally Relevant Occupational Therapy）』（Churchill Livingstone、2006）で、モデルの開発は1990年代に日本の作業療法士との共同作業で進められたとされる。本カードでは成書そのものの本文は読めていないため、主出典は原著者の章（SRC-7602）とした。モデルの図は写していない。効果の主張は含めていない（SRC-7604 はモデルの使い方に関するスコーピングレビューで、臨床効果の検証ではない）。
   curriculum:
     kokushi: OT国試R6 専門分野 I 基礎作業療法学 3 作業療法学の基礎

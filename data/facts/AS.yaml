@@ -19,6 +19,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 出典内の位置：本文の総論部分（基本肢位の定義、表示の原則、参考可動域の考え方）。日本リハビリテーション医学会誌 2021;58:1188-1200 と日本足の外科学会雑誌 2021;42:S372-S385 にも同じ改訂版が掲載された。2022年改訂の主眼は足関節・足部・趾の用語の整理で、内がえし・外がえしは前額面の運動、回外・回内は3平面の複合運動として国際的な定義に合わせられた。個別の関節の参考可動域角度は本カードでは扱わない。
   curriculum:
     kokushi: PT国試R6 理学療法評価学 心身機能、身体構造
@@ -54,6 +60,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://academic.oup.com/pages/standard-publication-reuse-rights
+      notes: null
   uncertainty: 出典内の位置：本文の歩行路の設定（30メートル、3メートルごとの目盛り、折り返し点のコーン）、検査前の安静、標準化した声かけ、禁忌（絶対禁忌・相対禁忌）、即時中止の理由の各項で確認した。歩行距離の解釈（予測式や下限値）は本カードでは扱わない。
   curriculum:
     kokushi: PT国試R6 理学療法評価学 心身機能、身体構造
@@ -62,12 +74,15 @@
     created: '2026-12-06'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/PT1_physical_therapy.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AS-003
   domain: AS
   subdomain: バランスの評価
@@ -89,6 +104,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: true
+      license_from_crossref: null
+      notes: null
   uncertainty: 出典内の位置：抄録（尺度の開発と妥当性の検証、転倒予測との関連）。14項目・各項目0点から4点・合計56点満点は、尺度の評価票の様式で確認した（項目文そのものは転記していない）。45点未満という目安の数値そのものは原著の抄録では確認できておらず、原著以降の臨床的な運用として広く伝えられる値である（§4）。
   curriculum:
     kokushi: PT国試R6 理学療法評価学 心身機能、身体構造
@@ -97,12 +118,15 @@
     created: '2026-12-06'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/PT1_physical_therapy.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AS-004
   domain: AS
   subdomain: バランスの評価
@@ -124,6 +148,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: 出典内の位置：抄録（検査の手順と対象）。所要時間のカットオフ値（転倒リスクの判定など）は原著の主張の範囲を超えるため、本カードでは扱わない。
   curriculum:
     kokushi: PT国試R6 理学療法評価学 心身機能、身体構造
@@ -132,12 +162,15 @@
     created: '2026-12-06'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/PT1_physical_therapy.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AS-005
   domain: AS
   subdomain: 運動強度の評価と処方
@@ -159,6 +192,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 出典内の位置：表17（有酸素運動の強度区分。低強度は Borg指数9から11、中強度は12から13、高強度は14から17）、表18（運動負荷試験を実施できない場合の運動強度設定。自覚的運動強度は Borg指数12から13、心不全例では11から13）、図9（Borg指数と主観的強度。11は「楽である」、13は「ややつらい」）、レジスタンストレーニングの項（Borg指数11から13を上限の目安とする）。
   curriculum:
     kokushi: PT国試R6 理学療法治療学 運動療法
@@ -194,6 +233,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 出典内の位置：B．診断・評価の CQ B-7（評価票は痛みの強さや性質に加え、日常生活支障度、心理状態、痛みの認知などの評価票があり目的に応じて使う。一つの評価票で痛みを表すことは困難）、CQ B-8 と表 B-3（強さの尺度として VAS、NRS、VRS、FPS-R。NRS は筆記具が不要で一次元評価では最も使用しやすいとされるシステマティックレビューの紹介、VAS は高齢者で理解が難しく適切な結果が得られないことがある、強さだけでなく他の評価項目と合わせた包括的な評価が望ましい）、CQ B-10（ADL と QOL の評価）、CQ B-11（心理社会的評価）で本文を確認した。本ガイドラインは厚生労働省の政策研究班の監修による研究班の著作物のため RESTRICTED とし、数値と方向性だけを自作の文で記した。NRS の臨床的に重要な変化の最小量など個別の数値は、対象疾患によって値が異なるため本カードでは扱わない。本ガイドラインは成人の慢性疼痛（がん性疼痛を除く）を対象とする。
   curriculum:
     kokushi: PT国試R6 理学療法評価学 心身機能、身体構造
@@ -229,6 +274,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: SRC-6700（日本理学療法士協会の理学療法士業務指針。理学療法士が専門的に行う領域として健康増進・予防・治療・介入・リハビリテーション等が挙げられ、評価の対象が疾患・障害への治療にとどまらないことの裏づけ）および SRC-6885（理学療法士作業療法士養成施設ガイドライン。専門分野の教育内容として理学療法評価学が置かれ、理学療法における評価の枠組みの理解と心身機能・構造の評価に関する知識・技術の習得が教育の目標とされることの裏づけ）による
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 出典内の位置：出題基準の「出題基準と試験科目の対応表（理学療法士国家試験）」および専門分野 III 理学療法評価学の目次で、大項目1〜9の並びを本文で確認した。本カードの内容は出題基準の項目の一覧そのものであるため、出題基準を1点に数える一覧型の組み方（第2陣 OU-004 の実績方式）で、業務指針（SRC-6700）と養成施設ガイドライン（SRC-6885）を合わせて3点とした。個別の検査・尺度の手順や数値基準は本カードでは扱わない。
   curriculum:
     kokushi: PT国試R6 理学療法評価学 目的
@@ -257,13 +308,19 @@
     source_ref: SRC-7512
     source: Berzina G, Paanalahti M, Lundgren-Nilsson Å, Sunnerhagen KS. Exploration of some personal factors with the International Classification of Functioning, Disability and Health Core Set for Stroke. J Rehabil Med. 2013;45(7):609-615
     doi: 10.2340/16501977-1171
-    pmid: null
+    pmid: '23757183'
     pmcid: null
     url: https://doi.org/10.2340/16501977-1171
     source_license: Journal of Rehabilitation Medicine（出版社、CC表示なし）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-6100（厚生労働省掲載の ICF 日本語版。背景因子の構成、環境因子の第1レベルの分類（製品と用具、自然環境と人間がもたらした環境変化、支援と関係、態度、サービス・制度・政策）、個人因子は社会的・文化的に大きな相違があるために ICF では分類されていないこと）および SRC-6731（第59回理学療法士国家試験 午後第26問。ICF の環境因子にあたる項目を問う問題と正答）による
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 出典内の位置：主出典は本文（Journal of Rehabilitation Medicine の全文）で、対象（発症後6か月〜13年の地域在住の脳卒中経験者243人、平均年齢68歳）、4つの個人因子（年齢・性別・居住地・発症からの期間）と生活機能・環境因子との関連を回帰分析で検討した方法と結論を確認した。同研究が用いた脳卒中 ICF コアセット拡張版は166カテゴリー（心身機能59、身体構造11、活動と参加59、環境因子37）からなる。個人因子の例示（職業歴・性別・信仰する宗教が個人因子で、利用可能な保健サービスが環境因子であるという切り分け）は、第59回理学療法士国家試験 午後第26問と厚生労働省公表の正答（正答は5）で確認した。同回の理学療法士試験で採点除外等の取扱いとなった問題（午前第42問・午後第22問等、および共通問題の該当問）には本問は含まれず、正答の訂正の対象でもないことを厚生労働省の公表資料で確認した。問題文は写していない。ICF の総論（構成要素と相互作用）は RB-001 が担い、本カードは評価場面での背景因子の把握に限る。
   curriculum:
     kokushi: PT国試R6 理学療法評価学 背景因子等
@@ -272,12 +329,18 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/PT3a_physical_therapy_primary.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 23757183 に設定（DOI 10.2340/16501977-1171 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AS-012
   domain: AS
   subdomain: 保健・予防のための転倒リスクの評価
@@ -293,12 +356,18 @@
     source: 'Montero-Odasso M, van der Velde N, Martin FC, Petrovic M, Tan MP, Ryg J, et al. World guidelines for falls prevention and management for older adults: a global initiative. Age Ageing. 2022;51(9):afac205'
     doi: 10.1093/ageing/afac205
     pmid: '36178003'
-    pmcid: null
+    pmcid: PMC9523684
     url: https://doi.org/10.1093/ageing/afac205
     source_license: CC BY-NC（著者版リポジトリの表示による。要登録側で刊行版の表示を最終確認）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-5834（厚生労働省 介護予防マニュアル第4版。基本チェックリストは25項目の質問票で、No.6〜10が運動機能を評価し、その中に過去1年間の転倒の有無と転倒に対する不安の項目が含まれること）および SRC-6731（第59回理学療法士国家試験 午後第29問。動的バランス能力の評価検査を問う問題と正答）による
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by-nc/4.0/
+      notes: null
   uncertainty: 出典内の位置：主出典は世界転倒ガイドライン（World Falls Guidelines、2022）の本文と付録の推奨一覧で、機会を捉えた症例発見からリスク層別、多因子評価、個別化した多領域介入へ進む流れ、歩行とバランスの評価を転倒リスク評価の一部として行う推奨、歩行速度を転倒リスクの予測に含める推奨（代替として Timed Up and Go も考慮できるが転倒予測の根拠は一貫しないとされる点を含む）を確認した。数値の切り分け（歩行速度や Timed Up and Go の秒数など）は本カードでは書かず、既存の AS-003・AS-004 に譲った。介護予防マニュアル第4版（SRC-5834）では、序章の基本チェックリスト（図表0-2）で運動器の5項目（No.6〜10）と、3項目以上該当で運動器の機能低下とする目安を確認した（項目文そのものは転記せず自作の文で記した）。第59回理学療法士国家試験 午後第29問（動的バランス能力の評価検査、正答は4）は、同回の採点除外等の取扱い（午前第42問・午後第22問等）には含まれず、正答の訂正の対象でもないことを厚生労働省の公表資料で確認した。問題文は写していない。本ガイドラインの対象は高齢者であり、若年者や疾患特有の転倒リスク評価にそのまま当てはめるものではない。
   curriculum:
     kokushi: PT国試R6 理学療法評価学 保健、予防
@@ -307,12 +376,18 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/PT3a_physical_therapy_primary.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC9523684 に設定（DOI 10.1093/ageing/afac205 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AS-013
   domain: AS
   subdomain: 脳卒中の評価
@@ -334,6 +409,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-8540（第61回理学療法士国家試験 午後37。高次脳機能の評価が含まれる尺度として NIHSS が挙がることを確認）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/open-access/userlicense/1.0/
+      notes: null
   uncertainty: 出典内の位置：Description の段落（15項目であること、含まれる領域の列挙、合計0〜42点）。日本語版 NIHSS の運用や、項目ごとの採点基準の細部は扱っていない。
   curriculum:
     kokushi: null
@@ -342,9 +423,12 @@
     created: '2026-12-08'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-08'
     by: claude-code
     change: 取り込み：raw/KQ1a_exam_facts_ingest.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）

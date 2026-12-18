@@ -1,6 +1,6 @@
 # MY 抗酸菌による感染症 の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-16
+[← 一覧に戻る](README.md)　更新：2026-12-18
 
 全 7 件のうち、監修済み 0 件。
 
@@ -16,7 +16,7 @@
 - 出題基準：医学各論 Ⅻ-3-A-①（結核、a）　コアカリ：PS-01-03-05 (id: JkxnuLM)；PS-03-03-01 (id: JkxnuUg)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20MY-001&card_id=MY-001&version=591b25cfd6)　（版 `591b25cfd6`）
 
-### MY-002　下書き（出典の照合前）
+### MY-002　出典照合済み・監修待ち
 
 > 潜在性結核感染症（LTBI）の世界の負担は、2014年時点で世界人口の23.0%（約17億人）と再推計された。その約80%は東南アジア・西太平洋・アフリカの3地域に集中する。
 
@@ -26,7 +26,7 @@
 - 出題基準：医学各論 Ⅻ-3-A-①（結核、a）　コアカリ：PS-01-03-05 (id: JkxnuLM)；PS-03-03-01 (id: JkxnuUg)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20MY-002&card_id=MY-002&version=a00ef18f52)　（版 `a00ef18f52`）
 
-### MY-003　下書き（出典の照合前）
+### MY-003　出典照合済み・監修待ち
 
 > 結核は Mycobacterium tuberculosis complex による空気感染症で、感染の経過は肉芽腫内に菌が封じ込められた潜在性結核感染症から、症状を伴う伝染性の活動性結核までスペクトラムをなす。伝染性があるのは活動性肺結核のみである。
 
@@ -42,7 +42,7 @@
 
 ## 非結核性抗酸菌症
 
-### MY-004　下書き（出典の照合前）
+### MY-004　出典照合済み・監修待ち
 
 > 人口ベースのデータでは、2000年以降、世界的にヒトの非結核性抗酸菌（NTM）感染症の有病率は増加している。Mycobacterium avium complex（MAC）は北米と東アジアで優位な菌群で、欧州の一部地域では M. kansasii、M. xenopi、M. malmoense が多い。
 
@@ -52,7 +52,7 @@
 - 出題基準：医学各論 Ⅻ-3-A-②（非結核性抗酸菌症、a）　コアカリ：PS-01-03-05 (id: JkxnuLM)；PS-03-03-01 (id: JkxnuUg)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20MY-004&card_id=MY-004&version=679125c886)　（版 `679125c886`）
 
-### MY-005　下書き（出典の照合前）
+### MY-005　出典照合済み・監修待ち
 
 > 非結核性抗酸菌（NTM）は150種を超える菌種を含み（2015年時点）、ヒト感染の源は環境である。NTM は土壌と飲料水の自然な微生物叢の一員で、菌種ごとに生態・抗菌薬感受性・病原性が異なるため、分離株の種レベルの同定が重要である。
 

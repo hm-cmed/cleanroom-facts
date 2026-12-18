@@ -1,54 +1,54 @@
 # PL 胸膜・縦隔・横隔膜・胸郭、呼吸調節異常 の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-16
+[← 一覧に戻る](README.md)　更新：2026-12-18
 
 全 34 件のうち、監修済み 0 件。
 
 ## 気胸
 
-### PL-001　下書き（出典の照合前）
+### PL-001　出典照合済み・監修待ち
 
 > BTS 2023 は、成人の原発性自然気胸で症状がないか軽い（強い痛み・息切れ・生理学的な悪化がない）場合は、虚脱の大きさにかかわらず経過観察を考慮できるとした（Conditional – by consensus）。治療の選択は大きさより症状で決める。
 
 - 条件：guideline: BTS Guideline for pleural disease 2023／region: 英国
 - よくある誤解：気胸の治療方針は虚脱の大きさだけで決まる
 - 不確実性：BTS 2023 の推奨文の要旨（英国）。日本の気胸・胸水診療の指針（日本気胸・囊胞性肺疾患学会など）は今回確認していない
-- 出典：Roberts ME, Rahman NM, Maskell NA, et al. British Thoracic Society Guideline for pleural disease. Thorax 2023;78:1143-1156　[DOI 10.1136/thorax-2023-220304](https://doi.org/10.1136/thorax-2023-220304)（区分 RESTRICTED）
+- 出典：Roberts ME, Rahman NM, Maskell NA, et al. British Thoracic Society Guideline for pleural disease. Thorax 2023;78:1143-1156　[DOI 10.1136/thorax-2023-220304](https://doi.org/10.1136/thorax-2023-220304)　[PMID 37553157](https://pubmed.ncbi.nlm.nih.gov/37553157/)（区分 RESTRICTED）
 - 出題基準：医学各論 Ⅳ-7-A-①（気胸、緊張性気胸、a）　コアカリ：PS-02-07-05 (id: JkxnuRE)；TBL-01-00-241 (id: Jlvnl1A)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20PL-001&card_id=PL-001&version=72ffdf6a9f)　（版 `72ffdf6a9f`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20PL-001&card_id=PL-001&version=a233bee087)　（版 `a233bee087`）
 
-### PL-002　下書き（出典の照合前）
+### PL-002　出典照合済み・監修待ち
 
 > BTS 2023 は、十分な支援と経過観察の体制がある成人の原発性自然気胸では、外来での管理（携帯型の脱気器具）を初期治療として考慮し、経過観察や外来管理が適さない場合は穿刺吸引か胸腔ドレナージを考慮するとした（いずれも Conditional）。
 
 - 条件：guideline: BTS Guideline for pleural disease 2023／region: 英国
 - 不確実性：BTS 2023 の推奨文の要旨（英国）。日本の気胸・胸水診療の指針（日本気胸・囊胞性肺疾患学会など）は今回確認していない。携帯型脱気器具の国内での使用状況は未確認
-- 出典：Roberts ME, Rahman NM, Maskell NA, et al. British Thoracic Society Guideline for pleural disease. Thorax 2023;78:1143-1156　[DOI 10.1136/thorax-2023-220304](https://doi.org/10.1136/thorax-2023-220304)（区分 RESTRICTED）
+- 出典：Roberts ME, Rahman NM, Maskell NA, et al. British Thoracic Society Guideline for pleural disease. Thorax 2023;78:1143-1156　[DOI 10.1136/thorax-2023-220304](https://doi.org/10.1136/thorax-2023-220304)　[PMID 37553157](https://pubmed.ncbi.nlm.nih.gov/37553157/)（区分 RESTRICTED）
 - 出題基準：医学各論 Ⅳ-7-A-①（気胸、緊張性気胸、a）　コアカリ：PS-02-07-04 (id: JkxnuRA)；TBL-01-00-241 (id: Jlvnl1A)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20PL-002&card_id=PL-002&version=675cbd5725)　（版 `675cbd5725`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20PL-002&card_id=PL-002&version=c7f906efbd)　（版 `c7f906efbd`）
 
-### PL-003　下書き（出典の照合前）
+### PL-003　出典照合済み・監修待ち
 
 > BTS 2023 は、続発性自然気胸の再発予防として、たとえば気胸で状態が悪化した重症 COPD の患者などに化学的胸膜癒着術を考慮できるとした（Conditional）。
 
 - 条件：guideline: BTS Guideline for pleural disease 2023／region: 英国
 - 不確実性：BTS 2023 の推奨文の要旨（英国）。日本の気胸・胸水診療の指針（日本気胸・囊胞性肺疾患学会など）は今回確認していない
-- 出典：Roberts ME, Rahman NM, Maskell NA, et al. British Thoracic Society Guideline for pleural disease. Thorax 2023;78:1143-1156　[DOI 10.1136/thorax-2023-220304](https://doi.org/10.1136/thorax-2023-220304)（区分 RESTRICTED）
+- 出典：Roberts ME, Rahman NM, Maskell NA, et al. British Thoracic Society Guideline for pleural disease. Thorax 2023;78:1143-1156　[DOI 10.1136/thorax-2023-220304](https://doi.org/10.1136/thorax-2023-220304)　[PMID 37553157](https://pubmed.ncbi.nlm.nih.gov/37553157/)（区分 RESTRICTED）
 - 出題基準：医学各論 Ⅳ-7-A-①（気胸、緊張性気胸、a）　コアカリ：PS-02-07-04 (id: JkxnuRA)；TBL-01-00-241 (id: Jlvnl1A)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20PL-003&card_id=PL-003&version=f93624cf03)　（版 `f93624cf03`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20PL-003&card_id=PL-003&version=0ee097d27b)　（版 `0ee097d27b`）
 
-### PL-004　下書き（出典の照合前）
+### PL-004　出典照合済み・監修待ち
 
 > BTS 2023 は、同側2回目または対側初回の自然気胸では待機的手術を考慮し、潜水士・航空機操縦士・軍人や初回が緊張性気胸だった人など再発予防が特に重要な場合は初回から手術を考慮するとした（good practice point、Conditional）。手術としては外科的胸膜癒着術やブラ切除を挙げている。
 
 - 条件：guideline: BTS Guideline for pleural disease 2023／region: 英国
 - よくある誤解：緊張性気胸を起こしても、初回であれば再発予防の手術は検討しない
 - 不確実性：BTS 2023 の推奨文の要旨（英国）。日本の気胸・胸水診療の指針（日本気胸・囊胞性肺疾患学会など）は今回確認していない
-- 出典：Roberts ME, Rahman NM, Maskell NA, et al. British Thoracic Society Guideline for pleural disease. Thorax 2023;78:1143-1156　[DOI 10.1136/thorax-2023-220304](https://doi.org/10.1136/thorax-2023-220304)（区分 RESTRICTED）
+- 出典：Roberts ME, Rahman NM, Maskell NA, et al. British Thoracic Society Guideline for pleural disease. Thorax 2023;78:1143-1156　[DOI 10.1136/thorax-2023-220304](https://doi.org/10.1136/thorax-2023-220304)　[PMID 37553157](https://pubmed.ncbi.nlm.nih.gov/37553157/)（区分 RESTRICTED）
 - 出題基準：医学各論 Ⅳ-7-A-①（気胸、緊張性気胸、a）　コアカリ：PS-02-07-04 (id: JkxnuRA)；TBL-01-00-241 (id: Jlvnl1A)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20PL-004&card_id=PL-004&version=42b0b51614)　（版 `42b0b51614`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20PL-004&card_id=PL-004&version=5f77561b51)　（版 `5f77561b51`）
 
-**[ここまでの 4 件（PL-001〜PL-004）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20PL-001%E3%80%9CPL-004&cards=PL-001%2072ffdf6a9f%0APL-002%20675cbd5725%0APL-003%20f93624cf03%0APL-004%2042b0b51614)**
+**[ここまでの 4 件（PL-001〜PL-004）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20PL-001%E3%80%9CPL-004&cards=PL-001%20a233bee087%0APL-002%20c7f906efbd%0APL-003%200ee097d27b%0APL-004%205f77561b51)**
 
 ---
 
@@ -70,7 +70,7 @@
 
 ## 乳び胸
 
-### PL-006　下書き（出典の照合前）
+### PL-006　出典照合済み・監修待ち
 
 > 胸水の中性脂肪が110 mg/dLを超えると乳び胸水が強く疑われ、50〜110 mg/dLのときはリポ蛋白電気泳動でカイロミクロンの帯を確認して判定する。141例の胸水を検討した研究にもとづく。
 
@@ -80,7 +80,7 @@
 - 出題基準：医学各論 Ⅳ-7-A-③（乳び胸、c）　コアカリ：PS-02-07-03 (id: JkxnuQ8)；TBL-02-06-020 (id: JlAKpiQ)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20PL-006&card_id=PL-006&version=b5d64f2b5b)　（版 `b5d64f2b5b`）
 
-### PL-007　下書き（出典の照合前）
+### PL-007　出典照合済み・監修待ち
 
 > 同研究で胸水の中性脂肪の中央値は、乳び胸水で249 mg/dL（49〜2,270）、乳びでない胸水で33 mg/dL（13〜107）だった。肉眼で乳びらしく見えたのは乳び胸水の半数未満で、外観は判定の手がかりとして不十分だった。
 
@@ -186,17 +186,17 @@
 - 出題基準：医学各論 Ⅳ-7-B-④（反回神経麻痺、a）　コアカリ：PS-02-07-05 (id: JkxnuRE)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20PL-014&card_id=PL-014&version=5cea1bd482)　（版 `5cea1bd482`）
 
-### PL-033　下書き（出典の照合前）
+### PL-033　出典照合済み・監修待ち
 
 > 一側性の声帯麻痺は左側に多く、台湾の3次施設の後方視研究（原因の確定した194例のうち一側性178例）では左側が122例（69%）で右側56例（31%）の約2倍であった。これは、左反回神経が胸腔内を下行して大動脈弓の下を回ってから上行する長い走行をとり、障害を受ける区間が長いためと説明される。原因全体では手術が61.3%と最多である一方、胸部領域の原因として腫瘍性病変が17.5%を占め、その内訳では肺癌（15例）が最も多く、15例中14例が左側であった。心血管疾患によるものも2%あり、大動脈弓近傍での神経の圧迫（Ortner 症候群）が機序となる。
 
 - 条件：region: 国際／対象: 一側性声帯麻痺の成人患者
 - 不確実性：割合は台湾の3次施設の後方視研究（2010〜2019年、原因の確定した194例）の集計で、原著の表から読み取り。単施設の集計のため、施設・地域による偏りがありうる。項目の側面に挙がる大動脈瘤・左房拡大などの個別の心血管性原因は、本出典では内訳が示されなかったため主張には含めていない（心血管性は全体の2%であることのみ確認した）。PMID は作成時点で確認できず null とした（文献は DOI で特定できる）。ライセンスは CC 表示を確認できなかったため UNKNOWN とし、取り込み時の確認に委ねる。頸部の手術・腫瘍など原因の大勢と評価の進め方は既存カード OT-042 が担う。
-- 出典：Wang HW, Lu CC, Chao PZ, Lee FP. Causes of Vocal Fold Paralysis. Ear Nose Throat J. 2022;101(7):NP294-NP298　[DOI 10.1177/0145561320965212](https://doi.org/10.1177/0145561320965212)（区分 RESTRICTED）
+- 出典：Wang HW, Lu CC, Chao PZ, Lee FP. Causes of Vocal Fold Paralysis. Ear Nose Throat J. 2022;101(7):NP294-NP298　[DOI 10.1177/0145561320965212](https://doi.org/10.1177/0145561320965212)　[PMID 33090900](https://pubmed.ncbi.nlm.nih.gov/33090900/)（区分 RESTRICTED）
 - 出題基準：医学各論 Ⅳ-7-B-④（反回神経麻痺、a）　コアカリ：PS-02-07-05 (id: JkxnuRE)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20PL-033&card_id=PL-033&version=6a48c417f7)　（版 `6a48c417f7`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20PL-033&card_id=PL-033&version=fa42c4c290)　（版 `fa42c4c290`）
 
-**[ここまでの 2 件（PL-014〜PL-033）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20PL-014%E3%80%9CPL-033&cards=PL-014%205cea1bd482%0APL-033%206a48c417f7)**
+**[ここまでの 2 件（PL-014〜PL-033）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20PL-014%E3%80%9CPL-033&cards=PL-014%205cea1bd482%0APL-033%20fa42c4c290)**
 
 ---
 
@@ -338,7 +338,7 @@
 - 出題基準：医学各論 Ⅳ-8-A-②（過換気症候群、a）　コアカリ：PS-02-07-05 (id: JkxnuRE)；TBL-01-00-232 (id: Jlvnl0A)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20PL-025&card_id=PL-025&version=4bf6634376)　（版 `4bf6634376`）
 
-### PL-026　下書き（出典の照合前）
+### PL-026　出典照合済み・監修待ち
 
 > 紙袋再呼吸の検討では、過換気をした健常者20人が紙袋で再呼吸すると酸素分圧が3分で平均26.6 mmHg低下し、最大42 mmHg低下した。低酸素血症や心筋虚血が見逃されたまま紙袋再呼吸が行われ死亡した3例も報告されている。
 
@@ -371,7 +371,7 @@
 
 ## 横隔神経麻痺
 
-### PL-028　下書き（出典の照合前）
+### PL-028　出典照合済み・監修待ち
 
 > 症状のある一側横隔膜麻痺（横隔神経麻痺）では、吸気筋力の低下は麻痺側だけにとどまらない。努力肺活量（FVC）が予測値の80%未満の一側横隔膜麻痺27例（右9例・左18例）と健常対照20例の比較では、最大吸気圧は右麻痺群-57.4±16.9 cmH2O、左麻痺群-67.1±28.5 cmH2Oと、対照群の-103.1±30.4 cmH2Oより小さく、磁気刺激による横隔膜圧（PdiTw）も右麻痺群5.7±4 cmH2O、左麻痺群4.8±2.3 cmH2Oと対照群の15.3±5.7 cmH2Oより低かった。PdiTwは麻痺していない側を刺激しても低下しており、胃内圧の寄与が対照群の約50%に対して約30%と小さいことが関係していた。
 
@@ -400,7 +400,7 @@
 
 ## 横隔膜弛緩症
 
-### PL-029　下書き（出典の照合前）
+### PL-029　出典照合済み・監修待ち
 
 > 横隔膜弛緩症は、横隔膜に解剖学的な欠損がないにもかかわらず片側の横隔膜が持続的に挙上する状態で、横隔膜ヘルニアとは区別される。先天性は横隔膜の筋構造の形成不全によるもの、後天性は横隔神経障害に続発するもので、横隔膜麻痺とは別の病態とされるが、画像所見や臨床像は似る。症状のある成人42例に縫縮術を行った検討では、左側が33例と多く、原因は特発性45.2%、外傷33.3%、手術21.4%で、術前の1秒量は予測値の62%、FVCは61%だった。縫縮術の1年後に1秒量は23%、FVCは24%改善し、呼吸困難のスコア（mMRC）は3.0から0.9に下がり、平均28か月の観察で再発はなかった。
 
@@ -433,7 +433,7 @@
 
 ## 気管食道瘻、食道気管瘻
 
-### PL-032　下書き（出典の照合前）
+### PL-032　出典照合済み・監修待ち
 
 > 成人の後天性気管食道瘻は悪性と良性がほぼ半々を占める。悪性では食道癌が最も多く（207例の集積では77%）、次いで肺癌で、放射線治療や化学療法による腫瘍の壊死で瘻が生じることもある。良性の最多の原因は気管挿管・気管切開チューブのカフによる圧迫壊死で、良性例の約75%が医原性とされる。臨床像は咳嗽56%、誤嚥37%、発熱25%、嚥下困難19%、肺炎5%などで、嚥下で咳嗽が悪化する Ono 徴候が既知例の81%にみられ、反復する肺炎の原因となる。診断は食道造影（約70%で欠損が描出される）と、気管支鏡・上部消化管内視鏡による直接の確認を組み合わせる。治療は、悪性ではステント留置が緩和的治療の中心となり、良性では根治的手術が可能で、ステントは手術までの橋渡しに用いられる。
 

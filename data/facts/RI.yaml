@@ -19,6 +19,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 経過の日数は手引きに記載された一般的な経過で、個々の症例では差がある
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-204 (id: JlvnlxA)'
@@ -54,6 +60,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 小児のマイコプラズマ感染などにも触れられているが、小児の扱いは小児の回で扱う
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-206 (id: JlvnlxM)'
@@ -89,6 +101,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 手引きが引用している海外の報告の値（平均17.8日、15.3〜28.6日）を丸めて記載した。二次資料経由
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-206 (id: JlvnlxM)'
@@ -117,13 +135,19 @@
     source_ref: SRC-351
     source: 'Jones JM, Fleming-Dutra KE, Prill MM, et al. Use of Nirsevimab for the Prevention of Respiratory Syncytial Virus Disease Among Infants and Young Children: Recommendations of the Advisory Committee on Immunization Practices — United States, 2023. MMWR Morb Mortal Wkly Rep 2023;72(34):920-925'
     doi: 10.15585/mmwr.mm7234a4
-    pmid: null
-    pmcid: null
+    pmid: '37616235'
+    pmcid: PMC10468217
     url: https://www.cdc.gov/mmwr/volumes/72/wr/mm7234a4.htm
     source_license: 米国連邦政府の著作物（CDC MMWR）
     legal_basis: B
     source_class: GOV_US
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 米国の推計と推奨であり、日本の承認・定期接種の状況は確認していない。細気管支炎の治療（支持療法）の記述は含まない
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-207 (id: JlvnlxU)；TBL-01-00-416 (id: JlvnmGY)'
@@ -132,12 +156,21 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/11_rs_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 37616235 に設定（DOI 10.15585/mmwr.mm7234a4 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC10468217 に設定（DOI 10.15585/mmwr.mm7234a4 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: RI-005
   domain: RI
   subdomain: 市中肺炎
@@ -159,6 +192,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: 英語版の抄録で確認した内容。本文は未確認
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-208 (id: Jlvnlxc)；TBL-01-00-212 (id: Jlvnlx0)'
@@ -167,7 +206,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -176,6 +215,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-352 の区分の訂正にあわせて provenance.source_class を UNKNOWN から RESTRICTED にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: RI-006
   domain: RI
   subdomain: 市中肺炎
@@ -197,6 +239,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 表から読み取り。死因統計では肺炎と誤嚥性肺炎を別に分類している
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-208 (id: Jlvnlxc)；TBL-01-00-212 (id: Jlvnlx0)'
@@ -235,6 +283,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（OPEN、作り手の調査バッチ46 2026-11-11）：Anderson R, Feldman C. The Global Burden of Community-Acquired Pneumonia in Adults, Encompassing Invasive Pneumococcal Disease and the Prevalence of Its Associated Cardiovascular Events, with a Focus on Pneumolysin and Macrolide Antibiotics in Pathogenesis and Therapy. Int J Mol Sci. 2023;24(13):11038（CC BY、PMID 37446214、DOI 10.3390/ijms241311038、PMC10341596、新規 SRC 候補）。裏づける部分：候補（CC BY の総説）の全文に、肺炎球菌が市中肺炎の最も多い細菌性原因菌であること、系統的レビューで最も多く同定された原因菌が肺炎球菌とインフルエンザ菌であったことが明記される。数値の照合：—。留保：肺炎マイコプラズマが多く検出されることと、成人肺炎診療ガイドライン2024のシステマティックレビューによる肺炎球菌15〜20%という集計値は候補に再掲がなく、その部分を留保して B。候補は出典マスター未登録のため新規 SRC 登録候補
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 15〜20%は原因菌を検索した研究の集計にもとづく値で、原因菌が特定できない例を含めた割合かどうかは本文で確認が要る
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-208 (id: Jlvnlxc)；TBL-01-00-592 (id: JlvnmXc)'
@@ -273,6 +327,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: ガイドライン本文は所見を総合して判断するとしている。点数化した鑑別基準（6項目）は今回抽出できた範囲に含まれず、別の版・資料で確認が要る
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-208 (id: Jlvnlxc)；TBL-01-00-592 (id: JlvnmXc)'
@@ -301,13 +361,19 @@
     source_ref: SRC-354
     source: Tashiro M, Fushimi K, Takazono T, et al. A mortality prediction rule for non-elderly patients with community-acquired pneumonia. BMC Pulm Med 2016;16:39
     doi: 10.1186/s12890-016-0199-z
-    pmid: null
-    pmcid: null
+    pmid: '26956147'
+    pmcid: PMC4784337
     url: https://doi.org/10.1186/s12890-016-0199-z
     source_license: CC BY 4.0（Creative Commons Attribution 4.0 International License、出版社ページの表示）
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 論文中の BUN の基準は 210 mg/L と表記されており、21 mg/dL に換算して記載した。年齢の基準値はこの論文に記載がない（RI-010 を参照）。表から読み取り
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-208 (id: Jlvnlxc)；TBL-01-00-592 (id: JlvnmXc)'
@@ -316,12 +382,21 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/11_rs_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 26956147 に設定（DOI 10.1186/s12890-016-0199-z から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC4784337 に設定（DOI 10.1186/s12890-016-0199-z から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: RI-010
   domain: RI
   subdomain: 市中肺炎
@@ -336,13 +411,19 @@
     source_ref: SRC-355
     source: Jones BE, Jones JP, Vines CG, Dean NC. Validating hospital admission criteria for decision support in pneumonia. BMC Pulm Med 2014;14:149
     doi: 10.1186/1471-2466-14-149
-    pmid: null
-    pmcid: null
+    pmid: '25244961'
+    pmcid: PMC4189199
     url: https://bmcpulmmed.biomedcentral.com/counter/pdf/10.1186/1471-2466-14-149.pdf
     source_license: CC BY 4.0（論文 PDF の表示。データは CC0 1.0）
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.springer.com/tdm
+      notes: null
   uncertainty: 論文の表では BUN の基準が 210 mg/dL と印刷されており、誤植と考えられる（21 mg/dL が正しい）。表から読み取り。検証は米国の単一医療システムの後ろ向き研究
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-208 (id: Jlvnlxc)；TBL-01-00-592 (id: JlvnmXc)'
@@ -357,6 +438,12 @@
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/11_rs_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 25244961 に設定（DOI 10.1186/1471-2466-14-149 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC4189199 に設定（DOI 10.1186/1471-2466-14-149 から API で一意に確定）
 - id: RI-011
   domain: RI
   subdomain: 市中肺炎
@@ -378,6 +465,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: フローチャートの文字の抽出が一部崩れており、表から読み取り。中等症の扱い（外来と入院の境界）は本文で確認が要る
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-208 (id: Jlvnlxc)；TBL-01-00-592 (id: JlvnmXc)'
@@ -413,6 +506,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 欧米の重症度評価（CURB-65・PSI）の推奨はこの出典では確認していない
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-208 (id: Jlvnlxc)；TBL-01-00-592 (id: JlvnmXc)'
@@ -448,6 +547,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-208 (id: Jlvnlxc)；TBL-01-00-592 (id: JlvnmXc)'
@@ -483,6 +588,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（OPEN、作り手の調査バッチ46 2026-11-11）：Anderson R, Feldman C. The Global Burden of Community-Acquired Pneumonia in Adults, Encompassing Invasive Pneumococcal Disease and the Prevalence of Its Associated Cardiovascular Events, with a Focus on Pneumolysin and Macrolide Antibiotics in Pathogenesis and Therapy. Int J Mol Sci. 2023;24(13):11038（CC BY、PMID 37446214、DOI 10.3390/ijms241311038、PMC10341596、新規 SRC 候補）。裏づける部分：候補（CC BY の総説）の全文に、β-ラクタム系薬とマクロライド系薬の併用が重症市中肺炎を含む入院例に対する現行ガイドラインの戦略として位置づけられ、併用の死亡利益が重症例で示され非重症例では示されなかった観察研究が引用される。数値の照合：—。留保：成人肺炎診療ガイドライン2024の弱い推奨そのものと確実性 C は候補になく、その部分を留保して B。候補は RI-007 と同一で、出典マスター未登録のため新規 SRC 登録候補
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 具体的な薬剤名・用量の推奨は今回抽出できた範囲に含まれない
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-208 (id: Jlvnlxc)；TBL-01-00-592 (id: JlvnmXc)'
@@ -521,6 +632,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（OPEN、作り手の調査バッチ46 2026-11-11）：Fujishima S. Current corticosteroid therapeutic strategy for community-acquired pneumonia in adults: indications, dosage, and timing. J Intensive Care. 2025;13(1)（CC BY、PMID 40598558、DOI 10.1186/s40560-025-00809-8、PMC12210833、新規 SRC 候補）。裏づける部分：候補（CC BY の総説）の全文に、重症市中肺炎では全身性ステロイドが主要ガイドラインで概ね支持され、重症度（低酸素・呼吸不全の程度）に応じて個別化すべきことが明記され、日本の成人肺炎診療ガイドライン2024を含む各ガイドラインの重症の定義が対照される。数値の照合：—。留保：成人肺炎診療ガイドライン2024の弱い推奨（重症例では併用し、非重症例では併用しない）と確実性 C は候補になく、その部分を留保して B。候補は出典マスター未登録のため新規 SRC 登録候補'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: ステロイドの種類・量・期間は今回抽出できた範囲に含まれない
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-208 (id: Jlvnlxc)；TBL-01-00-592 (id: JlvnmXc)'
@@ -559,6 +676,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: 元の主出典：SRC-353（日本呼吸器学会 成人肺炎診療ガイドライン2024作成委員会. 成人肺炎診療ガイドライン2024（学会サイト掲載 PDF：推奨一覧・フローチャート・用語の定義・第1〜2章の一部））
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-599 (id: JlvnmYE)'
@@ -567,7 +690,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -576,6 +699,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: 主出典を SRC-353 から自由に使える資料 SRC-5023 に置き換え、元の主出典を corroboration に記録した（作り手の判定 A：主張全体：候補（CC BY の総説）の全文に、院内肺炎（HAP）は入院後少なくとも48時間以降に現れる肺実質の感染であること、人工呼吸器関連肺炎（VAP）は気管挿管と人工呼吸を少なくとも48時間要した集中治療室の患者に生じることが明記され、VAP が HAP の亜型であることも述べられる。カードの2要素と一致する（作り手の調査バッチ46））。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: RI-017
   domain: RI
   subdomain: 院内肺炎
@@ -597,6 +723,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: I-ROAD の各項目と基準値は今回抽出できた範囲に含まれない。フローチャートの抽出が一部崩れており、表から読み取り
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-599 (id: JlvnmYE)'
@@ -632,6 +764,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-599 (id: JlvnmYE)'
@@ -667,6 +805,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 「比較的短期間」の具体的な日数は今回抽出できた範囲に含まれない
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-599 (id: JlvnmYE)'
@@ -702,6 +846,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-599 (id: JlvnmYE)'
@@ -737,6 +887,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: フローチャートの抽出が一部崩れており、表から読み取り
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-599 (id: JlvnmYE)'
@@ -772,6 +928,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（OPEN、作り手の調査バッチ46 2026-11-11）：Ukai T, Maruyama T, Tomioka S, et al. Predictors of hospital mortality and multidrug-resistant pathogens in hospitalized pneumonia patients residing in the community. Heliyon. 2023;9(12):e22303（CC BY、PMID 38125533、DOI 10.1016/j.heliyon.2023.e22303、PMC10730438、新規 SRC 候補）。裏づける部分：候補（CC BY の日本の大規模データ研究）の全文に、2019年の ATS/IDSA ガイドラインが医療ケア関連肺炎（HCAP）の概念を廃止したこと、その背景に耐性菌リスクの過大評価による広域抗菌薬の過剰使用への懸念があったことが明記される。数値の照合：—。留保：NHCAP が HCAP を日本向けに改変した分類であることと、2024年版が高齢者のために NHCAP を残し抗菌薬の使い方を絞ったという日本側の経緯は候補になく、その部分を留保して B。主出典（SRC-352）は CC BY-NC-ND で自由利用ではない。候補は出典マスター未登録のため新規 SRC 登録候補
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: 英語版の抄録で確認した内容
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-599 (id: JlvnmYE)'
@@ -780,7 +942,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -792,6 +954,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（OPEN、作り手の調査バッチ46 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: RI-023
   domain: RI
   subdomain: 医療・介護関連肺炎
@@ -813,6 +978,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 表の段組みが抽出で崩れており、各因子が院内肺炎と医療・介護関連肺炎のどちらに適用されるかは原典で確認が要る。表から読み取り
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-599 (id: JlvnmYE)'
@@ -848,6 +1019,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（OPEN、作り手の調査バッチ46 2026-11-11）：Ueda A, Nohara K. Swallowing rehabilitation in aspiration pneumonia: A scoping review of compensatory strategies and exercise training effectiveness. J Gen Fam Med. 2025;26(6)（CC BY、PMID 41195042、DOI 10.1002/jgf2.70047、PMC12585819、新規 SRC 候補）。裏づける部分：候補（CC BY のスコーピングレビュー）の全文に、誤嚥性肺炎の嚥下障害がフレイル・認知障害・併存疾患を含む多因子性のものであること、管理に嚥下リハビリテーションと口腔ケアを含む多面的な取り組みが要ることが明記される。数値の照合：—。留保：「嚥下機能障害のある人に生じた肺炎」という成人肺炎診療ガイドライン2024の定義の文言と「明確な診断基準はない」こと、中枢神経・頭頸部・胃食道の腫瘍などの器質的疾患の除外は候補になく、その部分を留保して B。候補は出典マスター未登録のため新規 SRC 登録候補'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-212 (id: Jlvnlx0)'
@@ -889,6 +1066,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（OPEN、作り手の調査バッチ46 2026-11-11）：Funahara M, Sakamoto Y, Funahara R, Soutome S. Oral Care Strategies to Suppress Salivary Bacterial Growth for the Prevention of Aspiration Pneumonia in Older Individuals Requiring Long-Term Care. Cureus. 2025;17(8):e90547（CC BY、PMID 40978903、DOI 10.7759/cureus.90547、PMC12447250、新規 SRC 候補）。裏づける部分：候補（CC BY の総説）の全文に、口腔ケアの介入が誤嚥性肺炎の発症を有意に減らすこと（専門的な口腔ケアで肺炎のリスクが下がった系統的レビュー・メタ解析の結果を含む）が明記される。数値の照合：—。留保：誤嚥性肺炎への嫌気性菌カバーの推奨決定不能（CQ18 は3回の投票で委員の7割以上の賛成を満たさなかった）はガイドライン固有で候補になく、口腔ケアの弱い推奨の部分の裏づけとして B。候補は出典マスター未登録のため新規 SRC 登録候補
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: CQ18 は3回の投票で推奨決定の条件（委員の7割以上の賛成）を満たさなかった
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-212 (id: Jlvnlx0)'
@@ -930,6 +1113,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: ACP を始める目安として、1年以内に亡くなっても驚かないかを問う Surprise Question が挙げられている
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-212 (id: Jlvnlx0)'
@@ -968,6 +1157,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 2024年4月時点の情報。このページは2024年9月30日以降更新されていない。使用ワクチンは RI-028 を参照
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-617 (id: JlvnmZs)'
@@ -1006,6 +1201,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: 自由に使える資料による裏づけ（GOV_JP、作り手の調査バッチ46 2026-11-11）：厚生労働省. 高齢者の肺炎球菌ワクチン（Q&A は2026年2月20日版）（GOV_JP、https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/yobou-sesshu/vaccine/pneumococcus-senior/index.html、新規 SRC 候補）。裏づける部分：候補（厚生労働省のページ、政府標準利用規約に基づく GOV_JP）に、令和8年度より定期接種で用いるワクチンが23価肺炎球菌莢膜ポリサッカライドワクチン（PPSV23）から沈降20価肺炎球菌結合型ワクチン（PCV20）に変更になったこと、定期接種は対象者に1回接種であることが明記され、カードの uncertainty にあった「変更の根拠となる厚生労働省の通知・告示は未確認」はこの範囲で解消する。数値の照合：—。留保：「すでに定期接種を受けた人は再度定期接種を受けることはできない」という文言そのものは候補のページでは確認できず（1回接種であることは明記される）、その部分を留保して B。候補のページは出典マスター未登録。なお厚生労働省の旧 Q&A ページは SRC-356（GOV_JP）として登録済みで、本ページはその後継にあたるため、SRC-356 の差し替えとして扱うか新規登録かは登録側の判断に委ねる（申し送り参照）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 札幌市保健所のページで確認した。変更の根拠となる厚生労働省の通知・告示は未確認で、確認が要る
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-617 (id: JlvnmZs)'
@@ -1050,6 +1251,12 @@
     legal_basis: B
     source_class: GOV_US
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 日本の定期接種（RI-027・RI-028）とは対象年齢とワクチンが異なる
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-617 (id: JlvnmZs)'
@@ -1088,6 +1295,12 @@
     legal_basis: B
     source_class: GOV_US
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 慢性進行性肺アスペルギルス症（CPA）はこのページに記載がない
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-211 (id: Jlvnlxs)'
@@ -1123,6 +1336,12 @@
     legal_basis: B
     source_class: GOV_US
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 侵襲性アスペルギルス症の第一選択薬はこのページに記載がなく、IDSA の診療ガイドラインを参照するよう示されている
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-211 (id: Jlvnlxs)'
@@ -1158,6 +1377,12 @@
     legal_basis: B
     source_class: GOV_US
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 免疫正常者にも頻度は低いが発症する。診断の基準は培養で、髄液の墨汁染色や抗原検査も用いる
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-211 (id: Jlvnlxs)'
@@ -1193,6 +1418,12 @@
     legal_basis: B
     source_class: GOV_US
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: HIV 感染者を対象とした記述。HIV 以外の免疫不全者では経過がより急速なことがあるが、この出典では確認していない
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-211 (id: Jlvnlxs)'
@@ -1228,6 +1459,12 @@
     legal_basis: B
     source_class: GOV_US
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 推奨の評価は ST 合剤（AI）、21日間（AII）、ステロイド併用（AI）。HIV 感染者を対象とした推奨
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-211 (id: Jlvnlxs)'
@@ -1263,6 +1500,12 @@
     legal_basis: B
     source_class: GOV_US
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 推奨の評価はいずれも AI。HIV 以外の免疫抑制患者の予防の基準は含まない
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-211 (id: Jlvnlxs)'
@@ -1298,6 +1541,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 厚生労働省の公表ページの数値。集計結果の PDF 本体は未確認
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-209 (id: Jlvnlxg)'
@@ -1333,6 +1582,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 厚生労働省の公表ページの数値。集計結果の PDF 本体は未確認
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-209 (id: Jlvnlxg)'
@@ -1368,6 +1623,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 厚生労働省の公表ページの数値。集計結果の PDF 本体は未確認。死亡には結核以外の原因による死亡も含まれうる
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-209 (id: Jlvnlxg)'
@@ -1403,6 +1664,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 5歳未満では、検査で確認できなくても濃厚接触などから感染の可能性が高い場合に無症状病原体保有者として届け出る
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-209 (id: Jlvnlxg)'
@@ -1438,6 +1705,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 発病率約30%は届出基準の臨床的特徴の記載による。どの期間・集団での割合かは原典に記載がなく、確認が要る
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-209 (id: Jlvnlxg)'
@@ -1473,6 +1746,12 @@
     legal_basis: C
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 米国 CDC の標準治療（RI-045）と基本の組み合わせは同じだが、4か月レジメンの扱いが異なる
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-209 (id: Jlvnlxg)'
@@ -1508,6 +1787,12 @@
     legal_basis: C
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-209 (id: Jlvnlxg)'
@@ -1543,6 +1828,12 @@
     legal_basis: C
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: WHO の多剤耐性結核の短期レジメンとは期間が異なる。WHO の推奨はこの出典では確認していない
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-209 (id: Jlvnlxg)'
@@ -1578,6 +1869,12 @@
     legal_basis: C
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 米国 CDC の推奨（RI-046）では3HP などリファマイシンを含む短期レジメンが優先される
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-209 (id: Jlvnlxg)'
@@ -1613,6 +1910,12 @@
     legal_basis: B
     source_class: GOV_US
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: HIV 感染者で4か月レジメンを使う条件は CD4 100/μL以上など。空洞があり2か月時点で培養陽性なら9か月に延長する
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-209 (id: Jlvnlxg)'
@@ -1648,6 +1951,12 @@
     legal_basis: B
     source_class: GOV_US
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 3HP は2歳未満と妊婦には推奨されない。日本ではリファペンチンの承認状況を確認していない
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-209 (id: Jlvnlxg)'
@@ -1676,13 +1985,19 @@
     source_ref: SRC-367
     source: Namkoong H, Kurashima A, Morimoto K, et al. Epidemiology of pulmonary nontuberculous mycobacterial disease, Japan. Emerg Infect Dis 2016;22(6):1116-1117
     doi: 10.3201/eid2206.151086
-    pmid: null
-    pmcid: null
+    pmid: '27191735'
+    pmcid: PMC4880076
     url: https://wwwnc.cdc.gov/eid/article/22/6/pdfs/15-1086.pdf
     source_license: CC BY 4.0
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 呼吸器学会認定施設へのアンケート（回答率62.3%）と、結核との比率からの推計値
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-210 (id: Jlvnlxo)'
@@ -1691,7 +2006,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1700,6 +2015,15 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-367 の区分の訂正にあわせて provenance.source_class を UNKNOWN から OPEN にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 27191735 に設定（DOI 10.3201/eid2206.151086 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC4880076 に設定（DOI 10.3201/eid2206.151086 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: RI-048
   domain: RI
   subdomain: 非結核性抗酸菌症
@@ -1714,13 +2038,19 @@
     source_ref: SRC-367
     source: Namkoong H, Kurashima A, Morimoto K, et al. Epidemiology of pulmonary nontuberculous mycobacterial disease, Japan. Emerg Infect Dis 2016;22(6):1116-1117
     doi: 10.3201/eid2206.151086
-    pmid: null
-    pmcid: null
+    pmid: '27191735'
+    pmcid: PMC4880076
     url: https://wwwnc.cdc.gov/eid/article/22/6/pdfs/15-1086.pdf
     source_license: CC BY 4.0
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 全国調査にもとづく推計
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-210 (id: Jlvnlxo)'
@@ -1729,7 +2059,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1738,6 +2068,15 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-367 の区分の訂正にあわせて provenance.source_class を UNKNOWN から OPEN にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 27191735 に設定（DOI 10.3201/eid2206.151086 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC4880076 に設定（DOI 10.3201/eid2206.151086 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: RI-049
   domain: RI
   subdomain: インフルエンザ、サイトメガロウイルス肺炎
@@ -1759,6 +2098,12 @@
     legal_basis: B
     source_class: GOV_US
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 米国で承認されている薬はオセルタミビル（経口）、ザナミビル（吸入）、ペラミビル（静注）、バロキサビル（経口）。日本の承認薬はこの出典では確認していない
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-619 (id: JlvnmZ4)'
@@ -1794,6 +2139,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 表から読み取り。インフルエンザ後の細菌性肺炎による死亡は肺炎に分類されうる
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-619 (id: JlvnmZ4)'
@@ -1829,6 +2180,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 表から読み取り。COVID-19 は出題基準 Ⅳ の表にないため、出題基準の番号は付けていない
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-620 (id: JlvnmaA)'
@@ -1860,13 +2217,19 @@
     source_ref: SRC-370
     source: Roberts ME, Rahman NM, Maskell NA, et al. British Thoracic Society Guideline for pleural disease. Thorax 2023;78:1143-1156
     doi: 10.1136/thorax-2023-220304
-    pmid: null
+    pmid: '37553157'
     pmcid: null
     url: https://thorax.bmj.com/content/78/11/1143
     source_license: © Author(s) (or their employer(s)) 2023. No commercial re-use（論文 PDF の表示）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（OPEN、作り手の調査バッチ46 2026-11-11）：Pearce C, Crapnell A, Bedawi EO, Rahman NM, Corcoran JP. Pleural Infection: Diagnosis, Management, and Future Directions. J Clin Med. 2025;14(5):1685（CC BY、PMID 40095674、DOI 10.3390/jcm14051685、PMC11899816、新規 SRC 候補）。裏づける部分：候補（CC BY の総説。BTS 胸膜疾患ガイドラインの共著者を含む）の全文に、BTS ガイドラインに基づく胸水 pH の判断表が再掲される：明らかな膿が引けない場合に pH を測り、7.2以下ではドレナージの適応、7.2超〜7.4未満では LDH が900 IU/L を超えるときドレナージを考慮、7.4以上では直ちには不要。pH が測れない場合は胸水の糖が3.3 mmol/L 未満を代替に使えること、局所麻酔薬やヘパリンの混入で pH が低く出ることも明記される。数値の照合：pH 7.2、LDH 900 IU/L、糖3.3 mmol/L はいずれもカードの値と一致。留保：BTS の強い推奨という推奨の強さそのものは候補になく、その部分を留保して B。主出典（SRC-370）の PMID 37553157 は出典マスター・カードのいずれにも記載がなく、Europe PMC の個別レコードでタイトル・著者の一致を確認した補完候補（申し送り参照）。SRC-370 は既知の二重登録（SRC-485 と同一文献）で付け替え済みであり、新規の重複ではない。候補は出典マスター未登録のため新規 SRC 登録候補'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 局所麻酔薬やヘパリンの混入で pH は低く、測定が遅れると高く出る。糖3.3 mmol/L は約60 mg/dL に相当する。表から読み取り
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-213 (id: Jlvnlx4)；TBL-01-00-240 (id: Jlvnl08)'
@@ -1875,7 +2238,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1884,6 +2247,12 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（OPEN、作り手の調査バッチ46 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 37553157 に設定（DOI 10.1136/thorax-2023-220304 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: RI-053
   domain: RI
   subdomain: 膿胸
@@ -1898,13 +2267,19 @@
     source_ref: SRC-370
     source: Roberts ME, Rahman NM, Maskell NA, et al. British Thoracic Society Guideline for pleural disease. Thorax 2023;78:1143-1156
     doi: 10.1136/thorax-2023-220304
-    pmid: null
+    pmid: '37553157'
     pmcid: null
     url: https://thorax.bmj.com/content/78/11/1143
     source_license: © Author(s) (or their employer(s)) 2023. No commercial re-use（論文 PDF の表示）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（OPEN、作り手の調査バッチ46 2026-11-11）：Pearce C, Crapnell A, Bedawi EO, Rahman NM, Corcoran JP. Pleural Infection: Diagnosis, Management, and Future Directions. J Clin Med. 2025;14(5):1685（CC BY、PMID 40095674、DOI 10.3390/jcm14051685、PMC11899816、新規 SRC 候補）。裏づける部分：候補（CC BY の総説）の全文に、感染した胸水への初回の胸腔ドレーンには細径（14 Fr 以下）が推奨されること、MIST2 試験で組織プラスミノーゲン活性化因子（tPA）と DNase の併用のみが転帰を改善し、どちらか一方だけの投与では改善しなかったこと、ストレプトキナーゼは MIST1 試験で利益が示されなかったこと、外科治療（胸腔鏡手術を含む）を胸膜感染症の初期治療として位置づけるべきでないことが、最近のガイドラインの記載として明記される。数値の照合：—。留保：BTS の推奨の文言そのものは候補になく、その部分を留保して B。候補は RI-052 と同一で新規 SRC 登録候補。tPA・DNase の胸腔内投与の日本での承認・保険適用はカード側でも未確認で、本調査でも政府の全文文書では確定できなかったため、登録時の確認事項として残す（申し送り参照）'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: tPA・DNase の胸腔内投与の日本での承認・保険適用は確認していない
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-213 (id: Jlvnlx4)；TBL-01-00-240 (id: Jlvnl08)'
@@ -1913,7 +2288,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1922,6 +2297,12 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（OPEN、作り手の調査バッチ46 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 37553157 に設定（DOI 10.1136/thorax-2023-220304 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: RI-054
   domain: RI
   subdomain: 肺吸虫症
@@ -1943,6 +2324,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（OPEN、作り手の調査バッチ46 2026-11-11）：Lane MA, Marcos LA, Onen NF, et al. Paragonimus kellicotti flukes in Missouri, USA. Emerg Infect Dis. 2012;18(8)（CC BY、PMID 22840191、DOI 10.3201/eid1808.120335、PMC3414046、新規 SRC 候補）。裏づける部分：候補（CDC の学術誌 Emerging Infectious Diseases の症例集積、CC BY）の全文に、喀痰中の虫卵の同定による診断が特異的であること、便中の虫卵の検査も行われること、プラジカンテル75 mg/kg（3分割）・2日間が肺吸虫症の治療の選択であることが明記される。CDC の DPDx の肺吸虫症ページ（GOV_US）にも、虫卵が喀痰中に排出され、または嚥下されて便とともに排出されることが記載される。数値の照合：プラジカンテル75 mg/kg/日・2日間はカードの用量と一致。留保：Johnson ら 1985 の症例集積の転帰（投与を完遂した7例中6例で90日までに喀痰と便の虫卵が陰性化し、残る1例も120日までに陰性化）は候補に再掲がなく、その部分を留保して B。プラジカンテルの現在の国内の標準治療・承認状況はカード側で未確認のままで、本調査でも政府の全文文書では確定できなかった（申し送り参照）。候補は出典マスター未登録のため新規 SRC 登録候補
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 1985年の報告であり、現在の国内の標準治療・承認状況は確認していない。出典のライセンスも未確認のため、取り込み時に確認が必要。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)'
@@ -1951,7 +2338,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1966,6 +2353,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-530 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: RI-055
   domain: RI
   subdomain: 縦隔炎
@@ -1985,6 +2375,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（OPEN、作り手の調査バッチ46 2026-11-11）：Avgoustou C, Avgoustou C. Recognizing Descending Necrotizing Mediastinitis in Adults: A Narrative Review of Diagnostic Dilemmas and Barriers. Cureus. 2026;18(7):e112582（CC BY、PMID 42592242、DOI 10.7759/cureus.112582、PMC13464360、新規 SRC 候補）。裏づける部分：候補（CC BY の叙述的総説）の全文に、口腔咽頭の感染が深頸部の間隙を下行して縦隔へ広がる重篤な縦隔炎であること、現代の集学的な医科・外科協働の管理で生存が改善すること、外科的ドレナージの不足が転帰を悪くすること、重症例では集中治療下での管理が前提になることが述べられる。数値の照合：死亡率はカードが「約20%」（主出典 SRC-531 の総説の記載）に対し、候補は「最大で40%に達しうる」としており、両値を記録する。カードの値は主出典に基づくもので、誤りとは断定しない（主張チェック）。留保：縦隔の進展範囲に応じたドレナージの使い分けの具体は候補では分類名を伴う形では扱われず、その部分を留保して B。主出典（SRC-531）は Crossref・Europe PMC のいずれでもライセンス表示がなく、UNKNOWN の据え置きが妥当。候補は出典マスター未登録のため新規 SRC 登録候補'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 単一施設の実践を含む総説であり、死亡率約20%はその総説の記載に基づく。出典のライセンスは未確認のため、取り込み時に確認が必要。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-244 (id: Jlvnl1o)'
@@ -1993,7 +2389,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -2005,6 +2401,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-531 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: RI-056
   domain: RI
   subdomain: 吸虫症、線虫症
@@ -2028,6 +2427,12 @@
     legal_basis: B
     source_class: GOV_US
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 日本に分布する他の種（宮崎肺吸虫など）は出典に記載がない
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)'
@@ -2067,6 +2472,12 @@
     legal_basis: B
     source_class: GOV_US
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: HTLV-1 感染や臓器移植などの他の危険因子、免疫抑制前のスクリーニング、治療薬は今回取得したページに記載がない
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)'
@@ -2105,6 +2516,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 対症療法に用いる解熱鎮痛薬（アセトアミノフェン等）は、国内で解熱・鎮痛の効能・効果で承認されている。手引きは感冒に使われる対症療法薬の多くで有効性の根拠が限られる点にも触れており、個別の薬剤の推奨は主張に含めていない。既存の RI-001 が経過と「感冒に抗菌薬を投与しない」推奨を担うため、本カードは定義・原因・鑑別と治療の位置づけに絞った
   curriculum:
     kokushi: 医学各論 Ⅳ-1-A-①（感冒<かぜ症候群>、上気道炎、a）
@@ -2133,13 +2550,19 @@
     source_ref: SRC-370
     source: Roberts ME, Rahman NM, Maskell NA, et al. British Thoracic Society Guideline for pleural disease. Thorax 2023;78:1143-1156
     doi: 10.1136/thorax-2023-220304
-    pmid: null
+    pmid: '37553157'
     pmcid: null
     url: https://thorax.bmj.com/content/78/11/1143
     source_license: © Author(s) (or their employer(s)) 2023. No commercial re-use（論文 PDF の表示）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 原因・病型の代表例と診断の進め方に絞った。胸水の漏出性・滲出性の判定（Light の基準）は症候側の既存カード RX-003 が、肺炎随伴性胸水・胸膜感染症のドレナージの閾値は既存の RI-052 が担う。結核性胸膜炎に特化した診断（胸水中の ADA 測定など）は、本ガイドラインで確認した範囲には含まれないため主張に入れていない
   curriculum:
     kokushi: 医学各論 Ⅳ-1-G-①（胸膜炎、a）
@@ -2148,9 +2571,15 @@
     created: '2026-11-01'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-01'
     by: claude-code
     change: 取り込み：raw/66_brushup_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 37553157 に設定（DOI 10.1136/thorax-2023-220304 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）

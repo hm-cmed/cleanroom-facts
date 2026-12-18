@@ -1,6 +1,6 @@
 # CX 循環器の症候・検査・治療（横断） の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-16
+[← 一覧に戻る](README.md)　更新：2026-12-18
 
 全 21 件のうち、監修済み 0 件。
 
@@ -32,155 +32,155 @@
 
 ## 失神
 
-### CX-003　下書き（出典の照合前）
+### CX-003　出典照合済み・監修待ち
 
 > 失神は、脳の低灌流によって起こる突然の一過性の意識消失で、姿勢を保てなくなり、速やかに自然に回復するものをいう。原因は、反射性（神経調節性。血管迷走神経性が最も多い）、起立性低血圧、心原性（徐脈、頻脈、心拍出量の低下、血流の閉塞、大動脈解離など）に分けられる。
 
 - 条件：guideline: 2017 ACC/AHA/HRS 失神 GL／region: 米国の診療を前提とした推奨
 - 鑑別・補足：てんかん発作、低血糖、頭部外傷などの失神以外の一過性意識障害
-- 出典：Shen WK, Sheldon RS, Benditt DG, et al. 2017 ACC/AHA/HRS guideline for the evaluation and management of patients with syncope: executive summary. Heart Rhythm 2017;14:e218-e254　[DOI 10.1016/j.hrthm.2017.03.005](https://doi.org/10.1016/j.hrthm.2017.03.005)（区分 RESTRICTED）
+- 出典：Shen WK, Sheldon RS, Benditt DG, et al. 2017 ACC/AHA/HRS guideline for the evaluation and management of patients with syncope: executive summary. Heart Rhythm 2017;14:e218-e254　[DOI 10.1016/j.hrthm.2017.03.005](https://doi.org/10.1016/j.hrthm.2017.03.005)　[PMID 28286246](https://pubmed.ncbi.nlm.nih.gov/28286246/)（区分 RESTRICTED）
 - 出題基準：－　コアカリ：PS-02-06-02 (id: JkxnuQk)；TBL-02-05-017 (id: JlAKpfo)；TBL-01-00-202 (id: Jlvnlws)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20CX-003&card_id=CX-003&version=4cf4b839d8)　（版 `4cf4b839d8`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20CX-003&card_id=CX-003&version=5f7e70e97f)　（版 `5f7e70e97f`）
 
-### CX-004　下書き（出典の照合前）
+### CX-004　出典照合済み・監修待ち
 
 > 失神の初期評価では、詳しい病歴と身体診察（クラス I）と安静時12誘導心電図（クラス I）を行う。ルーチンの包括的な血液検査と、心原性が疑われない場合のルーチンの心臓画像検査は有用でない（クラス III）。構造的心疾患が疑われる患者では経胸壁心エコーが有用でありうる（クラス IIa）。
 
 - 条件：guideline: 2017 ACC/AHA/HRS 失神 GL／region: 米国の診療を前提とした推奨
 - よくある誤解：失神の患者には全員に頭部 CT と心エコーを行う
-- 出典：Shen WK, Sheldon RS, Benditt DG, et al. 2017 ACC/AHA/HRS guideline for the evaluation and management of patients with syncope: executive summary. Heart Rhythm 2017;14:e218-e254　[DOI 10.1016/j.hrthm.2017.03.005](https://doi.org/10.1016/j.hrthm.2017.03.005)（区分 RESTRICTED）
+- 出典：Shen WK, Sheldon RS, Benditt DG, et al. 2017 ACC/AHA/HRS guideline for the evaluation and management of patients with syncope: executive summary. Heart Rhythm 2017;14:e218-e254　[DOI 10.1016/j.hrthm.2017.03.005](https://doi.org/10.1016/j.hrthm.2017.03.005)　[PMID 28286246](https://pubmed.ncbi.nlm.nih.gov/28286246/)（区分 RESTRICTED）
 - 出題基準：－　コアカリ：PS-02-06-02 (id: JkxnuQk)；TBL-02-05-017 (id: JlAKpfo)；TBL-02-05-026 (id: JlAKpf0)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20CX-004&card_id=CX-004&version=bbc02ce33a)　（版 `bbc02ce33a`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20CX-004&card_id=CX-004&version=8b0173d9e3)　（版 `8b0173d9e3`）
 
-### CX-005　下書き（出典の照合前）
+### CX-005　出典照合済み・監修待ち
 
 > 心原性失神を示唆する特徴として、60歳を超える年齢、男性、虚血性・構造的・先天性心疾患や心機能低下の既往、前兆が短い（動悸など）か前兆のない突然の意識消失、労作中や臥位での失神、少ない発作回数（1〜2回）、心臓の診察所見の異常、遺伝性疾患や50歳未満の突然死の家族歴が挙げられる。
 
 - 条件：guideline: 2017 ACC/AHA/HRS 失神 GL／region: 米国の診療を前提とした推奨
 - 不確実性：ガイドラインはこれらの特徴は診断的ではないと注記している
-- 出典：Shen WK, Sheldon RS, Benditt DG, et al. 2017 ACC/AHA/HRS guideline for the evaluation and management of patients with syncope: executive summary. Heart Rhythm 2017;14:e218-e254　[DOI 10.1016/j.hrthm.2017.03.005](https://doi.org/10.1016/j.hrthm.2017.03.005)（区分 RESTRICTED）
+- 出典：Shen WK, Sheldon RS, Benditt DG, et al. 2017 ACC/AHA/HRS guideline for the evaluation and management of patients with syncope: executive summary. Heart Rhythm 2017;14:e218-e254　[DOI 10.1016/j.hrthm.2017.03.005](https://doi.org/10.1016/j.hrthm.2017.03.005)　[PMID 28286246](https://pubmed.ncbi.nlm.nih.gov/28286246/)（区分 RESTRICTED）
 - 出題基準：－　コアカリ：PS-02-06-02 (id: JkxnuQk)；TBL-02-05-017 (id: JlAKpfo)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20CX-005&card_id=CX-005&version=4bcfd130bc)　（版 `4bcfd130bc`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20CX-005&card_id=CX-005&version=c1556e4b41)　（版 `c1556e4b41`）
 
-### CX-006　下書き（出典の照合前）
+### CX-006　出典照合済み・監修待ち
 
 > 血管迷走神経性失神では、診断と予後についての患者教育を行う（クラス I）。前兆が十分に長い患者には下肢の交差や手の握りしめなどの身体的対抗手技が有用（クラス IIa）、高血圧・心不全・尿閉のない再発例にはミドドリンが妥当（クラス IIa）、フルドロコルチゾンは考慮してよい（クラス IIb）とされる。
 
 - 条件：guideline: 2017 ACC/AHA/HRS 失神 GL／region: 米国の診療を前提とした推奨
 - 不確実性：薬剤の国内の承認・保険適用（失神への適応）は確認していない
-- 出典：Shen WK, Sheldon RS, Benditt DG, et al. 2017 ACC/AHA/HRS guideline for the evaluation and management of patients with syncope: executive summary. Heart Rhythm 2017;14:e218-e254　[DOI 10.1016/j.hrthm.2017.03.005](https://doi.org/10.1016/j.hrthm.2017.03.005)（区分 RESTRICTED）
+- 出典：Shen WK, Sheldon RS, Benditt DG, et al. 2017 ACC/AHA/HRS guideline for the evaluation and management of patients with syncope: executive summary. Heart Rhythm 2017;14:e218-e254　[DOI 10.1016/j.hrthm.2017.03.005](https://doi.org/10.1016/j.hrthm.2017.03.005)　[PMID 28286246](https://pubmed.ncbi.nlm.nih.gov/28286246/)（区分 RESTRICTED）
 - 出題基準：－　コアカリ：PS-02-06-04 (id: JkxnuQs)；TBL-02-05-017 (id: JlAKpfo)；TBL-01-00-202 (id: Jlvnlws)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20CX-006&card_id=CX-006&version=272f761a73)　（版 `272f761a73`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20CX-006&card_id=CX-006&version=bdc3294c3d)　（版 `bdc3294c3d`）
 
-**[ここまでの 4 件（CX-003〜CX-006）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20CX-003%E3%80%9CCX-006&cards=CX-003%204cf4b839d8%0ACX-004%20bbc02ce33a%0ACX-005%204bcfd130bc%0ACX-006%20272f761a73)**
+**[ここまでの 4 件（CX-003〜CX-006）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20CX-003%E3%80%9CCX-006&cards=CX-003%205f7e70e97f%0ACX-004%208b0173d9e3%0ACX-005%20c1556e4b41%0ACX-006%20bdc3294c3d)**
 
 ---
 
 ## 心電図の基本所見
 
-### CX-007　下書き（出典の照合前）
+### CX-007　出典照合済み・監修待ち
 
 > QT 間隔の心拍数補正には Bazett の式より線形回帰の式が勧められ、報告には補正法を明記する。Bazett の式は特に心拍数が速いときに大きな誤差を生む。心房細動など RR 間隔の変動が大きいときや T 波の終末が不明瞭なときは補正しない。
 
 - 条件：guideline: AHA/ACCF/HRS 心電図の標準化と判読の勧告 Part IV（2009）／region: 米国の学会の勧告
 - よくある誤解：QTc はどの心拍数でも Bazett の式で正しく補正できる
-- 出典：Rautaharju PM, Surawicz B, Gettes LS. AHA/ACCF/HRS recommendations for the standardization and interpretation of the electrocardiogram: part IV: the ST segment, T and U waves, and the QT interval. Circulation 2009;119:e241-e250　[DOI 10.1161/CIRCULATIONAHA.108.191096](https://doi.org/10.1161/CIRCULATIONAHA.108.191096)（区分 RESTRICTED）
+- 出典：Rautaharju PM, Surawicz B, Gettes LS. AHA/ACCF/HRS recommendations for the standardization and interpretation of the electrocardiogram: part IV: the ST segment, T and U waves, and the QT interval. Circulation 2009;119:e241-e250　[DOI 10.1161/CIRCULATIONAHA.108.191096](https://doi.org/10.1161/CIRCULATIONAHA.108.191096)　[PMID 19228821](https://pubmed.ncbi.nlm.nih.gov/19228821/)（区分 RESTRICTED）
 - 出題基準：－　コアカリ：PS-02-06-03 (id: JkxnuQo)；TBL-02-05-026 (id: JlAKpf0)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20CX-007&card_id=CX-007&version=c4c67e5ac2)　（版 `c4c67e5ac2`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20CX-007&card_id=CX-007&version=1dcb533a0b)　（版 `1dcb533a0b`）
 
-### CX-008　下書き（出典の照合前）
+### CX-008　出典照合済み・監修待ち
 
 > 成人の補正 QT 間隔は、女性で460 ms以上、男性で450 ms以上を延長とし、390 ms以下を短縮とする。
 
 - 条件：guideline: AHA/ACCF/HRS 心電図の標準化と判読の勧告 Part IV（2009）／region: 米国の学会の勧告
 - 不確実性：男性の延長の基準は本文の別の箇所で「450 msを超える」と書かれている
-- 出典：Rautaharju PM, Surawicz B, Gettes LS. AHA/ACCF/HRS recommendations for the standardization and interpretation of the electrocardiogram: part IV: the ST segment, T and U waves, and the QT interval. Circulation 2009;119:e241-e250　[DOI 10.1161/CIRCULATIONAHA.108.191096](https://doi.org/10.1161/CIRCULATIONAHA.108.191096)（区分 RESTRICTED）
+- 出典：Rautaharju PM, Surawicz B, Gettes LS. AHA/ACCF/HRS recommendations for the standardization and interpretation of the electrocardiogram: part IV: the ST segment, T and U waves, and the QT interval. Circulation 2009;119:e241-e250　[DOI 10.1161/CIRCULATIONAHA.108.191096](https://doi.org/10.1161/CIRCULATIONAHA.108.191096)　[PMID 19228821](https://pubmed.ncbi.nlm.nih.gov/19228821/)（区分 RESTRICTED）
 - 出題基準：－　コアカリ：PS-02-06-03 (id: JkxnuQo)；TBL-02-05-026 (id: JlAKpf0)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20CX-008&card_id=CX-008&version=561e4e0cab)　（版 `561e4e0cab`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20CX-008&card_id=CX-008&version=f11d3a2e1a)　（版 `f11d3a2e1a`）
 
-### CX-009　下書き（出典の照合前）
+### CX-009　出典照合済み・監修待ち
 
 > J 点の ST 上昇の異常の閾値は、V2・V3誘導では40歳以上の男性0.2 mV、40歳未満の男性0.25 mV、女性0.15 mVで、その他の誘導では男女とも0.1 mVである。
 
 - 条件：guideline: AHA/ACCF/HRS 心電図の標準化と判読の勧告 Part IV（2009）／region: 米国の学会の勧告
 - よくある誤解：ST 上昇の閾値はすべての誘導・性別で0.1 mV（1 mm）である
-- 出典：Rautaharju PM, Surawicz B, Gettes LS. AHA/ACCF/HRS recommendations for the standardization and interpretation of the electrocardiogram: part IV: the ST segment, T and U waves, and the QT interval. Circulation 2009;119:e241-e250　[DOI 10.1161/CIRCULATIONAHA.108.191096](https://doi.org/10.1161/CIRCULATIONAHA.108.191096)（区分 RESTRICTED）
+- 出典：Rautaharju PM, Surawicz B, Gettes LS. AHA/ACCF/HRS recommendations for the standardization and interpretation of the electrocardiogram: part IV: the ST segment, T and U waves, and the QT interval. Circulation 2009;119:e241-e250　[DOI 10.1161/CIRCULATIONAHA.108.191096](https://doi.org/10.1161/CIRCULATIONAHA.108.191096)　[PMID 19228821](https://pubmed.ncbi.nlm.nih.gov/19228821/)（区分 RESTRICTED）
 - 出題基準：－　コアカリ：PS-02-06-03 (id: JkxnuQo)；TBL-02-05-026 (id: JlAKpf0)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20CX-009&card_id=CX-009&version=8ec42280e9)　（版 `8ec42280e9`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20CX-009&card_id=CX-009&version=f02e7f0d9a)　（版 `f02e7f0d9a`）
 
-### CX-010　下書き（出典の照合前）
+### CX-010　出典照合済み・監修待ち
 
 > 成人の完全右脚ブロックは、QRS 幅120 ms以上、V1 または V2 での rsr′・rsR′・rSR′ 型、I 誘導と V6 で R 波より長いか40 msを超える S 波で診断する。不完全右脚ブロックは QRS 幅110〜120 msである。
 
 - 条件：guideline: AHA/ACCF/HRS 心電図の標準化と判読の勧告 Part III（2009）／region: 米国の学会の勧告
-- 出典：Surawicz B, Childers R, Deal BJ, et al. AHA/ACCF/HRS recommendations for the standardization and interpretation of the electrocardiogram: part III: intraventricular conduction disturbances. Circulation 2009;119:e235-e240　[DOI 10.1161/CIRCULATIONAHA.108.191095](https://doi.org/10.1161/CIRCULATIONAHA.108.191095)（区分 RESTRICTED）
+- 出典：Surawicz B, Childers R, Deal BJ, et al. AHA/ACCF/HRS recommendations for the standardization and interpretation of the electrocardiogram: part III: intraventricular conduction disturbances. Circulation 2009;119:e235-e240　[DOI 10.1161/CIRCULATIONAHA.108.191095](https://doi.org/10.1161/CIRCULATIONAHA.108.191095)　[PMID 19228822](https://pubmed.ncbi.nlm.nih.gov/19228822/)（区分 RESTRICTED）
 - 出題基準：－　コアカリ：PS-02-06-03 (id: JkxnuQo)；TBL-02-05-026 (id: JlAKpf0)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20CX-010&card_id=CX-010&version=12c497a1c8)　（版 `12c497a1c8`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20CX-010&card_id=CX-010&version=d6a4d8128c)　（版 `d6a4d8128c`）
 
-### CX-011　下書き（出典の照合前）
+### CX-011　出典照合済み・監修待ち
 
 > 成人の完全左脚ブロックは、QRS 幅120 ms以上、I・aVL・V5・V6 での幅広く結節のある（または不明瞭な）R 波、I・V5・V6 での q 波の欠如、V5・V6 での R 波頂点時間60 ms超で診断する。不完全左脚ブロックは QRS 幅110〜119 msである。
 
 - 条件：guideline: AHA/ACCF/HRS 心電図の標準化と判読の勧告 Part III（2009）／region: 米国の学会の勧告
-- 出典：Surawicz B, Childers R, Deal BJ, et al. AHA/ACCF/HRS recommendations for the standardization and interpretation of the electrocardiogram: part III: intraventricular conduction disturbances. Circulation 2009;119:e235-e240　[DOI 10.1161/CIRCULATIONAHA.108.191095](https://doi.org/10.1161/CIRCULATIONAHA.108.191095)（区分 RESTRICTED）
+- 出典：Surawicz B, Childers R, Deal BJ, et al. AHA/ACCF/HRS recommendations for the standardization and interpretation of the electrocardiogram: part III: intraventricular conduction disturbances. Circulation 2009;119:e235-e240　[DOI 10.1161/CIRCULATIONAHA.108.191095](https://doi.org/10.1161/CIRCULATIONAHA.108.191095)　[PMID 19228822](https://pubmed.ncbi.nlm.nih.gov/19228822/)（区分 RESTRICTED）
 - 出題基準：－　コアカリ：PS-02-06-03 (id: JkxnuQo)；TBL-02-05-026 (id: JlAKpf0)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20CX-011&card_id=CX-011&version=c15df0f234)　（版 `c15df0f234`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20CX-011&card_id=CX-011&version=313c3ea305)　（版 `313c3ea305`）
 
-### CX-012　下書き（出典の照合前）
+### CX-012　出典照合済み・監修待ち
 
 > 左脚前枝ブロックは前額面の電気軸が−45°〜−90°で、aVL が qR 型、QRS 幅120 ms未満である。左脚後枝ブロックは電気軸が90°〜180°で、I・aVL が rS 型、III・aVF が qR 型、QRS 幅120 ms未満である。
 
 - 条件：guideline: AHA/ACCF/HRS 心電図の標準化と判読の勧告 Part III（2009）／region: 米国の学会の勧告
-- 出典：Surawicz B, Childers R, Deal BJ, et al. AHA/ACCF/HRS recommendations for the standardization and interpretation of the electrocardiogram: part III: intraventricular conduction disturbances. Circulation 2009;119:e235-e240　[DOI 10.1161/CIRCULATIONAHA.108.191095](https://doi.org/10.1161/CIRCULATIONAHA.108.191095)（区分 RESTRICTED）
+- 出典：Surawicz B, Childers R, Deal BJ, et al. AHA/ACCF/HRS recommendations for the standardization and interpretation of the electrocardiogram: part III: intraventricular conduction disturbances. Circulation 2009;119:e235-e240　[DOI 10.1161/CIRCULATIONAHA.108.191095](https://doi.org/10.1161/CIRCULATIONAHA.108.191095)　[PMID 19228822](https://pubmed.ncbi.nlm.nih.gov/19228822/)（区分 RESTRICTED）
 - 出題基準：－　コアカリ：PS-02-06-03 (id: JkxnuQo)；TBL-02-05-026 (id: JlAKpf0)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20CX-012&card_id=CX-012&version=3dae6050ac)　（版 `3dae6050ac`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20CX-012&card_id=CX-012&version=d86ecf517e)　（版 `d86ecf517e`）
 
-**[ここまでの 6 件（CX-007〜CX-012）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20CX-007%E3%80%9CCX-012&cards=CX-007%20c4c67e5ac2%0ACX-008%20561e4e0cab%0ACX-009%208ec42280e9%0ACX-010%2012c497a1c8%0ACX-011%20c15df0f234%0ACX-012%203dae6050ac)**
+**[ここまでの 6 件（CX-007〜CX-012）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20CX-007%E3%80%9CCX-012&cards=CX-007%201dcb533a0b%0ACX-008%20f11d3a2e1a%0ACX-009%20f02e7f0d9a%0ACX-010%20d6a4d8128c%0ACX-011%20313c3ea305%0ACX-012%20d86ecf517e)**
 
 ---
 
 ## 心エコー・心臓 CT・心臓 MRI・カテーテル検査の基本
 
-### CX-013　下書き（出典の照合前）
+### CX-013　出典照合済み・監修待ち
 
 > 二次元心エコーの biplane 法による左室駆出率の正常範囲は、男性52〜72%（平均62±5%）、女性54〜74%（平均64±5%）である。
 
 - 条件：guideline: ASE/EACVI 心腔計測の勧告 2015／region: 米国・欧州の学会の勧告
 - 不確実性：本文の別の箇所に21歳以上の成人で53〜73%という記載があり、表と一致しない
-- 出典：Lang RM, Badano LP, Mor-Avi V, et al. Recommendations for cardiac chamber quantification by echocardiography in adults: an update from the American Society of Echocardiography and the European Association of Cardiovascular Imaging. J Am Soc Echocardiogr 2015;28:1-39　[DOI 10.1016/j.echo.2014.10.003](https://doi.org/10.1016/j.echo.2014.10.003)（区分 RESTRICTED）
+- 出典：Lang RM, Badano LP, Mor-Avi V, et al. Recommendations for cardiac chamber quantification by echocardiography in adults: an update from the American Society of Echocardiography and the European Association of Cardiovascular Imaging. J Am Soc Echocardiogr 2015;28:1-39　[DOI 10.1016/j.echo.2014.10.003](https://doi.org/10.1016/j.echo.2014.10.003)　[PMID 25559473](https://pubmed.ncbi.nlm.nih.gov/25559473/)（区分 RESTRICTED）
 - 出題基準：－　コアカリ：PS-02-06-03 (id: JkxnuQo)；TBL-02-05-027 (id: JlAKpf4)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20CX-013&card_id=CX-013&version=3f3d83cec8)　（版 `3f3d83cec8`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20CX-013&card_id=CX-013&version=551ac164eb)　（版 `551ac164eb`）
 
-### CX-014　下書き（出典の照合前）
+### CX-014　出典照合済み・監修待ち
 
 > 心エコーの線形計測法による左室心筋重量係数の上限は、女性95 g/m²、男性115 g/m²である。相対的壁厚が0.42を超えるものは求心性（リモデリングまたは肥大）、0.42以下で心筋重量が増えているものは遠心性肥大とする。
 
 - 条件：guideline: ASE/EACVI 心腔計測の勧告 2015／region: 米国・欧州の学会の勧告
-- 出典：Lang RM, Badano LP, Mor-Avi V, et al. Recommendations for cardiac chamber quantification by echocardiography in adults: an update from the American Society of Echocardiography and the European Association of Cardiovascular Imaging. J Am Soc Echocardiogr 2015;28:1-39　[DOI 10.1016/j.echo.2014.10.003](https://doi.org/10.1016/j.echo.2014.10.003)（区分 RESTRICTED）
+- 出典：Lang RM, Badano LP, Mor-Avi V, et al. Recommendations for cardiac chamber quantification by echocardiography in adults: an update from the American Society of Echocardiography and the European Association of Cardiovascular Imaging. J Am Soc Echocardiogr 2015;28:1-39　[DOI 10.1016/j.echo.2014.10.003](https://doi.org/10.1016/j.echo.2014.10.003)　[PMID 25559473](https://pubmed.ncbi.nlm.nih.gov/25559473/)（区分 RESTRICTED）
 - 出題基準：－　コアカリ：PS-02-06-03 (id: JkxnuQo)；TBL-02-05-027 (id: JlAKpf4)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20CX-014&card_id=CX-014&version=00625e3930)　（版 `00625e3930`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20CX-014&card_id=CX-014&version=db021578b8)　（版 `db021578b8`）
 
-### CX-015　下書き（出典の照合前）
+### CX-015　出典照合済み・監修待ち
 
 > 心エコーでは、左房容積係数の正常上限は男女とも34 mL/m²である。右室は、右室に焦点を当てた心尖部四腔像で基部径が41 mmを超えれば拡大とし、三尖弁輪収縮期移動距離（TAPSE）が17 mm未満なら右室の収縮能低下を示唆する。
 
 - 条件：guideline: ASE/EACVI 心腔計測の勧告 2015／region: 米国・欧州の学会の勧告
 - 不確実性：右室基部径の基準は「41 mm以上」と「41 mmを超える」の両方の表現がある
-- 出典：Lang RM, Badano LP, Mor-Avi V, et al. Recommendations for cardiac chamber quantification by echocardiography in adults: an update from the American Society of Echocardiography and the European Association of Cardiovascular Imaging. J Am Soc Echocardiogr 2015;28:1-39　[DOI 10.1016/j.echo.2014.10.003](https://doi.org/10.1016/j.echo.2014.10.003)（区分 RESTRICTED）
+- 出典：Lang RM, Badano LP, Mor-Avi V, et al. Recommendations for cardiac chamber quantification by echocardiography in adults: an update from the American Society of Echocardiography and the European Association of Cardiovascular Imaging. J Am Soc Echocardiogr 2015;28:1-39　[DOI 10.1016/j.echo.2014.10.003](https://doi.org/10.1016/j.echo.2014.10.003)　[PMID 25559473](https://pubmed.ncbi.nlm.nih.gov/25559473/)（区分 RESTRICTED）
 - 出題基準：－　コアカリ：PS-02-06-03 (id: JkxnuQo)；TBL-02-05-027 (id: JlAKpf4)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20CX-015&card_id=CX-015&version=7bea518757)　（版 `7bea518757`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20CX-015&card_id=CX-015&version=fa9931b4ae)　（版 `fa9931b4ae`）
 
-### CX-016　下書き（出典の照合前）
+### CX-016　出典照合済み・監修待ち
 
 > 心エコーで下大静脈径が2.1 cm以下で、鼻すすり（sniff）による虚脱が50%以上なら右房圧は約3 mmHg（0〜5）、径が2.1 cmを超え虚脱が50%未満なら約15 mmHg（10〜20）と推定する。どちらにも当てはまらない場合は約8 mmHg（5〜10）とする。
 
 - 条件：guideline: ASE/EACVI 心腔計測の勧告 2015／region: 米国・欧州の学会の勧告
 - 不確実性：境界（2.1 cm ちょうど、50% ちょうど）の扱いは英語原本で確認が要る
-- 出典：Lang RM, Badano LP, Mor-Avi V, et al. Recommendations for cardiac chamber quantification by echocardiography in adults: an update from the American Society of Echocardiography and the European Association of Cardiovascular Imaging. J Am Soc Echocardiogr 2015;28:1-39　[DOI 10.1016/j.echo.2014.10.003](https://doi.org/10.1016/j.echo.2014.10.003)（区分 RESTRICTED）
+- 出典：Lang RM, Badano LP, Mor-Avi V, et al. Recommendations for cardiac chamber quantification by echocardiography in adults: an update from the American Society of Echocardiography and the European Association of Cardiovascular Imaging. J Am Soc Echocardiogr 2015;28:1-39　[DOI 10.1016/j.echo.2014.10.003](https://doi.org/10.1016/j.echo.2014.10.003)　[PMID 25559473](https://pubmed.ncbi.nlm.nih.gov/25559473/)（区分 RESTRICTED）
 - 出題基準：－　コアカリ：PS-02-06-03 (id: JkxnuQo)；TBL-02-05-027 (id: JlAKpf4)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20CX-016&card_id=CX-016&version=40a18252e1)　（版 `40a18252e1`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20CX-016&card_id=CX-016&version=3f636dc061)　（版 `3f636dc061`）
 
-**[ここまでの 4 件（CX-013〜CX-016）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20CX-013%E3%80%9CCX-016&cards=CX-013%203f3d83cec8%0ACX-014%2000625e3930%0ACX-015%207bea518757%0ACX-016%2040a18252e1)**
+**[ここまでの 4 件（CX-013〜CX-016）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20CX-013%E3%80%9CCX-016&cards=CX-013%20551ac164eb%0ACX-014%20db021578b8%0ACX-015%20fa9931b4ae%0ACX-016%203f636dc061)**
 
 ---
 

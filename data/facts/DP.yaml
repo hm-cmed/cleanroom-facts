@@ -19,6 +19,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: 出典内の位置：抄録および Table II（推定パーセンタイル）。ウィンドウは第1〜第99パーセンタイルで区切られる。運動発達研究の対象はガーナ・インド・ノルウェー・オマーン・米国の4〜24か月の子ども816人。ライセンスは Crossref の登録情報と論文のページで確認し、CC の表示はなかった（2026-12-06 確認）。
   curriculum:
     kokushi: PT国試R6 専門基礎分野 Ⅰ 人体の構造と機能及び心身の発達
@@ -27,12 +33,15 @@
     created: '2026-12-06'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/PT1_physical_therapy.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: DP-002
   domain: DP
   subdomain: 老年・評価
@@ -54,6 +63,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: 出典内の位置：原著はレター形式の公表で抄録はない。各項目の評価基準は、国立長寿医療研究センターが公表する改訂J-CHS基準の表および厚生労働科学研究の報告書に転載された同表で照合した。握力と歩行速度の基準値は AWGS 2019 の値にそろえられている。項目の質問文そのものは写していない。ライセンスは Crossref と CiNii の権利情報で確認し、CC の表示はなかった（2026-12-06 確認）。
   curriculum:
     kokushi: PT国試R6 専門分野 Ⅲ 理学療法評価学
@@ -62,12 +77,15 @@
     created: '2026-12-06'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/PT1_physical_therapy.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: DP-003
   domain: DP
   subdomain: 老年・評価
@@ -89,6 +107,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-5978（AWGS 2019、Chen LK et al., J Am Med Dir Assoc. 2020）が先行版。2019年版では、筋量の低下に筋力の低下または身体パフォーマンスの低下を組み合わせて診断し、重症サルコペニアの区分があった
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.springernature.com/gp/researchers/text-and-data-mining
+      notes: null
   uncertainty: 版の確認：AWGS 2019 の改訂版として AWGS 2025（Nature Aging、2025年）が公表されていることを Crossref と Europe PMC で確認し、本カードは2025年版に基づいて作った。数値は2025年版のカットオフ値の表に基づく値で、複数の公表資料に転載された同表で一致を照合した（原著は購読制のため、本文の直接照合は購読環境のある登録側に委ねる）。50〜64歳の筋量の基準値（DXA・BIA 別）は本カードでは扱わず、握力のみを代表として挙げた。ライセンスは Crossref の登録情報で確認し、CC の表示はなかった（2026-12-06 確認）。
   curriculum:
     kokushi: PT国試R6 専門分野 Ⅲ 理学療法評価学
@@ -97,12 +121,15 @@
     created: '2026-12-06'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/PT1_physical_therapy.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: DP-004
   domain: DP
   subdomain: 老年・評価
@@ -124,6 +151,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 出典内の位置：同学会の公表資料の「ロコモティブシンドローム 臨床判断値と判定法について」。ロコモ度テストは2013年に発表され、臨床判断値（ロコモ度1・2）は2015年に制定、ロコモ度3は2020年に追加された。ロコモ25の質問文そのものは写していない。
   curriculum:
     kokushi: PT国試R6 専門分野 Ⅲ 理学療法評価学
@@ -159,6 +192,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 既存カード AN-028（GMFCS の5レベル分類と分類者間信頼性。主出典は Palisano ら 1997、SRC-2009）が GMFCS そのものを扱っており、本カードは E&R 版の年齢帯の構造に限る
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 出典内の位置：CanChild の GMFCS-E&R 公表ページ（概要と FAQ。5つの年齢帯の一覧と、12〜18歳の年齢帯を含むことが明記されている）。各レベルの記述文そのものは写していない。AN-028 と主張が重ならないよう、信頼性係数やレベル分類そのものには触れていない。
   curriculum:
     kokushi: PT国試R6 専門分野 Ⅲ 理学療法評価学
@@ -194,6 +233,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-6790（Hoffer MM, et al. Functional ambulation in patients with myelomeningocele. J Bone Joint Surg Am. 1973;55(1):137-148）による。麻痺レベルと歩行能力の関係（胸髄レベルでは歩行なし、仙髄レベルでは全例歩行、腰髄レベルでは地域歩行14例・家庭内歩行5例・車椅子19例・非機能的歩行2例）は同論文の抄録で確認した
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 出典内の位置：理学療法ガイドライン第2版 第4章「小児理学療法ガイドライン」の二分脊椎症の項（CQ1が歩行可能な児、CQ2が歩行困難な児を対象とする。Mindsガイドラインライブラリの公開ページでCQ文を確認した）。各CQへの推奨文・ステートメントの内容そのものは書籍本文が公開されておらず確認できなかったため、本カードでは推奨の方向や強さには触れていない。Hofferらの分類の水準名（地域歩行者・家庭内歩行者・非機能的歩行者）は抄録の用語（community ambulators、household ambulators、non-functional ambulators）に基づく。Hofferらの対象は1973年当時の56例であり、現在の治療環境での割合をそのまま示すものではない。損傷レベルの細かな分類（Sharrard分類など）と装具の種類ごとの対応は本カードでは扱わない。
   curriculum:
     kokushi: PT国試R6 専門分野 Ⅳ 理学療法治療学 疾患、障害
@@ -229,6 +274,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-6791（難病情報センター「骨形成不全症（指定難病274）FAQ」。学校生活での注意点として、骨に負荷がかかるスポーツを避けること、接触による転倒防止、重症例での校内移動への配慮が本文に記載されている）および SRC-1845（厚生労働省の指定難病274の診断基準等。指定難病であることと易骨折性を含む診断基準は既存カード BD-017 が同出典に基づく）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 出典内の位置：理学療法ガイドライン第2版 第4章「小児理学療法ガイドライン」の骨形成不全症の項（CQ1が粗大運動発達障害のある児、CQ2が変形・拘縮を呈する児を対象とする。Mindsガイドラインライブラリの公開ページでCQ文を確認した）。各CQへの推奨文・ステートメントの内容は書籍本文が公開されておらず確認できなかったため、本カードはCQで検討される介入の範囲と、難病情報センターFAQの日常生活上の注意点に限っており、個別の介入が推奨されるかどうか（効果の主張）は述べていない。疾患の診断基準そのものは既存カード BD-017（主出典 SRC-1845）が扱うため、本カードでは繰り返していない。個別の運動の強度や骨折時の対応は本カードでは扱わない。
   curriculum:
     kokushi: PT国試R6 専門分野 Ⅳ 理学療法治療学 疾患、障害
@@ -264,6 +315,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 出典内の位置：介護予防の定義と環境調整を含む考え方は序章「介護予防マニュアルについて」、転倒予防を含む運動器のプログラムは第2章「運動器の機能向上マニュアル」。同マニュアルに基づく転倒予防の枠組みは看護の AG-004 も扱っており、本カードは理学療法の評価・介入の組み立てに焦点を置いたものである。関連する評価のカードとして DP-002（改訂J-CHS基準によるフレイルの判定）と DP-004（ロコモ度テスト）がある。運動器の機能向上プログラムの個別の運動種目（筋力トレーニング・バランス運動等の構成）は ET-006 の範囲とし、本カードでは繰り返していない。運動の実施・中止に関する数値基準（血圧・脈拍等）も同マニュアルにあるが、本カードでは扱っていない。
   curriculum:
     kokushi: PT国試R6 専門分野 Ⅳ 理学療法治療学 保健、予防
@@ -299,6 +356,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: SRC-7579（令和5〜7年度こども家庭科学研究費補助金「低出生体重児の中長期的な心身の健康リスクの解明とフォローアップ・支援体制の構築に向けた研究」総合研究報告書。学童期以降の実態調査、フォローアップ体制の調査、支援の手引きの作成）、SRC-7580（こども家庭庁の母子保健指導者養成研修資料。極低出生体重児のキー年齢と時期ごとに評価できる内容を、両研究班の報告書に基づき示す）、SRC-5901（理学療法ガイドライン第2版。小児の章の対象に低出生体重児が含まれる）による
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 出典内の位置：主出典の令和3年度総括研究報告書の本文で、研究目的（出生後から5歳までの出生体重群別の身体発育曲線の作成と質問紙による発達スクリーニングの妥当性の検証）、対象の5群分け（500g未満、500〜1000g未満、1000〜1500g未満、1500〜2000g未満、2000〜2500g未満）、質問紙（日本語版ASQ-3、子どもの発達に関する質問票、SDQ）と新版K式発達検査による検証、3歳未満は修正年齢・3歳以上は暦年齢で質問紙を選ぶ方法、出生体重1500g以上の群で3歳以降の受診率が41％・23％と低く健診や一次医療機関での評価が重要であることを確認した。令和4年度の総括・分担研究報告書の存在と、発育曲線（退院後から6歳まで、出生体重500gごとの5群、男女別）が作成・公表されたことは、こども家庭庁の令和4年度終了課題の成果一覧で確認した。キー年齢（修正1歳6か月、暦3歳、暦5〜6歳、暦8〜9歳）と時期ごとに評価できる内容は、SRC-7580 の研修資料の本文（両研究班の報告書を出典として明示）で確認したもので、報告書そのもののキー年齢の表の逐語照合は未了（(d) 参照）。令和5〜7年度班の内容は SRC-7579 の研究要旨で確認した（系統的レビュー、8〜24歳の4群1046名の実態調査、フォローアップ体制の調査、支援の手引きの作成、出生体重1500gを超える児のフォローアップの課題）。国家試験の問題と正答は本カードの3点に数えていない。理学療法の個別介入は報告書本文で確認できなかったため主張に含めていない（分割案の条件どおり、主張はフォローアップの枠組みそのものに絞った）。
   curriculum:
     kokushi: PT国試R6 専門基礎分野 Ⅱ 疾病と障害の成り立ち及び回復過程の促進 小児の障害と臨床医学
@@ -334,6 +397,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: SRC-5834（介護予防マニュアル第4版。介護予防の考え方と運動器の機能向上等のプログラム。ET-006・DP-009 で使用済み）および SRC-6924（介護予防・日常生活支援総合事業の適切かつ有効な実施を図るための指針、令和6年告示第168号）による
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 出典内の位置：地域リハビリテーション活動支援事業におけるリハビリテーション専門職の定義（心身機能・活動・参加にバランスよく働きかけることができる理学療法士・作業療法士・言語聴覚士）、関与の範囲（通所、訪問、地域ケア会議、サービス担当者会議、住民運営の通いの場等に幅広く関与することが望ましいこと）、事業の性質（本人へのリハビリテーションの提供ではなく、住民主体の介護予防活動への技術的支援、介護職員等への技術的支援、ケアマネジメント支援を中心とすること）は、厚生労働省が総合事業ガイドラインについて示したQ＆A（ガイドライン案の段階のQ＆Aを三重県が公表した資料）の本文で、ガイドラインの該当箇所（一般介護予防事業の項）への対応づけとともに確認した。ガイドライン本文（SRC-6923）そのものの逐語照合は未了のため、登録側で本文の該当頁を確認されたい（(d) 参照）。Q＆Aはガイドライン案に基づく版であり、現行ガイドラインとの細部の差異は未確認である。運動プログラムの内容そのものは ET-006（介護予防マニュアル第4版）の範囲とし、本カードでは繰り返していない。
   curriculum:
     kokushi: PT国試R6 専門分野 Ⅴ 地域理学療法学 基礎

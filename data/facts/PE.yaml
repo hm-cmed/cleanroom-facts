@@ -19,6 +19,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 主張は Pandya & Heiss 2012（エビデンスレビュー）の抄録で確認した範囲に限る。超音波の数値基準（幽門筋厚・幽門管長）は本文未照合のため主張に入れていない。
   curriculum:
     kokushi: 医学各論 Ⅵ-12-B-①（肥厚性幽門狭窄症、b）
@@ -27,12 +33,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/59_supp_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PE-002
   domain: PE
   subdomain: 肥厚性幽門狭窄症
@@ -54,6 +63,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: データは2006〜2008年の日本の全国入院データベースに基づく。静注アトロピンについては、本疾患に対する国内承認・保険適用を PMDA で確認できておらず、適応外使用にあたる可能性がある。
   curriculum:
     kokushi: 医学各論 Ⅵ-12-B-①（肥厚性幽門狭窄症、b）
@@ -62,12 +77,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/59_supp_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PE-003
   domain: PE
   subdomain: 先天性十二指腸閉鎖・狭窄症
@@ -89,6 +107,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 英国の前向き人口ベース研究（BAPS-CASS、2016年3月から12か月）の結果であり、日本の発生頻度や合併率とは異なる可能性がある。
   curriculum:
     kokushi: 医学各論 Ⅵ-12-B-②（先天性十二指腸閉鎖・狭窄症、c）
@@ -97,7 +121,7 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
@@ -106,6 +130,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-4303 の区分の訂正にあわせて provenance.source_class を UNKNOWN から OPEN にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PE-004
   domain: PE
   subdomain: 先天性十二指腸閉鎖・狭窄症
@@ -127,6 +154,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: 英国の人口ベース研究コホートの1年転帰であり、抄録で確認した範囲の数値である。
   curriculum:
     kokushi: 医学各論 Ⅵ-12-B-②（先天性十二指腸閉鎖・狭窄症、c）
@@ -135,12 +168,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/59_supp_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PE-005
   domain: PE
   subdomain: 乳児下痢症
@@ -162,6 +198,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（GOV_US、作り手の調査バッチ28 2026-11-11）：CDC. Managing Acute Gastroenteritis Among Children: Oral Rehydration, Maintenance, and Nutritional Therapy. MMWR Recomm Rep. 2003;52(RR-16):1-16（GOV_US、新規 SRC 候補）。裏づける部分と留保：重症度の指標が脱水である点（脱水評価の章立てと臨床所見による評価の枠組み）と、「ルーチンの検査は原則として不要」（補助的検査は通常不要、便培養は血性下痢に限定）が全文にある。留保：「ロタウイルスが最も重症で脱水を伴いやすい」は全文では明示を確認できなかった（入院の約3分の1を占める旨の記載はある）。脱水の程度分類の数値基準は主出典の表固有'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: 欧州のガイドライン（ESPGHAN/ESPID、2014年更新版）の記載に基づく。日本独自の乳児下痢症ガイドラインは確認できなかった。脱水の程度分類の数値基準は本文の表で未照合のため主張に入れていない。
   curriculum:
     kokushi: 医学各論 Ⅵ-12-C-①（乳児下痢症、b）
@@ -170,7 +212,7 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
@@ -179,6 +221,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（GOV_US、作り手の調査バッチ28 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PE-006
   domain: PE
   subdomain: 乳児下痢症
@@ -200,6 +245,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（OPEN、作り手の調査バッチ28 2026-11-11）：同上。裏づける部分と留保：低浸透圧経口補水液が治療の中心であること、速やかな開始（補水は3〜4時間、下痢の開始直後から）、母乳は補水相でも中断しないこと、通常の食事を変更なく継続し調整乳の変更も通常不要であることが全文にある。留保：「経腸補水は静脈補水より優れる」という優劣の文言そのものは全文になく、経鼻胃管補水が合併症が少なく費用対効果に優れる点等の記載にとどまる
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: 欧州のガイドライン（ESPGHAN/ESPID、2014年更新版）の抄録で確認した推奨に基づく。国内の経口補水液製剤の個別の承認・保険適用は確認していない。
   curriculum:
     kokushi: 医学各論 Ⅵ-12-C-①（乳児下痢症、b）
@@ -208,7 +259,7 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
@@ -217,6 +268,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（OPEN、作り手の調査バッチ28 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PE-007
   domain: PE
   subdomain: 腸重積症
@@ -238,6 +292,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 書籍本文の CQ・推奨の細部は未照合。版・発行年・改訂の経緯は、日本小児外科学会のガイドライン一覧、Minds ガイドラインライブラリ、国立国会図書館サーチの書誌情報と出版社ページで確認した。
   curriculum:
     kokushi: 医学各論 Ⅵ-12-C-③（腸重積症、b）
@@ -273,6 +333,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: 初版ガイドライン（2011年版）の英語版論文の抄録で確認した推奨であり、現行の改訂第2版（2022年）とは細部が異なる可能性がある。遅延反復注腸などの細部は本文未照合のため主張は要旨の範囲に限る。
   curriculum:
     kokushi: 医学各論 Ⅵ-12-C-③（腸重積症、b）
@@ -281,12 +347,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/59_supp_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PE-009
   domain: PE
   subdomain: 腸重積症
@@ -308,6 +377,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: メタ解析の抄録で確認した数値であり、日本の施設で主流の整復法（超音波ガイド下など）の内訳はこの出典では確認していない。
   curriculum:
     kokushi: 医学各論 Ⅵ-12-C-③（腸重積症、b）
@@ -316,12 +391,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/59_supp_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PE-010
   domain: PE
   subdomain: 先天性小腸狭窄・閉鎖症
@@ -343,6 +421,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: ドイツの大手健康保険データ（2007〜2016年、人口の約30%をカバー）に基づくコホートである。発生頻度は捕捉方法により資料間で幅がある（出生10,000あたり0.7〜2.1例）ため主張に入れていない。
   curriculum:
     kokushi: 医学各論 Ⅵ-12-C-④（先天性小腸狭窄・閉鎖症、c）
@@ -351,12 +435,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/59_supp_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PE-011
   domain: PE
   subdomain: 先天性小腸狭窄・閉鎖症
@@ -378,6 +465,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 観察研究であり、術式の選択には病型・全身状態による交絡があるため、転帰の差を術式の因果効果として断定はできない。非計画再手術は17.0%で主因は腸閉塞だった。
   curriculum:
     kokushi: 医学各論 Ⅵ-12-C-④（先天性小腸狭窄・閉鎖症、c）
@@ -386,7 +479,7 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
@@ -395,6 +488,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-4310 の区分の訂正にあわせて provenance.source_class を RESTRICTED から OPEN にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PE-012
   domain: PE
   subdomain: 胎便性腹膜炎
@@ -416,6 +512,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 症例シリーズ34例と既報14研究（計244例）の系統的レビュー・メタ解析に基づく。術後死亡率は8.1%、手術が不要だった例の生存率は100%だった。穿孔原因の最多は小腸閉鎖（52.2%）で、欧米で原因となる嚢胞性線維症関連の胎便性イレウスは日本ではまれであり、原因構成は日本と異なる。
   curriculum:
     kokushi: 医学各論 Ⅵ-12-C-⑤（胎便性腹膜炎、c）
@@ -424,12 +526,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/59_supp_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PE-013
   domain: PE
   subdomain: 胎便性腹膜炎
@@ -451,6 +556,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 韓国の単施設（Asan Medical Center、1989〜2006年）の後方視研究である。頻度「約1/30,000出生」は本疾患で古典的に引用される数値で、近年の人口ベース登録による裏付けではないため主張に入れていない。
   curriculum:
     kokushi: 医学各論 Ⅵ-12-C-⑤（胎便性腹膜炎、c）
@@ -459,12 +570,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/59_supp_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PE-014
   domain: PE
   subdomain: 腸回転異常症
@@ -486,6 +600,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 数値と定義は、日本小児外科学会が公開するガイドライン詳細版 PDF（2023-05-10）の用語定義とスコープの記載で確認した。書籍版は2022年発行で、版の日付の表記が資料により異なる。
   curriculum:
     kokushi: 医学各論 Ⅵ-12-C-⑥（腸回転異常症、c）
@@ -521,6 +641,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 日本小児外科学会ガイドラインの CQ サマリー（CQ1〜CQ3）に基づく。腹腔鏡下手術の適応（CQ4）など細部の推奨は主張に入れていない。無症候性例の扱いは合併疾患（内臓心房錯位など）で推奨が分かれる。
   curriculum:
     kokushi: 医学各論 Ⅵ-12-C-⑥（腸回転異常症、c）
@@ -556,6 +682,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 頻度は総説（Wood & Levitt 2018）の要旨で確認した。現在の国際標準用語は直腸肛門奇形（anorectal malformation）であり、「鎖肛」は同義の旧称として扱う（瘻孔を伴い肛門開口がある型も含むため、「肛門がない」だけの定義にはしない）。
   curriculum:
     kokushi: 医学各論 Ⅵ-12-D-①（鎖肛、c）
@@ -564,12 +696,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/59_supp_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PE-017
   domain: PE
   subdomain: 鎖肛
@@ -591,6 +726,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 日本で慣用される高位・中間位・低位の分類とは対応が1対1ではない。分類表の細部は原典の表で確認した範囲に限る。
   curriculum:
     kokushi: 医学各論 Ⅵ-12-D-①（鎖肛、c）
@@ -599,12 +740,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/59_supp_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PE-018
   domain: PE
   subdomain: 新生児肝炎
@@ -626,6 +770,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 'unresolved：https://api.crossref.org/works/10.1097/MPG.0000000000001334: 再試行の上限'
   uncertainty: 新生児肝炎はウイルス性肝炎（A〜E型）とは別概念で、原因が特定できない場合の除外診断として位置づけられる。胆道閉鎖症が原因の最多（25〜40%）であり、鑑別の要点は胆道閉鎖症側のカードで扱う。数値は NASPGHAN/ESPGHAN 合同ガイドライン（2017年）の要旨で確認した範囲。
   curriculum:
     kokushi: 医学各論 Ⅵ-12-E-①（新生児肝炎、b）
@@ -661,6 +811,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 原因割合は総説が集計したデータによるもので、コホートの地域・時代・精査の深さによって大きく変わる。肝組織の巨細胞性変化は特発性に限らない非特異的所見である。
   curriculum:
     kokushi: 医学各論 Ⅵ-12-E-①（新生児肝炎、b）
@@ -669,12 +825,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/59_supp_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PE-020
   domain: PE
   subdomain: 肝芽腫
@@ -696,6 +855,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: PRETEXT は治療前の画像評価による分類で、化学療法後の POSTTEXT と対で使われる。血清AFP 100 ng/mL以下は予後不良因子として層別化に組み込まれたが、低AFPのみで個々の予後を断定するものではない。
   curriculum:
     kokushi: 医学各論 Ⅵ-12-E-③（肝芽腫、c）
@@ -704,12 +869,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/59_supp_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PE-021
   domain: PE
   subdomain: 肝芽腫
@@ -731,6 +899,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.springer.com/tdm
+      notes: null
   uncertainty: シスプラチン・ピラルビシンの肝芽腫に対する国内承認・保険適用の個別確認は未了であり、PMDA での照合が必要である。ピラルビシンを含むレジメンは日本独自の構成で、国際的なレジメン（シスプラチン単剤など）とは異なる。
   curriculum:
     kokushi: 医学各論 Ⅵ-12-E-③（肝芽腫、c）
@@ -739,12 +913,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/59_supp_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PE-022
   domain: PE
   subdomain: 胆道閉鎖症
@@ -766,6 +943,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc/4.0/
+      notes: null
   uncertainty: 登録研究の報告値であり、各患者は40年間の追跡が予定されている。新生児黄疸としての側面は NB のカードで扱い、ここでは外科疾患としての登録・長期予後に絞った。
   curriculum:
     kokushi: 医学各論 Ⅵ-12-F-①（胆道閉鎖症、b）
@@ -774,12 +957,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/59_supp_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PE-023
   domain: PE
   subdomain: 胆道閉鎖症
@@ -801,6 +987,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 推奨度の文言は、Minds の目次（CQ構成）と第2版を引用した総説で確認した範囲で、書籍本文そのものの照合は未了である。発行日は日本小児外科学会の一覧（2024年11月1日）と Minds（2024年11月18日）で表記が異なる。頻度の定義（出生1万人に1人、女児が男児の約2倍）も総説経由の確認にとどまるため、主張には入れていない。
   curriculum:
     kokushi: 医学各論 Ⅵ-12-F-①（胆道閉鎖症、b）
@@ -836,6 +1028,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.springer.com/tdm
+      notes: null
   uncertainty: 単施設で腹腔鏡手術を受けた小児での観察頻度であり、一般の小児人口における有病率とは異なる。42例（10.7%）では遺残が外側臍靱帯に合流する解剖学的変異があった。
   curriculum:
     kokushi: 医学各論 Ⅵ-12-G-②（尿膜管遺残、b）
@@ -844,12 +1042,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/59_supp_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PE-025
   domain: PE
   subdomain: 尿膜管遺残
@@ -871,6 +1072,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 数値は尿膜管嚢胞・開存尿膜管を含む尿膜管異常（urachal anomalies）全体の値で、遺残（remnant）のみに限った値ではない。画像診断された小児人口での有病率は1.03%と報告されている。
   curriculum:
     kokushi: 医学各論 Ⅵ-12-G-②（尿膜管遺残、b）
@@ -879,12 +1086,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/59_supp_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PE-026
   domain: PE
   subdomain: 臍ヘルニア
@@ -906,6 +1116,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 本論文の DOI・PMID は J-STAGE の抄録ページで表示を確認できなかった。日本小児外科学会の患者向け説明では2歳頃までに治癒しない場合に手術が検討されるが、その自然治癒率（1歳で約80%、2歳で約90%）は原著での照合が未了のため主張には入れていない。圧迫療法は日本特有の実践であり、国際的には支持されていない。
   curriculum:
     kokushi: 医学各論 Ⅵ-12-G-④（臍ヘルニア、b）
@@ -941,6 +1157,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: この領域に正式な診療ガイドラインは存在せず、基になったエビデンスの質は高くない。日本ではより早期（2歳前後）に手術が判断される実践があり、何歳まで待つかは地域で方針が異なる。
   curriculum:
     kokushi: 医学各論 Ⅵ-12-G-④（臍ヘルニア、b）
@@ -949,12 +1171,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/59_supp_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PE-028
   domain: PE
   subdomain: 臍帯ヘルニア
@@ -976,6 +1201,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 臍帯ヘルニアは脱出した腹腔内容が嚢に覆われる腹壁欠損であり、合併奇形の内訳（染色体異常を含む）の詳細は出典の抄録では示されていない。発生率の数値は一次資料での直接確認が未了のため、主張には入れていない。
   curriculum:
     kokushi: 医学各論 Ⅵ-12-G-⑥（臍帯ヘルニア、c）
@@ -984,12 +1215,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/59_supp_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PE-029
   domain: PE
   subdomain: 臍帯ヘルニア
@@ -1011,6 +1245,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 「巨大」の定義は文献で完全には統一されておらず、本カードは出典の定義（欠損径5cm以上かつ肝脱出）による。オランダの単一コホートの値である。
   curriculum:
     kokushi: 医学各論 Ⅵ-12-G-⑥（臍帯ヘルニア、c）
@@ -1019,12 +1259,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/59_supp_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PE-030
   domain: PE
   subdomain: 腹壁破裂
@@ -1046,6 +1289,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 発生率の数値は総説本文の表によるもので、抄録での確認範囲を超えるため主張には入れていない。「複雑型」の定義を主張に含める場合は本文での照合が必要である。
   curriculum:
     kokushi: 医学各論 Ⅵ-12-G-⑦（腹壁破裂、c）
@@ -1054,12 +1303,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/59_supp_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PE-031
   domain: PE
   subdomain: 腹壁破裂
@@ -1081,6 +1333,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: サイロの期間区分（5日以内など）は研究デザイン上の区分であり、一般化した推奨値として書いたものではない。閉鎖までの期間そのものが入院期間・人工呼吸期間・経管栄養期間の独立した予測因子だった。
   curriculum:
     kokushi: 医学各論 Ⅵ-12-G-⑦（腹壁破裂、c）
@@ -1089,12 +1347,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/59_supp_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PE-032
   domain: PE
   subdomain: 先天性食道閉鎖症
@@ -1116,6 +1377,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/2.0
+      notes: null
   uncertainty: 型別頻度は Spitz 2007 の総説に基づく単一出典の値であり、報告により C型は85〜86%と幅がある。閉鎖のない E型（H型瘻）は本項目の対象外で、気管食道瘻の既存カード（PL-009）が正。合併奇形（VACTERL 連合など）の内訳は主張に入れていない。
   curriculum:
     kokushi: 医学各論 Ⅵ-12-A-①（先天性食道閉鎖症、b）
@@ -1124,12 +1391,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/60_supp_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PE-033
   domain: PE
   subdomain: 先天性食道閉鎖症
@@ -1151,6 +1421,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 専門家コンセンサス文書であり、合意項目の根拠のエビデンスレベルは低いものが多い。主張は完全合意と明記された項目の範囲に限る。開胸と胸腔鏡の選択など施設により異なる点は主張に入れていない。
   curriculum:
     kokushi: 医学各論 Ⅵ-12-A-①（先天性食道閉鎖症、b）
@@ -1159,12 +1435,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/60_supp_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PE-034
   domain: PE
   subdomain: 先天性食道閉鎖症
@@ -1179,13 +1458,19 @@
     source_ref: SRC-4396
     source: 'Ishimaru T, Fujiogi M, Michihata N, et al. Impact of congenital heart disease on outcomes after primary repair of esophageal atresia: a retrospective observational study using a nationwide database in Japan. Pediatr Surg Int. 2019;35(10):1077-1083.'
     doi: 10.1007/s00383-019-04542-w
-    pmid: null
+    pmid: '31396739'
     pmcid: null
     url: https://doi.org/10.1007/s00383-019-04542-w
     source_license: 購読誌（CC 表示なし）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.springer.com/tdm
+      notes: null
   uncertainty: 数値は原著論文の抄録で確認した。本論文の PMID は本作成では表示を確認できなかったため null とした（取り込み側の照合での補完を申し送る）。2010〜2016年の登録例に基づく後方視的解析であり、その後の成績とは異なる可能性がある。
   curriculum:
     kokushi: 医学各論 Ⅵ-12-A-①（先天性食道閉鎖症、b）
@@ -1194,12 +1479,18 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/60_supp_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 31396739 に設定（DOI 10.1007/s00383-019-04542-w から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PE-035
   domain: PE
   subdomain: 鼠径ヘルニア
@@ -1221,6 +1512,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 国内ガイドライン第2版（2024年）の小児 CQ の個別の推奨文言は書籍本文の照合が未了のため主張に入れておらず、主張は疾患の機序と治療原則の範囲に留めた。成人の鼠径ヘルニア（AB-071・072）におけるメッシュ法や経過観察の考え方は小児には適用できない。
   curriculum:
     kokushi: 医学各論 Ⅵ-12-G-①（鼠径ヘルニア、a）
@@ -1256,6 +1553,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: カナダの行政データ（2歳未満1,065例）に基づく数値であり、日本での頻度として読まないこと。嵌頓した際の用手整復の可否や絞扼時の緊急手術の判断は、国内ガイドラインの本文確認が必要なため主張に入れていない。
   curriculum:
     kokushi: 医学各論 Ⅵ-12-G-①（鼠径ヘルニア、a）
@@ -1264,7 +1567,7 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
@@ -1273,6 +1576,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-4398 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PE-037
   domain: PE
   subdomain: 鼠径ヘルニア
@@ -1294,6 +1600,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.springernature.com/gp/researchers/text-and-data-mining
+      notes: null
   uncertainty: 対象研究は観察研究が中心である。RCT のみを対象とした別のメタ解析（Dreuning ら、2019年）では再発・合併症・対側異時性ヘルニアのいずれにも有意差が示されておらず、無症候の対側開存を全例で閉鎖すべきかは結論が出ていない。LPEC の原著シリーズ（Takehara ら、2006年、日本の3施設・972件）では再発率は0.73%で、水瘤・精巣萎縮はなかった。
   curriculum:
     kokushi: 医学各論 Ⅵ-12-G-①（鼠径ヘルニア、a）
@@ -1302,7 +1614,7 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
@@ -1311,6 +1623,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-4399 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PE-038
   domain: PE
   subdomain: 先天性食道閉鎖症
@@ -1332,6 +1647,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 専門家コンセンサス文書であり、合意項目の根拠のエビデンスレベルは低いものが多い。主張は抄録で確認した合意の範囲に限り、個別項目の詳細は本文未確認のため含めていない。登録済みの ERNICA の診断・手術編（SRC-4395）とは別文献である。
   curriculum:
     kokushi: 医学各論 Ⅵ-12-A-①（先天性食道閉鎖症、b）
@@ -1340,12 +1661,15 @@
     created: '2026-11-01'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-01'
     by: claude-code
     change: 取り込み：raw/61_brushup.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PE-039
   domain: PE
   subdomain: 先天性食道閉鎖症
@@ -1367,6 +1691,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: ガイドラインの文献検索は2014年3月までであり、それ以降の改訂版は確認できなかったため、現行の最新版として扱った。主張は抄録で確認した臨床課題の範囲に限り、個別の推奨の強さや治療の細目は本文未確認のため含めていない。
   curriculum:
     kokushi: 医学各論 Ⅵ-12-A-①（先天性食道閉鎖症、b）
@@ -1375,12 +1705,15 @@
     created: '2026-11-01'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-01'
     by: claude-code
     change: 取り込み：raw/61_brushup.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PE-040
   domain: PE
   subdomain: 鼠径ヘルニア
@@ -1402,6 +1735,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 開発施設を含む日本の3施設の症例集積であり、比較試験ではないため、他の術式との優劣はこの出典からは言えない。数値は抄録で確認した範囲である。
   curriculum:
     kokushi: 医学各論 Ⅵ-12-G-①（鼠径ヘルニア、a）
@@ -1410,9 +1749,12 @@
     created: '2026-11-01'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-01'
     by: claude-code
     change: 取り込み：raw/61_brushup.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）

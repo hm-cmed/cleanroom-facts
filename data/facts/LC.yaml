@@ -19,6 +19,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（GOV_JP、作り手の調査バッチ32 2026-11-11）：厚生労働省 人口動態統計月報年計（概数）第6表（GOV_JP、新規 SRC 候補）。裏づける部分と留保：肺癌死亡数の規模は一致。概数は75,762人で、カードの確定数75,725人とは集計段階の違い（両値記録）。性別内訳は開いた総数表では未確認
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 表から読み取り。部位の区分は結腸と直腸を分けた集計で、大腸（結腸と直腸の合計）として集計すると女性の順位は変わりうる。罹患数・5年生存率の表は抽出できず未作成
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-643 (id: JlvnmcI)'
@@ -60,6 +66,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 本文の順位の記載による。実数はグラフ画像にしかなく確認できていない。女性の死亡順位は大腸を一括した集計によるとみられるが、本文で部位の区分は確認できていない
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-643 (id: JlvnmcI)'
@@ -95,6 +107,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 国立がん研究センターのプレスリリースで確認した推奨の要旨。ガイドライン本文（推奨の根拠、不利益の評価、精度管理の条件）は未確認。厚生労働省の「がん予防重点健康教育及びがん検診実施のための指針」への反映状況は未確認
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-643 (id: JlvnmcI)'
@@ -130,6 +148,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 国立がん研究センターのプレスリリースで確認した推奨の要旨。ガイドライン本文（推奨の根拠、不利益の評価、精度管理の条件）は未確認。厚生労働省の「がん予防重点健康教育及びがん検診実施のための指針」への反映状況は未確認
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-643 (id: JlvnmcI)'
@@ -165,6 +189,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 国立がん研究センターのプレスリリースで確認した推奨の要旨。ガイドライン本文（推奨の根拠、不利益の評価、精度管理の条件）は未確認。厚生労働省の「がん予防重点健康教育及びがん検診実施のための指針」への反映状況は未確認
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-643 (id: JlvnmcI)；TBL-02-06-023 (id: JlAKpiY)'
@@ -200,6 +230,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 国立がん研究センターのプレスリリースで確認した推奨の要旨。ガイドライン本文（推奨の根拠、不利益の評価、精度管理の条件）は未確認。厚生労働省の「がん予防重点健康教育及びがん検診実施のための指針」への反映状況は未確認
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-643 (id: JlvnmcI)；TBL-02-06-019 (id: JlAKpiM)'
@@ -227,14 +263,20 @@
   provenance:
     source_ref: SRC-473
     source: National Lung Screening Trial Research Team, Aberle DR, Adams AM, et al. Reduced lung-cancer mortality with low-dose computed tomographic screening. N Engl J Med 2011;365:395-409
-    doi: null
+    doi: 10.1056/NEJMoa1102873
     pmid: '21714641'
-    pmcid: null
+    pmcid: PMC4356534
     url: https://cdas.cancer.gov/publications/320/
     source_license: 未確認
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（GOV_US、作り手の調査バッチ32 2026-11-11）：ClinicalTrials.gov NCT00047385（NLST、GOV_US、新規 SRC 候補）。裏づける部分と留保：肺癌死亡 HR 0.800・全死亡 HR 0.933 が一致
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 抄録で確認。対象の年齢と喫煙歴の条件は確認した頁に記載がなく、主張文に含めていない。DOI は未確認
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-643 (id: JlvnmcI)；TBL-02-06-023 (id: JlAKpiY)'
@@ -243,7 +285,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -255,6 +297,15 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-473 の照合結果に合わせる）。作り手（Muse）のライセンス照合 第2回（reports/license_check_02_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: doi を 10.1056/NEJMoa1102873 に設定（PMID 21714641 の esummary から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC4356534 に設定（DOI 10.1056/NEJMoa1102873 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: LC-008
   domain: LC
   subdomain: 肺癌
@@ -268,14 +319,20 @@
   provenance:
     source_ref: SRC-473
     source: National Lung Screening Trial Research Team, Aberle DR, Adams AM, et al. Reduced lung-cancer mortality with low-dose computed tomographic screening. N Engl J Med 2011;365:395-409
-    doi: null
+    doi: 10.1056/NEJMoa1102873
     pmid: '21714641'
-    pmcid: null
+    pmcid: PMC4356534
     url: https://cdas.cancer.gov/publications/320/
     source_license: 未確認
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（GOV_US、作り手の調査バッチ32 2026-11-11）：ClinicalTrials.gov NCT00047385（NLST、同上）。裏づける部分と留保：3回の陽性数の合算から再計算した 24.2%・6.9% が一致
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 抄録で確認。陽性のうち肺癌だった割合（偽陽性の割合）は確認した頁に記載がなく未作成
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-643 (id: JlvnmcI)；TBL-02-06-023 (id: JlAKpiY)'
@@ -284,7 +341,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -296,6 +353,15 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-473 の照合結果に合わせる）。作り手（Muse）のライセンス照合 第2回（reports/license_check_02_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: doi を 10.1056/NEJMoa1102873 に設定（PMID 21714641 の esummary から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC4356534 に設定（DOI 10.1056/NEJMoa1102873 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: LC-009
   domain: LC
   subdomain: 肺癌
@@ -317,6 +383,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: IASLC の原提案（J Thorac Oncol 2024）ではなく、第9版を解説した原著論文（CC BY）を出典とした。原提案との照合が要る。日本の肺癌取扱い規約の対応版は未確認
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-643 (id: JlvnmcI)'
@@ -325,12 +397,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/13_rs_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: LC-010
   domain: LC
   subdomain: 肺癌
@@ -352,6 +427,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: IASLC の原提案との照合が要る（LC-009 と同じ）
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-643 (id: JlvnmcI)'
@@ -360,12 +441,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/13_rs_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: LC-011
   domain: LC
   subdomain: 肺癌
@@ -387,6 +471,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: IASLC の原提案との照合が要る。病期の対応は論文本文の記載（Section 1.3、Figure 8）による
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-643 (id: JlvnmcI)'
@@ -395,12 +485,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/13_rs_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: LC-012
   domain: LC
   subdomain: 肺癌
@@ -422,6 +515,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（OPEN、作り手の調査バッチ32 2026-11-11）：Diagnostics 2024 の AIS・MIA の総説（CC BY 4.0、PMC11675473、新規 SRC 候補）。裏づける部分と留保：AIS・MIA の定義が一致
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 2011年の分類。2021年の WHO 分類（第5版）にも AIS・MIA の区分は引き継がれているとされるが、今回 WHO 分類の文献は取得できなかった。DOI は未確認
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-643 (id: JlvnmcI)'
@@ -460,6 +559,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（OPEN、作り手の調査バッチ32 2026-11-11）：CC BY の全文2件（PMC13083043 ほか、新規 SRC 候補）。裏づける部分と留保：MIA の5年生存がほぼ100%であることは一致。AIS の疾患特異的生存率100%と BAC 廃止の推奨グレードは対象外
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 2011年の分類。生存率は分類の根拠として示された見込みで、新しい追跡研究との照合は未了
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-643 (id: JlvnmcI)'
@@ -498,6 +603,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 2011年時点の推奨。現在検査の対象とする遺伝子の範囲（ALK・ROS1・BRAF など）と日本の保険適用は、新しい指針で確認が要る（未作成）
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-643 (id: JlvnmcI)'
@@ -526,13 +637,19 @@
     source_ref: SRC-476
     source: Ramalingam SS, Vansteenkiste J, Planchard D, et al. Overall Survival with Osimertinib in Untreated, EGFR-Mutated Advanced NSCLC. N Engl J Med 2020;382:41-50
     doi: 10.1056/NEJMoa1913662
-    pmid: null
+    pmid: '31751012'
     pmcid: null
     url: https://air.unipr.it/bitstream/11381/2872427/3/Flaura.pdf
     source_license: 未確認（機関リポジトリ掲載の刊行版）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（GOV_US、作り手の調査バッチ32 2026-11-11）：ClinicalTrials.gov NCT02296125（FLAURA、GOV_US、新規 SRC 候補）。裏づける部分と留保：OS の HR 0.799 が一致。CI 上限の記載差（抄録 0.997・本文 0.996）は登録値 0.9963 が本文側と整合
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.nejmgroup.org/legal/terms-of-use.htm
+      notes: null
   uncertainty: ハザード比は抄録で0.799（95.05% CI 0.641〜0.997）、本文では上限が0.996と記載が異なる。無増悪生存期間の主解析（Soria 2018）は別の文献で未取得。オシメルチニブの国内承認・保険適用は未確認　【承認状況の再点検 2026-10-31（作り手、PMDA・厚生労働省などの公的情報）】オシメルチニブ（タグリッソ）は2016年3月28日に承認され、2016年5月25日に薬価収載・発売。その後、一次治療・術後補助療法等へ適応拡大済み
   curriculum:
     core_curriculum: 'PS-02-07-04 (id: JkxnuRA)；TBL-01-00-643 (id: JlvnmcI)'
@@ -541,7 +658,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -556,6 +673,12 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-476 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 31751012 に設定（DOI 10.1056/NEJMoa1913662 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: LC-016
   domain: LC
   subdomain: 転移性肺腫瘍
@@ -571,12 +694,18 @@
     source: Pfannschmidt J, Egerer G, Bischof M, Thomas M, Dienemann H. Surgical Intervention for Pulmonary Metastases. Dtsch Arztebl Int 2012;109(40):645-651
     doi: 10.3238/arztebl.2012.0645
     pmid: '23094000'
-    pmcid: null
+    pmcid: PMC3476611
     url: https://di.aerzteblatt.de/int/archive/article/131567
     source_license: 表示なし
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 総説の記載（二次資料経由）。各数値の一次資料は総説の引用文献
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-645 (id: JlvnmcU)'
@@ -585,7 +714,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -597,6 +726,12 @@
   - date: '2026-11-23'
     by: claude-code
     change: PMID を補完（SRC-477 と同じ）。作り手（Muse）のライセンス照合 第1回（reports/license_check_01_muse.md、2026-11-23）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC3476611 に設定（DOI 10.3238/arztebl.2012.0645 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: LC-017
   domain: LC
   subdomain: 転移性肺腫瘍
@@ -612,12 +747,18 @@
     source: Pfannschmidt J, Egerer G, Bischof M, Thomas M, Dienemann H. Surgical Intervention for Pulmonary Metastases. Dtsch Arztebl Int 2012;109(40):645-651
     doi: 10.3238/arztebl.2012.0645
     pmid: '23094000'
-    pmcid: null
+    pmcid: PMC3476611
     url: https://di.aerzteblatt.de/int/archive/article/131567
     source_license: 表示なし
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: ドイツの総説の記載。日本の指針による適応は未確認
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-645 (id: JlvnmcU)'
@@ -626,7 +767,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -638,6 +779,12 @@
   - date: '2026-11-23'
     by: claude-code
     change: PMID を補完（SRC-477 と同じ）。作り手（Muse）のライセンス照合 第1回（reports/license_check_01_muse.md、2026-11-23）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC3476611 に設定（DOI 10.3238/arztebl.2012.0645 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: LC-018
   domain: LC
   subdomain: 転移性肺腫瘍
@@ -653,12 +800,18 @@
     source: Pfannschmidt J, Egerer G, Bischof M, Thomas M, Dienemann H. Surgical Intervention for Pulmonary Metastases. Dtsch Arztebl Int 2012;109(40):645-651
     doi: 10.3238/arztebl.2012.0645
     pmid: '23094000'
-    pmcid: null
+    pmcid: PMC3476611
     url: https://di.aerzteblatt.de/int/archive/article/131567
     source_license: 表示なし
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 総説に引用された登録研究の数値（二次資料経由）。登録研究の原著（J Thorac Cardiovasc Surg 1997）は未確認
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-645 (id: JlvnmcU)'
@@ -667,7 +820,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -679,6 +832,12 @@
   - date: '2026-11-23'
     by: claude-code
     change: PMID を補完（SRC-477 と同じ）。作り手（Muse）のライセンス照合 第1回（reports/license_check_01_muse.md、2026-11-23）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC3476611 に設定（DOI 10.3238/arztebl.2012.0645 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: LC-019
   domain: LC
   subdomain: 良性肺腫瘍
@@ -693,13 +852,19 @@
     source_ref: SRC-478
     source: 'Tavare AN, Cash C. The Clinical Picture: A 78-year-old smoker with an incidental pulmonary mass. Cleve Clin J Med 2014;81(8):477-478'
     doi: 10.3949/ccjm.81a.13150
-    pmid: null
+    pmid: '25085985'
     pmcid: null
     url: https://www.ccjm.org/content/81/8/477.full.pdf
     source_license: For personal use only. All other uses require permission.
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 症例提示記事の解説部分（二次資料経由）。数値の一次資料は記事の引用文献
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-02-06-023 (id: JlAKpiY)'
@@ -708,12 +873,18 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/13_rs_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 25085985 に設定（DOI 10.3949/ccjm.81a.13150 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: LC-020
   domain: LC
   subdomain: 良性肺腫瘍
@@ -728,13 +899,19 @@
     source_ref: SRC-478
     source: 'Tavare AN, Cash C. The Clinical Picture: A 78-year-old smoker with an incidental pulmonary mass. Cleve Clin J Med 2014;81(8):477-478'
     doi: 10.3949/ccjm.81a.13150
-    pmid: null
+    pmid: '25085985'
     pmcid: null
     url: https://www.ccjm.org/content/81/8/477.full.pdf
     source_license: For personal use only. All other uses require permission.
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 症例提示記事の解説部分（二次資料経由）
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-02-06-023 (id: JlAKpiY)'
@@ -743,12 +920,18 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/13_rs_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 25085985 に設定（DOI 10.3949/ccjm.81a.13150 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: LC-021
   domain: LC
   subdomain: 神経原性腫瘍
@@ -763,13 +946,19 @@
     source_ref: SRC-479
     source: Carter BW, Benveniste MF, Marom EM. Diagnostic approach to the anterior/prevascular mediastinum for radiologists. Mediastinum 2019;3:18
     doi: 10.21037/med.2018.12.03
-    pmid: null
-    pmcid: null
+    pmid: '35118246'
+    pmcid: PMC8794420
     url: https://med.amegroups.org/article/view/5013/html
     source_license: CC BY-NC-ND 4.0
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 画像診断の総説の記載。神経原性腫瘍の組織型別の頻度は未作成
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-646 (id: JlvnmcY)；TBL-02-06-023 (id: JlAKpiY)'
@@ -778,12 +967,21 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/13_rs_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 35118246 に設定（DOI 10.21037/med.2018.12.03 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC8794420 に設定（DOI 10.21037/med.2018.12.03 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: LC-022
   domain: LC
   subdomain: 縦隔腫瘍
@@ -798,13 +996,19 @@
     source_ref: SRC-479
     source: Carter BW, Benveniste MF, Marom EM. Diagnostic approach to the anterior/prevascular mediastinum for radiologists. Mediastinum 2019;3:18
     doi: 10.21037/med.2018.12.03
-    pmid: null
-    pmcid: null
+    pmid: '35118246'
+    pmcid: PMC8794420
     url: https://med.amegroups.org/article/view/5013/html
     source_license: CC BY-NC-ND 4.0
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 画像診断の総説の記載。リンパ腫の組織型（縦隔原発大細胞型 B 細胞リンパ腫、Hodgkin リンパ腫など）の内訳は未作成
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-646 (id: JlvnmcY)'
@@ -813,12 +1017,21 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/13_rs_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 35118246 に設定（DOI 10.21037/med.2018.12.03 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC8794420 に設定（DOI 10.21037/med.2018.12.03 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: LC-023
   domain: LC
   subdomain: 胚細胞腫瘍
@@ -833,13 +1046,19 @@
     source_ref: SRC-479
     source: Carter BW, Benveniste MF, Marom EM. Diagnostic approach to the anterior/prevascular mediastinum for radiologists. Mediastinum 2019;3:18
     doi: 10.21037/med.2018.12.03
-    pmid: null
-    pmcid: null
+    pmid: '35118246'
+    pmcid: PMC8794420
     url: https://med.amegroups.org/article/view/5013/html
     source_license: CC BY-NC-ND 4.0
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 画像診断の総説の記載（二次資料経由）
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-646 (id: JlvnmcY)'
@@ -848,12 +1067,21 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/13_rs_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 35118246 に設定（DOI 10.21037/med.2018.12.03 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC8794420 に設定（DOI 10.21037/med.2018.12.03 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: LC-024
   domain: LC
   subdomain: 囊胞性腫瘍
@@ -868,13 +1096,19 @@
     source_ref: SRC-479
     source: Carter BW, Benveniste MF, Marom EM. Diagnostic approach to the anterior/prevascular mediastinum for radiologists. Mediastinum 2019;3:18
     doi: 10.21037/med.2018.12.03
-    pmid: null
-    pmcid: null
+    pmid: '35118246'
+    pmcid: PMC8794420
     url: https://med.amegroups.org/article/view/5013/html
     source_license: CC BY-NC-ND 4.0
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 画像診断の総説の記載。化学シフト比の数値は総説の本文による
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-646 (id: JlvnmcY)；TBL-02-06-023 (id: JlAKpiY)'
@@ -883,12 +1117,21 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/13_rs_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 35118246 に設定（DOI 10.21037/med.2018.12.03 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC8794420 に設定（DOI 10.21037/med.2018.12.03 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: LC-025
   domain: LC
   subdomain: 胸腺腫瘍
@@ -910,6 +1153,12 @@
     legal_basis: B
     source_class: GOV_US
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: PDQ（2024年10月25日更新）の記載。米国の資料で、数値の一次資料は PDQ の引用文献。WHO 分類は第5版（2021年）が刊行されているが、PDQ は第4版（2015年）を最も広く受け入れられている分類として記載している
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-646 (id: JlvnmcY)'
@@ -945,6 +1194,12 @@
     legal_basis: B
     source_class: GOV_US
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: PDQ（2024年10月25日更新）の記載。米国の資料で、数値の一次資料は PDQ の引用文献。WHO 分類は第5版（2021年）が刊行されているが、PDQ は第4版（2015年）を最も広く受け入れられている分類として記載している
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-646 (id: JlvnmcY)'
@@ -980,6 +1235,12 @@
     legal_basis: B
     source_class: GOV_US
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: PDQ（2024年10月25日更新）の記載。米国の資料で、数値の一次資料は PDQ の引用文献。WHO 分類は第5版（2021年）が刊行されているが、PDQ は第4版（2015年）を最も広く受け入れられている分類として記載している
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-646 (id: JlvnmcY)'
@@ -1015,6 +1276,12 @@
     legal_basis: B
     source_class: GOV_US
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: PDQ（2024年10月25日更新）の記載。米国の資料で、数値の一次資料は PDQ の引用文献。WHO 分類は第5版（2021年）が刊行されているが、PDQ は第4版（2015年）を最も広く受け入れられている分類として記載している。表から読み取り
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-646 (id: JlvnmcY)'
@@ -1050,6 +1317,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 表から読み取り。部位（胸膜・腹膜など）の内訳と年次推移の数値は抽出できず未作成
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-644 (id: JlvnmcM)'
@@ -1085,6 +1358,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 令和5年9月版のパンフレットで確認。認定基準の通達本文との照合は未了
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-644 (id: JlvnmcM)'
@@ -1120,6 +1399,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 令和5年9月版のパンフレットで確認。要件は6項目あり、主張文はその一部。表から読み取り
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-643 (id: JlvnmcI)'
@@ -1155,6 +1440,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 令和4年6月時点の資料。給付額は主張文に含めていない。石綿肺・びまん性胸膜肥厚は第12回（IL）の範囲と重なるため、IL 側と重複がないか確認する
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-644 (id: JlvnmcM)'
@@ -1190,6 +1481,12 @@
     legal_basis: B
     source_class: GOV_US
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: PDQ（2023年2月21日公開版）の記載。米国の資料で、数値の一次資料は PDQ の引用文献（二次資料経由）
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-02-06-018 (id: JlAKpiI)'
@@ -1225,6 +1522,12 @@
     legal_basis: B
     source_class: GOV_US
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: PDQ（2023年2月21日公開版）の記載。米国の資料で、数値の一次資料は PDQ の引用文献（二次資料経由）
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-02-06-018 (id: JlAKpiI)；TBL-02-06-020 (id: JlAKpiQ)'
@@ -1253,13 +1556,19 @@
     source_ref: SRC-370
     source: Roberts ME, Rahman NM, Maskell NA, et al. British Thoracic Society Guideline for pleural disease. Thorax 2023;78:1143-1156
     doi: 10.1136/thorax-2023-220304
-    pmid: null
+    pmid: '37553157'
     pmcid: null
     url: https://thorax.bmj.com/content/78/11/1143.full.pdf
     source_license: © Author(s) (or their employer(s)) 2023. No commercial re-use.
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（GOV_US、作り手の調査バッチ32 2026-11-11）：NCI PDQ「Cardiopulmonary Syndromes」専門家版（GOV_US、新規 SRC 候補）。裏づける部分と留保：留置型胸腔カテーテルが癒着術の代替で、選択は患者の選好によることは一致。再膨張不全25%の閾値と推奨グレードは対象外
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: BTS 2023 の推奨文の要旨（英国）。日本の気胸・胸水診療の指針（日本気胸・囊胞性肺疾患学会など）は今回確認していない。タルクの国内承認状況は未確認
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-02-06-018 (id: JlAKpiI)'
@@ -1268,7 +1577,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1280,6 +1589,12 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（GOV_US、作り手の調査バッチ32 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 37553157 に設定（DOI 10.1136/thorax-2023-220304 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: LC-036
   domain: LC
   subdomain: 癌性胸膜炎
@@ -1294,13 +1609,19 @@
     source_ref: SRC-370
     source: Roberts ME, Rahman NM, Maskell NA, et al. British Thoracic Society Guideline for pleural disease. Thorax 2023;78:1143-1156
     doi: 10.1136/thorax-2023-220304
-    pmid: null
+    pmid: '37553157'
     pmcid: null
     url: https://thorax.bmj.com/content/78/11/1143.full.pdf
     source_license: © Author(s) (or their employer(s)) 2023. No commercial re-use.
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（GOV_US、作り手の調査バッチ32 2026-11-11）：NCI PDQ「Cardiopulmonary Syndromes」専門家版（同上）。裏づける部分と留保：胸水細胞診の感度約65%・特異度97%は一致。提出量は BTS の 25〜50 mL に対し PDQ は「最低250 mL」で一致しない（両値記録、PDQ の値は裏づけに使わない）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: BTS 2023 の推奨文の要旨（英国）。日本の気胸・胸水診療の指針（日本気胸・囊胞性肺疾患学会など）は今回確認していない
   curriculum:
     core_curriculum: 'PS-02-07-03 (id: JkxnuQ8)；TBL-02-06-020 (id: JlAKpiQ)'
@@ -1309,7 +1630,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1321,6 +1642,12 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（GOV_US、作り手の調査バッチ32 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 37553157 に設定（DOI 10.1136/thorax-2023-220304 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: LC-037
   domain: LC
   subdomain: 癌性リンパ管症
@@ -1342,6 +1669,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: null
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）／PubMed に DOI の登録なし（PMID なし）
   uncertainty: 1997年の単施設18例の研究で、韓国語論文の英文抄録で確認
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-02-06-023 (id: JlAKpiY)'
@@ -1350,12 +1683,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/13_rs_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: LC-038
   domain: LC
   subdomain: 癌性リンパ管症
@@ -1377,6 +1713,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: null
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）／PubMed に DOI の登録なし（PMID なし）
   uncertainty: 1997年の単施設18例の研究（英文抄録で確認）。症状や予後の数値は記載がない
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-02-06-023 (id: JlAKpiY)'
@@ -1385,12 +1727,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/13_rs_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: LC-039
   domain: LC
   subdomain: 気管・気管支腫瘍
@@ -1412,6 +1757,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 本カードはレビュー論文に基づく。国内ガイドラインにおける位置づけは未確認。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)'
@@ -1420,12 +1771,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/14_rs_supp.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: LC-040
   domain: LC
   subdomain: 肺癌
@@ -1447,6 +1801,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（GOV_US、作り手の調査バッチ32 2026-11-11）：ClinicalTrials.gov NCT02142738（KEYNOTE-024、GOV_US、新規 SRC 候補）。裏づける部分と留保：PFS の HR 0.50 が完全一致。OS の HR はカードの初回報告 0.60 に対し登録側は後のデータカットの 0.63（両値記録）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: ペムブロリズマブの国内承認・保険適用の範囲は本調査では確認していない。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-643 (id: JlvnmcI)'
@@ -1455,7 +1815,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1464,6 +1824,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（GOV_US、作り手の調査バッチ32 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: LC-041
   domain: LC
   subdomain: 肺癌
@@ -1485,6 +1848,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: ペムブロリズマブの国内承認・保険適用の範囲は本調査では確認していない。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-643 (id: JlvnmcI)'
@@ -1493,12 +1862,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/14_rs_supp.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: LC-042
   domain: LC
   subdomain: 肺癌
@@ -1520,6 +1892,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（GOV_US、作り手の調査バッチ32 2026-11-11）：ClinicalTrials.gov NCT02125461（PACIFIC、GOV_US、新規 SRC 候補）。裏づける部分と留保：PFS 16.8 対 5.6 か月・HR 0.52 が完全一致。奏効率はカード 28.4% 対 16.0%（測定可能病変のある集団）、登録側 30.0% 対 17.8%（全無作為化集団）。死亡または遠隔転移までの期間も解析時点が異なる（23.2 対 14.6 か月と 28.3 対 16.2 か月、両値記録）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: デュルバルマブの国内承認・保険適用の範囲は本調査では確認していない。全生存期間の長期成績は5年追跡報告（LC-043）を参照。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-643 (id: JlvnmcI)'
@@ -1528,7 +1906,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1537,6 +1915,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（GOV_US、作り手の調査バッチ32 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: LC-043
   domain: LC
   subdomain: 肺癌
@@ -1558,6 +1939,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 本報告は更新された探索的解析と位置づけられている。デュルバルマブの国内承認・保険適用の範囲は本調査では確認していない。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-643 (id: JlvnmcI)'
@@ -1566,12 +1953,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/14_rs_supp.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: LC-044
   domain: LC
   subdomain: 肺癌
@@ -1593,6 +1983,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 術後1年のFEV1低下の群間差は3.5%で、事前に定められた臨床的意義の目安（10%）には届かなかった。結果は腫瘍径2cm以下・CTR 0.5超の末梢病変に限られ、それ以外への外挿はできない。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-643 (id: JlvnmcI)'
@@ -1601,12 +1997,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/14_rs_supp.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: LC-045
   domain: LC
   subdomain: 肺癌
@@ -1628,6 +2027,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.nejmgroup.org/legal/terms-of-use.htm
+      notes: null
   uncertainty: 部分切除群の術式内訳（区域切除と楔状切除の割合）は抄録に記載なし。区域切除のみを扱ったJCOG0802（LC-044）とは対象と術式が異なる。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-643 (id: JlvnmcI)'
@@ -1636,12 +2041,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/14_rs_supp.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: LC-046
   domain: LC
   subdomain: 肺癌
@@ -1663,6 +2071,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（GOV_US、作り手の調査バッチ32 2026-11-11）：ClinicalTrials.gov NCT02075840（ALEX、GOV_US、新規 SRC 候補）。裏づける部分と留保：PFS・ORR・CNS 進行の HR が一致。12か月累積 CNS 進行率はカード 9.4% 対 41.4%、登録側 11.8% 対 45.0%（両値記録）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: アレクチニブの国内承認用量・保険適用の範囲は本調査では確認していない。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-643 (id: JlvnmcI)'
@@ -1671,7 +2085,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1680,6 +2094,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（GOV_US、作り手の調査バッチ32 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: LC-047
   domain: LC
   subdomain: 肺癌
@@ -1701,6 +2118,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（GOV_US、作り手の調査バッチ32 2026-11-11）：ClinicalTrials.gov NCT03052608（CROWN、GOV_US、新規 SRC 候補）。裏づける部分と留保：PFS の HR 0.28 と ORR が一致。頭蓋内奏効率はカード 82% 対 23%（測定可能な脳転移）、登録側 65.8% 対 20.0%（ベースラインに脳転移）で集団が異なる（両値記録）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.nejmgroup.org/legal/terms-of-use.htm
+      notes: null
   uncertainty: 本報告は計画された中間解析の結果である。ロルラチニブの国内承認・保険適用の範囲は本調査では確認していない。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-643 (id: JlvnmcI)'
@@ -1709,7 +2132,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1718,6 +2141,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（GOV_US、作り手の調査バッチ32 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: LC-048
   domain: LC
   subdomain: 肺癌
@@ -1739,6 +2165,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（GOV_US、作り手の調査バッチ32 2026-11-11）：NCI PDQ「Small Cell Lung Cancer Treatment」専門家版（GOV_US、新規 SRC 候補）。裏づける部分と留保：小細胞肺癌に TNM 分類を使うことを AJCC 第8版が勧めていることは一致。5,002例の解析自体は対象外。TNM は第9版が現行
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/open-access/userlicense/1.0/
+      notes: null
   uncertainty: 限局型・進展型の定義そのものは本資料の主対象ではなく、別資料での確認が要る。脳のみの単一臓器転移の予後差が解剖学的進展度によるのか治療選択の差によるのかは、本論文でも未確定とされている。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-643 (id: JlvnmcI)'
@@ -1747,7 +2179,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1756,6 +2188,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（GOV_US、作り手の調査バッチ32 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: LC-049
   domain: LC
   subdomain: 肺癌
@@ -1777,6 +2212,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（GOV_US、作り手の調査バッチ32 2026-11-11）：ClinicalTrials.gov NCT02763579（IMpower133、GOV_US、新規 SRC 候補）。裏づける部分と留保：OS・PFS・1年生存割合がすべて一致
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.nejmgroup.org/legal/terms-of-use.htm
+      notes: null
   uncertainty: アテゾリズマブの国内承認・保険適用の範囲は本調査では確認していない。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-643 (id: JlvnmcI)'
@@ -1785,7 +2226,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1794,6 +2235,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（GOV_US、作り手の調査バッチ32 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: LC-050
   domain: LC
   subdomain: 胸膜中皮腫
@@ -1815,6 +2259,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（GOV_US、作り手の調査バッチ32 2026-11-11）：ClinicalTrials.gov NCT02899299（CheckMate 743、GOV_US、新規 SRC 候補）。裏づける部分と留保：OS 18.07 対 14.09 か月・HR 0.74 が一致
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: ニボルマブとイピリムマブ併用の国内承認・保険適用の範囲は本調査では確認していない。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-644 (id: JlvnmcM)'
@@ -1823,7 +2273,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1832,6 +2282,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（GOV_US、作り手の調査バッチ32 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: LC-051
   domain: LC
   subdomain: 胸膜中皮腫
@@ -1853,6 +2306,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（GOV_US、作り手の調査バッチ32 2026-11-11）：ClinicalTrials.gov NCT02899299（CheckMate 743、同上）。裏づける部分と留保：OS 中央値と ORR は3年報告とほぼ一致。HR はカード 0.73、登録側 0.74（両値記録）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: ニボルマブとイピリムマブ併用の国内承認・保険適用の範囲は本調査では確認していない。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-644 (id: JlvnmcM)'
@@ -1861,7 +2320,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1870,6 +2329,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（GOV_US、作り手の調査バッチ32 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: LC-052
   domain: LC
   subdomain: 気管・気管支腫瘍
@@ -1885,13 +2347,19 @@
     source_ref: SRC-565
     source: Madariaga MLL, Gaissert HA. Overview of malignant tracheal tumors. Ann Cardiothorac Surg 2018;7(2):244-254
     doi: 10.21037/acs.2018.03.04
-    pmid: null
-    pmcid: null
+    pmid: '29707502'
+    pmcid: PMC5900094
     url: https://www.annalscts.com/article/view/16457/html
     source_license: CC BY-NC-ND 4.0
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 生存率は Gaissert ら（2004年）の単施設研究の数値をレビューから引いたもので、一次資料は未照合（二次資料経由）
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)'
@@ -1900,7 +2368,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1909,6 +2377,15 @@
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/14_rs_supp.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 29707502 に設定（DOI 10.21037/acs.2018.03.04 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC5900094 に設定（DOI 10.21037/acs.2018.03.04 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: LC-053
   domain: LC
   subdomain: 肺癌
@@ -1932,6 +2409,12 @@
     legal_basis: B
     source_class: GOV_US
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 予防的全脳照射のメタ解析と各試験の一次資料は未照合（PDQ の記載による）
   curriculum:
     core_curriculum: 'PS-02-07-04 (id: JkxnuRA)；TBL-01-00-643 (id: JlvnmcI)'
@@ -1964,13 +2447,19 @@
     source_ref: SRC-569
     source: Cheng Y, Spigel DR, Cho BC, et al. Durvalumab after Chemoradiotherapy in Limited-Stage Small-Cell Lung Cancer. N Engl J Med 2024（ADRIATIC）
     doi: 10.1056/NEJMoa2404873
-    pmid: null
+    pmid: '39268857'
     pmcid: null
     url: https://avesis.akdeniz.edu.tr/yayin/ccd46a6e-ccae-472a-b444-1947385f556f/durvalumab-after-chemoradiotherapy-in-limited-stage-small-cell-lung-cancer
     source_license: 未確認
     legal_basis: B
     source_class: RESTRICTED
     corroboration: PMDA イミフィンジ点滴静注 審査報告書（2025年8月6日）https://www.pmda.go.jp/drugs/2025/P20251007001/670227000_23000AMX00485_A100_1.pdf。自由に使える資料による裏づけ（GOV_US、作り手の調査バッチ32 2026-11-11）：ClinicalTrials.gov NCT03703297（ADRIATIC、GOV_US、新規 SRC 候補）。裏づける部分と留保：OS・PFS が完全一致
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.nejmgroup.org/legal/terms-of-use.htm
+      notes: null
   uncertainty: PMID は未照合。国内ではデュルバルマブの効能に「限局型小細胞肺癌における根治的化学放射線療法後の維持療法」が含まれている（PMDA 審査報告書、2025年8月）
   curriculum:
     core_curriculum: 'PS-02-07-04 (id: JkxnuRA)；TBL-01-00-643 (id: JlvnmcI)'
@@ -1979,7 +2468,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1994,6 +2483,12 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-569 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 39268857 に設定（DOI 10.1056/NEJMoa2404873 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: LC-055
   domain: LC
   subdomain: 悪性リンパ腫
@@ -2015,6 +2510,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（GOV_US、作り手の調査バッチ32 2026-11-11）：NCI PDQ「Adult Non-Hodgkin Lymphoma Treatment」専門家版（GOV_US、新規 SRC 候補）。裏づける部分と留保：DLBCL の亜型であること、30〜40歳の女性に多いこと、気道圧迫の症状は一致。約5%の割合と症状の内訳は対象外
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 臨床像（若年発症、女性優位、圧迫症状の内訳）は総説本文に基づく。非Hodgkinリンパ腫に占める割合（約5%）は本総説の記載で、他の資料では2〜4%とするものもある。書誌・PMID・DOI は PubMed レコードで確認し、DOI は他論文の参考文献の表記とも一致した。治療（化学療法のレジメンなど）は本カードでは扱わず、悪性リンパ腫の他のカードが担う。個別の薬剤名は主張に含まない。
   curriculum:
     kokushi: 医学各論 Ⅳ-6-C-①（悪性リンパ腫、a）
@@ -2023,7 +2524,7 @@
     created: '2026-11-01'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-01'
@@ -2032,6 +2533,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（GOV_US、作り手の調査バッチ32 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: LC-056
   domain: LC
   subdomain: EGFR阻害薬の皮膚障害
@@ -2053,6 +2557,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-8700（第120回医師国家試験）による
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 3点のうち2点までを確認した。(1) 主出典 SRC-8702 の本文で、EGFR阻害薬の皮膚障害として丘疹膿疱性皮疹が最もよくみられるものの一つであること、乾皮症・そう痒・爪囲炎・毛髪の変化を伴うこと、チロシンキナーゼ阻害薬での皮疹の頻度（ゲフィチニブ43〜54％、エルロチニブ75％）を確認した。主張文の頻度は「おおむね半数前後」「それより高頻度」と丸めて書いた。(2) 国家試験：SRC-8700（第120回医師国家試験 A問題第6問。EGFRチロシンキナーゼ阻害薬の有害事象を問う問題で、痤瘡様皮疹が正答の前提）で裏づけた。問題文・選択肢の文は写していない。本回に採点除外・正答の訂正の公表はなく、同問は通常採点である。国試は主出典にせず裏づけの1点としてのみ使う。3点目は登録時に追加する（例：国内の肺癌診療ガイドラインや支持療法の資料）。薬剤名のあるカードとしての注記：ゲフィチニブ・エルロチニブをはじめEGFRチロシンキナーゼ阻害薬は国内で承認され保険適用がある薬剤群であり、本カードは薬剤群としての有害事象の記載で、個別製剤の適応・用法は添付文書で確認する。kokushi は登録時に医師国家試験出題基準で照合する。
   curriculum:
     core_curriculum: null
@@ -2061,9 +2571,12 @@
     created: '2026-12-08'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-08'
     by: claude-code
     change: 取り込み：raw/KQ1Ma_physician_ingest.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）

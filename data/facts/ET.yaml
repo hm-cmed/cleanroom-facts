@@ -19,6 +19,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 出典内の位置：第3章「運動療法」§1 運動処方（表15 FITT-VP、表16 運動強度の設定法、表17 有酸素運動の方法）。k の値と強度区分は同節で確認した。既存カード CX-017 が使う URL（jacr.jp 掲載 PDF）と版・発行日は同一で、本カードの数値は日本循環器学会ホームページ掲載の公式 PDF で照合した。β遮断薬やジギタリスを服用している場合は心拍数による強度設定に注意が要り、その場合は Borg指数などの併用が要る旨も同節にある。
   curriculum:
     kokushi: PT国試R6 専門分野 Ⅳ 理学療法治療学 運動療法
@@ -54,6 +60,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 出典内の位置：第3章 §3.1 と表25「運動療法実施中の中止基準」。本カードは実施中の中止基準を扱う。運動負荷試験そのものの絶対的・相対的禁忌は同ガイドライン第3章 §2.2（表23）に別に定められており、積極的な運動療法の禁忌（表24）も別にあるため、負荷試験の適応判断はそちらを参照する。数値は日本循環器学会ホームページ掲載の公式 PDF で照合した（既存カード CX-017 の URL とは版・発行日が同一）。
   curriculum:
     kokushi: PT国試R6 専門分野 Ⅳ 理学療法治療学 運動療法
@@ -89,6 +101,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 出典内の位置：ガイド本体の成人の推奨事項（対象者別の推奨）。数値はガイド本体 PDF と、厚生労働省 e-ヘルスネットの推奨シート（成人版）の両方で一致を確認した。本カードは成人の推奨であり、高齢者（身体活動は週15メッツ・時以上、1日40分以上・約6,000歩が目安）と子どもには別の推奨がある。
   curriculum:
     kokushi: PT国試R6 専門分野 Ⅳ 理学療法治療学 運動療法
@@ -124,6 +142,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 出典内の位置：第4章（急性心筋梗塞）§1.3 のレジスタンストレーニングの処方。本カードの数値（上肢30〜40％、下肢50〜60％、Borg 11〜13）は急性心筋梗塞後の処方としての記載である。同ガイドライン第3章の総論では、レジスタンストレーニングの強度の一般原則は1RMの40〜60％とされ、導入時は顕著な疲労なしに10〜15回繰り返せる強度（自覚的運動強度11〜13）から始めることが示されており、対象と時期によって使い分ける。数値は日本循環器学会ホームページ掲載の公式 PDF で照合した。
   curriculum:
     kokushi: PT国試R6 専門分野 Ⅳ 理学療法治療学 運動療法
@@ -159,6 +183,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 出典内の位置：第5章 頸部機能障害理学療法ガイドライン CQ1（非特異性頸部痛および神経根症に対する頸椎もしくは胸椎への関節モビライゼーション）と、第6章 背部機能障害理学療法ガイドラインの非特異的腰痛 CQ（モビライゼーションまたはマニピュレーション）。頸部 CQ1 の推奨文・条件・投票結果は、日本理学療法士協会が公開した同ガイドラインのパブリックコメント原稿（CQ1 のシート）で本文を確認した。背部の条件付き推奨とエビデンスの強さ（弱い〜非常に弱い）は、同ガイドラインを引用した査読論文（理学療法学 2023;50(5) の腰痛の患者立脚型アウトカムに関する調査報告）の記述で確認したもので、書籍本文そのものの照合ではない（§4）。手技のグレードや実施方法などのパラメータは本カードでは扱わない。第1版では頸部への関節モビライゼーションは推奨グレードAとされていたが、第2版では単独介入としての評価に変わった点も同 CQ の解説にある。
   curriculum:
     kokushi: PT国試R6 専門分野 Ⅳ 理学療法治療学 運動療法
@@ -194,6 +224,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 出典内の位置：第2章 運動器の機能向上マニュアル §2-2-4「プログラムの実施」（プログラムの趣旨、実施期間・回数と3期の進め方、総実施時間25時間以上の目安、1回の時間配分例とプログラム例、個別プログラムの設定、対象とする筋群）。同マニュアルは看護の AG-004（介護予防の定義と転倒予防の枠組み）と作業療法の OL-003（短期集中予防サービスの枠組み）でも使われており、本カードは運動プログラムの構成に限った。期ごとの反復回数・セット数などの負荷量の細部と、運動の実施・中止に関する数値基準は本カードでは扱わない。
   curriculum:
     kokushi: PT国試R6 専門分野 Ⅳ 理学療法治療学 保健、予防
@@ -229,6 +265,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: SRC-6700（理学療法士業務指針。理学療法手段の列挙と実践の流れ）および SRC-5901（理学療法ガイドライン第2版。疾患・領域別の章構成）による
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 本カードは治療手段の体系の一覧そのものを内容とするため、出題基準の項目の一覧を1点に数える組み方（BRIEF の条件）を用いた。出典内の位置：出題基準・令和6年版 専門分野 Ⅳ 理学療法治療学の大項目1「基礎」（中項目：目的、治療プログラムの立案、リスク管理）、大項目2「運動療法」と大項目3「物理療法」の小項目の列挙、大項目4〜10（義肢・装具・支援機器・自助具等、心身機能・身体構造、基本動作、活動・参加、背景因子等、疾患・障害、保健・予防）の構成を、同基準の公式 PDF 本文で確認した。業務指針（SRC-6700）は第4章「理学療法の実践」1（理学療法手段の列挙と、検査・評価から自己管理のための指導までの実践の流れ）を協会公式 PDF 本文で確認した。ガイドライン第2版（SRC-5901）の全21章・41疾患・領域という構成は、Minds ガイドラインライブラリの CQ 一覧（第1章〜第21章）と医学書院の書籍ページの序文で確認したもので、各章の推奨文は本カードでは扱わない。個別手段の内容は既存の ET-001〜ET-006、PA-001〜PA-004、AT-001〜AT-004 等のカードを参照する。
   curriculum:
     kokushi: PT国試R6 専門分野 Ⅳ 理学療法治療学 基礎
@@ -264,6 +306,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-7526（Prabhu ら、Cochrane Database Syst Rev 2013。他動運動の拘縮への効果は明らかでなく、エビデンスの確実性は非常に低い）による
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 出典内の位置：第1章 脳卒中理学療法ガイドライン CQ2「脳卒中患者に対して関節可動域運動は有用か」。推奨文・推奨の条件・投票結果・メタアナリシスの結果（関節可動域 MD 1.72、快適歩行速度 MD 9.95、バランス能力 MD 4.02、ADL MD -3.95 で有意でない）は、日本理学療法士協会が公開した同 CQ のパブリックコメント原稿（CQ2-1 推奨文シート）の本文で確認した。書籍本文そのものの照合ではないため、刊行版との差異の有無は登録側で照合されたい（(d) 参照）。ストレッチングに関する CQ の存在（第8章 上腕骨外側上顆炎 CQ1、第14章 アキレス腱障害 CQ2）と、関節可動域運動が各疾患章の CQ に現れる構成は、Minds ガイドラインライブラリの CQ 一覧で確認した範囲に限り、それらの CQ の推奨の向き・強さは書いていない。原稿中の個別試験の実施方法（保持時間・回数・頻度などの数値）は本カードでは扱わない。裏づけの Cochrane レビューは神経学的状態にある者を対象とした2件のランダム化研究（計122人）に基づく。
   curriculum:
     kokushi: PT国試R6 専門分野 Ⅳ 理学療法治療学 心身機能、身体構造
@@ -299,6 +347,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-7525（O'Bryan ら、Sports Med 2022。漸増抵抗トレーニングによる高齢者の下肢筋力向上のメタアナリシス）および SRC-5901（理学療法ガイドライン第2版。筋力強化が対象ごとの CQ として検討される構成）による
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 出典内の位置：ACSM ポジションスタンドの要約（Summary）で、漸増の必要性、筋活動と運動の選択、運動の順序、初心者8〜12RM・中級から上級1〜12RM の周期化、目標反復回数を1〜2回上回った時点での2〜10％の負荷増加、頻度の目安を本文（公式の全文 PDF と PubMed 抄録）で確認した。本カードに書いた数値はこの処方の原則の範囲に限り、個別の機器の設定値や疾患別の処方の数値は扱わない。同スタンドの対象は健康な成人であり、患者集団への直接の処方ではない点に注意が要る。効果の主張は裏づけの O'Bryan ら（2022、CC BY 4.0、PMC9325860）のメタアナリシス（筋力の標準化平均差の変化 1.1％、95％信頼区間 0.73〜1.47）に基づく範囲に限った。理学療法ガイドライン第2版の各 CQ の推奨文本文は確認できていないため、同ガイドラインについては CQ の構成までに主張を限り、推奨の向き・強さは書いていない。分割案の3点の見込みにあった国家試験の問題と正答は、本パートでは ACSM ポジションスタンド本文で原則を直接確認できたため使わなかった（(e) 参照）。既存の ET-004（急性心筋梗塞後のレジスタンストレーニング処方）とは対象と範囲が異なる。
   curriculum:
     kokushi: PT国試R6 専門分野 Ⅳ 理学療法治療学 心身機能、身体構造
@@ -307,12 +361,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/PT3a_physical_therapy_primary.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ET-010
   domain: ET
   subdomain: 運動の継続に向けた自己管理支援
@@ -334,6 +391,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: SRC-5922（厚生労働省. 健康づくりのための身体活動・運動ガイド2023。個人差を踏まえて強度や量を調整し、可能なものから始めるという進め方の原則）による
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 出典内の位置：第2章 運動器の機能向上マニュアル（プログラムの趣旨＝利用者自身が改善の方法を習得し生活に定着させること、自宅での運動の指導とモニタリングの求めは ET-006 の検証で同章 §2-2-4 の本文を確認済み）と、別添資料2-5「目標設定、セルフ・モニタリング、自己強化（例）」の運動カレンダー様式（誰と行ったか、日々の達成度の自己評価、1か月の目標達成度を記入する欄）を、厚生労働省ホームページ掲載の第4版の資料で確認した。目標設定・セルフモニタリング・自己強化の3つの技法の詳しい解説文（具体的な行動目標の立て方など）は旧版マニュアルの本文で確認したもので、第4版の本文そのものでは逐語照合できていないため、本カードの主張は第4版で確認した様式と趣旨の範囲に限った（(d) 参照）。対象は介護予防事業の利用者（生活機能の低下が見られる高齢者）であり、すべての患者への一般論として書いていない。効果の数値的な主張は本カードでは扱わない。
   curriculum:
     kokushi: PT国試R6 専門分野 Ⅳ 理学療法治療学 背景因子等

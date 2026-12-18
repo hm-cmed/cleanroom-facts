@@ -19,6 +19,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（精神領域バッチ1、作り手の調査 2026-11-11）：MedlinePlus（パニック発作の総論）。
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: null
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）／PubMed に DOI の登録なし（PMID なし）
   uncertainty: 現行版は第1.2版（2026年10月1日）で、改訂は診療報酬上の取扱いに関する記載の更新が中心であり、クリニカルクエスチョンへの推奨は更新されていない（学会公式ページで確認）。推奨されるベンラファキシンには国内ではパニック障害の適応がなく、国内効能はうつ病の範囲である（本パートでは添付文書の直接照合は行っていない）。パニック障害の国内適応があるSSRIはセルトラリンとパロキセチンである（出典リサーチで患者向医薬品ガイド・添付文書を確認）。
   curriculum:
     kokushi: 医学各論 Ⅱ-3-A-①（パニック障害<パニック症>、a）
@@ -27,7 +33,7 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
@@ -36,6 +42,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（精神領域バッチ1、作り手の調査 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AX-002
   domain: AX
   subdomain: パニック障害
@@ -57,6 +66,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: WFSBPの推奨は国際的なエビデンスに基づくものであり、個別薬剤の国内適応とは一致しない。パニック障害の国内適応があるSSRIはセルトラリンとパロキセチンであり、エスシタロプラムとフルボキサミンにはパニック障害の国内適応がない（出典リサーチで患者向医薬品ガイド・添付文書を確認）。
   curriculum:
     kokushi: 医学各論 Ⅱ-3-A-①（パニック障害<パニック症>、a）
@@ -65,12 +80,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/52_ps_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AX-003
   domain: AX
   subdomain: パニック障害
@@ -86,12 +104,18 @@
     source: 'Chawla N, Anothaisintawee T, Charoenrungrueangchai K, et al. Drug treatment for panic disorder with or without agoraphobia: systematic review and network meta-analysis of randomised controlled trials. BMJ. 2022;376:e066084'
     doi: 10.1136/bmj-2021-066084
     pmid: '35045991'
-    pmcid: null
+    pmcid: PMC8767458
     url: https://doi.org/10.1136/bmj-2021-066084
     source_license: CC BY-NC 4.0
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc/4.0/
+      notes: null
   uncertainty: 解析対象の薬剤には、国内でパニック障害の適応を持たない薬剤や国内未承認の薬剤が含まれる。国内でパニック障害の適応があるSSRIはセルトラリンとパロキセチンである。数値は出典の抄録で確認した。
   curriculum:
     kokushi: 医学各論 Ⅱ-3-A-①（パニック障害<パニック症>、a）
@@ -100,12 +124,18 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/52_ps_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC8767458 に設定（DOI 10.1136/bmj-2021-066084 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AX-004
   domain: AX
   subdomain: 全般性不安障害
@@ -121,12 +151,18 @@
     source: 'Nomoto K, Takashio O, Matsuyama S, et al. Diagnosis and Treatment of Generalized Anxiety Disorder in Japan: Psychiatric Specialist Survey. Neuropsychiatr Dis Treat. 2024;20:1001-1010'
     doi: 10.2147/NDT.S456276
     pmid: '38764746'
-    pmcid: null
+    pmcid: PMC11102089
     url: https://doi.org/10.2147/NDT.S456276
     source_license: CC BY-NC 4.0
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by-nc/3.0/
+      notes: null
   uncertainty: 全般性不安障害を効能とする国内承認薬は確認できておらず、SSRIの使用は適応外の位置づけになる。有病率2.6%は世界精神保健調査に基づく値として出典に記載されたものである。　【承認状況の再点検 2026-10-31（作り手、PMDA・厚生労働省などの公的情報）】ベンラファキシン（イフェクサーSRカプセル）が2026年3月に全般不安症の適応で国内初の承認を取得（PMDA審議結果報告書、2026年3月10日時点では「GADに対して適応を有している薬剤はない」と審査されていた）。「全般性不安障害を効能とする国内承認薬は確認できていない」は失効
   curriculum:
     kokushi: 医学各論 Ⅱ-3-A-②（全般性不安障害<全般不安症>、b）
@@ -135,7 +171,7 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
@@ -144,6 +180,12 @@
   - date: '2026-11-01'
     by: claude-code
     change: 提案F：uncertainty の末尾に承認状況の再点検の結果を追記（主張文は変えていない。三原の承認）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC11102089 に設定（DOI 10.2147/NDT.S456276 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AX-005
   domain: AX
   subdomain: 全般性不安障害
@@ -165,6 +207,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 本解析で有効性が示された薬剤はいずれも国内では全般性不安障害の適応がなく、海外のエビデンスとしての位置づけである。数値は出典の抄録で確認した。
   curriculum:
     kokushi: 医学各論 Ⅱ-3-A-②（全般性不安障害<全般不安症>、b）
@@ -173,12 +221,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/52_ps_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AX-006
   domain: AX
   subdomain: 社交不安障害
@@ -194,12 +245,18 @@
     source: 'Asakura S, Yoshinaga N, Yamada H, et al. Japanese Society of Anxiety and Related Disorders/Japanese Society of Neuropsychopharmacology: Clinical practice guideline for social anxiety disorder (2021). Neuropsychopharmacol Rep. 2023;43(3):288-309'
     doi: 10.1002/npr2.12365
     pmid: '37624975'
-    pmcid: null
+    pmcid: PMC10496046
     url: https://doi.org/10.1002/npr2.12365
     source_license: CC BY 4.0
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 国内で社会不安障害の適応があるのはパロキセチン、エスシタロプラム、フルボキサミンであり、セルトラリンには社会不安障害の国内適応がない（出典リサーチで添付文書・患者向医薬品ガイドを確認）。推奨されるSNRI（ベンラファキシン）の国内効能はうつ病の範囲であり、社会不安障害の適応は確認できていない。同ガイドラインのMindsガイドラインライブラリへの掲載の有無は確認できていない。
   curriculum:
     kokushi: 医学各論 Ⅱ-3-A-③（社交<社会>不安障害<社交不安症><社交恐怖>、b）
@@ -208,12 +265,18 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/52_ps_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC10496046 に設定（DOI 10.1002/npr2.12365 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AX-007
   domain: AX
   subdomain: 社交不安障害
@@ -235,6 +298,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（精神領域バッチ1、作り手の調査 2026-11-11）：NIMH。有病率 12.1% とカードの13%に差異。
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 有病率と効果量は米国の総説に基づく値であり、日本の有病率とは異なる可能性がある。国内ではセルトラリンに社会不安障害の適応がなく、社会不安障害の適応があるSSRIはパロキセチン、エスシタロプラム、フルボキサミンである。
   curriculum:
     kokushi: 医学各論 Ⅱ-3-A-③（社交<社会>不安障害<社交不安症><社交恐怖>、b）
@@ -243,7 +312,7 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
@@ -252,6 +321,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（精神領域バッチ1、作り手の調査 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AX-008
   domain: AX
   subdomain: 広場恐怖症
@@ -273,6 +345,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 広場恐怖症単独の診療ガイドラインは国内・国際とも確認できず、国際ガイドラインではパニック障害と一体の枠組み（パニック障害／広場恐怖）で扱われている。広場恐怖症単独を効能とする国内承認薬は確認できなかった。有病率は欧州の調査に基づく。
   curriculum:
     kokushi: 医学各論 Ⅱ-3-A-④（広場恐怖症、b）
@@ -281,12 +359,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/52_ps_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AX-009
   domain: AX
   subdomain: 強迫症
@@ -308,6 +389,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 'unresolved：https://api.crossref.org/works/10.14389/jsad.17.1_112: 再試行の上限'
   uncertainty: 薬物療法のクリニカルクエスチョンにおける個別薬剤の推奨の詳細は、本パートでは学会の公開情報で確認した範囲に限っており、主張に含めていない。現行版は第1.1版（2026年10月1日）である。国内で強迫性障害の適応があるSSRIはフルボキサミンとパロキセチンであり、セルトラリンとエスシタロプラムには国内適応がない（出典リサーチで確認）。
   curriculum:
     kokushi: 医学各論 Ⅱ-3-B-①（強迫症、身体醜形症、抜毛症、心気症、b）
@@ -343,6 +430,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 国内では強迫性障害の適応があるSSRIはフルボキサミンとパロキセチンに限られ、セルトラリンとエスシタロプラムには国内適応がない。クロミプラミンの国内効能における強迫性障害の扱いは未確認である。
   curriculum:
     kokushi: 医学各論 Ⅱ-3-B-①（強迫症、身体醜形症、抜毛症、心気症、b）
@@ -351,12 +444,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/52_ps_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AX-011
   domain: AX
   subdomain: 身体醜形症
@@ -378,6 +474,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（精神領域バッチ1、作り手の調査 2026-11-11）：MedlinePlus（身体醜形障害）。
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 出典は女性の身体醜形症を対象とした総説であり、男性の身体醜形症への当てはめには限界がある。身体醜形症を効能とする国内承認薬は確認できなかった。
   curriculum:
     kokushi: 医学各論 Ⅱ-3-B-①（強迫症、身体醜形症、抜毛症、心気症、b）
@@ -386,7 +488,7 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
@@ -395,6 +497,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（精神領域バッチ1、作り手の調査 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AX-012
   domain: AX
   subdomain: 抜毛症
@@ -410,12 +515,18 @@
     source: Hoffman J, Williams T, Rothbart R, et al. Pharmacotherapy for trichotillomania. Cochrane Database Syst Rev. 2021;(9):CD007662
     doi: 10.1002/14651858.CD007662.pub3
     pmid: '34582562'
-    pmcid: null
+    pmcid: PMC8478440
     url: https://doi.org/10.1002/14651858.CD007662.pub3
     source_license: CC 表示なし
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 抜毛症の中心的な治療とされる習慣逆転法などの行動療法の効果量は、本カードの出典では確認していない。抜毛症を効能とする国内承認薬は確認できなかった。
   curriculum:
     kokushi: 医学各論 Ⅱ-3-B-①（強迫症、身体醜形症、抜毛症、心気症、b）
@@ -424,12 +535,18 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/52_ps_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC8478440 に設定（DOI 10.1002/14651858.CD007662.pub3 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AX-013
   domain: AX
   subdomain: 心気症
@@ -451,6 +568,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（精神領域バッチ1、作り手の調査 2026-11-11）：MedlinePlus（病気不安障害）。
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.springer.com/tdm
+      notes: null
   uncertainty: 2008年の総説であり、DSM-5で心気症の多くが身体症状症と病気不安症に再編された経緯や、ICD-11で心気症が身体的苦痛症の群に含まれる位置づけは、本出典の範囲外である。項目の置き場は出題基準の指定に従った。心気症を効能とする国内承認薬は確認できなかった。
   curriculum:
     kokushi: 医学各論 Ⅱ-3-B-①（強迫症、身体醜形症、抜毛症、心気症、b）
@@ -459,7 +582,7 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
@@ -468,6 +591,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（精神領域バッチ1、作り手の調査 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AX-014
   domain: AX
   subdomain: 心的外傷後ストレス障害
@@ -489,6 +615,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（精神領域バッチ1、作り手の調査 2026-11-11）：VA/DoD Clinical Practice Guideline for the Management of PTSD and Acute Stress Disorder 2023（本体、米国政府の著作物）。主出典の置き換えは本体の書誌確認後に行う
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.acpjournals.org/journal/aim/text-and-data-mining
+      notes: null
   uncertainty: ガイドライン本体は米国政府資料であり、本カードはその要約論文に基づく。国内でPTSDの適応がある薬剤はセルトラリンとパロキセチンのみであり、ベンラファキシンには国内適応がない（ベンラファキシンの添付文書の直接照合は行っていない）。持続エクスポージャー療法は日本で2016年から保険収載されている（国内総説で確認）。
   curriculum:
     kokushi: 医学各論 Ⅱ-3-C-①（心的外傷後ストレス障害<心的外傷後ストレス症><PTSD>、a）
@@ -497,7 +629,7 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
@@ -506,6 +638,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（精神領域バッチ1、作り手の調査 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AX-015
   domain: AX
   subdomain: 心的外傷後ストレス障害
@@ -521,12 +656,18 @@
     source: 'Hoskins MD, Bridges J, Sinnerton R, et al. Pharmacological therapy for post-traumatic stress disorder: a systematic review and meta-analysis of monotherapy, augmentation and head-to-head approaches. Eur J Psychotraumatol. 2021;12(1):1802920'
     doi: 10.1080/20008198.2020.1802920
     pmid: '34992738'
-    pmcid: null
+    pmcid: PMC8725683
     url: https://doi.org/10.1080/20008198.2020.1802920
     source_license: CC BY-NC 4.0
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc/4.0/
+      notes: null
   uncertainty: フルオキセチンは国内未承認の薬剤である。国内でPTSDの適応があるのはセルトラリンとパロキセチンのみであり、ベンラファキシンとクエチアピンにはPTSDの国内適応がない。
   curriculum:
     kokushi: 医学各論 Ⅱ-3-C-①（心的外傷後ストレス障害<心的外傷後ストレス症><PTSD>、a）
@@ -535,12 +676,18 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/52_ps_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC8725683 に設定（DOI 10.1080/20008198.2020.1802920 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AX-016
   domain: AX
   subdomain: 適応障害
@@ -562,6 +709,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（精神領域バッチ1、作り手の調査 2026-11-11）：Eur Psychiatry 2022（CC BY）が ICD-11 定義を明記。併存順位は対象外。
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 適応障害の診療ガイドラインは国内・国際とも確認できなかった。適応障害を効能とする国内承認薬は確認できなかった。
   curriculum:
     kokushi: 医学各論 Ⅱ-3-C-②（適応障害<適応反応症>、a）
@@ -570,7 +723,7 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
@@ -579,6 +732,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（精神領域バッチ1、作り手の調査 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AX-017
   domain: AX
   subdomain: 解離症
@@ -594,12 +750,18 @@
     source: 'Griffiths TA, Dimitrova LI, Linington M, et al. Effectiveness of phase-oriented treatment for trauma-related dissociative disorders: a systematic review. Eur J Psychotraumatol. 2025;16(1):2545734'
     doi: 10.1080/20008066.2025.2545734
     pmid: '40891466'
-    pmcid: null
+    pmcid: PMC12406319
     url: https://doi.org/10.1080/20008066.2025.2545734
     source_license: CC BY-NC 4.0
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc/4.0/
+      notes: null
   uncertainty: 解離症の国内ガイドラインは確認できなかった。解離症を効能とする国内承認薬は確認できなかった。国際的な治療ガイドラインとしては、解離性同一性障害を対象とするISSTDの治療ガイドライン第3版（2011年）が確認できる最新である。
   curriculum:
     kokushi: 医学各論 Ⅱ-3-D-①（解離性健忘、解離性同一性障害<解離性同一症>、離人感・現実感喪失症、転換<変換>症<解離性神経学的症状症>、b）
@@ -608,12 +770,18 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/52_ps_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC12406319 に設定（DOI 10.1080/20008066.2025.2545734 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AX-018
   domain: AX
   subdomain: 転換症
@@ -635,6 +803,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（精神領域バッチ1、作り手の調査 2026-11-11）：Cureus 2023（CC BY）。特異度の下限に差異（86〜 vs 64〜）。
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.bmj.com/company/legal-information/terms-conditions/legal-information/tdm-licencepolicy
+      notes: null
   uncertainty: 出題基準の転換<変換>症は、ICD-11の解離性神経学的症状症に対応し、現在の機能性神経障害と同一の枠組みで扱われる。転換症・機能性神経障害を効能とする国内承認薬は確認できなかった。
   curriculum:
     kokushi: 医学各論 Ⅱ-3-D-①（解離性健忘、解離性同一性障害<解離性同一症>、離人感・現実感喪失症、転換<変換>症<解離性神経学的症状症>、b）
@@ -643,7 +817,7 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
@@ -652,6 +826,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（精神領域バッチ1、作り手の調査 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AX-019
   domain: AX
   subdomain: 身体的苦痛症
@@ -667,12 +844,18 @@
     source: Roenneberg C, Sattel H, Schaefert R, Henningsen P, Hausteiner-Wiehle C. Functional Somatic Symptoms. Dtsch Arztebl Int. 2019;116(33-34):553-560
     doi: 10.3238/arztebl.2019.0553
     pmid: '31554544'
-    pmcid: null
+    pmcid: PMC6794707
     url: https://doi.org/10.3238/arztebl.2019.0553
     source_license: CC 表示は確認できなかった
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 出題基準の「身体的苦痛症」はICD-11のbodily distress disorderに対応する概念であり、本出典はドイツのS3ガイドラインに基づく「機能性身体症状」の枠組みで書かれており、概念の範囲は完全には一致しない。DSM-5の身体症状症とも区別される。ICD-11では心気症も身体的苦痛症の群に含まれる。身体的苦痛症を効能とする国内承認薬は確認できなかった。国内の診療ガイドラインは確認できなかった。
   curriculum:
     kokushi: 医学各論 Ⅱ-3-E-①（身体的苦痛症<身体症状症>、b）
@@ -681,7 +864,7 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
@@ -690,6 +873,12 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-3739 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC6794707 に設定（DOI 10.3238/arztebl.2019.0553 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AX-020
   domain: AX
   subdomain: 適応障害
@@ -711,6 +900,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 経過の期間（DSM-5 の3か月・6か月、ICD-11 の1か月）は本総説の診断基準の比較記述と表で確認した。依頼表の側面にある「支持的精神療法・環境調整が中心で、薬物療法は補助的」という位置づけのうち、環境調整への明示的な言及は本総説では確認できなかったため、治療はエビデンスの状況として記載した。適応障害を効能・効果とする国内承認薬はない。概念面（診断概念への批判と ICD-11／DSM-5 の定義の差異）は既存カード AX-016 が担う。
   curriculum:
     kokushi: 医学各論 Ⅱ-3-C-②（適応障害<適応反応症>、a）
@@ -719,12 +914,15 @@
     created: '2026-11-01'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-01'
     by: claude-code
     change: 取り込み：raw/67_brushup_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AX-021
   domain: AX
   subdomain: パニック症
@@ -746,6 +944,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（精神領域バッチ1、作り手の調査 2026-11-11）：MedlinePlus（パニック発作の症状像）。
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 書籍のため DOI・PMID はない。書誌は出典マスターの SRC-4976 の登録内容どおり（American Psychiatric Association Publishing、2022年）。13症状の列挙と「4つ以上」「数分以内にピーク」の構成は DSM-5-TR のパニック発作の基準を転載した公的資料（カナダ退役軍人省 Anxiety Disorders EEG、2025年1月版）で照合した。本下書きでは DSM-5-TR の書籍本文を直接照合していないため、登録時に本文で最終照合すること。文化特異的な症状（耳鳴り、首の痛み、頭痛、抑えられない叫び・号泣など）は必要な4症状には数えないとされる点は、主張には含めていない。13症状を基準の順にすべて列挙しており、DSM の診断基準の項目の選択・配列をそのまま写す形になっている。DSM 由来のカード（MD-009・014・015、SZ-011 など）を「構造だけを述べる」形に見直すときに、あわせて扱う（取り込み側の申し送り、2026-11-10）
   curriculum:
     kokushi: 医学各論 Ⅱ-3-A-①（パニック障害<パニック症>、a）
@@ -787,6 +991,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（精神領域バッチ1、作り手の調査 2026-11-11）：MedlinePlus／NIMH（予期しない発作＋1か月の心配）。
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 書籍のため DOI・PMID はない。基準A（反復する予期しない発作）・基準B（1か月以上の心配または行動の変化）・基準C（物質・身体疾患の除外）・基準D（他の精神疾患による説明の除外）の構成は、DSM-5-TR の基準を転載した公的資料（カナダ退役軍人省 Anxiety Disorders EEG、2025年1月版）で照合した。本下書きでは書籍本文を直接照合していないため、登録時に本文で最終照合すること。症状の個別の数値（有病率など）は既存カード AX-008 が担い、本カードには含めていない。国内の診療ガイドライン2025（既存 AX-001）もパニック症を対象とするが、日本語名称「パニック症」の採用経緯そのものは本カードの主張に含めていない
   curriculum:
     kokushi: 医学各論 Ⅱ-3-A-①（パニック障害<パニック症>、a）
@@ -825,6 +1035,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（精神領域バッチ1、作り手の調査 2026-11-11）：MedlinePlus（広場恐怖の回避）。
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 書籍のため DOI・PMID はない。予期される／予期しない発作の区別、夜間パニック発作が予期しない発作に含まれること、症状限定発作（limited-symptom attack）の定義は、DSM-5-TR の基準とその解説を転載した資料で照合した。本下書きでは書籍本文を直接照合していないため、登録時に本文で最終照合すること。作り手の下書きにあった「症状の数だけで発作の重さを判断することはできない」は、出典の記述ではなく推論のため、登録時に削った
   curriculum:
     kokushi: 医学各論 Ⅱ-3-A-①（パニック障害<パニック症>、a）
@@ -866,6 +1082,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（精神領域バッチ1、作り手の調査 2026-11-11）：NIMH（社交不安）。「6か月」の明示は登録時確認。
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 書籍のため DOI・PMID はない。書誌は出典マスターの SRC-4976 の登録内容どおり（American Psychiatric Association Publishing、2022年）。基準の構成は DSM-5-TR の基準を引用した MSD マニュアル（プロフェッショナル版）の診断の節で照合した。本下書きでは DSM-5-TR の書籍本文を直接照合していないため、登録時に本文で最終照合すること。有病率（生涯13%）は既存カード AX-007 が担い、本カードには含めていない。単なる内気・あがり症との線引きは「持続期間・機能障害・釣り合いのなさ」の組み合わせで判断されるものであり、本カードの範囲を超える解釈は含めていない。DSM の診断基準の構成をほぼすべて順に述べており、DSM 由来カードを「構造だけを述べる」形に見直す件の対象（取り込み側の申し送り、2026-11-10）
   curriculum:
     kokushi: 医学各論 Ⅱ-3-A-③（社交<社会>不安障害<社交不安症><社交恐怖>、b）
@@ -907,6 +1129,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（精神領域バッチ1、作り手の調査 2026-11-11）：NIMH（場面の類型・遂行のみ型）。
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 書籍のため DOI・PMID はない。場面の3型は DSM-5-TR の診断基準Aの例示（social interactions、being observed、performing in front of others）の区分であり、行為状況限定型の特定子の存在も同書の基準による。本下書きでは書籍本文を直接照合していないため、登録時に本文で最終照合すること。日常生活の具体例（会議での発言、電話をかける等）は基準Aの例示の範囲を超えるため主張には含めていない（動画化の際の言い換えは AX-仮1 の範囲で別途判断する）
   curriculum:
     kokushi: 医学各論 Ⅱ-3-A-③（社交<社会>不安障害<社交不安症><社交恐怖>、b）

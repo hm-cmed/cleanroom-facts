@@ -1,6 +1,6 @@
 # EB 根拠に基づく医療・研究方法（EBM、レビュー論文の作成、診療ガイドラインの作成、患者・市民参画） の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-16
+[← 一覧に戻る](README.md)　更新：2026-12-18
 
 全 36 件のうち、監修済み 0 件。
 
@@ -24,7 +24,7 @@
 - 出典：Higgins JPT, Savović J, Page MJ, Elbers RG, Sterne JAC. Chapter 8: Assessing risk of bias in a randomized trial. In: Cochrane Handbook for Systematic Reviews of Interventions version 6.5. Cochrane; 2024（オンライン版）　[リンク](https://training.cochrane.org/handbook/current/chapter-08)（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-002&card_id=EB-002&version=8776a93afa)　（版 `8776a93afa`）
 
-### EB-003　下書き（出典の照合前）
+### EB-003　出典照合済み・監修待ち
 
 > p値は、帰無仮説を含む統計モデルの前提のもとで、観測されたデータ（またはそれより極端なデータ）がどれくらい出にくいかを示す指標である。仮説そのものが正しい確率を示すものではなく、効果の大きさや臨床的な重要性を示すものでもない。米国統計学会は2016年の声明で、p値の解釈に関する原則を示した。その要点は、p値だけで科学的な結論や意思決定を決めないこと、結果の選び方によって解釈が歪むため行った解析を透明に報告すること、0.05のような境界で「有意／非有意」に二分して結論を固定しないことにある。
 
@@ -33,7 +33,7 @@
 - 出典：Wasserstein RL, Lazar NA. The ASA Statement on p-Values: Context, Process, and Purpose. The American Statistician. 2016;70(2):129-133　[DOI 10.1080/00031305.2016.1154108](https://doi.org/10.1080/00031305.2016.1154108)（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-003&card_id=EB-003&version=80e21e1da2)　（版 `80e21e1da2`）
 
-### EB-015　下書き（出典の照合前）
+### EB-015　出典照合済み・監修待ち
 
 > 信頼区間は、点推定ひとつではなく、標本データと両立する値の範囲を示すものである。区間の幅がそのまま推定の精確さを表し、幅が広い区間は情報が少なく、狭い区間は精確な推定であることを意味する。幅は標準誤差によって決まり、標準誤差はデータのばらつき（標準偏差）と標本サイズの両方に左右される。p値が有意かどうかだけでは、効果の大きさも精確さも分からない。差の信頼区間を見れば、効果がないという値（差がゼロ）を含むかどうかや、臨床的に意味のある大きさの効果を含むかどうかを読み取れる。
 
@@ -42,7 +42,7 @@
 - 出典：Gardner MJ, Altman DG. Confidence intervals rather than P values: estimation rather than hypothesis testing. Br Med J (Clin Res Ed). 1986;292(6522):746-750　[DOI 10.1136/bmj.292.6522.746](https://doi.org/10.1136/bmj.292.6522.746)　[PMID 3082422](https://pubmed.ncbi.nlm.nih.gov/3082422/)（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-015&card_id=EB-015&version=81a23ee082)　（版 `81a23ee082`）
 
-### EB-016　下書き（出典の照合前）
+### EB-016　出典照合済み・監修待ち
 
 > NNT（治療必要数）は、絶対リスク減少（対照群と治療群のイベント割合の差）の逆数であり、追加で1件の利益が得られるまでに治療が必要と推定される患者数を示す、群レベルの平均的な指標である。「NNTが20」は、20人のうち1人だけに効いて19人には効かないという個人の内訳を示すものではない。治療しなくてもイベントを避けられた人や、治療してもイベントが起きる人が混ざったうえで、群と群の差として平均1件分の差が生じる、という意味である。NNTはもとのリスク（ベースラインリスク）に依存し、相対リスク減少が同じでも、もとのリスクが低い集団では絶対差が小さくなってNNTは大きくなる。また、その試験の追跡期間における差から計算されるため、期間の違う試験のNNTはそのまま比べられない。信頼区間にも注意が要り、絶対リスク減少の区間がゼロを含む場合、NNTの区間は無限大を挟んで利益側と害側（NNH）に分かれる特殊な形になる。
 
@@ -51,7 +51,7 @@
 - 出典：Cook RJ, Sackett DL. The number needed to treat: a clinically useful measure of treatment effect. BMJ. 1995;310(6977):452-454　[DOI 10.1136/bmj.310.6977.452](https://doi.org/10.1136/bmj.310.6977.452)　[PMID 7873954](https://pubmed.ncbi.nlm.nih.gov/7873954/)（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-016&card_id=EB-016&version=bff5eb83b0)　（版 `bff5eb83b0`）
 
-### EB-017　下書き（出典の照合前）
+### EB-017　出典照合済み・監修待ち
 
 > 検査の結果が示す意味は、感度や特異度だけでは決まらず、検査前にその病気がありそうだと見積もる確率（事前確率）と組み合わせて決まる。尤度比は、ある検査結果が、病気のある人では病気のない人に比べてどれくらい起きやすいかを示す比である。事前確率をオッズに換算し、尤度比を掛けて、再び確率に戻すことで、検査後の確率（事後確率）が得られる。尤度比が1より大きければ病気の方向へ、0から1の間であれば病気でない方向へ確率は動き、1では確率は変わらない。そのため、感度の高い検査で陽性でも、事前確率が低ければ事後確率は依然として低いことがある。目安として、尤度比2、5、10では事後確率はおおよそ15、30、45ポイント上がり、その逆数である0.5、0.2、0.1では同程度下がる（事前確率が10%から90%の範囲での近似）。
 
@@ -60,7 +60,7 @@
 - 出典：McGee S. Simplifying likelihood ratios. Journal of General Internal Medicine. 2002;17(8):647-650　[DOI 10.1046/j.1525-1497.2002.10750.x](https://doi.org/10.1046/j.1525-1497.2002.10750.x)　[PMID 12213147](https://pubmed.ncbi.nlm.nih.gov/12213147/)（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-017&card_id=EB-017&version=d4c34064a9)　（版 `d4c34064a9`）
 
-### EB-018　下書き（出典の照合前）
+### EB-018　出典照合済み・監修待ち
 
 > 生存曲線（カプラン・マイヤー曲線）は、各時点でまだイベントが起きていない人の割合の推定を、時間の経過に沿って示したものである。予後は、生存期間の中央値のような一点の要約だけで表されるものではなく、時間とともに変わるリスクの推移として曲線全体で読むもので、群の比較も曲線全体で行う。観察の途中で打ち切られた人（イベント前に追跡が終わった人）は、その時点までの情報だけが使われ、曲線の上では目印で示される。追跡が進むほど残っている人数（at risk）は減るため、曲線の右端の推定ほど不確かになる。曲線の下に各時点の at risk 数を併記すること、十分な割合の人が追跡された期間の範囲で曲線を読むこと、標準誤差や信頼区間など不確かさの表示があるかを確認することが、読み方の要点である。
 
@@ -69,7 +69,7 @@
 - 出典：Rich JT, Neely JG, Paniello RC, Voelker CCJ, Nussenbaum B, Wang EW. A practical guide to understanding Kaplan-Meier curves. Otolaryngology–Head and Neck Surgery. 2010;143(3):331-336　[DOI 10.1016/j.otohns.2010.05.007](https://doi.org/10.1016/j.otohns.2010.05.007)　[PMID 20723767](https://pubmed.ncbi.nlm.nih.gov/20723767/)（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-018&card_id=EB-018&version=fb94ba4385)　（版 `fb94ba4385`）
 
-### EB-019　下書き（出典の照合前）
+### EB-019　出典照合済み・監修待ち
 
 > 介入の害は、利益と対比して評価される、好ましくない結果の総体である。害の頻度は、どう集めたかによって姿が変わる。全員に標準化された方法で系統的に集めた害と、参加者からの自発的な報告など非系統的に集めた害では、拾える範囲も頻度も異なる。症例定義、集める方法と時期、介入との関係の判断（帰属）の方法、集める強さが試験ごとに違えば、報告された頻度の単純な比較はできない。そもそも試験は害の評価に限界があり、介入と追跡の期間が短いこと、併存疾患のある人などを除いた限られた対象であること、まれなイベントには検出力が不足すること、が理由として挙げられる。また、観察されなかった害は、起きなかったことを示すために0件として報告することが求められる。報告がないことと、害が起きなかったことは同じではない。害の報告の指針である CONSORT Harms 2022 は2004年版を置き換えるもので、本体のチェックリストの13項目を害の報告のために修正し、3項目を追加した統合版として示されている。
 
@@ -78,7 +78,7 @@
 - 出典：Junqueira DR, Zorzela L, Golder S, et al. CONSORT Harms 2022 statement, explanation, and elaboration: updated guideline for the reporting of harms in randomized trials. Journal of Clinical Epidemiology. 2023;158:149-165　[DOI 10.1016/j.jclinepi.2023.04.005](https://doi.org/10.1016/j.jclinepi.2023.04.005)　[PMID 37100738](https://pubmed.ncbi.nlm.nih.gov/37100738/)（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-019&card_id=EB-019&version=fefabb2bd7)　（版 `fefabb2bd7`）
 
-### EB-029　下書き（出典の照合前）
+### EB-029　出典照合済み・監修待ち
 
 > 信頼区間の読み方には、p値・信頼区間・検出力についての25項目の誤読を整理した論文が挙げる、典型的な誤りがある。第一に、「報告された95%信頼区間には、真の効果の大きさが95%の確率で含まれている」という読み方は誤りである。報告された個々の区間は真値を含むか含まないかのどちらかであり、95%とは、計算の前提がすべて正しい場合に、同じ手順で多数の研究から区間を繰り返し計算したときに真値を含む割合を指す。被覆の確率は区間の列についての性質であり、個々の区間についての確率ではない。第二に、区間の内外でデータとの両立の程度がくっきり分かれるわけではない。区間の中の値同士でも両立の程度は大きく異なり、点推定がデータと最も両立する。区間の外にある値が、データによって反証された・除外されたと言い切ることも誤りである。第三に、2つの信頼区間が重なっていても、両者の差の検定では有意になることがあり、区間の重なり具合で差の有無を判断してはならない。第四に、推定の精確さは区間の幅そのもので測るものであり、帰無値（効果なしの値）を含むかどうかで測るものではない。帰無値を外していても幅の広い区間より、帰無値を含んでいても幅の狭い区間の方が精確なことがある。第五に、観察された1つの区間に、将来の研究の推定値の95%が入るという予測も誤りである。
 
@@ -87,7 +87,7 @@
 - 出典：Greenland S, Senn SJ, Rothman KJ, Carlin JB, Poole C, Goodman SN, Altman DG. Statistical tests, P values, confidence intervals, and power: a guide to misinterpretations. Eur J Epidemiol. 2016;31(4):337-350　[DOI 10.1007/s10654-016-0149-3](https://doi.org/10.1007/s10654-016-0149-3)　[PMID 27209009](https://pubmed.ncbi.nlm.nih.gov/27209009/)（区分 OPEN）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-029&card_id=EB-029&version=5ea53862e8)　（版 `5ea53862e8`）
 
-### EB-030　下書き（出典の照合前）
+### EB-030　出典照合済み・監修待ち
 
 > NNT（治療必要数）には見落とされがちな限界が2つある。1つ目は、評価する期間に強く依存することである。たとえば1年間でイベント割合が治療群5%・対照群10%ならNNTは20だが、同じ相対リスク減少50%のまま5年間で25%対50%になればNNTは4になり、期間を明示しないNNTは意味を持たない。2つ目は、NNTのもとになる絶対リスク減少が「イベントを避けられた人」と「まったく利益のない人」の二分を前提にしていることである。実際には、慢性疾患の予防では多くの人でイベントの発症が遅れる形で利益が生じており、発症を遅らせて得られた「イベントのない生存年数」はNNTでは数えられない。そのため、短い期間のNNTだけを見ると、予防的治療の利益を大きく過小評価することがある。
 
@@ -100,7 +100,7 @@
 
 ---
 
-### EB-031　下書き（出典の照合前）
+### EB-031　出典照合済み・監修待ち
 
 > NNTは分かりやすい絶対効果の指標だが、ガイドライン作成・政策決定・医療技術評価のような意思決定の場面では使うのをやめるべきだ、という提案が2025年に出されている。理由は2つある。1つ目は、絶対リスク差の信頼区間が「差なし」を含む場合、NNTの信頼区間は無限大を挟んで分断され、利益側と害側にまたがる解釈しにくい形になることである。2つ目は、複数のアウトカムで利益と害を比べるとき、NNTの尺度では比較が複雑になることである。意思決定では、NNTではなく絶対リスク差そのもの（たとえば1000人あたり何件の差か）を使う方が適切だとされる。
 
@@ -109,7 +109,7 @@
 - 出典：Murad MH, Falck-Ytter Y, Ramachandran N, Davitkov P, Morgan RL. The number needed to treat: it is time to bow out gracefully. J Clin Epidemiol. 2025;187:111924　[DOI 10.1016/j.jclinepi.2025.111924](https://doi.org/10.1016/j.jclinepi.2025.111924)　[PMID 40782977](https://pubmed.ncbi.nlm.nih.gov/40782977/)（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-031&card_id=EB-031&version=cc3784b043)　（版 `cc3784b043`）
 
-### EB-032　下書き（出典の照合前）
+### EB-032　出典照合済み・監修待ち
 
 > 医療者は、病気の確率を検査前も検査後も系統的に過大評価する傾向がある。米国の外来診療に携わる医療者553人（研修医290人、指導医202人、ナースプラクティショナー・医師助手61人）が、肺炎・心臓虚血・乳がん検診・尿路感染症の4つの場面で確率を見積もった調査では、事前確率は4場面すべてで過大評価されていた。陽性結果の後の確率も大きく過大評価されており、たとえばマンモグラフィ陽性後の乳がんの確率は中央値50%と見積もられたが、根拠に基づく範囲は3〜9%だった。運動負荷試験陽性後の心臓虚血は70%（根拠の範囲2〜11%）、尿培養陽性後の尿路感染症は80%（同0〜8.3%）と見積もられていた。陰性結果の後の確率も過大評価されていた。著者らは、こうした広範な過大評価が過剰診断と過剰利用につながっている可能性を指摘している。つまり、事前確率と尤度比の枠組みを知っているだけでは不十分で、確率の見積もり自体がずれることを前提に、数値で確かめる習慣が要る。
 
@@ -118,7 +118,7 @@
 - 出典：Morgan DJ, Pineles L, Owczarzak J, Magder L, Scherer L, Brown JP, Pfeiffer C, Terndrup C, Leykum L, Feldstein D, Foy A, Stevens D, Koch C, Masnick M, Weisenberg S, Korenstein D. Accuracy of Practitioner Estimates of Probability of Diagnosis Before and After Testing. JAMA Intern Med. 2021;181(6):747-755　[DOI 10.1001/jamainternmed.2021.0269](https://doi.org/10.1001/jamainternmed.2021.0269)　[PMID 33818595](https://pubmed.ncbi.nlm.nih.gov/33818595/)（区分 OPEN）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-032&card_id=EB-032&version=25606ac26d)　（版 `25606ac26d`）
 
-### EB-033　下書き（出典の照合前）
+### EB-033　出典照合済み・監修待ち
 
 > 関節液の白血球数やバイオマーカーのように連続量で出る検査結果は、「陽性か陰性か」の二分で扱うと情報が落ちる。カットオフをいくつか置いてそれぞれで陽性・陰性の尤度比を報告するやり方も、境界のすぐ上と極端な高値を同じ「陽性」として扱ってしまう。代わりに、結果の範囲を複数の区間に分け、区間ごとに尤度比を与える（区間尤度比、interval likelihood ratio）方が、事前確率から事後確率への更新をより正確にできる。たとえば関節液白血球数なら、0〜25,000、25,000超〜50,000、50,000超〜100,000、100,000超といった区間ごとに尤度比を示す形である。これは臨床の常識的な読み方（値が極端なほど意味が強い）とも一致する。つまり「陽性の意味」は、事前確率だけでなく、結果がどの程度の値かによっても変わる。
 
@@ -127,7 +127,7 @@
 - 出典：Kohn MA. Key concepts in clinical epidemiology: reporting on the accuracy of continuous tests. J Clin Epidemiol. 2022;141:157-160　[DOI 10.1016/j.jclinepi.2021.07.012](https://doi.org/10.1016/j.jclinepi.2021.07.012)　[PMID 34298090](https://pubmed.ncbi.nlm.nih.gov/34298090/)（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-033&card_id=EB-033&version=427191ac85)　（版 `427191ac85`）
 
-### EB-034　下書き（出典の照合前）
+### EB-034　出典照合済み・監修待ち
 
 > カプラン・マイヤー曲線の表示改善として、関係者1174人の調査で最も支持されたのは、曲線の下に時点ごとの at risk数・打ち切り数・イベント数を示す拡張表と、各曲線の周りの信頼区間の組み合わせだった。著者らは、曲線を作る・載せる側はまずこの2つの組み合わせを検討すべきだと結論している。
 
@@ -136,7 +136,7 @@
 - 出典：Morris TP, Jarvis CI, Cragg W, Phillips PPJ, Choodari-Oskooei B, Sydes MR. Proposals on Kaplan-Meier plots in medical research and a survey of stakeholder views: KMunicate. BMJ Open. 2019;9:e030215　[DOI 10.1136/bmjopen-2019-030215](https://doi.org/10.1136/bmjopen-2019-030215)　[PMID 31575572](https://pubmed.ncbi.nlm.nih.gov/31575572/)（区分 OPEN）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-034&card_id=EB-034&version=d3756ec448)　（版 `d3756ec448`）
 
-### EB-035　下書き（出典の照合前）
+### EB-035　出典照合済み・監修待ち
 
 > 制限付き平均生存時間（RMST）は、あらかじめ決めた時点までの生存曲線下の面積で、その期間内の平均生存時間として解釈でき、群間差は延びた／失われた時間の絶対量として読める。曲線が交差したり効果が遅れて開いたりして、ハザード比が全期間一定という比例ハザード仮定が成り立たない場合、ハザード比1つでは効果をまとめにくく、RMSTの差が併せて推奨される。RMSTは時点の選び方で結果が変わるため、臨床的に意味のある期間を事前に決める必要がある。
 
@@ -145,7 +145,7 @@
 - 出典：Han K, Jung I. Restricted Mean Survival Time for Survival Analysis: A Quick Guide for Clinical Researchers. Korean Journal of Radiology. 2022;23(5):495-499　[DOI 10.3348/kjr.2022.0061](https://doi.org/10.3348/kjr.2022.0061)　[PMID 35506526](https://pubmed.ncbi.nlm.nih.gov/35506526/)（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-035&card_id=EB-035&version=34075e3d5e)　（版 `34075e3d5e`）
 
-### EB-036　下書き（出典の照合前）
+### EB-036　出典照合済み・監修待ち
 
 > 治療開始後に起きる治療中止や代替薬・救済薬の使用（中間事象）をどう扱うかで、推定したい治療効果の定義そのものが変わり、唯一の真の効果は存在しない。扱い方には、中止後もそのまま追跡する治療方針（treatment policy）など複数の戦略があり、臨床的な問いに合わせて選ぶ。したがって生存曲線を読むときは、中止の扱い方が明記されているかを確認することが大切である。
 
@@ -160,7 +160,7 @@
 
 ## レビュー論文の作成
 
-### EB-004　下書き（出典の照合前）
+### EB-004　出典照合済み・監修待ち
 
 > PRISMA 2020は、システマティックレビューの報告の仕方を定めた声明で、27項目のチェックリストとフロー図からなる。チェックリストは、題名、抄録、背景、方法、結果、考察などの区分に沿って、何を報告すべきかを示す。フロー図は、文献の特定、スクリーニング、適格性の確認、採用という流れの中で、各段階に残った文献数と除外の理由を記録するものである。PRISMAは報告のための指針であり、レビューの実施方法そのものや、完成したレビューの質を評価する道具ではない。
 
@@ -169,7 +169,7 @@
 - 出典：Page MJ, McKenzie JE, Bossuyt PM, et al. The PRISMA 2020 statement: an updated guideline for reporting systematic reviews. BMJ. 2021;372:n71　[DOI 10.1136/bmj.n71](https://doi.org/10.1136/bmj.n71)　[PMID 33782057](https://pubmed.ncbi.nlm.nih.gov/33782057/)（区分 OPEN）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-004&card_id=EB-004&version=f70b9b7db7)　（版 `f70b9b7db7`）
 
-### EB-005　下書き（出典の照合前）
+### EB-005　出典照合済み・監修待ち
 
 > 文献検索の過程も、レビューの再現性に関わる報告の対象である。PRISMA-Sは、システマティックレビューの文献検索を報告するための16項目の拡張指針で、使ったデータベース、検索式の全文、検索した日付、同僚査読の有無などを報告の対象とする。検索式の同僚査読についてはPRESSという枠組みがあり、別の情報専門家が、研究疑問の検索への置き換え、AND・ORなどの演算子、件名標目、自由語、綴りや構文、制限やフィルターの6つの面から検索式の誤りを点検する。検索の漏れは後の統計処理では取り戻せないため、検索式は作って終わりではなく、報告と査読の対象になる。
 
@@ -178,7 +178,7 @@
 - 出典：Rethlefsen ML, Kirtley S, Waffenschmidt S, et al. PRISMA-S: an extension to the PRISMA Statement for Reporting Literature Searches in Systematic Reviews. Systematic Reviews. 2021;10:39　[DOI 10.1186/s13643-020-01542-z](https://doi.org/10.1186/s13643-020-01542-z)　[PMID 33499930](https://pubmed.ncbi.nlm.nih.gov/33499930/)（区分 OPEN）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-005&card_id=EB-005&version=1c844a950d)　（版 `1c844a950d`）
 
-### EB-006　下書き（出典の照合前）
+### EB-006　出典照合済み・監修待ち
 
 > システマティックレビューの研究選択では、2人が独立に行う方法が標準とされる。1人だけでタイトル・抄録のスクリーニングを行った場合に、採用すべき研究をどれくらい見落とすかを調べた方法論研究の系統的レビュー（評価研究4件、単独スクリーニング23回分、スクリーニングされた文献41,730件）では、見落としの割合は中央値5%（範囲0〜58%）だった。経験の豊富なレビュアーでは中央値3%、経験の浅いレビュアーでは中央値13%と、経験によって差があった。見落とした研究を入れてメタ解析をやり直すと、結果が実質的に変わる場合もあった。このため単独スクリーニングは二重スクリーニングと同等とはみなされておらず、経験豊富なレビュアーが行う迅速レビューでの方法上の近道として、条件付きで許容されうるにとどまる。
 
@@ -187,7 +187,7 @@
 - 出典：Waffenschmidt S, Knelangen M, Sieben W, Bühn S, Pieper D. Single screening versus conventional double screening for study selection in systematic reviews: a methodological systematic review. BMC Medical Research Methodology. 2019;19:132　[DOI 10.1186/s12874-019-0782-0](https://doi.org/10.1186/s12874-019-0782-0)　[PMID 31253092](https://pubmed.ncbi.nlm.nih.gov/31253092/)（区分 OPEN）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-006&card_id=EB-006&version=91e810f19b)　（版 `91e810f19b`）
 
-### EB-007　下書き（出典の照合前）
+### EB-007　出典照合済み・監修待ち
 
 > RoB 2は、ランダム化比較試験の結果についてバイアスのリスクを評価する道具である。評価は試験全体ではなく、結果（アウトカムの測定結果）ごとに行う。見る観点は5つに整理されており、無作為化の過程、意図した介入からの逸脱、アウトカムデータの欠測、アウトカムの測定、報告された結果の選択、である。各観点と全体の判定は、低リスク、いくらか懸念あり、高リスクの3段階で表す。点数を合計して1つの数値にする仕組みはなく、全体の判定は、原則として最も悪い観点の判定にそろえる形で決まる。
 
@@ -196,7 +196,7 @@
 - 出典：Sterne JAC, Savović J, Page MJ, et al. RoB 2: a revised tool for assessing risk of bias in randomised trials. BMJ. 2019;366:l4898　[DOI 10.1136/bmj.l4898](https://doi.org/10.1136/bmj.l4898)　[PMID 31462531](https://pubmed.ncbi.nlm.nih.gov/31462531/)（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-007&card_id=EB-007&version=f248f607a0)　（版 `f248f607a0`）
 
-### EB-013　下書き（出典の照合前）
+### EB-013　出典照合済み・監修待ち
 
 > システマティックレビューのタイトル・抄録スクリーニングに大規模言語モデル（LLM）を使う方法の評価が進んでいる。LLMの性能を人間のレビュアーと比べた研究を集めた方法論的系統的レビュー（研究63件、性能評価148件、うちタイトル・抄録スクリーニングは78件）では、人間が採用とした文献をLLMも採用とする割合（感度に相当する陽性一致率）の中央値は0.92（四分位範囲0.69〜0.98）、人間が除外とした文献をLLMも除外とする割合（特異度に相当する陰性一致率）の中央値は0.89（同0.72〜0.95）だった。ばらつきは大きく、モデルの世代でも差があり、陰性一致率の中央値はGPT-4より後の世代で0.91、それ以前の世代で0.58だった。作業量については、既存のレビュー3件で18のLLMを試した評価研究で、LLMと判断が食い違う文献と分類できなかった文献だけを人間が読む形にすると、1人分のスクリーニング作業がレビューごとに平均40〜92%減り、モデルごとの幅を含めた全体では33〜93%の削減だった。ただしLLMの出力は同じ指示でも再現性が保証されず、関連する文献を見落とすこともある。著者らは、LLMは人間のレビュアーのうち1人の代わりにはなりうるが、検証と人間の監視のもとで使う補助として位置づけており、二重スクリーニングをそのまま置き換える段階にはないとしている。
 
@@ -214,7 +214,7 @@
 - 出典：Deeks JJ, Higgins JPT, Altman DG, McKenzie JE, Veroniki AA, Simmonds M. Chapter 10: Analysing data and undertaking meta-analyses. In: Cochrane Handbook for Systematic Reviews of Interventions. Cochrane（オンライン版）　[リンク](https://training.cochrane.org/handbook/current/chapter-10)（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-020&card_id=EB-020&version=7de7043271)　（版 `7de7043271`）
 
-### EB-021　下書き（出典の照合前）
+### EB-021　出典照合済み・監修待ち
 
 > ファンネルプロットは、各研究の効果推定値を、その研究の精確さ（標準誤差を逆向きにした軸など）に対して並べた散布図である。バイアスも異質性もなければ、点は統合値の周りに対称な逆漏斗の形に散らばる。非対称が見られても、それは出版バイアス（非報告バイアス）の証拠とは限らない。ファンネルプロットは本来、小さい研究と大きい研究で効果が系統的に違う現象（小規模研究効果）を描く汎用の道具で、非対称の原因には、結果によって研究や結果の一部が報告されないことのほか、小さい研究ほど方法上の限界が大きく効果が膨らむこと、対象者の違いなどによる本当の異質性、オッズ比のように効果の指標とその標準誤差が数学的に結びつくことによる見かけの非対称、偶然、がある。非対称の検定（Eggerの検定など）は検出力が低く、目安として、採用研究が10件未満のメタ解析では使うべきでないとされる。研究の標準誤差がどれも似ている場合も検定は使わない。等高線を加えたファンネルプロット（contour-enhanced funnel plot）は、欠けている研究が統計的に有意でない領域にあるかを見ることで、非報告バイアスによる非対称かどうかを切り分ける助けになる。逆に、対称に見えても検出力の低さゆえにバイアスを否定はできない。
 
@@ -238,7 +238,7 @@
 
 ## 診療ガイドラインの作成
 
-### EB-008　下書き（出典の照合前）
+### EB-008　出典照合済み・監修待ち
 
 > GRADEでは、エビデンスの確実性をアウトカムごとに、高、中、低、非常に低の4段階で評価する。ランダム化試験のエビデンスは高い確実性から、観察研究のエビデンスは低い確実性から出発する。確実性を下げる方向に働くのは、研究の限界（バイアスのリスク）、結果の非一貫性、エビデンスの非直接性、不精確さ、出版バイアスの5つである。観察研究では逆に、効果が非常に大きいこと、用量反応関係があること、考えられる交絡が観察された効果を弱める方向に働いていること、があると確実性を上げることがある。
 
@@ -247,7 +247,7 @@
 - 出典：Guyatt GH, Oxman AD, Vist GE, et al. GRADE: an emerging consensus on rating quality of evidence and strength of recommendations. BMJ. 2008;336(7650):924-926　[DOI 10.1136/bmj.39489.470347.AD](https://doi.org/10.1136/bmj.39489.470347.AD)　[PMID 18436948](https://pubmed.ncbi.nlm.nih.gov/18436948/)（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-008&card_id=EB-008&version=9622995336)　（版 `9622995336`）
 
-### EB-009　下書き（出典の照合前）
+### EB-009　出典照合済み・監修待ち
 
 > GRADEでは、推奨の向き（行うか、行わないか）と強さは、望ましい効果と望ましくない効果の見積もり、その見積もりへの確信の程度（エビデンスの確実性）、患者の価値観と選好、資源の利用の4つの領域を合わせて判断して決める。推奨の強さは、望ましい効果の合計が望ましくない効果の合計を上回ることに、どれくらい確信が持てるかを表す。確実性は判断材料の1つにすぎないため、エビデンスの確実性が低くても強い推奨になる場合や、確実性が高くても条件付きの推奨にとどまる場合がある。最終的には、パネルがこれらの要素を統合して判断する。
 
@@ -256,7 +256,7 @@
 - 出典：Andrews JC, Schünemann HJ, Oxman AD, et al. GRADE guidelines: 15. Going from evidence to recommendation—determinants of a recommendation's direction and strength. Journal of Clinical Epidemiology. 2013;66(7):726-735　[DOI 10.1016/j.jclinepi.2013.02.003](https://doi.org/10.1016/j.jclinepi.2013.02.003)　[PMID 23570745](https://pubmed.ncbi.nlm.nih.gov/23570745/)（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-009&card_id=EB-009&version=abb77e922c)　（版 `abb77e922c`）
 
-### EB-010　下書き（出典の照合前）
+### EB-010　出典照合済み・監修待ち
 
 > EtD（Evidence to Decision）は、エビデンスから推奨へ進むときの判断を、項目ごとに分けて表に残すための枠組みである。集団の視点から臨床推奨を決める場合の判断項目は12あり、問題の優先度、望ましい効果、望ましくない効果、エビデンスの確実性、価値観（主要なアウトカムを人々がどれくらい重視するかの不確かさやばらつき）、効果のバランス、必要となる資源、資源に関するエビデンスの確実性、費用対効果、公平性への影響、受け入れ可能性、実行可能性、である。各項目について判断とその根拠を記録することで、なぜその推奨になったかを後からたどれるようにする。
 
@@ -274,7 +274,7 @@
 - 出典：AGREE Next Steps Consortium. The AGREE II Instrument: User Manual and 23-item Instrument. AGREE Research Trust; 2009（2017年12月更新版）　[リンク](https://www.agreetrust.org/wp-content/uploads/2017/12/AGREE-II-Users-Manual-and-23-item-Instrument-2009-Update-2017.pdf)（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-023&card_id=EB-023&version=bb295a9032)　（版 `bb295a9032`）
 
-### EB-024　下書き（出典の照合前）
+### EB-024　出典照合済み・監修待ち
 
 > ガイドライン作成における利益相反（COI）は、申告すれば済むものではなく、管理まで含めて扱う対象である。ガイドライン作成者の国際ネットワークである Guidelines International Network（GIN）の理事会は2015年、利害の開示とCOIの管理について、合意に基づく9つの原則を示した。その骨格は、直接の金銭的COIや関連する間接的COIのあるメンバーを入れないよう最大限努力すること、COIの定義と管理は職種や利害関係者の立場を問わずパネルを構成する前に全メンバーに適用すること、標準化された様式で開示すること、金額を含めて利用者がアクセスしやすい形で公開すること、会議のたびに、また定期的に申告を更新すること、座長は直接の金銭的COIや関連する間接的COIを持たないこと（避けられない場合は、COIのない共同座長がパネルを主導すること）、関連するCOIのある専門家は議論への参加は認めても意見のバランスを取ること、推奨の向きと強さを決めるメンバーは直接の金銭的COIを持たないこと、COIに関するルールの策定と実施は監督委員会が担うこと、である。ここでいうCOIには、ガイドラインの主題に直接関係する金銭的関係だけでなく、学術的な出世、診療による収入、社会的な立場、特定の見解への愛着といった知的COIを含む間接的なものも含まれる。COIを完全になくすことはできない場面もあるため、原則の眼目は排除そのものではなく、公平で賢明で透明な管理にある。
 
@@ -283,7 +283,7 @@
 - 出典：Schünemann HJ, Al-Ansary LA, Forland F, et al; Board of Trustees of the Guidelines International Network. Guidelines International Network: Principles for Disclosure of Interests and Management of Conflicts in Guidelines. Annals of Internal Medicine. 2015;163(7):548-553　[DOI 10.7326/M14-1885](https://doi.org/10.7326/M14-1885)　[PMID 26436619](https://pubmed.ncbi.nlm.nih.gov/26436619/)（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-024&card_id=EB-024&version=cb15c7433d)　（版 `cb15c7433d`）
 
-### EB-025　下書き（出典の照合前）
+### EB-025　出典照合済み・監修待ち
 
 > Living guideline（リビングガイドライン）は、新しい関連エビデンスが利用可能になったら、その都度、個別の推奨を更新できるようにガイドライン作成の過程を最適化したものである。更新の単位はガイドライン全体ではなく個々の推奨であり、推奨ごとに更新の時期が異なりうる。土台には、標準的な過程で作られた質の高い既存のガイドラインがあり、その基盤として、文献を継続的に監視して新しいエビデンスを取り込み続ける living systematic review が欠かせない。すべての推奨を living にするのではなく、利用者にとって優先度が高いこと、新しいエビデンスによって既存の推奨が変わる合理的な見込みがあること（確実性が低く条件付きになっている推奨など）、関連する研究が進行中で living の期間内に結果が公表される見込みがあること、を目安に、living に移す推奨を優先づけする。これらの目安が当てはまらなくなれば、その推奨は通常の更新過程に戻すことができる。運用には、エビデンスプロファイルや Evidence to Decision 表を更新し続ける仕組み（living summary tables）、短い通知で招集に応じられるパネル（living guideline panel）、迅速な査読の仕組みが必要で、living systematic review のチームとガイドラインのチームの緊密な連携が前提になる。推奨を変えるかどうかの線引き（閾値）の設定は課題であり、頻繁な更新に伴う繰り返しメタ解析では、偽陽性の結果によって推奨の向きや強さが不適切に変わる危険への注意も必要とされる。
 
@@ -292,7 +292,7 @@
 - 出典：Akl EA, Meerpohl JJ, Elliott J, Kahale LA, Schünemann HJ; Living Systematic Review Network. Living systematic reviews: 4. Living guideline recommendations. Journal of Clinical Epidemiology. 2017;91:47-53　[DOI 10.1016/j.jclinepi.2017.08.009](https://doi.org/10.1016/j.jclinepi.2017.08.009)　[PMID 28911999](https://pubmed.ncbi.nlm.nih.gov/28911999/)（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-025&card_id=EB-025&version=91467ca031)　（版 `91467ca031`）
 
-### EB-026　下書き（出典の照合前）
+### EB-026　出典照合済み・監修待ち
 
 > 既存の推奨を自分たちの文脈で使うときの方法は、大きく3つに分かれる。元の推奨を変更せずそのまま使う採用（adoption）、自国の文脈に合わせて修正して取り入れる適応（adaptation）、新しい推奨を作る新規作成（de novo development）である。採用は、信頼できる既存の推奨を変更せずに使い、対象集団・介入・比較とエビデンスの確実性の評価は元のままになる。最も速く費用もかからない方法だが、使える推奨は既存のものの範囲に限られる。適応は、関連する臨床疑問を特定し、既存のガイドラインを探して批判的に評価したうえで、推奨を受け入れるか修正するかを決める方法で、推奨が信頼できるか、最新か、受け入れ可能か、適用可能か、文化的・組織的な文脈の中で実行可能かを検討する。適応した推奨では、対象集団や介入、確実性の評価が元の推奨と変わることがある。新規作成は、新しい疑問を立て、既存のエビデンス統合も使いながら、元のガイドラインにはない推奨を作る方法である。GRADE-ADOLOPMENT は、この3つを組み合わせ、判断の内訳を GRADE の Evidence to Decision（EtD）の枠組みで表に残しながら進める方法で、サウジアラビアの国のガイドライン事業（22のガイドライン）で実際に使って検証された。どの方法を選ぶかは、金銭面とそれ以外の資源、信頼性、取り入れられやすさ（uptake）の最大化、重複作業の回避といった観点で決める。
 
@@ -307,7 +307,7 @@
 
 ## 患者市民参画
 
-### EB-011　下書き（出典の照合前）
+### EB-011　出典照合済み・監修待ち
 
 > 患者市民参画（PPI）を研究報告に書くためのチェックリストとしてGRIPP2がある。長い版と短い版があり、参画の目的、参画の方法、参画が研究に与えた影響や変化、うまくいかなかった点を含む振り返り、といった区分に沿って報告する。参画したかどうかだけでなく、参画によって研究の進め方や判断がどう変わったかまで書くことが、報告の対象に含まれている。
 
@@ -325,7 +325,7 @@
 - 出典：National Institute for Health and Care Research (NIHR). Briefing notes for researchers: public involvement in NHS, health and social care research. NIHR; 2021（文書番号 27371）　[リンク](https://www.nihr.ac.uk/documents/briefing-notes-for-researchers-public-involvement-in-nhs-health-and-social-care-research/27371)（区分 UNKNOWN）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-012&card_id=EB-012&version=a7c7381056)　（版 `a7c7381056`）
 
-### EB-027　下書き（出典の照合前）
+### EB-027　出典照合済み・監修待ち
 
 > GRADEでは、価値観と選好とは、人々が健康アウトカムに置く相対的な重要性のことであり、ガイドラインの推奨を決める際の判断材料の一つとして扱われる。パネルはアウトカムの重要性を評価し、価値観と選好に基づくアウトカムの相対的な重要性を使って、選択肢ごとの望ましい結果と望ましくない結果のバランスを量る。価値観と選好を取り込む方法として、関連する研究の系統的レビュー、パネルの構成員からの聞き取り、患者代表への相談が用いられる。EtDの枠組みでは、主要なアウトカムを人々がどれくらい重視するかの不確かさやばらつきが判断項目になっており、価値観と選好に重要なばらつきがあることは、推奨が条件付きになる方向に働く要素である。患者・市民がガイドライン作成グループの構成員として意思決定に加わることは、参画の方法の一つとして位置づけられている。
 

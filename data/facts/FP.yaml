@@ -19,6 +19,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 数値は厚生労働省「食中毒統計調査」に基づく令和7年分の確定値で、資料の表から読み取ったものを含む。サルモネラ属菌・黄色ブドウ球菌・腸炎ビブリオなど個別菌種の令和7年の事件数・患者数は、公表資料の図表からは読み取れなかったため主張に入れていない。
   curriculum:
     kokushi: 医学各論 ⅩⅢ-1-A-①（細菌性食中毒、a）
@@ -54,6 +60,12 @@
     legal_basis: C
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 条文は現行法で確認した。法律の文言は「直ちに」であり、診断から24時間以内に文書・電話・口頭で届け出るという期限は、食中毒統計作成要領（平成6年厚生労働省通知の別添）による運用の記述である（同要領は本カードの出典ではない）。改正前の旧法では届出は第58条に置かれていたが、現行の第58条は食品等の回収の届出の規定であり、混同しないこと。
   curriculum:
     kokushi: 医学各論 ⅩⅢ-1-A-①（細菌性食中毒、a）
@@ -92,6 +104,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 出典は出典マスター登録済み（SRC-059）で、本体ページを直接開いて発生状況・潜伏期間・症状・原因食品・予防策の文言を確認した。年間の発生件数・患者数の数値は、Q&A に掲載された発生状況の表から読み取った。マスター登録には URL がないため、確認したページの URL をカード側に書き、マスターへの補完を申し送りに提案する。
   curriculum:
     kokushi: 医学各論 ⅩⅢ-1-A-①（細菌性食中毒、a）
@@ -127,6 +145,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 出典は出典マスター登録済み（SRC-060）で、Q1〜Q18 の本文を確認した。Q&A 本体の最終改定は令和3年11月19日だが、発生状況の表は令和8年6月30日に更新されたものと明記されている。令和7年の事件数・患者数は同表および令和7年食中毒発生状況の概要から読み取った。
   curriculum:
     kokushi: 医学各論 ⅩⅢ-1-A-②（ウイルス性食中毒、a）
@@ -162,6 +186,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 出典は出典マスター登録済み（SRC-072）で、事例と予防の記述は、この Q&A の元となった平成15年8月1日付け通知の本文で確認した。E型肝炎の疾患としての病態・診断・経過は肝炎の分野（第34回 HV）が正であり、本カードは食品媒介の曝露と予防の側面に限る。A型肝炎ウイルスの食品媒介の側面（潜伏期間が長く原因食品の特定が難しいこと、二枚貝と食品取扱者への対策）は本パートではカードにせず、接点として申し送りに残した。
   curriculum:
     kokushi: 医学各論 ⅩⅢ-1-A-②（ウイルス性食中毒、a）
@@ -197,6 +227,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: ヒスタミンの生成には細菌が関与するが、食中毒統計の病因物質の分類では「化学物質」に置かれるため、細菌性食中毒ではなく化学性食中毒として扱った。国内では食品中のヒスタミン濃度の基準値は設定されておらず、有害な物質を含む食品の販売等を禁じる食品衛生法第6条第2号と事業者の衛生管理によって管理されている点は、農林水産省『食品安全に関するリスクプロファイルシート（化学物質）ヒスタミン』（2025年11月28日更新）で確認した（同シートは本カードの出典ではない）。発症量（一般に食品100グラムあたり100ミリグラム以上とされる等）は食品安全委員会のファクトシート紹介資料に基づく二次的な確認のため、主張には入れていない。食物アレルギーとの鑑別はアレルギーの分野が正である。
   curriculum:
     kokushi: 医学各論 ⅩⅢ-1-A-③（化学性食中毒、b）
@@ -232,6 +268,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 厚生労働省のリスクプロファイル本文で確認した範囲。フグの取扱いは1983年の厚生労働省通知により、有毒部位を確実に除去できると認められた者・施設に限る扱いとされているが、通知本文の全文は未確認であり、免許・資格の形態は自治体ごとに異なるため、制度の詳細は主張に入れていない。
   curriculum:
     kokushi: 医学各論 ⅩⅢ-1-A-④（自然毒食中毒、b）
@@ -267,6 +309,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 毒成分と中毒の経過、誤認しやすい食用種は厚生労働省のドクツルタケ種別ページで確認した。キノコ食中毒の集計については、厚生労働省リスクプロファイル掲載の表を転載した自治体資料で2015〜2024年の集計（事件237件、患者597人、死亡5人、内訳はツキヨタケ110件・患者305人など）を確認したが、表から読み取った数値であり、期間の異なる別集計（2016〜2025年）とは混用しないため主張には入れていない。海外の総説（Wennig 2020 など）は出典にしていない。
   curriculum:
     kokushi: 医学各論 ⅩⅢ-1-A-④（自然毒食中毒、b）
@@ -302,6 +350,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 本体ページ（第9版）を直接開いて、発生状況（Q3、Q13）、致命率（Q18）、潜伏期間（Q22）、予防（Q14）と刺咬時の対応（Q15）を確認した。患者数は表からではなく本文の記述による。薬剤名については、抗ウイルス薬ファビピラビルが2024年6月に SFTS への適応で国内承認されていることを同じ Q&A（Q28）で確認した（治療の詳細は診療の手引きの範囲であり本カードでは扱わない）。日本紅斑熱の発生動向の詳細は感染症としての側面であり本カードでは扱わない（Otsuka 2023 は PMID が未確認のため出典にしていない）。ツツガムシ病は第35回 CM-005 で作成済みであり、作り直していない。
   curriculum:
     kokushi: 医学各論 ⅩⅢ-1-B-①（節足動物による疾患、b）
@@ -337,6 +391,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 出典は1997年の特集であり、死亡数を含む数値は当時の報告である。近年の国内死亡数（年20人前後とする二次情報がある）は、人口動態統計の原表で確認できていないため主張に入れていない。ハチ刺傷のアナフィラキシーの一般論と毒免疫療法はアレルギーの分野（第42回 AL）が正であり、本カードは発生時期、高リスク者、回避行動という曝露の側面に限る。
   curriculum:
     kokushi: 医学各論 ⅩⅢ-1-B-①（節足動物による疾患、b）
@@ -372,6 +432,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0
+      notes: null
   uncertainty: マムシとハブの抗毒素（乾燥まむしウマ抗毒素注射用6000単位、乾燥はぶウマ抗毒素注射用6000単位）は国内で承認された製剤であることを、それぞれの医薬品添付文書で確認した。ヤマカガシ抗毒素は国内では未承認であり、使用は適応外使用として臨床研究グループへの参加が必要とされる（出典の総説の記載による）。毒蛇咬傷には届出に基づく全国一本の公式統計がなく、発生数・死亡数は文献や調査ごとに幅があるため、単一の数値は主張に入れていない。
   curriculum:
     kokushi: 医学各論 ⅩⅢ-1-B-②（毒蛇咬傷、c）
@@ -380,12 +446,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/55_ev_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: FP-012
   domain: FP
   subdomain: 旅行者下痢症
@@ -407,6 +476,12 @@
     legal_basis: B
     source_class: GOV_US
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 出典は米国 CDC の Yellow Book 2026年版の章であり、記載は米国の制度と実践を前提とする。薬剤名については、次サリチル酸ビスマス（BSS）とリファキシミンの国内承認・保険適用の状況は本作成時点で未確認である。病原体の内訳や治療の一般論は感染症の分野が正であり、本カードは旅行という曝露の側面（リスク、飲食物と水の注意、予防の位置づけ）に限る。
   curriculum:
     kokushi: 医学各論 ⅩⅢ-1-C-①（旅行者下痢症、b）
@@ -442,6 +517,12 @@
     legal_basis: B
     source_class: GOV_US
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 本出典は学術誌論文であるが、PMC 版の著作権表示が米国政府職員の著作物であることに基づき GOV_US とした。OPEN とする解釈もありうるため、source_class の最終判定は取り込み側に委ねる。薬剤名については、アジスロマイシンは国内で承認された抗菌薬であるが、旅行者下痢症に対する国内の適応・保険適用の範囲は未確認であり、リファキシミンと次サリチル酸ビスマスの国内承認・保険適用の状況も未確認である。本カードの推奨の枠組みは米国指針の記載として扱う。用量は出典の表から読み取った。
   curriculum:
     kokushi: 医学各論 ⅩⅢ-1-C-①（旅行者下痢症、b）
@@ -450,9 +531,12 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/55_ev_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）

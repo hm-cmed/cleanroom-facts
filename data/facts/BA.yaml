@@ -19,6 +19,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://journals.asm.org/non-commercial-tdm-license
+      notes: null
   uncertainty: 続発症（リウマチ熱、感染後急性糸球体腎炎）の詳細は既存分野の範囲とし、本カードは病原体と急性感染症の側面に絞った。主張中の抗菌薬は薬剤群の総称であり、個別製剤の国内承認・保険適用の確認は本カードでは行っていない。
   curriculum:
     kokushi: 医学各論 Ⅻ-2-B-①（連鎖球菌感染症、a）
@@ -27,12 +33,15 @@
     created: '2026-10-29'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-29'
     by: claude-code
     change: 取り込み：raw/35_if_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: BA-002
   domain: BA
   subdomain: 連鎖球菌感染症
@@ -54,6 +63,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 2024年の届出総数には厚生労働省ページの速報値（1,888件）もあり、集計時点の違いで本出典の集計と一致しない。本カードの数値はすべて本出典（IASR特集）の集計に基づく。
   curriculum:
     kokushi: 医学各論 Ⅻ-2-B-①（連鎖球菌感染症、a）
@@ -83,12 +98,18 @@
     source: 'Shulman ST, Bisno AL, Clegg HW, et al. Clinical practice guideline for the diagnosis and management of group A streptococcal pharyngitis: 2012 update by the Infectious Diseases Society of America. Clin Infect Dis. 2012;55(10):e86-e102.'
     doi: 10.1093/cid/cis629
     pmid: '22965026'
-    pmcid: null
+    pmcid: PMC7108032
     url: https://doi.org/10.1093/cid/cis629
     source_license: CCライセンス表示なし（学会ガイドライン）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: ガイドライン個別の推奨の数値は本リサーチでは抽出していないため、主張はガイドラインの位置づけの範囲にとどめた。国内の診療には日本の指針と承認状況が別途適用される。
   curriculum:
     kokushi: 医学各論 Ⅻ-2-B-①（連鎖球菌感染症、a）
@@ -97,12 +118,18 @@
     created: '2026-10-29'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-29'
     by: claude-code
     change: 取り込み：raw/35_if_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC7108032 に設定（DOI 10.1093/cid/cis629 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: BA-004
   domain: BA
   subdomain: 腸球菌感染症
@@ -124,6 +151,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.springer.com/tdm
+      notes: null
   uncertainty: バンコマイシン耐性は菌の性質としての記述であり、治療薬の選択は本カードの範囲外とした。個別製剤の国内承認・保険適用の確認は本カードでは行っていない。
   curriculum:
     kokushi: 医学各論 Ⅻ-2-B-②（腸球菌感染症、a）
@@ -132,12 +165,15 @@
     created: '2026-10-29'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-29'
     by: claude-code
     change: 取り込み：raw/35_if_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: BA-005
   domain: BA
   subdomain: 腸球菌感染症
@@ -159,6 +195,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 解析対象は29株と小規模であり、菌株コレクションに基づく結果である。バンコマイシン耐性は菌の性質としての記述で、治療薬の国内承認・保険適用は本カードの範囲外とした。
   curriculum:
     kokushi: 医学各論 Ⅻ-2-B-②（腸球菌感染症、a）
@@ -167,12 +209,15 @@
     created: '2026-10-29'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-29'
     by: claude-code
     change: 取り込み：raw/35_if_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: BA-006
   domain: BA
   subdomain: 肺炎球菌感染症
@@ -194,6 +239,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 数値は結合型ワクチン導入期のモデル推計であり、不確実性範囲を併記した。肺炎球菌ワクチンの国内制度は呼吸器分野の既存カードの範囲とし、本カードでは作り直していない。
   curriculum:
     kokushi: 医学各論 Ⅻ-2-B-③（肺炎球菌感染症、a）
@@ -202,12 +253,15 @@
     created: '2026-10-29'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-29'
     by: claude-code
     change: 取り込み：raw/35_if_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: BA-007
   domain: BA
   subdomain: 肺炎球菌感染症
@@ -229,6 +283,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.springer.com/tdm
+      notes: null
   uncertainty: ワクチンの国内制度そのものは呼吸器分野の既存カードの範囲とし、本カードは疾患の疫学と血清型分布に絞った。対象は10都府県の強化サーベイランスで把握された症例である。
   curriculum:
     kokushi: 医学各論 Ⅻ-2-B-③（肺炎球菌感染症、a）
@@ -264,6 +324,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://journals.asm.org/non-commercial-tdm-license
+      notes: null
   uncertainty: 皮膚・骨関節・心内膜炎の個別像は既存分野の範囲とし、本カードは全身像と疫学の変化に絞った。
   curriculum:
     kokushi: 医学各論 Ⅻ-2-B-④（黄色ブドウ球菌感染症、メチシリン耐性黄色ブドウ球菌<MRSA>感染症、a）
@@ -272,12 +338,15 @@
     created: '2026-10-29'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-29'
     by: claude-code
     change: 取り込み：raw/35_if_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: BA-009
   domain: BA
   subdomain: 黄色ブドウ球菌感染症
@@ -299,6 +368,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 集計は、患者1人につき30日以内に最初に分離された株を対象とする条件つきの値である。数値は、厚生労働省のAMR資料がJANIS公開情報2023年年報から引用した値で確認した。
   curriculum:
     kokushi: 医学各論 Ⅻ-2-B-④（黄色ブドウ球菌感染症、メチシリン耐性黄色ブドウ球菌<MRSA>感染症、a）
@@ -334,6 +409,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 'unresolved：https://api.crossref.org/works/10.1128/CMR.00109-13: 再試行の上限'
   uncertainty: メチシリン耐性とグリコペプチド感受性低下は菌の性質としての記述であり、個別製剤の国内承認・保険適用の確認は本カードでは行っていない。
   curriculum:
     kokushi: 医学各論 Ⅻ-2-B-⑤（表皮ブドウ球菌感染症、a）
@@ -363,12 +444,18 @@
     source: 'Pardo de Santayana C, Tin Tin Htar M, Findlow J, Balmer P. Epidemiology of invasive meningococcal disease worldwide from 2010-2019: a literature review. Epidemiol Infect. 2023;151:e57'
     doi: 10.1017/S0950268823000328
     pmid: '37052295'
-    pmcid: null
+    pmcid: PMC10126893
     url: https://doi.org/10.1017/S0950268823000328
     source_license: CC BY 4.0（Crossref license フィールド、VoR）
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 著者は全員 Pfizer 社員であり、利益相反が抄録に明記されている。世界の疫学の記述的事実に限って用いた。
   curriculum:
     kokushi: 医学各論 Ⅻ-2-B-⑦（髄膜炎菌感染症、a）
@@ -377,12 +464,18 @@
     created: '2026-10-29'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-29'
     by: claude-code
     change: 取り込み：raw/35_if_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC10126893 に設定（DOI 10.1017/S0950268823000328 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: BA-012
   domain: BA
   subdomain: 髄膜炎菌感染症
@@ -404,6 +497,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 曝露後予防に用いる抗菌薬（リファンピシン、シプロフロキサシン、セフトリアキソン等）は国内承認薬であるが、曝露後予防を目的とした場合の保険適用の範囲は未確認である。4価ワクチンの保険給付は補体阻害薬投与患者に限定される旨は検索結果で確認した範囲であり、最新の適用範囲は未確認である。起因血清群の主因の記載は資料により異なり、感染症情報提供サイトでは X 群を含めていない。
   curriculum:
     kokushi: 医学各論 Ⅻ-2-B-⑦（髄膜炎菌感染症、a）
@@ -439,6 +538,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: モデルによる推計であり、罹患者数の信用区間は広く、不確実性が大きい。周産期管理の詳細は医学各論 Ⅰ の範囲として扱っていない。
   curriculum:
     kokushi: 医学各論 Ⅻ-2-B-⑨（リステリア感染症、a）
@@ -447,12 +552,15 @@
     created: '2026-10-29'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-29'
     by: claude-code
     change: 取り込み：raw/35_if_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: BA-014
   domain: BA
   subdomain: リステリア感染症
@@ -474,6 +582,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 推定患者数（年間200人）は平成23年の食品安全委員会の評価書に基づく概数である。国内患者の年齢構成などの詳細は公的資料の本文では確認していない。
   curriculum:
     kokushi: 医学各論 Ⅻ-2-B-⑨（リステリア感染症、a）
@@ -509,6 +623,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 予防ワクチンは研究・開発の段階にあり、国内承認の有無は未確認である。個別の呼吸器感染症の臨床像は本カードでは扱っていない。
   curriculum:
     kokushi: 医学各論 Ⅻ-2-B-⑩（モラクセラ・カタラリス感染症、a）
@@ -517,12 +637,15 @@
     created: '2026-10-29'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-29'
     by: claude-code
     change: 取り込み：raw/35_if_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: BA-016
   domain: BA
   subdomain: サルモネラ感染症
@@ -544,6 +667,12 @@
     legal_basis: B
     source_class: GOV_US
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 出版者が米国 CDC であることから GOV_US と判定したが、著者には CDC 以外の研究機関の所属者が含まれており、パブリックドメイン扱いの最終確認は登録側に委ねる。死亡数の推計（致命率20%の仮定で年間681,316人）は仮定に基づくため主張に入れていない。
   curriculum:
     kokushi: 医学各論 Ⅻ-2-B-⑪（サルモネラ感染症、a）
@@ -552,12 +681,15 @@
     created: '2026-10-29'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-29'
     by: claude-code
     change: 取り込み：raw/35_if_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: BA-017
   domain: BA
   subdomain: サルモネラ感染症
@@ -573,12 +705,18 @@
     source: 'GBD 2017 Typhoid and Paratyphoid Collaborators. The global burden of typhoid and paratyphoid fevers: a systematic analysis for the Global Burden of Disease Study 2017. Lancet Infect Dis. 2019;19(4):369-381'
     doi: 10.1016/S1473-3099(18)30685-6
     pmid: '30792131'
-    pmcid: null
+    pmcid: PMC6437314
     url: https://doi.org/10.1016/S1473-3099(18)30685-6
     source_license: CC BY 4.0（Crossref の VoR ライセンス）
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 腸チフス・パラチフスの感染症法上の分類は本出典の対象外であり、一次資料で確認していないため主張に入れていない。
   curriculum:
     kokushi: 医学各論 Ⅻ-2-B-⑪（サルモネラ感染症、a）
@@ -587,12 +725,18 @@
     created: '2026-10-29'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-29'
     by: claude-code
     change: 取り込み：raw/35_if_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC6437314 に設定（DOI 10.1016/S1473-3099(18)30685-6 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: BA-018
   domain: BA
   subdomain: 百日咳
@@ -614,6 +758,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://journals.asm.org/non-commercial-tdm-license
+      notes: null
   uncertainty: 世界の患者数と死亡数は2008年時点の推計である。呼吸器の臨床像は本カードでは扱っていない。
   curriculum:
     kokushi: 医学各論 Ⅻ-2-B-⑫（百日咳、a）
@@ -622,12 +772,15 @@
     created: '2026-10-29'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-29'
     by: claude-code
     change: 取り込み：raw/35_if_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: BA-019
   domain: BA
   subdomain: 百日咳
@@ -649,6 +802,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 2025年の届出数は集計方式により値が併存する（届出概要では89,387例、IASR 特集では第1〜44週で84,911例、届出ガイドライン準拠の確認済み症例の集計では同期間で83,793例）ため、本文では2025年の具体的な届出数を挙げていない。五種混合ワクチンは国内で承認され、定期接種として実施されている。
   curriculum:
     kokushi: 医学各論 Ⅻ-2-B-⑫（百日咳、a）
@@ -684,6 +843,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://journals.asm.org/non-commercial-tdm-license
+      notes: null
   uncertainty: 本カードは薬剤耐性機序の総論であり、個別の抗菌薬の国内承認・保険適用の状況は確認していない。本カードは既存の IN-070〜073（腸管出血性大腸菌）の不足分として作成した任意カードである。
   curriculum:
     kokushi: 医学各論 Ⅻ-2-B-⑬（大腸菌感染症、a）
@@ -692,12 +857,15 @@
     created: '2026-10-29'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-29'
     by: claude-code
     change: 取り込み：raw/35_if_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: BA-021
   domain: BA
   subdomain: 大腸菌感染症
@@ -719,6 +887,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://journals.asm.org/non-commercial-tdm-license
+      notes: null
   uncertainty: 腸管出血性大腸菌の臨床像は既存の IN-070〜073 の範囲であるため、本カードではカテゴリーの総論とそれ以外のカテゴリーに限った。本カードは不足分として作成した任意カードである。
   curriculum:
     kokushi: 医学各論 Ⅻ-2-B-⑬（大腸菌感染症、a）
@@ -727,12 +901,15 @@
     created: '2026-10-29'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-29'
     by: claude-code
     change: 取り込み：raw/35_if_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: BA-022
   domain: BA
   subdomain: 大腸菌感染症
@@ -754,6 +931,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://journals.asm.org/non-commercial-tdm-license
+      notes: null
   uncertainty: 尿路感染症に占める大腸菌の割合などの数値は、照合した出典の抄録に含まれておらず未確認のため、主張に入れていない。尿路感染症の臨床像は本カードでは扱っていない。本カードは不足分として作成した任意カードである。
   curriculum:
     kokushi: 医学各論 Ⅻ-2-B-⑬（大腸菌感染症、a）
@@ -762,12 +945,15 @@
     created: '2026-10-29'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-29'
     by: claude-code
     change: 取り込み：raw/35_if_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: BA-023
   domain: BA
   subdomain: クレブシエラ感染症
@@ -789,6 +975,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 本カードは病原体と薬剤耐性の総論であり、治療薬の選択や個別薬剤の国内承認・保険適用の状況は扱っていない。尿路感染症の臨床像にも踏み込んでいない。
   curriculum:
     kokushi: 医学各論 Ⅻ-2-B-⑭（クレブシエラ感染症、a）
@@ -797,12 +989,15 @@
     created: '2026-10-29'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-29'
     by: claude-code
     change: 取り込み：raw/35_if_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: BA-024
   domain: BA
   subdomain: セラチア感染症
@@ -824,6 +1019,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: NICU の新生児を対象としたレビューの範囲であり、成人での感染像は扱っていない。
   curriculum:
     kokushi: 医学各論 Ⅻ-2-B-⑮（セラチア感染症、a）
@@ -832,12 +1033,15 @@
     created: '2026-10-29'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-29'
     by: claude-code
     change: 取り込み：raw/35_if_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: BA-025
   domain: BA
   subdomain: 腸炎ビブリオ感染症
@@ -859,6 +1063,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: tdh 遺伝子保有率の数値は総説の本文で確認した範囲に限る。
   curriculum:
     kokushi: 医学各論 Ⅻ-2-B-⑯（腸炎ビブリオ感染症、a）
@@ -867,12 +1077,15 @@
     created: '2026-10-29'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-29'
     by: claude-code
     change: 取り込み：raw/35_if_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: BA-026
   domain: BA
   subdomain: 腸炎ビブリオ感染症
@@ -894,6 +1107,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 件数の推移は出典ページに記載された食中毒統計の範囲に限る。
   curriculum:
     kokushi: 医学各論 Ⅻ-2-B-⑯（腸炎ビブリオ感染症、a）
@@ -929,6 +1148,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 呼吸器の臨床像は RI の範囲に寄せ、本カードでは病原体・疫学の側面に絞った。
   curriculum:
     kokushi: 医学各論 Ⅻ-2-B-⑰（レジオネラ症、a）
@@ -937,12 +1162,15 @@
     created: '2026-10-29'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-29'
     by: claude-code
     change: 取り込み：raw/35_if_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: BA-028
   domain: BA
   subdomain: レジオネラ症
@@ -964,6 +1192,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: キノロン系・マクロライド系抗菌薬は国内承認・保険適用のある抗菌薬だが、個別薬剤の添付文書レベルの確認は行っていない。2024年の届出数（2,419例）は集計時点の異なる別資料の値のため、本カードでは IASR 特集の年別集計（2023年まで）を主に使った。
   curriculum:
     kokushi: 医学各論 Ⅻ-2-B-⑰（レジオネラ症、a）
@@ -999,6 +1233,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 薬剤耐性グラム陰性菌の治療に関する IDSA のガイダンスが存在するが、記載薬の国内承認・保険適用は未確認のため、本カードでは個別の薬剤名は扱わない。
   curriculum:
     kokushi: 医学各論 Ⅻ-2-B-⑱（緑膿菌感染症、a）
@@ -1007,12 +1247,15 @@
     created: '2026-10-29'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-29'
     by: claude-code
     change: 取り込み：raw/35_if_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: BA-030
   domain: BA
   subdomain: アシネトバクター感染症
@@ -1034,6 +1277,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: カルバペネム耐性株を含む薬剤耐性グラム陰性菌の治療に関する IDSA のガイダンスが存在するが、記載薬の国内承認・保険適用は未確認のため、本カードでは個別の薬剤名は扱わない。
   curriculum:
     kokushi: 医学各論 Ⅻ-2-B-⑲（アシネトバクター感染症、a）
@@ -1042,12 +1291,15 @@
     created: '2026-10-29'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-29'
     by: claude-code
     change: 取り込み：raw/35_if_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: BA-031
   domain: BA
   subdomain: ガス壊疽
@@ -1069,6 +1321,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 軟部感染症としての臨床像・治療の各論は SD-033・034 の範囲とし、本カードでは扱わない。source_class は出典マスターの登録どおり UNKNOWN とした。ウェルシュ菌のα毒素と筋壊死の関係を示す一次資料は照合できていない。
   curriculum:
     kokushi: 医学各論 Ⅻ-2-B-⑳（ガス壊疽、a）
@@ -1077,7 +1335,7 @@
     created: '2026-10-29'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-29'
@@ -1086,6 +1344,9 @@
   - date: '2026-11-23'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-1180 の照合結果に合わせる）。作り手（Muse）のライセンス照合 第1回（reports/license_check_01_muse.md、2026-11-23）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: BA-032
   domain: BA
   subdomain: バクテロイデス感染症
@@ -1107,6 +1368,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://journals.asm.org/non-commercial-tdm-license
+      notes: null
   uncertainty: 本文に挙げた抗菌薬の国内承認・保険適用は未確認。
   curriculum:
     kokushi: 医学各論 Ⅻ-2-B-㉒（バクテロイデス感染症、a）
@@ -1115,12 +1382,15 @@
     created: '2026-10-29'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-29'
     by: claude-code
     change: 取り込み：raw/35_if_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: BA-033
   domain: BA
   subdomain: 梅毒
@@ -1136,12 +1406,18 @@
     source: Workowski KA, Bachmann LH, Chan PA, et al. Sexually Transmitted Infections Treatment Guidelines, 2021. MMWR Recommendations and Reports. 2021;70(4):1-187.
     doi: 10.15585/mmwr.rr7004a1
     pmid: '34292926'
-    pmcid: null
+    pmcid: PMC8344968
     url: https://doi.org/10.15585/mmwr.rr7004a1
     source_license: 米国政府資料（GOV_US）
     legal_basis: B
     source_class: GOV_US
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 国内ではベンジルペニシリンベンザチン水和物（ステルイズ水性懸濁筋注）が2021年9月27日に製造販売承認され、同年11月25日に薬価収載された。適応症は「梅毒（神経梅毒を除く）」で、早期梅毒には240万単位単回筋注、後期梅毒には240万単位を週1回・計3回筋注とされ、本ガイドラインの推奨と同一用法の製剤が国内承認・保険適用されている（PMDA の添付文書・審査資料で確認）。
   curriculum:
     kokushi: 医学各論 Ⅻ-2-B-㉓（梅毒、a）
@@ -1150,12 +1426,18 @@
     created: '2026-10-29'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-29'
     by: claude-code
     change: 取り込み：raw/35_if_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC8344968 に設定（DOI 10.15585/mmwr.rr7004a1 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: BA-034
   domain: BA
   subdomain: 梅毒
@@ -1177,6 +1459,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 2024年の先天梅毒の届出数は暫定値である。
   curriculum:
     kokushi: 医学各論 Ⅻ-2-B-㉓（梅毒、a）
@@ -1212,6 +1500,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 米国のサーベイランスに基づく数値であり、日本の疫学とは異なる。軟性下疳は本カードでは扱わない。
   curriculum:
     kokushi: 医学各論 Ⅻ-2-B-㉔（ヘモフィルス感染症、b）
@@ -1220,12 +1514,15 @@
     created: '2026-10-29'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-29'
     by: claude-code
     change: 取り込み：raw/35_if_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: BA-036
   domain: BA
   subdomain: ヘモフィルス感染症
@@ -1247,6 +1544,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 髄膜炎の臨床像は NI の範囲とし、本カードでは扱わない。
   curriculum:
     kokushi: 医学各論 Ⅻ-2-B-㉔（ヘモフィルス感染症、b）
@@ -1282,6 +1585,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 国内の感染症法上の分類と近年の届出数（輸入例の割合を含む）は一次確認が未了のため、本カードでは扱わない。
   curriculum:
     kokushi: 医学各論 Ⅻ-2-B-㉕（細菌性赤痢、b）
@@ -1290,12 +1599,15 @@
     created: '2026-10-29'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-29'
     by: claude-code
     change: 取り込み：raw/35_if_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: BA-038
   domain: BA
   subdomain: コレラ
@@ -1317,6 +1629,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 国内の感染症法上の分類と近年の届出数は一次確認が未了のため、本カードでは扱わない。
   curriculum:
     kokushi: 医学各論 Ⅻ-2-B-㉖（コレラ、b）
@@ -1325,12 +1643,15 @@
     created: '2026-10-29'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-29'
     by: claude-code
     change: 取り込み：raw/35_if_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: BA-039
   domain: BA
   subdomain: 破傷風
@@ -1352,6 +1673,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 抗毒素として破傷風免疫ヒトグロブリンが国内でも治療に用いられることを公的資料で確認した。個別の抗菌薬名は本カードでは扱わない。
   curriculum:
     kokushi: 医学各論 Ⅻ-2-B-㉗（破傷風、b）
@@ -1387,6 +1714,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 年別届出数（2012〜2018年は118〜134例）は出典本文で確認した範囲であり、直近年の確定値は本カードでは扱わない。
   curriculum:
     kokushi: 医学各論 Ⅻ-2-B-㉗（破傷風、b）
@@ -1422,6 +1755,12 @@
     legal_basis: B
     source_class: GOV_US
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: ボツリヌス抗毒素の国内承認・備蓄については一次資料で確認できておらず、国内の承認・保険適用は未確認。　【承認状況の再点検 2026-10-31（作り手、PMDA・厚生労働省などの公的情報）】乾燥ボツリヌスウマ抗毒素は承認薬（承認番号22100AMX02240）であり、国の備蓄品（国有ワクチン・抗毒素）として全国の拠点に備蓄され、医療機関から都道府県への依頼で供給される体制がある（PMDA製品情報・厚生労働省資料、2026-10-31確認）。「一次資料で確認できていない」は失効
   curriculum:
     kokushi: 医学各論 Ⅻ-2-B-㉘（ボツリヌス症、b）
@@ -1430,7 +1769,7 @@
     created: '2026-10-29'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-29'
@@ -1439,6 +1778,9 @@
   - date: '2026-11-01'
     by: claude-code
     change: 提案F：uncertainty の末尾に承認状況の再点検の結果を追記（主張文は変えていない。三原の承認）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: BA-042
   domain: BA
   subdomain: ボツリヌス症
@@ -1460,6 +1802,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: ボツリヌス症は国内では4類感染症である。2017年にはハチミツを摂取した5か月乳児の死亡例があったことも出典に記載がある。
   curriculum:
     kokushi: 医学各論 Ⅻ-2-B-㉘（ボツリヌス症、b）
@@ -1495,6 +1843,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc/3.0/
+      notes: null
   uncertainty: ペニシリンG・アモキシシリンは国内承認のある抗菌薬だが、放線菌症への保険適用の範囲は未確認。
   curriculum:
     kokushi: 医学各論 Ⅻ-2-B-㉙（放線菌症、b）
@@ -1503,12 +1857,15 @@
     created: '2026-10-29'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-29'
     by: claude-code
     change: 取り込み：raw/35_if_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: BA-044
   domain: BA
   subdomain: ノカルジア症
@@ -1530,6 +1887,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 種ごとに薬剤感受性が異なるため分子同定が臨床管理に重要とされるが、その根拠とした総説（Brown-Elliott 2006）は今回の出典には含めていない。
   curriculum:
     kokushi: 医学各論 Ⅻ-2-B-㉚（ノカルジア症、b）
@@ -1538,12 +1901,15 @@
     created: '2026-10-29'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-29'
     by: claude-code
     change: 取り込み：raw/35_if_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: BA-045
   domain: BA
   subdomain: ジフテリア
@@ -1565,6 +1931,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://academic.oup.com/journals/pages/open_access/funder_policies/chorus/standard_publication_model
+      notes: null
   uncertainty: 国内では定期予防接種により患者数が減少し2000年以降は報告がないことが JIHS の疾患ページで確認できるが、本カードの主張は系統的レビューの数値に限った。
   curriculum:
     kokushi: 医学各論 Ⅻ-2-B-㉛（ジフテリア、c）
@@ -1573,12 +1945,15 @@
     created: '2026-10-29'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-29'
     by: claude-code
     change: 取り込み：raw/35_if_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: BA-046
   domain: BA
   subdomain: 淋菌感染症
@@ -1600,6 +1975,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 'unresolved：https://api.crossref.org/works/10.1016/j.jiac.2019.12.001: 再試行の上限'
   uncertainty: 出典はJAID/JSC感染症治療ガイドラインの尿道炎の部（日本語版は感染症学雑誌2018年、英語版は2021年）で、詳細なレジメンは主に男性の尿道炎と精巣上体炎を対象とし、子宮頸管炎や播種性淋菌感染症の記載は同ガイドラインの淋菌感染症の総論に基づく。薬剤について、セフトリアキソンとスペクチノマイシンは淋菌感染症に対し国内で承認され保険適用がある（同ガイドラインの記載による）。セフトリアキソンの添付文書の用法では、尿道炎、子宮頸管炎、咽頭炎、直腸炎には1g単回静脈内投与、精巣上体炎と骨盤内炎症性疾患には1gを1日1回投与する。現行の日本性感染症学会『性感染症 診断・治療ガイドライン2026』の本文とは照合できておらず、同書での確認が望ましい。
   curriculum:
     kokushi: 医学各論 Ⅷ-5-D-①（淋菌性尿道炎、a）；医学各論 Ⅻ-2-B-⑥（淋菌感染症、a）
@@ -1635,6 +2016,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（バッチ2、作り手の調査 2026-11-11）：CDC NHSN「Bloodstream Infection Event (CLABSI and non-central line-associated BSI…。現出典（IDSA 2009ガイドライン）の抄録は Europe PMC で abstractText が空であり、抄録レコードによる裏づけは使えなかった。治療期間・陽性化時間差などの IDSA 推奨の具体をそのまま載せる自由な出典（CC BY の総説等）は本調査では特定できなかったため、判定は診断解。
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: バンコマイシンは国内で承認されており、添付文書の適応菌種にメチシリン耐性コアグラーゼ陰性ブドウ球菌（MRCNS）を含み、敗血症や感染性心内膜炎などへの保険適用があることを PMDA の添付文書で確認した。出典は IDSA の2009年ガイドラインで、人工物感染としては血管内デバイスを中心に扱っており、人工関節・人工弁など他のデバイス感染の診断・治療の詳細は対象外のため主張に含めていない。なお同ガイドラインでは Staphylococcus lugdunensis は黄色ブドウ球菌と同様に扱うとしている。
   curriculum:
     kokushi: 医学各論 Ⅻ-2-B-⑤（表皮ブドウ球菌感染症、a）
@@ -1643,7 +2030,7 @@
     created: '2026-11-01'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-01'
@@ -1652,6 +2039,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（バッチ2、作り手の調査 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: BA-048
   domain: BA
   subdomain: クレブシエラ感染症
@@ -1673,6 +2063,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://journals.asm.org/non-commercial-tdm-license
+      notes: null
   uncertainty: セフタジジム・アビバクタム（ザビセフタ）は2024年6月に国内で製造販売承認され、カルバペネム耐性腸内細菌目細菌による感染症に用いられるが、メタロ-β-ラクタマーゼ産生株には有効でなく、国内で最も多い IMP 型の産生株ではアズトレオナムとの併用が推奨されていることを厚生労働省の通知で確認した。コリスチンとチゲサイクリンも国内で承認されているが、多剤耐性菌による感染症への使用には適正使用上の制約がある。過毒力株の治療には対照試験がなく、治療の考え方は出典の総説が示す経験的な原則に拠った。
   curriculum:
     kokushi: 医学各論 Ⅻ-2-B-⑭（クレブシエラ感染症、a）
@@ -1681,12 +2077,15 @@
     created: '2026-11-01'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-01'
     by: claude-code
     change: 取り込み：raw/66_brushup_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: BA-049
   domain: BA
   subdomain: セラチア感染症
@@ -1708,6 +2107,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://journals.asm.org/non-commercial-tdm-license
+      notes: null
   uncertainty: 薬剤の国内承認：ピペラシリン・タゾバクタム、フルオロキノロン系薬（シプロフロキサシン、レボフロキサシン）、アミノグリコシド系薬（アミカシンなど）、カルバペネム系薬（メロペネム、イミペネム・シラスタチン）はいずれも国内承認薬である。コリスチン（コリスチンメタンスルホン酸ナトリウム、販売名オルドレブ）は2015年に国内承認されたが、セラチア属は添付文書上も抗菌活性を示さない菌種とされており、本菌感染症の治療薬にはならない。
   curriculum:
     kokushi: 医学各論 Ⅻ-2-B-⑮（セラチア感染症、a）
@@ -1716,12 +2121,15 @@
     created: '2026-11-01'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-01'
     by: claude-code
     change: 取り込み：raw/66_brushup_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: BA-050
   domain: BA
   subdomain: 緑膿菌感染症
@@ -1743,6 +2151,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 依頼表で臨床像に挙げられた悪性外耳道炎は本出典では扱われておらず、本カードには含めていない。薬剤の国内承認：ピペラシリン・タゾバクタム、セフタジジム、セフエピム、イミペネム・シラスタチン、メロペネム、シプロフロキサシン、レボフロキサシン、アズトレオナム、アミノグリコシド系薬（トブラマイシン、アミカシンなど）はいずれも国内承認薬である。セフトロザン・タゾバクタム（販売名ザバクサ）は2019年に国内承認され、適応菌種に緑膿菌を含む。セフタジジム・アビバクタム（販売名ザビセフタ）は2024年6月に国内承認された（カルバペネム耐性菌感染症を中心に適正使用を求める通知がある）。コリスチン（販売名オルドレブ）は2015年に国内承認され適応菌種に緑膿菌を含むが、他の抗菌薬に耐性を示した菌株に限られる。
   curriculum:
     kokushi: 医学各論 Ⅻ-2-B-⑱（緑膿菌感染症、a）
@@ -1751,12 +2165,15 @@
     created: '2026-11-01'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-01'
     by: claude-code
     change: 取り込み：raw/66_brushup_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: BA-051
   domain: BA
   subdomain: アシネトバクター感染症
@@ -1778,6 +2195,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://journals.asm.org/non-commercial-tdm-license
+      notes: null
   uncertainty: 本出典は2017年の総説であり、スルバクタム・デュロバクタムなどの新しい配合剤は扱われていない。薬剤の国内承認：メロペネム、イミペネム・シラスタチン、ミノサイクリンは国内承認薬である。スルバクタムは国内ではアンピシリンとの配合剤（販売名ユナシン-Sなど）として承認されているが、適応菌種にアシネトバクター属は含まれず、本菌感染症への使用は適応外となる。コリスチン（販売名オルドレブ）は2015年に国内承認され、適応菌種にアシネトバクター属を含むが、他の抗菌薬に耐性を示した菌株に限られる。チゲサイクリン（販売名タイガシル）は2012年に国内承認され、適応菌種にアシネトバクター属を含むが、他の抗菌薬に耐性を示した菌株に限られ、適応症は深在性皮膚感染症や腹腔内感染症などである。
   curriculum:
     kokushi: 医学各論 Ⅻ-2-B-⑲（アシネトバクター感染症、a）
@@ -1786,12 +2209,15 @@
     created: '2026-11-01'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-01'
     by: claude-code
     change: 取り込み：raw/66_brushup_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: BA-052
   domain: BA
   subdomain: ガス壊疽
@@ -1813,6 +2239,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 臨床像・治療は SD-034 が担うため本カードでは扱わない（登録時の決定による）。検査所見として収載したのは病変組織の顕微鏡所見の範囲であり、創部滲出液のグラム染色や培養などの細菌学的検査所見は本出典では扱われていない。出典の PMC 収載版は著者原稿で、版元版は Future Microbiology 誌の掲載版である。
   curriculum:
     kokushi: 医学各論 Ⅻ-2-B-⑳（ガス壊疽、a）
@@ -1821,9 +2253,12 @@
     created: '2026-11-01'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-01'
     by: claude-code
     change: 取り込み：raw/66_brushup_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）

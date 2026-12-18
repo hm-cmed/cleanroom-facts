@@ -19,6 +19,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: SRC-7082（日本赤十字社の応急手当の解説。直接圧迫止血が最も基本的で確実な方法であること、骨折は疑わしければ骨折として手当てし患部を固定すること、固定後は保温し末梢を観察できるようにすること）、SRC-7071（Boyd ら 2009。固定の前後に皮膚と神経血管の状態を評価すること）、NT-001（一次救命処置は既存カードを参照）、EV-016（生命を脅かす外出血のコントロールは既存カードを参照）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 3点で一致を確認（検証メモ参照）。SRC-5864（JRC蘇生ガイドライン2025）は書籍で本文を読めないため点に数えず、本カードでは使っていない。ショックへの対応は、本文を読めた資料では「保温と観察」の範囲までしか一致を確認できなかったため、主張には体位や輸液などの具体策を含めていない（未解決事項参照）。
   curriculum:
     kokushi: 柔道整復師国試2022 柔道整復理論 総論11 初期の施術
@@ -54,6 +60,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-6200（出題基準2022年版 柔道整復理論（総論）2 運動器損傷の診察。計測が診察の項目に含まれる）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 出典内の位置：関節可動域表示ならびに測定法（2022年4月改訂）の I（原則）：2 基本肢位、4 関節可動域の測定方法（原則として他動運動による測定値を表記すること、角度計と5度刻みの測定、基本軸・移動軸）、5 測定値の表示（基本肢位を0度とすること、自動運動の測定値の併記方法、異なる肢位や特記事項の併記）。本文は公表された全文で確認した（2026-12-07）。主出典が公的な測定法の文書であるため3点確認は要しない。記録の進め方については、出題基準2022年版で計測が運動器損傷の診察の項目に含まれることで補った。各関節の参考可動域の数値は本カードには書いていない。
   curriculum:
     kokushi: 柔道整復師国試2022 柔道整復理論（総論）2 運動器損傷の診察
@@ -89,6 +101,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: SRC-7840（Tawa ら 2017。神経学的診察は感覚・運動・腱反射・神経伸張の各要素からなることの系統的レビュー）、SRC-7841（Bulutluöz ら 2025。外傷性末梢神経損傷の評価で筋力低下と感覚消失を記録し、筋電図所見を身体診察と統合すること）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0
+      notes: null
   uncertainty: 3点で一致を確認（検証メモ参照）。保留中の JD-002（施術前の確認）とは重ならないよう、本カードは神経の確認の手技（感覚・運動・反射の確かめ方と記録）に絞った。各検査の感度・特異度の数値は資料間で対象疾患が異なるため、3点で一致した数値として主張に入れていない。Tinel 徴候などの個別の誘発テストは、本文を読めた資料のうち複数で同じ手順を確認できなかったため主張に入れていない。
   curriculum:
     kokushi: 柔道整復師国試2022 柔道整復理論（総論）2 運動器損傷の診察
@@ -97,12 +115,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/JT3_judo_therapy.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: JD-008
   domain: JD
   subdomain: 疼痛の評価と記録
@@ -124,6 +145,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-7843（Safikhani ら 2018。成人の疼痛測定では NRS・VAS・VRS が単項目の尺度として使われ、11段階の NRS が最も推奨されることの文献レビュー）、SRC-7844（Baamer ら 2022。VAS・NRS など一次元の疼痛評価ツールの測定特性と、機能への妨げを測るツールの位置づけの系統的レビュー）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.springer.com/tdm
+      notes: null
   uncertainty: 3点で一致を確認（検証メモ参照）。NRS の 0〜10 の定義と VAS・VRS の形式は3点で一致した。変化を「臨床的に意味がある」とする割合などの数値は、資料ごとに急性痛か慢性痛かで前提が異なるため、3点で一致した数値として主張に入れていない。顔の表情で示すフェイススケールは、本文を読めた資料では小児・術後など対象が限られ、損傷の診察一般の3点には届かなかったため主張に入れていない。
   curriculum:
     kokushi: 柔道整復師国試2022 柔道整復理論（総論）2 運動器損傷の診察
@@ -132,12 +159,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/JT3_judo_therapy.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: JD-001
   domain: JD
   subdomain: 診察
@@ -159,6 +189,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-8413（Vomer RP 2nd ら 2023。病歴聴取を診察の出発点とし、視診・触診・可動域・筋力・機能・歩行・特殊テストの順に進める）、SRC-6216（国家試験 第33回 午後 問24。損傷の身体診察は視診から始める）、SRC-6213（国家試験 第29回 午後 問24。面接で得る情報は主観的情報、身体診察で得る情報は客観的情報）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 3点で一致を確認：Alazzawi ら（World J Orthop、2017、SRC-8412）の病歴聴取の節と臨床診察の節（病歴聴取の後に視診・触診・運動の順で進める）、Vomer ら（Cureus、2023、SRC-8413）の股関節診察の手順、国家試験（第33回 午後 問24、第29回 午後 問24）の3点で一致を確かめた。第33回の採点上の取扱いは午前 問39のみ、第29回は午後 問38のみで、本カードの問題はいずれも対象外。もとのカードにあった全身の観察を独立した段階とすること、計測を独立した段階とすること、所見を適否の判断と治療計画につなげることは、部位が限定された2論文では一般論として確認できず、主張に入れていない。Alazzawi らは足・足関節、Vomer らは股関節の遠隔診療が対象であり、部位が限られる点に留意する。
   curriculum:
     kokushi: 柔道整復師国試2022 柔道整復理論 総論3 診察の基本
@@ -167,12 +203,15 @@
     created: '2026-12-08'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-08'
     by: claude-code
     change: 取り込み：raw/HOLD1a_judo_ingest.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: JD-002
   domain: JD
   subdomain: 診察
@@ -194,6 +233,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-7044（Taylor RM ら 2012。神経血管の反復評価と、疼痛・知覚異常・麻痺・脈なし・蒼白の徴候）、SRC-7043（Aleisawi H ら 2021。整復・固定の後に脈拍を確認し、神経血管の評価を繰り返す）、SRC-1962（Kobayashi L ら 2020、末梢血管損傷の診療ガイドライン。血管損傷の硬徴候と直ちに確定治療へ進む方針）、SRC-6206（保険発第57号通知 第五の1の(6)。神経障害や臓器出血の疑いがあるときは必ず医師の診療を受けさせる）、SRC-6212（国家試験 第28回 午後 問106・問67。区画症候群の徴候）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: true
+      license_from_crossref: null
+      notes: null
   uncertainty: 3点で一致を確認：固定前の皮膚と神経血管の評価と固定後の再評価は、Boyd ら（Am Fam Physician、2009、SRC-7071）の固定前の評価と合併症の節、Taylor ら（Curr Rev Musculoskelet Med、2012、SRC-7044）の反復評価の記述、Aleisawi ら（Cureus、2021、SRC-7043）の症例2の3点で一致を確かめた。医師の診察へ直ちにつなげる所見については、末梢血管損傷ガイドライン（SRC-1962）の硬徴候の定義、保険発第57号通知（SRC-6206）第五の1の(6)（神経障害や臓器出血の疑いがあるときは必ず医師の診療を受けさせる）、Taylor らの区画症候群の徴候の記述で一致を確かめた。第28回の採点上の取扱いは午前 問109のみで、本カードの問題は対象外。もとのカードにあった臓器損傷の確認は通知の1点のみ、全身状態の確認と適否の判断は手順を示す資料がなく、主張の列挙には含めていない（臓器出血の疑いがあるとき医師の診察を受けさせることは通知にある）。
   curriculum:
     kokushi: 柔道整復師国試2022 柔道整復理論 総論3 診察の基本
@@ -202,12 +247,15 @@
     created: '2026-12-08'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-08'
     by: claude-code
     change: 取り込み：raw/HOLD1a_judo_ingest.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: JD-003
   domain: JD
   subdomain: 診察
@@ -229,6 +277,12 @@
     legal_basis: C
     source_class: GOV_JP
     corroboration: SRC-6216（国家試験 第33回 午前 問1。インフォームド・コンセントは説明と同意と訳される）、SRC-6211（国家試験 第27回 午後 問1。患者の権利に知る権利と自己決定権が含まれる）、SRC-8414（Masaki S ら 2014。「説明と同意」がインフォームド・コンセントの日本語訳であり、選択肢を含む説明が求められることを裁判例の検討から述べる）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 3点で一致を確認：医療法第1条の4第2項の現行条文（適切な説明を行い、医療を受ける者の理解を得るよう努めなければならない）、国家試験（第33回 午前 問1、第27回 午後 問1）、Masaki ら（BMC Med Ethics、2014、SRC-8414）の3点で一致を確かめた。第33回の採点上の取扱いは午前 問39のみ、第27回は午前 問12・午後 問43・問50で、本カードの問題はいずれも対象外。条文は努力義務の形であり、説明と理解を得ることを求めるもので、同意そのものを直接の文言とはしていない。柔道整復師が「その他の医療の担い手」に含まれることは条文の文言からの解釈である。Masaki らは、日本ではインフォームド・コンセントに関する法的な規範が明確でない面があることも指摘している。もとのカードにあった説明の項目（損傷や疾患の状態、経過の見通し、応急的治療の必要性、治療法）は、出題基準の細目に由来し、論文・公的資料の独立した裏づけがそろわなかったため主張に入れていない。
   curriculum:
     kokushi: 柔道整復師国試2022 柔道整復理論 総論2 医療と倫理
@@ -264,6 +318,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: SRC-8415（厚生労働省通知「柔道整復師の施術に係る療養費について」平成11年10月20日 保発第144号・老発第682号、第三章一七・一八。受領委任に係る施術録を区別して作成し必要な事項を記載して施術完結の日から5年間保存すること、医師の同意を得て行った施術はその旨を施術録に記載すること）、SRC-6211（国家試験 第27回 午後 問70。施術録の5年間の保管）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 3点で一致を確認：保険発第57号通知（SRC-6206）の第六と別添（患者ごとに施術録を作成すること、負傷の状況・程度・症状、負傷名、施術の内容・経過、施術所見の記載、療養費請求の根拠であること、5年間の保管）、協定・受領委任の取扱規程を収載する厚生労働省通知（平成11年10月20日、SRC-8415）の第三章一七・一八、国家試験 第27回 午後 問70の3点で一致を確かめた。第27回の採点上の取扱いは午前 問12・午後 問43・問50で、本カードの問題は対象外。記載項目の一覧そのものは SRC-6206 の別添に由来し、SRC-8415 は項目の一覧を含まない（区別作成・必要事項の記載・5年保存・医師同意の記載を定める）。もとのカードにあった「評価は目的と時期を定めて、負傷の経過と治療の過程で行う」という部分は、出題基準の細目に由来し、論文・公的資料の裏づけがなかったため主張に入れていない。SOAP の A は評価を指すことは国家試験 第32回 午後 問70（SRC-6215）で確認できるが、記録形式の一般論としては国試の1点のみであり、主張には含めていない。SRC-6206 の最終改正の日付（令和8年6月1日）は、今回開いた厚生労働省の法令データベースのテキストでは直接確認できなかった（未解決事項参照）。
   curriculum:
     kokushi: 柔道整復師国試2022 柔道整復理論 総論10 評価・施術録
@@ -299,6 +359,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-8609（Sapkota B、2022。地域薬局での記録に同じ4要素の SOAP を用いる研究）、SRC-8600（国家試験 第34回 午後 問68。O が客観的情報を指すこと）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: true
+      license_from_crossref: null
+      notes: null
   uncertainty: Lenert（2017、SRC-8608）は SOAP を主観的・客観的・評価・計画の枠組みとして概説し、主観的情報は患者の経験に由来する情報、評価は主観と客観の統合による判断と述べる。A が評価を指すことは国家試験 第32回 午後 問70でも確認できる（JD-004 の uncertainty 参照）。第34回 午後 問68の採点上の取扱いはない。
   curriculum:
     kokushi: 柔道整復師国試2022 柔道整復理論 総論10 評価・施術録
@@ -307,9 +373,12 @@
     created: '2026-12-08'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-08'
     by: claude-code
     change: 取り込み：raw/KQ1a_exam_facts_ingest.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）

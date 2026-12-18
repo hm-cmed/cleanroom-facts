@@ -19,6 +19,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc/4.0/
+      notes: null
   uncertainty: 数値は韓国の単施設の後方視的検討に基づく値で、日本の疫学データではない。
   curriculum:
     core_curriculum: 'PS-02-16-05 (id: JkxnuTo)'
@@ -27,7 +33,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -36,6 +42,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-1341 の区分の訂正にあわせて provenance.source_class を UNKNOWN から RESTRICTED にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: OT-002
   domain: OT
   subdomain: 外耳疾患
@@ -57,6 +66,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 発症頻度の具体的な数値は出典の抄録・本文で確認した範囲に含まれないため記載していない。
   curriculum:
     core_curriculum: 'PS-02-16-05 (id: JkxnuTo)'
@@ -65,12 +80,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/26_ds_d.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: OT-003
   domain: OT
   subdomain: 外耳疾患
@@ -92,6 +110,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 回復率の数値は一次研究（Murakamiらの後方視的解析）の結果を本総説がまとめたもの。抗ウイルス薬・副腎皮質ステロイドの国内承認・保険適用は未確認。
   curriculum:
     core_curriculum: 'PS-02-16-05 (id: JkxnuTo)'
@@ -100,12 +124,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/26_ds_d.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: OT-004
   domain: OT
   subdomain: 外耳疾患
@@ -127,6 +154,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: 出典ガイドラインの推奨はびまん性外耳炎を対象としたもので、耳せつそのものを対象とした推奨ではない。耳せつ特有の治療（切開排膿の適応など）は出典の範囲外。点耳薬・抗菌薬の国内承認・保険適用の個別確認は未実施。
   curriculum:
     core_curriculum: 'PS-02-16-05 (id: JkxnuTo)；TBL-01-00-502 (id: JlvnmO8)'
@@ -135,7 +168,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -144,6 +177,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-1343 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: OT-005
   domain: OT
   subdomain: 外耳疾患
@@ -165,6 +201,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: 出典は米国の診療ガイドラインで、日本の診療実態との差異は確認していない。
   curriculum:
     core_curriculum: 'PS-02-16-05 (id: JkxnuTo)'
@@ -173,7 +215,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -182,6 +224,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-1344 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: OT-006
   domain: OT
   subdomain: 外耳疾患
@@ -203,6 +248,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0/deed.de
+      notes: null
   uncertainty: 出典はドイツ語の総説（英語抄録）で、内容は英語抄録で確認した範囲に基づく。抗菌薬の国内承認・保険適用は未確認。
   curriculum:
     core_curriculum: 'PS-02-16-05 (id: JkxnuTo)；TBL-01-00-502 (id: JlvnmO8)'
@@ -211,12 +262,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/26_ds_d.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: OT-007
   domain: OT
   subdomain: 外耳疾患
@@ -238,6 +292,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 数値は日本の単施設の後方視的検討に基づく値。化学療法の個別のレジメンは出典の範囲外で、薬剤の国内承認・保険適用は未確認。
   curriculum:
     core_curriculum: 'PS-02-16-05 (id: JkxnuTo)'
@@ -246,7 +306,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -255,6 +315,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-1346 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: OT-008
   domain: OT
   subdomain: 中耳疾患
@@ -276,6 +339,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 割合は海外の症例集積と文献レビューの統合値。ステロイドの国内承認・保険適用は未確認（鼓膜炎への適応を含む）。
   curriculum:
     core_curriculum: 'PS-02-16-05 (id: JkxnuTo)；TBL-01-00-503 (id: JlvnmPI)'
@@ -284,7 +353,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -293,6 +362,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-1347 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: OT-009
   domain: OT
   subdomain: 中耳疾患
@@ -314,6 +386,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: 内容確認はガイドライン英語版の抄録に基づく。重症度分類の個別の判定項目の詳細は抄録の範囲外。
   curriculum:
     core_curriculum: 'PS-02-16-05 (id: JkxnuTo)；TBL-01-00-501 (id: JlvnmO0)'
@@ -322,12 +400,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/26_ds_d.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: OT-010
   domain: OT
   subdomain: 中耳疾患
@@ -349,6 +430,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: 内容確認はガイドライン英語版の抄録に基づき、個別の抗菌薬名や投与量は抄録に含まれないため記載していない。薬剤の国内承認・保険適用の個別確認は未実施。
   curriculum:
     core_curriculum: 'PS-02-16-05 (id: JkxnuTo)；TBL-01-00-501 (id: JlvnmO0)'
@@ -357,12 +444,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/26_ds_d.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: OT-011
   domain: OT
   subdomain: 中耳疾患
@@ -384,6 +474,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: 出典は米国の診療ガイドラインで、日本のガイドラインとの推奨の差異は確認していない。挙げられた薬剤の国内承認・保険適用は未確認。
   curriculum:
     core_curriculum: 'PS-02-16-05 (id: JkxnuTo)；TBL-01-00-501 (id: JlvnmO0)'
@@ -392,7 +488,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -401,6 +497,9 @@
   - date: '2026-11-23'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-1349 の照合結果に合わせる）。作り手（Muse）のライセンス照合 第1回（reports/license_check_01_muse.md、2026-11-23）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: OT-012
   domain: OT
   subdomain: 中耳疾患
@@ -422,6 +521,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 出典は2004年のWHOモノグラフで、現在の各国の診療実態と異なる可能性がある。点耳キノロン薬の国内承認・保険適用は未確認。　【承認状況の再点検 2026-10-31（作り手、PMDA・厚生労働省などの公的情報）】点耳キノロン製剤（オフロキサシン点耳液等）は外耳炎・中耳炎の適応で承認され、保険適用がある（各添付文書の効能・効果）。
   curriculum:
     core_curriculum: 'PS-02-16-05 (id: JkxnuTo)；TBL-01-00-501 (id: JlvnmO0)'
@@ -463,6 +568,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 分類と症状は国際コンセンサス声明の全文で確認した。各亜型の治療の詳細は出典（定義・分類・臨床像・診断に関する声明）の範囲外。
   curriculum:
     core_curriculum: 'PS-02-16-05 (id: JkxnuTo)'
@@ -471,12 +582,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/26_ds_d.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: OT-014
   domain: OT
   subdomain: 中耳疾患
@@ -498,6 +612,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: 診断基準の個別の判定項目は出典の抄録の範囲外で記載していない。ステロイド・生物学的製剤の国内承認・保険適用は未確認（好酸球性中耳炎への適応を含む）。
   curriculum:
     core_curriculum: 'PS-02-16-05 (id: JkxnuTo)；TBL-01-00-501 (id: JlvnmO0)'
@@ -506,7 +626,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -515,6 +635,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-1352 の区分の訂正にあわせて provenance.source_class を UNKNOWN から RESTRICTED にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: OT-015
   domain: OT
   subdomain: 中耳疾患
@@ -536,6 +659,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 出典は2004年のWHOモノグラフで、真珠腫の記載は慢性化膿性中耳炎の文脈に基づく。現在の国際的な分類・病期（EAONO/JOS分類など）の詳細は出典の範囲外。本カードで触れた抗菌薬の個別薬剤の国内承認・保険適用は未確認。
   curriculum:
     core_curriculum: 'PS-02-16-05 (id: JkxnuTo)；TBL-01-00-501 (id: JlvnmO0)'
@@ -574,6 +703,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc/4.0/
+      notes: null
   uncertainty: 数値は系統的レビュー11件を統合したアンブレラレビューに基づく。薬剤（フッ化ナトリウム、ビスホスホネート）の国内承認・保険適用は未確認。
   curriculum:
     core_curriculum: 'PS-02-16-05 (id: JkxnuTo)；TBL-01-00-503 (id: JlvnmPI)'
@@ -582,12 +717,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/26_ds_d.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: OT-017
   domain: OT
   subdomain: 難聴
@@ -609,6 +747,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 有病率の数値と診断基準は海外の総説・指針に基づく。日本の労働衛生上の基準値とは別である。
   curriculum:
     core_curriculum: 'PS-02-16-05 (id: JkxnuTo)；TBL-01-00-503 (id: JlvnmPI)'
@@ -617,12 +761,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/26_ds_d.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: OT-018
   domain: OT
   subdomain: 難聴
@@ -644,6 +791,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc/4.0/
+      notes: null
   uncertainty: 出典は総説で、個別の薬剤ごとの聴器毒性の頻度や程度の数値は含まれない。個別薬剤の国内承認・保険適用は未確認。
   curriculum:
     core_curriculum: 'PS-02-16-05 (id: JkxnuTo)；TBL-01-00-503 (id: JlvnmPI)'
@@ -652,12 +805,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/26_ds_d.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: OT-019
   domain: OT
   subdomain: 難聴
@@ -679,6 +835,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 有病率の具体的数値や聴力像の特徴（高音域から始まる両側性の低下など）は、本カードで確認した出典抄録の範囲に含まれないため記載していない。
   curriculum:
     core_curriculum: 'PS-02-16-05 (id: JkxnuTo)；TBL-01-00-503 (id: JlvnmPI)'
@@ -687,7 +849,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -696,6 +858,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-1387 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: OT-020
   domain: OT
   subdomain: 難聴
@@ -717,6 +882,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: 発症頻度は米国の値。重症度やめまいの有無などの個別の予後因子は、出典の抄録で確認した範囲に含まれないため記載していない（ガイドライン本文での確認が望ましい）。
   curriculum:
     core_curriculum: 'PS-02-16-05 (id: JkxnuTo)；TBL-01-00-503 (id: JlvnmPI)'
@@ -725,7 +896,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -734,6 +905,9 @@
   - date: '2026-11-23'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-1355 の照合結果に合わせる）。作り手（Muse）のライセンス照合 第1回（reports/license_check_01_muse.md、2026-11-23）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: OT-021
   domain: OT
   subdomain: 難聴
@@ -755,6 +929,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: 出典は米国の診療ガイドラインで、日本の突発性難聴の診断基準・治療実態との差異は確認していない。ステロイドなどの国内承認・保険適用は未確認（突発性難聴への適応を含む）。　【承認状況の再点検 2026-10-31（作り手、PMDA・厚生労働省などの公的情報）】ステロイド製剤自体は承認薬であり「未確認」は解消できる。ただし突発性難聴への適応は添付文書の効能・効果に含まれず、その使用は適応外の位置づけが続く
   curriculum:
     core_curriculum: 'PS-02-16-05 (id: JkxnuTo)；TBL-01-00-503 (id: JlvnmPI)'
@@ -763,7 +943,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -775,6 +955,9 @@
   - date: '2026-11-23'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-1355 の照合結果に合わせる）。作り手（Muse）のライセンス照合 第1回（reports/license_check_01_muse.md、2026-11-23）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: OT-022
   domain: OT
   subdomain: 難聴
@@ -796,6 +979,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 出典は2004年のWHOモノグラフで、内耳炎の記載は慢性化膿性中耳炎の合併症としての文脈に基づく。ウイルス性内耳炎など他の原因による内耳炎の詳細は含まれない。抗菌薬の国内承認・保険適用は未確認。
   curriculum:
     core_curriculum: 'PS-02-16-05 (id: JkxnuTo)；TBL-01-00-501 (id: JlvnmO0)'
@@ -834,6 +1023,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 音圧の数値は海外の総説が引用する各国の規制・知見に基づく。日本の規制値とは別である。
   curriculum:
     core_curriculum: 'PS-02-16-05 (id: JkxnuTo)；TBL-01-00-503 (id: JlvnmPI)'
@@ -842,12 +1037,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/26_ds_d.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: OT-024
   domain: OT
   subdomain: 難聴
@@ -869,6 +1067,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 出典は米国の総説で、日本の新生児聴覚スクリーニング制度の実施状況や時期目標は出典の範囲外のため記載していない。
   curriculum:
     core_curriculum: 'PS-02-16-05 (id: JkxnuTo)；TBL-01-00-504 (id: JlvnmPM)'
@@ -877,7 +1081,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -886,6 +1090,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-1388 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: OT-025
   domain: OT
   subdomain: 難聴
@@ -907,6 +1114,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.springernature.com/gp/researchers/text-and-data-mining
+      notes: null
   uncertainty: ムンプスなど出生後に発症するウイルス性難聴の頻度や経過は、本総説の抄録では確認できなかったため含めていない。CMV 感染が先天性難聴に占める割合の具体的数値も抄録では確認できなかった。
   curriculum:
     core_curriculum: 'PS-02-16-05 (id: JkxnuTo)'
@@ -915,7 +1128,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -924,6 +1137,9 @@
   - date: '2026-11-23'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-1356 の照合結果に合わせる）。作り手（Muse）のライセンス照合 第1回（reports/license_check_01_muse.md、2026-11-23）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: OT-026
   domain: OT
   subdomain: 難聴
@@ -945,6 +1161,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.springernature.com/gp/researchers/text-and-data-mining
+      notes: null
   uncertainty: GJB2 をはじめとする個別の原因遺伝子の頻度（日本人集団における頻度を含む）は、本総説の抄録では確認できなかったため含めていない。
   curriculum:
     core_curriculum: 'PS-02-16-05 (id: JkxnuTo)'
@@ -953,7 +1175,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -962,6 +1184,9 @@
   - date: '2026-11-23'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-1356 の照合結果に合わせる）。作り手（Muse）のライセンス照合 第1回（reports/license_check_01_muse.md、2026-11-23）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: OT-027
   domain: OT
   subdomain: 難聴
@@ -983,6 +1208,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 日本の外リンパ瘻診断基準（Cochlin-tomoprotein 検出を含む）の詳細は、本総説の抄録では確認できなかったため含めていない。特発性例の診断には長年の議論があることが抄録に明記されている。
   curriculum:
     core_curriculum: 'PS-02-16-05 (id: JkxnuTo)'
@@ -991,12 +1222,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/26_ds_d.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: OT-028
   domain: OT
   subdomain: 難聴
@@ -1018,6 +1252,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 頻度や好発年齢などの具体的数値は、本総説の抄録では確認できなかったため含めていない。個別の検査所見の判定基準も抄録の範囲を超えるため含めていない。
   curriculum:
     core_curriculum: 'PS-02-16-05 (id: JkxnuTo)'
@@ -1026,7 +1266,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1035,6 +1275,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-1358 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: OT-029
   domain: OT
   subdomain: めまい・平衡障害
@@ -1056,6 +1299,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: 日本の診断基準（厚生労働省研究班の基準）との相違は、本ガイドラインでは確認していない。probable Ménière 病の発作持続時間（最大24時間）は出版社ページの推奨文で確認した。
   curriculum:
     core_curriculum: 'PS-02-16-05 (id: JkxnuTo)；TBL-01-00-507 (id: JlvnmPo)'
@@ -1064,12 +1313,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/26_ds_d.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: OT-030
   domain: OT
   subdomain: めまい・平衡障害
@@ -1091,6 +1343,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: ベタヒスチンおよび利尿薬の国内承認・保険適用の状況は、本調査では個別に確認できなかったため未確認である。維持療法の推奨はガイドラインで Option（選択肢）の位置づけであり、鼓室内投与や外科治療の推奨の詳細は抄録・推奨文の確認範囲を超えるため含めていない。
   curriculum:
     core_curriculum: 'PS-02-16-05 (id: JkxnuTo)；TBL-01-00-507 (id: JlvnmPo)'
@@ -1099,12 +1357,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/26_ds_d.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: OT-031
   domain: OT
   subdomain: めまい・平衡障害
@@ -1126,6 +1387,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: 水平半規管型に対する仰臥位ロールテストなどの詳細は抄録に含まれるが、再発率などの具体的数値は抄録では確認できなかったため含めていない。
   curriculum:
     core_curriculum: 'PS-02-16-05 (id: JkxnuTo)；TBL-01-00-506 (id: JlvnmPg)'
@@ -1134,12 +1401,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/26_ds_d.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: OT-032
   domain: OT
   subdomain: めまい・平衡障害
@@ -1161,6 +1431,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 数値はいずれも抄録に記載されたメタ解析の結果である。ステロイド製剤の国内承認・保険適用（前庭神経炎に対する適応）の状況は、本調査では個別に確認できなかったため未確認である。前庭神経炎の臨床像そのもの（持続性めまい、頭部衝撃試験など）は本資料の対象外であり含めていない。
   curriculum:
     core_curriculum: 'PS-02-16-05 (id: JkxnuTo)；TBL-01-00-508 (id: JlvnmPs)'
@@ -1169,7 +1445,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1178,6 +1454,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-1361 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: OT-033
   domain: OT
   subdomain: めまい・平衡障害
@@ -1199,6 +1478,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.karger.com/Services/SiteLicenses
+      notes: null
   uncertainty: ゲンタマイシンをはじめとする個別薬剤の国内承認・保険適用の状況は、本調査では個別に確認できなかったため未確認である。前庭毒性の発症頻度や、1日1回投与と複数回投与での差などの具体的数値は抄録では確認できなかったため含めていない。シスプラチン等の他の耳毒性薬物は本資料の対象外である。
   curriculum:
     core_curriculum: 'PS-02-16-05 (id: JkxnuTo)'
@@ -1207,7 +1492,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1216,6 +1501,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-1362 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: OT-034
   domain: OT
   subdomain: めまい・平衡障害
@@ -1237,6 +1525,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: 薬物療法の具体的な有効性の数値は、本総説の抄録では確認できなかったため含めていない。感受性に関わる遺伝的要因の詳細も抄録の範囲を超えるため含めていない。
   curriculum:
     core_curriculum: 'PS-02-16-05 (id: JkxnuTo)；TBL-01-00-505 (id: JlvnmPc)'
@@ -1245,7 +1539,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1254,6 +1548,9 @@
   - date: '2026-11-23'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-1363 の照合結果に合わせる）。作り手（Muse）のライセンス照合 第1回（reports/license_check_01_muse.md、2026-11-23）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: OT-035
   domain: OT
   subdomain: 脳神経疾患
@@ -1275,6 +1572,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: Ramsay Hunt 症候群や Lyme 病など個別の鑑別疾患の頻度、House-Brackmann 分類による重症度評価の詳細は、本ガイドラインの抄録では確認できなかったため含めていない。
   curriculum:
     core_curriculum: 'PS-02-16-05 (id: JkxnuTo)'
@@ -1283,12 +1586,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/26_ds_d.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: OT-036
   domain: OT
   subdomain: 脳神経疾患
@@ -1310,6 +1616,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: ステロイド製剤および抗ウイルス薬の国内承認・保険適用（Bell 麻痺に対する適応）の状況は、本調査では個別に確認できなかったため未確認である。用量・投与期間の詳細は抄録では確認できなかったため含めていない。
   curriculum:
     core_curriculum: 'PS-02-16-05 (id: JkxnuTo)'
@@ -1318,12 +1630,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/26_ds_d.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: OT-037
   domain: OT
   subdomain: 脳神経疾患
@@ -1345,6 +1660,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: カルバマゼピンおよびオクスカルバゼピンの国内承認・保険適用（三叉神経痛に対する適応）の状況は、本調査では個別に確認できなかったため未確認である。各薬剤の有効率や微小血管減圧術の成績などの具体的数値は抄録では確認できなかったため含めていない。急性増悪時にはホスフェニトインまたはリドカインの静脈内投与が用いられうることが抄録に記載されている。
   curriculum:
     core_curriculum: 'PS-02-16-05 (id: JkxnuTo)'
@@ -1353,7 +1674,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1362,6 +1683,9 @@
   - date: '2026-10-29'
     by: claude-code
     change: 分野をまたぐ項目：出題基準の番号 Ⅸ-5-C-① を足した（医学各論 Ⅲ-8-C-②（三叉神経痛、a） → 医学各論 Ⅲ-8-C-②（三叉神経痛、a）；医学各論 Ⅸ-5-C-①（三叉神経痛、a））。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: OT-038
   domain: OT
   subdomain: 脳神経疾患
@@ -1383,6 +1707,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc/3.0/
+      notes: null
   uncertainty: 原因疾患（内頸動脈解離、肺尖部腫瘍など）の部位別の頻度や、薬理学的検査に用いる点眼薬の詳細は、本総説の抄録では確認できなかったため含めていない。
   curriculum:
     core_curriculum: 'PS-02-16-05 (id: JkxnuTo)'
@@ -1391,7 +1721,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1400,6 +1730,9 @@
   - date: '2026-11-01'
     by: claude-code
     change: 出典番号を SRC-1366 から SRC-1277 に付け替え（同じ文献の重複番号の整理。小さい番号を正とする。N1、三原の承認）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: OT-039
   domain: OT
   subdomain: 脳神経疾患
@@ -1421,6 +1754,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.springernature.com/gp/researchers/text-and-data-mining
+      notes: null
   uncertainty: 数値はいずれも抄録に記載された集積結果である。本資料は第IX〜XII脳神経の合併麻痺の症例集積であり、舌下神経単独麻痺に限った原因別頻度や、舌の偏位・萎縮などの個別所見は確認できなかったため含めていない。
   curriculum:
     core_curriculum: 'PS-02-16-05 (id: JkxnuTo)'
@@ -1429,7 +1768,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1438,6 +1777,9 @@
   - date: '2026-11-23'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-1367 の照合結果に合わせる）。作り手（Muse）のライセンス照合 第1回（reports/license_check_01_muse.md、2026-11-23）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: OT-040
   domain: OT
   subdomain: 脳神経疾患
@@ -1459,6 +1801,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 前庭神経鞘腫以外の小脳橋角部腫瘍（髄膜腫、類上皮腫など）の頻度や、各治療戦略の成績の具体的数値は、本ガイドラインの抄録では確認できなかったため含めていない。根拠となった文献のエビデンスレベルは概して中〜低であることが抄録に明記されている。
   curriculum:
     core_curriculum: 'PS-02-16-05 (id: JkxnuTo)'
@@ -1467,12 +1815,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/26_ds_d.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: OT-041
   domain: OT
   subdomain: 脳神経疾患
@@ -1494,6 +1845,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 疼痛の分布や誘発因子、第一選択薬、微小血管減圧術の成績などの具体的記載は、本総説の抄録では確認できなかったため含めていない。三叉神経痛との鑑別が重要である点は、他の一次資料でも示されているが、本カードの出典の抄録の範囲を超えるため主張には含めていない。
   curriculum:
     core_curriculum: 'PS-02-16-05 (id: JkxnuTo)'
@@ -1502,12 +1859,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/26_ds_d.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: OT-042
   domain: OT
   subdomain: 脳神経疾患
@@ -1529,6 +1889,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 反回神経麻痺そのものは呼吸器側（PL-014）が正であり、本カードは耳鼻科側の評価（病歴・原因検索の進め方）に限る。喉頭内視鏡所見の詳細や喉頭筋電図の適応、原因別の割合の具体的数値は、本総説の抄録では確認できなかったため含めていない。2004年の総説であり、その後の診断技術の変化は反映されていない可能性がある。
   curriculum:
     core_curriculum: 'PS-02-16-05 (id: JkxnuTo)'
@@ -1537,7 +1903,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1546,6 +1912,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-1369 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: OT-043
   domain: OT
   subdomain: 脳神経疾患
@@ -1567,6 +1936,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 眼瞼けいれんの病態・鑑別の詳細、および顔面けいれんに対するボツリヌス治療や微小血管減圧術の有効性の具体的数値は、本総説の抄録では確認できなかったため含めていない。これらの治療の国内承認・保険適用の状況も本調査では確認できなかったため未確認である。
   curriculum:
     core_curriculum: 'PS-02-16-05 (id: JkxnuTo)'
@@ -1575,12 +1950,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/26_ds_d.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: OT-044
   domain: OT
   subdomain: 脳神経疾患
@@ -1602,6 +1980,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.springernature.com/gp/researchers/text-and-data-mining
+      notes: null
   uncertainty: 数値はいずれも抄録に記載された症例集積（135例）の結果である。本資料は第IX〜XII脳神経の合併麻痺を対象としており、軟口蓋麻痺単独の原因や頻度は確認できなかったため含めていない。症例報告の集積であるため、頻度の解釈には報告バイアスの可能性がある。
   curriculum:
     core_curriculum: 'PS-02-16-05 (id: JkxnuTo)'
@@ -1610,7 +1994,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1622,6 +2006,9 @@
   - date: '2026-11-23'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-1367 の照合結果に合わせる）。作り手（Muse）のライセンス照合 第1回（reports/license_check_01_muse.md、2026-11-23）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: OT-045
   domain: OT
   subdomain: 外耳道異物
@@ -1643,6 +2030,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: true
+      license_from_crossref: null
+      notes: null
   uncertainty: 出典は米国の家庭医療向け総説（2007年）で、摘出法ごとの推奨を裏づけるエビデンスは出典自体が不十分としている。リドカインは国内承認薬（局所麻酔薬など）だが、外耳道内の昆虫を殺す目的での注入は承認された効能・効果ではなく、出典の記載に基づく使用法である。植物性の異物が水で膨らむため水洗を避けるという注意は、本出典の本文では確認できなかったため本カードには含めていない。
   curriculum:
     kokushi: 医学各論 Ⅲ-7-A-①（外耳道異物、a）
@@ -1651,12 +2044,15 @@
     created: '2026-11-01'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-01'
     by: claude-code
     change: 取り込み：raw/63_brushup_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: OT-046
   domain: OT
   subdomain: 滲出性中耳炎
@@ -1678,6 +2074,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: 主張は出典（米国の診療ガイドライン、2016年改訂版）の抄録に掲載されたアクションステートメントで確認した範囲である。日本の小児滲出性中耳炎の診療ガイドラインとの推奨の差異は確認していない。本カードには薬剤名を含めていない。
   curriculum:
     kokushi: 医学各論 Ⅲ-7-C-②（滲出性中耳炎、a）
@@ -1686,7 +2088,7 @@
     created: '2026-11-01'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-01'
@@ -1695,6 +2097,9 @@
   - date: '2026-11-23'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-1349 の照合結果に合わせる）。作り手（Muse）のライセンス照合 第1回（reports/license_check_01_muse.md、2026-11-23）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: OT-047
   domain: OT
   subdomain: 薬剤性難聴
@@ -1716,6 +2121,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: 本カードに挙げた薬剤（シスプラチン、ゲンタマイシン、アミカシン、ネオマイシン、フロセミド）はいずれも国内で承認されている薬剤であり、本カードは各薬剤の適応や用法を述べたものではなく、承認された治療に伴って生じうる聴器毒性の特徴を、原因薬剤としての観点から列挙したものである。個別薬剤の効能・効果と用法・用量は各製剤の添付文書による。ループ利尿薬については、出典の記載が単独投与時の一過性の影響とアミノグリコシド併用時の障害の増強にとどまるため、その範囲で記載した。聴器毒性の頻度の見積もりは研究間で差が大きいため、本カードには数値を含めていない。
   curriculum:
     kokushi: 医学各論 Ⅲ-8-A-②（薬剤性難聴、a）
@@ -1724,7 +2135,7 @@
     created: '2026-11-01'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-01'
@@ -1733,6 +2144,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-4624 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: OT-048
   domain: OT
   subdomain: 老人性難聴
@@ -1754,6 +2168,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 出典の系統的レビューは加齢性難聴に限定したものではなく、軽度から中等度の難聴のある成人一般を対象とするが、含まれる研究の参加者は平均年齢58〜83歳で高齢者が中心である。本カードでは、当初候補だった2017年版（CD012023.pub2）ではなく、PMCで更新表示を確認した2026年改訂版（CD012023.pub3）を採用し、数値は改訂版の抄録で照合した。補聴器は薬剤ではなく管理医療機器であり、本カードには薬剤名を含めていない。国内では補聴器の購入は健康保険の給付対象ではなく、障害者総合支援法に基づく補装具費の支給は、身体障害者手帳の対象となる聴覚障害の場合などに限られる。
   curriculum:
     kokushi: 医学各論 Ⅲ-8-A-③（老人性難聴、a）
@@ -1762,12 +2182,15 @@
     created: '2026-11-01'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-01'
     by: claude-code
     change: 取り込み：raw/63_brushup_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: OT-049
   domain: OT
   subdomain: 前庭神経炎
@@ -1789,6 +2212,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc/4.0/
+      notes: null
   uncertainty: ステロイド治療の効果については既存カードOT-032（ステロイド治療のメタ解析）が扱っているため、本カードでは触れていない。出典の総説が前庭抑制薬の代表例として挙げる薬剤のうち、ジメンヒドリナートには国内で動揺病やメニエール症候群などに伴う悪心・嘔吐・眩暈への効能で承認された医療用製剤（ドラマミン錠）があり、メクリジン塩酸塩は国内の一般用乗り物酔い薬の配合成分として用いられている。ただし、いずれも前庭神経炎自体を効能・効果とするものではなく、本カードでの記載は急性期の対症療法としての位置づけである。
   curriculum:
     kokushi: 医学各論 Ⅲ-8-B-③（前庭神経炎、a）
@@ -1797,12 +2226,15 @@
     created: '2026-11-01'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-01'
     by: claude-code
     change: 取り込み：raw/63_brushup_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: OT-050
   domain: OT
   subdomain: 動揺病
@@ -1824,6 +2256,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（作り手の調査バッチ19 2026-11-11）：CDC Travelers' Health『Motion Sickness』ページ（新規 SRC 提案）。裏づける部分：動揺病の薬は予防にも治療にも用いられ、一般的に使われる薬としてジフェンヒドラミン・ジメンヒドリナート・スコポラミンが挙げられること、多くの薬が眠気を引き起こすことという骨格 スコポラミンが系統的レビュー（RCT 14件）でプラセボより予防効果に優れたこと、経皮吸収型製剤（耳介後部貼付）の剤形、第1世代 H1 受容体拮抗薬が有効で第2世代は有効でなかったという比較の部分は CDC ページに記載がなく対象外。カード側の注記どおり、スコポラミン貼付剤は国内未承認・未市販で、ジメンヒドリナートには国内承認製剤があることと食い違いはない
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: スコポラミン貼付剤（経皮吸収型製剤）は国内では未承認で市販されていない（国内の文献とPMDAの公開情報で確認）。国内のスコポラミンは、臭化水素酸塩水和物として一部の一般用乗り物酔い薬の配合成分や、注射剤の形で用いられている。ジメンヒドリナートには、動揺病などに伴う悪心・嘔吐・眩暈への効能で国内承認された医療用製剤（ドラマミン錠50mg）があり、メクリジン塩酸塩は国内の一般用乗り物酔い薬の配合成分として用いられ、プロメタジン塩酸塩（ヒベルナ）は効能・効果に動揺病を含む国内承認薬である。スコポラミン貼付剤の効果持続時間（72時間）は、出典の薬剤表から読み取った数値である。
   curriculum:
     kokushi: 医学各論 Ⅲ-8-B-⑤（動揺病、a）
@@ -1832,7 +2270,7 @@
     created: '2026-11-01'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-01'
@@ -1844,6 +2282,9 @@
   - date: '2026-11-23'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-1363 の照合結果に合わせる）。作り手（Muse）のライセンス照合 第1回（reports/license_check_01_muse.md、2026-11-23）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: OT-051
   domain: OT
   subdomain: Horner症候群
@@ -1865,6 +2306,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc/3.0/
+      notes: null
   uncertainty: 部位別の原因は、出典（総説）の局在診断に関する各項（1次・2次・3次ニューロンの障害）の本文を直接照合して記載した。原因が同定された症例集積における部位別の割合などの数値は、本カードには含めていない。本カードには薬剤名を含めていない（薬理学的検査に用いる点眼薬の詳細は既存カードOT-038の扱う範囲に関連する）。
   curriculum:
     kokushi: 医学各論 Ⅲ-8-C-③（Horner症候群、a）
@@ -1873,7 +2320,7 @@
     created: '2026-11-01'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-01'
@@ -1882,3 +2329,6 @@
   - date: '2026-11-01'
     by: claude-code
     change: 出典番号を SRC-1366 から SRC-1277 に付け替え（同じ文献の重複番号の整理。小さい番号を正とする。N1、三原の承認）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）

@@ -13,12 +13,18 @@
     source: 'Jack CR Jr, et al. Revised criteria for diagnosis and staging of Alzheimer''s disease: Alzheimer''s Association Workgroup. Alzheimers Dement. 2024;20(8):5143-5169'
     doi: 10.1002/alz.13859
     pmid: '38934362'
-    pmcid: null
+    pmcid: PMC11350039
     url: https://doi.org/10.1002/alz.13859
     source_license: CC BY-NC-ND 4.0（Alzheimer's & Dementia誌）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: 本基準は診断・病期分類の原則を示すもので、具体的な診療手順や治療プロトコルを定めるものではないと基準自体が明記している。血漿バイオマーカーの国内臨床実装の状況は本作成では未確認。
   curriculum:
     kokushi: 医学各論 Ⅸ-4-A-①（Alzheimer型認知症、a）；医学各論 Ⅱ-1-A-①（Alzheimer型認知症、a）
@@ -27,7 +33,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -36,6 +42,12 @@
   - date: '2026-10-30'
     by: claude-code
     change: 分野をまたぐ項目：出題基準の番号 Ⅱ-1-A-① を足した（医学各論 Ⅸ-4-A-①（Alzheimer型認知症、a） → 医学各論 Ⅸ-4-A-①（Alzheimer型認知症、a）；医学各論 Ⅱ-1-A-①（Alzheimer型認知症、a））。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC11350039 に設定（DOI 10.1002/alz.13859 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ND-002
   domain: ND
   subdomain: Alzheimer型認知症
@@ -57,6 +69,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（作り手の調査バッチ14 2026-11-11）：CDC『Reducing Risk for Dementia』（GOV_US）。裏づける部分：「認知症のほぼ45%は予防・遅らせうる」とし典拠として Lancet Commission 2024年報告を明示。14項目という数と追加2項目（視力低下・高 LDL）の列挙は CDC ページになし
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 約45%は集団寄与割合に基づく理論的推定であり、個人の予防効果を保証する値ではない。数値は本文で確認した（二次資料経由ではない）。
   curriculum:
     kokushi: 医学各論 Ⅸ-4-A-①（Alzheimer型認知症、a）；医学各論 Ⅱ-1-A-①（Alzheimer型認知症、a）
@@ -65,7 +83,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -77,6 +95,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（作り手の調査バッチ14 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ND-003
   domain: ND
   subdomain: Alzheimer型認知症
@@ -98,6 +119,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 上記4剤はいずれも国内でAlzheimer型認知症に対して承認され保険適用されている（個別の適応病期は各添付文書による）。本ガイドラインは2017年版であり、抗アミロイド抗体は収載されていない。
   curriculum:
     kokushi: 医学各論 Ⅸ-4-A-①（Alzheimer型認知症、a）；医学各論 Ⅱ-1-A-①（Alzheimer型認知症、a）
@@ -136,6 +163,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 数値は抄録で確認。ARIA-Hの発現率は抄録に記載がなく本カードには含めていない。レカネマブは国内で2023年9月に承認され保険適用されており、日本での適正使用の条件はND-006を参照。
   curriculum:
     kokushi: 医学各論 Ⅸ-4-A-①（Alzheimer型認知症、a）；医学各論 Ⅱ-1-A-①（Alzheimer型認知症、a）
@@ -144,7 +177,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -153,6 +186,9 @@
   - date: '2026-10-30'
     by: claude-code
     change: 分野をまたぐ項目：出題基準の番号 Ⅱ-1-A-① を足した（医学各論 Ⅸ-4-A-①（Alzheimer型認知症、a） → 医学各論 Ⅸ-4-A-①（Alzheimer型認知症、a）；医学各論 Ⅱ-1-A-①（Alzheimer型認知症、a））。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ND-005
   domain: ND
   subdomain: Alzheimer型認知症
@@ -168,12 +204,18 @@
     source: 'Sims JR, et al. Donanemab in Early Symptomatic Alzheimer Disease: The TRAILBLAZER-ALZ 2 Randomized Clinical Trial. JAMA. 2023;330(6):512-527'
     doi: 10.1001/jama.2023.13239
     pmid: '37459141'
-    pmcid: null
+    pmcid: PMC10352931
     url: https://doi.org/10.1001/jama.2023.13239
     source_license: JAMA（American Medical Association、CC表示なし）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 数値は抄録で確認。ドナネマブはアミロイド除去が確認されれば投与を完了する設計の薬剤である。国内では2024年9月に承認され同年11月に保険収載された（日本での条件はND-007を参照）。
   curriculum:
     kokushi: 医学各論 Ⅸ-4-A-①（Alzheimer型認知症、a）；医学各論 Ⅱ-1-A-①（Alzheimer型認知症、a）
@@ -182,7 +224,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -191,6 +233,12 @@
   - date: '2026-10-30'
     by: claude-code
     change: 分野をまたぐ項目：出題基準の番号 Ⅱ-1-A-① を足した（医学各論 Ⅸ-4-A-①（Alzheimer型認知症、a） → 医学各論 Ⅸ-4-A-①（Alzheimer型認知症、a）；医学各論 Ⅱ-1-A-①（Alzheimer型認知症、a））。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC10352931 に設定（DOI 10.1001/jama.2023.13239 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ND-006
   domain: ND
   subdomain: Alzheimer型認知症
@@ -212,6 +260,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 米国適正使用推奨（ND-008）が推奨するAPOE遺伝子型検査は、日本の承認・ガイドラインでは投与の要件とされていない点が地域差である。政府標準利用規約の適用区分（GOV_JP）は取り込み側での最終確認を要する。ガイドラインは改訂があり得るため使用時は最新版を確認する。
   curriculum:
     kokushi: 医学各論 Ⅸ-4-A-①（Alzheimer型認知症、a）；医学各論 Ⅱ-1-A-①（Alzheimer型認知症、a）
@@ -250,6 +304,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 用量・投与完了基準は添付文書および最適使用推進ガイドラインの公表内容で確認した。18か月を超える投与については保険上の留意事項通知で再評価が求められる。GOV_JPの区分は取り込み側での最終確認を要する。
   curriculum:
     kokushi: 医学各論 Ⅸ-4-A-①（Alzheimer型認知症、a）；医学各論 Ⅱ-1-A-①（Alzheimer型認知症、a）
@@ -282,12 +342,18 @@
     source: 'Cummings J, et al. Lecanemab: Appropriate Use Recommendations. J Prev Alzheimers Dis. 2023;10(3):362-377'
     doi: 10.14283/jpad.2023.30
     pmid: '37357276'
-    pmcid: null
+    pmcid: PMC10313141
     url: https://doi.org/10.14283/jpad.2023.30
     source_license: CC BY 4.0（Journal of Prevention of Alzheimer's Disease）
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 本推奨は米国の実地診療向けの専門家推奨であり、日本の最適使用推進ガイドライン（ND-006）とはAPOE検査の扱いなどが異なる。レカネマブは米国・日本とも承認・保険適用の対象であるが、運用条件は地域で異なる。
   curriculum:
     kokushi: 医学各論 Ⅸ-4-A-①（Alzheimer型認知症、a）；医学各論 Ⅱ-1-A-①（Alzheimer型認知症、a）
@@ -296,7 +362,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -305,6 +371,12 @@
   - date: '2026-10-30'
     by: claude-code
     change: 分野をまたぐ項目：出題基準の番号 Ⅱ-1-A-① を足した（医学各論 Ⅸ-4-A-①（Alzheimer型認知症、a） → 医学各論 Ⅸ-4-A-①（Alzheimer型認知症、a）；医学各論 Ⅱ-1-A-①（Alzheimer型認知症、a））。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC10313141 に設定（DOI 10.14283/jpad.2023.30 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ND-009
   domain: ND
   subdomain: 脳血管性認知症
@@ -326,6 +398,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 本基準は研究用の症例定義として作成されたものであり、抄録でも検証と改訂が前提とされている。脳小血管病を軸とする近年の概念（血管性認知障害）との対応はND-010を参照。
   curriculum:
     kokushi: 医学各論 Ⅸ-4-A-②（脳血管性認知症、a）；医学各論 Ⅸ-1-E-③（脳血管性認知症、a）；医学各論 Ⅱ-1-A-②（脳血管性認知症、a）
@@ -334,7 +412,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -346,6 +424,9 @@
   - date: '2026-10-30'
     by: claude-code
     change: 分野をまたぐ項目：出題基準の番号 Ⅱ-1-A-② を足した（医学各論 Ⅸ-4-A-②（脳血管性認知症、a）；医学各論 Ⅸ-1-E-③（脳血管性認知症、a） → 医学各論 Ⅸ-4-A-②（脳血管性認知症、a）；医学各論 Ⅸ-1-E-③（脳血管性認知症、a）；医学各論 Ⅱ-1-A-②（脳血管性認知症、a））。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ND-010
   domain: ND
   subdomain: 脳血管性認知症
@@ -361,12 +442,18 @@
     source: Wardlaw JM, et al. Neuroimaging standards for research into small vessel disease and its contribution to ageing and neurodegeneration (STRIVE). Lancet Neurol. 2013;12(8):822-838
     doi: 10.1016/S1474-4422(13)70124-8
     pmid: '23867200'
-    pmcid: null
+    pmcid: PMC3714437
     url: https://doi.org/10.1016/S1474-4422(13)70124-8
     source_license: Elsevier（Lancet Neurology、テキストマイニング用ライセンスのみ）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 本出典は研究用の画像用語・撮像・報告の標準であり、個々のマーカーの診断閾値までを定めるものではない。
   curriculum:
     kokushi: 医学各論 Ⅸ-4-A-②（脳血管性認知症、a）；医学各論 Ⅱ-1-A-②（脳血管性認知症、a）
@@ -375,7 +462,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -387,6 +474,12 @@
   - date: '2026-11-23'
     by: claude-code
     change: 出典の重複を整理：SRC-1660 は SRC-1590 と同じ文献（DOI 10.1016/S1474-4422(13)70124-8）のため、SRC-1590 に付け替え（機械的な修正。主張文・数値は変更なし）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC3714437 に設定（DOI 10.1016/S1474-4422(13)70124-8 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ND-011
   domain: ND
   subdomain: 脳血管性認知症
@@ -402,12 +495,18 @@
     source: 'Custodio N, et al. Mixed dementia: A review of the evidence. Dement Neuropsychol. 2017;11(4):364-370'
     doi: 10.1590/1980-57642016dn11-040005
     pmid: '29354216'
-    pmcid: null
+    pmcid: PMC5769994
     url: https://doi.org/10.1590/1980-57642016dn11-040005
     source_license: CC BY 4.0（Dementia & Neuropsychologia）
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 約22%は本総説が引用する神経病理学的研究に基づく値で、抄録で確認した。Alzheimer病と血管性認知症は臨床像が重なるため、混合型の臨床診断は難しいとされる。
   curriculum:
     kokushi: 医学各論 Ⅸ-4-A-②（脳血管性認知症、a）；医学各論 Ⅱ-1-A-②（脳血管性認知症、a）
@@ -416,7 +515,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -425,6 +524,12 @@
   - date: '2026-10-30'
     by: claude-code
     change: 分野をまたぐ項目：出題基準の番号 Ⅱ-1-A-② を足した（医学各論 Ⅸ-4-A-②（脳血管性認知症、a） → 医学各論 Ⅸ-4-A-②（脳血管性認知症、a）；医学各論 Ⅱ-1-A-②（脳血管性認知症、a））。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC5769994 に設定（DOI 10.1590/1980-57642016dn11-040005 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ND-012
   domain: ND
   subdomain: Lewy小体型認知症
@@ -440,12 +545,18 @@
     source: 'McKeith IG, et al. Diagnosis and management of dementia with Lewy bodies: Fourth consensus report of the DLB Consortium. Neurology. 2017;89(1):88-100'
     doi: 10.1212/WNL.0000000000004058
     pmid: '28592453'
-    pmcid: null
+    pmcid: PMC5496518
     url: https://doi.org/10.1212/WNL.0000000000004058
     source_license: CC BY 4.0（Neurology）
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 基準本文（PMC掲載の全文）で確認した。DAT画像・MIBG心筋シンチグラフィは国内でも保険診療で実施される検査である（個別の適用条件は診療報酬による）。
   curriculum:
     kokushi: 医学各論 Ⅸ-4-A-③（Lewy小体型認知症、a）；医学各論 Ⅱ-1-A-③（Lewy小体型認知症、a）
@@ -454,7 +565,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -463,6 +574,12 @@
   - date: '2026-10-30'
     by: claude-code
     change: 分野をまたぐ項目：出題基準の番号 Ⅱ-1-A-③ を足した（医学各論 Ⅸ-4-A-③（Lewy小体型認知症、a） → 医学各論 Ⅸ-4-A-③（Lewy小体型認知症、a）；医学各論 Ⅱ-1-A-③（Lewy小体型認知症、a））。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC5496518 に設定（DOI 10.1212/WNL.0000000000004058 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ND-013
   domain: ND
   subdomain: Lewy小体型認知症
@@ -478,12 +595,18 @@
     source: 'McKeith IG, et al. Diagnosis and management of dementia with Lewy bodies: Fourth consensus report of the DLB Consortium. Neurology. 2017;89(1):88-100'
     doi: 10.1212/WNL.0000000000004058
     pmid: '28592453'
-    pmcid: null
+    pmcid: PMC5496518
     url: https://doi.org/10.1212/WNL.0000000000004058
     source_license: CC BY 4.0（Neurology）
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: DLBの無作為化試験は少なく、管理の推奨には専門家の意見に基づく部分が大きい（出典の記載）。国内ではドネペジルがLewy小体型認知症に対して承認され保険適用されている。
   curriculum:
     kokushi: 医学各論 Ⅸ-4-A-③（Lewy小体型認知症、a）；医学各論 Ⅱ-1-A-③（Lewy小体型認知症、a）
@@ -492,7 +615,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -501,6 +624,12 @@
   - date: '2026-10-30'
     by: claude-code
     change: 分野をまたぐ項目：出題基準の番号 Ⅱ-1-A-③ を足した（医学各論 Ⅸ-4-A-③（Lewy小体型認知症、a） → 医学各論 Ⅸ-4-A-③（Lewy小体型認知症、a）；医学各論 Ⅱ-1-A-③（Lewy小体型認知症、a））。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC5496518 に設定（DOI 10.1212/WNL.0000000000004058 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ND-014
   domain: ND
   subdomain: 前頭側頭葉変性症
@@ -516,12 +645,18 @@
     source: Rascovsky K, et al. Sensitivity of revised diagnostic criteria for the behavioural variant of frontotemporal dementia. Brain. 2011;134(Pt 9):2456-2477
     doi: 10.1093/brain/awr179
     pmid: '21810890'
-    pmcid: null
+    pmcid: PMC3170532
     url: https://doi.org/10.1093/brain/awr179
     source_license: Oxford University Press（Brain誌、CC表示なし）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 前頭側頭葉変性症は若年性認知症の主要な原因の一つとされるが、発症年齢の分布そのものは本出典の抄録の範囲外のため本カードには含めていない。
   curriculum:
     kokushi: 医学各論 Ⅸ-4-A-④（前頭側頭葉変性症、b）；医学各論 Ⅱ-1-A-④（前頭側頭葉変性症、b）
@@ -530,7 +665,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -539,6 +674,12 @@
   - date: '2026-10-30'
     by: claude-code
     change: 分野をまたぐ項目：出題基準の番号 Ⅱ-1-A-④ を足した（医学各論 Ⅸ-4-A-④（前頭側頭葉変性症、b） → 医学各論 Ⅸ-4-A-④（前頭側頭葉変性症、b）；医学各論 Ⅱ-1-A-④（前頭側頭葉変性症、b））。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC3170532 に設定（DOI 10.1093/brain/awr179 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ND-015
   domain: ND
   subdomain: 前頭側頭葉変性症
@@ -554,12 +695,18 @@
     source: Gorno-Tempini ML, et al. Classification of primary progressive aphasia and its variants. Neurology. 2011;76(11):1006-1014
     doi: 10.1212/WNL.0b013e31821103e6
     pmid: '21325651'
-    pmcid: null
+    pmcid: PMC3059138
     url: https://doi.org/10.1212/WNL.0b013e31821103e6
     source_license: Neurology（Wolters Kluwer、CC表示なし）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 本分類は臨床的特徴に基づく国際ワーキンググループの推奨（2011年）であり、各亜型と背景病理との対応づけは今後の課題とされている。
   curriculum:
     kokushi: 医学各論 Ⅸ-4-A-④（前頭側頭葉変性症、b）；医学各論 Ⅱ-1-A-④（前頭側頭葉変性症、b）
@@ -568,7 +715,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -577,6 +724,12 @@
   - date: '2026-10-30'
     by: claude-code
     change: 分野をまたぐ項目：出題基準の番号 Ⅱ-1-A-④ を足した（医学各論 Ⅸ-4-A-④（前頭側頭葉変性症、b） → 医学各論 Ⅸ-4-A-④（前頭側頭葉変性症、b）；医学各論 Ⅱ-1-A-④（前頭側頭葉変性症、b））。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC3059138 に設定（DOI 10.1212/WNL.0b013e31821103e6 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ND-016
   domain: ND
   subdomain: Parkinson病
@@ -598,6 +751,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: 本基準は主に臨床研究での使用を意図して作成されたものである。非運動症状は前駆期Parkinson病の別基準に組み込まれている。
   curriculum:
     kokushi: 医学各論 Ⅸ-4-B-①（Parkinson病、a）
@@ -606,12 +765,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/29_ns_b_std.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ND-017
   domain: ND
   subdomain: Parkinson病
@@ -626,13 +788,19 @@
     source_ref: SRC-124
     source: 'Frazzitta G, et al. Severe Constipation in Parkinson''s Disease and in Parkinsonisms: Prevalence and Affecting Factors. Front Neurol 2019;10:621'
     doi: 10.3389/fneur.2019.00621
-    pmid: null
-    pmcid: null
+    pmid: '31275225'
+    pmcid: PMC6591373
     url: https://doi.org/10.3389/fneur.2019.00621
     source_license: CC BY 4.0（Frontiers in Neurology）
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: '単施設の外来患者を対象とした横断研究（Parkinson病250例、パーキンソニズム39例）の結果であり、頻度の絶対値は対象集団により異なる。本出典は既存の出典マスター登録済み（SRC-124）で、PMIDはマスター未登録のため本カードでも記載しない（PMCID: PMC6591373）。'
   curriculum:
     kokushi: 医学各論 Ⅸ-4-B-①（Parkinson病、a）
@@ -641,12 +809,21 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/29_ns_b_std.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 31275225 に設定（DOI 10.3389/fneur.2019.00621 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC6591373 に設定（DOI 10.3389/fneur.2019.00621 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ND-018
   domain: ND
   subdomain: Parkinson病
@@ -662,12 +839,18 @@
     source: 'Olanow CW, et al. Continuous intrajejunal infusion of levodopa-carbidopa intestinal gel for patients with advanced Parkinson''s disease: a randomised, controlled, double-blind, double-dummy study. Lancet Neurol. 2014;13(2):141-149'
     doi: 10.1016/S1474-4422(13)70293-X
     pmid: '24361112'
-    pmcid: null
+    pmcid: PMC4643396
     url: https://doi.org/10.1016/S1474-4422(13)70293-X
     source_license: Elsevier（Lancet Neurology、テキストマイニング用ライセンスのみ）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: レボドパは国内で承認され保険適用されている基本薬である。本カードはLCIGの無作為化試験の背景に基づく一般論であり、運動合併症の発現率などの数値は含めていない。
   curriculum:
     kokushi: 医学各論 Ⅸ-4-B-①（Parkinson病、a）
@@ -676,12 +859,18 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/29_ns_b_std.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC4643396 に設定（DOI 10.1016/S1474-4422(13)70293-X から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ND-019
   domain: ND
   subdomain: Parkinson病
@@ -703,6 +892,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 段階の定義は原典（Hoehn & Yahr, 1967）以来の標準的な内容であり、ガイドライン本文における個別の記載位置は取り込み時に確認を要する。
   curriculum:
     kokushi: 医学各論 Ⅸ-4-B-①（Parkinson病、a）
@@ -738,6 +933,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 数値は抄録で確認。DBSは国内でも保険適用のあるデバイス療法として実施されているが、適応は薬物療法でコントロール困難な運動合併症例に限られ、実施施設の要件がある。
   curriculum:
     kokushi: 医学各論 Ⅸ-4-B-①（Parkinson病、a）
@@ -746,12 +947,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/29_ns_b_std.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ND-021
   domain: ND
   subdomain: Parkinson病
@@ -767,12 +971,18 @@
     source: 'Olanow CW, et al. Continuous intrajejunal infusion of levodopa-carbidopa intestinal gel for patients with advanced Parkinson''s disease: a randomised, controlled, double-blind, double-dummy study. Lancet Neurol. 2014;13(2):141-149'
     doi: 10.1016/S1474-4422(13)70293-X
     pmid: '24361112'
-    pmcid: null
+    pmcid: PMC4643396
     url: https://doi.org/10.1016/S1474-4422(13)70293-X
     source_license: Elsevier（Lancet Neurology、テキストマイニング用ライセンスのみ）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 数値は抄録で確認。有害事象の多くは経皮的胃空腸瘻の造設手技に関連するものであった。日本での承認・保険適用の状況（販売名・収載時期）は本作成では未確認であり、取り込み時に確認を要する。
   curriculum:
     kokushi: 医学各論 Ⅸ-4-B-①（Parkinson病、a）
@@ -781,12 +991,18 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/29_ns_b_std.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC4643396 に設定（DOI 10.1016/S1474-4422(13)70293-X から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ND-022
   domain: ND
   subdomain: Parkinson症候群
@@ -802,12 +1018,18 @@
     source: Shin HW, Chung SJ. Drug-Induced Parkinsonism. J Clin Neurol. 2012;8(1):15-21
     doi: 10.3988/jcn.2012.8.1.15
     pmid: '22523509'
-    pmcid: null
+    pmcid: PMC3325428
     url: https://doi.org/10.3988/jcn.2012.8.1.15
     source_license: CC BY-NC 3.0（Journal of Clinical Neurology）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc/3.0/
+      notes: null
   uncertainty: 臨床像は両側対称性で安静時振戦を欠くことが典型的とされるが、約半数では非対称性や安静時振戦を示し、Parkinson病との鑑別が難しい場合がある（抄録に基づく）。被疑薬の中止後も症状が長期に残ることがある。原因薬剤はいずれも国内で広く使用される薬剤であり、処方時の注意喚起を目的とするカードである。 本カードは原因薬の適応の推奨ではなく、副作用としての症候群の鑑別に関するものである（原因薬はいずれも国内で承認・使用されている薬剤である）。
   curriculum:
     kokushi: 医学各論 Ⅸ-4-B-②（Parkinson症候群、a）
@@ -816,12 +1038,18 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/29_ns_b_std.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC3325428 に設定（DOI 10.3988/jcn.2012.8.1.15 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ND-023
   domain: ND
   subdomain: Parkinson症候群
@@ -843,6 +1071,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: 剖検例17例と対照との比較に基づく臨床病理学的検討であり、著者らが提案する臨床診断基準は検証途上のものである。二次性パーキンソニズムには心因性も含まれ鑑別対象となるが、本担当では心因性の専用カードは作らなかった。
   curriculum:
     kokushi: 医学各論 Ⅸ-4-B-②（Parkinson症候群、a）
@@ -851,12 +1085,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/29_ns_b_std.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ND-024
   domain: ND
   subdomain: Parkinson症候群
@@ -872,12 +1109,18 @@
     source: 'Nakajima M, et al. Guidelines for Management of Idiopathic Normal Pressure Hydrocephalus (Third Edition): Endorsed by the Japanese Society of Normal Pressure Hydrocephalus. Neurol Med Chir (Tokyo). 2021;61(2):63-97'
     doi: 10.2176/nmc.st.2020-0292
     pmid: '33455998'
-    pmcid: null
+    pmcid: PMC7905302
     url: https://doi.org/10.2176/nmc.st.2020-0292
     source_license: CC BY-NC-ND 4.0（Neurologia medico-chirurgica）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 本出典は第3版ガイドラインの英語版（日本正常圧水頭症学会監修）である。診断はpossible・probable・definiteの段階で評価される。シャント術は国内で保険適用のある治療である。
   curriculum:
     kokushi: 医学各論 Ⅸ-4-B-②（Parkinson症候群、a）
@@ -886,12 +1129,18 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/29_ns_b_std.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC7905302 に設定（DOI 10.2176/nmc.st.2020-0292 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ND-025
   domain: ND
   subdomain: 進行性核上性麻痺
@@ -907,12 +1156,18 @@
     source: 'Höglinger GU, et al. Clinical diagnosis of progressive supranuclear palsy: The movement disorder society criteria. Mov Disord. 2017;32(6):853-864'
     doi: 10.1002/mds.26987
     pmid: '28467028'
-    pmcid: null
+    pmcid: PMC5516529
     url: https://doi.org/10.1002/mds.26987
     source_license: Wiley（Movement Disorders誌、CC表示なし）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: Richardson症候群以外にもParkinson病様・前頭葉型などの変異型表現型があり、旧来のNINDS-SPSP基準はこれらへの感度が低かったことが改訂の理由である（本文で確認）。
   curriculum:
     kokushi: 医学各論 Ⅸ-4-B-③（進行性核上性麻痺、b）
@@ -921,12 +1176,18 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/29_ns_b_std.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC5516529 に設定（DOI 10.1002/mds.26987 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ND-026
   domain: ND
   subdomain: 大脳皮質基底核変性症
@@ -942,12 +1203,18 @@
     source: Armstrong MJ, et al. Criteria for the diagnosis of corticobasal degeneration. Neurology. 2013;80(5):496-503
     doi: 10.1212/WNL.0b013e31827f0fd1
     pmid: '23359374'
-    pmcid: null
+    pmcid: PMC3590050
     url: https://doi.org/10.1212/WNL.0b013e31827f0fd1
     source_license: Neurology（Wolters Kluwer、CC表示なし）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 頻度は本文で確認した（表から読み取りではなく本文の記載値）。CBDの臨床表現型はCBSのほか、前頭葉行動・空間症候群、非流暢・失文法型PPA、PSP症候群があり、臨床診断と病理診断は必ずしも一致しない。 レボドパは国内で承認された薬剤であり、本カードはその治療効果の乏しさを鑑別点として述べるものである。
   curriculum:
     kokushi: 医学各論 Ⅸ-4-B-④（大脳皮質基底核変性症、b）
@@ -956,12 +1223,18 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/29_ns_b_std.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC3590050 に設定（DOI 10.1212/WNL.0b013e31827f0fd1 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ND-027
   domain: ND
   subdomain: 本態性振戦
@@ -977,12 +1250,18 @@
     source: Bhatia KP, et al. Consensus statement on the classification of tremors. From the task force on tremor of the International Parkinson and Movement Disorder Society. Mov Disord. 2018;33(1):75-87
     doi: 10.1002/mds.27121
     pmid: '29193359'
-    pmcid: null
+    pmcid: PMC6530552
     url: https://doi.org/10.1002/mds.27121
     source_license: Wiley（Movement Disorders誌、CC表示なし）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: Parkinson病の安静時振戦が随意運動で減弱するのに対し、本態性振戦では動作時振戦が主体であり、この出現様式の違いが鑑別の一助となる（同コンセンサス本文に基づく）。安静時振戦を伴う場合はET-plus（本態性振戦プラス）に分類される。
   curriculum:
     kokushi: 医学各論 Ⅸ-4-B-⑤（本態性振戦、b）
@@ -991,12 +1270,18 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/29_ns_b_std.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC6530552 に設定（DOI 10.1002/mds.27121 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ND-028
   domain: ND
   subdomain: 本態性振戦
@@ -1018,6 +1303,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: 評価は四肢振戦に対するものであり、声・頭部振戦についてはエビデンス不十分とされた。プロプラノロールは国内で本態性振戦に適応があり保険適用されている。プリミドンの国内適応はてんかんが中心であり、本態性振戦への使用は適応外となる点に留意する。
   curriculum:
     kokushi: 医学各論 Ⅸ-4-B-⑤（本態性振戦、b）
@@ -1026,12 +1317,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/29_ns_b_std.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ND-029
   domain: ND
   subdomain: Huntington病
@@ -1053,6 +1347,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（作り手の調査バッチ14 2026-11-11）：MedlinePlus Genetics（GOV_US）＋現出典の抄録レコード（抄録レコードの部分は使わない）。裏づける部分：遺伝形式・原因遺伝子・臨床像は抄録、CAG 36〜39（浸透率低下）・40以上（完全浸透）は MedlinePlus Genetics。正常範囲の切り方は両値記録（発見9）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.springernature.com/gp/researchers/text-and-data-mining
+      notes: null
   uncertainty: CAGリピート長は発症年齢と相関するが、個人の発症年齢を正確には予測できない。発症前遺伝子診断の手順（遺伝カウンセリングを含む専門的支援体制）は本カードでは扱わず、別途一次資料での確認を要する。確立した疾患修飾療法はない（出典公表時点）。
   curriculum:
     kokushi: 医学各論 Ⅸ-4-C-①（Huntington病、b）
@@ -1061,7 +1361,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1073,6 +1373,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-1676 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ND-030
   domain: ND
   subdomain: ジストニア
@@ -1088,12 +1391,18 @@
     source: 'Albanese A, Bhatia K, Bressman SB, et al. Phenomenology and classification of dystonia: a consensus update. Mov Disord. 2013;28(7):863-873'
     doi: 10.1002/mds.25475
     pmid: '23649720'
-    pmcid: null
+    pmcid: PMC3729880
     url: https://doi.org/10.1002/mds.25475
     source_license: Movement Disorders（Wiley、CC 表示なし）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: 定義と分類の枠組みのみを扱い、個別の病型の診断基準は含まない。
   curriculum:
     kokushi: 医学各論 Ⅸ-4-C-②（ジストニア、b）
@@ -1102,7 +1411,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1111,6 +1420,12 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-1677 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC3729880 に設定（DOI 10.1002/mds.25475 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ND-031
   domain: ND
   subdomain: ジストニア
@@ -1132,6 +1447,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.springer.com/tdm
+      notes: null
   uncertainty: レボドパはパーキンソン病治療薬として国内承認・保険収載されている薬剤であり、ドパ反応性ジストニアへの使用の保険適用の詳細は添付文書による。
   curriculum:
     kokushi: 医学各論 Ⅸ-4-C-②（ジストニア、b）
@@ -1140,7 +1461,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1149,6 +1470,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-1678 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ND-032
   domain: ND
   subdomain: 痙性斜頸
@@ -1164,12 +1488,18 @@
     source: Rodrigues FB, Duarte GS, Marques RE, et al. Botulinum toxin type A therapy for cervical dystonia. Cochrane Database Syst Rev. 2020;(11):CD003633
     doi: 10.1002/14651858.CD003633.pub4
     pmid: '33180963'
-    pmcid: null
+    pmcid: PMC8106615
     url: https://doi.org/10.1002/14651858.CD003633.pub4
     source_license: Cochrane Database of Systematic Reviews（CC 表示なし）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: A型ボツリヌス毒素製剤（ボトックス）は痙性斜頸が国内承認適応に含まれ、保険適用がある（PMDA公表資料で確認）。
   curriculum:
     kokushi: 医学各論 Ⅸ-4-C-③（痙性斜頸、b）
@@ -1178,7 +1508,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1187,6 +1517,12 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-1679 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC8106615 に設定（DOI 10.1002/14651858.CD003633.pub4 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ND-033
   domain: ND
   subdomain: 書痙
@@ -1202,12 +1538,18 @@
     source: 'Stahl CM, Frucht SJ. Focal task specific dystonia: a review and update. J Neurol. 2017;264(7):1536-1541'
     doi: 10.1007/s00415-016-8373-z
     pmid: '28039522'
-    pmcid: null
+    pmcid: PMC5502053
     url: https://doi.org/10.1007/s00415-016-8373-z
     source_license: CC BY 4.0
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0
+      notes: null
   uncertainty: 書痙に対するボツリヌス毒素注射は国内では承認適応外である（A型ボツリヌス毒素製剤の国内承認適応は眼瞼痙攣、片側顔面痙攣、痙性斜頸、痙縮等であり、PMDA公表資料で確認）。
   curriculum:
     kokushi: 医学各論 Ⅸ-4-C-④（書痙、b）
@@ -1216,12 +1558,18 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/29_ns_b_std.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC5502053 に設定（DOI 10.1007/s00415-016-8373-z から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ND-034
   domain: ND
   subdomain: ビタミンB12欠乏症
@@ -1237,12 +1585,18 @@
     source: 'Bernetti C, Cea L, Buoso A, et al. A Comprehensive Overview of Subacute Combined Degeneration: MRI Diagnostic Challenges and Treatment Pathways. Brain Sci. 2025;15(9):972'
     doi: 10.3390/brainsci15090972
     pmid: '41008332'
-    pmcid: null
+    pmcid: PMC12468238
     url: https://doi.org/10.3390/brainsci15090972
     source_license: CC BY 4.0
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: ビタミンB12製剤は国内承認・保険収載されている。MRI所見の詳細（逆V字徴候等）は本カードでは扱わない。
   curriculum:
     kokushi: 医学各論 Ⅸ-4-D-①（ビタミンB12欠乏症、a）
@@ -1251,12 +1605,18 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/29_ns_b_std.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC12468238 に設定（DOI 10.3390/brainsci15090972 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ND-035
   domain: ND
   subdomain: ビタミンB12欠乏症
@@ -1278,6 +1638,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 数値は抄録で確認。治療のタイミングについては、臨床所見から欠乏が強く疑われる場合は神経障害を避けるため治療を遅らせるべきでないことが診療ガイドライン（出典マスター SRC-988 の要旨）で示されている。ビタミンB12製剤は国内承認・保険収載されている。
   curriculum:
     kokushi: 医学各論 Ⅸ-4-D-①（ビタミンB12欠乏症、a）
@@ -1286,12 +1652,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/29_ns_b_std.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ND-036
   domain: ND
   subdomain: ビタミンB12欠乏症
@@ -1313,6 +1682,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://doi.wiley.com/10.1002/tdm_license_1.1
+      notes: null
   uncertainty: 数値は症例報告の集積に基づく系統的レビューの抄録で確認したもので、頻度の母集団推定ではない。 ビタミンB12製剤は国内で承認された薬剤である。
   curriculum:
     kokushi: 医学各論 Ⅸ-4-D-①（ビタミンB12欠乏症、a）
@@ -1321,7 +1696,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1330,6 +1705,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-1683 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ND-037
   domain: ND
   subdomain: Wernicke脳症
@@ -1351,6 +1729,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: チアミン製剤は国内承認・保険収載されている。用量はEFNSガイドラインの推奨であり、国内の添付文書の用法とは別に判断される。古典的3徴（眼球運動障害・失調・意識障害）がすべてそろう例は一部にとどまるため、3徴の完備を診断の必須条件としない。
   curriculum:
     kokushi: 医学各論 Ⅸ-4-D-②（Wernicke脳症、b）；医学各論 Ⅱ-1-B-①（Parkinson病、進行性核上性麻痺、Wernicke脳症、多発性硬化症、a）
@@ -1359,7 +1743,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1371,6 +1755,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-1684 の区分の訂正にあわせて provenance.source_class を UNKNOWN から RESTRICTED にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ND-038
   domain: ND
   subdomain: Wernicke脳症
@@ -1392,6 +1779,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 本出典は既存出典（SRC-987）を再利用した。作話などの個別症状の頻度は本カードでは扱わない。 チアミン製剤は国内で承認された薬剤である。
   curriculum:
     kokushi: 医学各論 Ⅸ-4-D-②（Wernicke脳症、b）
@@ -1400,7 +1793,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1409,6 +1802,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-987 の照合結果に合わせる）。作り手（Muse）のライセンス照合 第2回（reports/license_check_02_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ND-039
   domain: ND
   subdomain: ミトコンドリア病
@@ -1430,6 +1826,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: m.3243A>GがMELAS全体に占める割合の数値は抄録に明示されていないため、本カードでは「最も多い」とのみ記した。L-アルギニン等の治療は確立した疾患特異的治療ではなく、本カードでは扱わない。
   curriculum:
     kokushi: 医学各論 Ⅸ-4-D-③（ミトコンドリア病、b）
@@ -1438,12 +1840,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/29_ns_b_std.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ND-040
   domain: ND
   subdomain: 副腎白質ジストロフィー
@@ -1459,12 +1864,18 @@
     source: 'Engelen M, Kemp S, de Visser M, et al. X-linked adrenoleukodystrophy (X-ALD): clinical presentation and guidelines for diagnosis, follow-up and management. Orphanet J Rare Dis. 2012;7:51'
     doi: 10.1186/1750-1172-7-51
     pmid: '22889154'
-    pmcid: null
+    pmcid: PMC3503704
     url: https://doi.org/10.1186/1750-1172-7-51
     source_license: CC BY 2.0
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 女性保因者の多くが60歳までに何らかの症状を呈することが同総説に記載されているが、個別の頻度は本カードでは扱わない。国内では指定難病であり、造血幹細胞移植等の治療適応は病型と進行度による。
   curriculum:
     kokushi: 医学各論 Ⅸ-4-E-①（副腎白質ジストロフィー、c）
@@ -1473,12 +1884,18 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/29_ns_b_std.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC3503704 に設定（DOI 10.1186/1750-1172-7-51 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ND-041
   domain: ND
   subdomain: 脊髄小脳変性症
@@ -1500,6 +1917,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（作り手の調査 2026-11-23）：SRC-5240（大阪市保健所の解説、GOV_JP）が患者総数と孤発性・遺伝性の割合（約2/3・約1/3）を、SRC-5241（兵庫県難病相談センター、GOV_JP）が孤発性の内訳と遺伝性で頻度の高い病型を裏づける。数値の照合：患者数は大阪市資料では「3万人を超える」、割合は兵庫県資料では「約7割・約3割」と表現が異なる
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 患者数と割合は難病情報センターの公表情報に基づく推計である。多系統萎縮症そのものの診断基準は ND-114（SRC-1688）を参照。
   curriculum:
     kokushi: 医学各論 Ⅸ-4-F-①（脊髄小脳変性症、b）
@@ -1535,12 +1958,18 @@
     source: Wenning GK, Stankovic I, Vignatelli L, et al. The Movement Disorder Society Criteria for the Diagnosis of Multiple System Atrophy. Mov Disord. 2022;37(6):1131-1148
     doi: 10.1002/mds.29005
     pmid: '35445419'
-    pmcid: null
+    pmcid: PMC9321158
     url: https://doi.org/10.1002/mds.29005
     source_license: CC BY 4.0
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 各カテゴリーの詳細な臨床要件（自律神経障害の定義等）は基準本文による。本カードは2022年基準に基づく。
   curriculum:
     kokushi: 医学各論 Ⅸ-4-F-②（多系統萎縮症、b）
@@ -1549,12 +1978,18 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/29_ns_b_std.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC9321158 に設定（DOI 10.1002/mds.29005 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ND-043
   domain: ND
   subdomain: 遺伝性痙性対麻痺
@@ -1570,12 +2005,18 @@
     source: 'Meyyazhagan A, Orlacchio A. Hereditary Spastic Paraplegia: An Update. Int J Mol Sci. 2022;23(3):1697'
     doi: 10.3390/ijms23031697
     pmid: '35163618'
-    pmcid: null
+    pmcid: PMC8835766
     url: https://doi.org/10.3390/ijms23031697
     source_license: CC BY 4.0
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 割合は総説の公開全文から読み取った（表から読み取りに準ずる扱い）。確立した疾患修飾療法はなく、治療は対症療法とリハビリテーションが中心である。
   curriculum:
     kokushi: 医学各論 Ⅸ-4-F-③（遺伝性痙性対麻痺、c）
@@ -1584,12 +2025,18 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/29_ns_b_std.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC8835766 に設定（DOI 10.3390/ijms23031697 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ND-044
   domain: ND
   subdomain: 筋萎縮性側索硬化症
@@ -1611,6 +2058,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（作り手の調査バッチ14 2026-11-11）：Ferullo 2024（Brain Sci、CC BY、新規 SRC 提案）。裏づける部分：Gold Coast 基準の要件（進行性運動障害、1領域で上下徴候または2領域以上で下位徴候、他疾患の除外）を全文がそのまま再掲。原典には PubMed 抄録自体がない
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: 出典論文の抄録はPubMedに収載されていないため、基準の文言は同基準を引用した公開レビュー全文（PMC）でも照合した。改訂El Escorial基準との使い分けは診療ガイドラインによる。
   curriculum:
     kokushi: 医学各論 Ⅸ-4-G-①（筋萎縮性側索硬化症<ALS>、a）
@@ -1619,7 +2072,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1628,6 +2081,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（作り手の調査バッチ14 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ND-045
   domain: ND
   subdomain: 筋萎縮性側索硬化症
@@ -1649,6 +2105,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: リルゾールは国内でALS治療薬として承認・保険収載されている。生存期間への効果の大きさは本カードの出典抄録に明示されていないため、命題には含めなかった。
   curriculum:
     kokushi: 医学各論 Ⅸ-4-G-①（筋萎縮性側索硬化症<ALS>、a）
@@ -1657,7 +2119,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1666,6 +2128,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-1691 の照合結果に合わせる）。作り手（Muse）のライセンス照合 第2回（reports/license_check_02_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ND-046
   domain: ND
   subdomain: 筋萎縮性側索硬化症
@@ -1687,6 +2152,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 数値は抄録で確認。対象は選択基準を満たす早期例に限られ、全ALS患者への一般化はできない。エダラボンは国内でALSの適応が承認・保険収載されている（2015年に適応追加）。
   curriculum:
     kokushi: 医学各論 Ⅸ-4-G-①（筋萎縮性側索硬化症<ALS>、a）
@@ -1695,12 +2166,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/29_ns_b_std.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ND-047
   domain: ND
   subdomain: 筋萎縮性側索硬化症
@@ -1722,6 +2196,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.nejmgroup.org/legal/terms-of-use.htm
+      notes: null
   uncertainty: トフェルセンは国内で2024年12月に製造販売承認を受けている（販売名クアルソディ、SOD1遺伝子変異陽性のALS）。薬価収載・保険適用の詳細は本作業では確認できておらず、取り込み側での確認を要する。米国ではバイオマーカーに基づく迅速承認の経緯がある。
   curriculum:
     kokushi: 医学各論 Ⅸ-4-G-①（筋萎縮性側索硬化症<ALS>、a）
@@ -1730,12 +2210,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/29_ns_b_std.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ND-048
   domain: ND
   subdomain: 筋萎縮性側索硬化症
@@ -1757,6 +2240,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: 気管切開下陽圧換気を選択するかどうかは本人の意思決定に基づく。国内の診療ガイドライン（筋萎縮性側索硬化症診療ガイドライン2023）でも呼吸管理と意思決定支援が扱われているが、本カードの命題はEFNSガイドラインに基づく。
   curriculum:
     kokushi: 医学各論 Ⅸ-4-G-①（筋萎縮性側索硬化症<ALS>、a）
@@ -1765,7 +2254,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1774,6 +2263,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-1691 の照合結果に合わせる）。作り手（Muse）のライセンス照合 第2回（reports/license_check_02_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ND-049
   domain: ND
   subdomain: 球脊髄性筋萎縮症
@@ -1795,6 +2287,12 @@
     legal_basis: B
     source_class: GOV_US
     corroboration: 元の主出典：SRC-1694（難病情報センター. 球脊髄性筋萎縮症（指定難病 1）概要・診断基準等）。自由に使える資料による裏づけ（作り手の調査（未調査の68枚）2026-11-23）：Tanaka F, Katsuno M, Banno H, Suzuki K, Adachi H, Sobue G. Current Status of Treatment of Spinal and Bulbar Muscular Atrophy. Neural Plast. 2012;2012:369284（DOI 10.1155/2012/369284／PMID 22720173／PMCID PMC3376774、OPEN（CC BY）https://pmc.ncbi.nlm.nih.gov/articles/PMC3376774/）。裏づける部分：AR 遺伝子第1エクソン（Xq11-12）の CAG リピート伸長、X 連鎖性で男性のみ発症・女性は保因者、下位運動ニューロンの喪失。数値の照合：正常範囲 9–36（上限36は一致）、病原側は over 38 と表記
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 出典は日本の指定難病診断基準であり、遺伝学的事実は国際的に共通する。女性化乳房などの軽度のアンドロゲン不全症状や耐糖能異常を合併しうることが同基準に記載されている。リュープロレリン酢酸塩が国内で進行抑制の治療として承認されている旨は本カードの出典外の情報であり、命題には含めなかった。
   curriculum:
     kokushi: 医学各論 Ⅸ-4-G-②（球脊髄性筋萎縮症、b）
@@ -1877,6 +2375,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: クラドリビン、アレムツズマブ、オザニモドなどは欧米で承認されているが日本では承認されておらず（2023年ガイドライン時点）、承認薬の範囲には地域差がある。各薬剤の保険適用は添付文書による。ナタリズマブでは進行性多巣性白質脳症のリスク管理が必要である。
   curriculum:
     kokushi: 医学各論 Ⅸ-4-H-①（多発性硬化症、b）
@@ -1906,12 +2410,18 @@
     source: Wingerchuk DM, Banwell B, Bennett JL, et al.; International Panel for NMO Diagnosis. International consensus diagnostic criteria for neuromyelitis optica spectrum disorders. Neurology. 2015;85(2):177-189
     doi: 10.1212/WNL.0000000000001729
     pmid: '26092914'
-    pmcid: null
+    pmcid: PMC4515040
     url: https://doi.org/10.1212/WNL.0000000000001729
     source_license: Neurology（American Academy of Neurology、CC 表示なし）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 抗体陰性例に求められる追加の画像所見などの詳細は基準本文による。MOG抗体関連疾患は本基準の対象とは区別して扱われる。
   curriculum:
     kokushi: 医学各論 Ⅸ-4-H-②（視神経脊髄炎、b）
@@ -1920,7 +2430,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1929,6 +2439,12 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-1697 の区分の訂正にあわせて provenance.source_class を UNKNOWN から RESTRICTED にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC4515040 に設定（DOI 10.1212/WNL.0000000000001729 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ND-053
   domain: ND
   subdomain: 視神経脊髄炎
@@ -1950,6 +2466,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（GOV_JP（PMDA、公共データ利用規約第1.0版。要約して記載）、作り手の調査 2026-11-11）：PMDA の承認情報：視神経脊髄炎スペクトラム障害の承認年（エクリズマブ2019年、サトラリズマブ2020年、イネビリズマブ2021年、リツキシマブ2022年）がカードと一致
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: リツキシマブの視神経脊髄炎スペクトラム障害への適応は日本で承認されたが、欧米では適応外使用にとどまる（地域差）。インターフェロンβ、フィンゴリモド、ナタリズマブなど多発性硬化症の疾患修飾薬の一部は視神経脊髄炎スペクトラム障害を増悪させるおそれがあるため使用しないことがガイドラインで注意喚起されている。各薬剤の保険適用は添付文書による。補体阻害薬（エクリズマブ、ラブリズマブ）では髄膜炎菌ワクチンの接種が求められる。
   curriculum:
     kokushi: 医学各論 Ⅸ-4-H-②（視神経脊髄炎、b）
@@ -1982,12 +2504,18 @@
     source: 'Rose JJ, Wang L, Xu Q, et al. Carbon Monoxide Poisoning: Pathogenesis, Management, and Future Directions of Therapy. Am J Respir Crit Care Med. 2017'
     doi: 10.1164/rccm.201606-1275CI
     pmid: '27753502'
-    pmcid: null
+    pmcid: PMC5363978
     url: https://doi.org/10.1164/rccm.201606-1275CI
     source_license: American Journal of Respiratory and Critical Care Medicine（CC 表示なし）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://academic.oup.com/pages/standard-publication-reuse-rights
+      notes: null
   uncertainty: 数値は抄録で確認。高気圧酸素療法については、ランダム化比較試験の系統的レビュー（Buckley NA, et al. Cochrane Database Syst Rev. 2011;(4):CD002041、出典表には未収載）で神経学的転帰の改善は確立しておらず、その位置づけは定まっていない。遅発性神経障害の発症時期の幅は本カードでは扱わない。
   curriculum:
     kokushi: 医学各論 Ⅸ-4-I-①（一酸化炭素中毒<CO中毒>、a）
@@ -1996,7 +2524,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -2005,6 +2533,12 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-1698 の照合結果に合わせる）。作り手（Muse）のライセンス照合 第2回（reports/license_check_02_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC5363978 に設定（DOI 10.1164/rccm.201606-1275CI から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ND-055
   domain: ND
   subdomain: 低酸素脳症
@@ -2026,6 +2560,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.nejmgroup.org/legal/terms-of-use.htm
+      notes: null
   uncertainty: 数値は抄録で確認。心停止後の神経学的予後評価は、体温管理と鎮静の影響を除いた時期に複数の指標を組み合わせて行うことが国際的な蘇生後ケアの指針で推奨されているが、その詳細は本カードでは扱わない。体温管理療法そのもの（発熱の予防を含む）は国内の蘇生後ケアでも行われている。
   curriculum:
     kokushi: 医学各論 Ⅸ-4-I-②（低酸素脳症、a）
@@ -2034,12 +2574,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/29_ns_b_std.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ND-056
   domain: ND
   subdomain: 悪性症候群
@@ -2061,6 +2604,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（作り手の調査バッチ14 2026-11-11）：NIH GARD（GOV_US）＋現出典の抄録レコード（抄録レコードの部分は使わない）。裏づける部分：臨床像（発熱・筋強剛・自律神経症状・横紋筋融解）は GARD、治療の第一（原因薬中止・支持療法・ダントロレン／ブロモクリプチン）は抄録が支持
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://journals.sagepub.com/page/policies/text-and-data-mining-license
+      notes: null
   uncertainty: 頻度と死亡率は抄録で確認（文献集計に基づく値）。鑑別すべきセロトニン症候群では、クローヌス（誘発性・自発性・眼球）と反射亢進が診断の中核徴候となる（Dunkley EJ, et al. QJM. 2003;96(9):635-642、Hunter Serotonin Toxicity Criteria。出典表には未収載）点が、鉛管様の筋強剛を呈する悪性症候群と異なる。ダントロレン、ブロモクリプチンはいずれも国内承認薬だが、悪性症候群への使用は適応外の場合があり保険適用の詳細は添付文書による。　【承認状況の再点検 2026-10-31（作り手、PMDA・厚生労働省などの公的情報）】ダントロレン（ダントリウム静注用・カプセル）は効能・効果に悪性症候群を明記しており、同症への使用は適応内である。一方、ブロモクリプチンには悪性症候群の国内適応はない（厚労省『重篤副作用疾患別対応マニュアル』に「我が国での適応はない」と明記）。「いずれも適応外の場合があり」という注記はダントロレンについては失効しており、2剤を分けて書き直す必要がある。
   curriculum:
     kokushi: 医学各論 Ⅸ-4-I-③（悪性症候群、a）
@@ -2069,7 +2618,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -2084,6 +2633,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-1700 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ND-057
   domain: ND
   subdomain: 多発性硬化症
@@ -2105,6 +2657,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 旧カード（ND-050、2017年改訂基準）の主張は2024年改訂でも維持され、髄液陽性の定義にκ遊離軽鎖指数が加わった形で書き換えた。κ遊離軽鎖指数の具体的なカットオフ値など細部は、基準論文の本文（購読制）で確認できていない。
   curriculum:
     kokushi: 医学各論 Ⅸ-4-H-①（多発性硬化症、b）
@@ -2113,7 +2671,7 @@
     created: '2026-11-01'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-01'
@@ -2122,6 +2680,9 @@
   - date: '2026-11-01'
     by: claude-code
     change: ND-050 の作り直しとして作成（第61回）。ND-050 は廃止
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ND-058
   domain: ND
   subdomain: 多発性硬化症
@@ -2143,6 +2704,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 視神経を第5の部位とすることと評価法（MRI・OCT・VEP）は、基準論文の抄録と解説で確認した。評価法ごとの判定の細部は基準論文の本文（購読制）で確認できていない。
   curriculum:
     kokushi: 医学各論 Ⅸ-4-H-①（多発性硬化症、b）
@@ -2151,12 +2718,15 @@
     created: '2026-11-01'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-01'
     by: claude-code
     change: 取り込み：raw/61_brushup.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ND-059
   domain: ND
   subdomain: 多発性硬化症
@@ -2178,6 +2748,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 4部位以上の場合に時間的多発を要しないことは基準論文の抄録で確認した。各組み合わせの適用条件の細部は解説・総説で確認した範囲であり、基準論文の本文（購読制）の照合はしていない。
   curriculum:
     kokushi: 医学各論 Ⅸ-4-H-①（多発性硬化症、b）
@@ -2186,12 +2762,15 @@
     created: '2026-11-01'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-01'
     by: claude-code
     change: 取り込み：raw/61_brushup.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ND-060
   domain: ND
   subdomain: 多発性硬化症
@@ -2213,6 +2792,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 放射線学的孤立症候群で診断できることと付帯条件の組み合わせは、基準論文の抄録と解説で確認した。central vein sign の個数の基準など適用条件の細部は解説経由の確認であり、基準論文の本文（購読制）の照合はしていない。
   curriculum:
     kokushi: 医学各論 Ⅸ-4-H-①（多発性硬化症、b）
@@ -2221,12 +2806,15 @@
     created: '2026-11-01'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-01'
     by: claude-code
     change: 取り込み：raw/61_brushup.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ND-061
   domain: ND
   subdomain: 多発性硬化症
@@ -2248,6 +2836,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 補助所見としての位置づけは基準論文の抄録と解説で確認した。Select-6 の「6個以上」という判定の数値は解説経由の確認であり、基準論文の本文（購読制）の照合はしていない。
   curriculum:
     kokushi: 医学各論 Ⅸ-4-H-①（多発性硬化症、b）
@@ -2256,12 +2850,15 @@
     created: '2026-11-01'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-01'
     by: claude-code
     change: 取り込み：raw/61_brushup.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ND-062
   domain: ND
   subdomain: 脳血管性認知症
@@ -2283,6 +2880,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: コリンエステラーゼ阻害薬（ドネペジル、リバスチグミン、ガランタミン）とメマンチンは小さい効果が示されたにとどまり、規制当局やガイドラインは血管性認知症への適応を認めていない。これらの薬剤は国内ではアルツハイマー型認知症（ドネペジルはレビー小体型認知症も）に承認・保険適用があるが、血管性認知症への適応はない。国内の認知症疾患診療ガイドラインは2026年版が現行だが、その本文は照合できなかったため、本カードは国際的な総説に基づく。脳小血管病の MRI マーカーそのものは ND-010 が担い、本カードでは扱わない。（出典内の位置：本文の病型表（Table 1）、認知機能の節、管理の節）
   curriculum:
     kokushi: 医学各論 Ⅸ-1-E-③（脳血管性認知症、a）
@@ -2291,12 +2894,15 @@
     created: '2026-11-01'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-01'
     by: claude-code
     change: 取り込み：raw/65_brushup_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ND-063
   domain: ND
   subdomain: 一酸化炭素中毒
@@ -2312,12 +2918,18 @@
     source: 'Rose JJ, Wang L, Xu Q, et al. Carbon Monoxide Poisoning: Pathogenesis, Management, and Future Directions of Therapy. Am J Respir Crit Care Med. 2017'
     doi: 10.1164/rccm.201606-1275CI
     pmid: '27753502'
-    pmcid: null
+    pmcid: PMC5363978
     url: https://doi.org/10.1164/rccm.201606-1275CI
     source_license: American Journal of Respiratory and Critical Care Medicine（CC 表示なし）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://academic.oup.com/pages/standard-publication-reuse-rights
+      notes: null
   uncertainty: COHb の目安値と消失半減期の数値は総説（SRC-1698）の本文で確認した。高気圧酸素療法の位置づけについては、無作為化比較試験の系統的レビュー（Buckley NA, et al. Cochrane Database Syst Rev. 2011;(4):CD002041、出典表には未収載）で神経学的転帰の改善は確立しておらず、その適応は定まっていない。SRC-1698 の PMCID は PMC5363978 が候補（マスターでは null のため本カードも null とし、補完は取り込み側の照合に委ねる）。神経認知障害の頻度などの予後は既存カード ND-054 が担い、本カードでは扱わない。
   curriculum:
     kokushi: 医学各論 Ⅸ-4-I-①（一酸化炭素中毒<CO中毒>、a）
@@ -2326,7 +2938,7 @@
     created: '2026-11-01'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-01'
@@ -2335,6 +2947,12 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-1698 の照合結果に合わせる）。作り手（Muse）のライセンス照合 第2回（reports/license_check_02_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC5363978 に設定（DOI 10.1164/rccm.201606-1275CI から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ND-064
   domain: ND
   subdomain: 低酸素脳症
@@ -2356,6 +2974,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 予後評価の指標と組み合わせの基準はガイドライン本文で確認した。体温管理の推奨文は、ガイドライン本文の推奨ボックスがテキストとして抽出できなかったため、NICE の資料に引用された同ガイドラインの推奨文で確認した。2022年には ILCOR の更新で37.5℃以下を目標とする積極的な発熱予防が提案され、ERC/ESICM も同年に発熱予防を重視する体温管理の改訂声明を出しており、現在の位置づけは発熱予防が中心である。33℃を目標とする管理が発熱予防中心の平温管理より死亡率を下げなかったことは既存カード ND-055（TTM2試験）が担う。
   curriculum:
     kokushi: 医学各論 Ⅸ-4-I-②（低酸素脳症、a）
@@ -2364,9 +2988,12 @@
     created: '2026-11-01'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-01'
     by: claude-code
     change: 取り込み：raw/65_brushup_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）

@@ -19,6 +19,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-7072（University of Hawai'i の Case-Based Pediatrics 教材。副子の材料はプラスターとグラスファイバーが主で、石膏は成形性に優れ重く、グラスファイバーは軽く速く固まる）、SRC-7073（富士市の応急手当ハンドブック。副子は骨折部の上下の関節を含む十分な長さ・強さ・幅のものを用いる）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: true
+      license_from_crossref: null
+      notes: null
   uncertainty: 3点で一致を確認（検証メモ参照）。材料の硬化時間などの数値は資料ごとに表記が異なり、3点で一致した値を確認できなかったため書いていない。固定の原則そのものは JB-001（保留中）が担う題材で、本カードは材料ごとの適応に限る。
   curriculum:
     kokushi: 柔道整復師国試2022 柔道整復理論 総論11 初期の施術（固定法）
@@ -27,12 +33,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/JT2_judo_therapy.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: JB-006
   domain: JB
   subdomain: 包帯法（三角巾）
@@ -54,6 +63,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: SRC-7082（日本赤十字社の応急手当の解説。包帯の解説を含む）、SRC-7856（越谷市消防局の応急手当資料。前腕への被覆の手順と腕の吊り方の手順：頂点を肘側に置くこと、両端を首の後ろで結ぶこと、肘の部分を留めて抜けないようにすること、歩行時の動揺を防ぐ固定を加えること）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 3点で一致を確認（検証メモ参照）。富士市のハンドブック（SRC-7073）の「三角巾を使っての手当」の節で、たたみ三角巾の作り方、腕を吊る手順（頂点を肘側に置き健側の肩に一端をかけ、他端を患側の肩へ折り上げて結ぶ）、副子を八つ折の三角巾で固定することを本文で確認し、越谷市消防局の資料（SRC-7856）でも腕の吊り方と前腕の被覆の手順が一致した。日本赤十字社の解説（SRC-7082）は第2陣で本文確認済みの包帯の解説である。冠名包帯法は第2陣（JB-005欠番）と同じく、本文を読める資料で確認できないため含めていない。
   curriculum:
     kokushi: 柔道整復師国試2022 必修34 包帯法／柔道整復理論 総論14 包帯法
@@ -89,6 +104,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-8422（Grabau JD ら 2025。損傷していない関節の固定を最小限にすべきとする）、SRC-8423（Ramalingam W、Lamer S 2025。固定の範囲を使い分ける比較研究を紹介）、SRC-1953（Beeharry & Ahmad 2024。固定の原則として安定した固定が治癒を助ける）、SRC-7082（日本赤十字社の応急手当。安静と固定、末梢を観察できるようにすること）、SRC-6215（国家試験 第32回 午前 問35。固定時の注意）、SRC-6216（国家試験 第33回 午前 問11。末梢の循環と運動の確認）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: true
+      license_from_crossref: null
+      notes: null
   uncertainty: 3点で一致を確認：安静と固定は、国家試験 第32回 午前 問35、Boyd ら（Am Fam Physician、2009、SRC-7071）の固定の方法の節、Beeharry & Ahmad（Cureus、2024、SRC-1953）の固定の原則、日本赤十字社の応急手当（SRC-7082）で一致を確かめた。損傷していない関節の固定を最小限にとどめることは、Boyd ら（過度の固定の害）、Grabau ら（JPOSNA、2025、SRC-8422）の Key Concepts、Ramalingam & Lamer（JPOSNA、2025、SRC-8423）の短下肢ギプスと長下肢ギプスの比較の紹介の3点で一致を確かめた。材料と方法の選択は、Boyd ら（部位・急性度・安定性による選択）と国家試験の正答（部位に応じた当て物）などで確認した。末梢の循環と神経の確認は、国家試験（第32回 午前 問35、第33回 午前 問11）、Boyd ら、日本赤十字社の3点で一致を確かめた。第32回の合格発表には採点上の取扱いの掲載がなく、第33回の取扱いは午前 問39のみで、本カードの問題はいずれも対象外。もとのカードにあった機能的肢位（機能位）は、Boyd らと Grabau らの論文2点で確認できるが3点に届かなかったため主張に入れていない。Grabau らと Ramalingam & Lamer は小児整形外科の総説であり、対象が限られる点に留意する。
   curriculum:
     kokushi: 柔道整復師国試2022 柔道整復理論 総論11 包帯・固定の基本
@@ -97,12 +118,15 @@
     created: '2026-12-08'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-08'
     by: claude-code
     change: 取り込み：raw/HOLD1a_judo_ingest.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: JB-002
   domain: JB
   subdomain: 固定法
@@ -124,6 +148,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-8424（Kingston and Richmond NHS Foundation Trust の患者向け案内「Caring for your cast」。指・趾の色、健側より冷たいこと、腫脹の増加、しびれや感覚の喪失、動かしにくさを連絡すべき症状として列挙）、SRC-8423（Ramalingam W、Lamer S 2025。疼痛の増加は調べるべき徴候であり、圧迫による皮膚の障害や整復位の喪失を合併症に挙げる）、SRC-6216（国家試験 第33回 午前 問11。爪を圧迫して循環をみること、指の運動の確認、包帯がきついときの症状への対応指導）、SRC-6215（国家試験 第32回 午前 問31・問13。固定後の疼痛への対応と局所圧迫による疼痛）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: true
+      license_from_crossref: null
+      notes: null
   uncertainty: 3点で一致を確認：観察の項目のそろいは、国家試験（第33回 午前 問11、第32回 午前 問31・問13）、Boyd ら（Am Fam Physician、2009、SRC-7071）の合併症と固定後の評価の節、Kingston and Richmond NHS Foundation Trust の患者向け案内（SRC-8424）の3点で一致を確かめた。皮膚の温度については、案内が「健側より冷たい」ことを症状として挙げる形であり、表現をそれに合わせた。疼痛の増加を調べるべき徴候とすることと、固定の適合の再評価は、Boyd らと Ramalingam & Lamer（JPOSNA、2025、SRC-8423）でも確認した。第33回の採点上の取扱いは午前 問39のみ、第32回の合格発表には取扱いの掲載がなく、本カードの問題はいずれも対象外。SRC-8424 は英国の公的医療機関の患者向け案内であり、査読論文ではない。Ramalingam & Lamer は小児の下腿ギプスが対象である。
   curriculum:
     kokushi: 柔道整復師国試2022 柔道整復理論 総論11 包帯・固定の基本
@@ -132,9 +162,12 @@
     created: '2026-12-08'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-08'
     by: claude-code
     change: 取り込み：raw/HOLD1a_judo_ingest.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）

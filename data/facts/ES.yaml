@@ -20,7 +20,7 @@
     source_class: OPEN
     corroboration: 抄録
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by/4.0
@@ -84,7 +84,7 @@
     source_class: OPEN
     corroboration: 序論
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by/4.0
@@ -149,7 +149,7 @@
     source_class: OPEN
     corroboration: GL本文：重症REの初期治療はボノプラザン20 mgを4週、維持は10 mg
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by/4.0
@@ -217,7 +217,7 @@
     source_class: OPEN
     corroboration: 抄録
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by/4.0
@@ -281,7 +281,7 @@
     source_class: RESTRICTED
     corroboration: W01でもC・Dを重症としている。自由に使える資料による裏づけ（作り手の調査（未調査の68枚）2026-11-23）：Iwakiri K, et al. Evidence-based clinical practice guidelines for gastroesophageal reflux disease 2021. J Gastroenterol 2022;57:267-285（既存 SRC-5201）（DOI 10.1007/s00535-022-01861-z／PMID 35226174／PMCID PMC8938399。OPEN（CC BY 4.0）。PMC 全文に CC BY 4.0 の表示あり：https://pmc.ncbi.nlm.nih.gov/articles/PMC8938399/）。裏づける部分：LA分類が最も検証され再現性の高い分類であること、重症RE＝グレードC/D・軽症RE＝グレードA/Bという重症度区分。数値の照合：候補資料に個別グレードの定義数値（5 mm、75%）の記載なし（照合対象なし）。留保：グレードA〜Dの個別定義（傷害の長さ・全周の割合）は候補資料に含まれないため B。既存マスター登録済み（SRC-5201、OPEN）
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: null
@@ -294,7 +294,7 @@
     created: '2026-10-10'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-12'
@@ -318,6 +318,9 @@
   - date: '2026-11-23'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（作り手の調査（未調査の68枚）2026-11-23）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ES-006
   domain: ES
   subdomain: GERD・NERD・Barrett食道
@@ -339,7 +342,7 @@
     source_class: OPEN
     corroboration: Expert Opin Drug Saf 2026
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by/4.0
@@ -404,7 +407,7 @@
     source_class: OPEN
     corroboration: 二次資料（Manabe 2026）がW01を引用している
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by/4.0
@@ -468,7 +471,7 @@
     source_class: OPEN
     corroboration: GL本文：多チャンネルインピーダンス・pHモニタリングで酸・非酸逆流を検出でき、治療抵抗例の病態評価に推奨
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by/4.0
@@ -524,7 +527,7 @@
     source_class: RESTRICTED
     corroboration: PMC12470591、PMID 39694203（ワイヤレスpHの検証）
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: http://creativecommons.org/licenses/by-nc/4.0/
@@ -537,7 +540,7 @@
     created: '2026-10-10'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-12'
@@ -576,6 +579,9 @@
   - date: '2026-11-01'
     by: claude-code
     change: ブラッシュアップE：condition.region に「国際」を入れた（作り手の候補、確度中。文字列だった condition を 対象 に移した）。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ES-010
   domain: ES
   subdomain: GERD・NERD・Barrett食道
@@ -597,7 +603,7 @@
     source_class: OPEN
     corroboration: 診断に関するCQ（本文で要確認）
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by/4.0
@@ -658,7 +664,7 @@
     source_class: OPEN
     corroboration: GL本文に ARMS の記載はない
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by/4.0
@@ -719,7 +725,7 @@
     source_class: OPEN
     corroboration: 規約本文で文言を要確認
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by/4.0
@@ -732,7 +738,7 @@
     created: '2026-10-10'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-12'
@@ -747,6 +753,9 @@
   - date: '2026-11-23'
     by: claude-code
     change: source_ref=SRC-5203 を付与（照合方法：DOI の一致。旧形式で空だった。主張文・出典の記載は変更なし）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ES-013
   domain: ES
   subdomain: GERD・NERD・Barrett食道
@@ -768,7 +777,7 @@
     source_class: RESTRICTED
     corroboration: '定義の節で要確認。自由に使える資料による裏づけ（作り手の調査（未調査の68枚）2026-11-23）：Stawinski PM, et al. Barrett''s Esophagus: An Updated Review. Diagnostics 2023;13:321（DOI 10.3390/diagnostics13020321／PMID 36673131／PMCID PMC9858189。OPEN（CC BY 4.0）。PMC 全文で確認：https://pmc.ncbi.nlm.nih.gov/articles/PMC9858189/）。裏づける部分：診断＝胃ひだより口側に1 cm以上の円柱上皮があり生検で確認すること。数値の照合：1 cm：一致。留保：「生検で腸上皮化生を認めること」の必須性まで候補資料の記載が明確でないため B'
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: null
@@ -835,7 +844,7 @@
     source_class: RESTRICTED
     corroboration: 同GLの多施設コホートでは、NDBEの癌化率は3 cm未満で年0.07%、3 cm以上で年0.25%
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: null
@@ -905,7 +914,7 @@
     source_class: OPEN
     corroboration: 本文のSummaryで確認済み
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by/4.0
@@ -961,11 +970,11 @@
     source_class: OPEN
     corroboration: AGA Clinical Practice Update（CGH 2022）と一致。元の主出典：SRC-5204（Shaheen NJ, et al. ACG Barrett's Esophagus guideline. Am J Gastroenterol 2022;117:559-587）
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
-      license_from_crossref: null
-      notes: Crossrefに license の記載なし（source_class は現状維持）
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: low
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)'
@@ -1031,7 +1040,7 @@
     source_class: RESTRICTED
     corroboration: 'ACG 2015。自由に使える資料による裏づけ（作り手の調査（未調査の68枚）2026-11-23）：Stawinski PM, et al. Barrett''s Esophagus: An Updated Review. Diagnostics 2023;13:321（DOI 10.3390/diagnostics13020321／PMID 36673131／PMCID PMC9858189。OPEN（CC BY 4.0）。PMC 全文で確認：https://pmc.ncbi.nlm.nih.gov/articles/PMC9858189/）。裏づける部分：Seattle protocol（4方向の系統的生検を、GERD の炎症を十分に制御した状態で行う）。数値の照合：部分的に不一致：カードは「2 cm間隔」と固定するが、候補資料の記載は「1〜2 cm間隔」と幅がある。留保：間隔の表記が資料間で異なるため B（§3 の指摘欄にも記載）'
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: null
@@ -1107,11 +1116,11 @@
     source_class: OPEN
     corroboration: 'AGREEも同じ閾値。元の主出典：SRC-5206（ACG Clinical Guideline: EoE. Am J Gastroenterol 2025）。自由に使える資料による裏づけ（作り手の調査（未調査の68枚）2026-11-23）：Farah A, et al. The Dynamic Evolution of Eosinophilic Esophagitis. Diagnostics. 2025;15:240（DOI 10.3390/diagnostics15030240／PMID 39941170／PMCID PMC11816659、OPEN（CC BY 4.0））。裏づける部分：診断の3条件'
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
-      license_from_crossref: null
-      notes: Crossrefに license の記載なし（source_class は現状維持）
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: low
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)'
@@ -1177,7 +1186,7 @@
     source_class: RESTRICTED
     corroboration: ACG 2025。自由に使える資料による裏づけ（作り手の調査（未調査の68枚）2026-11-23）：Farah A, et al. The Dynamic Evolution of Eosinophilic Esophagitis. Diagnostics 2025;15:240（DOI 10.3390/diagnostics15030240／PMID 39941170／PMCID PMC11816659。OPEN（CC BY 4.0）。Crossref の刊行版ライセンスと PMC 全文で確認：https://pmc.ncbi.nlm.nih.gov/articles/PMC11816659/）。裏づける部分：PPI 反応性食道好酸球増多は EoE と組織学的・分子的特徴を共有すること、PPI が EoE の治療として寛解をもたらすこと（組織学的寛解 <15個/HPF の達成率の記載あり）。数値の照合：数値の主張なし（照合対象なし）。留保：「PPI trial を診断基準から外した」という基準改定そのものの明記は候補資料にないため B
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
@@ -1242,11 +1251,11 @@
     source_class: RESTRICTED
     corroboration: PubMedの抄録
     id_check:
-      checked_at: '2026-10-13'
-      doi_resolved: true
-      pmid_matched: true
-      license_from_crossref: https://creativecommons.org/licenses/by-nc/4.0/
-      notes: null
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 'unresolved：https://api.crossref.org/works/10.5415/apallergy.2020.10.e16: 再試行の上限'
   uncertainty: low
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-02-07-030 (id: JlAKplE)'
@@ -1309,11 +1318,11 @@
     source_class: OPEN
     corroboration: 'ACG 2025で要確認。元の主出典：SRC-5209（Hirano I, et al. Endoscopic assessment of the oesophageal features of eosinophilic oesophagitis: validation of a novel classification and grading system. Gut 2013;62:489-495）。自由に使える資料による裏づけ（作り手の調査（未調査の68枚）2026-11-23）：Farah A, et al. Diagnostics. 2025;15:240（同上、OPEN）。裏づける部分：EREFS の構成要素（Edema, Rings, Exudates, Furrows, Stenosis）'
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
-      license_from_crossref: null
-      notes: Crossrefに license の記載なし（source_class は現状維持）
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: low（抄録で照合）
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-02-07-030 (id: JlAKplE)'
@@ -1370,7 +1379,7 @@
     source_class: RESTRICTED
     corroboration: 15個/HPF未満を目標とする記載は確認済み。自由に使える資料による裏づけ（作り手の調査（未調査の68枚）2026-11-23）：Farah A, et al. The Dynamic Evolution of Eosinophilic Esophagitis. Diagnostics 2025;15:240（DOI 10.3390/diagnostics15030240／PMID 39941170／PMCID PMC11816659。OPEN（CC BY 4.0）。PMC 全文で確認：https://pmc.ncbi.nlm.nih.gov/articles/PMC11816659/）。裏づける部分：管理の選択肢として除去食療法・PPI・嚥下局所ステロイドを挙げ、組織学的寛解を好酸球15個/HPF未満とすること。数値の照合：15個/HPF未満：一致。留保：候補資料は生物学的製剤・拡張術も管理に含めており、「初期治療は3つ」という枠組みそのものの提示ではないため B。現行出典（ACG EoE 2025）は CC BY ではなかった
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: null
@@ -1383,7 +1392,7 @@
     created: '2026-10-10'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-12'
@@ -1416,6 +1425,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-5206 の照合結果に合わせる）。作り手（Muse）のライセンス照合 第2回（reports/license_check_02_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ES-023
   domain: ES
   subdomain: 好酸球性食道炎（EoE）
@@ -1438,7 +1450,7 @@
     source_class: RESTRICTED
     corroboration: PubMed、ClinicalTrials.gov NCT03633617：パートAの組織学的寛解60%（25/42）対5%（2/39）。パートBの隔週投与群は60%（49/81）。自由に使える資料による裏づけ（GOV_US、作り手の調査バッチ27 2026-11-11）：ClinicalTrials.gov NCT03633617（デュピルマブ EoE 試験、結果掲載あり）。裏づける部分と留保：組織学的寛解（ピーク好酸球数 ≤6/hpf の達成割合）の差はパートA 55.3%・パートB 56.0%（いずれも p<0.0001）。嚥下障害スコア（DSQ）の改善はパートA で LS 平均差 −12.32（p=0.0004）。留保：DSQ はパートB では有意でなかった（−0.51、p=0.84）。カードの文言は NEJM 本文の総括に沿う
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: http://www.nejmgroup.org/legal/terms-of-use.htm
@@ -1518,7 +1530,7 @@
     source_class: RESTRICTED
     corroboration: '慶應義塾大学病院 KOMPAS（2024年5月）、サノフィプレスリリース（2022-05-20）。自由に使える資料による裏づけ（作り手の調査（未調査の68枚）2026-11-23）：U.S. Food and Drug Administration. Orphan Drug Designations and Approvals: dupilumab (Dupixent), eosinophilic esophagitis（（登録番号なし）。GOV_US（FDA の公的データベース）：https://www.accessdata.fda.gov/scripts/opdlisting/oopd/detailedIndex.cfm?cfgridkey=599317）。裏づける部分：米国 FDA の承認日と適応（2022年5月20日に12歳以上・体重40 kg以上、2024年1月25日に1歳以上・体重15 kg以上へ拡大）。数値の照合：2022-05-20：一致。拡大は2024-01-25で、カードの「2024年1月」と一致。留保：日本の部分は PMDA の患者向ガイド（デュピクセント、2026年3月更新）で効能・効果に EoE がないことを否定的に確認したにとどまる。PMDA 確認結果：審査報告書には製造販売業者等の著作権物が含まれ無断複製・転載・頒布は禁止され、添付文書等も製造販売業者が著作権を有するため、PMDA 資料は GOV_JP・OPEN の候補にはならない。デュピルマブ EoE 第III相試験（NCT03633617）は ClinicalTrials.gov に結果登録あり'
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -1585,7 +1597,7 @@
     source_class: RESTRICTED
     corroboration: PMC8034247の表
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
@@ -1598,7 +1610,7 @@
     created: '2026-10-10'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-12'
@@ -1616,6 +1628,9 @@
   - date: '2026-10-12'
     by: claude-code
     change: 'curriculum を設定（proposals/curriculum_map_ES.csv、人間が2026-10-12にチャットで推奨案を一括承認）。変更前：{''core_curriculum'': ''要確認'', ''kokushi'': ''食道アカラシア・食道運動障害''}'
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ES-026
   domain: ES
   subdomain: 食道運動障害
@@ -1637,7 +1652,7 @@
     source_class: RESTRICTED
     corroboration: PubMed 35232920
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
@@ -1650,7 +1665,7 @@
     created: '2026-10-10'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-12'
@@ -1668,6 +1683,9 @@
   - date: '2026-10-12'
     by: claude-code
     change: 'curriculum を設定（proposals/curriculum_map_ES.csv、人間が2026-10-12にチャットで推奨案を一括承認）。変更前：{''core_curriculum'': ''要確認'', ''kokushi'': ''食道アカラシア・食道運動障害''}'
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ES-027
   domain: ES
   subdomain: 食道運動障害
@@ -1689,7 +1707,7 @@
     source_class: RESTRICTED
     corroboration: 二次レビュー。原典で要確認
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
@@ -1747,7 +1765,7 @@
     source_class: RESTRICTED
     corroboration: DLの閾値は要確認
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
@@ -1806,7 +1824,7 @@
     source_class: RESTRICTED
     corroboration: Myers, Annals of Esophagus（III型アカラシアの定義：早期収縮が20%以上）
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
@@ -1894,7 +1912,7 @@
     source_class: RESTRICTED
     corroboration: PMC8034247の表
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
@@ -1950,7 +1968,7 @@
     source_class: RESTRICTED
     corroboration: 総説の二次引用：オピオイド使用66例中83%に異常（遠位食道攣縮45%、EGJOO 27%、III型11%）。原著は未特定
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
@@ -2036,7 +2054,7 @@
     source_class: RESTRICTED
     corroboration: PubMedの論評 PMID 32242371 の「Comment on」欄で書誌とPMIDを照合
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: http://www.nejmgroup.org/legal/terms-of-use.htm
@@ -2109,7 +2127,7 @@
     source_class: RESTRICTED
     corroboration: NEJMのレター
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: http://www.nejmgroup.org/legal/terms-of-use.htm
@@ -2173,7 +2191,7 @@
     source_class: RESTRICTED
     corroboration: ACG・ASGE 2020で要確認。自由に使える資料による裏づけ（作り手の調査（未調査の68枚）2026-11-23）：Tamanna S, et al. Robotic Heller Myotomy. Cureus 2025;17(10):e95637（DOI 10.7759/cureus.95637／PMID 41322928／PMCID PMC12661127。OPEN（CC BY 4.0）。PMC 全文で確認：https://pmc.ncbi.nlm.nih.gov/articles/PMC12661127/）。裏づける部分：III型では病変に合わせた長めの筋切開が可能で、現行のガイダンスは III型で POEM を支持すること（POEM の筋切開長 11.6〜16 cm に対し外科的筋切開 8〜8.6 cm）。数値の照合：カードに数値の主張なし。候補資料の筋切開長は参考値として記載。留保：ACG の推奨文そのもの（PD より有効、拡大筋切開を伴う LHM も選択肢）は候補資料に含まれないため B
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: null
@@ -2232,7 +2250,7 @@
     source_class: GOV_JP
     corroboration: 日本対がん協会（2024年の全がん死亡384,111人が一致）
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -2345,7 +2363,7 @@
     source_class: OPEN
     corroboration: 60〜70歳代が約7割。部位は胸部下部28%、胸部上部12%、腹部8%、頸部5%
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by/4.0
@@ -2400,7 +2418,7 @@
     source_class: OPEN
     corroboration: 本文
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by/4.0
@@ -2455,7 +2473,7 @@
     source_class: OPEN
     corroboration: 本文
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by/4.0
@@ -2510,7 +2528,7 @@
     source_class: OPEN
     corroboration: ALDH2ヘテロ型でのオッズ比は要確認
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by/4.0
@@ -2568,7 +2586,7 @@
     source_class: OPEN
     corroboration: 多重癌が多いことは確認済み
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by/4.0
@@ -2666,7 +2684,7 @@
     source_class: OPEN
     corroboration: W06（PMID 28386209）、PMID 28706424
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by/4.0
@@ -2679,7 +2697,7 @@
     created: '2026-10-10'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-12'
@@ -2697,6 +2715,9 @@
   - date: '2026-11-23'
     by: claude-code
     change: source_ref=SRC-5203 を付与（照合方法：DOI の一致。旧形式で空だった。主張文・出典の記載は変更なし）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ES-044
   domain: ES
   subdomain: 食道癌
@@ -2718,7 +2739,7 @@
     source_class: OPEN
     corroboration: 陽性的中率はB1 92.4%、B3 90.7%（BMC Gastroenterol 2024）
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by/4.0
@@ -2731,7 +2752,7 @@
     created: '2026-10-10'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-12'
@@ -2749,6 +2770,9 @@
   - date: '2026-11-23'
     by: claude-code
     change: source_ref=SRC-5203 を付与（照合方法：DOI の一致。旧形式で空だった。主張文・出典の記載は変更なし）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ES-045
   domain: ES
   subdomain: 食道癌
@@ -2770,7 +2794,7 @@
     source_class: OPEN
     corroboration: W15、PMC6510875
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by/4.0
@@ -2783,7 +2807,7 @@
     created: '2026-10-10'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-12'
@@ -2798,6 +2822,9 @@
   - date: '2026-11-23'
     by: claude-code
     change: source_ref=SRC-5205 を付与（照合方法：DOI の一致。旧形式で空だった。主張文・出典の記載は変更なし）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ES-046
   domain: ES
   subdomain: 食道癌
@@ -2819,7 +2846,7 @@
     source_class: RESTRICTED
     corroboration: Clin Endosc 2022。自由に使える資料による裏づけ（OPEN、作り手の調査バッチ27 2026-11-11）：日本食道学会 食道癌診療ガイドライン2022 part 2。Esophagus. 2023（PMID 36933136、PMCID PMC10024303、CC BY 4.0、新規 SRC 候補）。裏づける部分と留保：内視鏡切除後の狭窄予防として経口プレドニゾロン・トリアムシノロン局注（および併用）を強く推奨する推奨文と、切除後潰瘍が全周の ≥3/4 に及ぶ場合に狭窄予防策を検討すべきとする記述が全文にある。「長径5 cm超の全周性病変は適応外」の部分は対象外
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
@@ -2832,7 +2859,7 @@
     created: '2026-10-10'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-12'
@@ -2862,6 +2889,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（OPEN、作り手の調査バッチ27 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ES-047
   domain: ES
   subdomain: 食道癌
@@ -2883,7 +2913,7 @@
     source_class: OPEN
     corroboration: 二次資料経由。本文で要確認
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by/4.0
@@ -2938,7 +2968,7 @@
     source_class: OPEN
     corroboration: 具体的な相違点は要確認
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by/4.0
@@ -2951,7 +2981,7 @@
     created: '2026-10-10'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-12'
@@ -2969,6 +2999,9 @@
   - date: '2026-11-23'
     by: claude-code
     change: source_ref=SRC-5203 を付与（照合方法：DOI の一致。旧形式で空だった。主張文・出典の記載は変更なし）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ES-049
   domain: ES
   subdomain: 食道癌
@@ -2991,7 +3024,7 @@
     source_class: RESTRICTED
     corroboration: Matsuda S, Ann Surg Oncol（JCOG1109探索的解析）
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
@@ -3070,7 +3103,7 @@
     source_class: RESTRICTED
     corroboration: 二次資料（PMC12321551）
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
@@ -3083,7 +3116,7 @@
     created: '2026-10-10'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-12'
@@ -3110,6 +3143,9 @@
   - date: '2026-10-12'
     by: claude-code
     change: 'curriculum を設定（proposals/curriculum_map_ES.csv、人間が2026-10-12にチャットで推奨案を一括承認）。変更前：{''core_curriculum'': ''要確認'', ''kokushi'': ''食道癌''}'
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ES-051
   domain: ES
   subdomain: 食道癌
@@ -3132,7 +3168,7 @@
     source_class: RESTRICTED
     corroboration: Verhoeven RHA, Int J Cancer 2026。自由に使える資料による裏づけ（GOV_US、作り手の調査バッチ27 2026-11-11）：ClinicalTrials.gov NCT02743494（CheckMate 577、結果掲載あり）。裏づける部分と留保：無病生存期間の中央値 22.41 か月対 11.04 か月（HR 0.69、p=0.0003）がカードの 22.4 対 11.0 と一致。全生存は HR 0.85（p=0.1064）で有意でなく、カードの最終解析の記述と整合
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: http://www.nejmgroup.org/legal/terms-of-use.htm
@@ -3217,7 +3253,7 @@
     legal_basis: B
     source_class: RESTRICTED
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: http://www.nejmgroup.org/legal/terms-of-use.htm
@@ -3300,7 +3336,7 @@
     source_class: RESTRICTED
     corroboration: 日本人サブグループ解析はPMC9436840。自由に使える資料による裏づけ（GOV_US、作り手の調査バッチ27 2026-11-11）：ClinicalTrials.gov NCT03189719（KEYNOTE-590、結果掲載あり）。裏づける部分と留保：扁平上皮癌かつ PD-L1 CPS 10以上の集団の全生存中央値 13.9 か月対 8.8 か月がカードと完全一致。カードの HR 0.57 は本調査では登録表示の範囲で個別に抽出していない
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
@@ -3368,7 +3404,7 @@
     source_class: RESTRICTED
     corroboration: Kato K, Esophagus 2026（日本人5年、PMID 42047965）
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
@@ -3453,7 +3489,7 @@
     source_class: OPEN
     corroboration: 治療アルゴリズム（要確認）
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by/4.0
@@ -3506,7 +3542,7 @@
     source_class: OPEN
     corroboration: 本文で確認済み
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by/4.0
@@ -3561,11 +3597,11 @@
     source_class: OPEN
     corroboration: Baveno VII。元の主出典：SRC-5211（Kaplan DE, et al. AASLD Practice Guidance, portal hypertension and varices. Hepatology 2024;79:1180-1211）
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
-      license_from_crossref: null
-      notes: Crossrefに license の記載なし（source_class は現状維持）
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/ http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: low
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)'
@@ -3619,7 +3655,7 @@
     source_class: RESTRICTED
     corroboration: Baveno VII 5.14・5.15。自由に使える資料による裏づけ（作り手の調査（未調査の68枚）2026-11-23）：Brown RS Jr, et al. Hepatol Commun 2025;9:e0682（DOI 10.1097/HC9.0000000000000682／PMID 40178492／PMCID PMC11970884。OPEN（CC BY 4.0）。PMC 全文で確認：https://pmc.ncbi.nlm.nih.gov/articles/PMC11970884/）。裏づける部分：CSPH のある代償性肝硬変で NSBB（カルベジロール 12.5 mg/日を優先）を考慮し、目的を非代償化の予防とすること。数値の照合：カルベジロール 12.5 mg/日：一致。留保：Baveno VII への帰属の明記が候補資料にないため B。なお根拠となる PREDESCI 試験（NCT01059396）は ClinicalTrials.gov に結果登録がなく（Results 未掲載）、登録数値は使えなかった
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: null
@@ -3680,7 +3716,7 @@
     source_class: RESTRICTED
     corroboration: ガイダンスの推奨文。自由に使える資料による裏づけ（作り手の調査（未調査の68枚）2026-11-23）：Brown RS Jr, et al. Hepatol Commun 2025;9:e0682（DOI 10.1097/HC9.0000000000000682／PMID 40178492／PMCID PMC11970884。OPEN（CC BY 4.0）。PMC 全文で確認：https://pmc.ncbi.nlm.nih.gov/articles/PMC11970884/）。裏づける部分：NSBB としてカルベジロールを優先することと、その用量 12.5 mg/日。数値の照合：部分的に不一致：上限 12.5 mg/日は一致するが、維持量の下限 6.25 mg/日を含む「6.25〜12.5 mg/日」の範囲表記は候補資料にない。留保：範囲の下限を裏づける自由な資料は他に見つからなかった
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: null
@@ -3693,7 +3729,7 @@
     created: '2026-10-10'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-12'
@@ -3714,6 +3750,9 @@
   - date: '2026-11-23'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（作り手の調査（未調査の68枚）2026-11-23）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ES-060
   domain: ES
   subdomain: 食道静脈瘤・門脈圧亢進症
@@ -3735,7 +3774,7 @@
     source_class: RESTRICTED
     corroboration: ガイダンス本文。自由に使える資料による裏づけ（作り手の調査（未調査の68枚）2026-11-23）：Brown RS Jr, et al. Hepatol Commun 2025;9:e0682（DOI 10.1097/HC9.0000000000000682／PMID 40178492／PMCID PMC11970884。OPEN（CC BY 4.0）。PMC 全文で確認：https://pmc.ncbi.nlm.nih.gov/articles/PMC11970884/）。裏づける部分：NSBB が使えない（禁忌・不耐）場合に内視鏡を行い、大きな静脈瘤があれば EVL で予防すること。数値の照合：数値の主張なし（照合対象なし）。留保：「高リスク静脈瘤の一次予防では NSBB を EVL より優先する」という原則の一般形での明記は候補資料では部分的なため B
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: null
@@ -3748,7 +3787,7 @@
     created: '2026-10-10'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-12'
@@ -3769,6 +3808,9 @@
   - date: '2026-11-23'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（作り手の調査（未調査の68枚）2026-11-23）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ES-061
   domain: ES
   subdomain: 食道静脈瘤・門脈圧亢進症
@@ -3791,7 +3833,7 @@
     source_class: RESTRICTED
     corroboration: 日内会誌103(5):1187（出血所見と粘膜所見E・Ul・S）
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -3858,7 +3900,7 @@
     source_class: RESTRICTED
     corroboration: ESGE 2022、AASLD
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
@@ -3926,7 +3968,7 @@
     source_class: RESTRICTED
     corroboration: ClinicalTrials.gov NCT00414713：921例（制限群461、自由群460）
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: null
@@ -4002,7 +4044,7 @@
     source_class: RESTRICTED
     corroboration: ESGE 2022、PMC12296215
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
@@ -4069,7 +4111,7 @@
     legal_basis: B
     source_class: RESTRICTED
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: null
@@ -4144,7 +4186,7 @@
     source_class: OPEN
     corroboration: Hepatol Res 2021版（DOI 10.1111/hepr.13678）
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by/4.0
@@ -4157,7 +4199,7 @@
     created: '2026-10-10'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-12'
@@ -4199,6 +4241,9 @@
   - date: '2026-11-01'
     by: claude-code
     change: ブラッシュアップE：condition.region に「日本」を入れた（作り手の候補、確度高。文字列だった condition を 対象 に移した）。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ES-067
   domain: ES
   subdomain: その他（一次出典未取得：骨子のみ）
@@ -4305,7 +4350,7 @@
     source_class: RESTRICTED
     corroboration: Thieme誌ページ（表3）
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: null
@@ -4318,7 +4363,7 @@
     created: '2026-10-10'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-12'
@@ -4345,6 +4390,9 @@
   - date: '2026-11-23'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-009 の照合結果に合わせる）。作り手（Muse）のライセンス照合 第1回（reports/license_check_01_muse.md、2026-11-23）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ES-070
   domain: ES
   subdomain: その他の食道疾患
@@ -4365,7 +4413,7 @@
     source_class: RESTRICTED
     corroboration: Thieme誌ページ
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: null
@@ -4378,7 +4426,7 @@
     created: '2026-10-10'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-12'
@@ -4405,6 +4453,9 @@
   - date: '2026-11-23'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-009 の照合結果に合わせる）。作り手（Muse）のライセンス照合 第1回（reports/license_check_01_muse.md、2026-11-23）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ES-071
   domain: ES
   subdomain: その他の食道疾患
@@ -4424,7 +4475,7 @@
     legal_basis: B
     source_class: RESTRICTED
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: null
@@ -4437,7 +4488,7 @@
     created: '2026-10-10'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-12'
@@ -4464,6 +4515,9 @@
   - date: '2026-11-23'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-009 の照合結果に合わせる）。作り手（Muse）のライセンス照合 第1回（reports/license_check_01_muse.md、2026-11-23）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ES-072
   domain: ES
   subdomain: その他の食道疾患
@@ -4484,7 +4538,7 @@
     source_class: RESTRICTED
     corroboration: 同GL本文（基礎疾患の頻度は75%超）
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: null
@@ -4497,7 +4551,7 @@
     created: '2026-10-10'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-12'
@@ -4524,6 +4578,9 @@
   - date: '2026-11-23'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-009 の照合結果に合わせる）。作り手（Muse）のライセンス照合 第1回（reports/license_check_01_muse.md、2026-11-23）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ES-073
   domain: ES
   subdomain: その他の食道疾患
@@ -4545,7 +4602,7 @@
     legal_basis: B
     source_class: RESTRICTED
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: null
@@ -4558,7 +4615,7 @@
     created: '2026-10-10'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-12'
@@ -4597,6 +4654,9 @@
   - date: '2026-11-01'
     by: claude-code
     change: ブラッシュアップE：condition.region に「国際」を入れた（作り手の候補、確度中。文字列だった condition を 対象 に移した）。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ES-074
   domain: ES
   subdomain: その他の食道疾患
@@ -4619,11 +4679,11 @@
     source_class: OPEN
     corroboration: Contini 2013 WJG（表3）
     id_check:
-      checked_at: '2026-10-13'
-      doi_resolved: true
-      pmid_matched: true
-      license_from_crossref: http://www.springer.com/tdm
-      notes: null
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 'unresolved：https://api.crossref.org/works/10.1186/1471-230X-8-31: 再試行の上限'
   uncertainty: Zargar原著（Gastrointest Endosc 1991）は未閲覧
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)'
@@ -4696,7 +4756,7 @@
     source_class: RESTRICTED
     corroboration: Chang CM ほか（PMC4137736）：2bと3で70〜100%
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: null
@@ -4709,7 +4769,7 @@
     created: '2026-10-10'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-12'
@@ -4748,6 +4808,9 @@
   - date: '2026-11-01'
     by: claude-code
     change: ブラッシュアップE：condition.region に「国際」を入れた（作り手の候補、確度中。文字列だった condition を 対象 に移した）。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ES-076
   domain: ES
   subdomain: その他の食道疾患
@@ -4769,7 +4832,7 @@
     legal_basis: B
     source_class: RESTRICTED
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
@@ -4825,11 +4888,11 @@
     legal_basis: B
     source_class: RESTRICTED
     id_check:
-      checked_at: '2026-10-13'
-      doi_resolved: true
-      pmid_matched: true
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
       license_from_crossref: null
-      notes: DOI は mEDRA 登録（Crossref の対象外）。doi.org で解決を確認（https://journals.sbmu.ac.ir/ghfbb/index.php/ghfbb/article/view/2591）。license は未確認（source_class は現状維持）
+      notes: 'unresolved：https://doi.org/ra/10.22037: HTTPSConnectionPool(host=''doi.org'', port=443): Max retries exceeded with url: /ra/10.22037 (Caused by ProxyError(''Unable to connect to proxy'', OSError(''Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)'')))'
   uncertainty: low（PMC本文で照合）。ライセンスは Phase 3 の照合で確定
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-02-07-025 (id: JlAKpkw)'
@@ -4877,7 +4940,7 @@
     legal_basis: B
     source_class: RESTRICTED
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: null
@@ -4933,7 +4996,7 @@
     source_class: RESTRICTED
     corroboration: Medicine 2019（DOI 10.1097/MD.0000000000015845）
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
@@ -4946,7 +5009,7 @@
     created: '2026-10-10'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-12'
@@ -4982,6 +5045,9 @@
   - date: '2026-11-01'
     by: claude-code
     change: ブラッシュアップE：condition.region に「国際」を入れた（作り手の候補、確度中。文字列だった condition を 対象 に移した）。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ES-080
   domain: ES
   subdomain: その他の食道疾患
@@ -5003,7 +5069,7 @@
     legal_basis: B
     source_class: RESTRICTED
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: http://creativecommons.org/licenses/by-nc/4.0
@@ -5077,7 +5143,7 @@
     source_class: RESTRICTED
     corroboration: IDCases 2020（PMC7519373）
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: http://creativecommons.org/licenses/by-nc/4.0
@@ -5150,7 +5216,7 @@
     legal_basis: B
     source_class: OPEN
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: http://creativecommons.org/licenses/by/2.0
@@ -5205,7 +5271,7 @@
     legal_basis: B
     source_class: OPEN
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by/4.0/
@@ -5257,7 +5323,7 @@
     legal_basis: B
     source_class: RESTRICTED
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: null
@@ -5313,7 +5379,7 @@
     source_class: OPEN
     corroboration: J Med Case Rep 2026：CTで90%超に縦隔外の空気を検出
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by/4.0/
@@ -5326,7 +5392,7 @@
     created: '2026-10-10'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-12'
@@ -5359,6 +5425,9 @@
   - date: '2026-11-01'
     by: claude-code
     change: ブラッシュアップE：condition.region に「国際」を入れた（作り手の候補、確度中。文字列だった condition を 対象 に移した）。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ES-086
   domain: ES
   subdomain: その他の食道疾患
@@ -5381,7 +5450,7 @@
     source_class: OPEN
     corroboration: PMC13256309（修復後の水溶性造影で偽陰性になった症例）
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by/4.0/
@@ -5451,7 +5520,7 @@
     legal_basis: B
     source_class: OPEN
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by/4.0/
@@ -5464,7 +5533,7 @@
     created: '2026-10-10'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-12'
@@ -5494,6 +5563,9 @@
   - date: '2026-11-01'
     by: claude-code
     change: ブラッシュアップE：condition.region に「国際」を入れた（作り手の候補、確度中。文字列だった condition を 対象 に移した）。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ES-088
   domain: ES
   subdomain: 好酸球性食道炎（EoE）
@@ -5515,11 +5587,11 @@
     legal_basis: B
     source_class: OPEN
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
-      license_from_crossref: null
-      notes: Crossrefに license の記載なし（source_class は現状維持）
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0/
+      notes: null
     corroboration: '元の主出典：SRC-5209（Hirano I, et al. Endoscopic assessment of the oesophageal features of eosinophilic oesophagitis: validation of a novel classification and grading system. Gut 2013;62:489-495）'
   uncertainty: low（抄録で照合）
   curriculum:
@@ -5571,7 +5643,7 @@
     legal_basis: B
     source_class: RESTRICTED
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
@@ -5584,7 +5656,7 @@
     created: '2026-10-10'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-12'
@@ -5608,6 +5680,9 @@
   - date: '2026-11-01'
     by: claude-code
     change: ブラッシュアップE：condition.region に「日本」を入れた（作り手の候補、確度高。文字列だった condition を 対象 に移した）。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ES-090
   domain: ES
   subdomain: 食道癌
@@ -5630,11 +5705,11 @@
     source_class: RESTRICTED
     corroboration: BMS・小野薬品プレスリリース 2021-11-25。自由に使える資料による裏づけ（GOV_JP、作り手の調査バッチ27 2026-11-11）：厚生労働省 中央社会保険医療協議会総会議事録（2021年12月1日）・最適使用推進ガイドライン発出の公的記録（GOV_JP）。裏づける部分と留保：2021年11月25日に食道癌における術後補助療法を含む一部変更承認がなされ、同日付で最適使用推進ガイドラインが発出されたことが公式議事録に明記され、カードの承認日・効能と一致。PMDA の個別の審議結果報告書 PDF は本調査では開いていない
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
-      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
+      notes: 'unresolved：https://api.crossref.org/works: 再試行の上限'
   uncertainty: PMDA添付文書の改訂履歴での確認は未実施
   curriculum:
     core_curriculum: 'PS-03-04-14 (id: JkxnuYE)'
@@ -5695,7 +5770,7 @@
     source_class: UNKNOWN
     corroboration: 厚労科研 好酸球性消化管疾患 総括研究報告書（2019）
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -5752,7 +5827,7 @@
     source_class: OPEN
     corroboration: Lewis SJ, CEBP 2005（PMID 16103445）：ヘテロ型OR 3.19、*2/*2型OR 0.36（95%CI 0.16–0.80）
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/publicdomain/zero/1.0/
@@ -5765,7 +5840,7 @@
     created: '2026-10-10'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-12'
@@ -5795,6 +5870,9 @@
   - date: '2026-10-12'
     by: claude-code
     change: 'curriculum を設定（proposals/curriculum_map_ES.csv、人間が2026-10-12にチャットで推奨案を一括承認）。変更前：{''core_curriculum'': ''要確認'', ''kokushi'': ''要確認''}'
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ES-093
   domain: ES
   subdomain: GERD・NERD・Barrett食道
@@ -5817,7 +5895,7 @@
     source_class: GOV_JP
     corroboration: 外保連ニュース（2022年3月）、JGES附置研究会抄録（2024年）
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -5874,13 +5952,19 @@
     source_ref: SRC-4966
     source: Fujishiro M, Iguchi M, Ono S, et al. Guidelines for endoscopic management of nonvariceal upper gastrointestinal bleeding (second edition). Dig Endosc. 2025;37(5):447-469
     doi: 10.1111/den.15019
-    pmid: null
+    pmid: '40114631'
     pmcid: null
     url: https://doi.org/10.1111/den.15019
     source_license: CC 表示なし（日本消化器内視鏡学会のガイドライン）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: 出典は日本消化器内視鏡学会の非静脈瘤性上部消化管出血における内視鏡診療ガイドライン第2版で、Mallory-Weiss症候群の扱いはCQ11と同節の解説、内視鏡のタイミングと輸血は同ガイドラインのCQ3・CQ4（非静脈瘤性上部消化管出血全般へのステートメント）に基づく（出版社サイトの全文で確認）。PMIDは、他文献の引用リストでPubMedへのリンクが示され収載自体はうかがえたが、番号を確認できなかったためnullとした（DOIで一意に特定可能）。ESGEの2021年改訂は内視鏡的止血の推奨を消化性潰瘍出血に限定し、それ以外の病因は2015年版に委ねており、2026年改訂も潰瘍出血が対象のため、現行の国内ガイドラインを出典とした。薬剤は酸分泌抑制薬・粘膜保護薬を薬効群としてのみ言及し、個別の薬剤名は主張に含めていない。
   curriculum:
     kokushi: 医学各論 Ⅵ-1-E-①（Mallory-Weiss症候群、a）
@@ -5889,12 +5973,18 @@
     created: '2026-11-01'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-01'
     by: claude-code
     change: 取り込み：raw/67_brushup_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 40114631 に設定（DOI 10.1111/den.15019 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ES-095
   domain: ES
   subdomain: 食道裂孔ヘルニア
@@ -5916,6 +6006,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.springernature.com/gp/researchers/text-and-data-mining
+      notes: null
   uncertainty: 出典はSAGESの食道裂孔ヘルニア外科治療ガイドライン（2024）で、型分類は同ガイドラインの定義、無症状例への対応はKQ2（エキスパートオピニオン）、噴門形成術はKQ3の条件付き推奨に基づく。メッシュ使用については推奨・反対のいずれの推奨も出されていない（KQ1）ため主張に含めなかった。I型（滑脱型）を逆流症として管理する方針は、本ガイドラインでは推奨として明記されておらず（序文で裂孔ヘルニアと逆流症の関連に触れるのみ）、未収載とした。症状の割合はガイドライン本文が引用する修復術シリーズの範囲である。
   curriculum:
     kokushi: 医学各論 Ⅵ-9-A-①（食道裂孔ヘルニア、a）
@@ -5924,12 +6020,15 @@
     created: '2026-11-01'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-01'
     by: claude-code
     change: 取り込み：raw/67_brushup_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ES-096
   domain: ES
   subdomain: 胃食道逆流症の食道外症状
@@ -5951,6 +6050,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: SRC-8700（第120回医師国家試験）による
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0
+      notes: null
   uncertainty: 3点のうち2点までを確認した。(1) 主出典 SRC-5201 は既存のES章のカードがGERD診療の主出典として使っているガイドライン（日本消化器病学会 GERD診療ガイドライン2021の英語版）で、食道外症状を扱う章立てがある。食道外症状の個別項目（慢性咳嗽・喉頭炎・喘息・歯の酸蝕）の文言は、登録時に日本語版ガイドライン本文で再確認してほしい。(2) 国家試験：SRC-8700（第120回医師国家試験 A問題第12問。GERDの食道外症状を問う問題で、咳嗽が正答の前提）で裏づけた。問題文・選択肢の文は写していない。本回に採点除外・正答の訂正の公表はなく、同問は通常採点である。国試は主出典にせず裏づけの1点としてのみ使う。3点目は登録時に追加する。kokushi は登録時に医師国家試験出題基準で照合する。
   curriculum:
     core_curriculum: null
@@ -5959,9 +6064,12 @@
     created: '2026-12-08'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-08'
     by: claude-code
     change: 取り込み：raw/KQ1Ma_physician_ingest.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）

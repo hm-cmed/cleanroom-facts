@@ -1,12 +1,12 @@
 # RC 赤血球系疾患 の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-16
+[← 一覧に戻る](README.md)　更新：2026-12-18
 
 全 33 件のうち、監修済み 0 件。
 
 ## 鉄欠乏性貧血
 
-### RC-001　下書き（出典の照合前）
+### RC-001　出典照合済み・監修待ち
 
 > 鉄欠乏の判定では血清フェリチンが最も特異的な検査であり、炎症がない状況では15 µg/L未満は貯蔵鉄の欠如を、30 µg/L未満は体内の鉄貯蔵が低い状態を示す。トランスフェリン飽和度20%未満は鉄制限の指標である。
 
@@ -16,7 +16,7 @@
 - 出題基準：医学各論 Ⅶ-1-A-①（鉄欠乏性貧血、a）　コアカリ：PS-02-02-05 (id: JkxnuPc)；PS-02-02-02 (id: JkxnuPQ)；TBL-01-00-001 (id: JlvnlXM)；TBL-02-01-013 (id: JlAKpWQ)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20RC-001&card_id=RC-001&version=062855b884)　（版 `062855b884`）
 
-### RC-002　下書き（出典の照合前）
+### RC-002　出典照合済み・監修待ち
 
 > 成人男性と閉経後女性の鉄欠乏性貧血では、およそ3分の1に基礎疾患がみられ、最も多いのは消化管の病変であるため、原因検索として消化管の精査が位置づけられる。
 
@@ -26,7 +26,7 @@
 - 出題基準：医学各論 Ⅶ-1-A-①（鉄欠乏性貧血、a）　コアカリ：PS-02-02-05 (id: JkxnuPc)；PS-02-02-02 (id: JkxnuPQ)；TBL-01-00-001 (id: JlvnlXM)；TBL-02-01-013 (id: JlAKpWQ)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20RC-002&card_id=RC-002&version=a25f33140e)　（版 `a25f33140e`）
 
-### RC-003　下書き（出典の照合前）
+### RC-003　出典照合済み・監修待ち
 
 > 先進国では、成人男性と閉経後女性における鉄欠乏性貧血の時点有病率は2〜5%とされる。
 
@@ -36,7 +36,7 @@
 - 出題基準：医学各論 Ⅶ-1-A-①（鉄欠乏性貧血、a）　コアカリ：PS-02-02-05 (id: JkxnuPc)；TBL-01-00-001 (id: JlvnlXM)；TBL-02-01-013 (id: JlAKpWQ)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20RC-003&card_id=RC-003&version=9314edb062)　（版 `9314edb062`）
 
-### RC-004　下書き（出典の照合前）
+### RC-004　出典照合済み・監修待ち
 
 > 鉄欠乏性貧血の初期治療では、経口鉄として元素鉄50〜100 mgを1日1回、空腹時に投与し、最初の4週間でヘモグロビンの反応を確認する。ヘモグロビンが正常化した後も、貯蔵鉄を補うため約3か月継続する。
 
@@ -52,7 +52,7 @@
 
 ## 鉄過剰症
 
-### RC-005　下書き（出典の照合前）
+### RC-005　出典照合済み・監修待ち
 
 > HFE遺伝子のp.Cys282Tyrホモ接合体では、血清鉄指標による暫定的な鉄過剰として、女性ではトランスフェリン飽和度45%超かつフェリチン200 µg/L超、男性と閉経後女性ではトランスフェリン飽和度50%超かつフェリチン300 µg/L超が診断の目安になる。
 
@@ -68,7 +68,7 @@
 
 ## ビタミンB12欠乏性貧血
 
-### RC-006　下書き（出典の照合前）
+### RC-006　出典照合済み・監修待ち
 
 > コバラミン欠乏を定義するゴールドスタンダードの検査は存在せず、検査結果の意義の判断では臨床像が最も重要な要素である。
 
@@ -78,7 +78,7 @@
 - 出題基準：医学各論 Ⅶ-1-B-①（ビタミンB12欠乏性貧血、a）　コアカリ：PS-02-02-05 (id: JkxnuPc)；PS-02-02-02 (id: JkxnuPQ)；TBL-01-00-009 (id: JlvnlYM)；TBL-02-01-013 (id: JlAKpWQ)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20RC-006&card_id=RC-006&version=b8c2fb4a5a)　（版 `b8c2fb4a5a`）
 
-### RC-007　下書き（出典の照合前）
+### RC-007　出典照合済み・監修待ち
 
 > コバラミン欠乏の評価では血清コバラミンが第一選択であり、生化学的・機能的な欠乏の切り分けには第二選択として血漿メチルマロン酸が有用で、総ホモシステインはそれより特異度が低い。
 
@@ -88,7 +88,7 @@
 - 出題基準：医学各論 Ⅶ-1-B-①（ビタミンB12欠乏性貧血、a）　コアカリ：PS-02-02-05 (id: JkxnuPc)；PS-02-02-02 (id: JkxnuPQ)；TBL-01-00-009 (id: JlvnlYM)；TBL-02-01-013 (id: JlAKpWQ)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20RC-007&card_id=RC-007&version=d228fbcf74)　（版 `d228fbcf74`）
 
-### RC-008　下書き（出典の照合前）
+### RC-008　出典照合済み・監修待ち
 
 > コバラミン欠乏による神経精神異常の141例のうち40例（28%）は、貧血も大球性変化も伴っていなかった。
 
@@ -104,7 +104,7 @@
 
 ## 葉酸欠乏性貧血
 
-### RC-009　下書き（出典の照合前）
+### RC-009　出典照合済み・監修待ち
 
 > 葉酸の状態の評価では血清葉酸が第一選択であり、赤血球葉酸と同等の診断能を持つ。
 
@@ -114,7 +114,7 @@
 - 出題基準：医学各論 Ⅶ-1-B-②（葉酸欠乏性貧血、c）　コアカリ：PS-02-02-05 (id: JkxnuPc)；PS-02-02-02 (id: JkxnuPQ)；TBL-01-00-010 (id: JlvnlYQ)；TBL-02-01-013 (id: JlAKpWQ)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20RC-009&card_id=RC-009&version=070af36eca)　（版 `070af36eca`）
 
-### RC-010　下書き（出典の照合前）
+### RC-010　出典照合済み・監修待ち
 
 > 巨赤芽球性貧血は、無効な赤血球産生と髄内溶血による大球性貧血であり、最も多い原因は葉酸（ビタミンB9）欠乏とコバラミン（ビタミンB12）欠乏である。
 
@@ -182,7 +182,7 @@
 
 ## 赤血球破砕症候群
 
-### RC-015　下書き（出典の照合前）
+### RC-015　出典照合済み・監修待ち
 
 > 破砕赤血球は、循環内での外因性の機械的損傷によって生じる赤血球の断片であり、その検出は血栓性微小血管症性貧血の診断における重要な形態学的手がかりである。
 
@@ -192,7 +192,7 @@
 - 出題基準：医学各論 Ⅶ-1-C-③（赤血球破砕症候群、b）　コアカリ：PS-02-02-05 (id: JkxnuPc)；PS-02-02-02 (id: JkxnuPQ)；TBL-02-01-013 (id: JlAKpWQ)；TBL-02-01-011 (id: JlAKpWI)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20RC-015&card_id=RC-015&version=6f5121ae35)　（版 `6f5121ae35`）
 
-### RC-016　下書き（出典の照合前）
+### RC-016　出典照合済み・監修待ち
 
 > 破砕赤血球の定量では、ほかに重度の赤血球形態異常がない場合に、1%が血栓性微小血管症性貧血の診断における確実な閾値とされる。形態の陽性基準には、ヘルメット細胞、小型で不整な三角形・三日月形の細胞、尖った突起、中心淡明の欠如が挙げられる。
 
@@ -228,7 +228,7 @@
 - 出題基準：医学各論 Ⅶ-1-D-①（再生不良性貧血、a）　コアカリ：PS-02-02-05 (id: JkxnuPc)；TBL-01-00-006 (id: JlvnlXg)；TBL-02-01-018 (id: JlAKpWo)；TBL-02-01-013 (id: JlAKpWQ)；TBL-02-01-023 (id: JlAKpW8)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20RC-018&card_id=RC-018&version=ed86b4edeb)　（版 `ed86b4edeb`）
 
-### RC-019　下書き（出典の照合前）
+### RC-019　出典照合済み・監修待ち
 
 > 重症再生不良性貧血に対する標準的な免疫抑制療法にエルトロンボパグを追加すると、3か月時点の完全奏効率は 22% であり、追加しない場合の 10% より高い。
 
@@ -254,15 +254,15 @@
 - 出題基準：医学各論 Ⅶ-1-D-②（骨髄異形成症候群<MDS>、a）　コアカリ：PS-02-02-05 (id: JkxnuPc)；TBL-01-00-007 (id: JlvnlXs)；TBL-01-00-623 (id: JlvnmaQ)；TBL-02-01-018 (id: JlAKpWo)；TBL-02-01-021 (id: JlAKpW0)；TBL-02-01-013 (id: JlAKpWQ)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20RC-020&card_id=RC-020&version=60d3d56ed6)　（版 `60d3d56ed6`）
 
-### RC-021　下書き（出典の照合前）
+### RC-021　出典照合済み・監修待ち
 
 > 骨髄異形成症候群の改訂国際予後スコアリングシステムでは、生存期間の中央値は Very low が 8.8 年、Low が 5.3 年、Intermediate が 3.0 年、High が 1.6 年、Very high が 0.8 年である。
 
 - 条件：region: 国際／対象: 骨髄異形成症候群の患者
 - 不確実性：抄録で確認した数値である。ガイドの注記によれば、日本人データでは Intermediate が低リスク側に近い成績であるが、本カードの主張は国際版の数値に限る。
-- 出典：Jain AG, Elmariah H. Front Oncol. 2021（IPSS-R の群別生存中央値を再掲する CC BY 総説。題名は --online で確認）　[リンク](https://pmc.ncbi.nlm.nih.gov/articles/PMC8770277/)（区分 OPEN）
+- 出典：Jain AG, Elmariah H. Front Oncol. 2021（IPSS-R の群別生存中央値を再掲する CC BY 総説。題名は --online で確認）　[DOI 10.3389/fonc.2021.771614](https://doi.org/10.3389/fonc.2021.771614)　[PMID 35070975](https://pubmed.ncbi.nlm.nih.gov/35070975/)（区分 OPEN）
 - 出題基準：医学各論 Ⅶ-1-D-②（骨髄異形成症候群<MDS>、a）　コアカリ：PS-02-02-05 (id: JkxnuPc)；TBL-01-00-007 (id: JlvnlXs)；TBL-01-00-623 (id: JlvnmaQ)；TBL-02-01-018 (id: JlAKpWo)；TBL-02-01-021 (id: JlAKpW0)；TBL-02-01-013 (id: JlAKpWQ)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20RC-021&card_id=RC-021&version=6a73b99746)　（版 `6a73b99746`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20RC-021&card_id=RC-021&version=46f25d1919)　（版 `46f25d1919`）
 
 ### RC-022　下書き（出典の照合前）
 
@@ -274,7 +274,7 @@
 - 出題基準：医学各論 Ⅶ-1-D-②（骨髄異形成症候群<MDS>、a）　コアカリ：PS-02-02-05 (id: JkxnuPc)；TBL-01-00-007 (id: JlvnlXs)；TBL-01-00-623 (id: JlvnmaQ)；TBL-02-01-018 (id: JlAKpWo)；TBL-02-01-021 (id: JlAKpW0)；TBL-02-01-013 (id: JlAKpWQ)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20RC-022&card_id=RC-022&version=e5eaa27c99)　（版 `e5eaa27c99`）
 
-**[ここまでの 3 件（RC-020〜RC-022）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20RC-020%E3%80%9CRC-022&cards=RC-020%2060d3d56ed6%0ARC-021%206a73b99746%0ARC-022%20e5eaa27c99)**
+**[ここまでの 3 件（RC-020〜RC-022）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20RC-020%E3%80%9CRC-022&cards=RC-020%2060d3d56ed6%0ARC-021%2046f25d1919%0ARC-022%20e5eaa27c99)**
 
 ---
 
@@ -290,7 +290,7 @@
 - 出題基準：医学各論 Ⅶ-1-D-③（発作性夜間ヘモグロビン尿症、b）　コアカリ：PS-02-02-05 (id: JkxnuPc)；TBL-01-00-005 (id: JlvnlXY)；TBL-02-01-013 (id: JlAKpWQ)；TBL-02-01-011 (id: JlAKpWI)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20RC-023&card_id=RC-023&version=39af4b744d)　（版 `39af4b744d`）
 
-### RC-024　下書き（出典の照合前）
+### RC-024　出典照合済み・監修待ち
 
 > 発作性夜間ヘモグロビン尿症に対するエクリズマブは、輸血なしのヘモグロビン安定化を 49% の患者で達成し、プラセボの 0% より高かった。赤血球輸血単位数の中央値はエクリズマブ群で 0 単位、プラセボ群で 10 単位であった。
 
@@ -322,7 +322,7 @@
 
 ## 慢性疾患に伴う貧血<ACD>
 
-### RC-026　下書き（出典の照合前）
+### RC-026　出典照合済み・監修待ち
 
 > 慢性疾患に伴う貧血の病態の中心は、炎症性サイトカインと鉄恒常性の主調節因子であるヘプシジンであり、腸管からの鉄吸収が阻害され、網内系の細胞に鉄が貯留することで鉄制限性の赤血球造血が起こる。
 
@@ -332,7 +332,7 @@
 - 出題基準：医学各論 Ⅶ-1-E-①（慢性疾患に伴う貧血<ACD>、a）　コアカリ：PS-02-02-05 (id: JkxnuPc)；TBL-01-00-004 (id: JuyvuDU)；TBL-02-01-013 (id: JlAKpWQ)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20RC-026&card_id=RC-026&version=0149df54f1)　（版 `0149df54f1`）
 
-### RC-027　下書き（出典の照合前）
+### RC-027　出典照合済み・監修待ち
 
 > 慢性疾患に伴う貧血の検査所見の特徴は低鉄血症と高フェリチン血症であり、鉄恒常性の変化が診断を支持する。ただし、真の鉄欠乏を合併した患者では診断が難しくなる。
 
@@ -348,7 +348,7 @@
 
 ## 腎性貧血、内分泌異常による貧血
 
-### RC-028　下書き（出典の照合前）
+### RC-028　出典照合済み・監修待ち
 
 > 成人の血液透析患者では、維持すべき目標ヘモグロビンは週初めの採血で 10〜12 g/dL であり、複数回の検査でヘモグロビン 10 g/dL 未満となった時点で腎性貧血治療を開始することが推奨される。推奨グレードは 1C である。
 
@@ -358,7 +358,7 @@
 - 出題基準：医学各論 Ⅶ-1-E-②（腎性貧血、内分泌異常による貧血、a）　コアカリ：PS-02-02-05 (id: JkxnuPc)；TBL-01-00-003 (id: JlvnlYE)；TBL-02-01-003 (id: JlAKpVo)；TBL-02-01-013 (id: JlAKpWQ)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20RC-028&card_id=RC-028&version=9c7de3dc3a)　（版 `9c7de3dc3a`）
 
-### RC-029　下書き（出典の照合前）
+### RC-029　出典照合済み・監修待ち
 
 > 長期透析患者の腎性貧血に対するロキサデュスタットは、エポエチン アルファに対して非劣性であり、ヘモグロビンの変化量はロキサデュスタット群で +0.7 g/dL、エポエチン アルファ群で +0.5 g/dL であった。
 
@@ -368,7 +368,7 @@
 - 出題基準：医学各論 Ⅶ-1-E-②（腎性貧血、内分泌異常による貧血、a）　コアカリ：PS-02-02-05 (id: JkxnuPc)；TBL-01-00-003 (id: JlvnlYE)；TBL-02-01-003 (id: JlAKpVo)；TBL-02-01-013 (id: JlAKpWQ)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20RC-029&card_id=RC-029&version=01bf6cf36e)　（版 `01bf6cf36e`）
 
-### RC-030　下書き（出典の照合前）
+### RC-030　出典照合済み・監修待ち
 
 > 甲状腺機能低下症に伴う貧血は正球性が最も多く、大球性と小球性はそれより少ない。機序としては、骨髄抑制、エリスロポエチン産生の低下、鉄・ビタミンB12・葉酸欠乏の合併が挙げられる。
 
@@ -384,7 +384,7 @@
 
 ## 出血性貧血
 
-### RC-031　下書き（出典の照合前）
+### RC-031　出典照合済み・監修待ち
 
 > 血行動態が安定した入院成人患者では、ヘモグロビン濃度が 7 g/dL 未満のときに輸血を検討する制限的輸血戦略が推奨される。推奨の強さは強く、エビデンスの確実性は中等度である。
 
@@ -394,7 +394,7 @@
 - 出題基準：医学各論 Ⅶ-1-F（出血性貧血、a）　コアカリ：PS-02-02-05 (id: JkxnuPc)；TBL-01-00-002 (id: JlvnlYA)；TBL-02-01-013 (id: JlAKpWQ)；TBL-02-01-014 (id: JlAKpWU)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20RC-031&card_id=RC-031&version=e6fe62fc25)　（版 `e6fe62fc25`）
 
-### RC-032　下書き（出典の照合前）
+### RC-032　出典照合済み・監修待ち
 
 > 重症外傷患者の約 3 分の 1 は来院時に凝固障害を伴う状態にあり、外傷後の大量出血と外傷性凝固障害は、適切に診断・管理されなければ予防可能な多臓器不全と死亡の主要な原因となる。
 
@@ -410,7 +410,7 @@
 
 ## 二次性赤血球増加症
 
-### RC-033　下書き（出典の照合前）
+### RC-033　出典照合済み・監修待ち
 
 > 後天性赤血球増加症の原因には、中枢性低酸素（心肺疾患）や末梢性低酸素（腎動脈狭窄）、エリスロポエチン産生腫瘍（腎細胞癌）、薬剤（テストステロン、SGLT2 阻害薬、赤血球造血刺激因子製剤）がある。診断の第一歩は、JAK2 変異の検査（エクソン 12〜15）で真性赤血球増加症を除外することである。
 

@@ -19,6 +19,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（GOV_JP（国立保健医療科学院、公共データ利用規約第1.0版）、作り手の調査バッチ83 2026-11-15）：横堀將司. 熱中症診療ガイドライン2024の作成経緯とその特徴. 保健医療科学. 2025;74(2):112-118（https://www.niph.go.jp/journal/data/74-2/202574020004.pdf）。裏づける部分：部分：2024年版で従来のⅢ度を細分化して最重症のⅣ度を新設したこと、Ⅳ度の定義（深部体温40.0℃以上、意識障害（GCS 8以下））、Ⅳ度・quickⅣ度では即時に Active Cooling を含む治療が推奨されること、Ⅲ度（2024）の患者でも Active Cooling の未実施を推奨するものではないこと、Active Cooling の個別の冷却法には推奨の順位がないことを再掲する。数値の照合：Ⅳ度の目安（深部体温40℃以上かつ重篤な意識障害）は候補の定義（40.0℃以上・GCS 8以下）と一致する。留保：候補はガイドライン本文ではなく作成経緯の解説論文であり、主出典の置き換えではなく裏づけにとどまる。候補の GOV_JP 扱いについては申し送り参照。主出典は学会発行の単行ガイドラインで CC 表示がなく RESTRICTED への訂正対象（D）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: ガイドラインは単行の文書で、DOI・PMIDはない。Ⅳ度の目安や冷却の推奨は、ガイドライン本文を引用する医療記事・自治体資料で確認した範囲であり、ガイドライン本文そのものの逐語での確認はしていない。環境省『熱中症環境保健マニュアル2022』の重症度表は旧版（2015年版）の分類をもとにしており、2024年版とは段階が異なる。
   curriculum:
     kokushi: 医学各論 ⅩⅢ-5-A-①（熱中症、a）
@@ -60,6 +66,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 消防庁の確定値（速報値ではない）に基づく。2026年（令和8年）5〜9月の確定値（77,638人、死者120人）は本カードには含めていない。
   curriculum:
     kokushi: 医学各論 ⅩⅢ-5-A-①（熱中症、a）
@@ -95,6 +107,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 対象条件と義務の内容は厚生労働省資料および同資料を引用する解説で確認した。厚生労働省の熱中症対策ガイドライン本文そのものの版とURLの確定はしていない。
   curriculum:
     kokushi: 医学各論 ⅩⅢ-5-A-①（熱中症、a）
@@ -130,6 +148,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 数値は出典の抄録で確認した範囲。Wilderness Medical Society の偶発性低体温ガイドラインは2019年版が現行で、2024年版は存在しない。国内に低体温症単独の学会ガイドラインがあるかは未確認。
   curriculum:
     kokushi: 医学各論 ⅩⅢ-5-A-②（偶発性低体温{症}、a）
@@ -138,12 +162,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/57_ev_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EV-005
   domain: EV
   subdomain: 凍傷・凍瘡
@@ -165,6 +192,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0
+      notes: null
   uncertainty: 再加温の手順など凍傷の基本的な治療は既存カード（TR-003）が扱っており、本カードは治療の効き目に関する研究の蓄積の側面に限る。凍瘡（しもやけ）の病態と管理は既存カード（SK-027）が扱う。アルテプラーゼなどの血栓溶解薬の凍傷への使用は国内では適応外である（国内の適応は虚血性脳血管障害の急性期と急性心筋梗塞のみ）。イロプロスト製剤の凍傷に対する国内承認は未確認であり、国内で使える治療としては書いていない。ニフェジピンの凍瘡への国内適応も未確認。
   curriculum:
     kokushi: 医学各論 ⅩⅢ-5-A-③（凍傷・凍瘡、a）
@@ -173,12 +206,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/57_ev_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EV-006
   domain: EV
   subdomain: 騒音性難聴
@@ -200,6 +236,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 85 dBの位置づけと選別聴力検査の周波数は、ガイドラインの解説資料で確認した範囲で、ガイドライン本文での逐語確認はしていない。難聴そのものの耳科的な診断・治療は耳鼻咽喉科の分野（第26回）が正であり、本カードは騒音曝露・予防・健康診断の側面に限る。
   curriculum:
     kokushi: 医学各論 ⅩⅢ-5-B-①（騒音性難聴、a）
@@ -235,6 +277,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（CC BY 4.0（OPEN）、作り手の調査バッチ83 2026-11-15）：Kukla J, Olejnik P, Kasarełło K. Exploring the Evolving Role of Scopolamine in Pharmacotherapy: From Cognitive Impairment to Neuroplasticity? - A Narrative Review. Molecules. 2026;31(7):1219（PMID: 41976259、DOI: 10.3390/molecules31071219、PMCID: PMC13075120、https://creativecommons.org/licenses/by/4.0/）。裏づける部分：部分：スコポラミンが動揺病の予防・治療で確立した薬剤であり、薬物療法の中で最も有効な選択肢の一つであることを再掲する。数値の照合：数値の主張なし。留保：繰り返し曝露による順応が最も効くこと、抗ヒスタミン薬が確かな治療として挙げられること、症状が多彩で個人差が大きく単一の決定的な治療は期待しにくいことは再掲なし。主出典は購読誌で非OA、RESTRICTED への訂正対象（D）'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 国内で動揺病に使われる製剤（ジメンヒドリナート、メクリジン、スコポラミン含有製剤など）の国内承認・保険適用の状況は未確認。
   curriculum:
     kokushi: 医学各論 ⅩⅢ-5-C-①（動揺病、b）
@@ -243,7 +291,7 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
@@ -255,6 +303,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（CC BY 4.0（OPEN）、作り手の調査バッチ83 2026-11-15）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EV-008
   domain: EV
   subdomain: 手腕振動障害
@@ -276,6 +327,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 振動障害の労災認定の基準そのものを示す通達は特定できておらず、本カードは予防対策の範囲に限る。
   curriculum:
     kokushi: 医学各論 ⅩⅢ-5-C-②（手腕振動障害、b）
@@ -311,6 +368,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 'unresolved：https://doi.org/ra/10.3205: HTTPSConnectionPool(host=''doi.org'', port=443): Max retries exceeded with url: /ra/10.3205 (Caused by ProxyError(''Unable to connect to proxy'', OSError(''Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)'')))'
   uncertainty: 出典はドイツのS2kガイドライン（2023年）で、抄録で確認した範囲。国内の潜水・高気圧環境の制度（高気圧作業安全衛生規則など）との対応は確認していない。
   curriculum:
     kokushi: 医学各論 ⅩⅢ-5-D-①（減圧症、b）
@@ -346,6 +409,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（GOV_US（OPEN）、作り手の調査バッチ83 2026-11-15）：Hackett PH, Shlim DR. High-Altitude Travel and Altitude Illness. In: CDC Yellow Book 2026: Health Information for International Travel. Centers for Disease Control and Prevention（2025年4月更新）（https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.htmL）。裏づける部分：部分：急性高地疾患が急性高山病（AMS）・高地脳浮腫（HACE）・高地肺水腫（HAPE）の3症候群からなること、順応していない人は睡眠高度2,450 m以上で発症リスクがあること、予防の基本は緩徐な上昇で、3,000 mを超えたら睡眠高度の上昇を1日500 m以内にとどめ1,000 m上昇ごとに順応の追加日を入れること、予防薬アセタゾラミドの成人用量が125 mgの1日2回であることを再掲する。数値の照合：アセタゾラミド125 mgの12時間ごとは候補の「125 mg twice a day」と一致し、睡眠高度の上昇上限500 m/日も一致する。発症リスクの高度は候補が2,450 m以上としており、カードの「2,500 mを超える」と近似するが同一ではない。休息日の置き方は、カードの「3〜4日ごとに休息日」に対し候補は「1,000 m上昇ごとに順応の追加日」で、同じ緩徐上昇の考え方だが表記は異なる。留保：主出典は購読誌（Wilderness & Environmental Medicine）で非OA、Crossref のライセンスはテキストマイニング用のみ。RESTRICTED への訂正対象（D）'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://journals.sagepub.com/page/policies/text-and-data-mining-license
+      notes: null
   uncertainty: アセタゾラミドの高山病・高地疾患への使用は国内では適応外で、国内添付文書の効能・効果に高地疾患は含まれない（米国では急性高山病の予防・症状緩和が適応に含まれる）。デキサメタゾンとニフェジピン（HAPE関係）の高地疾患への国内適応は未確認。睡眠高度の上げ方などの数値はガイドラインの要約資料で確認した範囲で、HACE・HAPEでは薬は下山の代わりにならない。
   curriculum:
     kokushi: 医学各論 ⅩⅢ-5-D-②（高山病、b）
@@ -354,7 +423,7 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
@@ -366,6 +435,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（GOV_US（OPEN）、作り手の調査バッチ83 2026-11-15）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EV-011
   domain: EV
   subdomain: 急性放射線障害
@@ -387,6 +459,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（GOV_US（OPEN）、作り手の調査バッチ83 2026-11-15）：Centers for Disease Control and Prevention. Acute Radiation Syndrome: Information for Clinicians. CDC（2024年4月23日更新）（https://www.cdc.gov/radiation-emergencies/hcp/clinical-guidance/ars.html?CDC_AAref_Val=https://www.cdc.gov/nceh/radiation/emergencies/arsphysicianfactsheet.htm）。裏づける部分：部分：急性放射線症候群が全身または広い範囲の照射の後に起こること、古典的な3つの亜症候群（骨髄（造血器）・消化器・心血管/中枢神経）に区分されること、前駆期・潜伏期・発症期を経る経過の枠組みを再掲する。数値の照合：線量区分は一致しない。候補は骨髄症候群0.7〜10 Gy・消化器症候群は約10 Gy超・心血管/中枢神経症候群は約50 Gy超とし、カード（主出典）の造血器型2〜3 Gy超・消化器型5〜12 Gy・脳血管型10〜20 Gyとは帯が異なる（とくに脳血管型の目安が大きく異なる）。経過の各期の日数（前駆期0〜2日・潜伏期2〜20日・発症期21〜60日）の再掲もない。カードは主出典の区分に従うものであり、本棚卸しでは変更しない。留保：主出典は PMC 収載（PMC3863169）だが、PMC 版の著作権表示は All rights reserved で CC 表示がなく、Crossref の刊行版ライセンスも Elsevier の OA ユーザーライセンス（CC ではない）。RESTRICTED への訂正対象（D）'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/open-access/userlicense/1.0/
+      notes: null
   uncertainty: 線量区分の境目は資料によって幅がある。G-CSF（フィルグラスチム製剤）は国内で好中球減少症などの適応で承認されているが、急性放射線症候群（造血器型）に対する国内承認・保険適用は未確認のため、治療の主張には入れていない。
   curriculum:
     kokushi: 医学各論 ⅩⅢ-5-E-①（急性放射線障害、b）
@@ -395,7 +473,7 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
@@ -407,6 +485,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（GOV_US（OPEN）、作り手の調査バッチ83 2026-11-15）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EV-012
   domain: EV
   subdomain: 放射線による発がん
@@ -428,6 +509,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（CC BY 4.0（OPEN）、作り手の調査バッチ83 2026-11-15）：Kamiya K, Sakata R, Rajaraman P. Eight decades of research on the long-term health effects of radiation in atomic bomb survivors and their offspring. Carcinogenesis. 2025;46(3):bgaf047（PMID: 41144264、DOI: 10.1093/carcin/bgaf047、PMCID: PMC12558143、https://creativecommons.org/licenses/by/4.0/）。裏づける部分：部分：寿命調査の固形がん死亡について、30歳で被ばくし70歳に達した時点での男女平均の過剰相対リスクが1 Gyあたり0.42であること、全線量域で直線的な線量反応を示すことを、Ozasa 2012 を引いて再掲する。数値の照合：過剰相対リスク0.42は候補と一致する。95%信頼区間（0.32〜0.53）、被ばく時年齢が10歳若くなるごとにリスクが約29%増えること、有意な過剰が認められた最も低い線量の範囲0〜0.20 Gy、線量推定のある対象86,611人は再掲なし。留保：主出典は非OA（BioOne で無償PDFがあるが CC 表示はない）。RESTRICTED への訂正対象（D）'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 数値は第14報（死亡の解析）の抄録で確認した範囲。固形がん罹患の解析（Grant 2017）やUNSCEARの福島第一原子力発電所事故の評価は本カードには含めていない。
   curriculum:
     kokushi: 医学各論 ⅩⅢ-5-E-②（放射線による発がん、b）
@@ -436,7 +523,7 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
@@ -448,6 +535,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（CC BY 4.0（OPEN）、作り手の調査バッチ83 2026-11-15）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EV-013
   domain: EV
   subdomain: 非電離放射線障害
@@ -469,6 +559,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 紫外線の曝露限度はICNIRPの2004年の別の指針があり、紫外線による角膜炎（雪目など）は既存カード（TR-007）が扱う。赤外線に直接対応する国際指針は未確認。曝露限度の具体的な数値は抄録に含まれないため主張に入れていない。
   curriculum:
     kokushi: 医学各論 ⅩⅢ-5-F（非電離放射線障害、b）
@@ -477,7 +573,7 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
@@ -486,6 +582,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-4128 の区分の訂正にあわせて provenance.source_class を UNKNOWN から RESTRICTED にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EV-014
   domain: EV
   subdomain: 誤飲
@@ -507,6 +606,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（CC BY 4.0（OPEN）、作り手の調査バッチ83 2026-11-15）：Schmidt YM, Muensterer O, Wendling-Keim D. The use of honey in button battery ingestions: a systematic review. Front Pediatr. 2023;11:1259780；Amodio J, Lightman M. A Review of Button Battery Ingestions in Children - Diagnosis and Management. Children (Basel). 2025;12(12):1678（PMID: 37842023／41462818、DOI: 10.3389/fped.2023.1259780／10.3390/children12121678、PMCID: PMC10569471／PMC12731419、https://creativecommons.org/licenses/by/4.0/）。裏づける部分：部分：Schmidt は主出典（ESPGHAN ポジションペーパー）の推奨を再掲し、電池の位置を直ちに確認すること、食道に停滞していれば2時間以内に摘出すること、摂取後12時間以内であれば蜂蜜（1歳超、10 mLを10分ごと最大6回）やスクラルファートが損傷軽減に考慮できることを述べる。Amodio は、負極から生じる水酸化物イオンによるアルカリ性損傷が主機序であること、2時間の停滞で重篤な損傷が始まること、蜂蜜・スクラルファートでアルカリ環境を中和することを再掲する。数値の照合：摘出の目安「望ましくは2時間以内」と、蜂蜜等の投与を考慮できる「摂取後12時間以内」は、両候補の記載と一致する。留保：主出典は購読誌で非OAであり、現行の RESTRICTED が正しい（訂正対象外）'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: 国際的な小児消化器学会のポジションペーパーに基づく整理であり、国内の診療体制や受診経路にそのまま当てはまるものではない。スクラルファートは国内で消化性潰瘍等に承認されている既存薬であるが、ボタン電池誤飲時の損傷軽減を目的とする使用について国内の承認・保険適用は確認されていない。蜂蜜は食品である。小児の異物誤飲の総論は第27回（TR-008・009）が担い、本カードはボタン電池に伴う損傷・中毒の側面に限る。
   curriculum:
     kokushi: 医学各論 ⅩⅢ-5-G-①（誤飲、a）
@@ -515,7 +620,7 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
@@ -524,6 +629,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（CC BY 4.0（OPEN）、作り手の調査バッチ83 2026-11-15）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EV-015
   domain: EV
   subdomain: 誤嚥
@@ -545,6 +653,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 数値は消費者庁の注意喚起が引用する人口動態統計（令和6年）の値である。誤嚥性肺炎の診断・治療は本カードの範囲外であり、成人肺炎診療ガイドライン2024（SRC-352）が接点となる。神経疾患に伴う嚥下障害の側面は第Ⅸ章の範囲である。
   curriculum:
     kokushi: 医学各論 ⅩⅢ-5-G-②（誤嚥、a）
@@ -580,6 +694,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（CC BY 4.0（OPEN）、作り手の調査バッチ83 2026-11-15）：Kim JY, Kim OH. Recent Advances in Prehospital and In-Hospital Management of Patients with Severe Trauma. J Clin Med. 2025;14(7):2208（PMID: 40217659、DOI: 10.3390/jcm14072208、PMCID: PMC11989688、https://creativecommons.org/licenses/by/4.0/）。裏づける部分：部分：生命を脅かす出血への対応として、直接圧迫が出血コントロールの第一歩であること、それで不十分な四肢の出血には市販の止血帯（ターニケット）が使えること、止血帯が適用しにくい部位では止血剤付きガーゼによる創部充填が望ましいことを再掲する。数値の照合：数値の主張なし。留保：圧迫器具そのものへの言及、閉鎖性の四肢関節損傷への圧迫ラップ、脱落した歯の一時的な保存は再掲なし。また候補は2025年の外傷総説であり、カードの枠組みである2020年国際コンセンサスの検討範囲そのものの再掲ではない。主出典は非OAで現行の RESTRICTED が正しい（訂正対象外）'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 国際的な応急処置コンセンサスにおける検討範囲の整理であり、個別の手技の適応は傷病者の状態による。縫合、デブリードマン、感染治療などの創傷の本格的な治療は本カードの範囲外（第Ⅸ章の外傷の範囲）であり、創傷後の破傷風予防についても本カードでは扱わない。
   curriculum:
     kokushi: 医学各論 ⅩⅢ-5-G-③（創傷、a）
@@ -588,7 +708,7 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
@@ -597,6 +717,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（CC BY 4.0（OPEN）、作り手の調査バッチ83 2026-11-15）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EV-017
   domain: EV
   subdomain: 熱傷
@@ -618,6 +741,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 'unresolved：https://api.crossref.org/works/10.1016/j.burns.2021.10.007: 再試行の上限'
   uncertainty: 冷却の開始時期や水温の詳細は本カードの出典では確定していない。熱傷の重症度評価（BI・PBI）や輸液蘇生は第27回（TR-001・002・027）の範囲であり、本カードは受傷直後の応急処置に限る。
   curriculum:
     kokushi: 医学各論 ⅩⅢ-5-G-④（熱傷、a）
@@ -653,6 +782,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc/4.0/
+      notes: null
   uncertainty: 受傷原因別・年齢別の内訳は登録データの表を直接確認できていないため、本カードには含めていない。熱傷の予防策の効果検証も本カードの範囲外である。
   curriculum:
     kokushi: 医学各論 ⅩⅢ-5-G-④（熱傷、a）
@@ -661,12 +796,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/57_ev_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EV-019
   domain: EV
   subdomain: 急性中毒
@@ -688,6 +826,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（GOV_US（OPEN）、作り手の調査バッチ83 2026-11-15）：Centers for Disease Control and Prevention (CDC). Health Hazards Associated with Laundry Detergent Pods — United States, May–June 2012. MMWR Morb Mortal Wkly Rep. 2012;61(41):825-829（PMID: 23076090、https://www.cdc.gov/mmwr/preview/mmwrhtml/mm6141a1.htm）。裏づける部分：部分：ポッドへの曝露が5歳以下の小児に集中すること（年齢が記録された曝露の94%）、曝露経路は経口摂取が中心であること（ポッド曝露の90%で経口が経路の一つ）を再掲し、カードの総括（家庭用製品による小児の中毒事故は低年齢児の経口摂取が中心）と一致する。数値の照合：カードの数値（救急受診17,230人、3歳未満73.5%、経口摂取79.7%、入院4.4%、中等度以上の転帰7.5%、気管挿管102例（0.6%）、死亡1例）は再掲なし。候補は2012年5月17日〜6月17日の中毒センター報告（NPDS）に基づく別のデータセットであり、カードの米国救急受診推計（NEISS）とは母集団・期間が異なる。留保：主出典は購読誌（Pediatrics）で非OA、現行の RESTRICTED が正しい（訂正対象外）'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 'unresolved：https://api.crossref.org/works/10.1542/peds.2014-0057: 再試行の上限'
   uncertainty: 米国の製品・包装と中毒データシステムに基づく数値であり、日本の製品や発生状況にそのまま当てはまらない。個別物質の診療は第55回（TX）の範囲であり、初期対応と解毒薬の総論は OX の範囲である。
   curriculum:
     kokushi: 医学各論 ⅩⅢ-5-G-⑤（急性中毒、a）
@@ -726,6 +870,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 化学物質過敏症については、確立した診断基準や治療法が定まっているわけではなく、病態や診断の位置づけには現在も議論がある。本カードは調査票と基準値研究の範囲に限る。
   curriculum:
     kokushi: 医学各論 ⅩⅢ-5-H-①（化学物質過敏症、c）
@@ -734,12 +884,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/57_ev_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EV-021
   domain: EV
   subdomain: シックハウス症候群<シックビル症候群>
@@ -761,6 +914,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 指針値は健康リスクの目安であり、シックハウス症候群の診断基準そのものではない。個別物質の指針値のその後の改定状況（エチルベンゼン等）は本カードでは扱っていない。
   curriculum:
     kokushi: 医学各論 ⅩⅢ-5-H-②（シックハウス症候群<シックビル症候群>、c）
@@ -796,6 +955,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 警察庁の公表値であり、人口動態統計による交通事故死者数とは数え方の定義が異なる。状態別・事故類型別の内訳は本カードには含めていない。個別の外傷治療は第Ⅸ章の範囲である。
   curriculum:
     kokushi: 医学各論 ⅩⅢ-5-I-①（交通事故、a）
@@ -831,6 +996,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 数値は2025年（令和7年）の確定数に基づく。個別の事故類型（入浴中の溺水、食物による窒息等）の予防策は、消費者庁等の注意喚起が別に示している。
   curriculum:
     kokushi: 医学各論 ⅩⅢ-5-I-②（家庭内事故、a）
@@ -866,6 +1037,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（CC BY 4.0（OPEN）、作り手の調査バッチ83 2026-11-15）：Kamada K, Fukaya E, Iwata E, Uchida D, Mo M, Hanzawa K, Ueda S, Azuma N. Disaster-associated venous thromboembolism countermeasures in Japan: Insights from past major earthquakes. J Vasc Surg Venous Lymphat Disord. 2026;14(1):102312（PMID: 40935330、DOI: 10.1016/j.jvsv.2025.102312、PMCID: PMC12826954、https://creativecommons.org/licenses/by/4.0/）。裏づける部分：部分：候補の表IIが熊本地震（2016）の避難所検診について主出典（Sato）を引いて、対象1,673人・深部静脈血栓症の頻度10.6%・発災後1〜4週・避難所という枠組みを再掲し、本文も KEEP プロジェクトによる避難所での移動型の静脈スクリーニングに触れる。数値の照合：対象1,673人と頻度10.6%は候補の表と一致する。陽性178人の絶対数そのもの、多変量解析の関連因子4項目（70歳以上・睡眠薬の使用・下肢の浮腫・下肢静脈瘤）と、4因子すべてを持つ人の陽性率71.4%は再掲なし。留保：主出典は J-STAGE で無償PDFが読めるが Crossref にライセンス表示がなく自由とはみなさない。現行の RESTRICTED が正しい（訂正対象外）'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 単一の災害における避難所検診の結果であり、災害の種類や避難環境によって頻度は異なる。個別の外傷やクラッシュ症候群の治療は第Ⅸ章の範囲であり、災害関連死の認定基準は本カードでは扱わない。
   curriculum:
     kokushi: 医学各論 ⅩⅢ-5-I-③（自然災害、a）
@@ -874,7 +1051,7 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
@@ -883,6 +1060,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（CC BY 4.0（OPEN）、作り手の調査バッチ83 2026-11-15）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EV-025
   domain: EV
   subdomain: 偶発性低体温{症}
@@ -904,6 +1084,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 病期分類と復温速度は出典の表から読み取り（病期分類の表は欧州蘇生協議会2021の転載）。出典の全文で確認した範囲に限る。定義と ECLS ができる施設への搬送基準は既存カード EV-004 が担うため本カードでは繰り返さない。
   curriculum:
     kokushi: 医学各論 ⅩⅢ-5-A-②（偶発性低体温{症}、a）
@@ -912,12 +1098,15 @@
     created: '2026-11-01'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-01'
     by: claude-code
     change: 取り込み：raw/65_brushup_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EV-026
   domain: EV
   subdomain: 騒音性難聴
@@ -939,6 +1128,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 管理区分の対応と許容基準の時間（85 dBで1日8時間など）はガイドライン本文の表から読み取り。ガイドライン本文・別紙で逐語確認した範囲に限る（既存カード EV-006 は解説資料ベースだった）。健康診断の項目と頻度の枠組みは既存カード EV-006 が担うため、本カードは管理区分・措置と事後措置を中心に記載した。
   curriculum:
     kokushi: 医学各論 ⅩⅢ-5-B-①（騒音性難聴、a）
@@ -974,6 +1169,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（CC BY 4.0（OPEN）、作り手の調査バッチ83 2026-11-15）：Bieliński JR, Huntley R, Dunne CL, Timler D, Nadolny K, Jaskiewicz F. Do We Actually Help Choking Children? The Quality of Evidence on the Effectiveness and Safety of First Aid Rescue Manoeuvres: A Narrative Review. Medicina (Kaunas). 2024;60(11):1827（PMID: 39597012、DOI: 10.3390/medicina60111827、PMCID: PMC11597031、https://creativecommons.org/licenses/by/4.0/）。裏づける部分：部分：候補の表1が IFRC の手順（咳が無効な1歳超の小児では背部叩打を先行し腹部突き上げを続ける）を明示し、各ガイドラインに共通する「5回ずつ交互」の方式、乳児では腹部突き上げを用いず胸部突き上げを組み合わせること、腹部突き上げによる臓器損傷の報告があること、口内を指で探る行為が推奨されないことを再掲する。数値の照合：背部叩打・腹部突き上げとも最大5回という回数は、候補の述べる「five by five」方式と一致する。留保：軽症（咳ができる）での咳の促しと観察、拳の位置（肋骨と臍の間）の細部、意識を失った場合の心肺蘇生開始、固形物は見えている場合にのみ指で除去する点は再掲なし。候補は小児を対象とする総説であり、成人の手順の再掲は限られる。主出典は © IFRC で CC 表示がなく、現行の RESTRICTED が正しい（マスターの license_note「CC 表示なし（© IFRC 2020）」とも一致、訂正対象外）'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 出典は赤十字赤新月社連盟（IFRC）の国際的な応急処置ガイドライン2020年版で、窒息の章の本文で手順を確認した。既存 EV-016 の出典（ILCOR 応急処置コンセンサス2020、SRC-4131）の抄録に窒息時の手技の手順は含まれず確認できなかったため、新規出典とした。日本の JRC 蘇生ガイドライン2020でも背部叩打と腹部突き上げを組み合わせる手順が示されているが、その逐語確認は本カードの出典では行っていない。
   curriculum:
     kokushi: 医学各論 ⅩⅢ-5-G-②（誤嚥、a）
@@ -1012,6 +1213,12 @@
     legal_basis: B
     source_class: GOV_US
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 判断基準は米国 CDC の臨床指針に基づく。本カードで扱う沈降破傷風トキソイドと抗破傷風人免疫グロブリン製剤（テタノブリン等）は国内でも承認・販売されているが、国内の定期接種歴に応じた実施判断は国内の指針・添付文書での確認が別途必要である。日本の破傷風の疫学・臨床像は既存の感染症側のカード（SRC-2122・SRC-2123 の出典群）が接点となる。
   curriculum:
     kokushi: 医学各論 ⅩⅢ-5-G-③（創傷、a）
@@ -1047,6 +1254,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 数値は日本中毒情報センターへの電話問い合わせの集計であり、実際の発生件数そのものではない。原因物質・曝露経路の割合は同資料の図1-1・図1-2から、品目別の件数は表1から読み取った。対象期間は1999〜2008年と古く、加熱式たばこ等の新しい製品の動向は含まれない。同資料には65歳以上の高齢者についても1996〜2009年に19,128件の問い合わせがあり原因の約7割が家庭用品等であったことが示されているが、本カードの内訳数値は5歳以下に限った。
   curriculum:
     kokushi: 医学各論 ⅩⅢ-5-G-⑤（急性中毒、a）
@@ -1082,6 +1295,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 状態別・飲酒運転の数値は警察庁「令和7年における交通事故の発生状況について」の図表から読み取った（歩行中・自転車乗用中の年齢内訳を含む）。発生件数・死者数・負傷者数の総数は EV-022 が担う。自動車乗車中・二輪車乗車中の死者数は、同資料の図からの読み取りが確実でなかったため本カードには含めていない。
   curriculum:
     kokushi: 医学各論 ⅩⅢ-5-I-①（交通事故、a）
@@ -1117,6 +1336,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 本カードは公的資料2件の併記を出典とする（SRC-4137 と同様の方式）。災害関連死の定義・認定の仕組み・熊本地震の内訳は「災害関連死について」で、保健医療福祉の体制は防災白書（令和8年版）第3部の施策記載で確認した。熊本地震の数値は平成31年3月13日発表の熊本県の被害状況（第288報）に基づく当時の値であり、その後の認定の進展で関連死の認定数はさらに増えている。能登半島地震の災害関連死の最新認定数や東日本大震災の震災関連死の総数は本カードの出典では確認していないため含めていない。避難所の健康管理の具体策は内閣府「避難所における良好な生活環境の確保に向けた取組指針」が別に示す。
   curriculum:
     kokushi: 医学各論 ⅩⅢ-5-I-③（自然災害、a）

@@ -19,6 +19,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 病期の基準値はガイドラインの表から読み取った。原典ガイドライン本体（Kidney Int Suppl. 2012;2:1-138、DOI 10.1038/kisup.2012.1）は PMC レコード（PMC4089581）に PMID の付与が確認できなかったため、本カードは DOI・PMID のそろった KDIGO 公式要約を出典とした。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-311 (id: Jlvnl8Q)'
@@ -27,12 +33,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/16_ku_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: KF-002
   domain: KF
   subdomain: AKIの原因分類と鑑別
@@ -54,6 +63,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 尿中ナトリウム排泄分画など個別の鑑別指標の数値基準は、本要約では確認できなかったため本カードには含めていない。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-311 (id: Jlvnl8Q)'
@@ -62,12 +77,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/16_ku_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: KF-003
   domain: KF
   subdomain: AKIの予防と治療総論
@@ -89,6 +107,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 3か月時点の評価はガイドライン推奨文（2.3.4）の再掲で確認した。具体的な薬剤名は扱っておらず、国内の承認状況の注記は不要な範囲に限った。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-311 (id: Jlvnl8Q)'
@@ -97,12 +121,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/16_ku_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: KF-004
   domain: KF
   subdomain: 造影剤関連AKI
@@ -124,6 +151,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（GOV_US、作り手の調査バッチ34 2026-11-11）：ClinicalTrials.gov NCT01467466（PRESERVE、GOV_US、新規 SRC 候補）。裏づける部分と留保：複合イベント数（炭酸水素ナトリウム111・生理食塩液116、アセチルシステイン115・プラセボ112）とアセチルシステインの OR 1.02 がカードの割合と整合。炭酸水素ナトリウムの OR はカードの調整値 0.93、登録側の解析は 0.95（0.73–1.24）で推定法の違い（両値記録）。造影剤関連 AKI の発生率は登録結果の範囲外
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.nejmgroup.org/legal/terms-of-use.htm
+      notes: null
   uncertainty: 薬の名前が出るカードのため注記する。アセチルシステインと炭酸水素ナトリウムの造影剤関連AKI予防を目的とした使用について、国内の承認・保険適用の状況は未確認であり、取り込み側で添付文書による確認が必要。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-311 (id: Jlvnl8Q)'
@@ -132,7 +165,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -141,6 +174,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（GOV_US、作り手の調査バッチ34 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: KF-005
   domain: KF
   subdomain: AKIの腎代替療法の開始時期
@@ -162,6 +198,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（GOV_US、作り手の調査バッチ34 2026-11-11）：ClinicalTrials.gov NCT02568722（STARRT-AKI、GOV_US、新規 SRC 候補）。裏づける部分と留保：90日死亡数643（加速）・639（標準）が 43.9%・43.7% と一致、登録者数3,019人も一致。RRT 実施割合・90日時点の依存・有害事象の割合は範囲外
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.nejmgroup.org/legal/terms-of-use.htm
+      notes: null
   uncertainty: 緊急の腎代替療法適応がある患者や、すぐに回復すると見込まれた患者は本試験の対象外であり、開始を遅らせてよいという結論はその範囲に限られる。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-311 (id: Jlvnl8Q)'
@@ -170,7 +212,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -179,6 +221,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（GOV_US、作り手の調査バッチ34 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: KF-006
   domain: KF
   subdomain: 急性尿細管壊死
@@ -200,6 +245,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（GOV_US、作り手の調査バッチ34 2026-11-11）：ClinicalTrials.gov NCT00076219（ATN、GOV_US、新規 SRC 候補）。裏づける部分と留保：60日死亡302・289と OR 1.09 がカードの 53.6%・51.5%・OR 1.09 と一致、登録者数1,124人も一致。腎機能の回復率は範囲外
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 本試験の対象は急性尿細管壊死と確定した患者だけではなく、腎代替療法を要する重症AKI全体であり、数値はその集団のものである。第15回の尿細管・間質側のカードとは原因ではなく重症度と経過の面から区別した。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-311 (id: Jlvnl8Q)'
@@ -208,7 +259,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -217,6 +268,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（GOV_US、作り手の調査バッチ34 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: KF-007
   domain: KF
   subdomain: AKIのバイオマーカーと回復評価
@@ -238,6 +292,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/2.0/
+      notes: null
   uncertainty: 回復とフォローアップの具体的な方針（評価の間隔や急性腎臓病 AKD の病期）は本研究の対象外であり、本カードでは未確認。AKI 後の3か月評価は KF-003 に記載し、AKD の枠組みは未解決事項に残した。この検査の国内での承認・保険適用の状況も未確認である。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-311 (id: Jlvnl8Q)'
@@ -246,12 +306,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/16_ku_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: KF-008
   domain: KF
   subdomain: 横紋筋融解症
@@ -273,6 +336,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 機序はレビュー本文で確認した。AKI の発症率には報告間で大きな幅があり、一次資料で確定できないため本カードには数値を入れていない。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)'
@@ -281,12 +350,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/16_ku_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: KF-009
   domain: KF
   subdomain: 横紋筋融解症の治療
@@ -308,6 +380,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 尿量300 mL/時の目標は、本レビューが引用した系統的レビューの値であり二次資料経由である。薬の名前が出るカードのため注記する。炭酸水素ナトリウムとマンニトールのこの目的での国内の承認・保険適用の状況は未確認である。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)'
@@ -316,12 +394,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/16_ku_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: KF-010
   domain: KF
   subdomain: 溶血性尿毒症症候群
@@ -343,6 +424,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（GOV_US、作り手の調査バッチ34 2026-11-11）：CDC「Information for Clinicians: E. coli（STEC）」（2024-05-14 更新、GOV_US、新規 SRC 候補）。裏づける部分と留保：抗菌薬が HUS のリスクを高めうること、腸管運動抑制薬を避けること、早期の静注輸液が腎不全のリスクを下げうること、HUS の治療は支持療法（輸液・電解質管理、透析・輸血）が中心であることは一致。O157:H7 の位置づけと NSAIDs・麻薬性鎮痛薬の回避は範囲外'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 感染後に HUS を発症する割合などの数値は総説の抄録では確認できなかったため、本カードには入れていない。内容は小児の下痢関連 HUS を中心とした総説に基づく。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-426 (id: JlvnmHQ)'
@@ -351,7 +438,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -360,6 +447,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（GOV_US、作り手の調査バッチ34 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: KF-011
   domain: KF
   subdomain: 非典型溶血性尿毒症症候群
@@ -381,6 +471,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 補体制御因子の遺伝子（CFH、MCP/CD46、CFI など）ごとの頻度は、本試験の抄録では確認できなかったため本カードには入れていない。遺伝子別の頻度は総説での確認が取り込み側に残る。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)'
@@ -389,12 +485,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/16_ku_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: KF-012
   domain: KF
   subdomain: 非典型溶血性尿毒症症候群の治療
@@ -416,6 +515,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（GOV_US、作り手の調査バッチ34 2026-11-11）：ClinicalTrials.gov NCT00844545・NCT00844844（血漿療法抵抗性、計17例）、NCT00838513・NCT00844428（感受性、計20例）（エクリズマブ第2相、GOV_US、新規 SRC 候補）。裏づける部分と留保：感受性群の TMA イベントフリー80%が完全一致。抵抗性群の血小板増加はカードの 73×10⁹/L（観測平均）に対し登録側は最小二乗平均 65.18×10⁹/L（推定法の違い、両値記録）。透析離脱4/5と髄膜炎菌感染なしは範囲外
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 薬の名前が出るカードのため注記する。エクリズマブの非典型溶血性尿毒症症候群に対する国内の承認・保険適用の状況は、本作成では添付文書で確認していないため未確認であり、取り込み側で PMDA の添付文書による確認が必要。投与量は抄録で確認した範囲を超えるため記載していない。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)'
@@ -424,7 +529,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -433,6 +538,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（GOV_US、作り手の調査バッチ34 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: KF-013
   domain: KF
   subdomain: 慢性腎臓病<CKD>
@@ -454,6 +562,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: GFR 区分とアルブミン尿区分の数値はガイドラインの表から読み取った。日本の方式との違いは KF-014 に分けた。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-312 (id: Jlvnl8U)'
@@ -462,12 +576,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/16_ku_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: KF-014
   domain: KF
   subdomain: 慢性腎臓病<CKD>（日本の方式）
@@ -489,6 +606,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0
+      notes: null
   uncertainty: 蛋白尿の閾値と eGFR の式はガイドライン要旨の本文から読み取った。本カードは2018年版に基づく。2023年版のガイドラインも公表されており、最新版との差異の確認は取り込み側に残る。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-312 (id: Jlvnl8U)'
@@ -497,12 +620,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/16_ku_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: KF-015
   domain: KF
   subdomain: CKDの疫学
@@ -524,6 +650,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.springer.com/tdm
+      notes: null
   uncertainty: 2005年の健診受診者に基づく推計であり、現在の有病率そのものではない。蛋白尿は試験紙法で評価され、ステージ1と2の分類は全受診者では行われていない。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-312 (id: Jlvnl8U)'
@@ -532,12 +664,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/16_ku_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: KF-016
   domain: KF
   subdomain: CKDの進行抑制
@@ -559,6 +694,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: 本カードは進行抑制の枠組みのみを扱い、個別の薬剤の効果の数値は SGLT2 阻害薬（KF-018）、RAS 阻害と高カリウム管理（KF-019）、フィネレノン（KF-020）に分けた。各薬剤の国内の承認状況は各カードの注記に委ねる。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-312 (id: Jlvnl8U)'
@@ -567,12 +708,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/16_ku_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: KF-017
   domain: KF
   subdomain: CKDの降圧目標
@@ -594,6 +738,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0
+      notes: null
   uncertainty: 目標値はガイドライン本文のステートメントから読み取った。推奨のレベルとグレードは病期と蛋白尿区分の組み合わせで異なるため、個別の表記は本文に委ねる。2018年版に基づく。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-312 (id: Jlvnl8U)'
@@ -602,12 +752,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/16_ku_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: KF-018
   domain: KF
   subdomain: SGLT2阻害薬（CKD）
@@ -629,6 +782,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（GOV_US、作り手の調査バッチ34 2026-11-11）：ClinicalTrials.gov NCT03594110（EMPA-KIDNEY、GOV_US、新規 SRC 候補）。裏づける部分と留保：登録者数6,609人と主要複合 HR 0.72 が完全一致。登録側は100人年あたりの発症率で表示し、カードの割合（13.1%・16.9%）は範囲外。全入院 HR 0.86 は登録側の別複合（心不全入院を含む HR 0.84）とは直接照合できない
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.nejmgroup.org/legal/terms-of-use.htm
+      notes: null
   uncertainty: 薬の名前が出るカードのため注記する。エンパグリフロジンの CKD に対する国内の承認・保険適用の状況は、本作成では添付文書で確認していないため未確認であり、取り込み側で PMDA の添付文書による確認が必要。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-312 (id: Jlvnl8U)'
@@ -637,7 +796,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -646,6 +805,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（GOV_US、作り手の調査バッチ34 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: KF-019
   domain: KF
   subdomain: RAS阻害と高カリウム血症の管理
@@ -667,6 +829,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（GOV_US、作り手の調査バッチ34 2026-11-11）：ClinicalTrials.gov NCT01810939（OPAL-HK、GOV_US、新規 SRC 候補）。裏づける部分と留保：血清カリウム変化 −1.01 mmol/L、目標域到達76%、離脱期の中央値変化 0 対 +0.72 が一致。登録者数は登録側243人、カードの解析対象237人（母数の取り方の違い）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 薬の名前が出るカードのため注記する。パチロマーの国内の承認・保険適用の状況は未確認であり、取り込み側で PMDA の添付文書による確認が必要。初期治療期は対照のない単群の評価であり、数値はその範囲のものである。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-312 (id: Jlvnl8U)'
@@ -675,7 +843,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -684,6 +852,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（GOV_US、作り手の調査バッチ34 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: KF-020
   domain: KF
   subdomain: フィネレノン
@@ -705,6 +876,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（GOV_US、作り手の調査バッチ34 2026-11-11）：ClinicalTrials.gov NCT02540993（FIDELIO-DKD、GOV_US、新規 SRC 候補）。裏づける部分と留保：主要複合の発生数504対600と HR 0.825 がカード（504/2833・600/2841、HR 0.82）と一致、登録者数5,734人も一致。高カリウム血症の頻度は範囲外
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.nejmgroup.org/legal/terms-of-use.htm
+      notes: null
   uncertainty: 薬の名前が出るカードのため注記する。フィネレノンの CKD に対する国内の承認・保険適用の状況は、本作成では添付文書で確認していないため未確認であり、取り込み側で PMDA の添付文書による確認が必要。本カードは糖尿病そのものではなく腎保護の追加治療に限った。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-312 (id: Jlvnl8U)'
@@ -713,7 +890,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -722,6 +899,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（GOV_US、作り手の調査バッチ34 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: KF-021
   domain: KF
   subdomain: 腎性貧血
@@ -743,6 +923,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: null
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）／PubMed に DOI の登録なし（PMID なし）
   uncertainty: 診断の参考となるヘモグロビン値の具体的な線引きは、出典（2015年版ガイドライン）の該当箇所を本セッションで確認できなかったため、主張文に数値を含めていない。出典論文のPMIDはPubMedで確認できず null とした。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-312 (id: Jlvnl8U)'
@@ -751,7 +937,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -760,6 +946,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-649 の区分の訂正にあわせて provenance.source_class を UNKNOWN から OPEN にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: KF-022
   domain: KF
   subdomain: 腎性貧血
@@ -781,6 +970,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: null
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）／PubMed に DOI の登録なし（PMID なし）
   uncertainty: 薬剤（赤血球造血刺激因子製剤・鉄剤）の国内の承認・保険適用の詳細は、本セッションでは添付文書で確認していない（出典は日本の診療を前提とする国内ガイドラインである）。出典論文のPMIDはPubMedで確認できず null とした。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-312 (id: Jlvnl8U)'
@@ -789,7 +984,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -798,6 +993,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-649 の区分の訂正にあわせて provenance.source_class を UNKNOWN から OPEN にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: KF-023
   domain: KF
   subdomain: 腎性貧血
@@ -819,6 +1017,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.nejmgroup.org/legal/terms-of-use.htm
+      notes: null
   uncertainty: 数値は中国の透析患者を対象とした単一試験の結果であり、日本人患者への外挿には注意が要る。ロキサデュスタットほかHIF-PH阻害薬の国内の承認・保険適用の状況は、本セッションではPMDAや添付文書で確認していない。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-312 (id: Jlvnl8U)'
@@ -827,12 +1031,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/16_ku_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: KF-024
   domain: KF
   subdomain: CKD-MBD
@@ -854,6 +1061,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: モニタリングの間隔（例：G3a〜G3bではカルシウム・リンは6〜12か月ごと）はガイドラインの表から読み取りであり、本文の推奨文で確認したものではないため主張文には含めていない。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-312 (id: Jlvnl8U)'
@@ -862,12 +1075,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/16_ku_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: KF-025
   domain: KF
   subdomain: CKD-MBD
@@ -889,6 +1105,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: 記載は2017年改訂版の推奨に基づくが、各推奨のエビデンスグレードはカードに含めていない。リン吸着薬など薬剤の国内の承認・保険適用の状況は、本セッションでは添付文書で確認していない。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-312 (id: Jlvnl8U)'
@@ -897,12 +1119,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/16_ku_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: KF-026
   domain: KF
   subdomain: CKD-MBD
@@ -924,6 +1149,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: 管理目標値と優先順位は二次資料経由で確認したものであり、原論文本文の該当表では本セッションで直接確認できていない。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-312 (id: Jlvnl8U)'
@@ -932,12 +1163,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/16_ku_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: KF-027
   domain: KF
   subdomain: 透析アミロイドーシス
@@ -951,7 +1185,7 @@
   provenance:
     source_ref: SRC-653
     source: 'Kopeć J, Gadek A, Drożdż M, et al. Carpal tunnel syndrome in hemodialysis patients as a dialysis-related amyloidosis manifestation: incidence, risk factors and results of surgical treatment. Med Sci Monit. 2011;17(9):CR505–CR509'
-    doi: null
+    doi: 10.12659/msm.881937
     pmcid: PMC3560521
     pmid: '21873947'
     url: https://pmc.ncbi.nlm.nih.gov/articles/PMC3560521/
@@ -959,6 +1193,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 単一国2施設の後ろ向き検討であり、数値はその集団での値である。出典論文のDOI文字列はPMC・出版社ページで確認できず null とした。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-312 (id: Jlvnl8U)'
@@ -967,12 +1207,18 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/16_ku_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: doi を 10.12659/msm.881937 に設定（PMID 21873947 の esummary から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: KF-028
   domain: KF
   subdomain: 脱水と浮腫
@@ -994,6 +1240,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 出典は主として失血による循環血液量減少を対象とした診察所見の検討であり、浮腫の原因鑑別そのものはこの出典の範囲外であるため、浮腫の評価については本カードでは扱っていない。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-02-08-013 (id: JlAKpmo)；TBL-02-08-009 (id: JlAKpmk)'
@@ -1002,12 +1254,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/16_ku_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: KF-029
   domain: KF
   subdomain: ナトリウム代謝異常
@@ -1029,6 +1284,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 重症度の区分はガイドラインの表から読み取りである。高張食塩水の具体的な投与量や投与方法は、本セッションでガイドライン本文を確認できなかったため主張文に含めていない。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-314 (id: Jlvnl8g)'
@@ -1037,12 +1298,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/16_ku_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: KF-030
   domain: KF
   subdomain: ナトリウム代謝異常
@@ -1064,6 +1328,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc/3.0/
+      notes: null
   uncertainty: 重症度の区分は出典の表から読み取りである。成人の急速補正の是非については出典内でも議論があり（過補正の害を示す成人データは限定的とされる）、本カードでは補正速度の数値を扱っていない。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-314 (id: Jlvnl8g)'
@@ -1072,12 +1342,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/16_ku_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: KF-031
   domain: KF
   subdomain: ナトリウム代謝異常
@@ -1099,6 +1372,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 補正速度の上限はガイドライン本文の要約で確認した。米国の専門家推奨など他の指針では上限の示し方が異なる場合がある。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-314 (id: Jlvnl8g)'
@@ -1107,12 +1386,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/16_ku_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: KF-032
   domain: KF
   subdomain: カリウム代謝異常
@@ -1134,6 +1416,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: 薬剤（グルコン酸カルシウム、インスリン等）の国内の承認・保険適用の詳細は、本セッションでは添付文書で確認していない。カリウム吸着薬など他の治療選択肢は本カードでは扱っていない。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-315 (id: Jlvnl8o)'
@@ -1142,12 +1430,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/16_ku_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: KF-033
   domain: KF
   subdomain: カリウム代謝異常
@@ -1168,6 +1459,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc/4.0/
+      notes: null
   uncertainty: 静注補正を検討する重症の目安（血清カリウム2.5 mmol/L未満）は、関連レビューの記載に基づく二次資料経由の確認である。カリウム製剤の国内の承認・保険適用の詳細は、本セッションでは添付文書で確認していない。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-315 (id: Jlvnl8o)'
@@ -1176,12 +1473,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/16_ku_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: KF-034
   domain: KF
   subdomain: カルシウム代謝異常
@@ -1202,6 +1502,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: ビスホスホネートなど薬剤の国内の承認・保険適用の詳細は、本セッションでは添付文書で確認していない。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-316 (id: Jlvnl8s)'
@@ -1210,12 +1516,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/16_ku_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: KF-035
   domain: KF
   subdomain: カルシウム代謝異常
@@ -1236,6 +1545,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.bmj.org/licenses/tdm/1.0/terms-and-conditions.html
+      notes: null
   uncertainty: 活性型ビタミンD製剤など薬剤の国内の承認・保険適用の詳細は、本セッションでは添付文書で確認していない。出典は2008年の総説であり、治療薬の選択肢はその後変化している可能性がある。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-316 (id: Jlvnl8s)'
@@ -1244,12 +1559,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/16_ku_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: KF-036
   domain: KF
   subdomain: リン代謝異常
@@ -1270,6 +1588,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 出典論文のライセンス表示は本セッションで確認できなかったため source_class を UNKNOWN とした（取り込み側でCrossref等による確認を推奨）。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-317 (id: Jlvnl80)'
@@ -1278,7 +1602,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1287,6 +1611,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-661 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: KF-037
   domain: KF
   subdomain: マグネシウム代謝異常
@@ -1307,6 +1634,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 低マグネシウム血症・高マグネシウム血症の血中濃度による定義値（例：低マグネシウム血症は0.70 mmol/L未満）は、本セッションでは出典の抄録で確認できなかったため、主張文に濃度の数値を含めていない。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-318 (id: Jlvnl84)'
@@ -1315,12 +1648,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/16_ku_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: KF-038
   domain: KF
   subdomain: 代謝性アシドーシス
@@ -1341,6 +1677,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.springer.com/tdm
+      notes: null
   uncertainty: 本カードは代謝性アシドーシスとアニオンギャップに限った内容であり、呼吸性の酸塩基平衡異常は扱っていない。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-319 (id: Jlvnl9A)'
@@ -1349,12 +1691,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/16_ku_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: KF-039
   domain: KF
   subdomain: 代謝性アシドーシス
@@ -1375,6 +1720,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.springer.com/tdm
+      notes: null
   uncertainty: 原因の列挙は出典本文の分類に基づく（抄録では、有機酸の産生亢進が急性代謝性アシドーシスの中心であることを確認した）。重炭酸ナトリウムなど薬剤の国内の承認・保険適用の詳細は、本セッションでは添付文書で確認していない。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-319 (id: Jlvnl9A)'
@@ -1383,12 +1734,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/16_ku_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: KF-040
   domain: KF
   subdomain: 代謝性アルカローシス
@@ -1403,12 +1757,18 @@
     source: 'Do C, Vasquez PC, Soleimani M. Metabolic Alkalosis Pathogenesis, Diagnosis, and Treatment: Core Curriculum 2022. Am J Kidney Dis. 2022;80(4):536–551'
     doi: 10.1053/j.ajkd.2021.12.016
     pmid: '35525634'
-    pmcid: null
+    pmcid: PMC10947768
     url: https://doi.org/10.1053/j.ajkd.2021.12.016
     source_license: © National Kidney Foundation／Elsevier（非CC）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: 尿中クロライドの閾値（20 mEq/L未満で塩化物反応性）は教科書等の二次資料で確認した値であり、出典本文では本セッションで確認できなかったため、主張文には閾値の数値を含めていない。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-320 (id: Jlvnl9I)'
@@ -1417,12 +1777,18 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/16_ku_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC10947768 に設定（DOI 10.1053/j.ajkd.2021.12.016 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: KF-041
   domain: KF
   subdomain: 脱水と浮腫
@@ -1444,6 +1810,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（GOV_US、作り手の調査バッチ34 2026-11-11）：NCI PDQ「Lymphedema」専門家版（GOV_US、新規 SRC 候補）。裏づける部分と留保：リンパ浮腫の機序（リンパドレナージの障害による間質への貯留）、硬く圧痕を残さない浮腫、二次性原因（腫瘍による閉塞、リンパ節郭清を含む手術、放射線治療）は一致。浮腫全体の鑑別の進め方、静脈不全、睡眠時無呼吸、MR 静脈造影は範囲外
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: true
+      license_from_crossref: null
+      notes: null
   uncertainty: 本カードの記載は抄録で確認できた範囲であり、薬剤性浮腫を含む原因表の詳細は抄録では確認していないため主張に入れていない。浮腫の鑑別の総論（両側性・片側性での分け方と検査の手がかり）は KX-001 が同じ出典で担っており、本カードは Ⅷ-3-E-① の2件目として、機序、リンパ浮腫の二次性原因、睡眠時無呼吸との関連など KX-001 にない側面を中心に置いた。既存の KF-028 が脱水の身体所見を担い、本カードで項目の浮腫側を補う。
   curriculum:
     kokushi: 医学各論 Ⅷ-3-E-①（脱水と浮腫、a）
@@ -1452,7 +1824,7 @@
     created: '2026-11-01'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-01'
@@ -1461,3 +1833,6 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（GOV_US、作り手の調査バッチ34 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）

@@ -20,7 +20,7 @@
     source_class: OPEN
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by/4.0
@@ -78,7 +78,7 @@
     source_class: OPEN
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by/4.0
@@ -133,7 +133,7 @@
     source_class: OPEN
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by/4.0
@@ -192,7 +192,7 @@
     source_class: OPEN
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by/4.0
@@ -253,7 +253,7 @@
     source_class: OPEN
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by/4.0
@@ -312,7 +312,7 @@
     source_class: OPEN
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by/4.0
@@ -371,7 +371,7 @@
     source_class: OPEN
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by/4.0
@@ -430,7 +430,7 @@
     source_class: OPEN
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by/4.0
@@ -489,7 +489,7 @@
     source_class: OPEN
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by/4.0
@@ -548,7 +548,7 @@
     source_class: OPEN
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by/4.0
@@ -607,7 +607,7 @@
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（バッチ5、作り手の調査 2026-11-11）：厚生労働省『衛生行政報告例』令和5年度「特定医療費（指定難病）受給者証所持者数、年度別・対象疾患別」の統計表（難病情報センターが「出典：厚生労働省衛生行政報告例」として再掲する表で照合）。一致（令和5年度 146,702人）。なお令和6年度は 151,631人と新しい値があるが、カードは令和5年度値として明記されているため陳腐化ではない。
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -659,7 +659,7 @@
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（バッチ5、作り手の調査 2026-11-11）：Nakase H, et al. Evidence-based clinical practice guidelines for inflammatory bowel disease 2020. J Gastroenterol 2021;56（既存 SRC-048、CC BY 4.0）。枠組みの差として両値を記録する：カード「発症から7〜8年を過ぎるとリスクが高くなる」／ガイドライン（SRC-048）「発症8年後からサーベイランス開始」。数値の衝突ではなく、リスク上昇の時期表現とサーベイランス開始時期の違いである。カードの「7年」という下限はガイドラインにはない。
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -714,7 +714,7 @@
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（バッチ5、作り手の調査 2026-11-11）：Nakase H, et al. Evidence-based clinical practice guidelines for inflammatory bowel disease 2020. J Gastroenterol 2021;56（既存 SRC-048、CC BY 4.0）。穿孔は BQ36 の確認できた記述では文言を特定できなかった。術式の主流性はガイドラインの手術分野全体の記述に基づく。
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -770,7 +770,7 @@
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（バッチ5、作り手の調査 2026-11-11）：厚生労働省『衛生行政報告例』令和5年度「特定医療費（指定難病）受給者証所持者数、年度別・対象疾患別」の統計表（難病情報センターが「出典：厚生労働省衛生行政報告例」として再掲する表で照合）。一致（令和5年度 52,108人）。なお令和6年度は 53,664人と新しい値があるが、カードは令和5年度値として明記されているため陳腐化ではない。
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -822,7 +822,7 @@
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（バッチ5、作り手の調査 2026-11-11）：Nakase H, et al. Evidence-based clinical practice guidelines for inflammatory bowel disease 2020. J Gastroenterol 2021;56（既存 SRC-048、CC BY 4.0）。虹彩炎は BQ39 の確認できた記述（皮膚・関節が中心）では特定できなかった。
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -877,7 +877,7 @@
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（バッチ5、作り手の調査 2026-11-11）：Nakase H, et al. Evidence-based clinical practice guidelines for inflammatory bowel disease 2020. J Gastroenterol 2021;56（既存 SRC-048、CC BY 4.0）。肛門病変への切開排膿・ドレナージ（シートン法等）の具体的な文は、本調査の確認範囲では特定できなかった。各薬剤の国内承認の範囲はガイドライン本文の範囲外である。
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -930,7 +930,7 @@
     source_class: OPEN
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by/4.0
@@ -988,7 +988,7 @@
     source_class: OPEN
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by/4.0
@@ -1046,7 +1046,7 @@
     source_class: OPEN
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by/4.0
@@ -1104,7 +1104,7 @@
     source_class: OPEN
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by/4.0
@@ -1163,7 +1163,7 @@
     source_class: OPEN
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by/4.0
@@ -1222,7 +1222,7 @@
     source_class: OPEN
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by/4.0
@@ -1281,7 +1281,7 @@
     source_class: OPEN
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by/4.0
@@ -1337,7 +1337,7 @@
     source_class: OPEN
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by/4.0
@@ -1396,7 +1396,7 @@
     source_class: OPEN
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by/4.0
@@ -1455,7 +1455,7 @@
     source_class: OPEN
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by/4.0
@@ -1514,7 +1514,7 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by-nc/4.0/
@@ -1564,7 +1564,7 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by-nc/4.0/
@@ -1616,7 +1616,7 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by-nc/4.0/
@@ -1666,7 +1666,7 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by-nc/4.0/
@@ -1719,7 +1719,7 @@
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（バッチ5、作り手の調査 2026-11-11）：National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK). Symptoms & Causes of Constipation（米国政府の患者向け解説ページ）。抗癌剤、カルシウム拮抗薬、利尿薬は同ページの列挙では確認できなかった（部分的な裏づけ）。
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by-nc/4.0/
@@ -1775,7 +1775,7 @@
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（バッチ5、作り手の調査 2026-11-11）：National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK). Symptoms & Causes of Constipation（米国政府の患者向け解説ページ）。うつ病、統合失調症、全身性強皮症、透析は同ページでは確認できなかった（部分的な裏づけ）。
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by-nc/4.0/
@@ -1831,7 +1831,7 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by-nc/4.0/
@@ -1884,7 +1884,7 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by-nc/4.0/
@@ -1934,7 +1934,7 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by-nc/4.0/
@@ -1984,7 +1984,7 @@
     source_class: OPEN
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by/4.0
@@ -2040,7 +2040,7 @@
     source_class: OPEN
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by/4.0
@@ -2096,7 +2096,7 @@
     source_class: OPEN
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by/4.0
@@ -2152,7 +2152,7 @@
     source_class: OPEN
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by/4.0
@@ -2208,7 +2208,7 @@
     source_class: OPEN
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by/4.0
@@ -2264,7 +2264,7 @@
     source_class: OPEN
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by/4.0
@@ -2317,7 +2317,7 @@
     source_class: OPEN
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by/4.0
@@ -2373,7 +2373,7 @@
     source_class: OPEN
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by/4.0
@@ -2426,7 +2426,7 @@
     source_class: OPEN
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by/4.0
@@ -2482,7 +2482,7 @@
     source_class: OPEN
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by/4.0
@@ -2538,7 +2538,7 @@
     source_class: OPEN
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by/4.0
@@ -2591,7 +2591,7 @@
     source_class: OPEN
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by/4.0
@@ -2647,7 +2647,7 @@
     source_class: OPEN
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by/4.0
@@ -2703,7 +2703,7 @@
     source_class: OPEN
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by/4.0
@@ -2756,7 +2756,7 @@
     source_class: OPEN
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by/4.0
@@ -2812,7 +2812,7 @@
     source_class: OPEN
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by/4.0
@@ -2865,7 +2865,7 @@
     source_class: OPEN
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by/4.0
@@ -2921,7 +2921,7 @@
     source_class: OPEN
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by/4.0
@@ -2974,7 +2974,7 @@
     source_class: GOV_JP
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -3021,7 +3021,7 @@
     source_class: GOV_JP
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -3068,7 +3068,7 @@
     source_class: GOV_JP
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -3115,7 +3115,7 @@
     source_class: GOV_US
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -3165,7 +3165,7 @@
     source_class: GOV_US
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -3212,7 +3212,7 @@
     source_class: GOV_US
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -3259,7 +3259,7 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by-nc-nd/4.0/
@@ -3312,7 +3312,7 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by-nc-nd/4.0/
@@ -3365,7 +3365,7 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by-nc-nd/4.0/
@@ -3418,7 +3418,7 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by-nc-nd/4.0/
@@ -3468,7 +3468,7 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by-nc-nd/4.0/
@@ -3524,7 +3524,7 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by-nc-nd/4.0/
@@ -3577,7 +3577,7 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by-nc-nd/4.0/
@@ -3630,7 +3630,7 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by-nc-nd/4.0/
@@ -3683,7 +3683,7 @@
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（バッチ5、作り手の調査 2026-11-11）：Sartelli M, et al. 2020 update of the WSES guidelines for the management of acute colonic diverticulitis in the emergency setting. World J Emerg Surg. 2020;15:32。膿瘍径の閾値に差があるため両値を記録する：カード（日本のガイドライン）は概ね3 cm以下を抗菌薬・腸管安静、5 cm以上をドレナージの対象とする／WSES 2020 の分類（Neff 分類）は4 cmを境界とし、4 cmを超える骨盤内膿瘍をドレナージ対象とする。
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by-nc-nd/4.0/
@@ -3739,7 +3739,7 @@
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（バッチ5、作り手の調査 2026-11-11）：Sartelli M, et al. 2020 update of the WSES guidelines for the management of acute colonic diverticulitis in the emergency setting. World J Emerg Surg. 2020;15:32。
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by-nc-nd/4.0/
@@ -3794,7 +3794,7 @@
     source_class: GOV_JP
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -3843,7 +3843,7 @@
     source_class: GOV_JP
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -3893,7 +3893,7 @@
     source_class: GOV_JP
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -3939,7 +3939,7 @@
     source_class: GOV_JP
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -3989,7 +3989,7 @@
     source_class: GOV_JP
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -4035,7 +4035,7 @@
     source_class: GOV_JP
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -4084,7 +4084,7 @@
     source_class: GOV_JP
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -4133,7 +4133,7 @@
     source_class: GOV_JP
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -4182,7 +4182,7 @@
     source_class: GOV_JP
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -4231,7 +4231,7 @@
     source_class: GOV_JP
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -4278,7 +4278,7 @@
     source_class: GOV_US
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -4328,7 +4328,7 @@
     source_class: GOV_US
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -4378,7 +4378,7 @@
     source_class: GOV_US
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -4428,7 +4428,7 @@
     source_class: GOV_US
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -4475,11 +4475,11 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
-      doi_resolved: true
-      pmid_matched: true
-      license_from_crossref: https://academic.oup.com/journals/pages/open_access/funder_policies/chorus/standard_publication_model
-      notes: null
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 'unresolved：https://api.crossref.org/works/10.1093/cid/ciab549: 再試行の上限'
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-270 (id: Jlvnl4s)'
@@ -4525,7 +4525,7 @@
     source_class: GOV_US
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -4572,7 +4572,7 @@
     source_class: GOV_US
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -4622,7 +4622,7 @@
     source_class: GOV_US
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -4672,7 +4672,7 @@
     source_class: GOV_US
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -4722,7 +4722,7 @@
     source_class: OPEN
     corroboration: null
     id_check:
-      checked_at: '2026-10-13'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by/4.0
@@ -4765,6 +4765,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 2010年の総説が中心で版は古いが、疾患概念は安定している。放射線性直腸炎は別項目寄りのため、本カードは小腸病変に絞っている。
   curriculum:
     kokushi: 医学各論 Ⅵ-3-B-⑥（放射線性腸炎、c）
@@ -4773,12 +4779,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/58_supp_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IN-091
   domain: IN
   subdomain: 腸結核
@@ -4800,6 +4809,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 日本の結核診療ガイドラインは肺結核中心で、腸結核の専用章はない。
   curriculum:
     kokushi: 医学各論 Ⅵ-3-B-⑦（腸結核、c）
@@ -4808,12 +4823,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/58_supp_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IN-092
   domain: IN
   subdomain: 腸結核
@@ -4835,6 +4853,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 抗結核薬（イソニアジド、リファンピシン、ピラジナミド、エタンブトール）は結核治療薬として国内で承認されているが、添付文書の効能文言の個別照合は未了。
   curriculum:
     kokushi: 医学各論 Ⅵ-3-B-⑦（腸結核、c）
@@ -4843,12 +4867,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/58_supp_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IN-093
   domain: IN
   subdomain: 小腸癌
@@ -4870,6 +4897,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（バッチ5、作り手の調査 2026-11-11）：National Cancer Institute (NCI). Small Intestine Cancer Treatment (PDQ®) – Health Professional Version（米国政府）。補助：Benson AB, et al. NCCN Clinical Practice Guidelines: Small Bowel Adenocarcinoma, Version 1.2020 の PubMed 抄録レコード。症状が非特異的であることと、全例でミスマッチ修復・マイクロサテライト不安定性の検査を行うという推奨は、PDQ と抄録の確認範囲にはなく、NCCN 本文の範囲である。あわせて、原典 SRC-4214 の PMID（31487687）・PMCID（PMC10191182）の補完を提案する。'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 引用は2019年の誌掲載版（Version 1.2020）で、現行版は Version 2.2026 である。
   curriculum:
     kokushi: 医学各論 Ⅵ-3-C-③（小腸癌、c）
@@ -4878,7 +4911,7 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
@@ -4887,6 +4920,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（バッチ5、作り手の調査 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IN-094
   domain: IN
   subdomain: 直腸脱
@@ -4908,6 +4944,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（バッチ5、作り手の調査 2026-11-11）：Vergara Torrente JA, et al. Benign lesions prolapsing through the anus: a differential diagnostic algorithm and evidence-based surgical management — a narrative review. Front Surg. 2026（CC BY）。「保存療法では治癒しない」という直接の文言は確認範囲にないが、同総説は完全直腸脱の治療を外科治療として扱う。候補は2026年の総説で原典（日本のガイドライン2020）より新しい二次資料であり、裏づけ用途に限る。'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 国内ガイドライン（2020年改訂第2版）に基づく。痔核脱出や粘膜脱との区別は国内ガイドラインの分類による。
   curriculum:
     kokushi: 医学各論 Ⅵ-4-A-①（直腸脱、b）
@@ -4946,6 +4988,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（バッチ5、作り手の調査 2026-11-11）：Vergara Torrente JA, et al. Benign lesions prolapsing through the anus: a differential diagnostic algorithm and evidence-based surgical management — a narrative review. Front Surg. 2026（CC BY）。一致の方向：候補は経腹式6%対経会陰式19%（メタ解析）。カードは定性的な表現（経会陰式は再発率が比較的高い）で、矛盾しない。'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 術式選択の具体的な基準値は国内ガイドラインの記述による。
   curriculum:
     kokushi: 医学各論 Ⅵ-4-A-①（直腸脱、b）
@@ -4984,6 +5032,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 抗菌薬の使用条件は ASCRS ガイドラインの推奨による。抗菌薬は薬剤名を特定していない。個別薬剤の国内承認・保険適用は、それぞれの添付文書で確認すること。
   curriculum:
     kokushi: 医学各論 Ⅵ-4-B-①（肛門周囲膿瘍、痔瘻、a）
@@ -4992,12 +5046,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/58_supp_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IN-097
   domain: IN
   subdomain: 肛門周囲膿瘍、痔瘻
@@ -5019,6 +5076,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 術式の選択は ASCRS ガイドラインの推奨による。
   curriculum:
     kokushi: 医学各論 Ⅵ-4-B-①（肛門周囲膿瘍、痔瘻、a）
@@ -5027,12 +5090,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/58_supp_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IN-098
   domain: IN
   subdomain: 肛門周囲膿瘍、痔瘻
@@ -5054,6 +5120,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（バッチ5、作り手の調査 2026-11-11）：Nakase H, et al. Evidence-based clinical practice guidelines for inflammatory bowel disease 2020. J Gastroenterol 2021;56（既存 SRC-048、CC BY 4.0）。薬物療法と手術の併用（シートン併用等）の具体、およびインフリキシマブ・アダリムマブの国内承認は、自由な資料では裏づけられない（国内承認は添付文書＝区分 UNKNOWN の資料に依る。カードの uncertainty にも個別の照合が未了とある）。
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: インフリキシマブとアダリムマブの国内承認は Crohn病の肛門病変に対するものとされるが、添付文書の効能文言の個別照合は未了。本項目の中心は腺感染性で、Crohn病関連は区別して扱う。
   curriculum:
     kokushi: 医学各論 Ⅵ-4-B-①（肛門周囲膿瘍、痔瘻、a）
@@ -5062,7 +5134,7 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
@@ -5071,6 +5143,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（バッチ5、作り手の調査 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IN-099
   domain: IN
   subdomain: 肛門癌、肛門管癌
@@ -5092,6 +5167,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（バッチ5、作り手の調査 2026-11-11）：National Cancer Institute (NCI). Anal Cancer Treatment (PDQ®) – Health Professional Version（米国政府）。「局所進行例」という限定は、PDQ では病期I〜IIIの枠組みで述べられており、表現の対応づけとして記録する。あわせて、原典 SRC-4220 の PMID（34175386）の補完を提案する（原典 ESMO ガイドラインの PubMed レコードには抄録がない）。
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.elsevier.com/open-access/userlicense/1.0/
+      notes: null
   uncertainty: フルオロウラシルとマイトマイシンCは国内承認薬だが、肛門癌への適応表記は添付文書での個別照合が未了で、レジメンとして慣用される位置づけである。
   curriculum:
     kokushi: 医学各論 Ⅵ-4-C-②（肛門癌、肛門管癌、b）
@@ -5100,7 +5181,7 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
@@ -5109,6 +5190,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（バッチ5、作り手の調査 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IN-100
   domain: IN
   subdomain: 肛門癌、肛門管癌
@@ -5130,6 +5214,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（バッチ5、作り手の調査 2026-11-11）：National Cancer Institute (NCI). Anal Cancer Treatment (PDQ®) – Health Professional Version および患者版（米国政府）。
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.elsevier.com/open-access/userlicense/1.0/
+      notes: null
   uncertainty: 救済手術の適応判断は ESMO ガイドラインの記述による。
   curriculum:
     kokushi: 医学各論 Ⅵ-4-C-②（肛門癌、肛門管癌、b）
@@ -5138,7 +5228,7 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
@@ -5147,6 +5237,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（バッチ5、作り手の調査 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IN-101
   domain: IN
   subdomain: 裂肛
@@ -5168,6 +5261,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（バッチ5、作り手の調査 2026-11-11）：Riboni C, et al. Anal Fissure and Its Treatments: A Historical Review. J Clin Med. 2024;13(13):3930。食物繊維・便軟化・坐浴の3点を並べる形と「多くが治癒する」という定量感は原典 ASCRS ガイドライン本文の表現に近く、候補は歴史的総説のため、現代の推奨の細部は ASCRS 本文の範囲である。あわせて、原典 SRC-4221 の PMID（36321851）の補完を提案する（同ガイドラインの PubMed レコードには抄録がない）。'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 保存療法の第一選択は ASCRS ガイドラインの推奨による。
   curriculum:
     kokushi: 医学各論 Ⅵ-4-E-①（裂肛、b）
@@ -5176,7 +5275,7 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
@@ -5185,6 +5284,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（バッチ5、作り手の調査 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IN-102
   domain: IN
   subdomain: 裂肛
@@ -5206,6 +5308,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（バッチ5、作り手の調査 2026-11-11）：Riboni C, et al. Anal Fissure and Its Treatments: A Historical Review. J Clin Med. 2024;13(13):3930。側方内括約筋切開術が最も治癒率が高いことと便失禁のリスクの評価は、同総説では定量的に裏づけられず、原典 ASCRS 本文の範囲である。'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 外用硝酸薬とカルシウム拮抗薬軟膏は、日本では裂肛に対する承認と保険適用が未確認で、国内実装は海外と異なる可能性がある。ボツリヌス毒素注射の裂肛への使用も国内適応外とされる。薬剤の国内承認状況は組み立て時に PMDA で再確認を要する。
   curriculum:
     kokushi: 医学各論 Ⅵ-4-E-①（裂肛、b）
@@ -5214,7 +5322,7 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
@@ -5223,6 +5331,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（バッチ5、作り手の調査 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IN-103
   domain: IN
   subdomain: 悪性リンパ腫
@@ -5244,6 +5355,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: リンパ腫の全身の病型・治療総論は第Ⅶ章（LY）の担当であり、本カードは消化管原発の側面に限る。除菌療法そのものの一般論は HP の既存カードの範囲で、ここでは重ねていない。ヘリコバクター・ピロリ除菌療法は国内で保険適用があり、胃MALTリンパ腫もその対象に含まれることを確認した（IN-111 の uncertainty も参照）。
   curriculum:
     kokushi: 医学各論 Ⅵ-5-B-①（悪性リンパ腫、b）
@@ -5252,12 +5369,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/58_supp_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IN-104
   domain: IN
   subdomain: 悪性リンパ腫
@@ -5279,6 +5399,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 数値は PubMed 抄録で確認した範囲。ヘリコバクター・ピロリ除菌療法は国内で保険適用があり、胃MALTリンパ腫もその対象に含まれることを確認した。具体的な薬剤・用量は最新の添付文書で確認すること。
   curriculum:
     kokushi: 医学各論 Ⅵ-5-B-①（悪性リンパ腫、b）
@@ -5287,12 +5413,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/58_supp_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IN-105
   domain: IN
   subdomain: 消化管アミロイドーシス
@@ -5314,6 +5443,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: 全身性アミロイドーシスの総論・全身管理は第44回（SA）の担当であり、本カードは消化管病変の側面に限る。出典は PMC にオープンアクセス版があるが、CC ライセンスの種別を確認できなかったため source_class は UNKNOWN とした。
   curriculum:
     kokushi: 医学各論 Ⅵ-5-C-①（消化管アミロイドーシス、c）
@@ -5322,7 +5457,7 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
@@ -5331,6 +5466,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-4224 の区分の訂正にあわせて provenance.source_class を UNKNOWN から RESTRICTED にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IN-106
   domain: IN
   subdomain: 消化管アミロイドーシス
@@ -5352,6 +5490,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: 抗形質細胞療法は治療の枠組みとして挙げたもので、個別薬剤の国内承認・保険適用は多発性骨髄腫・ALアミロイドーシスに対する最新の添付文書で確認すること。全身管理の詳細は第44回（SA）の担当。
   curriculum:
     kokushi: 医学各論 Ⅵ-5-C-①（消化管アミロイドーシス、c）
@@ -5360,7 +5504,7 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
@@ -5369,6 +5513,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-4224 の区分の訂正にあわせて provenance.source_class を UNKNOWN から RESTRICTED にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IN-107
   domain: IN
   subdomain: 虚血性腸炎
@@ -5390,6 +5537,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.springer.com/tdm
+      notes: null
   uncertainty: 国内の診療ガイドラインはなく、米国の ACG ガイドラインに基づく。腸間膜動脈閉塞症（Ⅵ-10-D-③、AB の既存カード）とは別の疾患として、非閉塞性・一過性型が中心である。
   curriculum:
     kokushi: 医学各論 Ⅵ-5-E-①（虚血性腸炎、a）
@@ -5398,12 +5551,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/58_supp_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IN-108
   domain: IN
   subdomain: 虚血性腸炎
@@ -5425,6 +5581,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.springer.com/tdm
+      notes: null
   uncertainty: 臨床像と診断の手順は ACG ガイドラインの推奨文とベストプラクティス文に基づく。国内の実地運用とは異なる場合がある。
   curriculum:
     kokushi: 医学各論 Ⅵ-5-E-①（虚血性腸炎、a）
@@ -5433,12 +5595,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/58_supp_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IN-109
   domain: IN
   subdomain: 虚血性腸炎
@@ -5460,6 +5625,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.springer.com/tdm
+      notes: null
   uncertainty: 抗菌薬は薬剤名を特定していない。個別薬剤の国内承認・保険適用は、それぞれの添付文書で確認すること。
   curriculum:
     kokushi: 医学各論 Ⅵ-5-E-①（虚血性腸炎、a）
@@ -5468,12 +5639,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/58_supp_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IN-110
   domain: IN
   subdomain: 毛細血管拡張症
@@ -5495,6 +5669,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.springer.com/tdm
+      notes: null
   uncertainty: 遺伝性出血性毛細血管拡張症（HHT、PV の既存カード）とは別物で、本カードは後天性・加齢性の血管拡張に限る。
   curriculum:
     kokushi: 医学各論 Ⅵ-5-E-②（毛細血管拡張症<angioectasia>、c）
@@ -5503,12 +5683,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/58_supp_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IN-111
   domain: IN
   subdomain: 放射線性腸炎
@@ -5530,6 +5713,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 2010年の総説に基づく記述で、同総説も治療のエビデンスは限定的としている。本カードは小腸病変の合併症と管理が中心で、放射線性直腸炎は扱っていない。病態と経過は IN-090 が担当する。
   curriculum:
     kokushi: 医学各論 Ⅵ-3-B-⑥（放射線性腸炎、c）
@@ -5538,12 +5727,15 @@
     created: '2026-11-01'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-01'
     by: claude-code
     change: 取り込み：raw/61_brushup.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IN-112
   domain: IN
   subdomain: 小腸癌
@@ -5565,6 +5757,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（バッチ5、作り手の調査 2026-11-11）：National Cancer Institute (NCI). Small Intestine Cancer Treatment (PDQ®) – Health Professional Version（米国政府）。該当なし（候補側に対応する数値がない）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 出典は NCCN ガイドライン Version 1.2020（2019年公表）で、現行は Version 2.2026 であり、現行版では免疫療法の位置づけが拡大している（初回治療を含む位置づけの追加、治療ラインを問わないチェックポイント阻害薬の表の新設など）。本カードの主張は Version 1.2020 の範囲に限る。ペムブロリズマブは国内で「がん化学療法後に増悪した進行・再発のMSI-Hを有する固形癌（標準的な治療が困難な場合に限る）」の適応で承認されている。一方、FOLFOX・CAPEOX の構成薬（オキサリプラチン、フルオロウラチル、カペシタビンなど）は結腸・直腸癌などでは承認されているが、小腸癌は国内の適応に含まれず、保険適用上は適応外使用にあたる。疾患の概要と MMR・MSI 検査の推奨は IN-094 が担当する。
   curriculum:
     kokushi: 医学各論 Ⅵ-3-C-③（小腸癌、c）
@@ -5573,7 +5771,7 @@
     created: '2026-11-01'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-01'
@@ -5582,6 +5780,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（バッチ5、作り手の調査 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IN-113
   domain: IN
   subdomain: 毛細血管拡張症
@@ -5603,6 +5804,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.springer.com/tdm
+      notes: null
   uncertainty: 内視鏡的治療の具体的手技（アルゴンプラズマ凝固、クリップなど）はガイドライン本文の記載による。Heyde症候群への大動脈弁置換は条件付き推奨（中等度の質のエビデンス）で、適応判断は専門施設での評価による。本カードは後天性の血管拡張に限り、遺伝性出血性毛細血管拡張症（HHT）は対象外（疾患像は IN-117 が担当する）。
   curriculum:
     kokushi: 医学各論 Ⅵ-5-E-②（毛細血管拡張症<angioectasia>、c）
@@ -5611,12 +5818,15 @@
     created: '2026-11-01'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-01'
     by: claude-code
     change: 取り込み：raw/61_brushup.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IN-114
   domain: IN
   subdomain: 痔核
@@ -5638,6 +5848,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（バッチ5、作り手の調査 2026-11-11）：Lohsiriwat V. Hemorrhoids: From basic pathophysiology to clinical management. World J Gastroenterol. 2012;18(17):2009-2017（当該総説）の PubMed 抄録レコード（補助：Vergara Torrente JA, et al. Front Surg. 2026、CC BY）。食物繊維による症状・出血のリスクの約50%低下は抄録になく、本文（メタ解析の引用）の範囲である。グレード別の治療の対応（硬化療法・赤外線凝固はI〜II度など）は原典の表の読み取り値であり、抄録では裏づけられない（カードの uncertainty にも表から読み取った旨がある）。'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 出典はLohsiriwatの痔核の総説（2012）で、グレード別の治療法の対応は同総説の表から読み取った。血栓性外痔核については、疼痛が血栓形成時に生じるという症状面までは確認したが、切除の適応や時期といった扱いの詳細は本総説の記載が乏しく、主張に含めなかった。国内には日本大腸肛門病学会の肛門疾患（痔核・痔瘻・裂肛）・直腸脱診療ガイドライン2020年版（改訂第2版）があるが、本文を照合していないため出典には用いず、今後の差し替え候補とする。個別の薬剤名は主張に含めていない。
   curriculum:
     kokushi: 医学各論 Ⅵ-4-D-①（痔核、a）
@@ -5646,7 +5862,7 @@
     created: '2026-11-01'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-01'
@@ -5658,6 +5874,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-4968 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IN-115
   domain: IN
   subdomain: 大腸癌
@@ -5680,11 +5899,11 @@
     source_class: UNKNOWN
     corroboration: null
     id_check:
-      checked_at: '2026-12-06'
+      checked_at: '2026-12-18'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
-      notes: 識別子なし（公的資料）。ページ本文で数値を確認（2026-12-06）
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 直近の絶対数（2023年罹患154,039例・2024年死亡54,416人）は既存カード IN-054 に収載済みのため、本カードではファクトシート掲載の年次（2019年罹患・2022年死亡）を用いた。
   curriculum:
     core_curriculum: 'PS-03-04-14 (id: JkxnuYE)；TBL-01-00-650 (id: Jlvnmc0)；TBL-02-07-020 (id: JlAKpkk)'
@@ -5724,11 +5943,11 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-12-06'
+      checked_at: '2026-12-18'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
-      notes: 識別子なし（学会ガイドライン）。J-STAGE 掲載本文で数値を確認（2026-12-06）
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 年齢調整死亡率は昭和60年モデル人口による。直近単年（2022年以降）の年齢調整死亡率の具体値は本出典では確認できていない。
   curriculum:
     core_curriculum: 'PS-03-04-14 (id: JkxnuYE)；TBL-01-00-650 (id: Jlvnmc0)；TBL-02-07-020 (id: JlAKpkk)'
@@ -5765,11 +5984,11 @@
     source_class: GOV_US
     corroboration: 米国がん協会『Colorectal Cancer Facts & Figures 2023-2025』では、年齢調整死亡率は1970年29.2人から2020年12.6人へ57%低下したとされる。
     id_check:
-      checked_at: '2026-12-06'
+      checked_at: '2026-12-18'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
-      notes: 識別子なし（公的統計ページ）。ページ本文で数値を確認（2026-12-06）
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 米国の絶対死亡数は人口増・高齢化のため5万人台で推移しており、「大幅な減少」は年齢調整死亡率（率）の話である。
   curriculum:
     core_curriculum: 'PS-03-04-14 (id: JkxnuYE)；TBL-01-00-650 (id: Jlvnmc0)；TBL-02-07-020 (id: JlAKpkk)'
@@ -5806,11 +6025,11 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-12-06'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
-      license_from_crossref: null
-      notes: DOI・PMID・PMCID を PubMed レコードで照合（2026-12-06）
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: マイクロシミュレーションによるモデル推定であり、実測値ではない。帰属割合は反実仮想（介入がなかった場合）の仮定に依存する。
   curriculum:
     core_curriculum: 'PS-03-04-14 (id: JkxnuYE)；TBL-01-00-650 (id: Jlvnmc0)；TBL-02-07-020 (id: JlAKpkk)'
@@ -5819,12 +6038,15 @@
     created: '2026-12-06'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/IN_crc_screening_20261206_renumbered.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IN-119
   domain: IN
   subdomain: 大腸癌
@@ -5847,11 +6069,11 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-12-06'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: null
-      notes: DOI・PMID・PMCID を PubMed レコードで照合（2026-12-06）
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: CISNETモデルによる推定であり実測値ではない。IN-118（Edwards 2010）とは対象期間と分母（死亡率の低下幅か、回避された死亡数か）が異なるため、53%と79%を単純に比較することはできない。
   curriculum:
     core_curriculum: 'PS-03-04-14 (id: JkxnuYE)；TBL-01-00-650 (id: Jlvnmc0)；TBL-02-07-020 (id: JlAKpkk)'
@@ -5860,12 +6082,15 @@
     created: '2026-12-06'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/IN_crc_screening_20261206_renumbered.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IN-120
   domain: IN
   subdomain: 大腸癌
@@ -5888,11 +6113,11 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-12-06'
+      checked_at: '2026-12-18'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: null
-      notes: DOI・PMID を PubMed レコードで照合（2026-12-06）
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 対象は55〜64歳で、受診率は試験により58〜84%だった。全死亡の低下は2%と小さい。
   curriculum:
     core_curriculum: 'PS-03-04-14 (id: JkxnuYE)；TBL-01-00-650 (id: Jlvnmc0)；TBL-02-07-020 (id: JlAKpkk)'
@@ -5901,12 +6126,15 @@
     created: '2026-12-06'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/IN_crc_screening_20261206_renumbered.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: IN-121
   domain: IN
   subdomain: 大腸癌
@@ -5929,11 +6157,11 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-12-06'
-      doi_resolved: true
-      pmid_matched: true
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
       license_from_crossref: null
-      notes: DOI・PMID を PubMed レコードおよび NEJM 掲載本文で照合（2026-12-06）
+      notes: 'unresolved：https://api.crossref.org/works/10.1056/NEJMoa2208375: 再試行の上限'
   uncertainty: 実際に受診した人に限った調整解析では大腸がん死亡のリスク比0.50（95%信頼区間0.27〜0.77）だったが、受診した人という自己選択された集団の比較であり、効果を過大評価しうる。15年追跡の解析が予定されている。
   curriculum:
     core_curriculum: 'PS-03-04-14 (id: JkxnuYE)；TBL-01-00-650 (id: Jlvnmc0)；TBL-02-07-020 (id: JlAKpkk)'
@@ -5970,11 +6198,11 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-12-06'
-      doi_resolved: true
-      pmid_matched: true
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
       license_from_crossref: null
-      notes: DOI・PMID を PubMed レコードで照合（2026-12-06）
+      notes: 'unresolved：https://api.crossref.org/works/10.1111/j.1572-0241.2008.01875.x: 再試行の上限'
   uncertainty: 免疫法便潜血検査（FIT）自体を対象に大腸がん死亡を評価した大規模な無作為化比較試験の完了報告はない。日本の対策型検診で用いられるのは免疫法である。
   curriculum:
     core_curriculum: 'PS-03-04-14 (id: JkxnuYE)；TBL-01-00-650 (id: Jlvnmc0)；TBL-02-07-020 (id: JlAKpkk)'

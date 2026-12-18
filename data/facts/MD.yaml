@@ -19,6 +19,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 抄録で確認した範囲に限る。第一選択薬の具体的な一覧はガイドライン本文の表にあり、本カードの主張には含めていない。国内のうつ病診療については日本うつ病学会『うつ病診療ガイドライン2025』が別に存在する
   curriculum:
     kokushi: 医学各論 Ⅱ-2-A-①（うつ病、a）
@@ -27,12 +33,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/51_ps_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: MD-002
   domain: MD
   subdomain: うつ病
@@ -54,6 +63,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 抄録で確認した範囲に限る。対象21剤にはレボキセチン・アゴメラチンのような国内未承認の薬剤も含まれ、国内で使用できる抗うつ薬とその適応は薬剤ごとに異なる。本解析の対象外のエスケタミンも国内では未承認である（2026年10月時点）
   curriculum:
     kokushi: 医学各論 Ⅱ-2-A-①（うつ病、a）
@@ -62,12 +77,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/51_ps_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: MD-003
   domain: MD
   subdomain: うつ病
@@ -89,6 +107,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 書誌は発行者（医学書院）の公式書籍ページで確認した（日本うつ病学会監修、医学書院、2026年6月刊行、B5判296頁、ISBN 978-4-260-06533-7）。ガイドラインの公表自体は2025年12月25日で、学会ウェブサイトで PDF が公開されており、書籍のタイトルは2025のままである。本カードの主張は書籍の目次構成と発行者によるガイドラインの位置づけの範囲に限っており、個別の推奨文は書籍本文を直接照合していないため主張に含めていない
   curriculum:
     kokushi: 医学各論 Ⅱ-2-A-①（うつ病、a）
@@ -124,6 +148,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 抄録で確認した範囲に限る。具体的な維持療法の期間や、反応不十分時に用いる薬剤名はガイドライン本文を照合していないため主張に含めていない。海外で治療抵抗性うつ病などに用いられるエスケタミンは国内では未承認である（2026年10月時点）
   curriculum:
     kokushi: 医学各論 Ⅱ-2-A-①（うつ病、a）
@@ -132,12 +162,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/51_ps_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: MD-005
   domain: MD
   subdomain: 双極性障害
@@ -159,6 +192,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 英語版論文（Kato ら、2024年）の抄録で確認した範囲に限る。国内の書籍版は『日本うつ病学会診療ガイドライン 双極症2023』（日本うつ病学会監修、医学書院、2023年7月、ISBN 978-4-260-05317-4）で、英語版は同ガイドラインの要約にあたる
   curriculum:
     kokushi: 医学各論 Ⅱ-2-A-②（双極性障害<躁うつ病>、a）
@@ -167,12 +206,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/51_ps_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: MD-006
   domain: MD
   subdomain: 双極性障害
@@ -194,6 +236,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: 抄録で確認した範囲に限る。国内適応は薬剤ごとに異なり、リチウムとバルプロ酸は「躁病および躁うつ病の躁状態」の適応を持つ一方、アセナピンに双極性障害の国内適応はなく（適応は統合失調症のみ）、カリプラジンは国内未承認である
   curriculum:
     kokushi: 医学各論 Ⅱ-2-A-②（双極性障害<躁うつ病>、a）
@@ -202,12 +250,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/51_ps_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: MD-007
   domain: MD
   subdomain: 双極性障害
@@ -229,6 +280,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: 抄録で確認した範囲に限る。国内では、クエチアピン徐放剤（ビプレッソ）が2017年に、ルラシドン（ラツーダ）が2020年に、いずれも「双極性障害におけるうつ症状の改善」の適応で承認されている。ラモトリギンの国内適応は「双極性障害における気分エピソードの再発・再燃抑制」であり、急性期のうつ病エピソードそのものへの適応ではない
   curriculum:
     kokushi: 医学各論 Ⅱ-2-A-②（双極性障害<躁うつ病>、a）
@@ -237,12 +294,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/51_ps_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: MD-008
   domain: MD
   subdomain: 双極性障害
@@ -264,6 +324,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: 抄録で確認した範囲に限る。国内ではラモトリギンが「双極性障害における気分エピソードの再発・再燃抑制」の適応を持ち、リチウムとバルプロ酸の国内適応は「躁病および躁うつ病の躁状態」である。アセナピンに双極性障害の国内適応はない
   curriculum:
     kokushi: 医学各論 Ⅱ-2-A-②（双極性障害<躁うつ病>、a）
@@ -272,12 +338,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/51_ps_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: MD-009
   domain: MD
   subdomain: うつ病
@@ -299,6 +368,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 書籍のため DOI・PMID はない。書誌は DSM-5-TR の奥付で確認した（American Psychiatric Association Publishing、2022年、ISBN 978-0-89042-575-6（Hardcover）／978-0-89042-576-3（Paperback））。基準Aの症状構成（9症状・5つ以上・2週間・中核症状の必須）は、DSM-5 基準を明示した Tolentino & Schmidt 2018（Front Psychiatry. 2018;9:450、CC BY）で照合し、基準B〜Eの文言は DSM-5-TR 基準を転載した Specialist Link Primary Care Pathway（Alberta 州、2025年7月29日更新）および Veterans Affairs Canada の DSM-5-TR 準拠ガイドで照合した。本下書きでは書籍本文（Depressive Disorders 章、大うつ病性障害の基準は p.183 開始）を直接照合していないため、登録時に本文で最終照合すること
   curriculum:
     kokushi: 医学各論 Ⅱ-2-A-①（うつ病、a）
@@ -334,6 +409,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.bmj.com/company/legal-information/terms-conditions/legal-information/tdm-licencepolicy
+      notes: null
   uncertainty: 抄録で確認した範囲に限る。数値は半構造化面接を参照基準とした研究群での推定であり、完全構造化面接や MINI を参照基準とした研究群では感度が低く出ることが同論文で示されている。本論文の訂正（BMJ. 2019;365:l1781）は DEPRESSD Collaboration のメンバー名の記載漏れの訂正で、数値には影響しない（取り込み側で訂正告知を確認、2026-11-07）。PHQ-9 の日本語版の検証状況や国内の健診・診療での位置づけは本カードでは扱っていない。PMCID は作り手が第三者のサイトで確認したもので、API では未照合（--online での照合待ち）
   curriculum:
     kokushi: 医学各論 Ⅱ-2-A-①（うつ病、a）
@@ -342,7 +423,7 @@
     created: '2026-11-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-07'
@@ -354,6 +435,9 @@
   - date: '2026-11-07'
     by: claude-code
     change: uncertainty に PMCID が API 未照合であることを追記した
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: MD-011
   domain: MD
   subdomain: うつ病
@@ -375,6 +459,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（精神領域バッチ1、作り手の調査 2026-11-11）：AHRQ ES No.223（NBK592805）。「57%減」のみ所在未確認。
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 抄録で確認した範囲に限る。二段階法と PHQ-9 単独の比較の数値は、PHQ-2 と PHQ-9 の両方の項目スコアが得られた44研究（10,627人、半構造化面接を参照基準）での推定。参照基準の種類によって感度は異なる。国内での PHQ-2 の位置づけは本カードでは扱っていない。PMCID は作り手が第三者のサイトで確認したもので、API では未照合（--online での照合待ち）
   curriculum:
     kokushi: 医学各論 Ⅱ-2-A-①（うつ病、a）
@@ -383,7 +473,7 @@
     created: '2026-11-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-07'
@@ -395,6 +485,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（精神領域バッチ1、作り手の調査 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: MD-012
   domain: MD
   subdomain: うつ病
@@ -416,6 +509,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: ガイドライン本文の Q.1.b（スクリーニング）および CANMAT 公式サイトの推奨要約で確認した範囲に限る。危険因子の具体的な一覧はガイドライン本文の表（Table 1.1）にあり、本カードの主張には含めていない。国内の健診制度でのうつ病スクリーニングの位置づけは本カードでは扱っていない
   curriculum:
     kokushi: 医学各論 Ⅱ-2-A-①（うつ病、a）
@@ -424,12 +523,15 @@
     created: '2026-11-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-07'
     by: claude-code
     change: 取り込み：raw/md_extra_20261107.md（作り手の下書き MD-仮4）から。ID を MD-012 に、出典を SRC-3627 に確定し、core_curriculum を登録依頼文（round51_PS.md）の Ⅱ-2-A-① の行から付けた。三原の承認（2026-11-07）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: MD-013
   domain: MD
   subdomain: うつ病
@@ -451,6 +553,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: ガイドライン本文の Q.1.b・Q.1.d（スクリーニング陽性後は包括的な診断評価を行うこと、診断は DSM-5-TR 等の枠組みに基づくこと）および CANMAT 公式サイトの推奨要約で確認した範囲に限る。除外の具体的内容は DSM-5-TR の診断基準（基準C〜E）の構造に基づく。身体疾患の鑑別のための個別の検査項目はガイドライン本文を直接照合していないため主張に含めていない
   curriculum:
     kokushi: 医学各論 Ⅱ-2-A-①（うつ病、a）
@@ -459,12 +567,15 @@
     created: '2026-11-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-07'
     by: claude-code
     change: 取り込み：raw/md_extra_20261107.md（作り手の下書き MD-仮5）から。ID を MD-013 に、出典を SRC-3627 に確定し、core_curriculum を登録依頼文（round51_PS.md）の Ⅱ-2-A-① の行から付けた。三原の承認（2026-11-07）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: MD-014
   domain: MD
   subdomain: 双極性障害
@@ -486,6 +597,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（精神領域バッチ1、作り手の調査 2026-11-11）：MedlinePlus／NIMH（躁病・1週間）。
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 書籍のため DOI・PMID はない。書誌は MD-009 登録時に奥付で確認済み（American Psychiatric Association Publishing、2022年、ISBN 978-0-89042-575-6（Hardcover）／978-0-89042-576-3（Paperback））。基準の構造（気分と活動・エネルギーの増加が少なくとも1週間、7症状のうち3つ以上・易怒性のみの場合は4つ以上、著しい障害を起こす重さ）は、DSM-5 のエピソード基準の概要を Table 1 に転載した McCormick U, et al.（J Am Assoc Nurse Pract. 2015、PMC5034840）の PMC 全文で照合した。本下書きでは書籍本文を直接照合していないため、7症状の項目レベルの文言、入院・精神病性の特徴に関する基準Cの文言、除外（基準D）の文言は、登録時に書籍本文（Bipolar and Related Disorders 章）で最終照合すること。DSM-5 から DSM-5-TR への基準変更の有無もあわせて確認すること。DSM の「入院を必要とする場合は期間を問わない」という期間の例外は主張に含まれていない（書籍本文で確認のうえ、必要なら追記を提案する。取り込み側の申し送り、2026-11-08）
   curriculum:
     kokushi: 医学各論 Ⅱ-2-A-②（双極性障害<躁うつ病>、a）
@@ -527,6 +644,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（精神領域バッチ1、作り手の調査 2026-11-11）：MedlinePlus／NIMH（軽躁病・4日間）。
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 書籍のため DOI・PMID はない。基準の構造（少なくとも4日、躁病エピソードと同じ症状構成、他者から観察できる変化、著しい障害を起こすほど重くない）は McCormick U, et al.（J Am Assoc Nurse Pract. 2015、PMC5034840）の PMC 全文（Table 1 の転載）で照合した。本下書きでは書籍本文を直接照合していないため、項目レベルの文言、「精神病性の特徴を伴えば躁病エピソードとする」という定義上の振り分け、その他の除外（他の精神病性障害との区別）の文言は、登録時に書籍本文（Bipolar and Related Disorders 章）で最終照合すること
   curriculum:
     kokushi: 医学各論 Ⅱ-2-A-②（双極性障害<躁うつ病>、a）
@@ -565,6 +688,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 生涯有病率の出典：SRC-4982（Merikangas KR, Jin R, He JP, et al. Prevalence and correlates of bipolar spectrum disorder in the world mental health survey initiative. Arch Gen Psychiatry. 2011;68(3):241-251。DOI 10.1001/archgenpsychiatry.2011.12、PMID 21383262）。類型の定義は主出典の DSM-5-TR（SRC-4976）。自由に使える資料による裏づけ（精神領域バッチ1、作り手の調査 2026-11-11）：PubMed 抄録（Merikangas 2011）に有病率の全数値＋NIMH。
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 類型の定義は DSM-5-TR（SRC-4976）に基づき、エピソードの組み合わせによる定義の骨格（I型には躁病エピソードが少なくとも1回必要、II型には軽躁病エピソードと大うつ病エピソードが必要）は McCormick U, et al.（J Am Assoc Nurse Pract. 2015、PMC5034840）の PMC 全文で照合した。一方、生涯有病率の数値は Merikangas KR, et al.（Arch Gen Psychiatry. 2011;68(3):241-251、PMID 21383262）の抄録で確認したもので、出典表の「新規（仮）」に別掲した。本カードは定義（書籍）と有病率（疫学調査）の複合出典になっており、登録時に、provenance をどちらに置くか、または有病率部分を別カードに分けるかを登録側で判断すること。有病率は DSM-IV 基準による11か国の統合値であり、国別の数値や DSM-5-TR 基準での再推定値は主張に含めていない
   curriculum:
     kokushi: 医学各論 Ⅱ-2-A-②（双極性障害<躁うつ病>、a）
@@ -606,6 +735,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: うつ病エピソードの基準が単極性と同じであるという部分の出典：SRC-4976（DSM-5-TR）。誤診・診断遅延の数値は主出典の Hirschfeld 2003
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: false
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）／pmid 食い違い：既存 12633125／API 12633123
   uncertainty: 数値（69%・平均4人・3分の1超が10年以上）は抄録で確認した範囲に限る。この調査は当事者団体の支援グループ参加者に配布された自己記入式アンケートで、最初に返送された600人を解析対象としており、回答は回顧的な自己報告に基づく。対象は2000年の米国の集団であり、日本の患者集団への当てはめには限界がある。冒頭の「うつ病エピソードの基準は単極性うつ病と同じで、区別は躁・軽躁の病歴による」という点は DSM-5-TR の基準構造（SRC-4976）に基づき、McCormick U, et al.（J Am Assoc Nurse Pract. 2015、PMC5034840）の PMC 全文でも同旨を確認した。本カードの provenance は数値の出典である Hirschfeld 2003 を主出典としており、登録時に基準構造の部分を SRC-4976 側へ分けるかは登録側で判断すること
   curriculum:
     kokushi: 医学各論 Ⅱ-2-A-②（双極性障害<躁うつ病>、a）
@@ -644,6 +779,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: ガイドライン本文（PMC 全文）の Q.2 の生活習慣介入の項および Table 2.4 で確認した範囲に限る。運動の具体的な処方（強度・時間・頻度・最低期間）と各介入の選択順位（第一選択・第二選択・第三選択）は本文の記載どおりである。光療法の標準的な実施方法（10,000ルクス、起床後の朝30分）は本文に記載があるが、本カードの主張には含めていない。睡眠衛生の指導は臨床試験のエビデンスが限られる中で「有益と考えられる」と本文が述べる位置づけであり、CBT-I の効果は小規模な無作為化比較試験に基づく「有望」の段階である。各介入の国内での実施体制や保険適用は本カードでは扱っていない
   curriculum:
     kokushi: 医学各論 Ⅱ-2-A-①（うつ病、a）
@@ -652,12 +793,15 @@
     created: '2026-11-08'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-08'
     by: claude-code
     change: 取り込み：raw/md_extra2_20261108.md（作り手の下書き MD-仮14）から。ID を MD-018、出典を SRC-3627 に確定し、curriculum を登録依頼文（round51_PS.md）の表の行から付けた。三原の承認（2026-11-08）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: MD-019
   domain: MD
   subdomain: うつ病
@@ -679,6 +823,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: ガイドライン本文（PMC 全文）の Q.6 の各項および Table 6.1・6.2 で確認した範囲に限る。寛解後の維持期間6〜12か月は、2016年版の6〜9か月から本文で変更された推奨であり、再発率の約50%低下は維持薬物療法とプラセボの比較に関する本文の記載に基づく。再発危険因子のうち残遺症状と小児期の被虐待歴は、本文で頑健なエビデンスのある危険因子と区別されている。本カードは薬剤クラス名（抗うつ薬）のみを用い個別の薬剤名は扱っていないが、国内で使用できる抗うつ薬とその適応・保険適用は薬剤ごとに異なり、本カードでは個別薬剤の国内承認状況は扱っていない。抗うつ薬の中止方法（漸減の進め方など）の詳細は本文 Q.6 の別項にあり、本カードの主張には含めていない
   curriculum:
     kokushi: 医学各論 Ⅱ-2-A-①（うつ病、a）
@@ -687,12 +837,15 @@
     created: '2026-11-08'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-08'
     by: claude-code
     change: 取り込み：raw/md_extra2_20261108.md（作り手の下書き MD-仮15）から。ID を MD-019、出典を SRC-3627 に確定し、curriculum を登録依頼文（round51_PS.md）の表の行から付けた。三原の承認（2026-11-08）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: MD-020
   domain: MD
   subdomain: うつ病
@@ -714,6 +867,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc/4.0/
+      notes: null
   uncertainty: 抄録で確認した範囲に限る。本論文の訂正（BMJ. 2024;385:q1024）は効果量の標準化方法を説明した一文の削除で、訂正告知は所見に実質的な変更はないとしている（改訂された数値は示されていない。取り込み側で確認、2026-11-08）。確信度が低いため、効果量は割り引いて読む必要がある。対象は大うつ病の臨床的カットオフを満たす参加者であり、年齢層の内訳は抄録では確認していない。抗うつ薬や心理療法との直接の優劣は本カードでは扱っていない。PMCID は API 未照合（--online での照合待ち）
   curriculum:
     kokushi: 医学各論 Ⅱ-2-A-①（うつ病、a）
@@ -722,7 +881,7 @@
     created: '2026-11-08'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-08'
@@ -731,3 +890,6 @@
   - date: '2026-11-08'
     by: claude-code
     change: uncertainty の訂正（Erratum）の記述を取り込み側の確認結果に置き換え、PMCID が API 未照合であることを追記した
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）

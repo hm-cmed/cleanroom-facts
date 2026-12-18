@@ -19,6 +19,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/3.0/
+      notes: null
   uncertainty: 診断基準の数値（3か月以内、空腹時血清Cペプチド0.6 ng/mL未満）は原著の診断基準表から読み取った。インスリン治療への言及は診断基準の記述であり、個別製剤の国内承認・保険適用の確認は本調査の対象外である。
   curriculum:
     core_curriculum: 'PS-02-14-05 (id: JkxnuTA)；TBL-01-00-472 (id: JlvnmL0)'
@@ -27,12 +33,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/21_en_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: DM-002
   domain: DM
   subdomain: 1型糖尿病の治療（インスリン療法）
@@ -54,6 +63,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: インスリン製剤の分類と用法はガイドライン本文に基づく記載であり、国内で承認・保険適用のある治療を前提としているが、個別製剤ごとの承認内容・保険適用の確認は本調査では行っていない。
   curriculum:
     core_curriculum: 'PS-02-14-05 (id: JkxnuTA)；TBL-01-00-472 (id: JlvnmL0)'
@@ -62,12 +77,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/21_en_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: DM-003
   domain: DM
   subdomain: 2型糖尿病の診断基準（日本）
@@ -83,12 +101,18 @@
     source: Seino Y, et al. Report of the Committee on the Classification and Diagnostic Criteria of Diabetes Mellitus. J Diabetes Investig. 2010;1(5):212–228.
     doi: 10.1111/j.2040-1124.2010.00074.x
     pmid: '24843435'
-    pmcid: null
+    pmcid: PMC4020724
     url: https://doi.org/10.1111/j.2040-1124.2010.00074.x
     source_license: 日本糖尿病学会委員会報告。CCライセンス表示は確認できなかった
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: 基準値は委員会報告の診断基準（本文および表）から読み取った。本論文のPMCIDは確認できなかったため null とした。ライセンスはPMCページで直接確認できておらず、学会委員会報告として RESTRICTED とした。
   curriculum:
     core_curriculum: 'PS-02-14-05 (id: JkxnuTA)；TBL-01-00-473 (id: JlvnmL8)'
@@ -97,12 +121,18 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/21_en_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC4020724 に設定（DOI 10.1111/j.2040-1124.2010.00074.x から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: DM-004
   domain: DM
   subdomain: 日本の糖尿病の疫学
@@ -124,6 +154,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 2024年の割合と人数は、国民健康・栄養調査の公表値として原著論文に引用されたものである。治療中の者の割合は自己申告にもとづく調査値であり、診断確定例の割合とは異なる。
   curriculum:
     core_curriculum: 'PS-02-14-05 (id: JkxnuTA)；TBL-01-00-473 (id: JlvnmL8)'
@@ -132,12 +168,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/21_en_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: DM-005
   domain: DM
   subdomain: 血糖管理目標（日本）
@@ -159,6 +198,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: HbA1c目標の階層（6.0%未満・7.0%未満・8.0%未満）と対応する血糖値は、ガイドラインの図から読み取った値である。
   curriculum:
     core_curriculum: 'PS-02-14-05 (id: JkxnuTA)；TBL-01-00-473 (id: JlvnmL8)'
@@ -167,12 +212,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/21_en_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: DM-006
   domain: DM
   subdomain: 血糖管理目標（米国ADA）
@@ -188,12 +236,18 @@
     source: 'American Diabetes Association Professional Practice Committee. 6. Glycemic Goals and Hypoglycemia: Standards of Care in Diabetes—2025. Diabetes Care. 2025;48(Suppl.1):S128–S145.'
     doi: 10.2337/dc25-S006
     pmid: '39651981'
-    pmcid: null
+    pmcid: PMC11635034
     url: https://doi.org/10.2337/dc25-S006
     source_license: © American Diabetes Association. CCライセンス表示なし
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.diabetesjournals.org/journals/pages/license
+      notes: null
   uncertainty: 目標値と低血糖の分類は同章の表および推奨文から読み取った。日本の目標（DM-005）とは別基準である。本論文のPMCIDは確認できなかったため null とした。
   curriculum:
     core_curriculum: 'PS-02-14-05 (id: JkxnuTA)；TBL-01-00-473 (id: JlvnmL8)'
@@ -202,7 +256,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -211,6 +265,12 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-945 の区分の訂正にあわせて provenance.source_class を UNKNOWN から RESTRICTED にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC11635034 に設定（DOI 10.2337/dc25-S006 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: DM-007
   domain: DM
   subdomain: 2型糖尿病の薬物療法（経口薬の選択）
@@ -232,6 +292,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.springernature.com/gp/researchers/text-and-data-mining
+      notes: null
   uncertainty: 薬剤クラスの選択手順は同コンセンサス本文に基づく国内診療を前提とした記載であり、個別製剤ごとの国内承認・保険適用の確認は本調査では行っていない。同アルゴリズムには並行する別誌の英語版があり、PMIDが異なるため、本カードではDiabetol Int版に識別子を統一した。
   curriculum:
     core_curriculum: 'PS-02-14-05 (id: JkxnuTA)；TBL-01-00-473 (id: JlvnmL8)'
@@ -240,12 +306,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/21_en_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: DM-008
   domain: DM
   subdomain: 2型糖尿病の注射療法（GLP-1受容体作動薬とインスリン）
@@ -267,6 +336,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（GOV_JP（PMDA、公共データ利用規約第1.0版。要約して記載）、作り手の調査バッチ23 2026-11-11）：PMDA 審査報告書・承認情報（マンジャロ、チルゼパチド）：2型糖尿病で2022年9月26日に国内承認。発売時期・体重減少・インスリンの適応区分は対象外
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.springernature.com/gp/researchers/text-and-data-mining
+      notes: null
   uncertainty: 体重減少の数値（平均約2 kg）は同文献本文から確認した。記載した注射薬は同コンセンサスに基づく国内診療を前提としたものであり、個別製剤ごとの国内承認・保険適用の確認は本調査では行っていない（チルゼパチドの国内発売時期は同文献の記載による）。
   curriculum:
     core_curriculum: 'PS-02-14-05 (id: JkxnuTA)；TBL-01-00-473 (id: JlvnmL8)'
@@ -275,7 +350,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -284,6 +359,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（GOV_JP（PMDA、公共データ利用規約第1.0版。要約して記載）、作り手の調査バッチ23 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: DM-009
   domain: DM
   subdomain: 糖尿病の食事療法と運動療法
@@ -305,6 +383,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: 目標体重・エネルギー係数・各栄養素の目安と運動量は、ガイドライン本文および表から読み取った値である。
   curriculum:
     core_curriculum: 'PS-02-14-05 (id: JkxnuTA)；TBL-01-00-473 (id: JlvnmL8)；TBL-02-13-007 (id: JlAKpsU)'
@@ -313,12 +397,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/21_en_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: DM-010
   domain: DM
   subdomain: 緩徐進行1型糖尿病と劇症1型糖尿病
@@ -340,6 +427,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: SPIDDMの基準値は原著の診断基準表から読み取った（2024年に文言の訂正報がある）。劇症1型糖尿病については、引用したSPIDDM診断基準にはその診断基準の詳細が含まれていないため、本カードでは亜型としての位置づけのみを記載し、診断数値は記載していない。インスリン治療への言及は診断基準の記述であり、個別製剤の国内承認・保険適用の確認は本調査の対象外である。
   curriculum:
     core_curriculum: 'PS-02-14-05 (id: JkxnuTA)；TBL-01-00-472 (id: JlvnmL0)'
@@ -348,12 +441,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/21_en_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: DM-011
   domain: DM
   subdomain: 二次性糖尿病
@@ -375,6 +471,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: 分類の区分と含まれる疾患群は、ガイドラインの分類表から読み取った。個別の原因疾患ごとの診断基準や頻度は本カードの範囲外である。
   curriculum:
     core_curriculum: 'PS-02-14-05 (id: JkxnuTA)'
@@ -383,12 +485,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/21_en_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: DM-012
   domain: DM
   subdomain: 遺伝子異常による糖尿病（MODY）
@@ -410,6 +515,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc/4.0/
+      notes: null
   uncertainty: 頻度と原因遺伝子の割合は総説の記載に基づき、対象集団（地域・年齢）によって異なる。スルホニル尿素薬への言及は総説に基づくものであり、MODYに対する国内の承認・保険適用の扱いは本調査では確認していない。
   curriculum:
     core_curriculum: 'PS-02-14-05 (id: JkxnuTA)'
@@ -418,12 +529,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/21_en_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: DM-013
   domain: DM
   subdomain: 妊娠糖尿病（分類と管理）
@@ -445,6 +559,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 診断基準の原典：SRC-3251（日本糖尿病学会・日本産科婦人科学会・日本糖尿病・妊娠学会. 妊娠中の糖代謝異常と診断基準（平成27年8月1日改訂、3学会統一基準）. 2015）。統合した PG-033 の出典で、75g OGTT の基準値と明らかな糖尿病の基準が一致。自由に使える資料による裏づけ（GOV_US、作り手の調査バッチ23 2026-11-11）：AHRQ Evidence Synthesis「Screening for Gestational Diabetes Mellitus」（NCBI Bookshelf NBK573103）：75g OGTT の診断値（空腹時92・1時間180・2時間153 mg/dL のいずれか1点以上、IADPSG 基準）と明らかな糖尿病の手がかり（空腹時126 mg/dL）。管理目標・治療・産後の再評価は対象外
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: 診断値と管理目標はガイドラインの表から読み取った。本カードは糖尿病としての分類と血糖管理に絞り、分娩や胎児の管理など妊娠管理の詳細は範囲外とした。インスリン療法への言及はガイドラインに基づく記載であり、個別製剤の国内承認・保険適用の確認は本調査では行っていない。
   curriculum:
     core_curriculum: 'PS-02-14-05 (id: JkxnuTA)；PS-02-11-05 (id: JkxnuSU)；PS-02-11-03 (id: JkxnuSM)；TBL-01-00-384 (id: JlvnmDs)；TBL-02-10-013 (id: JlAKpqo)'
@@ -453,7 +573,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -468,6 +588,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（GOV_US、作り手の調査バッチ23 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: DM-014
   domain: DM
   subdomain: 高齢者の糖尿病
@@ -489,6 +612,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: null
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: 'unresolved：https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi: 再試行の上限'
   uncertainty: カテゴリー別の目標値の詳細は原著では図として提示されており、本カードの数値は本文で確認できた範囲と図から読み取った値を含む。薬剤クラス名は委員会報告に基づく記載であり、個別製剤ごとの国内承認・保険適用の確認は本調査では行っていない。
   curriculum:
     core_curriculum: 'PS-02-14-05 (id: JkxnuTA)；TBL-01-00-473 (id: JlvnmL8)'
@@ -524,6 +653,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: 推奨の表現（グレードおよび「可能性」）はガイドラインのCQ本文に基づく。CGMやSMBGの個別機器の保険適用の詳細は本調査では確認していない。
   curriculum:
     core_curriculum: 'PS-02-14-05 (id: JkxnuTA)；TBL-01-00-473 (id: JlvnmL8)'
@@ -532,12 +667,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/21_en_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: DM-016
   domain: DM
   subdomain: 2型糖尿病の発症予防
@@ -559,6 +697,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（GOV_US、作り手の調査バッチ23 2026-11-11）：VA/DoD Clinical Practice Guideline for the Management of Type 2 Diabetes Mellitus（2023）：糖尿病予備群への生活習慣介入とメトホルミンによる発症抑制。DPP 試験の数値は対象外
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 数値は原著論文の抄録および本文から確認した。メトホルミンによる予防は本試験（米国）の条件での結果であり、糖尿病発症予防を目的とした国内の承認・保険適用は本調査では確認していない。
   curriculum:
     core_curriculum: 'PS-02-14-05 (id: JkxnuTA)；TBL-01-00-473 (id: JlvnmL8)'
@@ -567,7 +711,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -579,6 +723,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-950 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: DM-017
   domain: DM
   subdomain: 思春期・小児の2型糖尿病
@@ -600,6 +747,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: null
+      license_from_crossref: http://www.nejmgroup.org/legal/terms-of-use.htm
+      notes: 'unresolved：https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi: 再試行の上限'
   uncertainty: 数値は原著論文の抄録から確認した。米国の若年発症コホートの結果であり、日本の小児・思春期2型糖尿病の頻度や経過にそのまま当てはまるかは確認していない。糖尿病腎症の病期分類には触れていない。
   curriculum:
     core_curriculum: 'PS-02-14-05 (id: JkxnuTA)；TBL-01-00-473 (id: JlvnmL8)'
@@ -638,6 +791,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc/4.0/
+      notes: null
   uncertainty: リスクの倍率（1.5〜4倍）は総説の記載に基づく範囲であり、感染症の種類や対象集団によって異なる。ワクチンの国内の接種推奨の詳細は本調査では確認していない。
   curriculum:
     core_curriculum: 'PS-02-14-05 (id: JkxnuTA)；TBL-01-00-473 (id: JlvnmL8)'
@@ -646,12 +805,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/21_en_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: DM-019
   domain: DM
   subdomain: 糖尿病患者の周術期管理
@@ -673,6 +835,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: 周術期の具体的な血糖目標値や経口薬の中止・再開の詳細は、引用したガイドライン英語版の該当箇所で確認できた範囲を超えるため記載していない。インスリン治療への言及はガイドラインに基づく記載であり、個別製剤の国内承認・保険適用の確認は本調査では行っていない。
   curriculum:
     core_curriculum: 'PS-02-14-05 (id: JkxnuTA)；TBL-01-00-473 (id: JlvnmL8)'
@@ -681,12 +849,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/21_en_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: DM-020
   domain: DM
   subdomain: インスリン治療の実際（注射手技と低血糖予防）
@@ -708,6 +879,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: 針の長さとリポハイパートロフィーの頻度は原著およびその公表資料から確認した。本論文のPMCIDは確認できなかったため null とした。本カードは注射手技に関するものであり、インスリン製剤そのものの国内承認、および個別の注射デバイスの保険適用は確認していない。
   curriculum:
     core_curriculum: 'PS-02-14-05 (id: JkxnuTA)；TBL-01-00-472 (id: JlvnmL0)'
@@ -716,7 +893,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -725,6 +902,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-953 の区分の訂正にあわせて provenance.source_class を UNKNOWN から RESTRICTED にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: DM-021
   domain: DM
   subdomain: 糖尿病ケトアシドーシス
@@ -746,6 +926,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: '元の主出典：SRC-956（Umpierrez GE, Davis GM, ElSayed NA, et al. Hyperglycemic Crises in Adults With Diabetes: A Consensus Report. Diabetes Care. 2024;47(8):1257-1275.）'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0
+      notes: null
   uncertainty: 重症度の区分（軽症：pH 7.25超・7.30未満、重炭酸15〜18 mmol/L、β-ヒドロキシ酪酸3.0〜6.0 mmol/L／中等症：pH 7.0〜7.25、重炭酸10〜15 mmol/L未満／重症：pH 7.0未満、重炭酸10 mmol/L未満、β-ヒドロキシ酪酸6.0 mmol/L超）はコンセンサス報告の診断基準の表から読み取った。血糖の基準値は2024年版で200 mg/dLに改められており、2009年版の250 mg/dLとは異なる。数値は同報告のDiabetes Care版と同一内容の併載版本文で確認した。
   curriculum:
     core_curriculum: 'PS-02-14-05 (id: JkxnuTA)；TBL-01-00-475 (id: JlvnmMA)'
@@ -754,7 +940,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -763,6 +949,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: 主出典を SRC-956 から自由に使える資料 SRC-5003 に置き換え、元の主出典を corroboration に記録した（作り手の判定 A：同一コンセンサス報告の CC BY 4.0 の併載版（Diabetologia）の全文で主張の全要素を確認）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: DM-022
   domain: DM
   subdomain: 糖尿病ケトアシドーシス
@@ -784,6 +973,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: '元の主出典：SRC-956（Umpierrez GE, Davis GM, ElSayed NA, et al. Hyperglycemic Crises in Adults With Diabetes: A Consensus Report. Diabetes Care. 2024;47(8):1257-1275.）'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0
+      notes: null
   uncertainty: 薬剤（インスリン製剤、輸液製剤、塩化カリウム）の国内承認・保険適用は、本調査では添付文書での個別確認を行っていない（未確認）。数値はコンセンサス報告本文で確認した。
   curriculum:
     core_curriculum: 'PS-02-14-05 (id: JkxnuTA)；TBL-01-00-475 (id: JlvnmMA)'
@@ -792,7 +987,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -801,6 +996,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: 主出典を SRC-956 から自由に使える資料 SRC-5003 に置き換え、元の主出典を corroboration に記録した（作り手の判定 A：同一コンセンサス報告の CC BY 4.0 の併載版（Diabetologia）の全文で主張の全要素を確認）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: DM-023
   domain: DM
   subdomain: 高血糖高浸透圧症候群
@@ -822,6 +1020,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: '元の主出典：SRC-956（Umpierrez GE, Davis GM, ElSayed NA, et al. Hyperglycemic Crises in Adults With Diabetes: A Consensus Report. Diabetes Care. 2024;47(8):1257-1275.）'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0
+      notes: null
   uncertainty: HHSの回復の定義については統一したコンセンサスがなく、本文に示された著者らの目安によった。DKAとの重なりの頻度は本文の記述による。薬剤（インスリン製剤、輸液製剤）の国内承認・保険適用は、本調査では個別に確認していない（未確認）。
   curriculum:
     core_curriculum: 'PS-02-14-05 (id: JkxnuTA)；TBL-01-00-476 (id: JlvnmMI)'
@@ -830,7 +1034,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -839,6 +1043,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: 主出典を SRC-956 から自由に使える資料 SRC-5003 に置き換え、元の主出典を corroboration に記録した（作り手の判定 A：同一コンセンサス報告の CC BY 4.0 の併載版（Diabetologia）の全文で主張の全要素を確認）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: DM-024
   domain: DM
   subdomain: 乳酸アシドーシス
@@ -860,6 +1067,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: 本カードは抄録で確認できた範囲に基づく。乳酸アシドーシス一般の診断閾値（乳酸値やpHの数値）は、実際に開いた一次資料の範囲では確認できなかったため数値を書いていない。頻度と死亡率は総説が引用する報告に基づく値である。メトホルミンの国内承認・保険適用（腎機能障害時の投与制限を含む）は、本調査では確認していない（未確認）。
   curriculum:
     core_curriculum: 'PS-02-14-05 (id: JkxnuTA)；TBL-01-00-477 (id: JlvnmMM)'
@@ -868,7 +1081,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -877,6 +1090,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-957 の区分の訂正にあわせて provenance.source_class を UNKNOWN から RESTRICTED にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: DM-025
   domain: DM
   subdomain: 糖尿病腎症
@@ -898,6 +1114,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（GOV_US、作り手の調査バッチ23 2026-11-11）：VA/DoD 糖尿病ガイドライン（2023）：CKD・心不全のある2型糖尿病への SGLT2 阻害薬、心血管リスクへの GLP-1 受容体作動薬・SGLT2 阻害薬の推奨。血圧目標・UACR・eGFR の閾値・フィネレノンは対象外
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.diabetesjournals.org/journals/pages/license
+      notes: null
   uncertainty: 境界：糖尿病腎症の病期分類は第15回のGN-021を正とし、本カードでは作成せず、管理（血糖・血圧管理と進行抑制）の側面のみを扱った。薬剤（ACE阻害薬、ARB、SGLT2阻害薬、GLP-1受容体作動薬、非ステロイド型MRAであるフィネレノン）の国内承認・保険適用は薬剤ごとに異なり、本調査では個別の添付文書確認が完了していない（未確認）。
   curriculum:
     core_curriculum: 'PS-02-14-05 (id: JkxnuTA)；TBL-01-00-479 (id: JlvnmMY)'
@@ -906,7 +1128,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -915,6 +1137,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（GOV_US、作り手の調査バッチ23 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: DM-026
   domain: DM
   subdomain: 糖尿病神経障害
@@ -936,6 +1161,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.diabetesjournals.org/content/license
+      notes: null
   uncertainty: 米国のポジションステートメントの推奨であり、日本の診療における検査の実施体制とは異なる場合がある。本文の推奨文で確認した範囲に基づく。
   curriculum:
     core_curriculum: 'PS-02-14-05 (id: JkxnuTA)；TBL-01-00-480 (id: JlvnmMg)'
@@ -944,12 +1175,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/21_en_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: DM-027
   domain: DM
   subdomain: 糖尿病神経障害
@@ -971,6 +1205,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.diabetesjournals.org/content/license
+      notes: null
   uncertainty: 国内承認の確認状況：デュロキセチンは「糖尿病性神経障害に伴う疼痛」の適応で、プレガバリンは「神経障害性疼痛」の適応で、いずれも国内承認されていることを国内の資料（添付文書の記載）で確認した。ガバペンチンについては、国内では神経障害性疼痛の適応を確認していない（未確認）。個別の用量や保険適用の詳細条件は添付文書の確認が必要である。
   curriculum:
     core_curriculum: 'PS-02-14-05 (id: JkxnuTA)；TBL-01-00-480 (id: JlvnmMg)'
@@ -979,12 +1219,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/21_en_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: DM-028
   domain: DM
   subdomain: 糖尿病網膜症
@@ -1006,6 +1249,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.diabetesjournals.org/content/license
+      notes: null
   uncertainty: 境界：網膜症は糖尿病の合併症として扱い、抗VEGF薬の硝子体内注射や光凝固の手技の詳細は扱っていない。抗VEGF薬の国内承認・保険適用は、本調査では確認していない（未確認）。米国のポジションステートメントの推奨であり、日本の眼科診療の実施間隔と異なる場合がある。
   curriculum:
     core_curriculum: 'PS-02-14-05 (id: JkxnuTA)；TBL-01-00-478 (id: JlvnmMU)'
@@ -1014,12 +1263,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/21_en_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: DM-029
   domain: DM
   subdomain: 糖尿病足病変
@@ -1041,6 +1293,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: リスク区分とスクリーニング頻度はガイドラインのリスク層別化の表から読み取った。表の注記では、スクリーニング間隔はエビデンスではなく専門家の意見に基づくとされている。足感染症の重症度分類については、分類表の本文を確認できなかったため本カードでは扱っていない。
   curriculum:
     core_curriculum: 'PS-02-14-05 (id: JkxnuTA)；TBL-01-00-481 (id: JlvnmMk)'
@@ -1049,12 +1307,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/21_en_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: DM-030
   domain: DM
   subdomain: 大血管障害
@@ -1076,6 +1337,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（GOV_US、作り手の調査バッチ23 2026-11-11）：VA/DoD 糖尿病ガイドライン（2023）：確立した心血管疾患のある2型糖尿病に GLP-1 受容体作動薬または SGLT2 阻害薬を用いる推奨。血圧目標・スタチン・疫学は対象外
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.diabetesjournals.org/journals/pages/license
+      notes: null
   uncertainty: 心血管リスク低減の推奨のエビデンスは主として2型糖尿病の試験に基づき、1型糖尿病への推奨は外挿であると本文に注記されている。薬剤（SGLT2阻害薬、GLP-1受容体作動薬、スタチン）の国内承認・保険適用は、本調査では個別に確認していない（未確認）。
   curriculum:
     core_curriculum: 'PS-02-14-05 (id: JkxnuTA)'
@@ -1084,7 +1351,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1093,6 +1360,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（GOV_US、作り手の調査バッチ23 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: DM-031
   domain: DM
   subdomain: 低血糖（急性期対応）
@@ -1114,6 +1384,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（GOV_US、作り手の調査バッチ23 2026-11-11）：CDC「Treatment of Low Blood Sugar (Hypoglycemia)」（2024-05-14 更新）：70 mg/dL 未満を低血糖、15-15ルール、重症例へのグルカゴン。3段階分類は CDC になく、重症の閾値は CDC 55 mg/dL 未満と ADA レベル2 54 mg/dL 未満で1 mg/dL 異なる（両値記録）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.diabetesjournals.org/journals/pages/license
+      notes: null
   uncertainty: グルカゴン製剤（注射製剤・点鼻製剤）の国内承認・保険適用は、本調査では個別に確認していない（未確認）。
   curriculum:
     core_curriculum: 'PS-02-14-05 (id: JkxnuTA)；TBL-01-00-474 (id: JlvnmMs)'
@@ -1122,7 +1398,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1134,6 +1410,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（GOV_US、作り手の調査バッチ23 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: DM-032
   domain: DM
   subdomain: インスリノーマ
@@ -1155,6 +1434,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: 診断基準の数値はガイドライン本文の基準による。2009年のガイドラインであり、その後の改訂の有無は確認していない。本カードは診断を中心とし、外科切除など治療の詳細は扱っていない。
   curriculum:
     core_curriculum: 'PS-02-14-05 (id: JkxnuTA)；TBL-01-00-474 (id: JlvnmMs)'
@@ -1163,12 +1448,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/21_en_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: DM-033
   domain: DM
   subdomain: 薬剤性低血糖
@@ -1190,6 +1478,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.diabetesjournals.org/journals/pages/license
+      notes: null
   uncertainty: 個別のスルホニル尿素薬・グリニド薬について、国内添付文書上の低血糖に関する注意や保険適用の範囲は本調査では確認していない（未確認）。
   curriculum:
     core_curriculum: 'PS-02-14-05 (id: JkxnuTA)；TBL-01-00-474 (id: JlvnmMs)'
@@ -1198,7 +1492,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1207,6 +1501,9 @@
   - date: '2026-10-28'
     by: claude-code
     change: provenance.source_ref を SRC-965 から SRC-945 に付け替え（同じ文献の二重登録の解消。受け入れ検査 reports/accept_21_en_b.md。主張文・数値は変更なし）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: DM-034
   domain: DM
   subdomain: 内分泌異常による低血糖
@@ -1228,6 +1525,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: 本カードは2009年ガイドラインの評価の枠組み（手がかりの優先順位）に基づく。各ホルモン欠乏の個別の診断基準や負荷試験の判定値は、本調査では確認していない。
   curriculum:
     core_curriculum: 'PS-02-14-05 (id: JkxnuTA)；TBL-01-00-474 (id: JlvnmMs)'
@@ -1236,12 +1539,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/21_en_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: DM-035
   domain: DM
   subdomain: 反応性低血糖
@@ -1263,6 +1569,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: 本カードは2009年ガイドライン本文の評価方法（発作の再現と三徴の確認）に基づく。混合食負荷の具体的な実施手順の細部は、本文で確認できた範囲にとどめた。
   curriculum:
     core_curriculum: 'PS-02-14-05 (id: JkxnuTA)；TBL-01-00-474 (id: JlvnmMs)'
@@ -1271,12 +1583,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/21_en_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: DM-036
   domain: DM
   subdomain: インスリン自己免疫症候群
@@ -1298,6 +1613,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 日本での頻度とHLAの記述はこの総説の記載による。アカルボースと副腎皮質ステロイドの本症候群への使用は国内では適応外使用となる可能性があり、承認・保険適用は未確認である。メチマゾール自体は甲状腺疾患の適応で国内承認されている薬剤だが、本症候群の誘因としての位置づけは総説の記載に基づく。
   curriculum:
     core_curriculum: 'PS-02-14-05 (id: JkxnuTA)；TBL-01-00-474 (id: JlvnmMs)'
@@ -1306,7 +1627,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1315,6 +1636,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-968 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: DM-037
   domain: DM
   subdomain: 膵外腫瘍による低血糖
@@ -1336,6 +1660,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: エビデンスは症例報告と小規模な症例集積が中心で、無作為化試験はない（本文の明記による）。副腎皮質ステロイド・成長ホルモン・グルカゴンの本症候群への使用は適応外であり、国内承認・保険適用は未確認である。big IGF-IIそのものの測定は研究機関でのみ可能と本文にある。
   curriculum:
     core_curriculum: 'PS-02-14-05 (id: JkxnuTA)；TBL-01-00-474 (id: JlvnmMs)'
@@ -1344,7 +1674,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1353,6 +1683,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-967 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: DM-038
   domain: DM
   subdomain: 乳糖不耐症
@@ -1374,6 +1707,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 本カードは抄録で確認できた範囲に基づく。呼気試験など個別の診断法の判定基準の数値は、抄録の範囲では確認できなかったため書いていない。ラクターゼ製剤の国内承認・保険適用は未確認である。　【承認状況の再点検 2026-10-31（作り手、PMDA・厚生労働省などの公的情報）】β-ガラクトシダーゼ製剤（ガランターゼ散50％、承認1971年／ミルラクト細粒）は医療用医薬品として承認・保険適用あり。ただし効能は「乳児の乳糖不耐による消化不良の改善」と「経管栄養食等摂取時の乳糖不耐による下痢の改善」で、成人の原発性乳糖不耐症そのものは表示の範囲外（PMDA添付文書、承認番号22000AMX02150）
   curriculum:
     core_curriculum: 'PS-02-14-05 (id: JkxnuTA)'
@@ -1382,7 +1721,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1391,6 +1730,9 @@
   - date: '2026-11-01'
     by: claude-code
     change: 提案F：uncertainty の末尾に承認状況の再点検の結果を追記（主張文は変えていない。三原の承認）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: DM-039
   domain: DM
   subdomain: 乳酸アシドーシス
@@ -1412,6 +1754,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 主張は総説の全文で確認した範囲に基づく。同総説では、旧来の定義（pH 7.35以下かつ重炭酸 20 mmol/L以下）は併存病態によりアシデミアが隠れるため必須要件とされていない。メトホルミン関連乳酸アシドーシスの機序・頻度・死亡率は DM-024 が担い、本カードは乳酸アシドーシス全般を扱う。薬剤名のある記載について：メトホルミンは国内で2型糖尿病に承認・保険適用があり、同総説の原因表ではメトホルミンを含む薬剤・毒物の除去に透析が有益とされる。
   curriculum:
     kokushi: 医学各論 Ⅹ-6-B-③（乳酸アシドーシス、a）
@@ -1420,12 +1768,15 @@
     created: '2026-11-01'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-01'
     by: claude-code
     change: 取り込み：raw/67_brushup_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: DM-040
   domain: DM
   subdomain: 糖尿病腎症
@@ -1447,6 +1798,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0
+      notes: null
   uncertainty: 本カードは病期分類の枠組みと診断の進め方に限定し、病期ごとの数値境界（尿アルブミン・クレアチニン比と eGFR の対応表）は GN-021（SRC-589、糖尿病性腎症病期分類2014の合同委員会報告）が担うため再掲しない。2023年の小改訂では病期名が正常アルブミン尿期・微量アルブミン尿期・顕性アルブミン尿期・GFR高度低下・末期腎不全期・腎代替療法期へ変更された（枠組みと数値は不変）。この病期名は放送大学教材の追補で確認したが、合同委員会の原報告本文での照合は未了。DKD の定義は出典によれば学術的定義であり、それ自体は診断基準ではない。血糖・血圧管理と薬物療法は DM-025 が担う。
   curriculum:
     kokushi: 医学各論 Ⅹ-6-C-①（糖尿病腎症、a）
@@ -1455,9 +1812,12 @@
     created: '2026-11-01'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-01'
     by: claude-code
     change: 取り込み：raw/67_brushup_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）

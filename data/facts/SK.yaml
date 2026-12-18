@@ -19,6 +19,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: 重症度の具体的な評価指標や診断基準の細目は抄録の範囲では確認できず、定義と治療方針の骨格のみを抄録で確認した。全文での確認が望ましい。
   curriculum:
     core_curriculum: 'PS-02-04-05 (id: JkxnuQI)；TBL-01-00-066 (id: JlvnlgQ)'
@@ -27,7 +33,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -36,6 +42,9 @@
   - date: '2026-10-30'
     by: claude-code
     change: 分野をまたぐ項目：出題基準の番号 Ⅺ-1-B-⑤ を足した（医学各論 Ⅲ-1-A-①（アトピー性皮膚炎、a） → 医学各論 Ⅲ-1-A-①（アトピー性皮膚炎、a）；医学各論 Ⅺ-1-B-⑤（アトピー性皮膚炎、a））。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: SK-002
   domain: SK
   subdomain: アトピー性皮膚炎
@@ -57,6 +66,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: 薬剤（タクロリムス、デルゴシチニブ、ジファミラストなど）の国内承認・保険適用の個別確認は未実施のため未確認。各薬剤の強さの位置づけや使い分けの詳細は全文未確認であり、抄録に記載された薬剤名の範囲に限った。
   curriculum:
     core_curriculum: 'PS-02-04-05 (id: JkxnuQI)；TBL-01-00-066 (id: JlvnlgQ)'
@@ -65,7 +80,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -74,6 +89,9 @@
   - date: '2026-10-30'
     by: claude-code
     change: 分野をまたぐ項目：出題基準の番号 Ⅺ-1-B-⑤ を足した（医学各論 Ⅲ-1-A-①（アトピー性皮膚炎、a） → 医学各論 Ⅲ-1-A-①（アトピー性皮膚炎、a）；医学各論 Ⅺ-1-B-⑤（アトピー性皮膚炎、a））。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: SK-003
   domain: SK
   subdomain: アトピー性皮膚炎
@@ -95,6 +113,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: 薬剤（シクロスポリン、生物学的製剤、JAK阻害薬）の国内承認・保険適用の個別確認は未実施のため未確認。適応となる重症度の基準や投与条件の詳細は全文未確認である。
   curriculum:
     core_curriculum: 'PS-02-04-05 (id: JkxnuQI)；TBL-01-00-066 (id: JlvnlgQ)'
@@ -103,7 +127,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -112,6 +136,9 @@
   - date: '2026-10-30'
     by: claude-code
     change: 分野をまたぐ項目：出題基準の番号 Ⅺ-1-B-⑤ を足した（医学各論 Ⅲ-1-A-①（アトピー性皮膚炎、a） → 医学各論 Ⅲ-1-A-①（アトピー性皮膚炎、a）；医学各論 Ⅺ-1-B-⑤（アトピー性皮膚炎、a））。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: SK-004
   domain: SK
   subdomain: アトピー性皮膚炎
@@ -133,6 +160,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: 日本の有病率などの疫学数値は出典の抄録では確認できなかったため、本カードには疫学の数値を含めていない。病態の個別機序（バリア機能障害やサイトカイン経路の詳細）も抄録の範囲外であり、日本の疫学データとあわせて別出典での補完が望ましい。薬剤名を含むが、個別製剤の国内承認・保険適用は未確認。
   curriculum:
     core_curriculum: 'PS-02-04-05 (id: JkxnuQI)；TBL-01-00-066 (id: JlvnlgQ)'
@@ -141,7 +174,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -150,6 +183,9 @@
   - date: '2026-10-30'
     by: claude-code
     change: 分野をまたぐ項目：出題基準の番号 Ⅺ-1-B-⑤ を足した（医学各論 Ⅲ-1-A-①（アトピー性皮膚炎、a） → 医学各論 Ⅲ-1-A-①（アトピー性皮膚炎、a）；医学各論 Ⅺ-1-B-⑤（アトピー性皮膚炎、a））。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: SK-005
   domain: SK
   subdomain: 接触皮膚炎
@@ -171,6 +207,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 薬剤（外用・全身コルチコステロイド）の国内承認・保険適用は未確認。約90%という数値は出典の抄録に基づく（アレルギー性と刺激性の合計としての記載）。　【承認状況の再点検 2026-10-31（作り手、PMDA・厚生労働省などの公的情報）】外用コルチコステロイドの効能・効果には湿疹・皮膚炎群（接触皮膚炎を含む）が含まれ、承認・保険収載済み（PMDA添付文書情報、2026-10-31確認）
   curriculum:
     core_curriculum: 'PS-02-04-05 (id: JkxnuQI)；TBL-01-00-065 (id: JlvnlgM)'
@@ -179,7 +221,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -188,6 +230,9 @@
   - date: '2026-11-01'
     by: claude-code
     change: 提案F：uncertainty の末尾に承認状況の再点検の結果を追記（主張文は変えていない。三原の承認）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: SK-006
   domain: SK
   subdomain: 接触皮膚炎
@@ -209,6 +254,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 陽性率18.1%は出典の本文で確認した。ICDRGの判定基準は出典の表に示されたものであり、表から読み取りにあたる。パッチテストの具体的な貼付・判定の手順の細目は出典で確認した範囲に限った。検査に用いるアレルゲン製剤の国内承認・保険適用は未確認。
   curriculum:
     core_curriculum: 'PS-02-04-05 (id: JkxnuQI)；TBL-01-00-065 (id: JlvnlgM)'
@@ -217,12 +268,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/23_ds_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: SK-007
   domain: SK
   subdomain: 脂漏性皮膚炎
@@ -244,6 +298,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc/3.0/
+      notes: null
   uncertainty: 薬剤（ケトコナゾールなどの外用抗真菌薬、外用コルチコステロイド、外用カルシニューリン阻害薬）の国内承認・保険適用は未確認。部位ごとの使い分けの詳細は抄録で確認した範囲に限った。
   curriculum:
     core_curriculum: 'PS-02-04-05 (id: JkxnuQI)；TBL-01-00-067 (id: JlvnlgY)'
@@ -252,12 +312,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/23_ds_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: SK-008
   domain: SK
   subdomain: 皮脂欠乏性湿疹
@@ -361,6 +424,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by-nc/4.0
+      notes: null
   uncertainty: 出典はうっ滞性皮膚炎の総説であり、自家感作性皮膚炎の記述は主にうっ滞性皮膚炎に伴う場合の文脈で確認した。一般論としての頻度、病態の詳細、治療の各論はこの出典では確認できていない。
   curriculum:
     core_curriculum: 'PS-02-04-05 (id: JkxnuQI)；TBL-01-00-070 (id: Jlvnlgs)'
@@ -369,12 +438,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/23_ds_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: SK-011
   domain: SK
   subdomain: うっ滞性皮膚炎
@@ -396,6 +468,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by-nc/4.0
+      notes: null
   uncertainty: 圧迫療法の具体的な圧や実施方法、外用療法の薬剤の使い分けなどの詳細は抄録で確認した範囲に限った。特定の薬剤名は主張文に挙げていない。
   curriculum:
     core_curriculum: 'PS-02-04-05 (id: JkxnuQI)'
@@ -404,12 +482,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/23_ds_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: SK-012
   domain: SK
   subdomain: 血管性浮腫
@@ -431,6 +512,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc/4.0/
+      notes: null
   uncertainty: 血管性浮腫の治療の段階的アプローチの詳細は抄録の範囲では確認できず、本カードは定義と位置づけに限った。蕁麻疹を伴わない血管性浮腫では、遺伝性血管性浮腫などブラジキニンが関与する病態との鑑別が重要であり、それらは SK-013 を参照されたい。約20%という数値は急性蕁麻疹の生涯有病率として抄録に記載されたもの。
   curriculum:
     core_curriculum: 'PS-02-04-05 (id: JkxnuQI)'
@@ -439,12 +526,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/23_ds_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: SK-013
   domain: SK
   subdomain: 遺伝性血管性浮腫
@@ -504,6 +594,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by-nc/4.0
+      notes: null
   uncertainty: 薬剤（デュピルマブ、ネモリズマブなど）の国内承認・保険適用は未確認。デュピルマブの承認に関する記載は EMA と FDA におけるものであり、日本で結節性痒疹に適用があるかどうかは出典では確認していない。　【承認状況の再点検 2026-10-31（作り手、PMDA・厚生労働省などの公的情報）】デュピルマブ（デュピクセント）は2023年6月26日に「既存治療で効果不十分な結節性痒疹」の適応追加、ネモリズマブ（ミチーガ）は2024年3月26日に結節性痒疹（成人および13歳以上の小児）で承認済み
   curriculum:
     core_curriculum: 'PS-02-04-05 (id: JkxnuQI)；TBL-01-00-064 (id: Jlvnlmk)'
@@ -512,7 +608,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -521,6 +617,9 @@
   - date: '2026-11-01'
     by: claude-code
     change: 提案F：uncertainty の末尾に承認状況の再点検の結果を追記（主張文は変えていない。三原の承認）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: SK-015
   domain: SK
   subdomain: 色素性痒疹
@@ -542,6 +641,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（OPEN、作り手の調査バッチ26 2026-11-11）：Prurigo Pigmentosa Following Bariatric Surgery: A Comprehensive Clinicopathological Review. Dermatology Research and Practice. 2026（PMID 41523335、PMCID PMC12789810、CC BY、新規 SRC 候補）。裏づける部分と留保：背部・胸部・頸部に網目状に配列する瘙痒性の紅斑性丘疹・丘疹小水疱、病期により異なる組織像（初期の表層性血管周囲性好中球浸潤、後期の海綿状態や壊死性の角化細胞）、ミノサイクリンを第一選択とするテトラサイクリン系治療とダプソンの位置づけという、臨床像・組織像・治療のパターンは CC BY 全文で裏づけられる。全文の逐語照合は登録時に行うことが望ましい。マクロライド系抗菌薬の位置づけは候補では確認していない'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.springer.com/tdm
+      notes: null
   uncertainty: 薬剤（ミノサイクリン、ドキシサイクリン、マクロライド系抗菌薬、ダプソン）の国内承認・保険適用は未確認。出典は2015年の総説であり、その後の知見（ケトーシスとの関連など）は反映されていない可能性がある。内容は抄録で確認した範囲に限った。
   curriculum:
     core_curriculum: 'PS-02-04-05 (id: JkxnuQI)；TBL-01-00-064 (id: Jlvnlmk)'
@@ -550,7 +655,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -562,6 +667,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-1080 の照合結果に合わせる）。作り手（Muse）のライセンス照合 第2回（reports/license_check_02_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: SK-016
   domain: SK
   subdomain: 湿疹反応
@@ -583,6 +691,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: 湿疹反応の総論としての記述は、アトピー性皮膚炎ガイドラインにおける定義と治療戦略の記載に基づいており、湿疹の形態学的な分類（急性・慢性の病変の要素など）の詳細は出典の抄録の範囲では確認できていない。
   curriculum:
     core_curriculum: 'PS-02-04-05 (id: JkxnuQI)；TBL-01-00-063 (id: JlvnlgE)；TBL-01-00-066 (id: JlvnlgQ)'
@@ -591,7 +705,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -600,6 +714,9 @@
   - date: '2026-10-30'
     by: claude-code
     change: 分野をまたぐ項目：出題基準の番号 Ⅺ-1-B-⑤ を足した（医学各論 Ⅲ-1-A-①（アトピー性皮膚炎、a） → 医学各論 Ⅲ-1-A-①（アトピー性皮膚炎、a）；医学各論 Ⅺ-1-B-⑤（アトピー性皮膚炎、a））。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: SK-017
   domain: SK
   subdomain: 薬疹
@@ -621,6 +738,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: 数値（最大10%、1〜3%、2〜6.7%）は出典の抄録で確認した。原因薬として挙げた薬剤群（抗菌薬、非ステロイド性抗炎症薬、抗てんかん薬）の個別製剤の国内承認・保険適用は未確認。内容は抄録の範囲に限っており、全文は未確認である。
   curriculum:
     core_curriculum: 'PS-02-04-05 (id: JkxnuQI)；TBL-01-00-077 (id: Jlvnlh0)'
@@ -629,7 +752,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -638,6 +761,9 @@
   - date: '2026-11-23'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-1081 の照合結果に合わせる）。作り手（Muse）のライセンス照合 第1回（reports/license_check_01_muse.md、2026-11-23）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: SK-018
   domain: SK
   subdomain: 固定薬疹
@@ -659,6 +785,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: 固定薬疹に特有の臨床像（同一部位への再発、円形の紅斑、炎症後の色素沈着など）や頻度の高い原因薬の個別名は、出典の抄録の範囲では確認できなかったため、本カードは薬疹パターンとしての位置づけに限定した。固定薬疹の専門総説（例：Medicina 2021年の固定薬疹レビュー）での補完が望ましい。
   curriculum:
     core_curriculum: 'PS-02-04-05 (id: JkxnuQI)；TBL-01-00-077 (id: Jlvnlh0)'
@@ -667,7 +799,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -676,6 +808,9 @@
   - date: '2026-11-23'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-1081 の照合結果に合わせる）。作り手（Muse）のライセンス照合 第1回（reports/license_check_01_muse.md、2026-11-23）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: SK-019
   domain: SK
   subdomain: 多形滲出性紅斑
@@ -697,6 +832,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: 薬剤（再発予防に用いる抗ウイルス薬など）の国内承認・保険適用は未確認。出典は2012年の総説であり、その後の疾患概念の整理（マイコプラズマ関連の発疹と粘膜炎など、後年提唱された分類）は含まれていない。内容は抄録で確認した範囲に限った。
   curriculum:
     core_curriculum: 'PS-02-04-05 (id: JkxnuQI)；TBL-01-00-072 (id: JlvnlhE)'
@@ -705,7 +846,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -714,6 +855,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-1082 の照合結果に合わせる）。作り手（Muse）のライセンス照合 第2回（reports/license_check_02_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: SK-020
   domain: SK
   subdomain: 結節性紅斑
@@ -735,6 +879,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.springernature.com/gp/researchers/text-and-data-mining
+      notes: null
   uncertainty: 数値（特発性の割合32〜72%、男女比約1対5、消退までの1〜6週）は出典の全文（PMC）で確認した。誘因の頻度は地域によって異なり、日本における頻度の順位はこの出典では確認していない。
   curriculum:
     core_curriculum: 'PS-02-04-05 (id: JkxnuQI)；TBL-01-00-073 (id: JlvnlhI)'
@@ -743,7 +893,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -752,6 +902,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-1083 の区分の訂正にあわせて provenance.source_class を UNKNOWN から RESTRICTED にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: SK-021
   domain: SK
   subdomain: Stevens-Johnson症候群
@@ -773,6 +926,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.elsevier.com/open-access/userlicense/1.0/
+      notes: null
   uncertainty: 米国の成人の入院データに基づく数値で、日本の発症頻度や死亡割合とは異なる可能性がある。症例の同定は ICD コードによるため、臨床診断とのずれがありうる。
   curriculum:
     core_curriculum: 'PS-02-04-05 (id: JkxnuQI)；TBL-01-00-078 (id: Jlvnlh8)'
@@ -781,7 +940,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -790,6 +949,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-1084 の照合結果に合わせる）。作り手（Muse）のライセンス照合 第2回（reports/license_check_02_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: SK-022
   domain: SK
   subdomain: 中毒性表皮壊死症
@@ -811,6 +973,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/open-access/userlicense/1.0/
+      notes: null
   uncertainty: SCORTEN のスコア別の予測死亡率は本文の表に示されるが、抄録の範囲では確認できなかったため数値を入れていない。スコアは2000年に開発された集団に基づいており、現在の治療成績とは異なる可能性がある。
   curriculum:
     core_curriculum: 'PS-02-04-05 (id: JkxnuQI)；TBL-01-00-079 (id: Juyvxe4)'
@@ -819,7 +987,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -828,6 +996,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-1085 の照合結果に合わせる）。作り手（Muse）のライセンス照合 第2回（reports/license_check_02_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: SK-023
   domain: SK
   subdomain: 薬剤性過敏症症候群
@@ -849,6 +1020,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（GOV_JP（PMDA、公共データ利用規約第1.0版。要約して記載）、作り手の調査バッチ26 2026-11-11）：厚生労働省. 重篤副作用疾患別対応マニュアル「薬剤性過敏症症候群」。平成19年6月（GOV_JP、PMDA 掲載の全文 PDF、新規 SRC 候補）。裏づける部分と留保：DiHS は DRESS と同一の重症薬疹であること、限られた種類の薬剤による発症と中止後も遷延する経過、HHV-6 再活性化の関与、原因薬剤（抗てんかん薬が中心）、多臓器障害などの合併症の枠組みは政府の全文文書で裏づけられる。重症度・予後予測のスコアリング提案とサイトメガロウイルス合併症の細部は対象外
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: 発症頻度や致死率などの具体的な数値は、この総説の抄録の範囲では確認できなかったため入れていない。日本の診断基準の各項目の詳細は本文の確認が必要である。
   curriculum:
     core_curriculum: 'PS-02-04-05 (id: JkxnuQI)；TBL-01-00-080 (id: JlvnliI)'
@@ -857,7 +1034,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -866,6 +1043,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（GOV_JP（PMDA、公共データ利用規約第1.0版。要約して記載）、作り手の調査バッチ26 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: SK-024
   domain: SK
   subdomain: Sweet病
@@ -887,6 +1067,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/2.0
+      notes: null
   uncertainty: 2007年の総説であり、その後の知見（分子標的薬に伴う発症など）は反映されていない。
   curriculum:
     core_curriculum: 'PS-02-04-05 (id: JkxnuQI)'
@@ -895,12 +1081,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/23_ds_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: SK-025
   domain: SK
   subdomain: 壊疽性膿皮症
@@ -922,6 +1111,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 対象は潰瘍型の壊疽性膿皮症であり、水疱型や膿疱型などの他の臨床型にそのまま当てはまるかは未検証である。基準は専門家コンセンサスに基づく。
   curriculum:
     core_curriculum: 'PS-02-04-05 (id: JkxnuQI)；TBL-01-00-116 (id: Jlvnlmg)'
@@ -930,7 +1125,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -939,6 +1134,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-1088 の照合結果に合わせる）。作り手（Muse）のライセンス照合 第2回（reports/license_check_02_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: SK-026
   domain: SK
   subdomain: 血栓性静脈炎
@@ -960,6 +1158,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（GOV_US、作り手の調査バッチ26 2026-11-11）：ClinicalTrials.gov NCT00443053（CALISTO、結果掲載あり）。裏づける部分と留保：対象3,002人と主要評価項目（複合）の実数 13対88 はカードの発生率 0.9% 対 5.9% と一致し、相対リスク減少85%の土台を登録レコードで裏づけられる。肺塞栓症または深部静脈血栓症の内訳（0.2%対1.3%）と大出血（両群1人）は本調査の登録表示の範囲では照合していない。フォンダパリヌクスの国内適応の注記は未確認のまま
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 本カードに名前の出る薬剤（フォンダパリヌクス）の国内の承認・保険適用（表在性静脈血栓症への適応を含む）は未確認。対象は、受診時に深部静脈血栓症や症候性肺塞栓症を合併していない患者である。
   curriculum:
     core_curriculum: 'PS-02-04-05 (id: JkxnuQI)'
@@ -968,7 +1172,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -980,6 +1184,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-1089 の照合結果に合わせる）。作り手（Muse）のライセンス照合 第2回（reports/license_check_02_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: SK-027
   domain: SK
   subdomain: 凍瘡
@@ -1001,6 +1208,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 本カードに名前の出る薬剤（ニフェジピン）の凍瘡に対する国内の承認・保険適用は未確認。総説であり、個々の治療法の効果については研究間で結果が一致していない。
   curriculum:
     core_curriculum: 'PS-02-04-05 (id: JkxnuQI)'
@@ -1009,7 +1222,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1018,6 +1231,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-1090 の照合結果に合わせる）。作り手（Muse）のライセンス照合 第2回（reports/license_check_02_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: SK-028
   domain: SK
   subdomain: 網状皮斑
@@ -1039,6 +1255,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 原因疾患の一覧は出典の本文の表に示されており、抄録の範囲では確認できなかったため、個別の原因疾患名は主張文に入れていない。2005年の総説である。
   curriculum:
     core_curriculum: 'PS-02-04-05 (id: JkxnuQI)'
@@ -1047,7 +1269,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1056,6 +1278,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-1091 の照合結果に合わせる）。作り手（Muse）のライセンス照合 第2回（reports/license_check_02_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: SK-029
   domain: SK
   subdomain: 重症薬疹の全身管理
@@ -1077,6 +1302,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 本カードに名前の出る薬剤（プレドニゾロン、シクロスポリン、免疫グロブリン製剤など）の重症薬疹に対する国内の承認・保険適用は未確認。推奨はインドの診療環境に合わせて作られたもので、日本の診療方針と異なる場合がある。用量はガイドラインの推奨文（抄録）から読み取った。
   curriculum:
     core_curriculum: 'PS-02-04-05 (id: JkxnuQI)；TBL-01-00-079 (id: Juyvxe4)'
@@ -1085,7 +1316,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1094,6 +1325,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-1092 の照合結果に合わせる）。作り手（Muse）のライセンス照合 第2回（reports/license_check_02_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: SK-030
   domain: SK
   subdomain: アトピー性皮膚炎の合併症
@@ -1115,6 +1349,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: 本カードで触れるステロイドの国内の承認・保険適用は未確認。合併症の頻度の数値は、ガイドラインの該当箇所では確認できなかったため入れていない。内容の確認は日本語版ガイドライン2024の本文で行い、出典の書誌は英語版とした。　【承認状況の再点検 2026-10-31（作り手、PMDA・厚生労働省などの公的情報）】アトピー性皮膚炎の合併症に触れるステロイド（外用・全身）はいずれも承認薬であり、「未確認」は解消できる
   curriculum:
     core_curriculum: 'PS-02-04-05 (id: JkxnuQI)'
@@ -1123,7 +1363,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1135,6 +1375,9 @@
   - date: '2026-11-01'
     by: claude-code
     change: 提案F：uncertainty の末尾に承認状況の再点検の結果を追記（主張文は変えていない。三原の承認）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: SK-031
   domain: SK
   subdomain: 皮脂欠乏性湿疹
@@ -1156,6 +1399,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: true
+      license_from_crossref: null
+      notes: null
   uncertainty: 元のカードの「下腿に最も多い」「冬季に悪化しやすい」「ひび割れた舗装様の外観」という記述は、本出典の抄録では確認できなかったため含めていない。本研究で用いられた外用剤は化粧品に分類される軟膏であり、日本で承認された治療薬ではないため、国内の承認・保険適用の対象となる薬剤ではない。掲載誌（Int J Tissue React）はDOIを付与していないためDOIはnullとした。
   curriculum:
     core_curriculum: 'PS-02-04-05 (id: JkxnuQI)；TBL-01-00-069 (id: Jlvnlgk)'
@@ -1164,7 +1413,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1173,6 +1422,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-1547 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: SK-032
   domain: SK
   subdomain: 貨幣状湿疹
@@ -1194,6 +1446,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 元のカードの「四肢に多い」「外用コルチコステロイドで治療でき、予後は良好」という記述は、本出典では確認できなかったため含めていない。パッチテスト陽性率などの数値は海外の観察研究を統合したものであり、日本の患者集団での値ではない。ネオマイシンは治療薬としてではなく、パッチテストで報告されたアレルゲンとしての記載である。
   curriculum:
     core_curriculum: 'PS-02-04-05 (id: JkxnuQI)；TBL-01-00-068 (id: Jlvnlgg)'
@@ -1202,7 +1460,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1211,6 +1469,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-1548 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: SK-033
   domain: SK
   subdomain: 遺伝性血管性浮腫
@@ -1232,6 +1493,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: ガラダシマブ（アナエブリ）は2025年2月20日に、セベトラルスタット（エクテリー錠300mg）は2025年12月22日に国内承認され、セベトラルスタットは2026年3月18日に薬価収載・発売された。セベトラルスタットの国内の承認用量は1回300mg（2時間以上あけて追加300mgまで）で、WAO 2025 本文の用量表記（600mg）とは異なる。ドニダロルセンは米国・EUで承認済みだが国内では未承認（開発中）である。エカランタイドは国内未承認である。静脈内および皮下のC1インヒビター製剤、イカチバント、ラナデルマブ、ベロトラルスタットは国内で承認されている。HAE-nC1-INH の遺伝子型ごとの細目は本カードには含めていない。
   curriculum:
     kokushi: 医学各論 Ⅲ-1-B-①（血管性浮腫、a）
@@ -1240,7 +1507,7 @@
     created: '2026-11-01'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-01'
@@ -1249,6 +1516,9 @@
   - date: '2026-11-01'
     by: claude-code
     change: SK-013 の作り直しとして作成（第61回）。SK-013 は廃止
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: SK-034
   domain: SK
   subdomain: 皮脂欠乏性湿疹
@@ -1270,6 +1540,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 'unresolved：https://doi.org/ra/10.14924: HTTPSConnectionPool(host=''doi.org'', port=443): Max retries exceeded with url: /ra/10.14924 (Caused by ProxyError(''Unable to connect to proxy'', OSError(''Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)'')))'
   uncertainty: 出典の第3章（治療・患者指導）で確認した。ヘパリン類似物質製剤・尿素製剤・白色ワセリンはいずれも国内で承認された医療用医薬品であり、外用コルチコステロイドも国内で承認された外用剤である。既存のSK-008（定義・臨床像）とSK-031（保湿外用軟膏の小規模臨床研究の結果）と重複しないよう、本カードは一般的な管理と患者指導の側面に絞った。
   curriculum:
     kokushi: 医学各論 Ⅲ-1-A-④（皮脂欠乏性湿疹、a）
@@ -1305,6 +1581,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by-nc/4.0
+      notes: null
   uncertainty: 臨床像・背景疾患検索の検査項目・段階的治療は出典の本文で確認した。外用カプサイシン製剤は国内では承認された医療用医薬品がない。その他の薬剤（外用コルチコステロイド、外用タクロリムス、H1抗ヒスタミン薬、ガバペンチン、プレガバリン、シクロスポリン、メトトレキサート）はいずれも国内で承認された医薬品だが、結節性痒疹自体を適応とする承認ではなく、各薬剤の承認適応の範囲での使用が前提となる。既存のSK-014（慢性痒疹の定義とデュピルマブ等の生物学的製剤）と重複しないよう、本カードは臨床像・背景検索・従来治療に絞った。
   curriculum:
     kokushi: 医学各論 Ⅲ-1-C-①（結節性痒疹、a）
@@ -1313,12 +1595,15 @@
     created: '2026-11-01'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-01'
     by: claude-code
     change: 取り込み：raw/62_brushup_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: SK-036
   domain: SK
   subdomain: Stevens-Johnson症候群
@@ -1340,6 +1625,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（GOV_JP（PMDA、公共データ利用規約第1.0版。要約して記載）、作り手の調査バッチ26 2026-11-11）：厚生労働省. 重篤副作用疾患別対応マニュアル「スティーヴンス・ジョンソン症候群（皮膚粘膜眼症候群）」。平成18年11月（平成29年6月改定）（GOV_JP、PMDA 掲載の全文 PDF、新規 SRC 候補）。裏づける部分と留保：SJS の定義（高熱を伴い、皮膚粘膜移行部に重症の粘膜病変を生じ、表皮壊死によるびらん・水疱を伴う）、主要徴候（発熱・粘膜症状・多発する紅斑）、被疑薬は抗菌薬・解熱消炎鎮痛薬・抗てんかん薬など広範囲にわたること、マイコプラズマやウイルス感染も発症契機となりうることは政府の全文文書で裏づけられる。JDA の主要所見の文言、日本の分類（表皮剥離面積10%未満/以上）の数値境界、国内調査の被疑薬割合（16.3%・14.6%・14.0%）は対象外
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 分類・診断の主要所見・臨床像は出典の本文で、被疑薬の割合は出典が引用する国内調査の値として確認した。原因薬剤として挙げた抗菌薬・解熱鎮痛薬・抗てんかん薬はいずれも国内で承認された医薬品であり、その承認・保険適用の有無は本カードの論点ではない（重症薬疹の原因としての位置づけ）。同ガイドラインには2025年の補遺があるが、本カードは2016年版の本文で確認した範囲に限る。既存のSK-021（米国の疫学・死亡）と重複しないよう、本カードは定義・分類・原因・臨床像に絞った。
   curriculum:
     kokushi: 医学各論 Ⅲ-1-D-①（Stevens-Johnson症候群、a）
@@ -1378,6 +1669,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（OPEN、作り手の調査バッチ26 2026-11-11）：同上（SJS マニュアル）。裏づける部分と留保：被疑薬の速やかな中止を第一歩とし、判別法と治療法を包括的に扱う政府の全文文書であり、支持療法と全身管理、ステロイド全身投与を軸とする治療の骨格は裏づけられる（弱い部分裏づけ）。プレドニゾロン換算の用量（中等症0.5〜1.0・重症1〜2 mg/kg/日）、メチルプレドニゾロンパルス500〜1,000 mg、免疫グロブリン400 mg/kg/日×5日、眼科管理の細部は本調査ではマニュアル本文で照合しておらず、登録時に全文照合が必要
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 治療原則と用量は出典の診療ガイドライン（2016年の治療指針を含む）の本文で確認した。副腎皮質ステロイド（プレドニゾロン、メチルプレドニゾロン、ベタメタゾン）はいずれも国内で承認された医薬品である。ヒト免疫グロブリン製剤には国内でSJS・TEN（ステロイド剤で効果不十分な場合）の適応がある。同ガイドラインには2025年の補遺があるが、本カードは2016年版の本文で確認した範囲に限る。
   curriculum:
     kokushi: 医学各論 Ⅲ-1-D-①（Stevens-Johnson症候群、a）
@@ -1416,6 +1713,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（GOV_JP（PMDA、公共データ利用規約第1.0版。要約して記載）、作り手の調査バッチ26 2026-11-11）：厚生労働省. 重篤副作用疾患別対応マニュアル「薬剤性過敏症症候群」。平成19年6月（GOV_JP、PMDA 掲載の全文 PDF、新規 SRC 候補）。同マニュアルが採用する研究班の診断基準は公的資料に全文掲載されている。裏づける部分と留保：日本の診断基準7項目（限られた薬剤の投与開始後3週以降の斑状丘疹状皮疹、中止後も遷延する症状、38℃を超える発熱、肝障害などの臓器障害、白血球異常［白血球増多・異型リンパ球・好酸球増多のうち1つ以上］、リンパ節腫脹、HHV-6の再活性化）と、7項目すべてを満たす典型DiHS・1〜5を満たす非典型DiHS の区分、原因薬剤の一覧（カルバマゼピン、フェニトイン、フェノバルビタール、ゾニサミド、メキシレチン、ラモトリギン、ダプソン、サラゾスルファピリジン、アロプリノール、ミノサイクリン）は政府全文・公的基準で裏づけられる。初期の顔面・眼窩周囲浮腫の特徴と治療の有効性・治療抵抗性は対象外
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: 診断基準は出典の本文の表（日本のコンセンサス診断基準）、原因薬剤は出典の本文の表（DiHS/DRESSを起こしやすい薬剤の一覧）から読み取り、治療は出典の結論部で確認した。原因薬剤として挙げた薬剤（カルバマゼピン、フェニトイン、フェノバルビタール、ゾニサミド、メキシレチン、ラモトリギン、ダプソン、サラゾスルファピリジン、アロプリノール、ミノサイクリン）はいずれも国内で承認された医薬品であり、その承認状況は本カードの論点ではない（重症薬疹の原因薬剤としての位置づけ）。治療に挙げた全身性コルチコステロイドも国内で承認された医薬品である。既存のSK-023（DRESSと同一概念であること、ウイルス再活性化、合併症、重症度スコア）と重複しないよう、本カードは診断基準・原因薬剤・治療に絞った。
   curriculum:
     kokushi: 医学各論 Ⅲ-1-D-③（薬剤性過敏症症候群<drug-induced hypersensitivity syndrome>、a）
@@ -1424,7 +1727,7 @@
     created: '2026-11-01'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-01'
@@ -1433,6 +1736,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（GOV_JP（PMDA、公共データ利用規約第1.0版。要約して記載）、作り手の調査バッチ26 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: SK-039
   domain: SK
   subdomain: 結節性紅斑
@@ -1454,6 +1760,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.springernature.com/gp/researchers/text-and-data-mining
+      notes: null
   uncertainty: 薬剤の用量は出典の治療の表から読み取り、本文の記述と併せて確認した。インドメタシン、ナプロキセン、コルヒチン、ダプソン、プレドニゾンはいずれも国内で承認された医薬品である。ヨウ化カリウムは国内で承認された医薬品だが結節性紅斑への適応はなく、本カードの用量は海外の総説に基づく。既存のSK-020（定義・原因・基礎疾患検索・自然経過）と重複しないよう、本カードは治療に絞った。
   curriculum:
     kokushi: 医学各論 Ⅲ-1-E-②（結節性紅斑、a）
@@ -1462,7 +1774,7 @@
     created: '2026-11-01'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-01'
@@ -1471,6 +1783,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-1083 の区分の訂正にあわせて provenance.source_class を UNKNOWN から RESTRICTED にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: SK-040
   domain: SK
   subdomain: 血栓性静脈炎
@@ -1492,6 +1807,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.elsevier.com/open-access/userlicense/1.0/
+      notes: null
   uncertainty: 表在性静脈血栓症の節（病態・臨床像・血栓塞栓リスク）と推奨43-49を出典の全文で確認した。出典の本文中にあるCALISTO試験の紹介文にはフォンダパリヌクス2.5 mg 1日2回とあるが、推奨45の正式な表記である1日1回に従った。フォンダパリヌクスは国内では静脈血栓塞栓症の発症抑制（下肢整形外科手術・腹部手術施行患者）と急性深部静脈血栓症・急性肺血栓塞栓症の治療の適応のみであり、表在性静脈血栓症への適応・保険適用はない（欧州では表在静脈血栓症の適応がある）。低分子量ヘパリンも国内では表在性静脈血栓症を適応としていない。既存のSK-026（CALISTO試験の結果）と重複しないよう、本カードは定義・臨床像・進展リスクと抗凝固療法の適応の原則に絞った。
   curriculum:
     kokushi: 医学各論 Ⅲ-1-G-①（血栓性静脈炎、a）
@@ -1500,7 +1821,7 @@
     created: '2026-11-01'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-01'
@@ -1509,3 +1830,6 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-4523 の区分の訂正にあわせて provenance.source_class を UNKNOWN から RESTRICTED にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）

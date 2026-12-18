@@ -1,12 +1,12 @@
 # VS 脈管疾患 の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-16
+[← 一覧に戻る](README.md)　更新：2026-12-18
 
 全 51 件のうち、監修済み 0 件。
 
 ## 胸部大動脈瘤
 
-### VS-001　下書き（出典の照合前）
+### VS-001　出典照合済み・監修待ち
 
 > 大動脈の正常径は胸部で約30 mm、腹部で約20 mmである。紡錘状の大動脈瘤は正常径の1.5倍を超える拡張で、胸部では45 mm、腹部では30 mmを超えるものにあたる。壁に大動脈壁の構造が残るものを真性瘤、残らないもの（外傷や感染によることが多い）を仮性瘤、大動脈解離によるものを解離性大動脈瘤と呼ぶ。
 
@@ -15,7 +15,7 @@
 - 出題基準：医学各論 Ⅴ-8-A-①（胸部大動脈瘤、a）；医学各論 Ⅴ-8-A-②（腹部大動脈瘤、a）　コアカリ：PS-02-06-05 (id: JkxnuQw)；TBL-01-00-191 (id: Jlvnlvc)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VS-001&card_id=VS-001&version=1de4d215c9)　（版 `1de4d215c9`）
 
-### VS-002　下書き（出典の照合前）
+### VS-002　出典照合済み・監修待ち
 
 > 日本の大動脈瘤・大動脈解離ガイドラインでは、CT の章で、胸部大動脈瘤は径55〜60 mm以上、腹部大動脈瘤は径50〜55 mm以上を侵襲的治療の適応の目安としている。
 
@@ -31,7 +31,7 @@
 
 ## 腹部大動脈瘤
 
-### VS-003　下書き（出典の照合前）
+### VS-003　出典照合済み・監修待ち
 
 > 嚢状の大動脈瘤は、腹部で横径45 mm以上、胸部で50 mm以上が治療の適応になりうるとされるが、基準は確立していない。瘤の深さと頸部の幅の比が0.8を超えるもの、縦径と横径の比が1.0未満のものは破裂のリスクが高い形とされる。
 
@@ -77,7 +77,7 @@
 
 ## 大動脈解離
 
-### VS-007　下書き（出典の照合前）
+### VS-007　出典照合済み・監修待ち
 
 > 大動脈解離の Stanford 分類では、上行大動脈に解離があるものを A 型、ないものを B 型とする。
 
@@ -86,7 +86,7 @@
 - 出題基準：医学各論 Ⅴ-8-A-④（大動脈解離、a）　コアカリ：PS-02-06-05 (id: JkxnuQw)；TBL-01-00-190 (id: JlvnlvY)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VS-007&card_id=VS-007&version=22dfe5ce17)　（版 `22dfe5ce17`）
 
-### VS-008　下書き（出典の照合前）
+### VS-008　出典照合済み・監修待ち
 
 > 大動脈解離の DeBakey 分類では、上行大動脈に内膜の亀裂があり弓部を越えて広がるものを I 型、上行大動脈に限局するものを II 型、下行大動脈に亀裂があるものを III 型とする。III 型のうち腹部大動脈に及ばないものを IIIa、及ぶものを IIIb とする。
 
@@ -95,7 +95,7 @@
 - 出題基準：医学各論 Ⅴ-8-A-④（大動脈解離、a）　コアカリ：PS-02-06-05 (id: JkxnuQw)；TBL-01-00-190 (id: JlvnlvY)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VS-008&card_id=VS-008&version=4d59cfb429)　（版 `4d59cfb429`）
 
-### VS-009　下書き（出典の照合前）
+### VS-009　出典照合済み・監修待ち
 
 > 大動脈解離の病期は、発症から48時間以内を超急性期、2週間以内を急性期、2週間から3か月を亜急性期、3か月を超えるものを慢性期とする。
 
@@ -104,7 +104,7 @@
 - 出題基準：医学各論 Ⅴ-8-A-④（大動脈解離、a）　コアカリ：PS-02-06-05 (id: JkxnuQw)；TBL-01-00-190 (id: JlvnlvY)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VS-009&card_id=VS-009&version=d59afbc609)　（版 `d59afbc609`）
 
-### VS-010　下書き（出典の照合前）
+### VS-010　出典照合済み・監修待ち
 
 > 日本の急性大動脈解離の発生率は人口10万人あたり年約3人と推定されるが、東京の急性大動脈スーパーネットワークのデータでは約10人である。地域の調査では年2.62〜5.2人と幅がある。
 
@@ -114,7 +114,7 @@
 - 出題基準：医学各論 Ⅴ-8-A-④（大動脈解離、a）　コアカリ：PS-02-06-05 (id: JkxnuQw)；TBL-01-00-190 (id: JlvnlvY)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VS-010&card_id=VS-010&version=cd1c949cbf)　（版 `cd1c949cbf`）
 
-### VS-011　下書き（出典の照合前）
+### VS-011　出典照合済み・監修待ち
 
 > 東京都監察医務院の剖検例では、大動脈解離による突然死の61.4%が病院に着く前に死亡しており、病院到着前を含め93%が発症24時間以内に死亡していた。直接の死因の大半は大動脈の破裂で、心タンポナーデが86.6%を占めた。
 
@@ -124,7 +124,7 @@
 - 出題基準：医学各論 Ⅴ-8-A-④（大動脈解離、a）　コアカリ：PS-02-06-05 (id: JkxnuQw)；TBL-01-00-190 (id: JlvnlvY)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VS-011&card_id=VS-011&version=bfc03476fe)　（版 `bfc03476fe`）
 
-### VS-012　下書き（出典の照合前）
+### VS-012　出典照合済み・監修待ち
 
 > 大動脈解離は冬に多く、時刻では午前6時から正午に多い。好発年齢は70歳代である。
 
@@ -133,7 +133,7 @@
 - 出題基準：医学各論 Ⅴ-8-A-④（大動脈解離、a）　コアカリ：PS-02-06-05 (id: JkxnuQw)；TBL-01-00-190 (id: JlvnlvY)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VS-012&card_id=VS-012&version=6bc5c465f6)　（版 `6bc5c465f6`）
 
-### VS-013　下書き（出典の照合前）
+### VS-013　出典照合済み・監修待ち
 
 > 急性大動脈解離の約6%は痛みを伴わず、失神は9〜20%にみられる。38℃を超える発熱は約3分の1にみられる。
 
@@ -144,7 +144,7 @@
 - 出題基準：医学各論 Ⅴ-8-A-④（大動脈解離、a）　コアカリ：PS-02-06-05 (id: JkxnuQw)；TBL-01-00-190 (id: JlvnlvY)；TBL-02-05-021 (id: JlAKpfI)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VS-013&card_id=VS-013&version=920ab80674)　（版 `920ab80674`）
 
-### VS-014　下書き（出典の照合前）
+### VS-014　出典照合済み・監修待ち
 
 > 大動脈解離による臓器の灌流障害（malperfusion）の頻度は、冠動脈3〜7%、脳虚血3〜7%、対麻痺約4%、腸管虚血2〜7%、腎虚血約7%、下肢虚血7〜18%とされる。左右の上肢で20 mmHgを超える血圧差は約半数にみられる。
 
@@ -154,7 +154,7 @@
 - 出題基準：医学各論 Ⅴ-8-A-④（大動脈解離、a）　コアカリ：PS-02-06-05 (id: JkxnuQw)；TBL-01-00-190 (id: JlvnlvY)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VS-014&card_id=VS-014&version=ccc994a893)　（版 `ccc994a893`）
 
-### VS-015　下書き（出典の照合前）
+### VS-015　出典照合済み・監修待ち
 
 > D ダイマーを500 ng/mLで区切ると、急性大動脈解離に対する感度は96.6%、特異度は46.6%と報告されている。ADD-RS が0か1で D ダイマーが500 ng/mL未満なら解離を除外して CT を省略でき、ADD-RS が2か3なら D ダイマーを待たずに CT を行う。
 
@@ -165,7 +165,7 @@
 - 出題基準：医学各論 Ⅴ-8-A-④（大動脈解離、a）　コアカリ：PS-02-06-05 (id: JkxnuQw)；TBL-01-00-190 (id: JlvnlvY)；TBL-02-05-021 (id: JlAKpfI)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VS-015&card_id=VS-015&version=dc97217364)　（版 `dc97217364`）
 
-### VS-016　下書き（出典の照合前）
+### VS-016　出典照合済み・監修待ち
 
 > 胸部単純 X 線写真で、内膜の石灰化と大動脈外縁の距離は通常2〜3 mmで、6 mm以上なら解離を疑う。大動脈解離の約20%は胸部単純 X 線写真に異常がない。
 
@@ -514,7 +514,7 @@
 
 ## 胸腹部大動脈瘤
 
-### VS-047　下書き（出典の照合前）
+### VS-047　出典照合済み・監修待ち
 
 > 胸腹部大動脈瘤は、横隔膜をまたいで胸部下行大動脈から腹部大動脈へ連続する大動脈瘤で、進展範囲により Crawford 分類（extent I〜V）に分類される。
 
@@ -524,7 +524,7 @@
 - 出題基準：医学各論 Ⅴ-8-A-③（胸腹部大動脈瘤、a）　コアカリ：PS-02-06-05 (id: JkxnuQw)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VS-047&card_id=VS-047&version=8fe6d3fb66)　（版 `8fe6d3fb66`）
 
-### VS-048　下書き（出典の照合前）
+### VS-048　出典照合済み・監修待ち
 
 > 無症候性の下行大動脈瘤・胸腹部大動脈瘤では、最大径6.0 cm以上で修復が推奨され、経験豊富な多職種の大動脈センターでは5.5 cmでの修復も妥当とされる（2022年 ACC/AHA ガイドライン）。
 
@@ -534,7 +534,7 @@
 - 出題基準：医学各論 Ⅴ-8-A-③（胸腹部大動脈瘤、a）　コアカリ：PS-02-06-05 (id: JkxnuQw)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VS-048&card_id=VS-048&version=18a2ab4544)　（版 `18a2ab4544`）
 
-### VS-049　下書き（出典の照合前）
+### VS-049　出典照合済み・監修待ち
 
 > 胸腹部大動脈瘤に対する開胸開腹修復の大規模な単施設シリーズ（3,309例）では、30日死亡率4.9%、永続的対麻痺2.9%、腎不全5.7%であり、Crawford 分類の extent II は脊髄障害のリスクが最も高い範囲とされる。
 

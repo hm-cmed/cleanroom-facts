@@ -19,6 +19,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-7401（呼吸音の発生と分類）、SRC-7402（国試の裏づけ）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://doi.wiley.com/10.1002/tdm_license_1.1
+      notes: null
   uncertainty: 3点の分担は次のとおり。換気の化学受容体による調節は主出典 SRC-7400 の本文（中枢化学受容は二酸化炭素から生じる水素イオンへの反応であり、末梢化学受容体である頸動脈体が酸素と二酸化炭素などを感知し、入力が脳幹の回路に集まること）で確認した。呼吸音の発生と副雑音の分類は SRC-7401（肺音の生理と記録・解析を扱うレビュー。分割案で呼吸音の発生機序の節があることが確認されている）による。数値は3点で一致する範囲に限るため、本カードでは分圧などの数値は書いていない。国試の裏づけは第107回午前第19問（必修問題。異常な呼吸音のうち高調性連続性副雑音を問う問題で、正答は笛のような音）であり、問題と正答は厚生労働省公表の原典に基づく資料で特定した。第107回で採点除外等の取扱いが公表された問題は厚生労働省の合格発表によれば午前第2問・第9問・第11問・第83問、午後第4問・第5問・第12問・第22問・第24問・第114問であり、本問（午前第19問）は含まれず、正答の訂正の公表もない。国試は主出典にせず、裏づけの1点としてのみ使う。既存の医学カード（呼吸器の RX 区分など）が担う呼吸機能検査や血液ガスの解釈は本カードでは扱わない。
   curriculum:
     kokushi: 看護師国試R5 人体の構造と機能 大項目10 呼吸器系
@@ -27,12 +33,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/NS3a_nursing_primary.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: HB-004
   domain: HB
   subdomain: 体液量の調節と浮腫の成り立ち
@@ -54,6 +63,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-7404（体液調節の公表テキスト）、SRC-7405（国試の裏づけ）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 3点の分担は次のとおり。浮腫の成り立ち（微小血管の濾過による間質液の生成とリンパ性除去の不均衡）は主出典 SRC-7403 の本文（抄録でも同旨を確認）による。抗利尿ホルモンとレニン・アンジオテンシン・アルドステロン系による調節は SRC-7404（OpenStax Anatomy and Physiology 2e 第26章 26.2 Water Balance の本文で、抗利尿ホルモンの分泌と集合管での水再吸収、アンジオテンシンⅡによるアルドステロン分泌の促進と遠位尿細管でのナトリウム再吸収を確認）による。同テキストの派生資料（LibreTexts 等）は同系統のため点に数えていない。数値は3点で一致する範囲に限るため、本カードでは浸透圧や尿量の数値は書いていない。国試の裏づけは第106回午後第27問（アルドステロンについて正しいものを問う問題で、正答はナトリウムの再吸収を促進する）であり、問題と正答は厚生労働省公表の原典に基づく資料で特定した。第106回で採点除外等の取扱いが公表された問題は厚生労働省の合格発表によれば午前第10問・第15問、午後第31問・第33問・第54問・第72問・第93問・第108問であり、本問（午後第27問）は含まれず、正答の訂正の公表もない。国試は主出典にせず、裏づけの1点としてのみ使う。電解質ごとの調節の細部は既存の医学カード（KF 区分、data/facts/KF.yaml に実在を確認）が担い、本カードでは扱わない。
   curriculum:
     kokushi: 看護師国試R5 人体の構造と機能 大項目8 体液
@@ -62,9 +77,12 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/NS3a_nursing_primary.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）

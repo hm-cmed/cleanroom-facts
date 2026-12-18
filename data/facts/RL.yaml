@@ -19,6 +19,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-6341（WHO カイロプラクティック基礎教育・安全ガイドライン 2005。1895年の Palmer による創始、サブラクセーションへの着目、構造と機能の関係、薬物・手術を用いない保存的な管理）、SRC-6343（Meeker & Haldeman 2002。職能の発展史の概観）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 3点で一致を確認：創始者（D. D. Palmer）と年（1895）は、主出典の教科書、WHO ガイドライン（本文 1.1「the discovery of chiropractic is attributed to D.D. Palmer in 1895」）、Meeker & Haldeman 2002（Ann Intern Med）の3点で一致した。原理（サブラクセーションへの着目、脊柱と神経系の構造―機能関係、手による調整、薬物・手術を用いない）は WHO ガイドライン 1.2 で本文を確認した。本カードは体系の記述であり、サブラクセーションの実在や施術の効果を医学的事実として示すものではない。教科書の版・頁の照合は未実施（未解決事項）。
   curriculum:
     kokushi: あはき国試2026 あん摩マッサージ指圧理論 4-A-a
@@ -54,6 +60,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-6342（WHO オステオパシー教育ベンチマーク 2010。Still による創始、原理3点、体性機能障害と徒手的操作の位置づけを本文で確認）、SRC-6344（Chikly 2005。1874年の提唱）、SRC-6345（A.T. Still University 公式沿革。1874年6月22日の提唱、1892年の学校開設）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 3点で一致を確認：創始者（A. T. Still）と提唱の年（1874）は、主出典の教科書、Chikly 2005（J Am Osteopath Assoc、本文に 1874 年の提唱の記載）、A.T. Still University 公式沿革（1874年6月22日）の3点で一致した。原理3点は WHO ベンチマーク 1.1 の本文で確認した（同文書は創始の学校開設を1892年とする点でも一致）。本カードは体系の記述であり、原理や効果を医学的事実として示すものではない。教科書の版・頁の照合は未実施（未解決事項）。
   curriculum:
     kokushi: あはき国試2026 あん摩マッサージ指圧理論 4-A-b
@@ -89,6 +101,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-6342（WHO オステオパシー訓練ベンチマーク 2010。第3章 Safety issues で、直接法・間接法等の禁忌を本文で確認）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 出典内の位置：カイロプラクティック指針は第2部（安全）第2章（脊椎マニピュレーションの禁忌、絶対禁忌21項目の一覧は p.21）・第3章（疾患群別の禁忌）・第5章（事故と有害反応、重篤な有害事象の部位別の記載）で本文を確認した。オステオパシーのベンチマークは第3章（3.1 直接法の禁忌、3.2 間接法・流体法・バランス法・反射に基づく手技の禁忌、pp.15-17）で本文を確認し、禁忌の根拠が乏しい旨の断り書きは同章の冒頭（p.15）にある。原理と創始者は RL-001・RL-002 が担い、本カードは安全と禁忌に限る。有害事象の発生率は、両文書とも本カードで使える形の数値を示していないため、数値は書いていない。
   curriculum:
     kokushi: あはき国試2026 あん摩マッサージ指圧理論 4-A 関連手技療法
@@ -124,6 +142,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-7923（Wang ら 2008。無作為化比較試験の系統的レビュー。適格な5試験中、有意な治療効果は1件のみで、多発性硬化症の尿路症状を除き特異的な効果の根拠はなく、日常的な提供は勧められないとする結論を抄録で確認）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 出典内の位置：Maturitas 2011;68(2):116-120 の抄録（23試験、質の高い試験で否定的9件・肯定的5件、結論文）。数値と結論は PubMed の抄録の記載と一致する。結論の確かさ：2件の系統的レビュー（2008年・2011年）が同じ方向の結論（効果は説得力をもって示されていない）を示しているため、知見の整理としては安定しているが、これは「効果がないことの証明」ではなく、質の高い試験で一貫した効果が示されていないという意味である。2011年以降の個別領域のレビュー（がん患者の症状など）は本カードでは扱っていない。体系の記述（反射区の対応関係、手技の種類と進め方）は、編者の異なる教科書2点の本文と国試の問題と正答で3点を組む計画だったが、本パートでは教科書本文を読めなかったため書いていない（§3・§4 参照）。国試の問題と正答は効果の根拠には使っていない。
   curriculum:
     kokushi: あはき国試2026 あん摩マッサージ指圧理論 4-A 関連手技療法
@@ -132,12 +156,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/AM3_anma_massage_shiatsu.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: RL-006
   domain: RL
   subdomain: タイ古式マッサージの臨床研究の知見
@@ -159,6 +186,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 出典内の位置：Complement Ther Clin Pract 2015;21(1):26-32 の抄録（Results と Summary）。数値（対照試験6件、痛みの軽減25〜80%、最長15週）は PubMed の抄録の記載と一致する。結論の確かさ：収載研究は6件のみで、痛みの軽減はいずれも施術前後の比較を中心とする報告であり、対照条件との比較で長期効果が確かめられたわけではない（著者ら自身が追加研究の必要性を明記）。そのため主張文では「示唆する段階」と明記した。本カードには裏づけ（corroboration）を付けていない。単一の系統的レビューに基づく知見である点は未解決事項（§4）にも記した。体系の記述は、WHO の伝統医学関係文書でタイ式マッサージの位置づけを本文確認できなかったこと、教科書本文を読めなかったことから書いていない（§3・§4 参照）。対象は慢性疼痛に限られ、急性疼痛や他の症状への当てはめはこのレビューでは検討されていない。
   curriculum:
     kokushi: あはき国試2026 あん摩マッサージ指圧理論 4-A 関連手技療法
@@ -167,12 +200,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/AM3_anma_massage_shiatsu.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: RL-003
   domain: RL
   subdomain: その他の関連手技療法
@@ -194,6 +230,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: SRC-8445（Gorgos et al. 2014。Maitland のグレード定義と用途を本文で確認。主出典とは独立の研究グループ）、SRC-8446（Embong et al. 2015。足の反射区と身体各部の対応を本文で確認）、SRC-8447（Abrams 1911。棘突起への叩打による反射と、著書への脚注を本文で確認した提唱者本人の論文）、SRC-8448（JAMA 1922。米国医師会による Abrams の人物と体系の記録）、SRC-6349（Ernst 2009。足の反射区の考えを序文で確認）、SRC-7923（Wang et al. 2008。足の特定部位への圧と内臓の対応を序文で確認）、SRC-8454（国家試験 第32回問題154。スポンディロセラピーは脊髄反射療法）、SRC-6307（国家試験 第16回問題145。関節モビリゼーションは関節運動の回復）、SRC-6308（国家試験 第18回問題144。足の反射帯療法）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 3点の内訳：スポンディロセラピーは、国家試験（SRC-8454 第32回問題154）、論文2点（SRC-8447 Abrams 本人の原著論文 1911年。棘突起への叩打と反射、1910年の著書への言及を確認。SRC-8448 JAMA 1922年。提唱者が米国の医師であること、反射を誘発して診断・治療するという体系の定義、1910年の著書を確認）の3点。関節モビリゼーションは、論文2点（SRC-8444、SRC-8445。いずれも本文でグレードI〜IVの定義と、低いグレードは痛みの軽減・高いグレードは可動域の改善という用途を確認）と国家試験（SRC-6307 第16回問題145）の3点。足の反射療法は、論文3点（SRC-8446、SRC-6349、SRC-7923。いずれも足の反射区と身体各部の対応を確認）と国家試験（SRC-6308 第18回問題144）の3点（論文だけでも3点）。元のカードにあった次の部分は主張から外した：関節モビリゼーションの「持続的な伸張を加える」という定義（確かめた論文は振動運動としての記述が中心で、持続伸張の定義文は確認できなかった。高いグレードの伸張効果の範囲で書いた）、足の反射療法の「身体を縦の10のゾーンに分ける」という考えと Fitzgerald（1917年）・Ingham の系譜（SRC-8446 の1点のみで、年代は同論文の本文にも明示がない）。本カードは3体系の記述であり、いずれの効果も主張しない。SRC-8447 は提唱者本人の論文であり、独立した裏づけとしての扱いは登録側の判断に委ねる。
   curriculum:
     kokushi: あはき国試2026 あん摩マッサージ指圧理論 4-A-c・d・e
@@ -202,9 +244,12 @@
     created: '2026-12-08'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-08'
     by: claude-code
     change: 取り込み：raw/HOLD1b_anma_ingest.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）

@@ -19,6 +19,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（作り手の調査バッチ12 2026-11-11）：National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK). Definition & Facts for Gallstones（米国政府資料）（https://www.niddk.nih.gov/health-information/digestive-diseases/gallstones/definition-facts）。裏づける部分：胆石は米国の人口の10〜15%にみられ、大半は無症状（silent gallstones）のままで治療を要しないという骨格。数値の照合：有病率「約10%」は NIDDK の10〜15%の範囲内。有症状化率「5〜10年で約40%（年1〜3%）」は NIDDK に記載がなく裏づけられない（両値記録）。胆石症GL2021の「10年で10〜20%」（BP-054）との食い違いは既存の申し送り事項
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: GLが引用した研究の値（二次資料経由）。日本の報告では有症状化率に15.5〜51%と幅がある。同GLは急性胆管炎0.3〜1.6%、急性胆嚢炎3.8〜12%という値も挙げるが、分母（全胆石保有者か有症状化例か）が本文から読み取れないため主張文に入れていない。胆石症GL 2021の値（10年で10〜20%）と食い違うため、人間が原典で確認する
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-299 (id: Jlvnl5M)；TBL-01-00-300 (id: Jlvnl5U)；TBL-01-00-301 (id: Jlvnl5Y)'
@@ -57,6 +63,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: GLが引用した研究の値（二次資料経由）
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-301 (id: Jlvnl5Y)；TBL-01-00-300 (id: Jlvnl5U)'
@@ -92,6 +104,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-301 (id: Jlvnl5Y)；TBL-02-07-023 (id: JlAKpks)'
@@ -127,6 +145,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（作り手の調査バッチ12 2026-11-11）：Sperna Weiland CJ, Busch CBE, Bhalla A, et al. Performance of diagnostic tools for acute cholangitis in patients with suspected biliary obstruction. J Hepatobiliary Pancreat Sci. 2022.（Europe PMC の license 表示（cc by））。裏づける部分：オランダの全国前向きコホート（胆道閉塞疑い794例）で Charcot 三徴の感度46%（95%CI 38〜56）。三徴がそろわない例が多いことの裏づけになる。数値の照合：カードの「50〜70%にしかそろわない」とは指標（感度 vs そろい率）と母集団が異なる別の値であり、両値を記録する。Murphy徴候の感度50〜70%・特異度79〜96%は自由な出典で確認できなかった
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: GLが引用した研究の値（二次資料経由）
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-301 (id: Jlvnl5Y)；TBL-01-00-300 (id: Jlvnl5U)；TBL-02-07-017 (id: JlAKpkM)；TBL-02-07-023 (id: JlAKpks)'
@@ -165,6 +189,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 各重症度の具体的な判定項目と閾値（TG18の表）は今回の取得範囲になく未確認
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-301 (id: Jlvnl5Y)；TBL-02-07-033 (id: JlAKplQ)'
@@ -200,6 +230,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 重症度の判定項目の閾値（TG18の表）は今回未確認
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-300 (id: Jlvnl5U)'
@@ -235,6 +271,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-293 (id: Jlvnl7Q)'
@@ -270,6 +312,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-293 (id: Jlvnl7Q)；TBL-02-07-023 (id: JlAKpks)'
@@ -304,6 +352,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-293 (id: Jlvnl7Q)；TBL-02-07-029 (id: JlAKplA)'
@@ -338,6 +392,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-293 (id: Jlvnl7Q)'
@@ -373,6 +433,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: ganjoho.jp の利用規約は人間が確認する
   curriculum:
     core_curriculum: 'PS-03-04-14 (id: JkxnuYE)；TBL-01-00-651 (id: Jlvnmc4)'
@@ -408,6 +474,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: ganjoho.jp の利用規約は人間が確認する
   curriculum:
     core_curriculum: 'PS-03-04-14 (id: JkxnuYE)；TBL-01-00-651 (id: Jlvnmc4)'
@@ -443,6 +515,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（作り手の調査バッチ12 2026-11-11）：Leppäniemi A, Tolonen M, Tarasconi A, et al. 2019 WSES guidelines for the management of severe acute pancreatitis. World J Emerg Surg. 2019;14:27.（Europe PMC の license 表示（cc by））。裏づける部分：WSES 全文：診断には (i) 疾患に一致する腹痛、(ii) 血中アミラーゼ/リパーゼが基準値上限の3倍を超える、(iii) 画像上の特徴的所見、の3つのうち2つ以上を要する（改訂アトランタ分類）。「3項目のうち2項目」という診断の組み立ては日本の診断基準と一致する。数値の照合：相違を両記録：日本の基準は膵酵素の「上昇」に3倍の閾値がなく、他の膵疾患と急性腹症の除外および慢性膵炎の急性増悪の包含を含む（WSES/アトランタにはない要素）。主張は変えていない
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-305 (id: Jlvnl7k)；TBL-02-07-017 (id: JlAKpkM)'
@@ -481,6 +559,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-305 (id: Jlvnl7k)'
@@ -516,6 +600,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-305 (id: Jlvnl7k)；TBL-02-07-029 (id: JlAKplA)'
@@ -551,6 +641,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-305 (id: Jlvnl7k)；TBL-02-07-029 (id: JlAKplA)'
@@ -586,6 +682,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（作り手の調査バッチ12 2026-11-11）：Leppäniemi A, et al. 2019 WSES guidelines for the management of severe acute pancreatitis. World J Emerg Surg. 2019;14:27.（Europe PMC の license 表示（cc by））。裏づける部分：WSES 全文：早期輸液蘇生が適応で等張晶質液が望ましい（グレード1B）。血行動態の頻回な再評価に基づいて投与し、過剰輸液は有害。乳酸リンゲルは抗炎症作用の可能性はあるが生理食塩液に対する優位の RCT 根拠は弱い。数値の照合：数値なし
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-305 (id: Jlvnl7k)'
@@ -624,6 +726,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（作り手の調査バッチ12 2026-11-11）：Leppäniemi A, et al. 2019 WSES guidelines for the management of severe acute pancreatitis. World J Emerg Surg. 2019;14:27.（Europe PMC の license 表示（cc by））。裏づける部分：WSES 全文：「ルーチンの予防的抗菌薬は急性膵炎の全患者にはもはや推奨されない（グレード1A）」。予防的投与で予後・感染性合併症の改善が証明されていないという議論の要約もカード後半と整合する。数値の照合：数値なし
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-305 (id: Jlvnl7k)'
@@ -662,6 +770,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（作り手の調査バッチ12 2026-11-11）：Leppäniemi A, et al. 2019 WSES guidelines for the management of severe acute pancreatitis. World J Emerg Surg. 2019;14:27.（Europe PMC の license 表示（cc by））。裏づける部分：WSES 全文：「経腸栄養は腸管機能不全と感染性合併症の予防のために推奨される（グレード1A）」。経静脈栄養は避けるべきとされる。数値の照合：「入院後48時間以内に少量からでも開始」という開始時点と量の具体は日本のガイドラインの文面であり、WSES のステートメントにはない（方向性のみ裏づけ）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-305 (id: Jlvnl7k)；TBL-02-07-032 (id: JlAKplM)'
@@ -700,6 +814,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（作り手の調査バッチ12 2026-11-11）：Leppäniemi A, et al. 2019 WSES guidelines for the management of severe acute pancreatitis. World J Emerg Surg. 2019;14:27.（Europe PMC の license 表示（cc by））。裏づける部分：WSES 全文のステートメント：急性胆石性膵炎に胆管炎を合併する場合は ERCP の適応（グレード1B）、総胆管閉塞がある場合は適応（グレード2B）、ルーチンの ERCP は適応でない（グレード1A）。数値の照合：数値なし
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-305 (id: Jlvnl7k)；TBL-01-00-299 (id: Jlvnl5M)；TBL-02-07-033 (id: JlAKplQ)'
@@ -738,6 +858,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（作り手の調査バッチ12 2026-11-11）：Leppäniemi A, et al. 2019 WSES guidelines for the management of severe acute pancreatitis. World J Emerg Surg. 2019;14:27.（Europe PMC の license 表示（cc by））。裏づける部分：WSES 全文：軽症の急性胆石性膵炎では入院中の胆嚢摘出術を推奨（グレード1A）。膵周囲液体貯留を伴う場合は、貯留が消退するまで胆嚢摘出を延期する。数値の照合：重症例の「発症から4〜6週以降」という週数は WSES に明示がなく（延期の原則のみ）、裏づけの対象外
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-305 (id: Jlvnl7k)；TBL-01-00-299 (id: Jlvnl5M)'
@@ -776,6 +902,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（作り手の調査バッチ12 2026-11-11）：Leppäniemi A, et al. 2019 WSES guidelines for the management of severe acute pancreatitis. World J Emerg Surg. 2019;14:27.（Europe PMC の license 表示（cc by））。裏づける部分：WSES 全文：状態が悪化する感染性壊死では経皮的または内視鏡的ドレナージから始めるステップアップ・アプローチが適応。手術介入を発症後4週を超えて延期すると死亡率が低い（グレード2B）。被包化した壊死（WON）への介入が前提とされる。数値の照合：4週：WSES の「発症後4週超への延期」と整合（カードの「通常は発症4週以降」と対応）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-305 (id: Jlvnl7k)；TBL-02-07-033 (id: JlAKplQ)'
@@ -814,6 +946,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: GLが引用した全国調査の値（二次資料経由）
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-305 (id: Jlvnl7k)'
@@ -849,6 +987,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: バンドル遵守で致命率が下がったという全国調査の値は二次資料経由
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-305 (id: Jlvnl7k)'
@@ -877,13 +1021,19 @@
     source_ref: SRC-088
     source: 日本消化器病学会. Evidence-based clinical practice guidelines for chronic pancreatitis 2021. J Gastroenterol 2022（著者・巻・頁はCrossrefで確定）
     doi: 10.1007/s00535-022-01911-6
-    pmid: null
+    pmid: '35994093'
     pmcid: PMC9522716
     url: https://link.springer.com/article/10.1007/s00535-022-01911-6
     source_license: CC BY 4.0
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0
+      notes: null
   uncertainty: 感度・特異度はGLが引用したメタ解析の値（二次資料経由）
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-306 (id: Jlvnl7o)；TBL-02-07-029 (id: JlAKplA)'
@@ -892,7 +1042,7 @@
     created: '2026-10-13'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-14'
@@ -901,6 +1051,12 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-088 の区分の訂正にあわせて provenance.source_class を UNKNOWN から OPEN にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 35994093 に設定（DOI 10.1007/s00535-022-01911-6 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: BP-026
   domain: BP
   subdomain: 慢性膵炎
@@ -915,13 +1071,19 @@
     source_ref: SRC-088
     source: 日本消化器病学会. Evidence-based clinical practice guidelines for chronic pancreatitis 2021. J Gastroenterol 2022（著者・巻・頁はCrossrefで確定）
     doi: 10.1007/s00535-022-01911-6
-    pmid: null
+    pmid: '35994093'
     pmcid: PMC9522716
     url: https://link.springer.com/article/10.1007/s00535-022-01911-6
     source_license: CC BY 4.0
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0
+      notes: null
   uncertainty: 早期慢性膵炎の診断項目の詳細はGL本文で確認が必要
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-306 (id: Jlvnl7o)'
@@ -930,7 +1092,7 @@
     created: '2026-10-13'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-14'
@@ -939,6 +1101,12 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-088 の区分の訂正にあわせて provenance.source_class を UNKNOWN から OPEN にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 35994093 に設定（DOI 10.1007/s00535-022-01911-6 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: BP-027
   domain: BP
   subdomain: 慢性膵炎
@@ -953,13 +1121,19 @@
     source_ref: SRC-088
     source: 日本消化器病学会. Evidence-based clinical practice guidelines for chronic pancreatitis 2021. J Gastroenterol 2022（著者・巻・頁はCrossrefで確定）
     doi: 10.1007/s00535-022-01911-6
-    pmid: null
+    pmid: '35994093'
     pmcid: PMC9522716
     url: https://link.springer.com/article/10.1007/s00535-022-01911-6
     source_license: CC BY 4.0
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0
+      notes: null
   uncertainty: GLが引用した研究の値（二次資料経由）
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-306 (id: Jlvnl7o)'
@@ -968,7 +1142,7 @@
     created: '2026-10-13'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-14'
@@ -977,6 +1151,12 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-088 の区分の訂正にあわせて provenance.source_class を UNKNOWN から OPEN にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 35994093 に設定（DOI 10.1007/s00535-022-01911-6 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: BP-028
   domain: BP
   subdomain: 慢性膵炎
@@ -991,13 +1171,19 @@
     source_ref: SRC-088
     source: 日本消化器病学会. Evidence-based clinical practice guidelines for chronic pancreatitis 2021. J Gastroenterol 2022（著者・巻・頁はCrossrefで確定）
     doi: 10.1007/s00535-022-01911-6
-    pmid: null
+    pmid: '35994093'
     pmcid: PMC9522716
     url: https://link.springer.com/article/10.1007/s00535-022-01911-6
     source_license: CC BY 4.0
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0
+      notes: null
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-306 (id: Jlvnl7o)'
@@ -1006,7 +1192,7 @@
     created: '2026-10-13'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-14'
@@ -1015,6 +1201,12 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-088 の区分の訂正にあわせて provenance.source_class を UNKNOWN から OPEN にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 35994093 に設定（DOI 10.1007/s00535-022-01911-6 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: BP-029
   domain: BP
   subdomain: 慢性膵炎
@@ -1029,13 +1221,19 @@
     source_ref: SRC-088
     source: 日本消化器病学会. Evidence-based clinical practice guidelines for chronic pancreatitis 2021. J Gastroenterol 2022（著者・巻・頁はCrossrefで確定）
     doi: 10.1007/s00535-022-01911-6
-    pmid: null
+    pmid: '35994093'
     pmcid: PMC9522716
     url: https://link.springer.com/article/10.1007/s00535-022-01911-6
     source_license: CC BY 4.0
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0
+      notes: null
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-306 (id: Jlvnl7o)；TBL-02-07-017 (id: JlAKpkM)'
@@ -1044,7 +1242,7 @@
     created: '2026-10-13'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-14'
@@ -1053,6 +1251,12 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-088 の区分の訂正にあわせて provenance.source_class を UNKNOWN から OPEN にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 35994093 に設定（DOI 10.1007/s00535-022-01911-6 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: BP-030
   domain: BP
   subdomain: 慢性膵炎
@@ -1067,13 +1271,19 @@
     source_ref: SRC-088
     source: 日本消化器病学会. Evidence-based clinical practice guidelines for chronic pancreatitis 2021. J Gastroenterol 2022（著者・巻・頁はCrossrefで確定）
     doi: 10.1007/s00535-022-01911-6
-    pmid: null
+    pmid: '35994093'
     pmcid: PMC9522716
     url: https://link.springer.com/article/10.1007/s00535-022-01911-6
     source_license: CC BY 4.0
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0
+      notes: null
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-306 (id: Jlvnl7o)；TBL-02-07-009 (id: JlAKpjw)'
@@ -1082,7 +1292,7 @@
     created: '2026-10-13'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-14'
@@ -1091,6 +1301,12 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-088 の区分の訂正にあわせて provenance.source_class を UNKNOWN から OPEN にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 35994093 に設定（DOI 10.1007/s00535-022-01911-6 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: BP-031
   domain: BP
   subdomain: 慢性膵炎
@@ -1105,13 +1321,19 @@
     source_ref: SRC-088
     source: 日本消化器病学会. Evidence-based clinical practice guidelines for chronic pancreatitis 2021. J Gastroenterol 2022（著者・巻・頁はCrossrefで確定）
     doi: 10.1007/s00535-022-01911-6
-    pmid: null
+    pmid: '35994093'
     pmcid: PMC9522716
     url: https://link.springer.com/article/10.1007/s00535-022-01911-6
     source_license: CC BY 4.0
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0
+      notes: null
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-306 (id: Jlvnl7o)'
@@ -1120,7 +1342,7 @@
     created: '2026-10-13'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-14'
@@ -1129,6 +1351,12 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-088 の区分の訂正にあわせて provenance.source_class を UNKNOWN から OPEN にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 35994093 に設定（DOI 10.1007/s00535-022-01911-6 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: BP-032
   domain: BP
   subdomain: 慢性膵炎
@@ -1143,13 +1371,19 @@
     source_ref: SRC-088
     source: 日本消化器病学会. Evidence-based clinical practice guidelines for chronic pancreatitis 2021. J Gastroenterol 2022（著者・巻・頁はCrossrefで確定）
     doi: 10.1007/s00535-022-01911-6
-    pmid: null
+    pmid: '35994093'
     pmcid: PMC9522716
     url: https://link.springer.com/article/10.1007/s00535-022-01911-6
     source_license: CC BY 4.0
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0
+      notes: null
   uncertainty: 使用率はGLが引用した調査の値（二次資料経由）
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-306 (id: Jlvnl7o)'
@@ -1158,7 +1392,7 @@
     created: '2026-10-13'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-14'
@@ -1167,6 +1401,12 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-088 の区分の訂正にあわせて provenance.source_class を UNKNOWN から OPEN にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 35994093 に設定（DOI 10.1007/s00535-022-01911-6 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: BP-033
   domain: BP
   subdomain: 慢性膵炎
@@ -1181,13 +1421,19 @@
     source_ref: SRC-088
     source: 日本消化器病学会. Evidence-based clinical practice guidelines for chronic pancreatitis 2021. J Gastroenterol 2022（著者・巻・頁はCrossrefで確定）
     doi: 10.1007/s00535-022-01911-6
-    pmid: null
+    pmid: '35994093'
     pmcid: PMC9522716
     url: https://link.springer.com/article/10.1007/s00535-022-01911-6
     source_license: CC BY 4.0
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0
+      notes: null
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-306 (id: Jlvnl7o)；TBL-02-07-033 (id: JlAKplQ)'
@@ -1196,7 +1442,7 @@
     created: '2026-10-13'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-14'
@@ -1205,6 +1451,12 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-088 の区分の訂正にあわせて provenance.source_class を UNKNOWN から OPEN にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 35994093 に設定（DOI 10.1007/s00535-022-01911-6 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: BP-034
   domain: BP
   subdomain: 慢性膵炎
@@ -1219,13 +1471,19 @@
     source_ref: SRC-088
     source: 日本消化器病学会. Evidence-based clinical practice guidelines for chronic pancreatitis 2021. J Gastroenterol 2022（著者・巻・頁はCrossrefで確定）
     doi: 10.1007/s00535-022-01911-6
-    pmid: null
+    pmid: '35994093'
     pmcid: PMC9522716
     url: https://link.springer.com/article/10.1007/s00535-022-01911-6
     source_license: CC BY 4.0
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0
+      notes: null
   uncertainty: GLが引用した研究の値（二次資料経由）
   curriculum:
     core_curriculum: 'PS-03-04-14 (id: JkxnuYE)；TBL-01-00-306 (id: Jlvnl7o)；TBL-01-00-655 (id: JlvnmdQ)'
@@ -1234,7 +1492,7 @@
     created: '2026-10-13'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-14'
@@ -1243,6 +1501,12 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-088 の区分の訂正にあわせて provenance.source_class を UNKNOWN から OPEN にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 35994093 に設定（DOI 10.1007/s00535-022-01911-6 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: BP-035
   domain: BP
   subdomain: 自己免疫性膵炎・IgG4関連疾患
@@ -1263,6 +1527,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-307 (id: Jlvnl7w)'
@@ -1298,6 +1568,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-307 (id: Jlvnl7w)；TBL-02-07-031 (id: JlAKplI)'
@@ -1332,6 +1608,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-307 (id: Jlvnl7w)；TBL-02-07-031 (id: JlAKplI)'
@@ -1366,6 +1648,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-307 (id: Jlvnl7w)'
@@ -1394,13 +1682,19 @@
     source_ref: SRC-089
     source: 'Okusaka T, et al. Clinical Practice Guidelines for Pancreatic Cancer 2022 from the Japan Pancreas Society: a synopsis. Int J Clin Oncol 2023;28:493-511'
     doi: 10.1007/s10147-023-02317-x
-    pmid: null
+    pmid: '36920680'
     pmcid: PMC10066137
     url: https://link.springer.com/10.1007/s10147-023-02317-x
     source_license: CC BY 4.0
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0
+      notes: null
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-03-04-14 (id: JkxnuYE)；TBL-01-00-655 (id: JlvnmdQ)'
@@ -1409,7 +1703,7 @@
     created: '2026-10-13'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-14'
@@ -1418,6 +1712,12 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-089 の区分の訂正にあわせて provenance.source_class を UNKNOWN から OPEN にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 36920680 に設定（DOI 10.1007/s10147-023-02317-x から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: BP-040
   domain: BP
   subdomain: 膵癌
@@ -1432,13 +1732,19 @@
     source_ref: SRC-089
     source: 'Okusaka T, et al. Clinical Practice Guidelines for Pancreatic Cancer 2022 from the Japan Pancreas Society: a synopsis. Int J Clin Oncol 2023;28:493-511'
     doi: 10.1007/s10147-023-02317-x
-    pmid: null
+    pmid: '36920680'
     pmcid: PMC10066137
     url: https://link.springer.com/10.1007/s10147-023-02317-x
     source_license: CC BY 4.0
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0
+      notes: null
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-03-04-14 (id: JkxnuYE)；TBL-01-00-655 (id: JlvnmdQ)；TBL-02-07-029 (id: JlAKplA)；TBL-02-07-031 (id: JlAKplI)'
@@ -1447,7 +1753,7 @@
     created: '2026-10-13'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-14'
@@ -1456,6 +1762,12 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-089 の区分の訂正にあわせて provenance.source_class を UNKNOWN から OPEN にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 36920680 に設定（DOI 10.1007/s10147-023-02317-x から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: BP-041
   domain: BP
   subdomain: 膵癌
@@ -1470,13 +1782,19 @@
     source_ref: SRC-089
     source: 'Okusaka T, et al. Clinical Practice Guidelines for Pancreatic Cancer 2022 from the Japan Pancreas Society: a synopsis. Int J Clin Oncol 2023;28:493-511'
     doi: 10.1007/s10147-023-02317-x
-    pmid: null
+    pmid: '36920680'
     pmcid: PMC10066137
     url: https://link.springer.com/10.1007/s10147-023-02317-x
     source_license: CC BY 4.0
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0
+      notes: null
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-03-04-14 (id: JkxnuYE)；TBL-01-00-655 (id: JlvnmdQ)'
@@ -1485,7 +1803,7 @@
     created: '2026-10-13'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-14'
@@ -1494,6 +1812,12 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-089 の区分の訂正にあわせて provenance.source_class を UNKNOWN から OPEN にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 36920680 に設定（DOI 10.1007/s10147-023-02317-x から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: BP-042
   domain: BP
   subdomain: 膵癌
@@ -1508,13 +1832,19 @@
     source_ref: SRC-089
     source: 'Okusaka T, et al. Clinical Practice Guidelines for Pancreatic Cancer 2022 from the Japan Pancreas Society: a synopsis. Int J Clin Oncol 2023;28:493-511'
     doi: 10.1007/s10147-023-02317-x
-    pmid: null
+    pmid: '36920680'
     pmcid: PMC10066137
     url: https://link.springer.com/10.1007/s10147-023-02317-x
     source_license: CC BY 4.0
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0
+      notes: null
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-03-04-14 (id: JkxnuYE)；TBL-01-00-655 (id: JlvnmdQ)'
@@ -1523,7 +1853,7 @@
     created: '2026-10-13'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-14'
@@ -1532,6 +1862,12 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-089 の区分の訂正にあわせて provenance.source_class を UNKNOWN から OPEN にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 36920680 に設定（DOI 10.1007/s10147-023-02317-x から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: BP-043
   domain: BP
   subdomain: 膵癌
@@ -1546,13 +1882,19 @@
     source_ref: SRC-089
     source: 'Okusaka T, et al. Clinical Practice Guidelines for Pancreatic Cancer 2022 from the Japan Pancreas Society: a synopsis. Int J Clin Oncol 2023;28:493-511'
     doi: 10.1007/s10147-023-02317-x
-    pmid: null
+    pmid: '36920680'
     pmcid: PMC10066137
     url: https://link.springer.com/10.1007/s10147-023-02317-x
     source_license: CC BY 4.0
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0
+      notes: null
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-03-04-14 (id: JkxnuYE)；TBL-01-00-655 (id: JlvnmdQ)'
@@ -1561,7 +1903,7 @@
     created: '2026-10-13'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-14'
@@ -1570,6 +1912,12 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-089 の区分の訂正にあわせて provenance.source_class を UNKNOWN から OPEN にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 36920680 に設定（DOI 10.1007/s10147-023-02317-x から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: BP-044
   domain: BP
   subdomain: 膵癌
@@ -1584,13 +1932,19 @@
     source_ref: SRC-089
     source: 'Okusaka T, et al. Clinical Practice Guidelines for Pancreatic Cancer 2022 from the Japan Pancreas Society: a synopsis. Int J Clin Oncol 2023;28:493-511'
     doi: 10.1007/s10147-023-02317-x
-    pmid: null
+    pmid: '36920680'
     pmcid: PMC10066137
     url: https://link.springer.com/10.1007/s10147-023-02317-x
     source_license: CC BY 4.0
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0
+      notes: null
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-03-04-14 (id: JkxnuYE)；TBL-01-00-655 (id: JlvnmdQ)'
@@ -1599,7 +1953,7 @@
     created: '2026-10-13'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-14'
@@ -1608,6 +1962,12 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-089 の区分の訂正にあわせて provenance.source_class を UNKNOWN から OPEN にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 36920680 に設定（DOI 10.1007/s10147-023-02317-x から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: BP-045
   domain: BP
   subdomain: 膵癌
@@ -1629,6 +1989,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: ganjoho.jp の利用規約は人間が確認する
   curriculum:
     core_curriculum: 'PS-03-04-14 (id: JkxnuYE)；TBL-01-00-655 (id: JlvnmdQ)'
@@ -1664,6 +2030,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: ganjoho.jp の利用規約は人間が確認する
   curriculum:
     core_curriculum: 'PS-03-04-14 (id: JkxnuYE)；TBL-01-00-655 (id: JlvnmdQ)'
@@ -1699,6 +2071,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: 抄録のみ参照。high-risk stigmata・worrisome featuresの具体的な項目は未取得
   curriculum:
     core_curriculum: 'PS-03-04-14 (id: JkxnuYE)；TBL-01-00-654 (id: JlvnmdM)'
@@ -1707,7 +2085,7 @@
     created: '2026-10-13'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-14'
@@ -1719,6 +2097,9 @@
   - date: '2026-11-23'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（SRC-096 と同じ）。作り手（Muse）の照合（reports/id_check_20261123b_muse.md、2026-11-23）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: BP-048
   domain: BP
   subdomain: 膵神経内分泌腫瘍
@@ -1740,6 +2121,12 @@
     legal_basis: B
     source_class: GOV_US
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 米国のデータ。日本の頻度や機能性・非機能性の割合は今回は確認していない
   curriculum:
     core_curriculum: 'PS-03-04-14 (id: JkxnuYE)；TBL-01-00-653 (id: JlvnmdE)'
@@ -1775,6 +2162,12 @@
     legal_basis: B
     source_class: GOV_US
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-03-04-14 (id: JkxnuYE)；TBL-01-00-653 (id: JlvnmdE)'
@@ -1813,6 +2206,12 @@
     legal_basis: B
     source_class: GOV_US
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-03-04-14 (id: JkxnuYE)；TBL-01-00-653 (id: JlvnmdE)；TBL-01-00-672 (id: Jlvnme4)'
@@ -1851,6 +2250,12 @@
     legal_basis: B
     source_class: GOV_US
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-03-04-14 (id: JkxnuYE)；TBL-01-00-653 (id: JlvnmdE)'
@@ -1889,6 +2294,12 @@
     legal_basis: B
     source_class: GOV_US
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-03-04-14 (id: JkxnuYE)；TBL-01-00-653 (id: JlvnmdE)；TBL-01-00-672 (id: Jlvnme4)'
@@ -1920,13 +2331,19 @@
     source_ref: SRC-097
     source: Fujita N, et al. Evidence-based clinical practice guidelines for cholelithiasis 2021. J Gastroenterol 2023;58:801-833
     doi: 10.1007/s00535-023-02014-6
-    pmid: null
+    pmid: '37452855'
     pmcid: PMC10423145
     url: https://link.springer.com/article/10.1007/s00535-023-02014-6
     source_license: CC BY 4.0
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0
+      notes: null
   uncertainty: GL本文のBQ1-2の要旨。石の種類別の頻度は今回未取得
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-299 (id: Jlvnl5M)'
@@ -1935,7 +2352,7 @@
     created: '2026-10-13'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-14'
@@ -1944,6 +2361,12 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-097 の区分の訂正にあわせて provenance.source_class を UNKNOWN から OPEN にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 37452855 に設定（DOI 10.1007/s00535-023-02014-6 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: BP-054
   domain: BP
   subdomain: 胆石症
@@ -1958,13 +2381,19 @@
     source_ref: SRC-097
     source: Fujita N, et al. Evidence-based clinical practice guidelines for cholelithiasis 2021. J Gastroenterol 2023;58:801-833
     doi: 10.1007/s00535-023-02014-6
-    pmid: null
+    pmid: '37452855'
     pmcid: PMC10423145
     url: https://link.springer.com/article/10.1007/s00535-023-02014-6
     source_license: CC BY 4.0
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0
+      notes: null
   uncertainty: GLが引用した研究の値（二次資料経由）。BP-001の値と食い違うため、人間が原典で確認する
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-299 (id: Jlvnl5M)'
@@ -1973,7 +2402,7 @@
     created: '2026-10-13'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-14'
@@ -1982,6 +2411,12 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-097 の区分の訂正にあわせて provenance.source_class を UNKNOWN から OPEN にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 37452855 に設定（DOI 10.1007/s00535-023-02014-6 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: BP-055
   domain: BP
   subdomain: 胆石症
@@ -1996,13 +2431,19 @@
     source_ref: SRC-097
     source: Fujita N, et al. Evidence-based clinical practice guidelines for cholelithiasis 2021. J Gastroenterol 2023;58:801-833
     doi: 10.1007/s00535-023-02014-6
-    pmid: null
+    pmid: '37452855'
     pmcid: PMC10423145
     url: https://link.springer.com/article/10.1007/s00535-023-02014-6
     source_license: CC BY 4.0
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0
+      notes: null
   uncertainty: GLが引用した研究の値（二次資料経由）。観察期間はGL本文で確認する
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-299 (id: Jlvnl5M)；TBL-01-00-300 (id: Jlvnl5U)；TBL-01-00-305 (id: Jlvnl7k)'
@@ -2011,7 +2452,7 @@
     created: '2026-10-13'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-14'
@@ -2020,6 +2461,12 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-097 の区分の訂正にあわせて provenance.source_class を UNKNOWN から OPEN にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 37452855 に設定（DOI 10.1007/s00535-023-02014-6 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: BP-056
   domain: BP
   subdomain: 胆石症
@@ -2034,13 +2481,19 @@
     source_ref: SRC-097
     source: Fujita N, et al. Evidence-based clinical practice guidelines for cholelithiasis 2021. J Gastroenterol 2023;58:801-833
     doi: 10.1007/s00535-023-02014-6
-    pmid: null
+    pmid: '37452855'
     pmcid: PMC10423145
     url: https://link.springer.com/article/10.1007/s00535-023-02014-6
     source_license: CC BY 4.0
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0
+      notes: null
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-299 (id: Jlvnl5M)；TBL-01-00-651 (id: Jlvnmc4)'
@@ -2049,7 +2502,7 @@
     created: '2026-10-13'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-14'
@@ -2058,6 +2511,12 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-097 の区分の訂正にあわせて provenance.source_class を UNKNOWN から OPEN にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 37452855 に設定（DOI 10.1007/s00535-023-02014-6 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: BP-057
   domain: BP
   subdomain: 胆石症
@@ -2072,13 +2531,19 @@
     source_ref: SRC-097
     source: Fujita N, et al. Evidence-based clinical practice guidelines for cholelithiasis 2021. J Gastroenterol 2023;58:801-833
     doi: 10.1007/s00535-023-02014-6
-    pmid: null
+    pmid: '37452855'
     pmcid: PMC10423145
     url: https://link.springer.com/article/10.1007/s00535-023-02014-6
     source_license: CC BY 4.0
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0
+      notes: null
   uncertainty: 胆嚢癌患者の胆石保有率はGL本文の中で69〜96%と40〜70%の2つの値が示されており不整合があるため主張文に入れていない
   curriculum:
     core_curriculum: 'PS-03-04-14 (id: JkxnuYE)；TBL-01-00-299 (id: Jlvnl5M)；TBL-01-00-651 (id: Jlvnmc4)'
@@ -2087,7 +2552,7 @@
     created: '2026-10-13'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-14'
@@ -2096,6 +2561,12 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-097 の区分の訂正にあわせて provenance.source_class を UNKNOWN から OPEN にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 37452855 に設定（DOI 10.1007/s00535-023-02014-6 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: BP-058
   domain: BP
   subdomain: 胆石症
@@ -2110,13 +2581,19 @@
     source_ref: SRC-097
     source: Fujita N, et al. Evidence-based clinical practice guidelines for cholelithiasis 2021. J Gastroenterol 2023;58:801-833
     doi: 10.1007/s00535-023-02014-6
-    pmid: null
+    pmid: '37452855'
     pmcid: PMC10423145
     url: https://link.springer.com/article/10.1007/s00535-023-02014-6
     source_license: CC BY 4.0
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0
+      notes: null
   uncertainty: 感度・特異度はGLが引用したメタ解析の値（二次資料経由）
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-299 (id: Jlvnl5M)；TBL-01-00-301 (id: Jlvnl5Y)；TBL-02-07-030 (id: JlAKplE)'
@@ -2125,7 +2602,7 @@
     created: '2026-10-13'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-14'
@@ -2134,6 +2611,12 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-097 の区分の訂正にあわせて provenance.source_class を UNKNOWN から OPEN にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 37452855 に設定（DOI 10.1007/s00535-023-02014-6 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: BP-059
   domain: BP
   subdomain: 胆石症
@@ -2148,13 +2631,19 @@
     source_ref: SRC-097
     source: Fujita N, et al. Evidence-based clinical practice guidelines for cholelithiasis 2021. J Gastroenterol 2023;58:801-833
     doi: 10.1007/s00535-023-02014-6
-    pmid: null
+    pmid: '37452855'
     pmcid: PMC10423145
     url: https://link.springer.com/article/10.1007/s00535-023-02014-6
     source_license: CC BY 4.0
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0
+      notes: null
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-299 (id: Jlvnl5M)；TBL-01-00-651 (id: Jlvnmc4)；TBL-02-07-028 (id: JlAKpk8)'
@@ -2163,7 +2652,7 @@
     created: '2026-10-13'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-14'
@@ -2172,6 +2661,12 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-097 の区分の訂正にあわせて provenance.source_class を UNKNOWN から OPEN にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 37452855 に設定（DOI 10.1007/s00535-023-02014-6 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: BP-060
   domain: BP
   subdomain: 胆石症
@@ -2186,13 +2681,19 @@
     source_ref: SRC-097
     source: Fujita N, et al. Evidence-based clinical practice guidelines for cholelithiasis 2021. J Gastroenterol 2023;58:801-833
     doi: 10.1007/s00535-023-02014-6
-    pmid: null
+    pmid: '37452855'
     pmcid: PMC10423145
     url: https://link.springer.com/article/10.1007/s00535-023-02014-6
     source_license: CC BY 4.0
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0
+      notes: null
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-299 (id: Jlvnl5M)'
@@ -2201,7 +2702,7 @@
     created: '2026-10-13'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-14'
@@ -2210,6 +2711,12 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-097 の区分の訂正にあわせて provenance.source_class を UNKNOWN から OPEN にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 37452855 に設定（DOI 10.1007/s00535-023-02014-6 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: BP-061
   domain: BP
   subdomain: 胆石症
@@ -2224,13 +2731,19 @@
     source_ref: SRC-097
     source: Fujita N, et al. Evidence-based clinical practice guidelines for cholelithiasis 2021. J Gastroenterol 2023;58:801-833
     doi: 10.1007/s00535-023-02014-6
-    pmid: null
+    pmid: '37452855'
     pmcid: PMC10423145
     url: https://link.springer.com/article/10.1007/s00535-023-02014-6
     source_license: CC BY 4.0
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0
+      notes: null
   uncertainty: GLのコラムの記述で、推奨文ではない
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-299 (id: Jlvnl5M)；TBL-02-07-033 (id: JlAKplQ)'
@@ -2239,7 +2752,7 @@
     created: '2026-10-13'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-14'
@@ -2248,6 +2761,12 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-097 の区分の訂正にあわせて provenance.source_class を UNKNOWN から OPEN にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 37452855 に設定（DOI 10.1007/s00535-023-02014-6 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: BP-062
   domain: BP
   subdomain: 胆道癌
@@ -2269,6 +2788,12 @@
     legal_basis: B
     source_class: GOV_US
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 出典ページの最終更新日は今回確認できなかった
   curriculum:
     core_curriculum: 'PS-03-04-14 (id: JkxnuYE)；TBL-01-00-651 (id: Jlvnmc4)；TBL-01-00-299 (id: Jlvnl5M)'
@@ -2304,6 +2829,12 @@
     legal_basis: B
     source_class: GOV_US
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: PDQが引用した研究の値（二次資料経由）
   curriculum:
     core_curriculum: 'PS-03-04-14 (id: JkxnuYE)；TBL-01-00-651 (id: Jlvnmc4)'
@@ -2342,6 +2873,12 @@
     legal_basis: B
     source_class: GOV_US
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 数値はPDQが引用したRCTの値（二次資料経由）。TOPAZ-1とKEYNOTE-966の生存期間の値は原著で照合してから別カードにする。日本での承認状況は添付文書で確認する
   curriculum:
     core_curriculum: 'PS-03-04-14 (id: JkxnuYE)；TBL-01-00-651 (id: Jlvnmc4)'
@@ -2377,6 +2914,12 @@
     legal_basis: B
     source_class: GOV_US
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-03-04-14 (id: JkxnuYE)；TBL-01-00-651 (id: Jlvnmc4)；TBL-01-00-293 (id: Jlvnl7Q)'
@@ -2418,6 +2961,12 @@
     legal_basis: B
     source_class: GOV_US
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: PDQが引用した研究の値（二次資料経由）
   curriculum:
     core_curriculum: 'PS-03-04-14 (id: JkxnuYE)；TBL-01-00-651 (id: Jlvnmc4)；TBL-02-07-023 (id: JlAKpks)'
@@ -2456,6 +3005,12 @@
     legal_basis: B
     source_class: GOV_US
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 数値はPDQが引用した値（二次資料経由）。日本の標準は胆道癌診療GLで確認する
   curriculum:
     core_curriculum: 'PS-03-04-14 (id: JkxnuYE)；TBL-01-00-651 (id: Jlvnmc4)'
@@ -2492,6 +3047,12 @@
     legal_basis: B
     source_class: GOV_US
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-03-04-14 (id: JkxnuYE)；TBL-01-00-651 (id: Jlvnmc4)'
@@ -2530,6 +3091,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.springer.com/tdm
+      notes: null
   uncertainty: ガイドラインの版は2012年の英語版で、改訂の有無は作成時に学会サイトで確認できていない点に注意。
   curriculum:
     kokushi: 医学各論 Ⅵ-7-A-①（膵・胆管合流異常症、c）
@@ -2538,12 +3105,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/58_supp_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: BP-070
   domain: BP
   subdomain: 膵・胆管合流異常症
@@ -2565,6 +3135,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.springer.com/tdm
+      notes: null
   uncertainty: 推奨グレードは同ガイドラインの表記どおり。2012年版以降の改訂の有無は未確認。
   curriculum:
     kokushi: 医学各論 Ⅵ-7-A-①（膵・胆管合流異常症、c）
@@ -2573,12 +3149,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/58_supp_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: BP-071
   domain: BP
   subdomain: 胆囊ポリープ
@@ -2594,12 +3173,18 @@
     source: 'Foley KG, Lahaye MJ, Thoeni RF, et al. Management and follow-up of gallbladder polyps: updated joint guidelines between the ESGAR, EAES, EFISDS and ESGE. Eur Radiol. 2022;32(5):3358-3368.'
     doi: 10.1007/s00330-021-08384-w
     pmid: '34918177'
-    pmcid: null
+    pmcid: PMC9038818
     url: https://doi.org/10.1007/s00330-021-08384-w
     source_license: CC BY 4.0
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0
+      notes: null
   uncertainty: 日本の胆石症診療ガイドライン2021ではポリープの扱いが限定的なため、本カード群は欧州合同ガイドラインに基づく。国内の運用とは異なる場合がある。
   curriculum:
     kokushi: 医学各論 Ⅵ-7-C-①（胆囊ポリープ、a）
@@ -2608,7 +3193,7 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
@@ -2617,6 +3202,12 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-4231 の区分の訂正にあわせて provenance.source_class を RESTRICTED から OPEN にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC9038818 に設定（DOI 10.1007/s00330-021-08384-w から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: BP-072
   domain: BP
   subdomain: 胆囊ポリープ
@@ -2632,12 +3223,18 @@
     source: 'Foley KG, Lahaye MJ, Thoeni RF, et al. Management and follow-up of gallbladder polyps: updated joint guidelines between the ESGAR, EAES, EFISDS and ESGE. Eur Radiol. 2022;32(5):3358-3368.'
     doi: 10.1007/s00330-021-08384-w
     pmid: '34918177'
-    pmcid: null
+    pmcid: PMC9038818
     url: https://doi.org/10.1007/s00330-021-08384-w
     source_license: CC BY 4.0
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0
+      notes: null
   uncertainty: リスク因子に「アジア人」が含まれる点は、日本の診療でも重要である。
   curriculum:
     kokushi: 医学各論 Ⅵ-7-C-①（胆囊ポリープ、a）
@@ -2646,7 +3243,7 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
@@ -2655,6 +3252,12 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-4231 の区分の訂正にあわせて provenance.source_class を RESTRICTED から OPEN にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC9038818 に設定（DOI 10.1007/s00330-021-08384-w から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: BP-073
   domain: BP
   subdomain: 胆囊ポリープ
@@ -2670,12 +3273,18 @@
     source: 'Foley KG, Lahaye MJ, Thoeni RF, et al. Management and follow-up of gallbladder polyps: updated joint guidelines between the ESGAR, EAES, EFISDS and ESGE. Eur Radiol. 2022;32(5):3358-3368.'
     doi: 10.1007/s00330-021-08384-w
     pmid: '34918177'
-    pmcid: null
+    pmcid: PMC9038818
     url: https://doi.org/10.1007/s00330-021-08384-w
     source_license: CC BY 4.0
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0
+      notes: null
   uncertainty: フォロー間隔と終了条件は同ガイドラインの推奨どおり。国内の診療ガイドラインでの扱いが限定的な点は BP-071 を参照。
   curriculum:
     kokushi: 医学各論 Ⅵ-7-C-①（胆囊ポリープ、a）
@@ -2684,7 +3293,7 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
@@ -2693,6 +3302,12 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-4231 の区分の訂正にあわせて provenance.source_class を RESTRICTED から OPEN にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC9038818 に設定（DOI 10.1007/s00330-021-08384-w から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: BP-074
   domain: BP
   subdomain: 胆囊腺筋腫症
@@ -2714,6 +3329,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.elsevier.com/open-access/userlicense/1.0/
+      notes: null
   uncertainty: 出典は総説レベルで、専用の診療ガイドラインは存在しない。画像所見の主張に絞った。
   curriculum:
     kokushi: 医学各論 Ⅵ-7-C-③（胆囊腺筋腫症、b）
@@ -2722,12 +3343,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/58_supp_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: BP-075
   domain: BP
   subdomain: 胆囊腺筋腫症
@@ -2749,6 +3373,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0
+      notes: null
   uncertainty: 管理原則は同総説の本文に明記されている。出典はガイドラインではなく総説である点に注意。
   curriculum:
     kokushi: 医学各論 Ⅵ-7-C-③（胆囊腺筋腫症、b）
@@ -2757,12 +3387,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/58_supp_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: BP-076
   domain: BP
   subdomain: 肝内胆管癌
@@ -2784,6 +3417,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: ESMO ガイドラインのアジア適応版（2024年、日本腫瘍学会を含むアジアの学会が参加）に基づく。推奨の多くは胆道癌全体に対するもので、肝内胆管癌に特化した推奨（3 cm 以下の腫瘍へのアブレーション等）と併せて記載した。症状については同ガイドラインにまとまった記載がなく、主張に含めていない。同ガイドラインには訂正（ESMO Open. 2025;10(1):104074）が出ている。薬剤の国内承認：デュルバルマブとゲムシタビン・シスプラチンの併用は根治切除不能な胆道癌に対して国内承認済み（2022年）で、ペムブロリズマブの同併用も切除不能な胆道癌に対して国内承認済みである。S-1 は国内で胆道癌に承認があり、ASCOT 試験（切除後の3年生存割合は S-1 群77.1%に対して経過観察群67.6%）に基づいて術後補助療法の標準とされる一方、カペシタビンには胆道癌の国内適応はなく、術後補助療法としては保険適用外である。
   curriculum:
     kokushi: 医学各論 Ⅵ-6-C-②（肝内胆管癌、a）
@@ -2792,12 +3431,15 @@
     created: '2026-11-01'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-01'
     by: claude-code
     change: 取り込み：raw/67_brushup_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: BP-077
   domain: BP
   subdomain: 胆囊炎
@@ -2819,6 +3461,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 診断基準は TG18 の診断基準表で確認した。重症度の判定項目そのものは既存カード BP-006 が担う。手術リスクの閾値（Charlson併存疾患指数5以下・ASA身体状態分類II以下）は TG18 フローチャートの図注と抄録で確認した（図表から読み取りを含む）。抗菌薬の具体的な薬剤選択は同ガイドラインの抗菌薬療法の項によるべきもので、本カードでは薬剤名を挙げていない。内容の確認は TG18 の英語版ガイドライン論文（診断基準は Yokoe ら 2018、治療フローチャートは Okamoto ら 2018）で行い、日本語版ガイドライン本体と同一版であることを照合した。
   curriculum:
     kokushi: 医学各論 Ⅵ-7-B-①（胆囊炎、a）

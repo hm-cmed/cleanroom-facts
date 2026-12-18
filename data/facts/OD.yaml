@@ -19,6 +19,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/2.0
+      notes: null
   uncertainty: 出典内の位置：抄録（方法と結果）。対象は感覚の問題をもつ4〜8歳の自閉スペクトラム症の子どもで、診断は標準的な評価で確認されている。効果量は抄録の値（目標達成度 d=1.2、セルフケアの介助量 d=0.9、社会化 d=0.7）。ライセンスは Crossref の登録情報で CC BY 2.0 を確認した（2026-12-06）。
   curriculum:
     kokushi: OT国試R6 専門分野 作業療法治療学 疾患、障害
@@ -27,12 +33,15 @@
     created: '2026-12-06'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/OT1_occupational_therapy.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: OD-002
   domain: OD
   subdomain: 認知指向型アプローチ（CO-OP）
@@ -54,6 +63,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: null
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）／PubMed に DOI の登録なし（PMID なし）
   uncertainty: 出典内の位置：連作3編のうち、枠組みと進め方は Part III（プロトコルの概略、pp.107-123、Polatajko HJ, Mandich AD, Missiuna C, et al.）に基づく。Part I（pp.69-81、Missiuna C, Mandich AD, Polatajko HJ, Malloy-Miller T）は理論的基盤、Part II（pp.83-106、Polatajko HJ, Mandich AD, Miller LT, Macnab JJ）は根拠の整理を扱う。出典表の DOI は Part III のものを記した。書誌は Crossref で3編とも確認した（2026-12-06）。
   curriculum:
     kokushi: OT国試R6 専門分野 作業療法治療学 活動、参加
@@ -62,12 +77,15 @@
     created: '2026-12-06'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/OT1_occupational_therapy.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: OD-003
   domain: OD
   subdomain: 脳性麻痺の介入エビデンス
@@ -89,6 +107,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 'unresolved：https://api.crossref.org/works/10.1111/dmcn.12246: 再試行の上限'
   uncertainty: 出典内の位置：抄録（方法、結果、解釈）。数値は抄録の値（166編のレビュー論文から64介入・131アウトカムを整理し、グリーンライト16%、レッドライト6%）。グリーンライトとされた介入は抄録に列挙された15介入のうち、作業療法に関わるものを挙げた。疾患の病態そのものは医学カードを参照する。
   curriculum:
     kokushi: OT国試R6 専門分野 作業療法治療学 疾患、障害
@@ -124,6 +148,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 出典内の位置：手引の通知文（令和3年6月30日付け3文科初第608号）における就学先決定の考え方と、外部専門家配置に関する文部科学省の公表資料。分割案の候補文にあった具体的な助言内容（学習環境や活動内容の調整、道具の工夫）は、手引の本文での逐語的な確認ができなかったため、本カードは制度上の位置づけの範囲で記述した。
   curriculum:
     kokushi: OT国試R6 専門分野 作業療法治療学 背景因子等
@@ -159,6 +189,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-6861（Shahbazi & Mirzakhani 2021 の系統的レビュー。本文で Dunn のモデル（神経学的閾値と自己調整の交わりから登録・探求・過敏・回避の4パターンが生じること）と、Sensory Profile 2 が保護者・教師回答式の質問紙であることを確認した）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: null
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）／PubMed に DOI の登録なし（PMID なし）
   uncertainty: 出典内の位置：主出典の「Dunn's Model of Sensory Processing」の節（1,000人を超える子どものデータに基づくモデルの提示、4パターンの定義）と、感覚処理の知識を自然な文脈と日常の流れの中で使うことを論じた後半部分。分割案の主出典候補だった成書 Dunn W. Sensory Profile（1999）の本文は読めなかったため、成書は主出典にも点数にも数えず、モデルの原著者自身による総説論文（本文を確認）を主出典に置き換えた。日本版（SP感覚プロファイル、日本文化科学社、2015年、日本版監修 辻井正次）の存在と構成は出版社の公表ページで確認したが、ウェブ解説は点に数えないため裏づけには使っていない。検査の項目文・項目数・採点の数値は書いていない。モデルの初出は Dunn（1997）。
   curriculum:
     kokushi: OT国試R6 専門分野 作業療法評価学 心身機能、身体構造
@@ -167,12 +203,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/OT2_occupational_therapy.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: OD-006
   domain: OD
   subdomain: 医療的ケア児・重症心身障害児への作業療法
@@ -194,6 +233,12 @@
     legal_basis: C
     source_class: GOV_JP
     corroboration: SRC-6863（こどものシーティング ―現状と課題― 最終報告書。医療的ケア児の多くが座位保持困難な児童であり座位保持装置が不可欠であること、セラピスト（主に理学療法士・作業療法士）が製作や訪問リハビリテーションに関わることを本文で確認した）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 出典内の位置：法令は e-Gov 法令検索の現行条文で確認した（第1条 目的、第2条 定義、第3条 基本理念、第14条 医療的ケア児支援センター）。法令そのものは作業療法の手技を定めるものではないため、姿勢と活動の支援の部分は裏づけ資料（SRC-6863）の本文の範囲に限って書いた。制度の枠組みそのもの（看護側の1枚）は CD-005 が扱い、本カードは作業療法の関わりに限る。個別の姿勢保持の手技や訓練の効果は本カードでは主張しない。
   curriculum:
     kokushi: OT国試R6 専門分野 作業療法治療学 疾患、障害
@@ -229,6 +274,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 出典内の位置：第3章「発達障害支援におけるペアレント・トレーニング」（ペアレント・トレーニングとは、基本プラットフォーム、グループワーク）と、各地の実践例（各回のテーマと進め方：行動を見てみよう、ほめ方を考えてみよう、伝え方を考えてみよう等）。ガイドブック本文（PDF）で確認した（2026-12-07）。本カードはプログラムの考え方と進め方の記述にとどめ、保護者支援の効果そのものは主張しない（効果を書く場合は臨床研究か公的な評価を別途出典にする必要がある）。個別プログラム（精研・まめの木、奈良式、肥前式、鳥取大学式等）の名称と特徴はガイドブックの表に挙げられているが、本カードでは列挙しない。
   curriculum:
     kokushi: OT国試R6 専門分野 作業療法治療学 背景因子等
@@ -264,6 +315,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: 出典内の位置：推奨本文の介入の節（R22：活動指向型・参加指向型アプローチの推奨とその説明。ADL・遊び・余暇・学習課題を対象とすること、環境の文脈への般化、家族・教師・環境支援の関与）と、抄録（推奨は35件、文献レビューに基づくものと専門家合意に基づくものからなること）。本文（オープンアクセスの刊行版 PDF）で確認した（2026-12-07）。推奨文書には有効期限（次回改訂まで、最長で2022年12月31日）とあり、改訂版の有無は確認できなかったため、その旨をここに残す。CO-OP そのものの方法は OD-002 が扱い、本カードは DCD の疾患別の支援に限る。診断基準そのものは医学カードを参照する。
   curriculum:
     kokushi: OT国試R6 専門分野 作業療法治療学 疾患、障害
@@ -272,12 +329,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/OT2_occupational_therapy.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: OD-009
   domain: OD
   subdomain: 自閉スペクトラム症のある子どもへの環境調整
@@ -299,6 +359,12 @@
     legal_basis: F
     source_class: OPEN
     corroboration: SRC-6860（Dunn W. 2007、感覚処理の知識を自然な文脈と日常の流れの中で使い、参加を支えるという枠組み。OD-005 の主出典）、SRC-6060（Schaaf et al. 2014、感覚の問題をもつ自閉スペクトラム症の子どもへの感覚統合の原則に基づく作業療法の無作為化比較試験で、個別目標の達成度が高く、セルフケアと社会化での介助量が少なかったこと。OD-001 の主出典）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 出典内の位置：主出典の抄録（21研究。介護者トレーニングと深圧触覚入力への強い根拠、代替座席は注意を改善しない中程度の根拠、複数の感覚系を対象とする方が単一より有効という中程度の根拠、感覚面の環境調整の効果は根拠不足）。主出典の対象は感覚統合・処理の困難のある子ども・青年全般で、自閉スペクトラム症に限らないため、自閉スペクトラム症そのものへの適用は裏づけ SRC-6060（同症の子どもを対象とした無作為化比較試験）で補った。本カードは介入・環境調整側に限り、感覚処理の評価そのものは OD-005 が扱う。環境調整単独の効果は根拠不足であることを主張文に含めた。
   curriculum:
     kokushi: OT国試R6 専門分野 IV 作業療法治療学 7 疾患、障害
@@ -307,12 +373,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/OT3_occupational_therapy.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: OD-010
   domain: OD
   subdomain: 脳性麻痺のある子どもへの両手使用の支援
@@ -334,6 +403,12 @@
     legal_basis: F
     source_class: OPEN
     corroboration: SRC-6062（Novak et al. 2013、OD-003 の主出典。両手使用訓練と家庭プログラムが実施を支持される介入に含まれること）、SRC-7672（Dong et al. 2013、両手訓練と拘束誘導性運動療法の比較研究7編の系統的レビュー。両手の遂行と本人が決めた目標での改善）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0
+      notes: null
   uncertainty: 出典内の位置：主出典の抄録（有効な関連職種の介入の一覧に両手訓練と家庭プログラムが含まれること）と本文の信号分類。3点の構成は、2019年版の総説（SRC-7664）、2013年版の総説（SRC-6062、OD-003 の出典系）、両手訓練の比較レビュー（SRC-7672）の3点。主出典と SRC-6062 は同じ研究グループの版違いの総説であるため、独立した裏づけとして SRC-7672 を加えた。分割案の主出典候補だった脳性麻痺リハビリテーションガイドラインは、本文を読める形で確保できなかったため点に数えていない。訓練の量や頻度の数値は資料間で条件が異なるため書いていない。脳性麻痺の病態そのものは医学カードを参照する。
   curriculum:
     kokushi: OT国試R6 専門分野 IV 作業療法治療学 7 疾患、障害
@@ -342,12 +417,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/OT3_occupational_therapy.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: OD-011
   domain: OD
   subdomain: 学校生活における書字・学習活動への支援
@@ -369,6 +447,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-7666（Hoy et al. 2011、書字介入11研究の系統的レビュー。書字練習を含まない介入と20回未満の練習は効果がなく、有効な作業療法には十分な書字練習が要ること）、SRC-6063（文部科学省の手引。学校に作業療法士等の外部専門家を配置し教員に助言等を行う仕組み。OD-004 の主出典）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://journals.sagepub.com/page/policies/text-and-data-mining-license
+      notes: null
   uncertainty: 出典内の位置：主出典の抄録（13研究、判読性への小〜中程度の改善、速さは結果が混在、流暢さは根拠不十分）と本文（書字の困難は学校の作業療法への相談の主な理由の一つであること）。3点の構成は、カリキュラム型プログラムのレビュー（SRC-7665）、書字介入のレビュー（SRC-7666）、文部科学省の手引（SRC-6063）の3点。分割案の題材にあった姿勢・道具・課題の調整の個別の進め方は、本文で3点一致を確認できなかったため主張に含めず、練習を中心とする支援の枠組みに限った。学校機能の評価そのものは OE-007、学校における作業療法士の制度上の位置づけは OD-004 が扱う。
   curriculum:
     kokushi: OT国試R6 専門分野 IV 作業療法治療学 5 背景因子等
@@ -377,9 +461,12 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/OT3_occupational_therapy.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）

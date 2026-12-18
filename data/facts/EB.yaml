@@ -19,6 +19,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 'PICOの起源は Richardson WS et al. The well-built clinical question: a key to evidence-based decisions. ACP J Club. 1995（SRC-5501）で、構造化された疑問の立て方を提示した論文として位置づけられる'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 主出典はオンライン版の Handbook（version 6.5、2024年）で、2026-11-26 に参照した。章の内容は版によって更新されるため、版と参照日をここに残す。Richardson 1995 には PMID がないため、DOI（10.7326/acpjc-1995-123-3-a12）と題名・誌名・年で登録した。
   curriculum:
     kokushi: null
@@ -57,6 +63,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 同じ内容は CONSORT 2010 の解説論文（Moher D et al. BMJ. 2010、SRC-5502、CC BY-NC 2.0）でも、適切に行われた無作為割付が選択バイアスを取り除き既知・未知の予後因子を均衡させる、と裏づけられる
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 分割案にあった「唯一の割付方法」という表現は、出典にその旨の記述がないため使っていない。主出典は Handbook version 6.5 の Chapter 8（最終更新2019年10月）で、2026-11-26 に参照した。RoB 2 の論文（SRC-5508）は割付の仕組みの説明としては弱いため、本カードの主出典にはしていない（依頼文 §3-1 への対応）。
   curriculum:
     kokushi: null
@@ -92,6 +104,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: null
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）／PubMed に DOI の登録なし（PMID なし）
   uncertainty: 声明の6原則は、原文の文を訳したり並べたりせず、要点を自作の文でまとめた（依頼文 §3-2 への対応）。この論文は PubMed 未収載で PMID がなく、DOI で特定した。声明は p値の使用自体を禁じるものではない。
   curriculum:
     kokushi: null
@@ -100,12 +118,15 @@
     created: '2026-11-26'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-26'
     by: claude-code
     change: 取り込み：raw/EB1_evidence_methods.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EB-004
   domain: EB
   subdomain: レビュー論文の作成
@@ -127,6 +148,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: チェックリストの項目文そのものは転記していない。項目数（27項目）は論文の公表値である。介入のレビューが主対象で、他の種類のレビューには拡張版や適用上の注意がある点は本カードでは扱っていない。
   curriculum:
     kokushi: null
@@ -135,12 +162,15 @@
     created: '2026-11-26'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-26'
     by: claude-code
     change: 取り込み：raw/EB1_evidence_methods.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EB-005
   domain: EB
   subdomain: レビュー論文の作成
@@ -162,6 +192,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: 'PRESSの6つの点検面は McGowan J et al. PRESS Peer Review of Electronic Search Strategies: 2015 Guideline Statement. J Clin Epidemiol. 2016（SRC-5506）で裏づけられる'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0
+      notes: null
   uncertainty: PRISMA-Sの項目文そのものは転記していない（項目数16は公表値）。PRESSの点検面は2015年版のガイドライン声明に基づく。
   curriculum:
     kokushi: null
@@ -170,12 +206,15 @@
     created: '2026-11-26'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-26'
     by: claude-code
     change: 取り込み：raw/EB1_evidence_methods.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EB-006
   domain: EB
   subdomain: レビュー論文の作成
@@ -197,6 +236,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: Cochrane Handbook（SRC-5500、研究の選択に関する章）は、2人が独立して選択を行うことを標準的な手順として示している
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 数値（評価研究4件、23回分、41,730件、見落とし中央値5%・範囲0〜58%、経験別3%と13%）は主出典の本文（全文）で確認した（依頼文 §3-9 への対応）。対象はタイトル・抄録のスクリーニングで、全文スクリーニングの単独実施はこの研究では検証されていない。根拠となる評価研究が4件と少ないことは著者らも限界として挙げている。
   curriculum:
     kokushi: null
@@ -205,12 +250,15 @@
     created: '2026-11-26'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-26'
     by: claude-code
     change: 取り込み：raw/EB1_evidence_methods.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EB-007
   domain: EB
   subdomain: レビュー論文の作成
@@ -232,6 +280,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.bmj.com/company/legal-information/terms-conditions/legal-information/tdm-licencepolicy
+      notes: null
   uncertainty: 「合計点を付けない」は、論文に禁止の文があるのではなく、判定が観点ごとの3段階のみで数値スコアの仕組み自体がないことから書いた（依頼文 §3-3 への対応。全体判定の決め方は論文の Table 3 と Handbook Ch.8 で確認）。分割案にあった「CC BY の見立て」は誤りで、本論文に CC 表示はない。判定の補助文書（riskofbias.info）は別資料で、本カードの出典には含めていない。
   curriculum:
     kokushi: null
@@ -240,12 +294,15 @@
     created: '2026-11-26'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-26'
     by: claude-code
     change: 取り込み：raw/EB1_evidence_methods.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EB-008
   domain: EB
   subdomain: 診療ガイドラインの作成
@@ -267,6 +324,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 現在の用語と運用（確実性の評価手順）は GRADE Handbook（SRC-5510、オンライン版）でも裏づけられる。主出典は版の固定された論文とし、Handbook は裏づけにとどめた（依頼文 §2-5 への対応）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.bmj.org/licenses/tdm/1.0/terms-and-conditions.html
+      notes: null
   uncertainty: 2008年の論文では確実性のことを quality of evidence（エビデンスの質）と呼び、下げる要因の名前も、研究の限界は study limitations、出版バイアスは reporting bias とされていた。現在の certainty of evidence という呼び方と、risk of bias、publication bias という要因名は、その後の GRADE guidelines シリーズと Handbook での言い換えである（依頼文 §3-4 への対応）。上げる要因は観察研究のエビデンスに適用されるものである。
   curriculum:
     kokushi: null
@@ -275,12 +338,15 @@
     created: '2026-11-26'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-26'
     by: claude-code
     change: 取り込み：raw/EB1_evidence_methods.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EB-009
   domain: EB
   subdomain: 診療ガイドラインの作成
@@ -302,6 +368,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: GRADE Handbook（SRC-5510、オンライン版）でも、推奨の強さの判断要素として同じ領域が示されている
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 2013年の論文では推奨の強さを strong と weak と呼んでいた。現在の GRADE では weak にあたるものを「条件付き（conditional）」と呼ぶことが多い。本カードでは強い／条件付きの言い方にそろえた。確実性が低いのに強い推奨とする具体的な条件（生命を脅かす状況など）の列挙は、別の GRADE 論文の範囲のため本カードには含めていない。
   curriculum:
     kokushi: null
@@ -310,12 +382,15 @@
     created: '2026-11-26'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-26'
     by: claude-code
     change: 取り込み：raw/EB1_evidence_methods.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EB-010
   domain: EB
   subdomain: 診療ガイドラインの作成
@@ -337,6 +412,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.bmj.org/licenses/tdm/1.0/terms-and-conditions.html
+      notes: null
   uncertainty: 判断項目は論文の表にある12項目を過不足なく挙げたが、表そのものや項目の説明文は転記していない（依頼文 §3-5 への対応）。個人の患者の視点で使う場合は項目の扱いが変わり、資源は自己負担、公平性などは中心にならないことが多いと論文は述べている。本カードは集団の視点の臨床推奨を対象とした。
   curriculum:
     kokushi: null
@@ -345,12 +426,15 @@
     created: '2026-11-26'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-26'
     by: claude-code
     change: 取り込み：raw/EB1_evidence_methods.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EB-011
   domain: EB
   subdomain: 患者市民参画
@@ -372,6 +456,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.bmj.org/licenses/tdm/1.0/terms-and-conditions.html
+      notes: null
   uncertainty: 分割案にあった「参画の評価は参加の有無ではなく、どの決定がどう変わったかで見る」という言い方は解釈を含むため使わず、GRIPP2の報告区分に書かれている範囲（参画の影響や変化を報告対象とする）に限った（依頼文 §3-6 への対応）。チェックリストの項目文そのものは転記していない。ライセンスは分割案の「CC BY の見立て」から CC BY-NC 4.0 に訂正した。
   curriculum:
     kokushi: null
@@ -380,12 +470,15 @@
     created: '2026-11-26'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-26'
     by: claude-code
     change: 取り込み：raw/EB1_evidence_methods.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EB-012
   domain: EB
   subdomain: 患者市民参画
@@ -407,6 +500,12 @@
     legal_basis: B
     source_class: UNKNOWN
     corroboration: 日本の文脈では AMED『患者・市民参画（PPI）ガイドブック』（2019年4月、SRC-5515）が、研究対象者としての参加と情報発信を参画から区別し、患者・市民の知見を研究計画に反映する参画の形を示している
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 元の定義を出した INVOLVE は、2020年に NIHR の Centre for Engagement and Dissemination へ引き継がれたため、主出典は現行の NIHR 文書（2021年）とした（依頼文 §3-7 への対応）。NIHR 文書のライセンスは、文書とページのどちらにも表示がなく確認できなかったため UNKNOWN とした。Open Government Licence の適用があるかどうかは未確認である。定義は英国の制度文脈のもので、日本の制度そのものを述べたものではない。
   curriculum:
     kokushi: null
@@ -442,6 +541,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: 作業量の削減幅（レビューごとに平均40〜92%、全体で33〜93%）は、既存レビュー3件（文献4,662件・1,741件・66件）で18のLLMを評価した一次研究 Delgado-Chaves FM et al. Proc Natl Acad Sci U S A. 2025（SRC-5517、CC BY 4.0）で裏づけられる。同研究では、採用・除外基準の文言を事前に整えることで性能が上がることも示されている
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 陽性一致率・陰性一致率は、人間の判定を基準とした一致の指標であり、正解との一致（精度そのもの）ではない。中央値のもとになった評価は方法も報告もばらばらで、四分位範囲が広い。主出典のレビュー自体の限界として、同じ研究に複数の評価がある場合は最も高い陽性一致率の評価を選んだことによる楽観バイアスと、報告バイアスの可能性が著者らによって挙げられている。対象研究のバイアスリスクは、少なくとも1領域が高リスクと判定されたものが25%、不明が57%だった。検索は2025年1月14日までで、モデルの進歩が速い分野のため数値はその時点の姿である。作業量の削減幅は一次研究1件（レビュー3件、その1件は文献66件と小規模）に基づく。数値の確認箇所は本提案ファイル §4 に記録した。
   curriculum:
     kokushi: null
@@ -450,12 +555,15 @@
     created: '2026-12-02'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-02'
     by: claude-code
     change: 取り込み：raw/EB013_ai_screening_20261202.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EB-014
   domain: EB
   subdomain: 疫学指標（相対危険度）
@@ -477,6 +585,12 @@
     legal_basis: B
     source_class: GOV_US
     corroboration: SRC-8700（第120回医師国家試験）による
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 3点のうち2点までを確認した。(1) 主出典 SRC-8704 の本文（Lesson 3, Section 5）で、リスク比（相対危険度）は一方の群のリスク（罹患割合）を他方の群のリスクで割ったものであること、1.0は両群のリスクが等しいこと、1.0より大きい場合は分子の群（通常は曝露群）のリスクが高いことを確認した。(2) 国家試験：SRC-8700（第120回医師国家試験 B問題第17問。相対危険度の定義を問う問題）で裏づけた。問題文・選択肢の文は写していない。本回に採点除外・正答の訂正の公表はなく、同問は通常採点である。国試は主出典にせず裏づけの1点としてのみ使う。3点目は登録時に追加する。米国政府著作物の legal_basis・source_class の置き方は本試行の判断（C・OPEN）で、登録時にマスターの既存のCDC出典の扱いとそろえてほしい。kokushi は登録時に医師国家試験出題基準で照合する。
   curriculum:
     core_curriculum: null
@@ -512,6 +626,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: Cochrane Handbook（SRC-5500、結果の解釈に関する章）も、結果の解釈では信頼区間を用いることを標準的な扱いとしている
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.bmj.com/company/legal-information/terms-conditions/legal-information/tdm-licencepolicy
+      notes: null
   uncertainty: 主出典は1986年の論文で、誌名は当時の Br Med J (Clin Res Ed) とした。全文は PMC1339793 で確認した。「95%信頼区間には真値が95%の確率で含まれる」という読み方の是非など、解釈の細部は本論文の範囲を超えるため本カードでは扱っていない。
   curriculum:
     kokushi: null
@@ -520,12 +640,15 @@
     created: '2026-12-09'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-09'
     by: claude-code
     change: 取り込み：raw/EB2a_evidence_methods_renum.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EB-016
   domain: EB
   subdomain: EBMの基礎
@@ -547,6 +670,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: NNTの定義（絶対リスク差の逆数であること、追加で1人が利益を得るために必要な治療人数の推定値であること）と、信頼区間が無限大を挟む形になることは Altman DG. Confidence intervals for the number needed to treat. BMJ. 1998（SRC-5520、全文）で裏づけられる
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.bmj.com/company/legal-information/terms-conditions/legal-information/tdm-licencepolicy
+      notes: null
   uncertainty: 主出典の PMC 版（PMC2548824）は本文がスキャン画像形式のため、本カードの主張は抄録で確認できる範囲と、裏づけ出典（SRC-5520）の全文で確認した範囲に限った。NNTのもとになった指標は Laupacis ら（1988年）が提案したものだが、その論文は全文を確認できなかったため出典には含めていない。追跡期間への依存は、絶対リスク減少が試験の追跡期間内の差であることからの帰結として書いた。
   curriculum:
     kokushi: null
@@ -555,12 +684,15 @@
     created: '2026-12-09'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-09'
     by: claude-code
     change: 取り込み：raw/EB2a_evidence_methods_renum.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EB-017
   domain: EB
   subdomain: EBMの基礎
@@ -582,6 +714,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 診断精度研究の報告指針 STARD 2015（Bossuyt PM et al. BMJ. 2015、SRC-5522、CC BY 4.0）は30項目からなり、精度の推定値とその精確さ（95%信頼区間など）を報告対象に含めている
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 目安の数値（尤度比2・5・10で約15・30・45ポイントの変化）は主出典の本文と表で確認した近似で、事前確率が10%未満または90%を超える場合は当てはまらないと主出典自身が述べている。キューの出典候補にあった Users Guides の診断の章（JAMA 1994年の連載）は全文を確認できなかったため出典に含めず、全文が読める McGee 2002 を主出典とした。STARD 2015 は報告の指針であり、尤度比の解釈法そのものを定めたものではない。
   curriculum:
     kokushi: null
@@ -590,12 +728,15 @@
     created: '2026-12-09'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-09'
     by: claude-code
     change: 取り込み：raw/EB2a_evidence_methods_renum.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EB-018
   domain: EB
   subdomain: EBMの基礎
@@ -617,6 +758,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '生存曲線の表示と解釈の注意点（at risk 数の併記、曲線を延ばす範囲、不確かさの表示、曲線の形の解釈への慎重さ）は Pocock SJ, Clayton TC, Altman DG. Survival plots of time-to-event outcomes in clinical trials: good practice and pitfalls. The Lancet. 2002（SRC-5524）でも裏づけられる'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: 主出典の PMC 版は著者原稿（最終編集版は Otolaryngology–Head and Neck Surgery 誌掲載版）で、全文を確認した。裏づけの Pocock 2002 は Lancet の購読制のため、全文のうち要約と本文の抜粋範囲で主張を確認し、数値は使っていない。キューの出典候補にあった Users Guides の予後の章（JAMA 1994年の連載）は全文を確認できなかったため出典に含めていない。中央値が曲線の50%の水準で読み取る要約であることは主出典の説明に基づく。
   curriculum:
     kokushi: null
@@ -625,12 +772,15 @@
     created: '2026-12-09'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-09'
     by: claude-code
     change: 取り込み：raw/EB2a_evidence_methods_renum.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EB-019
   domain: EB
   subdomain: EBMの基礎
@@ -652,6 +802,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: CONSORT Harms 2022 は BMJ 版（BMJ. 2023;381:e073725、PMID 37094878）と Journal of Clinical Epidemiology 版が同時掲載された。本カードでは、ライセンス表示（CC BY-NC-ND 4.0）を論文の表示文で確認できた JCE 版を主出典として登録し、主張は BMJ 版の全文（出版社ページ）でも照合した。BMJ 版のライセンス表示はページの抽出範囲では確認できなかった。チェックリストの項目文そのものは転記しておらず、「0件の報告」は統合チェックリストの項目番号（17c）の趣旨として書いた。キューの出典候補にあった Cochrane Handbook の有害作用の章は、本陣では章の現行版を確認できなかったため裏づけに使っていない。
   curriculum:
     kokushi: null
@@ -660,12 +816,15 @@
     created: '2026-12-09'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-09'
     by: claude-code
     change: 取り込み：raw/EB2a_evidence_methods_renum.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EB-020
   domain: EB
   subdomain: レビュー論文の作成
@@ -687,6 +846,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 主出典はオンライン版 Handbook の Chapter 10 で、2026-12-09 に参照した。参照時点で章の表記は version 6.5.1（最終更新2026年11月）となっていたが、出典マスターの SRC-5500 は version 6.5（2024）として登録されている。版表記の更新は取り込み側の確認事項として引き継ぐ。I²の目安帯は章の本文（10.10.2）の記述に基づく概数で、範囲どうしが重なること、閾値による診断は避けるべきことが同じ章に明記されている。予測区間は効果が正規分布に従うという仮定に強く依存し、研究数が少ない場合は問題が大きいことも同じ章に書かれている。
   curriculum:
     kokushi: null
@@ -722,6 +887,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: Cochrane Handbook Chapter 13（Page MJ, Higgins JPT, Sterne JAC. Assessing risk of bias due to missing evidence in a meta-analysis、SRC-5500）も同じ枠組みを示している。非対称は非報告バイアスの診断にはならず、検定は10件以上の場合に限る目安と、等高線付きプロットによる解釈の補助が再掲されている
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 主出典の対象はランダム化試験のメタ解析である。非対称の原因の分類（報告バイアス、研究内のバイアス、本当の異質性、見かけの非対称、偶然）と検定の推奨（10件未満では使わない、検定法は事前に決める、標準誤差が似ている場合は使わない）は論文の Box 1・Box 2 と本文で確認した。アウトカムの型ごとに推奨される検定法が違う（連続量では Egger、二値のオッズ比では Harbord や Peters など）という細部は本カードでは扱っていない。書誌の巻は PubMed の表記（BMJ 2011;343:d4002）に従った（公開コピー側に 342 と出るものがある）。目視によるファンネルプロットの判定は主観的になりやすいことも Handbook Ch.13 に書かれている。
   curriculum:
     kokushi: null
@@ -730,12 +901,15 @@
     created: '2026-12-09'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-09'
     by: claude-code
     change: 取り込み：raw/EB2a_evidence_methods_renum.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EB-022
   domain: EB
   subdomain: レビュー論文の作成
@@ -757,6 +931,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: PROSPERO の設立経緯と目的（2011年2月開始、CRD が運営、計画と実施の比較によって変更の影響を判断できるようにすること、重複の回避）は、主出典の Table 1 と本文にも記載されており、登録簿そのものは PROSPERO 公式サイト（SRC-5528）で受け付けられている
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.springer.com/tdm
+      notes: null
   uncertainty: PROSPERO の登録項目数（必須22項目・任意18項目）は、主出典（2015年）の時点の記述であり、現在の登録フォームの項目数とは異なりうるため主張文には入れていない。PRISMA-P には同時公表の BMJ 版（Shamseer L et al. BMJ. 2015;349:g7647）もあるが、本カードは CC BY 4.0 で全文が読める Systematic Reviews 版を主出典とした。PRISMA-P のチェックリストは方法の適切さを評価する道具ではないことが論文に明記されている。「事前登録は質の保証ではない」は、登録簿の目的として論文に書かれた範囲（計画の記録と比較可能性）からの整理である。
   curriculum:
     kokushi: null
@@ -792,6 +972,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: '版の経緯は、2009年公表、2013年9月更新、2017年12月更新で、2017年12月更新は主に序文と手引き部分の改訂であり、評価道具自体の内容は2009年から変更されておらず、全ての版が有効であると手引きに明記されている。2026-12-09 に公式サイト（agreetrust.org）で配布されているのはこの2017年12月更新版であり、これを現行版として参照した。道具の原著論文は Brouwers MC et al. AGREE II: advancing guideline development, reporting and evaluation in health care. CMAJ. 2010;182(18):E839-E842（DOI: 10.1503/cmaj.090449）で、手引きが引用先として示している。項目文そのものは転記していない（領域ごとの項目数は手引きの公表値）。'
   curriculum:
     kokushi: null
@@ -827,6 +1013,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 原則は、細部の実施方法が法域や組織で異なりうることを前提に、標準（standards）ではなく原則（principles）として提示されたものである、と論文は述べている。9原則の文そのものは転記せず、概念の要約のみを書いた（原則の数は論文の公表値）。本文は出版社のページで全文を確認した。
   curriculum:
     kokushi: null
@@ -835,12 +1027,15 @@
     created: '2026-12-09'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-09'
     by: claude-code
     change: 取り込み：raw/EB2a_evidence_methods_renum.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EB-025
   domain: EB
   subdomain: 診療ガイドラインの作成
@@ -862,6 +1057,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '土台となる living systematic review の定義（継続的な文献監視により新しいエビデンスを取り込み続けるレビュー）と優先づけの考え方は、同シリーズ第1論文 Elliott JH et al. Living systematic review: 1. Introduction—the why, what, when, and how. J Clin Epidemiol. 2017（SRC-5532）で裏づけられる。主出典の優先づけの目安は、この第1論文の living systematic review の優先づけに倣ったものと主出典の本文に明記されている'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 主出典は Living Systematic Review Network の方法論文シリーズ（全4論文）の第4論文。本文の確認は、著者受理原稿（UCL Discovery 経由で公開されているもの）の全文で行い、定義・優先づけの目安・運用要素が公表版の抄録と一致することを確認した。出版社サイトでは Free article として全文が読める。2022年以降の Methods for living guidelines シリーズなど、後続の方法論の展開は本カードでは扱っていない。特定のガイドライン（個別の living guideline の実践）には触れていない。
   curriculum:
     kokushi: null
@@ -870,12 +1071,15 @@
     created: '2026-12-09'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-09'
     by: claude-code
     change: 取り込み：raw/EB2a_evidence_methods_renum.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EB-026
   domain: EB
   subdomain: 診療ガイドラインの作成
@@ -897,6 +1101,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: 検証の規模（22のガイドラインで適用し、EtD を2波で作成したこと）は主出典の本文で確認した。ADAPTE など先行する適応の枠組みとの関係の詳細は、主出典が言及する範囲を超えるため本カードでは扱っていない。EtD の判断項目そのものは EB-010（第1陣）の範囲である。地域適応の対象は国レベルの文脈に限らず、地域や組織の文脈でもありうるが、主出典の検証事例は国の事業である。
   curriculum:
     kokushi: null
@@ -905,12 +1115,15 @@
     created: '2026-12-09'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-09'
     by: claude-code
     change: 取り込み：raw/EB2a_evidence_methods_renum.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EB-027
   domain: EB
   subdomain: 患者市民参画
@@ -932,6 +1145,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: GRADE Handbook（SRC-5510、オンライン版）でも価値観と選好は推奨の判断要素として示され、EtD の判断項目にも「価値観」が含まれる（EB-010、SRC-5512）。また G-I-N PUBLIC Toolkit（SRC-5535）では、患者・市民から情報を集める「相談」、ガイドライン作成グループの構成員として意思決定に加わる「参加」、患者・市民へ情報を伝える「情報提供」の3つが参画の戦略として示されている
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 患者・市民が加われば推奨が実際に変わるかどうかは、ガイドラインや状況によって異なり、出典が一律の効果として示しているわけではない。本カードは、価値観と選好が推奨判断の仕組みの中でどう扱われるかを示したものである。GRADE Handbook はオンライン版で内容が更新されるため、主出典は版の固定された論文（Zhang 2017）とし、Handbook は裏づけにとどめた（第1陣 EB-008・EB-009 と同じ扱い）。
   curriculum:
     kokushi: null
@@ -940,12 +1159,15 @@
     created: '2026-12-09'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-09'
     by: claude-code
     change: 取り込み：raw/EB2a_evidence_methods_renum.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EB-028
   domain: EB
   subdomain: 患者市民参画
@@ -967,6 +1189,12 @@
     legal_basis: B
     source_class: UNKNOWN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 本カードの内容は英国の NIHR の制度文脈に基づくもので、日本の制度や金額の目安を示すものではない。ガイダンスには活動の区分ごとの支払い率が示されているが、金額は英国の制度に固有のため本カードには記載していない（支払い率は2025年12月に改定された）。本ガイダンスは SRC-5514（Briefing notes for researchers、文書番号 27371）とは別の文書である。ライセンスは文書・ページのどちらにも表示を確認できなかったため UNKNOWN とした（第1陣 SRC-5514 と同じ扱い）。
   curriculum:
     kokushi: null
@@ -1002,6 +1230,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: Gardner & Altman 1986（SRC-5518、根拠カード EB-015 の主出典）は、信頼区間を標本データと両立する値の範囲として提示し、区間の幅が精確さを表すことを示している。本カードは、その EB-015 が解釈の細部として範囲外に置いていた誤読の整理を担う。
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0
+      notes: null
   uncertainty: 全文は PMC4877414 で確認した。本カードは、論文の25項目の誤読リストのうち信頼区間に関する項目（第19〜23項目）と、信頼区間の定義の説明（被覆確率は区間の列の性質であること、区間内の値の両立の程度は一様でないこと）に基づく。p値そのものや検出力の誤読（第1〜18・24・25項目）は本カードの範囲外とした。結論文の翻訳転載はせず、誤読とその否定を自作の文で記載した。
   curriculum:
     kokushi: null
@@ -1010,12 +1244,15 @@
     created: '2026-12-10'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-10'
     by: claude-code
     change: 取り込み：raw/EB029_supplement.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EB-030
   domain: EB
   subdomain: EBMの基礎
@@ -1037,6 +1274,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: NNTの定義と信頼区間の扱いは既存カード EB-016（Cook & Sackett 1995、裏づけ Altman 1998）で担われており、本カードは期間依存の具体例と「発症を遅らせる利益を数え落とす」限界を補う
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://academic.oup.com/journals/pages/open_access/funder_policies/chorus/standard_publication_model
+      notes: null
   uncertainty: 全文は原典（Oxford Academic、2020年1月21日オンライン公開）で確認した。数値例（1年で20、5年で4、相対リスク減少はいずれも50%）は出典の仮定例であり、実在の治療の実測値ではない。代替指標として出典が提案する「生涯で何らかの利益を受ける人の割合」と「その人たちの平均の、イベントなしで得られる生存年数」は、生命表解析による推定を前提とする提案であり、標準的な報告様式として確立したものではないため、主張文では提案として書いていない。PMID は登録時に PubMed で照合し 31965151 と確認した（2026-12-11）。
   curriculum:
     kokushi: null
@@ -1045,12 +1288,15 @@
     created: '2026-12-11'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-11'
     by: claude-code
     change: 取り込み：raw/EB030_031_NNT_supplement.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EB-031
   domain: EB
   subdomain: EBMの基礎
@@ -1072,6 +1318,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 信頼区間が無限大を挟む形になることは既存カード EB-016（Altman 1998 の裏づけ）でも扱われており、本カードはそれを意思決定の場面での使用中止提案として位置づけ直す2025年の議論を補う
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 全文は購読制で届かなかったため、主張は抄録（PubMed収載）で確認できる範囲に限った。「1000人あたり何件」という表し方は絶対リスク差の一般的な提示形式であり、出典抄録の文言そのものではない。著者らはGRADEの関係者を含むが、本論文はGRADE Working Groupの公式ガイダンスではなく、著者らの提案（proposal）である。ライセンスは登録時に PubMed の表示（Elsevier の権利留保）で確認し、RESTRICTED とした。
   curriculum:
     kokushi: null
@@ -1080,12 +1332,15 @@
     created: '2026-12-11'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-11'
     by: claude-code
     change: 取り込み：raw/EB030_031_NNT_supplement.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EB-032
   domain: EB
   subdomain: EBMの基礎
@@ -1107,6 +1362,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: 事前確率と尤度比の枠組みそのものは既存カード EB-017（McGee 2002）で担われており、本カードはその確率見積もりが実地では系統的に過大評価されるという2021年の実証を補う
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 書誌と数値はPubMed収載の抄録で確認した（全文はPMC8022260）。調査は2018〜2019年に米国の8州の外来診療施設で行われた仮想場面への回答であり、実際の診療での見積もりを直接測ったものではない。「根拠に基づく範囲」は専門家パネルが文献レビューで定めた正解範囲である。過大評価が過剰診断・過剰利用につながるという部分は著者らの考察（likely contribute）であり、因果を実証したものではない。 登録時（2026-12-16）に PubMed・原典で書誌とライセンスを照合した。
   curriculum:
     kokushi: null
@@ -1115,12 +1376,15 @@
     created: '2026-12-12'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-15'
     by: claude-code
     change: 取り込み：raw/video_supplement_20261216_ingest.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EB-033
   domain: EB
   subdomain: EBMの基礎
@@ -1142,6 +1406,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 尤度比の定義と事前確率への掛け算は既存カード EB-017（McGee 2002）で担われており、本カードは連続量の結果を二分せず区間ごとの尤度比で扱うという2022年の方法論の整理を補う
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 書誌（著者・誌名・2022年・141巻・157-160頁・DOI・PMID 34298090）はPubMed収載情報と誌の目次・引用情報で照合した。主張は抄録で確認できる範囲に限った（全文は購読制）。区間尤度比の考え方自体は以前からあるもので、本論文はそれを連続検査の報告様式として整理・提案したKey Concepts記事であり、新しい実証研究ではない。関節液白血球数の区間例は出典の例示である。 登録時（2026-12-16）に PubMed・原典で書誌とライセンスを照合した。
   curriculum:
     kokushi: null
@@ -1150,12 +1420,15 @@
     created: '2026-12-12'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-15'
     by: claude-code
     change: 取り込み：raw/video_supplement_20261216_ingest.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EB-034
   domain: EB
   subdomain: EBMの基礎
@@ -1177,6 +1450,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: at risk数併記と不確かさ表示の要点自体は既存カード EB-018（Rich et al. 2010）で担われており、本カードは2019年の具体的な表示形式（拡張表＋信頼区間）の提案を補う
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: これは関係者調査に基づく提案であり、ガイドライン上の義務ではない。動画では「ほしいところです」程度の言い方にとどめる。 登録時（2026-12-16）に PubMed・原典で書誌とライセンスを照合した。
   curriculum:
     kokushi: null
@@ -1185,12 +1464,15 @@
     created: '2026-12-13'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-15'
     by: claude-code
     change: 取り込み：raw/video_supplement_20261216_ingest.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EB-035
   domain: EB
   subdomain: EBMの基礎
@@ -1212,6 +1494,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: Liao JJZ, Liu GF, Wu W-C. Dynamic RMST curves for survival analysis in clinical trials. BMC Medical Research Methodology. 2020;20:218（DOI 10.1186/s12874-020-01098-5、PMID 32854619）でも、免疫療法試験では効果の遅れや曲線の交差で比例ハザード仮定が破れやすく、RMSTが推奨されてきたと述べられている
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by-nc/4.0
+      notes: null
   uncertainty: PMIDは登録時に PubMed で照合し 35506526 と確認した（PMCID PMC9081686 で全文確認）。主張は全文で確認できる範囲に限った。 登録時（2026-12-16）に PubMed・原典で書誌とライセンスを照合した。
   curriculum:
     kokushi: null
@@ -1220,12 +1508,15 @@
     created: '2026-12-13'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-15'
     by: claude-code
     change: 取り込み：raw/video_supplement_20261216_ingest.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EB-036
   domain: EB
   subdomain: EBMの基礎
@@ -1247,6 +1538,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 背景の指針は ICH E9(R1) estimand に関する補遺（2019年最終版）で、本論文内で引用・解説されている。打ち切りの基本説明は既存カード EB-018 で担われており、本カードは中止の扱いが問いの定義の問題であるという観点を補う
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0
+      notes: null
   uncertainty: PMIDは登録時に PubMed で照合し 37501156 と確認した（PMCID PMC10375689 で全文確認）。 登録時（2026-12-16）に PubMed・原典で書誌とライセンスを照合した。
   curriculum:
     kokushi: null
@@ -1255,9 +1552,12 @@
     created: '2026-12-13'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-15'
     by: claude-code
     change: 取り込み：raw/video_supplement_20261216_ingest.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）

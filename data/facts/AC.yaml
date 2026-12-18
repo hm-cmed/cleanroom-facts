@@ -19,6 +19,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-6341（WHO カイロプラクティック基礎教育・安全ガイドライン 2005 Part 2。絶対禁忌・相対禁忌の定義と個別リスト）、SRC-6342（WHO オステオパシー教育ベンチマーク 2010 §3。直接手技の絶対禁忌・相対禁忌のリスト）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 3点で一致を確認：適応症・絶対禁忌症・相対禁忌症の3分類は国家試験出題基準2026年版（あん摩マッサージ指圧理論 5-C）の原典と主出典の教科書で確認した。絶対禁忌・相対禁忌の定義（相対禁忌は方法の変更で対応できる、禁忌は部位に限る場合がある）は WHO の2文書の本文で一致した。代表例（悪性腫瘍、急性感染症、急性骨折、出血性疾患）は WHO カイロプラクティックガイドラインの絶対禁忌リストと WHO オステオパシーベンチマーク §3.1 のリストの両方に載るものに限り、骨粗鬆症は同ベンチマークで相対禁忌とされるものに限った。教科書固有の禁忌症リストの逐語照合は本文未入手のため未実施で、教科書のリストとの差異は登録側の照合事項（未解決事項）。各禁忌の医学的根拠（病態・診断）は医学カードを参照すること。
   curriculum:
     kokushi: あはき国試2026 あん摩マッサージ指圧理論 5-C
@@ -54,6 +60,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 出典内の位置：Cochrane Database Syst Rev 2024;(2):CD004871（pub5）の抄録 Main results。収載試験の対象は亜急性〜慢性の頸部痛（非特異的頸部痛が85%、神経根症6%、頸原性頭痛9%）で、「肩こり」そのものを対象とした質の高い臨床研究は本パートの探索（PubMed）では確認できなかった。そのため本カードは頸部痛のエビデンスで肩こり・頸肩腕の痛みの位置づけを示すものとし、しびれ（神経根症）への効果の個別の結論はレビューに示されていないため含めていない。あん摩・指圧に限った試験の内訳はレビュー本文の照合が必要（未解決事項）。
   curriculum:
     kokushi: あはき国試2026 東洋医学臨床論 4-A（肩こり、頸肩腕の痛みとしびれ）
@@ -62,12 +74,15 @@
     created: '2026-12-06'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/AM1a_anma_primary.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AC-003
   domain: AC
   subdomain: 腰痛
@@ -89,6 +104,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 出典内の位置：Cochrane Database Syst Rev 2015;(9):CD001929（pub3）の抄録 Main results と Authors' conclusions。結論の確かさが低いことは、著者らの結論文（very little confidence）を主張文に含めて明示した。エビデンスの格下げ理由はバイアスのリスクと不精確さである。腰痛の診断・治療の総論は PT1 の MS-003（腰痛診療ガイドライン2019）に本籍があり、本カードはマッサージの効果のエビデンスに限る。あん摩・指圧に限った試験の内訳はレビュー本文の照合が必要（未解決事項）。
   curriculum:
     kokushi: あはき国試2026 東洋医学臨床論 4-A（腰下肢の痛みとしびれ）
@@ -97,12 +118,15 @@
     created: '2026-12-06'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/AM1a_anma_primary.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AC-004
   domain: AC
   subdomain: 頭痛
@@ -124,6 +148,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0
+      notes: null
   uncertainty: 出典内の位置：J Headache Pain 2014;15:67 の抄録。収載6試験はすべて慢性緊張型頭痛で、片頭痛に対する手技療法の無作為化比較試験はこのレビューには収載されていない。したがって本カードの示す位置づけは緊張型頭痛に限られ、片頭痛への効果は主張しない。頭痛の分類・診断は医学カードを参照すること。マッサージの1試験の個別の結果（試験単位の効果量）はレビュー本文の照合が必要（未解決事項）。
   curriculum:
     kokushi: あはき国試2026 東洋医学臨床論 4-A（頭痛）
@@ -132,12 +162,15 @@
     created: '2026-12-06'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/AM1a_anma_primary.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AC-005
   domain: AC
   subdomain: 消化器の症候
@@ -159,6 +192,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://karger.com/pages/terms-and-conditions
+      notes: null
   uncertainty: 出典内の位置：Complement Med Res 2025;32(6):522-541 の抄録 Results（便秘の重症度 SMD -1.64、週の排便回数 SMD 1.17、便の性状 SMD 1.2、生活の質 SMD -1.71、痛み SMD -1.26、いずれも統計学的に有意）。収載試験は2009〜2024年公表のもので、便秘の原因（機能性、神経因性など）は混在する。食欲不振に対するあん摩・マッサージ・指圧の臨床研究は本パートの探索（PubMed）では確認できなかったため、本カードは便通異常（便秘）に限り、食欲不振は作らなかった候補に記録した。便秘の病態・診断は医学カードを参照すること。
   curriculum:
     kokushi: あはき国試2026 東洋医学臨床論 4-A（食欲不振、便通異常）
@@ -167,12 +206,15 @@
     created: '2026-12-06'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/AM1a_anma_primary.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AC-006
   domain: AC
   subdomain: リスク管理
@@ -194,6 +236,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-7144（Yin ら 2014。有害事象の種類と重篤な事象の内訳）、SRC-7145（WHO 手指衛生ガイドライン 2009。手指衛生の5つの機会と方法）、SRC-6350（Furlan ら 2015。軽い有害事象として痛みの一時的な増強が最も多かったこと）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 3点の組み立て：リスク管理の構成（4項目）は出題基準2026年版の公式PDF本文で 6-A の項目構成を確認した（項目の一覧そのものに当たる範囲で1点）。有害事象の種類は Yin ら 2014 の本文（PMC 全文）の報告内容で確かめた（1点）。感染防止対策は WHO 手指衛生ガイドライン 2009 の本文（5つの機会の枠組みは同ガイドラインの技術参照マニュアルでも確認）で確かめた（1点）。教科書『あん摩マッサージ指圧理論』第3版は、リスク管理の章の頁対照が未実施で本文を確認できていないため、主出典にも裏づけにも数えていない（当初は主出典に置いていたが、独立検証の指摘で主出典を出題基準に改めた）。Yin ら 2014 は症例報告等を含む報告の集積であり、138件は発生頻度を示す数値ではない。WHO のガイドラインは医療全般を対象とするもので、施術所の実務への当てはめは手指衛生の一般原則の範囲にとどまる。滅菌・消毒の具体的な手順や感染性廃棄物の扱いは、はり師・きゅう師側の出題基準（安全管理）にも項目があるが、本カードでは扱わない。
   curriculum:
     kokushi: あはき国試2026 あん摩マッサージ指圧理論 6-A リスク管理の概要と方法
@@ -229,6 +277,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-7146（Robinson ら 2011。指圧の試験は9件でエビデンスは量・質とも不十分、経穴指圧では施設入所高齢者の睡眠の改善を示す質の高いエビデンスがあったとする整理）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 出典内の位置：Sleep Med Rev 2018;37:24-34 の抄録。収載32試験は著者らが中等度から高度の質と評価した無作為化比較試験で、評価法はポリソムノグラフィ、アクチグラフィ、自己評価式の睡眠の質の尺度が混在する。数値（PSQI の平均差 -3.41、I² 12%）は抄録の記載と一致する。結論の確かさ：シャム比較の異質性は低い一方、著者らが主たる限界として挙げるのは患者と施術者の盲検ができないことによるバイアスの高いリスクであり、介入内容・対象集団は多様である。効果の確かさは「示唆」の段階にとどまるものとして主張文に書いた。マッサージ単独を介入として不眠症そのものを対象とした系統的レビューは、本パートの PubMed 探索では確認できなかった（脳卒中後不眠へのマッサージ、高齢者不眠への推拿はいずれもレビューの実施計画（プロトコル）論文のみで、結果を示すレビューはなかった）。不眠の診断・治療の総論は医学カードを参照すること。
   curriculum:
     kokushi: あはき国試2026 東洋医学臨床論 4（頻度の高い症候：不眠）
@@ -237,12 +291,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/AM2_anma_massage_shiatsu.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AC-008
   domain: AC
   subdomain: 月経困難症への施術
@@ -264,6 +321,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-7146（Robinson ら 2011。経穴指圧の最も強いエビデンスのある領域の一つとして月経困難症を含む痛みを挙げる整理）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: 出典内の位置：Complement Ther Med 2025;95:103272 の抄録 Results と結論。収載試験の多くはバイアスのリスクが低いか不明（low or unclear）と評価されている。数値（対照別の平均差3件）はいずれも抄録の記載と一致する。結論の確かさ：著者らがエビデンスの質を低いと明言しているため、主張文でも確かさが低いことを明記した。個別の経穴（三陰交など）ごとの効果は、このレビューでは分けて示されていないため、特定の経穴への指圧の効果としては書いていない。対象は原発性月経困難症に限られ、器質的な原因による続発性月経困難症は含まれない。月経困難症の病態・診断・薬物治療は医学カードを参照すること。
   curriculum:
     kokushi: あはき国試2026 東洋医学臨床論 4（頻度の高い症候：月経異常）
@@ -272,12 +335,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/AM2_anma_massage_shiatsu.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AC-009
   domain: AC
   subdomain: 疲労・倦怠感への施術
@@ -299,6 +365,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-7143（Wang ら 2021。乳がん生存者の疲労へのマッサージの系統的レビュー。肯定的な結果と、収載研究の設計上の問題・大規模なシャム対照試験の必要性を指摘）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 'unresolved：https://api.crossref.org/works/10.1007/s00520-023-07926-w: 再試行の上限'
   uncertainty: 出典内の位置：Support Care Cancer 2023;31(8):464 の抄録。数値（11試験・789人、標準化平均差 -1.69、乳がんのサブグループ -1.62）は抄録の記載と一致する。結論の確かさ：効果量の信頼区間が広く研究数も11件にとどまること、Wang ら 2021 が収載研究の盲検・割付の不十分さを指摘していることから、確かさは限定的と主張文に明記した。収載試験の手技はリフレクソロジーや中国式マッサージなどを含み、あん摩そのものを介入とした試験の内訳は抄録では確認できない。施術の至適な頻度・時間についての著者らの提案（週2回・3〜5週、1回20〜40分）はサブグループ解析に基づくもので、確立した用法ではないため主張には含めなかった。がん関連疲労の病態・評価は医学・看護のカードを参照すること。
   curriculum:
     kokushi: あはき国試2026 東洋医学臨床論 4（頻度の高い症候：疲労・倦怠感）
@@ -334,6 +406,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 出典内の位置：Cochrane Database Syst Rev 2015;(11):CD003281 の抄録（PMC版で確認）。数値（59試験・7,667人、対シャムのリスク比3件、エビデンスの質 low／moderate）は抄録の記載と一致する。全59試験のうち全領域でバイアスのリスクが低いと判定されたのは2試験で、25試験は1つ以上の領域でリスクが高いとされている。対象は手術を受ける人への予防的な介入であり、術後以外の悪心・嘔吐（妊娠悪阻、化学療法に伴うもの等）への効果はこのレビューでは扱われていないため、本カードの知見は術後の悪心・嘔吐の予防に限られる。2025年にネットワークメタ解析による更新版（pub5）が刊行されていることは確認したが、本カードでは数値を全文で照合できた2015年版を用いた（未解決事項参照）。悪心・嘔吐の病態・原因・制吐薬による治療は医学カードを参照すること。
   curriculum:
     kokushi: あはき国試2026 東洋医学臨床論 4（頻度の高い症候：悪心・嘔吐）
@@ -342,12 +420,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/AM3_anma_massage_shiatsu.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AC-012
   domain: AC
   subdomain: 線維筋痛症への施術
@@ -369,6 +450,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: SRC-7942（Yuan ら 2015。無作為化・非無作為化を含む10試験の手技別レビュー。筋膜リリースは中等度のエビデンス、結合組織マッサージと指圧は限定的な支持、スウェーデン式マッサージは効果がない可能性、とする整理を抄録で確認）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 出典内の位置：PLoS One 2014;9(2):e89304 の抄録。数値（9試験・404人、5週間以上のサブグループの標準化平均差4件）は抄録の記載と一致し、符号の向きも抄録どおり（改善を正の値で表示）とした。結論の確かさ：効果が示されたのは5週間以上というサブグループ解析に基づき、著者ら自身が適格研究の少なさと追跡の根拠のなさを限界として挙げている。収載試験の手技は多様で、あん摩そのものを介入とした試験の内訳は抄録では確認できない。線維筋痛症の診断・病態・薬物治療は医学カードを参照すること。
   curriculum:
     kokushi: あはき国試2026 東洋医学臨床論 4（頻度の高い症候：線維筋痛症）
@@ -377,12 +464,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/AM3_anma_massage_shiatsu.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AC-013
   domain: AC
   subdomain: がん性疼痛への施術
@@ -404,6 +494,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-7944（Win Myint ら 2025。36試験・3,671人で施術直後の痛みの標準化平均差-0.51、全アウトカムの確実性は非常に低く大半の研究のバイアスのリスクが不明か高いとする評価を抄録で確認）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 出典内の位置：Pain Med 2016;17(8):1553-1568 の抄録（PMC全文で確認）。数値（16研究の内訳、対照別の標準化平均差-0.20／-0.55、弱い推奨の範囲）は抄録の記載と一致する。結論の確かさ：主出典の推奨が弱い推奨にとどまること、裏づけのレビューが確実性を非常に低いと評価していることを主張文に明記した。収載試験の手技やがんの種類・病期は多様で、特定の手技や特定のがんへの効果としては書いていない。がん性疼痛の病態・評価・薬物治療（オピオイド等）は医学カードを参照すること。
   curriculum:
     kokushi: あはき国試2026 東洋医学臨床論 4（頻度の高い症候：がん性疼痛）
@@ -412,12 +508,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/AM3_anma_massage_shiatsu.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AC-014
   domain: AC
   subdomain: 認知症の行動・心理症状への施術
@@ -439,6 +538,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-7946（Wu ら 2017。11研究・526人で行動・心理症状の総スコアと身体的／言語的な攻撃的・非攻撃的行動の下位スコアが有意に下がり、不安・悲しみ・怒りは下がらなかったこと、サンプルが小さく質が低いため結論を出すのは難しいとする著者らの結論を抄録で確認）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 出典内の位置：Int J Nurs Stud 2019;96:132-142 の抄録。数値（11試験・825人、Cohen-Mansfield Agitation Inventory の標準化平均差-0.56、Cornell Scale の平均差-6.14と各解析の試験数・人数）は抄録の記載と一致する。結論の確かさ：収載11試験のうち2試験（95人）はバイアスのリスクが高いとされ、各アウトカムに使えた試験は3〜6件と少ない。対照は「身体的接触がない」条件に限られており、注意や接触そのものの効果と手技の効果を分けることは難しい。認知症の診断・病態・薬物治療は医学カードを参照すること。
   curriculum:
     kokushi: あはき国試2026 東洋医学臨床論 4（頻度の高い症候：認知症の行動・心理症状）
@@ -447,12 +552,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/AM3_anma_massage_shiatsu.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AC-015
   domain: AC
   subdomain: 変形性膝関節症への施術
@@ -474,6 +582,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-7948（Perlman ら 2019。多施設無作為化比較試験222人。8週時点でWOMAC総合スコアの群間差が軽い接触の対照に対して-8.16、通常ケアに対して-9.55、52週時点では群間差は有意でなかったことを抄録で確認）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 出典内の位置：Complement Ther Clin Pract 2022;46:101522 の抄録（PubMedで確認）。収載12試験・737人、時期別の結果とGRADEの評価（通常のマッサージは低〜中等度、アロマ併用は非常に低い）は抄録の記載と一致する。著者らは限界として、試験間の方法の異質性と各試験の対象者数の少なさを挙げている。個別の時期別の効果量（標準化平均差）は抄録に示されていないため、主張文では方向と時期のみを書いた。変形性膝関節症の診断・病態・薬物治療・手術は医学カードと整形外科系（OS系）のカードを参照すること。
   curriculum:
     kokushi: あはき国試2026 東洋医学臨床論 4（頻度の高い症候：変形性膝関節症）
@@ -482,12 +596,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/AM3_anma_massage_shiatsu.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AC-016
   domain: AC
   subdomain: 脳卒中後の痙縮への施術
@@ -509,6 +626,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 'unresolved：https://api.crossref.org/works/10.3390/ijerph18094424: 再試行の上限'
   uncertainty: 出典内の位置：Int J Environ Res Public Health 2021;18(9):4424 の抄録（PubMed・PMCで確認）。数値（18試験・1,989人、modified Ashworth scale の平均差-0.15／-0.59、Fugl-Meyer Assessment の平均差2.75）は抄録の記載と一致する。バイアスのリスクはPEDroスケールで評価されているが、尺度別の統合された確実性の評価（GRADE等）は抄録では示されていない。上肢の痙縮の平均差-0.15は絶対値としては小さく、臨床的な意味の大きさは主張文では断定していない。日常生活動作・歩行・バランス・生活の質については著者らも結論が定まらない（inconclusive）としている範囲であり、本カードでは扱わない。脳卒中の病態・診断・治療と痙縮への薬物治療・リハビリテーションの総論は医学カードと理学療法系のカードを参照すること。
   curriculum:
     kokushi: あはき国試2026 東洋医学臨床論 4（頻度の高い症候：脳卒中後の痙縮）

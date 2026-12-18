@@ -19,6 +19,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-6541（Fujimoto・Swanson 2016 の総説。OCT が眼科の標準的な検査となり、診断・経過評価・治療効果の判定に使われていること）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 出典内の位置：原理と最初の実証（低コヒーレンス干渉計による断層像、網膜乳頭周囲での撮影）は主出典の抄録で確認した。層別の厚みの評価や疾患への応用は SRC-6541 の総説で裏づけた。緑内障の検査としての診断精度の数値は EY-029 が担い、本カードでは扱わない。出題基準の項目単位の対応は原典で確認できていないため、kokushi は空欄とした。
   curriculum:
     kokushi: null
@@ -27,12 +33,15 @@
     created: '2026-12-06'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/VT1a_orthoptics_primary.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: VG-002
   domain: VG
   subdomain: 眼底写真撮影の進め方と法的な位置づけ
@@ -54,6 +63,12 @@
     legal_basis: C
     source_class: GOV_JP
     corroboration: SRC-6500（視能訓練士法施行規則第15条。具体的な指示が必要な検査の一覧）、SRC-6555（厚生労働省の検討会資料。眼底写真撮影を含む業務の概要）、SRC-6543（Panwar ら 2016 の総説。散瞳型・無散瞳型の眼底カメラと、記録・スクリーニングへの利用）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 出典内の位置：視能訓練士法第18条（医師の具体的な指示を受けなければ、厚生労働省令で定める矯正訓練又は検査を行ってはならないこと）、施行規則第15条（検査の列挙）。施行規則の条文は、厚生労働省の検討会参考資料に収載された現行条文で照合した（施行規則は昭和46年厚生省令第28号）。技術面（散瞳型と無散瞳型の別、記録とスクリーニングへの利用）は、公式資料（SRC-6555）と総説（SRC-6543）を含む3点で一致を確認した。撮影画角などの数値は3点で一致が取れなかったため書いていない。出題基準の項目単位の対応は原典で確認できていないため、kokushi は空欄とした。
   curriculum:
     kokushi: null
@@ -89,6 +104,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-6545（Odom ら 2016。ISCEV の VEP 標準。パターン反転・パターン出現消失・閃光の3つの標準プロトコル）、SRC-6546（Constable ら 2017。ISCEV の EOG 標準。暗順応15分と明順応15分の記録と light peak:dark trough ratio）、SRC-6500（視能訓練士法施行規則第15条。網膜電図検査・眼球電図検査・視覚誘発脳波検査が具体的な指示の必要な検査であること）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.springer.com/tdm
+      notes: null
   uncertainty: 出典内の位置：全視野ERGの標準応答が順応状態と刺激強度で定まることは主出典の抄録で確認した。VEP が視路の機能の情報を与えることは SRC-6545 の抄録、EOG が網膜色素上皮の機能をみる検査であることは SRC-6546 の抄録で確認した。なお全視野ERGのISCEV標準には2022年版の更新がある。本カードは依頼の指定どおり2015年版を主出典としたため、登録側で2022年版への差し替えを検討されたい。網膜電図への言及のみの既存カード RE-017 とは、検査の原理と適応の整理という点で役割が異なる。出題基準の項目単位の対応は原典で確認できていないため、kokushi は空欄とした。
   curriculum:
     kokushi: null
@@ -97,12 +118,15 @@
     created: '2026-12-06'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/VT1a_orthoptics_primary.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: VG-004
   domain: VG
   subdomain: 眼圧測定（Goldmann圧平眼圧計）と隅角検査の進め方
@@ -124,6 +148,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-1266（日本緑内障学会 緑内障診療ガイドライン第5版。圧平眼圧測定と隅角検査の位置づけ）、SRC-6556（Johns Hopkins Wilmer Eye Institute の成書の章。点眼麻酔、プリズム、コバルトブルーの照明、半円像の内縁を合わせる手順）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://karger.com/pages/terms-and-conditions
+      notes: null
   uncertainty: 圧平の原理は主出典の原著に基づき、直径3.06mmの設計と測定の手順は SRC-6556 で、隅角検査を含む組み合わせ評価の位置づけは SRC-1266 で確かめ、3点で一致を確認した。角膜の厚みなどが測定値に影響することの細部と、緑内障の検査の診断精度は EY-029 が、治療の原則は EY-030 が担い、本カードでは扱わない。出題基準の項目単位の対応は原典で確認できていないため、kokushi は空欄とした。
   curriculum:
     kokushi: null
@@ -132,12 +162,15 @@
     created: '2026-12-06'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/VT1a_orthoptics_primary.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: VG-005
   domain: VG
   subdomain: 涙液検査（Schirmer試験・BUT）の進め方と結果の読み方
@@ -159,6 +192,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-6548（Tsubota ら 2017。Asia Dry Eye Society のコンセンサス。フルオレセインによるBUTの測り方と、5秒を境とする読み方）、SRC-6557（Wolffsohn ら 2017。TFOS DEWS II の診断法レポート。Schirmer第I法の手順＝麻酔なし、下眼瞼への試験紙の設置、5分後の測定）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 出典内の位置：2016年版の診断基準（自覚症状とBUT 5秒以下の2項目、Schirmer試験を診断項目に含めない理由）は主出典の本文で確認した。BUTの測定の進め方（染色後に瞬目させ、開瞼を保って最初の破壊までの時間を測り、複数回の平均を用いる）は SRC-6548 で、Schirmer第I法の手順は SRC-6557 でも同じであり、3点で一致を確認した。閾値の扱いは枠組みで異なり、ADES のコンセンサスは5秒未満を異常とする表現、DEWS II は別の閾値を用いるため、数値は日本の診断基準にそろえた。ドライアイの診療ガイドライン（日本眼科学会）が別にあることは確認したが、本カードは依頼の指定どおり診断基準（2016年版）を主出典とした。出題基準の項目単位の対応は原典で確認できていないため、kokushi は空欄とした。
   curriculum:
     kokushi: null
@@ -194,6 +233,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-7360（Meyer 2025。細隙灯の光学と、光学切片・後方照明をはじめとする観察技法の総説）、SRC-7361（Jiménez-Villar ら 2024。細隙灯は照明系と生体顕微鏡の2要素からなり両者が独立に回転すること、光学切片が形態の観察に最も弁別的であること）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 3点の組み立て：Martin 2018（SRC-7359、本文で観察系と照明系の2つのアームが独立に回転すること、倍率と照明の調整、直接・間接・後方・強膜散乱などの照明法と光束の幅（平行六面体と光学切片）の使い分けを確認）、Meyer 2025（SRC-7360、本文）、Jiménez-Villar ら 2024（SRC-7361、本文）の3点で一致を確かめた。観察の順序（外側から内側へ）は臨床の標準的な進め方として3点の記述の対象範囲（眼瞼から前部硝子体までの前眼部構造）に基づくが、順序そのものを単一の資料の手順書として写したものではない。前房の細胞・フレアの半定量的なグレード分類の細目は本カードでは扱わない。眼科基本検査の枠組みは HX-007 を参照する。
   curriculum:
     kokushi: 視能訓練士国試R9 VI 視能検査（前眼部検査）
@@ -202,12 +247,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/VT2_orthoptics.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: VG-007
   domain: VG
   subdomain: 超音波検査（Aモード・Bモード）
@@ -229,6 +277,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-7363（Raharja ら 2026。B スキャンの実践的な総説。A スキャン（time-amplitude）は眼軸長の生体計測に用い、超音波は角膜浮腫・前房出血・成熟白内障・硝子体出血などの混濁を透過して後眼部をみる）、SRC-7364（Rabinowitz & Carrasco 2012。標準化エコーグラフィは A スキャンと B スキャンを組み合わせ、病変の計測と組織の性状の評価に使う）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://journals.sagepub.com/page/policies/text-and-data-mining-license
+      notes: null
   uncertainty: 3点の組み立て：Kadakia ら 2023（SRC-7362、本文で A スキャンは一次元のエコー振幅表示で眼軸長測定と腫瘍のエコー性状に、B スキャンは二次元の灰色調の断層像に使うこと、光学式より透過性に優れ分解能は低いことを確認）、Raharja ら 2026（SRC-7363、本文）、Rabinowitz & Carrasco 2012（SRC-7364、本文）の3点で一致を確かめた。探触子の周波数の数値は資料間で表記が異なる（例：A スキャン7〜11MHz・B スキャン10〜20MHz とする資料と、診断用 A スキャン8MHz・B スキャン10MHz とする資料がある）ため、主張文には周波数を書かなかった。第56回視能訓練士国家試験（SRC-6574）では午後第31問で超音波 B モード検査が問われているが、本カードの3点には数えていない。
   curriculum:
     kokushi: 視能訓練士国試R9 VI 視能検査（画像検査）
@@ -237,12 +291,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/VT2_orthoptics.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: VG-008
   domain: VG
   subdomain: 角膜形状検査（ケラトメータ・角膜トポグラフィ）
@@ -264,6 +321,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-7366（Cavas-Martínez ら 2016。角膜トポグラフィの技術と円錐角膜の形態的な特徴・評価指標の総説）、SRC-7367（Zhang ら 2021。ケラトメータは中心部の曲率を測り測定範囲が中心部に限られること、指標のゆがみや急な角膜が円錐角膜の手がかりになること）、SRC-7368（Kamiya ら 2021。プラチド式角膜トポグラフィのカラーコードマップが日常臨床で広く使われ円錐角膜の判別に用いられること）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 'unresolved：https://api.crossref.org/works/10.4103/ijo.IJO_850_17: 再試行の上限'
   uncertainty: 3点の組み立て：Martin 2018 第2部（SRC-7365、本文でプラチド式ケラトスコピーとトポグラフィの原理を確認）、Cavas-Martínez ら 2016（SRC-7366、本文）、Zhang ら 2021（SRC-7367、本文）の3点で、ケラトメータは中心部の曲率測定で範囲が限られること、トポグラフィは反射像から前面全体の屈折力マップを作ること、円錐角膜では非対称な急峻化が手がかりになることの一致を確かめ、Kamiya ら 2021（SRC-7368）をカラーコードマップの臨床利用の裏づけとした。K 値の正常範囲などの数値は資料間で単一の基準が定まらないため主張文には書かなかった。円錐角膜の診断基準そのものは医学カードが担い、本カードでは検査の読み方の範囲に限る。
   curriculum:
     kokushi: 視能訓練士国試R9 VI 視能検査（角膜検査）
@@ -299,6 +362,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-7372（Witkin & Salz 2015。蛍光眼底造影の実施法。静脈注射したフルオレセインが青い光（約480nm）で励起され黄緑色の蛍光（約525nm）を発し、励起・障壁フィルターを備えた眼底カメラで撮影すること）、SRC-7369（Behboudi ら 2009。蛍光眼底造影の副作用の分類。軽度は吐き気・嘔吐・かゆみ・くしゃみ・血管迷走神経反応、中等度はじんま疹・失神など、重度は気管支攣縮・アナフィラキシーなどで、大半は軽度であること）、SRC-7370（Marziali ら 2022。小児の蛍光眼底造影の有害事象の前向き評価。多くは吐き気・嘔吐・かゆみ・血管外漏出などの軽い反応で、重い反応はまれであること）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 3点の組み立て：Littlewood ら 2019（SRC-7371、本文で散瞳、注射前の写真撮影、肘部静脈への注射、励起光465〜490nm・蛍光520〜530nm・障壁フィルターの原理を確認）、Witkin & Salz 2015（SRC-7372、本文）、Behboudi ら 2009（SRC-7369、本文）および Marziali ら 2022（SRC-7370、本文）の4点で、検査の原理・進め方と副作用の重みづけの一致を確かめた。波長の数値（465〜490nm、520〜530nm）は SRC-7371 と SRC-7372（約480nm・約525nm）とで整合する範囲で書いた。色素の到達時間（腕から眼までの時間）や各相の秒数は資料や個人で幅があるため主張文には書かず、撮影相の細かな名称の列挙もしていない。国内で用いる製剤の効能・効果と保険適用の範囲は添付文書を根拠に確認していないため、本カードでは扱わない。眼底写真撮影そのものは VG-002 が担う。
   curriculum:
     kokushi: 視能訓練士国試R9 VI 視能検査（眼底検査）
@@ -307,12 +376,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/VT2_orthoptics.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: VG-010
   domain: VG
   subdomain: OCTアンギオグラフィの読み方
@@ -334,6 +406,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-7373（Anvari ら 2021。OCTA のアーチファクトの総説。眼球運動・層の誤認識・投影・信号低下によるアーチファクトが多く、診断と定量を誤らせること）、SRC-7375（Borrelli ら 2019。OCTA の原理と解釈の総説。繰り返し B スキャンの比較で血流を検出すること、表層・中間・深層の毛細血管叢と脈絡膜毛細血管板を分けて表示すること、アーチファクトの種類と対策）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 3点の組み立て：Chalam & Sambhav 2016（SRC-7374、本文でモーションコントラストによる非侵襲の血流画像化、蛍光眼底造影との比較で深層の毛細血管網を分けられること、漏れが映らないこと、画角が狭いこと、アーチファクトが多いことを確認）、Anvari ら 2021（SRC-7373、本文）、Borrelli ら 2019（SRC-7375、本文）の3点で一致を確かめた。毛細血管叢の分け方は資料により表層・深層の2層とするものと、中間層を含めるものがあるため、主張文では表層と深層を軸に書き、中間層の細目は書かなかった。血管密度などの定量値の基準値は機器と解析方法で異なるため、主張文には数値を書いていない。OCT による層構造の評価そのものは VG-001 が担い、本カードは血流の評価に限る。
   curriculum:
     kokushi: 視能訓練士国試R9 VI 視能検査（画像検査）
@@ -342,12 +420,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/VT2_orthoptics.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: VG-011
   domain: VG
   subdomain: 眼底自発蛍光検査
@@ -369,6 +450,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-8158（Sparrow 2010。眼底自発蛍光の信号はRPEのリポフスチンのビスレチノイドに主に由来し、地図状萎縮は著しく低下した蛍光の領域として認められ、増強した信号はリポフスチンの増加のほか光酸化や視細胞側のビスレチノイド過剰でも起こりうること）、SRC-8160（Gabai ら 2015。FAFは色素注射なしに網膜の代謝と健康状態をみる検査で、信号低下はRPE細胞の減少・リポフスチン低下を、線維化・網膜内液・色素・血液も信号を下げうること、信号増強はリポフスチンの蓄積に対応すること）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc/3.0/
+      notes: null
   uncertainty: 3点の組み立て：Calvo-Maroto & Cerviño 2018（SRC-8159、本文で短波長FAFは主にRPEのリポフスチン［主成分A2E］に由来し、RPEの健康状態とリポフスチン／メラニンの分布の情報を与える非侵襲的検査であることを確認）、Sparrow 2010（SRC-8158、本文）、Gabai ら 2015（SRC-8160、本文）の3点で、原理と読み方の一致を確かめた。近赤外自発蛍光（メラニン由来）の細目は本カードでは扱わず、短波長FAFを軸にした。励起・発光の波長の数値は資料間で表現の幅がある（リポフスチンの励起300〜600nm・発光480〜800nmなど）ため主張文には書かなかった。個別疾患のFAFパターンの細目は疾患ごとの医学カードが担う。眼底写真撮影は VG-002、蛍光眼底造影は VG-009 が担う。
   curriculum:
     kokushi: 視能訓練士国試R9 VI 視能検査（眼底検査・画像検査）
@@ -377,12 +464,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/VT3_orthoptics.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: VG-012
   domain: VG
   subdomain: 前眼部OCT
@@ -404,6 +494,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-8162（Kalev-Landoy ら 2007。OCTで前房隅角を撮影し、狭隅角・閉塞隅角やプラトー虹彩の虹彩の形が高分解能で描かれ、非接触で迅速な前房評価ができること）、SRC-8163（Avila ら 2006。高速OCTによる角膜の断層撮影で、角膜・フラップ・後方実質の厚みを非接触で測り、LASIK後の管理と合併症の評価に使えること）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 3点の組み立て：Maslin ら 2015（SRC-8161、本文でAS-OCTは低コヒーレンス干渉法による非接触・迅速な断層撮影で、角膜が透明で座位が取れる場合に用い、隅角の客観的・定量的な評価ができること、UBMは角膜混濁時やプラトー虹彩・毛様体の評価に用いることを確認）、Kalev-Landoy ら 2007（SRC-8162、本文）、Avila ら 2006（SRC-8163、本文）の3点で、原理・進め方・読み方の一致を確かめた。隅角の定量パラメータ（AOD・TISAなど）の定義と基準値の細目は資料・機器で扱いが異なるため主張文には書かなかった。SRC-8162 は後眼部用OCTを前眼部に応用した初期の研究であり、現行の前眼部専用機の性能とは異なる点に注意する。網膜のOCTは VG-001、隅角鏡による隅角検査は VG-004 が担う。
   curriculum:
     kokushi: 視能訓練士国試R9 VI 視能検査（画像検査）
@@ -412,12 +508,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/VT3_orthoptics.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: VG-013
   domain: VG
   subdomain: 角膜内皮細胞検査（スペキュラーマイクロスコピー）
@@ -439,6 +538,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-8165（Duman ら 2016。健常者564眼の非接触スペキュラーマイクロスコピーで、細胞密度・平均細胞面積・CV・六角形細胞率・角膜中心厚を測り、加齢とともに細胞密度と六角形細胞率が下がること）、SRC-7359（Martin 2018。細隙灯・スペキュラーマイクロスコピーなどによる角膜・前眼部の評価の総説。VT2 の VG-006［細隙灯顕微鏡検査］の裏づけにも使われた出典で、本カードでは内皮の定量評価の側から再利用した）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: 3点の組み立て：Vigueras-Guillén ら 2020（SRC-8164、本文でスペキュラーマイクロスコピーは内皮と前房水の境界面の鏡面反射を捉える非接触・非侵襲の撮影法で、ECDは1平方ミリメートル当たりの細胞数、CVは細胞の大きさの変動係数［polymegethism］、HEXは六角形細胞の割合［pleomorphism］であることを確認）、Duman ら 2016（SRC-8165、本文）、Martin 2018（SRC-7359、本文）の3点で、原理と3指標の読み方の一致を確かめた。細胞密度などの正常値の数値は対象集団（年齢・人種・疾患）で大きく異なる（例：SRC-8165 の健常成人では平均およそ2,700細胞/mm2台、SRC-8164 の移植後眼では1年で平均1,377細胞/mm2）ため、主張文には基準値の数値を書かなかった。解析に必要な細胞数（像の選定基準）は機器・解析法で異なるため、主張文では「解析に足る連続した細胞」という表現にとどめた。細隙灯による前眼部観察は VG-006 が担い、本カードは内皮の定量評価に限る。
   curriculum:
     kokushi: 視能訓練士国試R9 VI 視能検査（前眼部検査・角膜検査）
@@ -447,12 +552,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/VT3_orthoptics.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: VG-014
   domain: VG
   subdomain: 光学式眼軸長測定
@@ -474,6 +582,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: SRC-8167（Nakhli 2014。光学式生体計測と圧平超音波の眼軸長は強く一致し再現性も高いが、短眼軸では差が出やすく光学式が望ましいこと）、SRC-8168（González-Godínez ら 2022。濃い白内障では眼軸長の測定不能率がPCIで高く［68.57％］、スウェプトソースOCT式では低く［21.43％］、浸漬超音波との比較でも光学式の位置づけを示した研究）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 3点の組み立て：Khorrami-Nejad ら 2023（SRC-8166、本文で光学式［IOLMaster 700］と超音波式の眼軸長・前房深度の一致は優れ互換的に使えること、接触式超音波は角膜への圧迫で眼軸長・前房深度を短く測る問題があること、PCIの原理を確認）、Nakhli 2014（SRC-8167、本文）、González-Godínez ら 2022（SRC-8168、本文）の3点で、進め方と使い分けの一致を確かめた。測定不能率の数値（PCI 68.57％など）は SRC-8168 の濃い白内障に限った単一研究の結果であり、一般の白内障全体の値ではないため主張文には書かず、本メモの範囲にとどめた。光学式の測定対象（網膜色素上皮まで）と超音波式（内境界膜まで）の基準面の違いによる系統的な差の細目は、3点で表現がそろわなかったため主張文には書かなかった。超音波Aモードによる計測そのものは VG-007 が担う。
   curriculum:
     kokushi: 視能訓練士国試R9 VI 視能検査（画像検査）
@@ -482,9 +596,12 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/VT3_orthoptics.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）

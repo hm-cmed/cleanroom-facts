@@ -19,6 +19,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（OPEN、作り手の調査バッチ36 2026-11-11）：Nairz M, et al. Wien Med Wochenschr. 2016（CC BY、PMC5065583、新規 SRC 候補）。裏づける部分と留保：フェリチン30 µg/L未満が鉄欠乏の診断精度の高い指標であることは一致。「15未満は貯蔵鉄の欠如」とトランスフェリン飽和度20%未満はその形では載らない
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc/4.0/
+      notes: null
   uncertainty: 英国BSGガイドラインの記載であり、日本の診療指針での基準値の照合は本パートでは未実施。炎症がある場合のフェリチンの解釈の詳細は主張に含めていない。
   curriculum:
     kokushi: 医学各論 Ⅶ-1-A-①（鉄欠乏性貧血、a）
@@ -27,7 +33,7 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
@@ -36,6 +42,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（OPEN、作り手の調査バッチ36 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: RC-002
   domain: RC
   subdomain: 鉄欠乏性貧血
@@ -57,6 +66,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc/4.0/
+      notes: null
   uncertainty: 英国BSGガイドラインの記載であり、日本における原因疾患の構成比ではない。
   curriculum:
     kokushi: 医学各論 Ⅶ-1-A-①（鉄欠乏性貧血、a）
@@ -65,12 +80,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/38_hm_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: RC-003
   domain: RC
   subdomain: 鉄欠乏性貧血
@@ -92,6 +110,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc/4.0/
+      notes: null
   uncertainty: 英国BSGガイドライン本文に記載された先進国での推計であり、日本の疫学数値ではない。国内の有病率は未確認。
   curriculum:
     kokushi: 医学各論 Ⅶ-1-A-①（鉄欠乏性貧血、a）
@@ -100,12 +124,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/38_hm_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: RC-004
   domain: RC
   subdomain: 鉄欠乏性貧血
@@ -127,6 +154,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc/4.0/
+      notes: null
   uncertainty: 薬剤（経口鉄剤）の用量と継続期間は英国BSGガイドラインの記載。国内の個別製剤の承認・用法は未確認であり、PMDA添付文書での確認が必要。
   curriculum:
     kokushi: 医学各論 Ⅶ-1-A-①（鉄欠乏性貧血、a）
@@ -135,12 +168,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/38_hm_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: RC-005
   domain: RC
   subdomain: 鉄過剰症
@@ -162,6 +198,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（OPEN、作り手の調査バッチ36 2026-11-11）：Chatzikalil E, et al. Int J Lab Hematol. 2026（CC BY 4.0、PMC13357651、新規 SRC 候補）。裏づける部分と留保：トランスフェリン飽和度45%超とフェリチン上限（女性200・男性300 µg/L）は一致。男性の飽和度はカード（EASL）50%、総説45%（両値記録）。性別で組み合わせた暫定基準の形は載らない
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 数値は抄録で確認。それ以外のHFE遺伝子型では、MRIまたは肝生検で肝の鉄過剰を示すことが別途必要とされる点は主張に含めていない。肝障害の詳細は依頼文の境界により本パートでは扱わない。
   curriculum:
     kokushi: 医学各論 Ⅶ-1-A-②（鉄過剰症、c）
@@ -170,7 +212,7 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
@@ -179,6 +221,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（OPEN、作り手の調査バッチ36 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: RC-006
   domain: RC
   subdomain: ビタミンB12欠乏性貧血
@@ -200,6 +245,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: 英国血液標準委員会（現 British Society for Haematology）ガイドライン2014年版の記載で、抄録で確認した。後継版の有無は本パートでは未確認。
   curriculum:
     kokushi: 医学各論 Ⅶ-1-B-①（ビタミンB12欠乏性貧血、a）
@@ -208,7 +259,7 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
@@ -217,6 +268,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-988 の区分の訂正にあわせて provenance.source_class を UNKNOWN から RESTRICTED にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: RC-007
   domain: RC
   subdomain: ビタミンB12欠乏性貧血
@@ -238,6 +292,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（OPEN、作り手の調査バッチ36 2026-11-11）：Andrès E, et al. J Clin Med. 2025（CC BY、PMC12027676、新規 SRC 候補）。裏づける部分と留保：血清コバラミンが初期スクリーニングで、メチルマロン酸とホモシステインが代謝性の欠乏の評価に有用なことは一致。ホモシステインの特異度の順位づけは明記なし
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: 英国血液標準委員会ガイドライン2014年版の記載で、抄録で確認した。検査結果と欠乏を強く示す臨床像が乖離する場合は神経障害を避けるため治療を遅らせるべきではないとされる点は、同じガイドラインの別の記載であり本カードの主張には含めていない。
   curriculum:
     kokushi: 医学各論 Ⅶ-1-B-①（ビタミンB12欠乏性貧血、a）
@@ -246,7 +306,7 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
@@ -258,6 +318,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（OPEN、作り手の調査バッチ36 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: RC-008
   domain: RC
   subdomain: ビタミンB12欠乏性貧血
@@ -279,6 +342,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 1988年の米国の症例集積の数値であり、現在の頻度をそのまま示すものではない。この群では血清メチルマロン酸と総ホモシステインの著明な上昇が診断に有用だった点は同じ論文の別の記載であり、本カードの主張には含めていない。
   curriculum:
     kokushi: 医学各論 Ⅶ-1-B-①（ビタミンB12欠乏性貧血、a）
@@ -287,12 +356,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/38_hm_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: RC-009
   domain: RC
   subdomain: 葉酸欠乏性貧血
@@ -314,6 +386,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: 英国血液標準委員会ガイドライン2014年版の記載で、抄録で確認した。同ガイドラインはコバラミンと葉酸の双方を扱い、Ⅶ-1-B-① のカードと出典を共用する。
   curriculum:
     kokushi: 医学各論 Ⅶ-1-B-②（葉酸欠乏性貧血、c）
@@ -322,7 +400,7 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
@@ -331,6 +409,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-988 の区分の訂正にあわせて provenance.source_class を UNKNOWN から RESTRICTED にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: RC-010
   domain: RC
   subdomain: 葉酸欠乏性貧血
@@ -352,6 +433,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（OPEN、作り手の調査バッチ36 2026-11-11）：Parakh N, Dewan P. Front Nutr. 2026（CC BY、PMC13508813、新規 SRC 候補）。裏づける部分と留保：無効造血と髄内での赤血球破壊を伴う大球性貧血という定義の部分は整合。総説は B12 欠乏に特化
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 米国の診療総説の記載で、抄録で確認した。葉酸欠乏以外の巨赤芽球性貧血の原因の詳細は主張に含めていない。
   curriculum:
     kokushi: 医学各論 Ⅶ-1-B-②（葉酸欠乏性貧血、c）
@@ -360,7 +447,7 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
@@ -369,6 +456,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（OPEN、作り手の調査バッチ36 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: RC-011
   domain: RC
   subdomain: 自己免疫性溶血性貧血
@@ -390,6 +480,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 診断基準は参照ガイド令和7年度改訂版の表1・表2から読み取り（ガイドに収載されている診断基準の表は2022年度改訂と表示されている）。同ガイドの source_class は、厚生労働科学研究費による公的資料として GOV_JP とする判断もありうるため、取り込み側の最終判定に委ねる。
   curriculum:
     kokushi: 医学各論 Ⅶ-1-C-①（自己免疫性溶血性貧血、b）
@@ -428,6 +524,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（OPEN、作り手の調査バッチ36 2026-11-11）：Barcellini W, Fattizzo B. Front Immunol. 2020（CC BY、PMC7325906、新規 SRC 候補）。裏づける部分と留保：ステロイドが治療の主軸であることとリツキシマブの有効性は一致。国内の保険償還はカードに記録済みの PMDA の確認による
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 薬剤名（副腎皮質ステロイド、リツキシマブ）を含むカード。リツキシマブは2026年に自己免疫性溶血性貧血（温式・冷式を含む、公知申請）の効能追加が承認された（PMDA 審査報告書で効能追加を確認。承認日は添付文書で未照合）。令和4年度改訂版の参照ガイドが「国内適応外」としていたのは、効能追加の前の記述である。　【承認状況の再点検 2026-10-31（作り手、PMDA・厚生労働省などの公的情報）】リツキシマブの自己免疫性溶血性貧血への効能追加は2026-02-19に承認された（公知申請。作り手が PMDA の承認品目一覧で確認）。
   curriculum:
     kokushi: 医学各論 Ⅶ-1-C-①（自己免疫性溶血性貧血、b）
@@ -475,6 +577,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（OPEN、作り手の調査バッチ36 2026-11-11）：Berentsen S. Front Immunol. 2020（CC BY、PMC7154122、新規 SRC 候補）。裏づける部分と留保：冷式で直接クームス試験により補体成分（C3d）が検出されること、寒冷凝集素価（4℃で64以上）は一致。「至適温度4℃」の表現と Donath-Landsteiner 抗体の部分は未確認。作り手が併記した難病情報センターのページは政府資料でないため使わない
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 病型分類は参照ガイド令和7年度改訂版の表2から読み取り。寒冷凝集素価の上昇が溶血の程度と相関するとは限らない点（低力価寒冷凝集素症）は、同じ表の参考所見の記載であり本カードの主張には含めていない。
   curriculum:
     kokushi: 医学各論 Ⅶ-1-C-②（冷式抗体による溶血性貧血、b）
@@ -516,6 +624,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（OPEN、作り手の調査バッチ36 2026-11-11）：Berentsen S. Front Immunol. 2020（同上）。裏づける部分と留保：寒冷凝集素症でステロイドが一般に無効であること、非薬物療法の基本が保温（寒冷回避）であることは一致
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 薬剤名（副腎皮質ステロイド）を含むカードで、記述は参照ガイド令和7年度改訂版の緒言に基づく。同ガイドでは寒冷凝集素症に新たな治療薬が適応になったとされ、薬物療法の項にスチムリマブが挙げられている。スチムリマブは国内で承認されている（PMDA 審査報告書で確認。承認日と効能・効果の文言は未照合）が、主張には含めていない。
   curriculum:
     kokushi: 医学各論 Ⅶ-1-C-②（冷式抗体による溶血性貧血、b）
@@ -560,6 +674,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（OPEN、作り手の調査バッチ36 2026-11-11）：Ratnaningsih T, et al. Anemia. 2025（CC BY、PMC12303650、新規 SRC 候補）。裏づける部分と留保：ICSH の命名に基づく破砕赤血球の形態の定義（小型の断片、鋭角の辺縁、三日月形、ヘルメット細胞）は一致。機械的損傷という成因と TMA の手がかりという位置づけは載らない
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: ICSH勧告の抄録で確認した。血栓性微小血管症（TTP・HUS等）の病態・診断・治療の詳細は第40回HSの領域であり、本カードは破砕赤血球の形態学的意義に絞っている。
   curriculum:
     kokushi: 医学各論 Ⅶ-1-C-③（赤血球破砕症候群、b）
@@ -568,7 +688,7 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
@@ -577,6 +697,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（OPEN、作り手の調査バッチ36 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: RC-016
   domain: RC
   subdomain: 赤血球破砕症候群
@@ -598,6 +721,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: ICSH勧告の抄録で確認した。閾値1%は「ほかに重度の赤血球形態異常がない場合」という条件付きの値であり、新生児では扱いが異なる点は主張に含めていない。
   curriculum:
     kokushi: 医学各論 Ⅶ-1-C-③（赤血球破砕症候群、b）
@@ -606,12 +735,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/38_hm_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: RC-017
   domain: RC
   subdomain: 再生不良性貧血
@@ -633,6 +765,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 令和7年度改訂で診断基準が A（血液検査）＋B（骨髄検査）＋C（鑑別診断の除外）の構造に刷新された。数値基準自体は旧基準と共通である。骨髄所見が必須項目になった点と、臨床症状が診断要件から外された点に注意。参照ガイドは厚生労働科学研究費による公的資料だが、PDF にライセンス表示が確認できなかったため source_class は UNKNOWN とし、GOV_JP とする判断は取り込み側に委ねる。
   curriculum:
     kokushi: 医学各論 Ⅶ-1-D-①（再生不良性貧血、a）
@@ -671,6 +809,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 重症度基準は平成29年度修正のままで、令和7年度版では stage 1 の定義文言のみ整備された。stage 2（中等症）・stage 3（やや重症）の基準は本カードの主張範囲外である。参照ガイドの source_class は RC-051 と同じ理由で UNKNOWN とした。
   curriculum:
     kokushi: 医学各論 Ⅶ-1-D-①（再生不良性貧血、a）
@@ -709,6 +853,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.nejmgroup.org/legal/terms-of-use.htm
+      notes: null
   uncertainty: RACE 試験の抄録で確認した数値である。国内承認は PMDA 資料で確認済みで、エルトロンボパグは 2017-08-25 に再生不良性貧血の適応で承認され、2023-12-22 に 6 歳以上の小児用量が追加された。国内の承認内容と試験の対象の一致は組み立て時に添付文書で再確認すること。
   curriculum:
     kokushi: 医学各論 Ⅶ-1-D-①（再生不良性貧血、a）
@@ -717,12 +867,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/38_hm_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: RC-020
   domain: RC
   subdomain: 骨髄異形成症候群<MDS>
@@ -744,6 +897,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 診断基準の構造は令和7年改訂版の本文抜粋で確認した。数値の精読は令和4年度改訂版で行ったため、組み立て時に令和7年改訂版の全文で最終確認が必要である。急性骨髄性白血病への進展の詳細は作らず、ML の AML カードと相互参照に留める。参照ガイドの source_class は RC-051 と同じ理由で UNKNOWN とした。
   curriculum:
     kokushi: 医学各論 Ⅶ-1-D-②（骨髄異形成症候群<MDS>、a）
@@ -774,14 +933,20 @@
   provenance:
     source_ref: SRC-5006
     source: Jain AG, Elmariah H. Front Oncol. 2021（IPSS-R の群別生存中央値を再掲する CC BY 総説。題名は --online で確認）
-    doi: null
-    pmid: null
+    doi: 10.3389/fonc.2021.771614
+    pmid: '35070975'
     pmcid: PMC8770277
     url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8770277/
     source_license: CC BY
     legal_basis: B
     source_class: OPEN
     corroboration: 元の主出典：SRC-2468（Greenberg PL, et al. Revised International Prognostic Scoring System for Myelodysplastic Syndromes. Blood. 2012;120(12):2454-2465.）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 抄録で確認した数値である。ガイドの注記によれば、日本人データでは Intermediate が低リスク側に近い成績であるが、本カードの主張は国際版の数値に限る。
   curriculum:
     kokushi: 医学各論 Ⅶ-1-D-②（骨髄異形成症候群<MDS>、a）
@@ -790,7 +955,7 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
@@ -799,6 +964,15 @@
   - date: '2026-11-11'
     by: claude-code
     change: 主出典を SRC-2468 から自由に使える資料 SRC-5006 に置き換え、元の主出典を corroboration に記録した（作り手の判定 A：IPSS-R 5群の生存中央値（8.8・5.3・3.0・1.6・0.8年）が CC BY の全文に同じ値で載る（作り手の調査バッチ36））。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 35070975 に設定（PMCID PMC8770277 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: doi を 10.3389/fonc.2021.771614 に設定（PMCID PMC8770277 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: RC-022
   domain: RC
   subdomain: 骨髄異形成症候群<MDS>
@@ -820,6 +994,12 @@
     legal_basis: B
     source_class: GOV_US
     corroboration: 元の主出典：SRC-2469（Fenaux P, et al. Efficacy of azacitidine compared with that of conventional care regimens in the treatment of higher-risk MDS. Lancet Oncol. 2009;10(3):223-232.）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: AZA-001 試験の抄録で確認した数値である。アザシチジンは国内で骨髄異形成症候群に保険適用があることが参照ガイドに記載されている。国内の初回承認年の再確認は未実施のため、年は主張に入れていない。
   curriculum:
     kokushi: 医学各論 Ⅶ-1-D-②（骨髄異形成症候群<MDS>、a）
@@ -858,6 +1038,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 令和4年度改訂版の全文で確認した。令和7年度版の有無は未確認で、組み立て前に研究班サイトで再確認すること。参照ガイドの source_class は RC-051 と同じ理由で UNKNOWN とした。
   curriculum:
     kokushi: 医学各論 Ⅶ-1-D-③（発作性夜間ヘモグロビン尿症、b）
@@ -896,6 +1082,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: TRIUMPH 試験の抄録で確認した数値である。エクリズマブは国内で発作性夜間ヘモグロビン尿症の標準治療として参照ガイドに記載されているが、国内の承認年はリサーチで未確認のため年は主張に入れていない。既存の SRC-638 は非典型溶血性尿毒症症候群のエクリズマブ試験であり、発作性夜間ヘモグロビン尿症では使っていない。
   curriculum:
     kokushi: 医学各論 Ⅶ-1-D-③（発作性夜間ヘモグロビン尿症、b）
@@ -904,12 +1096,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/38_hm_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: RC-025
   domain: RC
   subdomain: 赤芽球癆
@@ -931,6 +1126,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 令和4年度改訂版の全文で確認した。成因の割合は日本血液学会レジストリ 2012〜2019 年の 18 歳以上 1055 例の集計である。令和7年度版の有無は未確認で、組み立て前に研究班サイトで再確認すること。参照ガイドの source_class は RC-051 と同じ理由で UNKNOWN とした。
   curriculum:
     kokushi: 医学各論 Ⅶ-1-D-④（赤芽球癆、c）
@@ -969,6 +1170,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（OPEN、作り手の調査バッチ36 2026-11-11）：Duminuco A, et al. Biomolecules. 2026（CC BY、PMC13407002、新規 SRC 候補）。裏づける部分と留保：IL-6 によるヘプシジン上昇、腸管での吸収低下とマクロファージへの鉄の貯留、鉄制限性の造血という機序の中核は一致
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 抄録で確認した内容である。ほかに、赤血球寿命の短縮、貧血に対するエリスロポエチン反応の抑制、炎症性メディエーターによる赤芽球系の分化抑制も寄与すると同抄録に記されているが、本カードの主張はヘプシジン中心の機序に限る。
   curriculum:
     kokushi: 医学各論 Ⅶ-1-E-①（慢性疾患に伴う貧血<ACD>、a）
@@ -977,7 +1184,7 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
@@ -986,6 +1193,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（OPEN、作り手の調査バッチ36 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: RC-027
   domain: RC
   subdomain: 慢性疾患に伴う貧血<ACD>
@@ -1007,6 +1217,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（OPEN、作り手の調査バッチ36 2026-11-11）：Duminuco A, et al. Biomolecules. 2026（同上）。裏づける部分と留保：低鉄血症・低トランスフェリン飽和度・フェリチン正常〜高値の組み合わせは一致（カードの「高フェリチン血症」とは表記差）。真の鉄欠乏が合併したときの難しさは明記なし
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 抄録で確認した内容である。別表1 の TBL-01-00-004 は疾患名が「二次性貧血」の近接候補であり、同名の行はない。対応づけの最終判断は取り込み側に委ねる。
   curriculum:
     kokushi: 医学各論 Ⅶ-1-E-①（慢性疾患に伴う貧血<ACD>、a）
@@ -1015,7 +1231,7 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
@@ -1024,6 +1240,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（OPEN、作り手の調査バッチ36 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: RC-028
   domain: RC
   subdomain: 腎性貧血、内分泌異常による貧血
@@ -1045,6 +1264,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: null
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）／PubMed に DOI の登録なし（PMID なし）
   uncertainty: 2015 年版ガイドラインの全文で確認した。2025 年版については、学会公式一覧に掲載がなく、2025 年度後半の時点でも理事会で「案」の段階と記録されていることが補完調査で確認されたため、正式な公表版は存在しない前提で 2015 年版を正とした。詳細は申し送りを参照。出典マスターの SRC-649 の登録は source_class UNKNOWN だが、出版社ページで CC BY 4.0 を直接確認したため本パートでは OPEN とし、取り込み時の更新提案とする。
   curriculum:
     kokushi: 医学各論 Ⅶ-1-E-②（腎性貧血、内分泌異常による貧血、a）
@@ -1053,12 +1278,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/38_hm_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: RC-029
   domain: RC
   subdomain: 腎性貧血、内分泌異常による貧血
@@ -1080,6 +1308,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.nejmgroup.org/legal/terms-of-use.htm
+      notes: null
   uncertainty: 中国の長期透析患者 305 例の無作為化試験の抄録で確認した数値である。国内承認は PMDA 資料と企業発表で確認済みで、ロキサデュスタットは 2019-09-20 に「透析施行中の腎性貧血」で承認され、同年 11 月に発売され、2020-11-27 に効能・効果が「腎性貧血」へ拡大された。
   curriculum:
     kokushi: 医学各論 Ⅶ-1-E-②（腎性貧血、内分泌異常による貧血、a）
@@ -1088,12 +1322,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/38_hm_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: RC-030
   domain: RC
   subdomain: 腎性貧血、内分泌異常による貧血
@@ -1115,6 +1352,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 抄録で確認した内容である。自己免疫性甲状腺疾患では悪性貧血・萎縮性胃炎の合併が貧血のリスクになる点も同抄録に記されているが、本カードの主張範囲外である。
   curriculum:
     kokushi: 医学各論 Ⅶ-1-E-②（腎性貧血、内分泌異常による貧血、a）
@@ -1123,7 +1366,7 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
@@ -1132,6 +1375,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-2474 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: RC-031
   domain: RC
   subdomain: 出血性貧血
@@ -1153,6 +1399,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（OPEN、作り手の調査バッチ36 2026-11-11）：Dreher D, et al. Br J Anaesth. 2026（CC BY、PMC13494083、新規 SRC 候補）。裏づける部分と留保：制限的輸血の閾値 7 g/dL が多くの国際ガイドラインで採用されていることは一致。AABB の推奨の強さ・確実性と対象の限定は明記なし
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 抄録の推奨文で確認した。心臓手術では 7.5 g/dL、整形外科手術や既存の心血管疾患がある患者では 8 g/dL を閾値として選ぶことが同推奨に記されているが、本カードの主張は 7 g/dL の基本閾値に限る。血行動態が不安定な急性大量出血はこの推奨の対象外であり、閾値をそのまま適用しない。
   curriculum:
     kokushi: 医学各論 Ⅶ-1-F（出血性貧血、a）
@@ -1161,7 +1413,7 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
@@ -1170,6 +1422,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（OPEN、作り手の調査バッチ36 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: RC-032
   domain: RC
   subdomain: 出血性貧血
@@ -1191,6 +1446,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0
+      notes: null
   uncertainty: 抄録で確認した内容である。同ガイドラインは 39 の臨床実践推奨からなる。個別の推奨文の逐語確認は組み立て時に行うこと。
   curriculum:
     kokushi: 医学各論 Ⅶ-1-F（出血性貧血、a）
@@ -1199,12 +1460,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/38_hm_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: RC-033
   domain: RC
   subdomain: 二次性赤血球増加症
@@ -1226,6 +1490,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（OPEN、作り手の調査バッチ36 2026-11-11）：Gangat N, Szuber N, Pardanani A, Tefferi A. Leukemia. 2021（CC BY、PMC8324477、新規 SRC 候補）。裏づける部分と留保：低酸素の原因（心肺疾患・腎動脈狭窄）、EPO 産生腫瘍、薬剤（テストステロン・ESA）と JAK2 のスクリーニングの進め方は一致。SGLT2 阻害薬とエクソン12〜15の具体化は2026年版の要素で載らない
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: 抄録で確認した内容である。薬剤名の注記として、テストステロン製剤・SGLT2 阻害薬・赤血球造血刺激因子製剤はいずれも国内で承認された薬剤群であるが、赤血球増加症の治療としての承認ではない。管理面では、細胞減少療法は避け、症状コントロールのための瀉血や心血管リスクの最適化、低用量アスピリンが同総説に記されているが、本カードの主張範囲外である。
   curriculum:
     kokushi: 医学各論 Ⅶ-1-G（二次性赤血球増加症、b）
@@ -1234,7 +1504,7 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
@@ -1243,3 +1513,6 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（OPEN、作り手の調査バッチ36 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）

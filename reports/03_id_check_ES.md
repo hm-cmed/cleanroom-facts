@@ -1,16 +1,16 @@
-# Phase 3：識別子とライセンスの照合（2026-10-13、対象 ES）
+# Phase 3：識別子とライセンスの照合（2026-12-18、対象 ES）
 
 生成：`scripts/verify_ids.py`。API 応答は `.cache/`（git 管理外）。
 
 ## 1. 概要
 
-- 照合したカード：89 件（retired を除く）
+- 照合したカード：92 件（retired を除く）
 - DOI を Crossref で解決：83 件
-- 識別子を API で補完：0 件
+- 識別子を API で補完：1 件
 - 食い違い：0 件
 - source_class の判定差：0 件
-- unresolved（API 失敗）：0 件
-- 識別子なしで候補を出したもの：2 件
+- unresolved（API 失敗）：4 件
+- 識別子なしで候補を出したもの：1 件
 
 ## 2. 食い違い（書き換えていない）
 
@@ -24,17 +24,20 @@
 |---|---|---|---|
 | — | | | なし |
 
-ES・GD は人間の委任により判定値を反映済み。HP・UG はレポートのみ。
+ES・GD・IN・LV は人間の委任により判定値を反映済み。HP・UG はレポートのみ。
 
 ## 4. API で補完した識別子
 
 | ID | 項目 | 値 | 経路 |
 |---|---|---|---|
-| — | | | なし |
+| ES-094 | pmid | 40114631 | DOI 10.1111/den.15019 |
 
 ## 5. unresolved
 
-なし
+- ES-020: https://api.crossref.org/works/10.5415/apallergy.2020.10.e16: 再試行の上限
+- ES-074: https://api.crossref.org/works/10.1186/1471-230X-8-31: 再試行の上限
+- ES-077: https://doi.org/ra/10.22037: HTTPSConnectionPool(host='doi.org', port=443): Max retries exceeded with url: /ra/10.22037 (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)')))
+- ES-090: https://api.crossref.org/works: 再試行の上限
 
 ## 6. カードごとの結果
 
@@ -55,12 +58,12 @@ ES・GD は人間の委任により判定値を反映済み。HP・UG はレポ�
 | ES-013 | True | True | — | Crossrefに license の記載なし（source_class は現状維持） |
 | ES-014 | True | True | — | Crossrefに license の記載なし（source_class は現状維持） |
 | ES-015 | True | True | https://creativecommons.org/licenses/by/4.0 |  |
-| ES-016 | True | True | — | Crossrefに license の記載なし（source_class は現状維持） |
+| ES-016 | True | True | https://creativecommons.org/licenses/by/4.0/ |  |
 | ES-017 | True | True | — | Crossrefに license の記載なし（source_class は現状維持） |
-| ES-018 | True | True | — | Crossrefに license の記載なし（source_class は現状維持） |
+| ES-018 | True | True | https://creativecommons.org/licenses/by/4.0/ |  |
 | ES-019 | True | True | https://www.elsevier.com/tdm/userlicense/1.0/ |  |
-| ES-020 | True | True | https://creativecommons.org/licenses/by-nc/4.0/ |  |
-| ES-021 | True | True | — | Crossrefに license の記載なし（source_class は現状維持） |
+| ES-020 | False | None | — | unresolved：https://api.crossref.org/works/10.5415/apallergy.2020.10.e16: 再試行の上限 |
+| ES-021 | True | True | https://creativecommons.org/licenses/by/4.0/ |  |
 | ES-022 | True | True | — | Crossrefに license の記載なし（source_class は現状維持） |
 | ES-023 | True | True | http://www.nejmgroup.org/legal/terms-of-use.htm |  |
 | ES-024 | False | None | — | 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外 |
@@ -94,7 +97,7 @@ ES・GD は人間の委任により判定値を反映済み。HP・UG はレポ�
 | ES-054 | True | True | http://creativecommons.org/licenses/by-nc-nd/4.0/ |  |
 | ES-055 | True | True | https://creativecommons.org/licenses/by/4.0 |  |
 | ES-056 | True | True | https://creativecommons.org/licenses/by/4.0 |  |
-| ES-057 | True | True | — | Crossrefに license の記載なし（source_class は現状維持） |
+| ES-057 | True | True | http://creativecommons.org/licenses/by/4.0/ http://creativecommons.org/licenses/by/4.0/ |  |
 | ES-058 | True | True | — | Crossrefに license の記載なし（source_class は現状維持） |
 | ES-059 | True | True | — | Crossrefに license の記載なし（source_class は現状維持） |
 | ES-060 | True | True | — | Crossrefに license の記載なし（source_class は現状維持） |
@@ -109,10 +112,10 @@ ES・GD は人間の委任により判定値を反映済み。HP・UG はレポ�
 | ES-071 | True | True | — | source は略記。同じ DOI を ES-069 で書誌照合済み／Crossrefに license の記載なし（source_class は現状維持） |
 | ES-072 | True | True | — | source は略記。同じ DOI を ES-069 で書誌照合済み／Crossrefに license の記載なし（source_class は現状維持） |
 | ES-073 | True | True | — | Crossrefに license の記載なし（source_class は現状維持） |
-| ES-074 | True | True | http://www.springer.com/tdm |  |
+| ES-074 | False | None | — | unresolved：https://api.crossref.org/works/10.1186/1471-230X-8-31: 再試行の上限 |
 | ES-075 | True | True | — | Crossrefに license の記載なし（source_class は現状維持） |
 | ES-076 | True | True | https://www.elsevier.com/tdm/userlicense/1.0/ |  |
-| ES-077 | True | True | — | DOI は mEDRA 登録（Crossref の対象外）。doi.org で解決を確認（https://journals.sbmu.ac.ir/ghfbb/index.php/ghfbb/article/view/2591）。license は未確認（source_class は現状維持） |
+| ES-077 | False | None | — | unresolved：https://doi.org/ra/10.22037: HTTPSConnectionPool(host='doi.org', port=443): Max retries exceeded with url: /ra/10.22037 (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)'))) |
 | ES-078 | True | True | — | Crossrefに license の記載なし（source_class は現状維持） |
 | ES-079 | True | True | http://creativecommons.org/licenses/by-nc-nd/4.0/ |  |
 | ES-080 | True | True | http://creativecommons.org/licenses/by-nc/4.0 |  |
@@ -123,9 +126,12 @@ ES・GD は人間の委任により判定値を反映済み。HP・UG はレポ�
 | ES-085 | True | True | https://creativecommons.org/licenses/by/4.0/ |  |
 | ES-086 | True | True | https://creativecommons.org/licenses/by/4.0/ |  |
 | ES-087 | True | True | https://creativecommons.org/licenses/by/4.0/ |  |
-| ES-088 | True | True | — | Crossrefに license の記載なし（source_class は現状維持） |
+| ES-088 | True | True | https://creativecommons.org/licenses/by/4.0/ |  |
 | ES-089 | True | True | http://onlinelibrary.wiley.com/termsAndConditions#vor | source は略記。同じ DOI を ES-046 で書誌照合済み |
-| ES-090 | False | None | — | 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力 |
+| ES-090 | False | None | — | unresolved：https://api.crossref.org/works: 再試行の上限 |
 | ES-091 | False | None | — | 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力 |
 | ES-092 | True | True | https://creativecommons.org/publicdomain/zero/1.0/ |  |
 | ES-093 | False | None | — | 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外 |
+| ES-094 | True | True | http://onlinelibrary.wiley.com/termsAndConditions#vor |  |
+| ES-095 | True | True | https://www.springernature.com/gp/researchers/text-and-data-mining |  |
+| ES-096 | True | True | https://creativecommons.org/licenses/by/4.0 |  |

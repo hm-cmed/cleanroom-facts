@@ -19,6 +19,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-7921（Shao・Zhong 2017。無作為化比較試験4件・234人の系統的レビューとメタ解析。通常治療に徒手リンパドレナージを加えると体積減少は有意に大きいが、主観的症状や腕の機能は改善しない可能性を抄録で確認）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 出典内の位置：Cochrane Database Syst Rev 2015;(5):CD003475 の抄録（Main results と Authors' conclusions）と平易な要約（Plain language summary）を PMC 全文で確認した。数値（6試験・208人、圧迫包帯のみで30〜38.6%の減少、上乗せの平均差7.11%、95%信頼区間1.75〜12.47%、2試験・83人）は抄録の記載と一致する。結論の確かさ：収載試験はいずれも24〜45人の小規模で、6件中4件では腫れを測る人が治療内容を知っていたため結果に偏りが生じうることが著者ら自身の評価として記されている。そのため主張文では「可能性がある」「限定的」と明記した。対象は乳がん治療後のリンパ浮腫に限られ、他の原因によるリンパ浮腫への当てはめはこのレビューでは検討されていない。徒手リンパドレナージの手技・手順・概要そのものは MG-004（保留）の題材のため本カードでは書いていない。リンパ浮腫の病態・診断・圧迫療法を含む治療の総論は医学・理学療法のカードを参照すること。
   curriculum:
     kokushi: あはき国試2026 あん摩マッサージ指圧理論 2 マッサージ
@@ -27,12 +33,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/AM3_anma_massage_shiatsu.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: MG-003
   domain: MG
   subdomain: 運動法
@@ -54,6 +63,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-8450（Li et al. 2023。他動・自動介助・自動の関節可動域運動と抵抗の段階づけを本文で確認。SRC-8449 とは独立の著者グループ）、SRC-6306（国家試験 第10回問題149。徒手筋力テストの結果に応じた運動法の選択）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 3点の内訳：論文2点（SRC-8449 Choong et al. 2018、PMC全文の表で他動・自動介助・自動の関節可動域運動と抵抗を加える運動の定義を確認。SRC-8450 Li et al. 2023、PMC全文で他動・自動介助・自動の分類と抵抗の段階づけを確認）と、国家試験1点（SRC-6306 第10回問題149。4つの運動法を前提に筋力に応じた選択を問う問題）の3点で、4分類の実質が一致した。両論文とも分類の文脈はリハビリテーション一般であり、「マッサージに併用される運動法」という位置づけ自体は、あん摩マッサージ指圧理論の出題範囲（運動法の概要）に基づく。治療体操は元のカードでも位置づけが資料により異なるとして主張に含めておらず、本カードでも扱わない。
   curriculum:
     kokushi: あはき国試2026 あん摩マッサージ指圧理論 2-B（運動法の概要：種類・方法・生理的作用）
@@ -62,12 +77,15 @@
     created: '2026-12-08'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-08'
     by: claude-code
     change: 取り込み：raw/HOLD1b_anma_ingest.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: MG-004
   domain: MG
   subdomain: 結合織マッサージ
@@ -89,6 +107,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-8453（Holey 2000。ドイツの理学療法士エリザベート・ディッケが創始したこと、自身の脚の循環障害が契機であったこと、剪断力を加える操作と反射効果の枠組み）、SRC-6304（国家試験 第4回問題126。エリザベート・ディッケが創始した手技として結合織マッサージを挙げる）、SRC-6306（国家試験 第10回問題147。皮下結合組織に牽引刺激を与えるという記述を正しい記述として扱う）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 3点の内訳：論文2点（SRC-8440 Goats & Keir 1991、PMCで抄録を確認し、本文で創始者と引くような擦過操作、神経反射を介する作用を確認。SRC-8453 Holey 2000、本文で創始者と経緯、剪断力による操作を確認）と、国家試験1点（SRC-6304 第4回問題126、SRC-6306 第10回問題147）の3点で、創始者・牽引刺激・反射を介する作用の部分が一致した。元のカードにあった次の部分は主張から外した：開始年（元のカードは1929年としたが、SRC-8440 は1928年とし、他のレビューには1930年代からとする記述もあり、論文の間で一致しないため年は書かない）、基本手技の名称（擦過軽擦法・カギ型軽擦法は国家試験の正答で確認できるが論文側の裏づけがなく1点にとどまる）、リンパドレナージの部分全体（フォッダーが1930年代にフランスで開発したことは Williams 2010 と Vairo 2009 の論文2点で確認できたが、国家試験では支えられず3点に届かないため、部分として欠番候補に回した）。治療目標の具体的内容は、追加分の記録のとおり国家試験でも論文でも確認できなかった。
   curriculum:
     kokushi: あはき国試2026 あん摩マッサージ指圧理論 2-C（結合織マッサージ）
@@ -97,9 +121,12 @@
     created: '2026-12-08'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-08'
     by: claude-code
     change: 取り込み：raw/HOLD1b_anma_ingest.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）

@@ -101,6 +101,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 基準の項目と閾値は出典本文の診断基準の表（Table 1）から読み取った（表から読み取り）。親がNF1の場合の基準、モザイク型の基準、Legius症候群の基準の詳細は本文にあるが本カードには含めていない。
   curriculum:
     core_curriculum: 'PS-02-04-05 (id: JkxnuQI)'
@@ -109,12 +115,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/23_ds_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: DT-004
   domain: DT
   subdomain: 結節性硬化症
@@ -136,6 +145,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: 記載は抄録で確認した範囲である。大基準・副基準の全項目の一覧（葉状白斑、爪周囲線維腫などの皮膚所見を含む）とサーベイランスの詳細は本文の表にあり、本カードには含めていない。皮膚所見の個別の頻度も確認していない。
   curriculum:
     core_curriculum: 'PS-02-04-05 (id: JkxnuQI)'
@@ -144,12 +159,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/23_ds_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: DT-005
   domain: DT
   subdomain: Kasabach-Merritt症候群
@@ -215,6 +233,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: null
+      license_from_crossref: https://creativecommons.org/licenses/by-nc/4.0
+      notes: 'unresolved：https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi: 再試行の上限'
   uncertainty: 有病率と治療の位置づけは抄録で確認した。Sturge-Weber症候群など関連症候群との関係や、レーザー治療の具体的な奏効率は抄録の範囲外で本カードに含めていない。本カードで触れる光線力学療法に用いる光感受性薬剤等の国内の承認・保険適用は未確認。
   curriculum:
     core_curriculum: 'PS-02-04-05 (id: JkxnuQI)；TBL-01-00-105 (id: JlvnllE)'
@@ -250,6 +274,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 'Crossrefに license の記載なし（source_class は現状維持）／unresolved：https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi: 再試行の上限'
   uncertainty: 頻度（最大5%）と増殖の時期はガイドラインの抄録で確認した。日本の診療ガイドライン（血管腫・血管奇形・リンパ管奇形診療ガイドライン）での位置づけとの差異は本カードでは扱っていない。出典のライセンス表示は確認できなかった。
   curriculum:
     core_curriculum: 'PS-02-04-05 (id: JkxnuQI)；TBL-01-00-105 (id: JlvnllE)'
@@ -288,6 +318,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 記載は抄録で確認した範囲である。硬化療法などの個別の治療手技の適応・成績は本文に記載があるが、本カードでは確認した範囲を超えるため含めていない。出典のライセンス表示は確認できなかった（PMC・Crossref で CC の表示なし）。
   curriculum:
     core_curriculum: 'PS-02-04-05 (id: JkxnuQI)'
@@ -296,7 +332,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -305,6 +341,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-1103 の照合結果に合わせる）。作り手（Muse）のライセンス照合 第2回（reports/license_check_02_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: DT-009
   domain: DT
   subdomain: 乳児血管腫の治療
@@ -326,6 +365,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 用量と治療期間はガイドラインの抄録で確認した。国内の承認・保険適用：プロプラノロール経口薬（ヘマンジオルシロップ小児用）は乳児血管腫を適応として2016年に国内で承認され、保険適用されていることを製造販売元の資料と総説で確認した。チモロール外用の乳児血管腫に対する国内の適応は未確認。投与中の低血糖・徐脈などの安全管理の詳細は本カードの範囲外とした。
   curriculum:
     core_curriculum: 'PS-02-04-05 (id: JkxnuQI)；TBL-01-00-105 (id: JlvnllE)'
@@ -334,7 +379,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -343,6 +388,9 @@
   - date: '2026-11-23'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-1102 の照合結果に合わせる）。作り手（Muse）のライセンス照合 第1回（reports/license_check_01_muse.md、2026-11-23）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: DT-010
   domain: DT
   subdomain: リンパ管腫
@@ -493,6 +541,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: true
+      license_from_crossref: null
+      notes: null
   uncertainty: 出典は2003年の総説であり、ケラトアカントーマを独立した良性腫瘍とみなすか有棘細胞癌の亜型とみなすかという現在の分類上の議論や、自然退縮の経過などの詳細は本出典の抄録で確認できる範囲を超えるため、本カードの記載は総説の位置づけの範囲に絞った。出典のライセンス表示は確認できなかった。
   curriculum:
     core_curriculum: 'PS-02-04-05 (id: JkxnuQI)'
@@ -501,7 +555,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -510,6 +564,9 @@
   - date: '2026-11-23'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-1107 の照合結果に合わせる）。作り手（Muse）のライセンス照合 第1回（reports/license_check_01_muse.md、2026-11-23）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: DT-014
   domain: DT
   subdomain: ケロイド
@@ -531,6 +588,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 記載は抄録で確認した範囲である。ケロイドと肥厚性瘢痕の鑑別点（元の創の範囲を超えるかどうか等）や、ステロイド局注をはじめとする個別治療の適応・成績は抄録の範囲外であり、本カードに含めていない（薬剤名も挙げていない）。出典のライセンス表示は確認できなかった（PMC・Crossref で CC の表示なし）。
   curriculum:
     core_curriculum: 'PS-02-04-05 (id: JkxnuQI)；TBL-01-00-113 (id: JlvnlmM)'
@@ -539,7 +602,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -548,6 +611,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-1108 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: DT-015
   domain: DT
   subdomain: 皮膚線維腫
@@ -569,6 +635,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: true
+      license_from_crossref: null
+      notes: null
   uncertainty: 出典は2003年の総説で、皮膚線維腫に割かれた記載は限られる。圧迫で中央が陥凹する所見（dimple sign）などの臨床所見の詳細は本出典の抄録で確認できなかったため、本カードの記載は総説で確認できる範囲に絞った。出典のライセンス表示は確認できなかった。
   curriculum:
     core_curriculum: 'PS-02-04-05 (id: JkxnuQI)'
@@ -577,7 +649,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -586,6 +658,9 @@
   - date: '2026-11-23'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-1107 の照合結果に合わせる）。作り手（Muse）のライセンス照合 第1回（reports/license_check_01_muse.md、2026-11-23）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: DT-016
   domain: DT
   subdomain: 毛細血管拡張性肉芽腫
@@ -607,6 +682,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: true
+      license_from_crossref: null
+      notes: null
   uncertainty: 出典は2003年の総説で、化膿性肉芽腫に割かれた記載は限られる。急速に増大し出血しやすいという臨床的特徴や、分葉状毛細血管増殖という病理像の詳細は本出典の抄録で確認できなかったため、本カードの記載は総説で確認できる範囲に絞った。出典のライセンス表示は確認できなかった。
   curriculum:
     core_curriculum: 'PS-02-04-05 (id: JkxnuQI)'
@@ -615,7 +696,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -624,6 +705,9 @@
   - date: '2026-11-23'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-1107 の照合結果に合わせる）。作り手（Muse）のライセンス照合 第1回（reports/license_check_01_muse.md、2026-11-23）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: DT-017
   domain: DT
   subdomain: グロムス腫瘍
@@ -645,6 +729,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 数値と臨床像は出典の本文（PMC 全文）で確認した。出典は画像診断を中心とする総説であり、外科的摘出の手技や再発率の詳細は本カードに含めていない。
   curriculum:
     core_curriculum: 'PS-02-04-05 (id: JkxnuQI)'
@@ -653,12 +743,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/23_ds_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: DT-018
   domain: DT
   subdomain: 色素性蕁麻疹
@@ -680,6 +773,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 記載は抄録で確認した分類の提案の範囲である。Darier徴候などの臨床所見や、抗ヒスタミン薬をはじめとする治療の詳細は抄録の範囲外であり、本カードに含めていない（薬剤名も挙げていない）。出典のライセンス表示は確認できなかった。
   curriculum:
     core_curriculum: 'PS-02-04-05 (id: JkxnuQI)'
@@ -688,7 +787,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -697,6 +796,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-1110 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: DT-019
   domain: DT
   subdomain: 有棘細胞癌
@@ -718,6 +820,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: 英語版概要の抄録に基づく。個別の臨床疑問に対する推奨の強さは本文を確認していない。
   curriculum:
     core_curriculum: 'PS-02-04-05 (id: JkxnuQI)；TBL-01-00-635 (id: JlvnmbU)'
@@ -726,12 +834,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/23_ds_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: DT-020
   domain: DT
   subdomain: 有棘細胞癌
@@ -753,6 +864,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（GOV_JP（PMDA、公共データ利用規約第1.0版。要約して記載）、作り手の調査 2026-11-11）：PMDA 審議結果報告書（セミプリマブ）：2026-08-24 に根治切除不能な進行・再発の有棘細胞癌と、再発リスクが高い有棘細胞癌の術後補助療法の適応追加
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.nejmgroup.org/legal/terms-of-use.htm
+      notes: null
   uncertainty: セミプリマブの国内の承認・保険適用は未確認。数値は抄録に記載された第2相試験の転移性コホートの結果であり、追跡期間の中央値は7.9か月である。　【承認状況の再点検 2026-10-31（作り手、PMDA・厚生労働省などの公的情報）】セミプリマブ（リブタヨ）が2026年8月24日に「根治切除不能な進行・再発の有棘細胞癌」および「再発リスクが高い有棘細胞癌における術後補助療法」の適応追加を取得（PMDA最適使用推進ガイドライン、同日付）
   curriculum:
     core_curriculum: 'PS-02-04-05 (id: JkxnuQI)；TBL-01-00-635 (id: JlvnmbU)'
@@ -761,7 +878,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -776,6 +893,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-1117 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: DT-021
   domain: DT
   subdomain: 基底細胞癌
@@ -797,6 +917,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: 英語版概要の抄録に基づく。リスク分類ごとの切除マージンなど本文の数値は確認していない。
   curriculum:
     core_curriculum: 'PS-02-04-05 (id: JkxnuQI)；TBL-01-00-634 (id: JlvnmbQ)'
@@ -805,12 +931,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/23_ds_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: DT-022
   domain: DT
   subdomain: 悪性黒色腫
@@ -832,6 +961,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 患者数は同ページの「患者数（がん統計）」の記載に基づく概数であり、基準年はページに明示されていない。ウェブページのため DOI・PMID はない。
   curriculum:
     core_curriculum: 'PS-02-04-05 (id: JkxnuQI)；TBL-01-00-636 (id: Jlvnmbc)；TBL-02-03-011 (id: JlAKpa0)'
@@ -867,6 +1002,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: 病期分類の定義は出典論文の抄録から読み取り。病期分類表の全体（N分類・M分類の詳細）は本文を確認していない。日本の取扱い規約の病期分類との対応は未確認。
   curriculum:
     core_curriculum: 'PS-02-04-05 (id: JkxnuQI)；TBL-01-00-636 (id: Jlvnmbc)'
@@ -875,7 +1016,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -884,6 +1025,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-1114 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: DT-024
   domain: DT
   subdomain: 悪性黒色腫
@@ -905,6 +1049,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: 英語版の抄録に基づく。各臨床疑問の推奨文そのものは本文を確認していない。個別薬剤（免疫チェックポイント阻害薬・分子標的薬）の国内の承認・保険適用の詳細は未確認。
   curriculum:
     core_curriculum: 'PS-02-04-05 (id: JkxnuQI)；TBL-01-00-636 (id: Jlvnmbc)'
@@ -913,12 +1063,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/23_ds_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: DT-025
   domain: DT
   subdomain: 皮膚悪性腫瘍（疫学）
@@ -940,6 +1093,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.springer.com/tdm
+      notes: null
   uncertainty: 1987〜2001年の登録データに基づく2008年の報告であり、現在の全国がん登録に基づく最新の頻度は未確認。施設登録ベースの集計で、人口ベースの罹患率ではない。
   curriculum:
     core_curriculum: 'PS-02-04-05 (id: JkxnuQI)；TBL-01-00-636 (id: Jlvnmbc)'
@@ -948,7 +1107,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -957,6 +1116,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-1111 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: DT-026
   domain: DT
   subdomain: 日光角化症
@@ -978,6 +1140,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 米国のガイドラインであり、日本皮膚科学会の日光角化症の扱い（有棘細胞癌のガイドラインで概説）とは推奨が異なる可能性がある。各治療法の推奨の強さは本文を確認していない。
   curriculum:
     core_curriculum: 'PS-02-04-05 (id: JkxnuQI)'
@@ -986,12 +1154,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/23_ds_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: DT-027
   domain: DT
   subdomain: Bowen病
@@ -1013,6 +1184,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: 英語版概要の抄録で、Bowen病が有棘細胞癌の概要に含まれることのみを確認した。病理組織学的定義や治療の詳細は本文を確認していない。
   curriculum:
     core_curriculum: 'PS-02-04-05 (id: JkxnuQI)；TBL-01-00-635 (id: JlvnmbU)'
@@ -1021,12 +1198,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/23_ds_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: DT-028
   domain: DT
   subdomain: 乳房外Paget病
@@ -1048,6 +1228,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: 英語版の抄録に基づく。各臨床疑問に対する推奨の内容は本文を確認していない。
   curriculum:
     core_curriculum: 'PS-02-04-05 (id: JkxnuQI)'
@@ -1056,12 +1242,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/23_ds_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: DT-029
   domain: DT
   subdomain: 血管肉腫
@@ -1083,6 +1272,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc/4.0/
+      notes: null
   uncertainty: 単一地域（沖縄県）の後ろ向き解析の数値であり、日本全体の頻度を直接示すものではない。数値は抄録から読み取り。
   curriculum:
     core_curriculum: 'PS-02-04-05 (id: JkxnuQI)'
@@ -1091,12 +1286,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/23_ds_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: DT-030
   domain: DT
   subdomain: 菌状息肉症
@@ -1118,6 +1316,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: 英語版概要の抄録に基づく。菌状息肉症の病期分類（TNMB分類）の具体的な基準値は本文を確認していない。
   curriculum:
     core_curriculum: 'PS-02-04-05 (id: JkxnuQI)；TBL-01-00-637 (id: Jlvnmbg)'
@@ -1126,12 +1330,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/23_ds_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: DT-031
   domain: DT
   subdomain: Sézary症候群
@@ -1153,6 +1360,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: 英語版概要の抄録に基づく。Sézary症候群の診断基準（末梢血中の腫瘍細胞の基準値など）は本文を確認していないため、数値は入れていない。
   curriculum:
     core_curriculum: 'PS-02-04-05 (id: JkxnuQI)；TBL-01-00-637 (id: Jlvnmbg)'
@@ -1161,12 +1374,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/23_ds_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: DT-032
   domain: DT
   subdomain: 皮膚悪性腫瘍
@@ -1188,6 +1404,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://doi.wiley.com/10.1002/tdm_license_1.1
+      notes: null
   uncertainty: 2008年のメタ解析であり、外れ値の研究を除くと相対診断オッズ比は9.0（95%信頼区間 1.5〜54.6）であった。デジタルダーモスコピーや人工知能支援診断の精度は含まれていない。
   curriculum:
     core_curriculum: 'PS-02-04-05 (id: JkxnuQI)；TBL-02-03-011 (id: JlAKpa0)'
@@ -1196,7 +1418,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1205,6 +1427,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-1113 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: DT-033
   domain: DT
   subdomain: 粉瘤
@@ -1267,6 +1492,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 数値は抄録に記載された per-protocol 解析の3年時点の結果とリンパ浮腫の頻度である。センチネルリンパ節生検そのものの適応基準（腫瘍厚の閾値）はこの試験の対象外であり、本カードでは扱っていない。
   curriculum:
     core_curriculum: 'PS-02-04-05 (id: JkxnuQI)；TBL-01-00-636 (id: Jlvnmbc)'
@@ -1275,7 +1506,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1284,6 +1515,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-1124 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: DT-035
   domain: DT
   subdomain: 悪性黒色腫
@@ -1305,6 +1539,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 全メラノーマに対するハザード比の95%信頼区間は1.02までを含み、統計学的な境界上の結果である。対象はオーストラリアの成人であり、日本人での効果を直接示すものではない。
   curriculum:
     core_curriculum: 'PS-02-04-05 (id: JkxnuQI)；TBL-01-00-636 (id: Jlvnmbc)'
@@ -1313,7 +1553,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1322,6 +1562,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-1125 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: DT-036
   domain: DT
   subdomain: 色素性母斑
@@ -1343,6 +1586,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 'Crossrefに license の記載なし（source_class は現状維持）／unresolved：https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi: 再試行の上限'
   uncertainty: 2004年の総説であり、1980〜2004年の文献に基づく。日本の患者で多い末端黒子型など病型ごとの見分け方は扱っていない。
   curriculum:
     core_curriculum: 'PS-02-04-05 (id: JkxnuQI)；TBL-01-00-636 (id: Jlvnmbc)'
@@ -1381,6 +1630,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: null
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: 'unresolved：https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi: 再試行の上限'
   uncertainty: 元のカードにあった「脂腺母斑は器官様母斑に含まれる」という位置づけは、同総説の第2部（付属器由来の母斑）の範囲であり、本カードの出典（第1部）の抄録では確認できなかったため含めていない。薬剤名は含まない。
   curriculum:
     core_curriculum: 'PS-02-04-05 (id: JkxnuQI)；TBL-01-00-105 (id: JlvnllE)'
@@ -1419,6 +1674,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: null
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0
+      notes: 'unresolved：https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi: 再試行の上限'
   uncertainty: 三叉神経の枝について、出典は ophthalmic and mandibular branches（眼枝と下顎枝）と記載しており、一般に言われる第1枝・第2枝（眼枝・上顎枝）とは表記が異なるため、本カードでは枝番号を特定しなかった。薬剤名は含まない。
   curriculum:
     core_curriculum: 'PS-02-04-05 (id: JkxnuQI)；TBL-01-00-105 (id: JlvnllE)；TBL-02-03-011 (id: JlAKpa0)'
@@ -1454,6 +1715,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: null
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: 'unresolved：https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi: 再試行の上限'
   uncertainty: 血小板数の最低値が3,000/mm3であったことは抄録から読み取り。元のカードにあった微小血管症性溶血性貧血は、本出典の抄録で明示されなかったため含めていない。治療の各論（個別の治療法の選択）は本出典の範囲外のため含めておらず、薬剤名は記載していない。
   curriculum:
     core_curriculum: 'PS-02-04-05 (id: JkxnuQI)'
@@ -1492,6 +1759,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 大嚢胞型・小嚢胞型・混合型の細分類は、ISSVA 公式分類の表（2025年版フロー図）から読み取り。元のカードにあった深部型・表在型という分け方と、嚢胞性リンパ管腫と染色体異常（トリソミーなど）との関連は、本出典の抄録の範囲では確認できなかったため含めていない。薬剤名は含まない。
   curriculum:
     core_curriculum: 'PS-02-04-05 (id: JkxnuQI)'
@@ -1500,7 +1773,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1509,6 +1782,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-1527 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: DT-041
   domain: DT
   subdomain: 粉瘤
@@ -1530,6 +1806,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc/4.0
+      notes: null
   uncertainty: 好発部位の順序は著者らの症例集計（頭頸部73.4%、体幹15.1%、四肢9.8%）によるもので、本文から読み取り。元のカードにあった「『脂腺嚢腫』は誤称」という表現自体は本出典では確認できなかったため、内容物がケラチンであることのみを記載した。薬剤名は含まない。
   curriculum:
     core_curriculum: 'PS-02-04-05 (id: JkxnuQI)；TBL-01-00-114 (id: JlvnlmU)'
@@ -1538,12 +1820,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/redo_sp.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: DT-042
   domain: DT
   subdomain: 脂漏性角化症
@@ -1565,6 +1850,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 元のカードにあった「境界明瞭な扁平な斑・局面」という形態の詳細は、本出典の抄録の範囲では確認できなかったため含めていない。出典で臨床試験が報告されていた外用療法（高濃度過酸化水素製剤など）は、日本での承認・保険適用を確認していないため主張文には含めなかった。
   curriculum:
     core_curriculum: 'PS-02-04-05 (id: JkxnuQI)；TBL-02-03-011 (id: JlAKpa0)'
@@ -1573,12 +1864,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/redo_sp.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: DT-043
   domain: DT
   subdomain: 粉瘤
@@ -1600,6 +1894,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc/4.0
+      notes: null
   uncertainty: 合併症率2.2%は著者らの施設の集計であり、抄録から読み取り。日本での再発率・合併症率は本出典では確認していない。薬剤名は含まない。
   curriculum:
     core_curriculum: 'PS-02-04-05 (id: JkxnuQI)'
@@ -1608,12 +1908,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/redo_sp.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: DT-044
   domain: DT
   subdomain: 基底細胞癌
@@ -1635,6 +1938,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: ヘッジホッグ経路阻害薬のビスモデギブとソニデギブは海外で手術・放射線治療が困難な進行基底細胞癌に承認されているが、いずれも国内未承認で日本では使用できない（皮膚悪性腫瘍診療ガイドラインの基底細胞癌の項で確認）。好発部位について、同総説では紫外線曝露との関連は明示されるが「顔面好発」の形の記述は確認できなかったため、本カードでは部位の好発は主張していない。
   curriculum:
     kokushi: 医学各論 Ⅲ-2-F-②（基底細胞癌、a）
@@ -1643,12 +1952,15 @@
     created: '2026-11-01'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-01'
     by: claude-code
     change: 取り込み：raw/62_brushup_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: DT-045
   domain: DT
   subdomain: 菌状息肉症
@@ -1670,6 +1982,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（GOV_US、作り手の調査バッチ20 2026-11-11）：NCI PDQ『Mycosis Fungoides and Other Cutaneous T-Cell Lymphomas Treatment』（米国政府）：菌状息肉症の緩徐な経過と斑・局面・腫瘤、病期IAの予後良好、進行期の予後悪化、Sézary 症候群の紅皮症と末梢血病変。病期IAの生存は集計方法が異なり両値記録。組織像と初期治療の具体は未確認
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: 本カードは皮膚リンパ腫診療ガイドライン2020年版（登録済み出典）に基づく。日本皮膚科学会のガイドライン一覧には2025年版が掲載されており、次版での再照合が望ましい。病期の呼称は同ガイドラインの「紅斑期・扁平浸潤期・腫瘤期」に従った（一般に局面期・腫瘍期とも呼ばれる）。治療に挙げた外用ステロイド薬は国内で承認・保険適用のある製剤であり、個別製剤の効能・効果の範囲は添付文書による。
   curriculum:
     kokushi: 医学各論 Ⅲ-2-G-①（菌状息肉症、a）
@@ -1678,7 +1996,7 @@
     created: '2026-11-01'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-01'
@@ -1687,3 +2005,6 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（GOV_US、作り手の調査バッチ20 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）

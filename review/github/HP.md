@@ -1,21 +1,21 @@
 # HP H. pylori関連疾患 の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-16
+[← 一覧に戻る](README.md)　更新：2026-12-18
 
 全 21 件のうち、監修済み 0 件。
 
 ## （小見出しなし）
 
-### HP-001　下書き（出典の照合前）
+### HP-001　出典照合済み・監修待ち
 
 > 2018〜2020年に日本国内で集めたH. pylori臨床分離株では、クラリスロマイシン耐性が35.5%、アモキシシリン耐性が2.7%、メトロニダゾール耐性が4.2%だった。
 
 - 条件：region: JP／period: 2018-08〜2020-12
 - 鑑別・補足：CAM耐性は高く、AMPC・MNZ耐性は低い
 - よくある誤解：日本ではMNZ耐性が高いので二次除菌が効きにくい（誤り：MNZ耐性は低い）
-- 出典：Okimoto T et al. Helicobacter 2024;29:e13028　[DOI 10.1111/hel.13028](https://doi.org/10.1111/hel.13028)（区分 RESTRICTED）
+- 出典：Okimoto T et al. Helicobacter 2024;29:e13028　[DOI 10.1111/hel.13028](https://doi.org/10.1111/hel.13028)　[PMID 37823466](https://pubmed.ncbi.nlm.nih.gov/37823466/)（区分 RESTRICTED）
 - 出題基準：医学各論 Ⅻ-2-B-⑧（ヘリコバクター・ピロリ感染症、a）；医学各論 Ⅵ-2-C-④（ヘリコバクター・ピロリ感染症、a）　コアカリ：－
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20HP-001&card_id=HP-001&version=4d07c80ee2)　（版 `4d07c80ee2`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20HP-001&card_id=HP-001&version=ac20f0377d)　（版 `ac20f0377d`）
 
 ### HP-002　下書き（出典の照合前）
 
@@ -45,9 +45,9 @@
 
 - 条件：region: JP／guideline: JSGE PUD 2026 CQ-2
 - 鑑別・補足：欧州（Maastricht VI）は経験的一次治療に14日ビスマス4剤を推奨
-- 出典：JSGE PUD GL 2026　[DOI 10.1007/s00535-026-02504-3](https://doi.org/10.1007/s00535-026-02504-3)（区分 OPEN）
+- 出典：JSGE PUD GL 2026　[DOI 10.1007/s00535-026-02504-3](https://doi.org/10.1007/s00535-026-02504-3)　[PMID 42635735](https://pubmed.ncbi.nlm.nih.gov/42635735/)（区分 OPEN）
 - 出題基準：医学各論 Ⅻ-2-B-⑧（ヘリコバクター・ピロリ感染症、a）；医学各論 Ⅵ-2-C-④（ヘリコバクター・ピロリ感染症、a）　コアカリ：－
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20HP-004&card_id=HP-004&version=8d1a6ad403)　（版 `8d1a6ad403`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20HP-004&card_id=HP-004&version=11a00a4e4a)　（版 `11a00a4e4a`）
 
 ### HP-005　下書き（出典の照合前）
 
@@ -55,9 +55,9 @@
 
 - 条件：region: JP／guideline: CQ-3
 - よくある誤解：感受性検査は除菌失敗後にだけ行う
-- 出典：JSGE PUD GL 2026　[DOI 10.1007/s00535-026-02504-3](https://doi.org/10.1007/s00535-026-02504-3)（区分 OPEN）
+- 出典：JSGE PUD GL 2026　[DOI 10.1007/s00535-026-02504-3](https://doi.org/10.1007/s00535-026-02504-3)　[PMID 42635735](https://pubmed.ncbi.nlm.nih.gov/42635735/)（区分 OPEN）
 - 出題基準：医学各論 Ⅻ-2-B-⑧（ヘリコバクター・ピロリ感染症、a）；医学各論 Ⅵ-2-C-④（ヘリコバクター・ピロリ感染症、a）　コアカリ：－
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20HP-005&card_id=HP-005&version=1b547cc309)　（版 `1b547cc309`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20HP-005&card_id=HP-005&version=e89e200a91)　（版 `e89e200a91`）
 
 ### HP-006　下書き（出典の照合前）
 
@@ -65,9 +65,9 @@
 
 - 条件：region: JP／guideline: CQ-4／strength: いずれも強い推奨
 - 鑑別・補足：耐性株にCAM含有レジメンを使い続けるのは誤り
-- 出典：JSGE PUD GL 2026　[DOI 10.1007/s00535-026-02504-3](https://doi.org/10.1007/s00535-026-02504-3)（区分 OPEN）
+- 出典：JSGE PUD GL 2026　[DOI 10.1007/s00535-026-02504-3](https://doi.org/10.1007/s00535-026-02504-3)　[PMID 42635735](https://pubmed.ncbi.nlm.nih.gov/42635735/)（区分 OPEN）
 - 出題基準：医学各論 Ⅻ-2-B-⑧（ヘリコバクター・ピロリ感染症、a）；医学各論 Ⅵ-2-C-④（ヘリコバクター・ピロリ感染症、a）　コアカリ：－
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20HP-006&card_id=HP-006&version=5f30aeb079)　（版 `5f30aeb079`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20HP-006&card_id=HP-006&version=81a98201f6)　（版 `81a98201f6`）
 
 ### HP-007　下書き（出典の照合前）
 
@@ -76,9 +76,9 @@
 - 条件：region: JP／line: second／guideline: CQ-2（弱い推奨, B）
 - よくある誤解：二次除菌でも必ずVPZでなければならない
 - 不確実性：用量は保険診療上の用法と照合を要確認
-- 出典：JSGE PUD GL 2026　[DOI 10.1007/s00535-026-02504-3](https://doi.org/10.1007/s00535-026-02504-3)（区分 OPEN）
+- 出典：JSGE PUD GL 2026　[DOI 10.1007/s00535-026-02504-3](https://doi.org/10.1007/s00535-026-02504-3)　[PMID 42635735](https://pubmed.ncbi.nlm.nih.gov/42635735/)（区分 OPEN）
 - 出題基準：医学各論 Ⅻ-2-B-⑧（ヘリコバクター・ピロリ感染症、a）；医学各論 Ⅵ-2-C-④（ヘリコバクター・ピロリ感染症、a）　コアカリ：－
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20HP-007&card_id=HP-007&version=36fb67c25f)　（版 `36fb67c25f`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20HP-007&card_id=HP-007&version=4387c139fa)　（版 `4387c139fa`）
 
 ### HP-008　下書き（出典の照合前）
 
@@ -91,15 +91,15 @@
 - 出題基準：医学各論 Ⅻ-2-B-⑧（ヘリコバクター・ピロリ感染症、a）；医学各論 Ⅵ-2-C-④（ヘリコバクター・ピロリ感染症、a）　コアカリ：－
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20HP-008&card_id=HP-008&version=ba56cf33ee)　（版 `ba56cf33ee`）
 
-### HP-009　下書き（出典の照合前）
+### HP-009　出典照合済み・監修待ち
 
 > 米国ACG 2024は、未治療例の選択肢として最適化ビスマス4剤療法を優先し、感受性が確認されない限りCAMやレボフロキサシンを含むレジメンは避けるよう求めている。
 
 - 条件：region: US／guideline: ACG 2024
 - 鑑別・補足：米国のCAM耐性率は22.2〜31.5%、レボフロキサシン耐性率は37.6%と記載
-- 出典：Chey WD et al. Am J Gastroenterol 2024;119:1730-53（要旨はJCAG誌の解説（CC BY）経由）　[DOI 10.14309/ajg.0000000000002968](https://doi.org/10.14309/ajg.0000000000002968)（区分 RESTRICTED）
+- 出典：Chey WD et al. Am J Gastroenterol 2024;119:1730-53（要旨はJCAG誌の解説（CC BY）経由）　[DOI 10.14309/ajg.0000000000002968](https://doi.org/10.14309/ajg.0000000000002968)　[PMID 39626064](https://pubmed.ncbi.nlm.nih.gov/39626064/)（区分 RESTRICTED）
 - 出題基準：医学各論 Ⅻ-2-B-⑧（ヘリコバクター・ピロリ感染症、a）；医学各論 Ⅵ-2-C-④（ヘリコバクター・ピロリ感染症、a）　コアカリ：－
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20HP-009&card_id=HP-009&version=0c66d99c59)　（版 `0c66d99c59`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20HP-009&card_id=HP-009&version=aab3ecd533)　（版 `aab3ecd533`）
 
 ### HP-010　下書き（出典の照合前）
 
@@ -111,7 +111,7 @@
 - 出題基準：医学各論 Ⅻ-2-B-⑧（ヘリコバクター・ピロリ感染症、a）；医学各論 Ⅵ-2-C-④（ヘリコバクター・ピロリ感染症、a）　コアカリ：－
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20HP-010&card_id=HP-010&version=e92b2f0398)　（版 `e92b2f0398`）
 
-**[ここまでの 10 件（HP-001〜HP-010）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20HP-001%E3%80%9CHP-010&cards=HP-001%204d07c80ee2%0AHP-002%20816257ee33%0AHP-003%20a4c3ea7cfd%0AHP-004%208d1a6ad403%0AHP-005%201b547cc309%0AHP-006%205f30aeb079%0AHP-007%2036fb67c25f%0AHP-008%20ba56cf33ee%0AHP-009%200c66d99c59%0AHP-010%20e92b2f0398)**
+**[ここまでの 10 件（HP-001〜HP-010）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20HP-001%E3%80%9CHP-010&cards=HP-001%20ac20f0377d%0AHP-002%20816257ee33%0AHP-003%20a4c3ea7cfd%0AHP-004%2011a00a4e4a%0AHP-005%20e89e200a91%0AHP-006%2081a98201f6%0AHP-007%204387c139fa%0AHP-008%20ba56cf33ee%0AHP-009%20aab3ecd533%0AHP-010%20e92b2f0398)**
 
 ---
 
@@ -122,9 +122,9 @@
 - 条件：region: JP／guideline: JSHR 2024 BQ
 - 鑑別・補足：国内のモノクローナル抗体便中抗原検査は施設での検証後に使用可能／胃液の核酸増幅検査はPPIの影響を受けない
 - よくある誤解：PPI内服中でも尿素呼気試験の陰性は信頼できる
-- 出典：JSHR GL 2024 英語版　[DOI 10.1007/s00535-026-02379-4](https://doi.org/10.1007/s00535-026-02379-4)（区分 OPEN）
+- 出典：JSHR GL 2024 英語版　[DOI 10.1007/s00535-026-02379-4](https://doi.org/10.1007/s00535-026-02379-4)　[PMID 41902905](https://pubmed.ncbi.nlm.nih.gov/41902905/)（区分 OPEN）
 - 出題基準：医学各論 Ⅻ-2-B-⑧（ヘリコバクター・ピロリ感染症、a）；医学各論 Ⅵ-2-C-④（ヘリコバクター・ピロリ感染症、a）　コアカリ：－
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20HP-011&card_id=HP-011&version=d0396416aa)　（版 `d0396416aa`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20HP-011&card_id=HP-011&version=33d3064b38)　（版 `33d3064b38`）
 
 ### HP-012　下書き（出典の照合前）
 
@@ -133,18 +133,18 @@
 - 条件：region: US／guideline: ACG 2024（要旨）
 - 鑑別・補足：H2RAや制酸薬は判定精度に影響しないとされる／血清抗体は除菌判定に用いない
 - 不確実性：日本のJSHR推奨期間との異同を要確認
-- 出典：ACG 2024（Emory大学の要約資料経由）　[DOI 10.14309/ajg.0000000000002968](https://doi.org/10.14309/ajg.0000000000002968)（区分 RESTRICTED）
+- 出典：ACG 2024（Emory大学の要約資料経由）　[DOI 10.14309/ajg.0000000000002968](https://doi.org/10.14309/ajg.0000000000002968)　[PMID 39626064](https://pubmed.ncbi.nlm.nih.gov/39626064/)（区分 RESTRICTED）
 - 出題基準：医学各論 Ⅻ-2-B-⑧（ヘリコバクター・ピロリ感染症、a）；医学各論 Ⅵ-2-C-④（ヘリコバクター・ピロリ感染症、a）　コアカリ：－
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20HP-012&card_id=HP-012&version=7be88cccc9)　（版 `7be88cccc9`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20HP-012&card_id=HP-012&version=2655032a01)　（版 `2655032a01`）
 
 ### HP-013　下書き（出典の照合前）
 
 > 尿素呼気試験のカットオフは除菌前で2.5〜3.5‰、除菌後で3.5〜4.0‰が適切とされ、除菌前に2.5‰を用いた場合の感度は96.2〜100%、特異度は83.3〜100%と報告されている。
 
 - 条件：region: JP／guideline: JSHR 2024 CQ1-1（強い推奨, B）
-- 出典：JSHR GL 2024 英語版　[DOI 10.1007/s00535-026-02379-4](https://doi.org/10.1007/s00535-026-02379-4)（区分 OPEN）
+- 出典：JSHR GL 2024 英語版　[DOI 10.1007/s00535-026-02379-4](https://doi.org/10.1007/s00535-026-02379-4)　[PMID 41902905](https://pubmed.ncbi.nlm.nih.gov/41902905/)（区分 OPEN）
 - 出題基準：医学各論 Ⅻ-2-B-⑧（ヘリコバクター・ピロリ感染症、a）；医学各論 Ⅵ-2-C-④（ヘリコバクター・ピロリ感染症、a）　コアカリ：－
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20HP-013&card_id=HP-013&version=8de93437c0)　（版 `8de93437c0`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20HP-013&card_id=HP-013&version=c86293c131)　（版 `c86293c131`）
 
 ### HP-014　下書き（出典の照合前）
 
@@ -154,9 +154,9 @@
 - 鑑別・補足：びまん性発赤の改善は除菌成功の指標
 - よくある誤解：RACが観察されれば現感染を疑う（RACはむしろ未感染の所見）
 - 不確実性：RACに関する誤解例は専門医確認を要する
-- 出典：JSHR GL 2024 英語版（抄録）　[DOI 10.1007/s00535-026-02379-4](https://doi.org/10.1007/s00535-026-02379-4)（区分 OPEN）
+- 出典：JSHR GL 2024 英語版（抄録）　[DOI 10.1007/s00535-026-02379-4](https://doi.org/10.1007/s00535-026-02379-4)　[PMID 41902905](https://pubmed.ncbi.nlm.nih.gov/41902905/)（区分 OPEN）
 - 出題基準：医学各論 Ⅻ-2-B-⑧（ヘリコバクター・ピロリ感染症、a）；医学各論 Ⅵ-2-C-④（ヘリコバクター・ピロリ感染症、a）　コアカリ：－
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20HP-014&card_id=HP-014&version=883c3999a0)　（版 `883c3999a0`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20HP-014&card_id=HP-014&version=de911376b0)　（版 `de911376b0`）
 
 ### HP-015　下書き（出典の照合前）
 
@@ -164,9 +164,9 @@
 
 - 条件：region: JP
 - 鑑別・補足：米国ACGも『感染が判明した全例を治療』とする
-- 出典：JSHR GL 2024 英語版（抄録）　[DOI 10.1007/s00535-026-02379-4](https://doi.org/10.1007/s00535-026-02379-4)（区分 OPEN）
+- 出典：JSHR GL 2024 英語版（抄録）　[DOI 10.1007/s00535-026-02379-4](https://doi.org/10.1007/s00535-026-02379-4)　[PMID 41902905](https://pubmed.ncbi.nlm.nih.gov/41902905/)（区分 OPEN）
 - 出題基準：医学各論 Ⅻ-2-B-⑧（ヘリコバクター・ピロリ感染症、a）；医学各論 Ⅵ-2-C-④（ヘリコバクター・ピロリ感染症、a）　コアカリ：－
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20HP-015&card_id=HP-015&version=b1ac1b3346)　（版 `b1ac1b3346`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20HP-015&card_id=HP-015&version=d538e7675b)　（版 `d538e7675b`）
 
 ### HP-016　下書き（出典の照合前）
 
@@ -175,9 +175,9 @@
 - 条件：region: JP／population: 思春期
 - 鑑別・補足：欧州小児ガイドラインは無症状小児へのtest-and-treatを推奨しない
 - 不確実性：推奨の強さとエビデンスレベルは要確認
-- 出典：JSHR GL 2024 英語版　[DOI 10.1007/s00535-026-02379-4](https://doi.org/10.1007/s00535-026-02379-4)（区分 OPEN）
+- 出典：JSHR GL 2024 英語版　[DOI 10.1007/s00535-026-02379-4](https://doi.org/10.1007/s00535-026-02379-4)　[PMID 41902905](https://pubmed.ncbi.nlm.nih.gov/41902905/)（区分 OPEN）
 - 出題基準：医学各論 Ⅻ-2-B-⑧（ヘリコバクター・ピロリ感染症、a）；医学各論 Ⅵ-2-C-④（ヘリコバクター・ピロリ感染症、a）　コアカリ：－
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20HP-016&card_id=HP-016&version=164ffa155d)　（版 `164ffa155d`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20HP-016&card_id=HP-016&version=65666400d9)　（版 `65666400d9`）
 
 ### HP-017　下書き（出典の照合前）
 
@@ -206,9 +206,9 @@
 
 - 条件：region: JP
 - よくある誤解：H. pylori陰性でNSAIDも使っていなければ潰瘍は起こらない
-- 出典：JSGE PUD GL 2026（抄録）　[DOI 10.1007/s00535-026-02504-3](https://doi.org/10.1007/s00535-026-02504-3)（区分 OPEN）
+- 出典：JSGE PUD GL 2026（抄録）　[DOI 10.1007/s00535-026-02504-3](https://doi.org/10.1007/s00535-026-02504-3)　[PMID 42635735](https://pubmed.ncbi.nlm.nih.gov/42635735/)（区分 OPEN）
 - 出題基準：医学各論 Ⅻ-2-B-⑧（ヘリコバクター・ピロリ感染症、a）；医学各論 Ⅵ-2-C-④（ヘリコバクター・ピロリ感染症、a）　コアカリ：－
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20HP-019&card_id=HP-019&version=dae1223ffc)　（版 `dae1223ffc`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20HP-019&card_id=HP-019&version=ece81fd253)　（版 `ece81fd253`）
 
 ### HP-020　下書き（出典の照合前）
 
@@ -217,15 +217,15 @@
 - 条件：region: JP/EU
 - 鑑別・補足：除菌後も残存・進行する場合は放射線療法などを検討
 - 不確実性：該当CQ番号、寛解率の数値、t(11;18)陽性例の扱いは要確認。完全寛解率の一次ソース（メタ解析PMID）は未取得
-- 出典：Nakamura S, Hojo M. Diagnosis and Treatment for Gastric Mucosa-Associated Lymphoid Tissue (MALT) Lymphoma. J Clin Med. 2023;12:120　[DOI 10.3390/jcm12010120](https://doi.org/10.3390/jcm12010120)（区分 OPEN）
+- 出典：Nakamura S, Hojo M. Diagnosis and Treatment for Gastric Mucosa-Associated Lymphoid Tissue (MALT) Lymphoma. J Clin Med. 2023;12:120　[DOI 10.3390/jcm12010120](https://doi.org/10.3390/jcm12010120)　[PMID 36614921](https://pubmed.ncbi.nlm.nih.gov/36614921/)（区分 OPEN）
 - 出題基準：医学各論 Ⅻ-2-B-⑧（ヘリコバクター・ピロリ感染症、a）；医学各論 Ⅵ-2-C-④（ヘリコバクター・ピロリ感染症、a）　コアカリ：－
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20HP-020&card_id=HP-020&version=78e52fb082)　（版 `78e52fb082`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20HP-020&card_id=HP-020&version=cb3b47bc1b)　（版 `cb3b47bc1b`）
 
-**[ここまでの 10 件（HP-011〜HP-020）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20HP-011%E3%80%9CHP-020&cards=HP-011%20d0396416aa%0AHP-012%207be88cccc9%0AHP-013%208de93437c0%0AHP-014%20883c3999a0%0AHP-015%20b1ac1b3346%0AHP-016%20164ffa155d%0AHP-017%20e7f1e2f765%0AHP-018%2031456bfc29%0AHP-019%20dae1223ffc%0AHP-020%2078e52fb082)**
+**[ここまでの 10 件（HP-011〜HP-020）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20HP-011%E3%80%9CHP-020&cards=HP-011%2033d3064b38%0AHP-012%202655032a01%0AHP-013%20c86293c131%0AHP-014%20de911376b0%0AHP-015%20d538e7675b%0AHP-016%2065666400d9%0AHP-017%20e7f1e2f765%0AHP-018%2031456bfc29%0AHP-019%20ece81fd253%0AHP-020%20cb3b47bc1b)**
 
 ---
 
-### HP-021　下書き（出典の照合前）
+### HP-021　出典照合済み・監修待ち
 
 > クラリスロマイシン耐性は23S rRNA遺伝子の点変異と関連しており、PCRでこの変異を検出して耐性の有無を推定できる。変異の有無に応じてレジメンを選ぶテーラーメイド除菌は、韓国の無作為化試験で、通常の三剤療法より除菌率が高かった。日本では、胃内視鏡廃液を検体とする核酸増幅法の検査項目「ヘリコバクター・ピロリ核酸及びクラリスロマイシン耐性遺伝子検出」が令和4年11月に保険収載され、除菌前の感染診断の選択肢に加わっている。
 

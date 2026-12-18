@@ -19,6 +19,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: Traumatic Coma Data Bank の前向き検討（1993年）。低血圧・低酸素の定義は同論文の定義（収縮期血圧90mmHg未満、PaO2 60mmHg以下等）による。（出典内の位置：抄録）
   curriculum:
     kokushi: 医学各論 Ⅸ-10-A-①（脳挫傷、a）
@@ -27,12 +33,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/32_ns_e.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: TJ-002
   domain: TJ
   subdomain: 頭部外傷総論
@@ -54,6 +63,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 血圧閾値の具体的な数値（年齢別の収縮期血圧の下限）はガイドライン本文の推奨事項に記載されるが、本調査では抄録と公式要約で推奨項目の構成を確認した範囲にとどめ、本票の命題には数値を含めていない。（出典内の位置：抄録および推奨項目の構成）
   curriculum:
     kokushi: 医学各論 Ⅸ-10-A-①（脳挫傷、a）
@@ -62,12 +77,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/32_ns_e.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: TJ-003
   domain: TJ
   subdomain: 頭部外傷総論
@@ -130,6 +148,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（GOV_US、作り手の調査バッチ8 2026-11-11）：Chou R, et al. Glasgow Coma Scale for Field Triage of Trauma: A Systematic Review. AHRQ; 2017（Comparative Effectiveness Reviews, No. 182）Bookshelf ID: NBK410021（https://www.ncbi.nlm.nih.gov/books/NBK410021/）。裏づける部分：「GCS 13〜15は軽症」という重症度分類の部分のみ裏づけ（同報告書に mild 13–15 の分類あり）。日本のガイドライン第4版が現行の標準である点は政府資料では裏づけられない'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 書籍のため DOI・PMID はない。第4版の正式書名は『頭部外傷治療・管理のガイドライン』であり、第3版までの『重症頭部外傷治療・管理のガイドライン』から改題されている。軽症の定義（GCS 13〜15）は同ガイドライン第4版に基づく解説論文（J-STAGE）で確認した。（出典内の位置：ガイドライン第4版の総論・重症度分類）。『頭部外傷治療・管理のガイドライン第5版』が2026年10月に刊行された（作り手の調査バッチ8、ISBN 978-4-260-06661-7。取り込み側は未照合）。第5版で新しいカードを作り、本カードは廃止する予定（三原の承認 2026-11-11）
   curriculum:
     kokushi: 医学各論 Ⅸ-10-A-①（脳挫傷、a）
@@ -171,6 +195,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: 好発部位と coup・contrecoup の機序は同総説の本文（病態機序の節と部位別頻度の表）で確認した。（出典内の位置：本文の病態機序の節）
   curriculum:
     kokushi: 医学各論 Ⅸ-10-A-①（脳挫傷、a）
@@ -179,12 +209,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/32_ns_e.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: TJ-006
   domain: TJ
   subdomain: 脳挫傷
@@ -206,6 +239,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: イタリアの多施設後方視研究（2008〜2011年、11施設）。遅発性に出現する新規血腫については TJ-020 を参照。（出典内の位置：抄録）
   curriculum:
     kokushi: 医学各論 Ⅸ-10-A-①（脳挫傷、a）
@@ -214,12 +253,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/32_ns_e.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: TJ-007
   domain: TJ
   subdomain: 脳振盪
@@ -241,6 +283,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（GOV_US、作り手の調査バッチ8 2026-11-11）：Centers for Disease Control and Prevention (CDC). HEADS UP: Responding to a Sports-related Concussion / What to do After a Concussion（CDC公式ページ、2025-09-15更新）（https://www.cdc.gov/heads-up/response/index.html）。裏づける部分：頭部・身体への打撃で生じる脳損傷である点、大部分は脳画像検査を要しない（＝標準画像で通常異常を示さない）点の骨格のみ。『主に機能的障害』という定義文言と、第6回国際コンセンサス声明の定義としての同一性はCDCページでは裏づけられない'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 定義は同コンセンサス声明本文の定義の節に基づく。本調査では抄録と声明PDFで声明の枠組み（第6版、2022年アムステルダム会議）を確認した。（出典内の位置：声明本文の定義の節）
   curriculum:
     kokushi: 医学各論 Ⅸ-10-A-②（脳振盪、a）
@@ -249,7 +297,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -258,6 +306,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（GOV_US、作り手の調査バッチ8 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: TJ-008
   domain: TJ
   subdomain: 脳振盪
@@ -279,6 +330,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（GOV_US、作り手の調査バッチ8 2026-11-11）：Centers for Disease Control and Prevention (CDC). HEADS UP: Responding to a Sports-related Concussion（CDC公式ページ。復帰プロセスの出典として第6回コンセンサス声明自体を引用している）（https://www.cdc.gov/heads-up/response/index.html）。裏づける部分：競技復帰が多段階プロセスである点、復帰プロトコルを終える前に通常の非スポーツ活動（学習を含む）へ完全復帰しているべき点は裏づけられる。ただし進行を制限する基準である『現在の脳振盪症状の軽度で短時間の増悪を超えない範囲』という具体はCDCページにない'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 段階ごとの所要時間などの運用の詳細は声明の表に示されるが、本票では数値を扱っていない。RTL と RTS は並行して進めうることが声明に明記されている。（出典内の位置：声明本文の復帰戦略の節）
   curriculum:
     kokushi: 医学各論 Ⅸ-10-A-②（脳振盪、a）
@@ -287,7 +344,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -296,6 +353,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（GOV_US、作り手の調査バッチ8 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: TJ-009
   domain: TJ
   subdomain: 脳振盪
@@ -317,6 +377,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 2016年の文献レビューに基づく。症例集積レベルのエビデンスであり、前向き研究はない。症状が残る間の競技復帰を避ける予防上の根拠の一つとして位置づけられる。（出典内の位置：抄録）
   curriculum:
     kokushi: 医学各論 Ⅸ-10-A-②（脳振盪、a）
@@ -325,12 +391,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/32_ns_e.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: TJ-010
   domain: TJ
   subdomain: びまん性軸索損傷
@@ -352,6 +421,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 頻度（重症頭部外傷の約半数）と意識障害・植物状態との関係は同論文の抄録で確認した。回転加速度による剪断という機序は同論文を含む総説的記述の一般的な説明であり、数値は扱っていない。（出典内の位置：抄録）
   curriculum:
     kokushi: 医学各論 Ⅸ-10-A-③（びまん性軸索損傷、a）
@@ -360,7 +435,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -369,6 +444,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-1929 の照合結果に合わせる）。作り手（Muse）のライセンス照合 第2回（reports/license_check_02_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: TJ-011
   domain: TJ
   subdomain: びまん性軸索損傷
@@ -390,6 +468,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: インドの単一施設の前向き研究（重症頭部外傷52例）の結果であり、死亡率の数値は同コホート限りのものである。（出典内の位置：抄録）
   curriculum:
     kokushi: 医学各論 Ⅸ-10-A-③（びまん性軸索損傷、a）
@@ -398,7 +482,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -407,6 +491,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-1929 の照合結果に合わせる）。作り手（Muse）のライセンス照合 第2回（reports/license_check_02_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: TJ-012
   domain: TJ
   subdomain: 急性硬膜外血腫
@@ -428,6 +515,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: 元の主出典：SRC-1930（Bullock MR, Chesnut R, Ghajar J, et al. Surgical management of acute epidural hematomas. Neurosurgery. 2006;58(3 Suppl):S7-15）。自由に使える資料による裏づけ（OPEN、作り手の調査バッチ8 2026-11-11）：De Stefano F, Fiani B, Mayo T. Cureus. 2020;12(11):e11636（CC BY、PMC7755598）：側頭骨骨折に伴う中硬膜動脈の損傷が典型的な出血源である点
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 中硬膜動脈の関与・意識清明期・凸レンズ型の記述は同ガイドライン本文の病態・臨床像の記述に基づく。本調査では抄録で手術適応（TJ-013）を確認しており、本票の特徴の記述は取り込み側での本文照合を推奨する。（出典内の位置：ガイドライン本文の総論部分）
   curriculum:
     kokushi: 医学各論 Ⅸ-10-A-④（急性硬膜外血腫、a）
@@ -436,7 +529,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -448,6 +541,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（OPEN、作り手の調査バッチ8 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: TJ-013
   domain: TJ
   subdomain: 急性硬膜外血腫
@@ -469,6 +565,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: null
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）／PubMed に DOI の登録なし（PMID なし）
   uncertainty: 手術適応の数値基準は同ガイドラインの推奨文（抄録）で確認した。（出典内の位置：抄録の推奨事項）
   curriculum:
     kokushi: 医学各論 Ⅸ-10-A-④（急性硬膜外血腫、a）
@@ -477,12 +579,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/32_ns_e.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: TJ-014
   domain: TJ
   subdomain: 急性硬膜下血腫
@@ -504,6 +609,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（OPEN、作り手の調査バッチ8 2026-11-11）：De Stefano F, Fiani B, Mayo T. A Foundational "Survival Guide" Overview of Sports-Related Head Injuries. Cureus. 2020;12(11):e11636／Douglas DB, et al. Neuroimaging of Traumatic Brain Injury. Med Sci (Basel). 2018;7(1):2（いずれもCC BY）（https://pmc.ncbi.nlm.nih.gov/articles/PMC7755598/）。裏づける部分：架橋静脈の断裂・破裂（両論文）、CTで三日月型（Cureus：crescent、急性期は均一な高吸収）、脳実質挫傷の合併が多いこと（Cureus）・EDHより高度の基礎脳損傷を伴うこと（Med Sci）は裏づけられる。ただし『EDHに比べて転帰が不良』という比較の明示は両論文にはなく（CureusはSDHが死亡・重度障害…
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: null
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）／PubMed に DOI の登録なし（PMID なし）
   uncertainty: 架橋静脈の断裂と三日月型の形状は同ガイドライン本文等の標準的記述に基づく。本調査では抄録で手術適応（TJ-015）を確認しており、本票の特徴の記述は取り込み側での本文照合を推奨する。転帰の比較は定性的な記述であり、死亡率の数値は扱っていない。（出典内の位置：ガイドライン本文の総論部分）
   curriculum:
     kokushi: 医学各論 Ⅸ-10-A-⑤（急性硬膜下血腫、慢性硬膜下血腫、a）
@@ -512,7 +623,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -521,6 +632,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（OPEN、作り手の調査バッチ8 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: TJ-015
   domain: TJ
   subdomain: 急性硬膜下血腫
@@ -542,6 +656,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: null
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）／PubMed に DOI の登録なし（PMID なし）
   uncertainty: 手術適応の数値基準は同ガイドラインの推奨文（抄録）で確認した。（出典内の位置：抄録の推奨事項）
   curriculum:
     kokushi: 医学各論 Ⅸ-10-A-⑤（急性硬膜下血腫、慢性硬膜下血腫、a）
@@ -550,12 +670,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/32_ns_e.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: TJ-016
   domain: TJ
   subdomain: 慢性硬膜下血腫
@@ -577,6 +700,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 発生率の範囲は同総説が引用する疫学報告による。軽微な外傷でも発症しうることは、高齢者では受傷歴がはっきりしない例があることとあわせて臨床的に知られるが、本票では外傷を契機とする被膜形成の記述までを同総説で確認した範囲とした。（出典内の位置：抄録）
   curriculum:
     kokushi: 医学各論 Ⅸ-10-A-⑤（急性硬膜下血腫、慢性硬膜下血腫、a）
@@ -585,12 +714,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/32_ns_e.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: TJ-017
   domain: TJ
   subdomain: 慢性硬膜下血腫
@@ -612,6 +744,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 英国単施設の無作為化比較試験で、利益が明らかになったため早期に中止された。数値は同試験の intention-to-treat 解析の結果である。（出典内の位置：抄録）
   curriculum:
     kokushi: 医学各論 Ⅸ-10-A-⑤（急性硬膜下血腫、慢性硬膜下血腫、a）
@@ -620,12 +758,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/32_ns_e.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: TJ-018
   domain: TJ
   subdomain: 慢性硬膜下血腫
@@ -647,6 +788,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.nejmgroup.org/legal/terms-of-use.htm
+      notes: null
   uncertainty: 米国の多施設無作為化試験。塞栓には液体塞栓物質が用いられた。中硬膜動脈塞栓術という手技自体の日本国内での承認・保険適用の状況は本調査では未確認であり、本票は米国の試験結果の記述にとどめる。（出典内の位置：抄録）
   curriculum:
     kokushi: 医学各論 Ⅸ-10-A-⑤（急性硬膜下血腫、慢性硬膜下血腫、a）
@@ -655,12 +802,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/32_ns_e.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: TJ-019
   domain: TJ
   subdomain: 慢性硬膜下血腫
@@ -682,6 +832,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.nejmgroup.org/legal/terms-of-use.htm
+      notes: null
   uncertainty: 国際多施設無作為化試験。治療失敗は再発・残存血腫の増大、再手術・救済手術、重大な障害性脳卒中・心筋梗塞・神経学的死亡の複合評価項目である。日本国内での同手技の承認・保険適用の状況は本調査では未確認。（出典内の位置：抄録）
   curriculum:
     kokushi: 医学各論 Ⅸ-10-A-⑤（急性硬膜下血腫、慢性硬膜下血腫、a）
@@ -690,12 +846,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/32_ns_e.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: TJ-020
   domain: TJ
   subdomain: 外傷性脳内血腫
@@ -717,6 +876,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 同論文の病態生理学的分類（type 1A・1B・2・3）に基づく。遅発性脳内血腫の定義は文献によって異なることが同論文に明記されている。（出典内の位置：抄録）
   curriculum:
     kokushi: 医学各論 Ⅸ-10-A-⑥（外傷性脳内血腫、a）
@@ -725,12 +890,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/32_ns_e.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: TJ-021
   domain: TJ
   subdomain: 外傷性脳内血腫
@@ -752,6 +920,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 'unresolved：https://api.crossref.org/works/10.1227/01.NEU.0000210365.36914.E3: 再試行の上限'
   uncertainty: 手術適応の数値基準は同ガイドラインの推奨文（抄録）で確認した。（出典内の位置：抄録の推奨事項）
   curriculum:
     kokushi: 医学各論 Ⅸ-10-A-⑥（外傷性脳内血腫、a）
@@ -787,6 +961,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 適応の詳細は同ガイドラインの推奨文（抄録）で確認した。抗菌薬は薬剤名を特定しない一般原則としての記載であり、個別薬剤の国内承認の確認を要する内容は含めていない。（出典内の位置：抄録の推奨事項）
   curriculum:
     kokushi: 医学各論 Ⅸ-10-A-⑦（頭蓋骨骨折、a）
@@ -795,12 +975,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/32_ns_e.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: TJ-023
   domain: TJ
   subdomain: 頭蓋骨骨折
@@ -822,6 +1005,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 'unresolved：https://api.crossref.org/works/10.1097/JTN.0000000000000392: 再試行の上限'
   uncertainty: ブラジルの外傷センターの前向き研究（136例、頭蓋底骨折は20.6%）で、受傷後48時間までの徴候の診断性能が評価された。頻度の数値は扱っていない。（出典内の位置：抄録）
   curriculum:
     kokushi: 医学各論 Ⅸ-10-A-⑦（頭蓋骨骨折、a）
@@ -860,6 +1049,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 英国のグループによる45年間の文献に基づく管理の枠組みの総説。抗菌薬の予防投与については、頭蓋底骨折への予防的抗菌薬で髄膜炎が減るというエビデンスは確立していない（系統的レビューの結論）ため、本票では扱っていない。（出典内の位置：抄録）
   curriculum:
     kokushi: 医学各論 Ⅸ-10-A-⑧（髄液漏・脳脊髄液減少症、c）
@@ -868,12 +1063,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/32_ns_e.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: TJ-025
   domain: TJ
   subdomain: 脳脊髄液減少症
@@ -895,6 +1093,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 公的資料（厚生労働省の先進医療専門家会議・中央社会保険医療協議会の資料）で先進医療としての適応症（起立性頭痛を有し画像診断基準の確定・確実所見を有する脳脊髄液漏出症）を確認し、2016年4月からの保険適用は医科診療報酬点数表の硬膜外自家血注入の収載として公的文書で確認した。政府標準利用規約の適用区分は取り込み側の最終確認事項。（出典内の位置：先進医療の技術概要および診療報酬改定関係資料）
   curriculum:
     kokushi: 医学各論 Ⅸ-10-A-⑧（髄液漏・脳脊髄液減少症、c）
@@ -924,12 +1128,18 @@
     source: 'Rupp R, Biering-Sørensen F, Burns SP, et al. International Standards for Neurological Classification of Spinal Cord Injury: Revised 2019. Top Spinal Cord Inj Rehabil. 2021;27(2):1-22'
     doi: 10.46292/sci2702-1
     pmid: '34108832'
-    pmcid: null
+    pmcid: PMC8152171
     url: https://doi.org/10.46292/sci2702-1
     source_license: Topics in Spinal Cord Injury Rehabilitation（CC表示を確認できず）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 標準文書そのものを出典としており抄録はない。AIS 各グレードの定義は本文の分類表に基づく。 （出典内の位置：ISNCSCI 改訂2019年版（ASIA の国際標準文書））
   curriculum:
     kokushi: 医学各論 Ⅸ-10-B-①（頸髄・胸髄・腰髄損傷、a）
@@ -938,7 +1148,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -947,6 +1157,12 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-1943 の区分の訂正にあわせて provenance.source_class を UNKNOWN から RESTRICTED にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC8152171 に設定（DOI 10.46292/sci2702-1 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: TJ-027
   domain: TJ
   subdomain: 脊髄損傷
@@ -968,6 +1184,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.springer.com/tdm
+      notes: null
   uncertainty: 上肢・下肢の運動スコア差についての定量的な診断基準は確立していないことが同総説の結論である。膀胱障害や損傷レベル以下の知覚障害も記述子に含まれるが、本カードは運動障害の不均衡に絞った。 （出典内の位置：抄録（臨床記述子の系統的レビュー））
   curriculum:
     kokushi: 医学各論 Ⅸ-10-B-①（頸髄・胸髄・腰髄損傷、a）
@@ -976,12 +1198,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/32_ns_e.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: TJ-028
   domain: TJ
   subdomain: 脊髄損傷
@@ -1003,6 +1228,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（OPEN、作り手の調査バッチ8 2026-11-11）：Spinal Shock: Clinical Pearls. IntechOpen chapter. 2023（CC BY）（https://www.intechopen.com/chapters/87009）。裏づける部分：IntechOpen 章が「損傷レベル以下の脊髄反射活動のすべてまたは一部の一過性の消失・障害」「Ditunno らの4相モデル（I相 0〜1日 無反射、II相 1〜3日 反射の初期回復、III相 初期反射亢進、IV相 1〜12か月 反射亢進・痙性）」を明示し、主張の骨格（定義＋4相）を支持。球海綿体反射は脊髄ショック期に消失する反射として同章抄録にも登場する。'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.springer.com/tdm
+      notes: null
   uncertainty: 4相モデルの各相の詳細は本文に基づく。排尿障害の詳細は神経因性膀胱（第16回 KX）の領域として本カードでは扱わない。 （出典内の位置：抄録および本文の4相モデル）
   curriculum:
     kokushi: 医学各論 Ⅸ-10-B-①（頸髄・胸髄・腰髄損傷、a）
@@ -1011,7 +1242,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1020,6 +1251,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（OPEN、作り手の調査バッチ8 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: TJ-029
   domain: TJ
   subdomain: 脊髄損傷
@@ -1035,12 +1269,18 @@
     source: 'Fehlings MG, Wilson JR, Tetreault LA, et al. A Clinical Practice Guideline for the Management of Patients With Acute Spinal Cord Injury: Recommendations on the Use of Methylprednisolone Sodium Succinate. Global Spine J. 2017;7(3 Suppl)'
     doi: 10.1177/2192568217703085
     pmid: '29164025'
-    pmcid: null
+    pmcid: PMC5686915
     url: https://doi.org/10.1177/2192568217703085
     source_license: Global Spine Journal（AO Spine ガイドライン、CC表示なし）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://journals.sagepub.com/page/policies/text-and-data-mining-license
+      notes: null
   uncertainty: 薬剤について：メチルプレドニゾロンコハク酸エステルは国内承認薬であるが、急性脊髄損傷に対する適応と大量療法の保険適用は確認できておらず、適応外使用にあたる。取り込み側で添付文書の照合が必要。推奨文は抄録で逐語確認した。北米のガイドラインとは推奨が異なる（TJ-030）。 （出典内の位置：抄録の推奨文（1）〜（3））
   curriculum:
     kokushi: 医学各論 Ⅸ-10-B-①（頸髄・胸髄・腰髄損傷、a）
@@ -1049,12 +1289,18 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/32_ns_e.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC5686915 に設定（DOI 10.1177/2192568217703085 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: TJ-030
   domain: TJ
   subdomain: 脊髄損傷
@@ -1076,6 +1322,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（OPEN、作り手の調査バッチ8 2026-11-11）：Picetti E, et al. Early management of adult traumatic spinal cord injury in patients with polytrauma: a consensus and clinical recommendations jointly developed by the World Society of Emergency Surgery (WSES) & the European Association of Neurosurgical Societies (EANS). World J Emerg Surg. 2024;19:4（CC BY 4.0）＝新規 SRC 登録を提案（https://pmc.ncbi.nlm.nih.gov/articles/PMC10795357/）。裏づける部分：WSES/EANS 2024 は推奨15で『tSCI＋多発外傷患者への大量コルチコステロイド療法（NASCIS I-III）に反対…'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 同章には抄録がないため、推奨文は AANS/CNS ガイドラインの公式要約で確認した。薬剤の国内承認・保険適用の状況は TJ-029 と同じ。AO Spine ガイドラインとは推奨が異なる（TJ-029）。 （出典内の位置：ガイドライン章（Pharmacological therapy for acute spinal cord injury））
   curriculum:
     kokushi: 医学各論 Ⅸ-10-B-①（頸髄・胸髄・腰髄損傷、a）
@@ -1084,7 +1336,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1093,6 +1345,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（OPEN、作り手の調査バッチ8 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: TJ-031
   domain: TJ
   subdomain: 脊髄損傷
@@ -1114,6 +1369,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 'unresolved：https://api.crossref.org/works/10.1371/journal.pone.0032037: 再試行の上限'
   uncertainty: 前向きコホート研究でありランダム化比較試験ではない。抄録に示されたオッズ比 2.57 を採用した（多変量調整後の値は本文参照）。 （出典内の位置：抄録の Findings）
   curriculum:
     kokushi: 医学各論 Ⅸ-10-B-①（頸髄・胸髄・腰髄損傷、a）
@@ -1149,6 +1410,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: A3/A4・B1 などの細分類は分類表本体に基づく（抄録は分類の3構成要素まで）。骨粗鬆症性の椎体骨折は対象としない（BD 側の領域）。 （出典内の位置：抄録（分類の構成）および分類表本体）。Chance 型の記号は当初 B2 と書いていたが、原典（Vaccaro 2013 本文）と AO の資料では B1（骨を通る後方緊張帯の断裂）で、B2 は骨性要素の有無を問わない後方緊張帯の断裂（作り手のバッチ8の指摘、2026-11-11）
   curriculum:
     kokushi: 医学各論 Ⅸ-10-C-①（脊椎骨折、a）
@@ -1157,7 +1424,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1166,6 +1433,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: 主張文の「Chance 型…は B2」を「B1」に訂正した（原典・AO の分類との食い違い。作り手のバッチ8の指摘、三原の承認 2026-11-11）。uncertainty も合わせて直した
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: TJ-033
   domain: TJ
   subdomain: 脊椎骨折
@@ -1187,6 +1457,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 統合値は研究間の異質性が高い（I²=90.7%）。対象は Chance 骨折を含む胸腰椎屈曲伸展損傷全体である。 （出典内の位置：抄録の Results）
   curriculum:
     kokushi: 医学各論 Ⅸ-10-C-①（脊椎骨折、a）
@@ -1195,12 +1471,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/32_ns_e.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: TJ-034
   domain: TJ
   subdomain: 骨盤骨折
@@ -1216,12 +1495,18 @@
     source: 'Coccolini F, Stahel PF, Montori G, et al. Pelvic trauma: WSES classification and guidelines. World J Emerg Surg. 2017;12:5'
     doi: 10.1186/s13017-017-0117-6
     pmid: '28115984'
-    pmcid: null
+    pmcid: PMC5241998
     url: https://doi.org/10.1186/s13017-017-0117-6
     source_license: CC BY 4.0
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 各止血手段の適応の詳細はガイドライン本文の推奨文で確認した。寛骨臼骨折は本ガイドラインの主対象ではなく、本カードでは扱わない（補完候補は冒頭に記載）。 （出典内の位置：ガイドライン本文の各臨床課題に対する推奨文）
   curriculum:
     kokushi: 医学各論 Ⅸ-10-C-②（骨盤骨折、a）
@@ -1230,12 +1515,18 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/32_ns_e.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC5241998 に設定（DOI 10.1186/s13017-017-0117-6 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: TJ-035
   domain: TJ
   subdomain: 四肢骨折
@@ -1251,12 +1542,18 @@
     source: 'Einhorn TA, Gerstenfeld LC. Fracture healing: mechanisms and interventions. Nat Rev Rheumatol. 2015;11(1):45-54'
     doi: 10.1038/nrrheum.2014.164
     pmid: '25266456'
-    pmcid: null
+    pmcid: PMC4464690
     url: https://doi.org/10.1038/nrrheum.2014.164
     source_license: Nature Reviews Rheumatology（CC表示なし）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.springer.com/tdm
+      notes: null
   uncertainty: 約10%という値は抄録の “about 10%” に基づく。治癒過程の組織・細胞レベルの詳細は本文に基づく。 （出典内の位置：抄録）
   curriculum:
     kokushi: 医学各論 Ⅸ-10-C-③（四肢骨折、a）
@@ -1265,12 +1562,18 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/32_ns_e.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC4464690 に設定（DOI 10.1038/nrrheum.2014.164 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: TJ-036
   domain: TJ
   subdomain: 四肢骨折
@@ -1286,12 +1589,18 @@
     source: 'Beeharry MW, Ahmad B. Principles of Fracture Healing and Fixation: A Literature Review. Cureus. 2024'
     doi: 10.7759/cureus.76250
     pmid: '39717521'
-    pmcid: null
+    pmcid: PMC11665253
     url: https://doi.org/10.7759/cureus.76250
     source_license: CC BY 4.0
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 合併症の全体像は本カードでは扱わない（治癒障害は TJ-035、開放骨折の感染は C-④、区画症候群は E-④ のカードで扱う）。分類（AO/OTA 分類）については冒頭の補完候補を参照。 （出典内の位置：抄録（固定の原則）および本文（Perren の strain theory と直接・間接治癒の節））
   curriculum:
     kokushi: 医学各論 Ⅸ-10-C-③（四肢骨折、a）
@@ -1300,12 +1609,18 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/32_ns_e.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC11665253 に設定（DOI 10.7759/cureus.76250 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: TJ-037
   domain: TJ
   subdomain: 開放骨折
@@ -1327,6 +1642,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 'unresolved：https://api.crossref.org/works/10.1097/00005373-198408000-00009: 再試行の上限'
   uncertainty: Type IIIC の定義文は抄録の末尾が途中で切れているため、分類表本体の定義（修復を要する動脈損傷を伴う開放骨折）に基づいた。 （出典内の位置：抄録（Type III の細分類の定義））
   curriculum:
     kokushi: 医学各論 Ⅸ-10-C-④（開放骨折、a）
@@ -1362,6 +1683,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: BOAST は英国の学会標準文書で DOI・PMID はない。基準値は BOAST を引用した Cochrane レビューの表でも照合した。日本の診療体制へのそのままの適用は未検証。抗菌薬の具体的な薬剤名は施設のプロトコルによるため本カードでは特定の薬剤を挙げていない。 （出典内の位置：BOAST 本文の基準（抗菌薬・デブリドマン・被覆の timing））
   curriculum:
     kokushi: 医学各論 Ⅸ-10-C-④（開放骨折、a）
@@ -1397,6 +1724,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: '元の主出典：SRC-1956（Ivins D. Acute ankle sprain: an update. Am Fam Physician. 2006;74(10):1714-1720）'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 重症度分類表は足関節捻挫について示されたもので、靱帯損傷一般の重症度概念として用いた。急性期の PRICE（保護・安静・冷却・圧迫・挙上）は同論文で確立したプロトコルとされる（現在の位置づけは TJ-040）。 （出典内の位置：原著の Table 1（Grades of Ankle Sprain）および抄録）
   curriculum:
     kokushi: 医学各論 Ⅸ-10-D-①（捻挫<靱帯損傷>、a）
@@ -1405,7 +1738,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1414,6 +1747,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: 主出典を SRC-1956 から自由に使える資料 SRC-5001 に置き換え、元の主出典を corroboration に記録した（作り手の判定 A：CC BY 論文の全文で Grade I〜III を確認）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: TJ-040
   domain: TJ
   subdomain: 捻挫
@@ -1435,6 +1771,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 編集記事としての提言であり、ランダム化比較試験に基づくものではない。アイシングや抗炎症薬を避ける点など、従来の PRICE と異なる要素を含む。 （出典内の位置：編集記事（editorial）本文の頭字語の定義）
   curriculum:
     kokushi: 医学各論 Ⅸ-10-D-①（捻挫<靱帯損傷>、a）
@@ -1443,7 +1785,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1452,6 +1794,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-1957 の区分の訂正にあわせて provenance.source_class を UNKNOWN から RESTRICTED にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: TJ-041
   domain: TJ
   subdomain: 関節内骨折
@@ -1467,12 +1812,18 @@
     source: 'Anderson DD, Chubinskaya S, Guilak F, et al. Post-traumatic osteoarthritis: improved understanding and opportunities for early intervention. J Orthop Res. 2011;29(6):802-809'
     doi: 10.1002/jor.21359
     pmid: '21520254'
-    pmcid: null
+    pmcid: PMC3082940
     url: https://doi.org/10.1002/jor.21359
     source_license: Journal of Orthopaedic Research（Wiley、CC表示なし）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: 40%以上という値は、重大な靱帯・半月板損傷や関節面損傷を含む関節損傷全体についての総説の値であり、関節内骨折単独の発症率ではない。 （出典内の位置：抄録）
   curriculum:
     kokushi: 医学各論 Ⅸ-10-D-②（関節内骨折、a）
@@ -1481,12 +1832,18 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/32_ns_e.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC3082940 に設定（DOI 10.1002/jor.21359 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: TJ-042
   domain: TJ
   subdomain: 脱臼
@@ -1502,12 +1859,18 @@
     source: 'Medina O, Arom GA, Yeranosian MG, et al. Vascular and nerve injury after knee dislocation: a systematic review. Clin Orthop Relat Res. 2014;472(9):2621-2637'
     doi: 10.1007/s11999-014-3511-3
     pmid: '24554457'
-    pmcid: null
+    pmcid: PMC4117866
     url: https://doi.org/10.1007/s11999-014-3511-3
     source_license: Clinical Orthopaedics and Related Research（CC表示なし）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 数値は膝関節脱臼についてのメタ解析の値であり、ほかの関節の脱臼では合併頻度が異なる。習慣性脱臼については G 側の領域として本カードでは扱わない。 （出典内の位置：抄録の Results）
   curriculum:
     kokushi: 医学各論 Ⅸ-10-D-③（脱臼、亜脱臼、a）
@@ -1516,12 +1879,18 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/32_ns_e.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC4117866 に設定（DOI 10.1007/s11999-014-3511-3 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: TJ-043
   domain: TJ
   subdomain: 末梢神経損傷
@@ -1543,6 +1912,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: Sunderland 分類の5段階の詳細は総説本文に基づく。近位の損傷では、遠位の筋が再支配されるまでの距離が長く、不可逆的変化が起こる前に再支配できないことが問題となる（同総説）。 （出典内の位置：抄録（Seddon 分類の3型と修復タイミング）および本文（Sunderland 分類））
   curriculum:
     kokushi: 医学各論 Ⅸ-10-E-①（末梢神経損傷、a）
@@ -1551,12 +1926,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/32_ns_e.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: TJ-044
   domain: TJ
   subdomain: 末梢神経損傷
@@ -1572,12 +1950,18 @@
     source: Duraku LS, Eberlin KR, Moore A, et al. Ten Myths in Nerve Surgery. Plast Reconstr Surg Glob Open. 2024
     doi: 10.1097/GOX.0000000000006017
     pmid: '39534076'
-    pmcid: null
+    pmcid: PMC11557004
     url: https://doi.org/10.1097/GOX.0000000000006017
     source_license: CC BY 4.0
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: 同論文は、低グレードの損傷では Tinel 徴候が最大で4mm/日進むこともあると述べ、1mm/日という値を絶対視しない立場である。 （出典内の位置：本文（神経再生速度と Tinel 徴候の節））
   curriculum:
     kokushi: 医学各論 Ⅸ-10-E-①（末梢神経損傷、a）
@@ -1592,6 +1976,9 @@
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/32_ns_e.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC11557004 に設定（DOI 10.1097/GOX.0000000000006017 から API で一意に確定）
 - id: TJ-045
   domain: TJ
   subdomain: 四肢血管損傷
@@ -1613,6 +2000,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（OPEN、作り手の調査バッチ8 2026-11-11）：Pereira BM, Chiara O, Ramponi F, et al. WSES position paper on vascular emergency surgery. World J Emerg Surg. 2015;10:47（CC BY）＝新規 SRC 登録を提案（WSES 文書の本体側）。併せて現出典 AAST-WSES ガイドライン（J Trauma 2020）の PubMed 抄録レコード（https://pmc.ncbi.nlm.nih.gov/articles/PMC4618918/）。裏づける部分：WSES 2015（CC BY）は hard/soft signs 表を掲げ、hard signs（外出血、急速に拡大する血腫、スリル、雑音、明らかな動脈閉塞＝6P：脈なし・蒼白・知覚異常・麻痺・冷感）を『直ちに手術を要する』とし、臨床所見の診察が最重要と述べ、カード前段（hard signs があれば直ちに手術的修復）を強く支持。カード後段（所見が不確かで安定し…
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: hard signs の列挙はガイドライン本文の評価アルゴリズムに基づく（抄録は身体所見の重要性と CT アンギオの位置づけまで）。 （出典内の位置：抄録およびガイドライン本文の評価アルゴリズム）
   curriculum:
     kokushi: 医学各論 Ⅸ-10-E-②（四肢血管損傷、a）；医学各論 Ⅴ-6-G-②（血管損傷、c）
@@ -1621,7 +2014,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1633,6 +2026,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（OPEN、作り手の調査バッチ8 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: TJ-046
   domain: TJ
   subdomain: 四肢血管損傷
@@ -1654,6 +2050,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/open-access/userlicense/1.0/
+      notes: null
   uncertainty: 戦傷コホートの結果であり、市民外傷への外挿には注意を要する。損傷肢の虚血許容時間の具体的な数値は本出典では確認できなかったため、カードには含めていない。 （出典内の位置：抄録の Results・Conclusion）
   curriculum:
     kokushi: 医学各論 Ⅸ-10-E-②（四肢血管損傷、a）；医学各論 Ⅴ-6-G-②（血管損傷、c）
@@ -1662,7 +2064,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1671,6 +2073,9 @@
   - date: '2026-10-31'
     by: claude-code
     change: 分野をまたぐ項目：出題基準の番号 Ⅴ-6-G-② を足した（医学各論 Ⅸ-10-E-②（四肢血管損傷、a） → 医学各論 Ⅸ-10-E-②（四肢血管損傷、a）；医学各論 Ⅴ-6-G-②（血管損傷、c））。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: TJ-047
   domain: TJ
   subdomain: 筋・腱損傷
@@ -1692,6 +2097,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://journals.sagepub.com/page/policies/text-and-data-mining-license
+      notes: null
   uncertainty: スポーツ外傷の筋損傷を中心とした総説である。腱断裂については一般原則の範囲に留め、アキレス腱断裂などの詳細は G-⑧ の領域として扱わない。 （出典内の位置：抄録）
   curriculum:
     kokushi: 医学各論 Ⅸ-10-E-③（筋断裂、腱断裂、a）
@@ -1700,12 +2111,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/32_ns_e.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: TJ-048
   domain: TJ
   subdomain: コンパートメント症候群
@@ -1721,12 +2135,18 @@
     source: 'Garner MR, Taylor SA, Gausden E, Lyden JP. Compartment syndrome: diagnosis, management, and unique concerns in the twenty-first century. HSS J. 2014;10(2):143-151'
     doi: 10.1007/s11420-014-9386-8
     pmid: '25050098'
-    pmcid: null
+    pmcid: PMC4071472
     url: https://doi.org/10.1007/s11420-014-9386-8
     source_license: HSS Journal（Springer、CC表示なし）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（OPEN、作り手の調査バッチ8 2026-11-11）：Kastanis GE, et al. Acute Compartment Syndrome of the Hand Following Multiple Metacarpal Fractures: Current Concepts. Cureus. 2024;16(12):e75714（CC BY）（https://pmc.ncbi.nlm.nih.gov/articles/PMC11646446/）。裏づける部分：現出典（Garner 2014）の抄録が定義（区画内圧上昇による循環障害）・最も多い原因は外傷・診断遅延の後遺症の重大さ・緊急介入の必要性を支持するが、5P の列挙は抄録にない。Cureus（CC BY）論文が『Reichman の 5P：痛み・知覚異常・蒼白・麻痺・脈拍消失』を明記し、『全徴候の出現を待つと永続的で重大な後遺症を招く、早期診断が第一の目標』と述べ、5P と早期介入の要素を補う。同誌の手の急性区画症候群の系統的レビューも定義・5P・外傷（骨折合併）が最多原因…'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by-nc/2.0/
+      notes: null
   uncertainty: 5P は古典的な徴候の列挙であり、脈拍消失や麻痺は進行期の所見である。臨床所見の詳細は総説本文の臨床経過の節に基づく。診断の客観的基準（差圧）は TJ-049 を参照。 （出典内の位置：抄録（病態と診断遅延の重大性）および本文（臨床経過の節））
   curriculum:
     kokushi: 医学各論 Ⅸ-10-E-④（区画<コンパートメント>症候群、a）
@@ -1735,7 +2155,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1744,6 +2164,12 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（OPEN、作り手の調査バッチ8 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC4071472 に設定（DOI 10.1007/s11420-014-9386-8 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: TJ-049
   domain: TJ
   subdomain: コンパートメント症候群
@@ -1765,6 +2191,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: null
+      license_from_crossref: https://online.boneandjoint.org.uk/TDM
+      notes: PubMed に DOI の登録なし（PMID なし）
   uncertainty: 脛骨骨幹部骨折・前方区画での前向き研究（116例）の結果であり、ほかの部位への外挿は未検証。緊急筋膜切開の遅れは Volkmann 拘縮などの後遺症につながるため、基準を満たせば速やかな切開が予防にもなる。 （出典内の位置：抄録）
   curriculum:
     kokushi: 医学各論 Ⅸ-10-E-④（区画<コンパートメント>症候群、a）
@@ -1773,12 +2205,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/32_ns_e.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: TJ-050
   domain: TJ
   subdomain: 挫滅症候群
@@ -1800,6 +2235,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（GOV_US、作り手の調査バッチ8 2026-11-11）：Centers for Disease Control and Prevention (CDC). Crush Injury and Crush Syndrome. Blast Injury Fact Sheet. U.S. Department of Health and Human Services, June 2009（GOV_US。ACEP サイト掲載の CDC ファクトシートで確認）（https://www.acep.org/imports/clinical-and-practice-management/resources/ems-and-disaster-preparedness/disaster-preparedness-grant-projects/cdc---blast-injury/cdc-blast-injury-fact-sheets/crush-injury-and-crush-syndrome）。裏づける部分：CDC ファクトシートが一般論部分を支持：挫滅症…
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 'unresolved：https://api.crossref.org/works/10.1093/ndt/gfs156: 再試行の上限'
   uncertainty: 推奨の具体的内容は推奨集本文の推奨項目に基づく（抄録は推奨集の目的と策定過程のみ）。災害時の多数傷病者を主対象とした推奨であり、日常診療における単発の挫滅症候群への適用は状況に応じて判断される。 （出典内の位置：推奨集本文の推奨項目（輸液と全身合併症への対応））
   curriculum:
     kokushi: 医学各論 Ⅸ-10-E-⑤（挫滅<圧挫>症候群<crush syndrome>、a）
@@ -1838,6 +2279,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 近位切断における虚血時間の上限など、数値的な適応基準は抄録では確認できなかったためカードには含めていない。切断部の保存法については冒頭の補完候補（Singletary らのスコーピングレビュー）を参照。 （出典内の位置：抄録）
   curriculum:
     kokushi: 医学各論 Ⅸ-10-F-①（外傷性切断、関節離断、c）
@@ -1846,12 +2293,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/32_ns_e.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: TJ-052
   domain: TJ
   subdomain: 肩関節脱臼
@@ -1873,6 +2323,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.springer.com/tdm
+      notes: null
   uncertainty: Bankart病変などの合併損傷とその手術適応は第31回OSで作成済みのため、本票では外傷としての初期対応の範囲に限った。（出典内の位置：抄録のBackground）
   curriculum:
     kokushi: 医学各論 Ⅸ-10-G-①（肩関節脱臼、a）
@@ -1881,12 +2337,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/32_ns_e.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: TJ-053
   domain: TJ
   subdomain: 肩関節脱臼
@@ -1908,6 +2367,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.springer.com/tdm
+      notes: null
   uncertainty: 肩甲骨マニピュレーション法については比較研究が少なく、メタ解析は実施できなかった（同出典）。（出典内の位置：抄録のResults・Conclusion）
   curriculum:
     kokushi: 医学各論 Ⅸ-10-G-①（肩関節脱臼、a）
@@ -1916,12 +2381,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/32_ns_e.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: TJ-054
   domain: TJ
   subdomain: 肩関節脱臼
@@ -1943,6 +2411,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 数値はスウェーデンの前向き多施設コホートの25年追跡による。大結節骨折を合併した肩では再脱臼が有意に少なかった（同出典）。（出典内の位置：抄録のResults・Conclusions）
   curriculum:
     kokushi: 医学各論 Ⅸ-10-G-①（肩関節脱臼、a）
@@ -1951,12 +2425,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/32_ns_e.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: TJ-055
   domain: TJ
   subdomain: 槌指
@@ -1978,6 +2455,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（OPEN、作り手の調査バッチ8 2026-11-11）：Demmer W, et al. Reconstruction of Chronic Soft Tissue Mallet Fingers: Outcomes of Step-Plasty vs. Purse-String Suture. J Funct Morphol Kinesiol. 2024;9(3):144（https://pmc.ncbi.nlm.nih.gov/articles/PMC11417831/）。裏づける部分：一部のみ。現出典の抄録はゾーンI損傷＝槌指という骨格のみ。CC BY候補の抄録が『DIP関節部の伸筋腱断裂が槌指であり伸展障害を来す』を裏づける。『閉鎖性』『DIPが屈曲位となる』姿位の明示は候補抄録にはない'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 本出典の抄録は、ゾーンI（槌指）・ゾーンIII（ボタン穴変形）・ゾーンVの閉鎖性伸筋機構損傷の所見と治療を総説する範囲を示しており、変形の機序の記述は本文に基づく。（出典内の位置：抄録および本文のゾーンIの項）
   curriculum:
     kokushi: 医学各論 Ⅸ-10-G-②（突き指、a）
@@ -1986,7 +2469,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1995,6 +2478,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（OPEN、作り手の調査バッチ8 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: TJ-056
   domain: TJ
   subdomain: ボタン穴変形
@@ -2016,6 +2502,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（OPEN、作り手の調査バッチ8 2026-11-11）：Chu EC, Lin AFC, Mok S, Piong SZ, Ng G. A Central Slip Injury in a Professional Basketball Player. Cureus. 2023;15(2):e35197（https://pmc.ncbi.nlm.nih.gov/articles/PMC9940132/）。裏づける部分：一部のみ。現出典の抄録はゾーンIII損傷＝ボタン穴変形という骨格のみ。CC BY候補（Cureus）の抄録が中央索損傷でボタン穴変形を呈した症例を裏づける。側索の掌側移動・PIP屈曲＋DIP過伸展の機序そのものは候補抄録に記載なし
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 変形の機序（中央索断裂後の側索の掌側移動）は本総説の本文に基づく。抄録ではゾーンIIIの損傷としてボタン穴変形を扱うことが示されている。（出典内の位置：抄録および本文のゾーンIIIの項）
   curriculum:
     kokushi: 医学各論 Ⅸ-10-G-②（突き指、a）
@@ -2024,7 +2516,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -2033,6 +2525,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（OPEN、作り手の調査バッチ8 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: TJ-057
   domain: TJ
   subdomain: 掌側板損傷
@@ -2054,6 +2549,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 本出典はボタン穴変形と偽ボタン穴変形の病態・診断・治療を比較した総説である。（出典内の位置：抄録）
   curriculum:
     kokushi: 医学各論 Ⅸ-10-G-②（突き指、a）
@@ -2062,12 +2563,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/32_ns_e.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: TJ-058
   domain: TJ
   subdomain: 肉離れ
@@ -2089,6 +2593,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 数値は欧州の男子プロサッカーのコホートによるもので、他の競技・年代・性別への一般化は確認していない。（出典内の位置：抄録のResultsおよび本文のResults）
   curriculum:
     kokushi: 医学各論 Ⅸ-10-G-③（肉離れ、a）
@@ -2097,12 +2607,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/32_ns_e.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: TJ-059
   domain: TJ
   subdomain: 肉離れ
@@ -2124,6 +2637,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 構造的損傷と機能的損傷の区別は、各チームドクターの分類による（同出典）。（出典内の位置：本文のResults（表3）および考察）
   curriculum:
     kokushi: 医学各論 Ⅸ-10-G-③（肉離れ、a）
@@ -2132,12 +2651,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/32_ns_e.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: TJ-060
   domain: TJ
   subdomain: 足関節捻挫
@@ -2159,6 +2681,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 前距腓靱帯が外側靱帯の中で最も損傷されやすいという点は、本ガイドラインの抄録では確認できなかったため、本票の主張には含めていない。本ガイドラインのライセンスはCrossref・Europe PMCで確認できなかった。（出典内の位置：抄録）
   curriculum:
     kokushi: 医学各論 Ⅸ-10-G-④（足関節捻挫、a）
@@ -2167,7 +2695,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -2176,6 +2704,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-1974 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: TJ-061
   domain: TJ
   subdomain: 足関節捻挫
@@ -2197,6 +2728,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.bmj.com/company/legal-information/terms-conditions/legal-information/tdm-licencepolicy
+      notes: null
   uncertainty: 特異度は中程度にとどまる（同出典）。小児でも同様の陰性尤度比が報告されている。（出典内の位置：抄録のResults・Conclusions）
   curriculum:
     kokushi: 医学各論 Ⅸ-10-G-④（足関節捻挫、a）
@@ -2205,12 +2742,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/32_ns_e.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: TJ-062
   domain: TJ
   subdomain: 離断性骨軟骨炎
@@ -2232,6 +2772,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 病変の安定性の判定にはMRIが重要である（同出典）。（出典内の位置：抄録）
   curriculum:
     kokushi: 医学各論 Ⅸ-10-G-⑤（離断性骨軟骨炎、b）
@@ -2240,12 +2786,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/32_ns_e.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: TJ-063
   domain: TJ
   subdomain: 離断性骨軟骨炎
@@ -2267,6 +2816,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: 手術法の選択（病変径12mm以下では鏡視下切除・遊離体摘出、12mm超では関節面の温存・再建）については同出典の本文に基づく。（出典内の位置：抄録および本文の治療の項）
   curriculum:
     kokushi: 医学各論 Ⅸ-10-G-⑤（離断性骨軟骨炎、b）
@@ -2275,12 +2830,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/32_ns_e.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: TJ-064
   domain: TJ
   subdomain: 膝靱帯損傷
@@ -2302,6 +2860,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: メタ解析に含まれた研究間で結果の異質性が大きかった（同出典）。（出典内の位置：抄録のResults・Conclusion）
   curriculum:
     kokushi: 医学各論 Ⅸ-10-G-⑥（膝靱帯損傷、b）
@@ -2310,12 +2874,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/32_ns_e.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: TJ-065
   domain: TJ
   subdomain: 膝靱帯損傷
@@ -2337,6 +2904,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 本試験はスウェーデンの2施設で実施された単一の無作為化試験であり、受傷機転そのものは本試験の検討対象ではない。（出典内の位置：抄録のResults・Conclusion）
   curriculum:
     kokushi: 医学各論 Ⅸ-10-G-⑥（膝靱帯損傷、b）
@@ -2345,12 +2918,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/32_ns_e.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: TJ-066
   domain: TJ
   subdomain: 半月板損傷
@@ -2372,6 +2948,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 近年のオールインサイド縫合デバイスによる5年以上の成績は、本レビューの時点では報告されていなかった（同出典）。（出典内の位置：抄録のResults・Conclusions）
   curriculum:
     kokushi: 医学各論 Ⅸ-10-G-⑦（半月板損傷、b）
@@ -2380,12 +2962,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/32_ns_e.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: TJ-067
   domain: TJ
   subdomain: アキレス腱断裂
@@ -2407,6 +2992,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://journals.sagepub.com/page/policies/text-and-data-mining-license
+      notes: null
   uncertainty: 対象は臨床的に一側の完全断裂と診断された174例と、断裂が疑われたが実際にはなかった28例である（同出典）。（出典内の位置：抄録）
   curriculum:
     kokushi: 医学各論 Ⅸ-10-G-⑧（アキレス腱断裂、b）
@@ -2415,12 +3006,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/32_ns_e.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: TJ-068
   domain: TJ
   subdomain: アキレス腱断裂
@@ -2442,6 +3036,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 早期可動域訓練を用いない保存療法との比較では、手術による再断裂の絶対リスク減少は8.8%であった（同出典）。（出典内の位置：抄録のResults・Conclusions）
   curriculum:
     kokushi: 医学各論 Ⅸ-10-G-⑧（アキレス腱断裂、b）
@@ -2450,12 +3050,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/32_ns_e.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: TJ-069
   domain: TJ
   subdomain: 塞栓症
@@ -2477,6 +3080,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/open-access/userlicense/1.0/
+      notes: null
   uncertainty: 数値は単施設の後方視的コホート（脂肪塞栓症候群13例）によるもので、発生率は対象集団により異なる。本出典のライセンスはCrossref・Europe PMCで確認できなかった。（出典内の位置：抄録のMethods・Results）
   curriculum:
     kokushi: 医学各論 Ⅸ-10-H-①（塞栓症、a）
@@ -2485,7 +3094,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -2494,6 +3103,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-1983 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: TJ-070
   domain: TJ
   subdomain: 塞栓症
@@ -2515,6 +3127,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 薬剤に関する注記：エノキサパリンナトリウムは国内では下肢整形外科手術後などの静脈血栓塞栓症の発症抑制で承認・保険適用があるが、重症外傷患者への予防投与としての国内適応は本作成時点で確認できなかった。主要出血は両群とも少数であった（同出典）。（出典内の位置：抄録のResults・Conclusions）
   curriculum:
     kokushi: 医学各論 Ⅸ-10-H-①（塞栓症、a）
@@ -2523,12 +3141,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/32_ns_e.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: TJ-071
   domain: TJ
   subdomain: 偽関節
@@ -2550,6 +3171,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（OPEN、作り手の調査バッチ8 2026-11-11）：Shelby H, Bergren S, Wier J, Schwarz EM, Lieberman JR. The Osteoimmunologic Basis of Biologic and Bioengineered Scaffolds in Fracture Healing. Bioengineering. 2026;13(2):223（https://pmc.ncbi.nlm.nih.gov/articles/PMC12937764/）。裏づける部分：主張の前半（古典的定義）のみCC BY候補の抄録が裏づける（受傷後9か月癒合せず、または3か月間進展なし）。後半（期間のみで定めず『追加介入なしには癒合しない骨折』と捉えるコンセンサス）は現出典SRC-1985自体の抄録に明記されており、その部分は抄録レコードで裏づけられる。両者を合わせても単一の自由な出典で全要素とはならないためB
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by-nc/4.0/
+      notes: null
   uncertainty: 9か月と3か月という期間は一般に米国FDAの定義として引用されるが、本出典の本文ではFDAへの帰属の明記は確認できなかった。偽関節は全骨折の約1.9%に生じると同出典は述べる。（出典内の位置：抄録および本文の定義の項）
   curriculum:
     kokushi: 医学各論 Ⅸ-10-H-②（偽関節、b）
@@ -2558,7 +3185,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -2567,6 +3194,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（OPEN、作り手の調査バッチ8 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: TJ-072
   domain: TJ
   subdomain: 偽関節
@@ -2588,6 +3218,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by-nc/4.0/
+      notes: null
   uncertainty: 喫煙などの個別の危険因子の効果量は本出典の抄録では確認しておらず、本票の主張には含めていない。（出典内の位置：抄録）
   curriculum:
     kokushi: 医学各論 Ⅸ-10-H-②（偽関節、b）
@@ -2596,12 +3232,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/32_ns_e.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: TJ-073
   domain: TJ
   subdomain: 関節拘縮
@@ -2623,6 +3262,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: 本出典は筋組織の病理学的変化に焦点を当てた総説であり、関節包など関節側の変化の扱いは限られる。拘縮予防としての早期運動の具体的な効果量は本出典では確認していない。（出典内の位置：抄録）
   curriculum:
     kokushi: 医学各論 Ⅸ-10-H-③（関節拘縮、b）
@@ -2631,12 +3276,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/32_ns_e.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: TJ-074
   domain: TJ
   subdomain: 骨壊死
@@ -2658,6 +3306,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 年齢、受傷から手術までの時間、整復方法、術前牽引は有意な関連を示さなかった（同出典）。距骨や舟状骨など他の部位の外傷後骨壊死は本票の範囲外である。（出典内の位置：抄録のResults・Conclusion）
   curriculum:
     kokushi: 医学各論 Ⅸ-10-H-④（骨壊死、b）
@@ -2666,12 +3320,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/32_ns_e.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: TJ-075
   domain: TJ
   subdomain: 複合性局所疼痛症候群
@@ -2693,6 +3350,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 研究用のBudapest基準では特異度は0.79であった（同出典）。タイプ1（明らかな末梢神経損傷を伴わない）とタイプ2（伴う）の区別はIASPの分類によるもので、本検証研究の対象はタイプ1である。早期の理学療法の有効性は本出典の検討対象ではない。（出典内の位置：抄録）
   curriculum:
     kokushi: 医学各論 Ⅸ-10-H-⑤（複合性局所疼痛症候群<CRPS>、b）
@@ -2701,12 +3364,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/32_ns_e.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: TJ-076
   domain: TJ
   subdomain: 変形治癒
@@ -2728,6 +3394,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 数値（追跡期間・割合）は PubMed 抄録で確認。このコホートでは冠状面5度以上の角状変形を変形治癒として集計しており、部位・変形の種類ごとの許容範囲の基準そのものはこの出典では扱っていない。組み立て時に追加したカード（担当パートの出典枠が埋まっていたため）。
   curriculum:
     kokushi: 医学各論 Ⅸ-10-H-⑥（変形治癒骨折、c）
@@ -2736,12 +3408,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/32_ns_e.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: TJ-077
   domain: TJ
   subdomain: 骨盤骨折
@@ -2763,6 +3438,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 本総説は英国のガイダンス（NICE、BOA など）を要約したもので、安定型の治療の記述は「不安定型の再建が手術の中心である」という本文の構成から読み取った範囲である。尿生殖器損傷の頻度の数値は本文が引用するコホート研究の値であり、主張には含めていない。血行動態不安定例の止血は TJ-034（WSES ガイドライン）が担い、寛骨臼骨折は対象外である。（出典内の位置：本文の分類、治療原則、合併損傷の節）
   curriculum:
     kokushi: 医学各論 Ⅸ-10-C-②（骨盤骨折、a）
@@ -2771,12 +3452,15 @@
     created: '2026-11-01'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-01'
     by: claude-code
     change: 取り込み：raw/65_brushup_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: TJ-078
   domain: TJ
   subdomain: 脱臼、亜脱臼
@@ -2798,6 +3482,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 本出典はアスレティックトレーナーの業務範囲を念頭に置いた臨床総説であり、好発部位の割合は高校スポーツの疫学に基づく。脱臼と亜脱臼を分ける定義（関節面の接触が完全に失われるか、部分的に残るか）の体系的な記述は本総説にはなく、主張に定義文は含めていない。分類についても方向と随伴骨折の有無による整理の範囲にとどまる。部位別の整復手技そのものは扱わず、代表関節である肩関節脱臼の詳細は TJ-052〜054 が担う。（出典内の位置：抄録、一般的手順の表（Table 1）、単独脱臼と骨折脱臼の対比表（Table 2）、本文の整復の根拠と肩関節の節）
   curriculum:
     kokushi: 医学各論 Ⅸ-10-D-③（脱臼、亜脱臼、a）
@@ -2806,12 +3496,15 @@
     created: '2026-11-01'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-01'
     by: claude-code
     change: 取り込み：raw/65_brushup_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: TJ-079
   domain: TJ
   subdomain: 筋断裂、腱断裂
@@ -2833,6 +3526,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（OPEN、作り手の調査バッチ8 2026-11-11）：Li ZJ, Yang QQ, Zhou YL. Biological and Mechanical Factors and Epigenetic Regulation Involved in Tendon Healing. Stem Cells Int. 2023;2023:4387630（https://pmc.ncbi.nlm.nih.gov/articles/PMC9842431/）。裏づける部分：骨格のみ。CC BY総説の抄録が『腱治癒は炎症・増殖・再構築の過程を含む』『内因性（endogenous）と外因性（exogenous）の治癒の不均衡が癒着を来す』を裏づける。現出典の抄録が裏づけるのは『既存の変性が急性断裂の危険因子』のみ
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: フルオロキノロン系抗菌薬（レボフロキサシン、シプロフロキサシンなど）は国内で承認され保険適用のある抗菌薬であり、本カードはその使用と腱断裂との関連を述べるものである。本総説の主題は腱の治癒と修復の生物学であり、断裂部の陥凹の触知や部位別の機能テストといった身体診察の具体、一次縫合の手技や時期の詳細は扱われていないため、主張には含めていない。部位別の詳細（アキレス腱断裂は TJ-067・068）が担う範囲は対象外である。（出典内の位置：抄録、本文の治癒と修復の節）
   curriculum:
     kokushi: 医学各論 Ⅸ-10-E-③（筋断裂、腱断裂、a）
@@ -2841,7 +3540,7 @@
     created: '2026-11-01'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-01'
@@ -2850,6 +3549,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（OPEN、作り手の調査バッチ8 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: TJ-080
   domain: TJ
   subdomain: 挫滅症候群
@@ -2871,6 +3573,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（OPEN、作り手の調査バッチ8 2026-11-11）：Usuda D, et al. Crush syndrome: a review for prehospital providers and emergency clinicians. J Transl Med. 2023;21:584（https://pmc.ncbi.nlm.nih.gov/articles/PMC10472640/）。裏づける部分：抄録ではなくCC BY本文で裏づけられる範囲: 救出前からの早期・積極的な輸液開始、カリウム含有液の回避、尿量300 mL/h以上を目安とする輸液（最初の24時間）、マンニトール・重炭酸は条件付きで用いること、高カリウム血症への迅速対応と透析の必要性一般、筋膜切開をめぐる議論があること。足りない範囲: 成人1000 mL/h開始・2時間超で500 mL/h以下への減量、6時間で3〜6 L、小児15〜20 mL/kg/h、乏尿時の制限式（前日喪失量＋500〜1000 mL/日）、血液浄化の絶対適応の数値（K 6.5 mmol/L以上、pH …'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 数値はいずれも推奨集本文の推奨文に基づき、一部は本文の表（Table 8、高カリウム血症の重症度と治療）から読み取った。災害時の多数傷病者を主対象とした推奨であり、日常診療における単発の挫滅症候群への適用は状況に応じて判断される。薬剤については、グルコン酸カルシウム、重炭酸ナトリウム、ポリスチレンスルホン酸ナトリウム（ケイキサレート）はいずれも国内で承認された薬剤で、このうちポリスチレンスルホン酸ナトリウムには高カリウム血症そのものの適応がある。一方、グルコースとインスリンの点滴による高カリウム血症治療、β2刺激薬の高カリウム血症への使用、マンニトールの区画内圧上昇の予防への使用は、国内の添付文書の適応には含まれない使い方である。（出典内の位置：推奨文 II.4.A、II.6、III.2.D、IV.1、V.3 と Table 8）
   curriculum:
     kokushi: 医学各論 Ⅸ-10-E-⑤（挫滅<圧挫>症候群<crush syndrome>、a）
@@ -2879,7 +3587,7 @@
     created: '2026-11-01'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-01'
@@ -2888,3 +3596,6 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（OPEN、作り手の調査バッチ8 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）

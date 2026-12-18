@@ -19,6 +19,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-6461（厚生労働省「統合医療」情報発信サイト eJIM「鍼治療」。NCCIH の情報に基づき、痛みに対する鍼治療の研究結果を紹介）による
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.elsevier.com/open-access/userlicense/1.0/
+      notes: null
   uncertainty: 出典内の位置：Vickers ら 2018 の抄録と結論（対象4病態、39試験・20,827人、効果量と1年後の持続）。数値は原著の抄録で確認した範囲に限る。eJIM は厚生労働省の「統合医療」に係る情報発信等推進事業のサイトで、著作権の判断は島根大学が行い、利用条件は政府標準利用規約ではなく事業独自の条件（改変不可・非営利・出典明記でのみ自由利用、それ以外は申込手続が必要）であるため、source_class は GOV_JP ではなく RESTRICTED とした（eJIM 公式サイトの「リンク・著作物使用手続き・著作権など」のページで確認、2026-12-06）。
   curriculum:
     kokushi: null
@@ -27,12 +33,15 @@
     created: '2026-12-06'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/AK1a_acupuncture_primary.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EL-002
   domain: EL
   subdomain: 腰痛への鍼治療の方針
@@ -54,6 +63,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-6300（あん摩マッサージ指圧師、はり師、きゅう師国家試験出題基準 2026年版。臨床はり学・臨床きゅう学の東洋医学臨床論で、腰痛の証分類と治療方針を扱う枠組み）による
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.elsevier.com/open-access/userlicense/1.0/
+      notes: null
   uncertainty: 出典内の位置：Vickers ら 2018（非特異的筋骨格系疼痛に腰痛の試験を含む）。証分類の枠組みは出題基準2026年版の東洋医学臨床論の構成による。個別の証の名称と証ごとの治療方針の細目は教科書にしか記載がなく、3点確認が済んでいないため本カードには書かなかった。腰痛の鑑別とレッドフラッグは SP-011 を参照。
   curriculum:
     kokushi: null
@@ -62,12 +77,15 @@
     created: '2026-12-06'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/AK1a_acupuncture_primary.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EL-003
   domain: EL
   subdomain: 片頭痛の予防への鍼治療
@@ -89,6 +107,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 出典内の位置：Linde ら 2016 の抄録（Main results と Authors' conclusions）。予防薬との比較は、頻度の半減で3か月時点では鍼治療が上回ったが、6か月時点では有意差が保たれなかったことも抄録に記載がある。1年を超える長期の研究は不足している。PMCID は独立検証で PMC の収載を確認済み。
   curriculum:
     kokushi: null
@@ -97,12 +121,15 @@
     created: '2026-12-06'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/AK1a_acupuncture_primary.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EL-004
   domain: EL
   subdomain: WHO の鍼治療の適応評価の枠組み
@@ -124,6 +151,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 出典内の位置：同報告書の Introduction（収集範囲と目的、鍼灸の臨床研究の方法論はなお議論の途上である旨）と第3章（4群の分類）。限界：収集した試験の方法論の質にはばらつきがあり、報告書の起草を鍼灸の推進者が担ったことや、中国で実施された鍼灸の試験の結果がほぼ肯定的に偏っていること（出版バイアス）などから、報告書の結論には批判がある（2005年の The Lancet の報道など）。報告書の後に公表された系統的レビューとは結論が異なる疾患も含まれる。そのため本カードは効果の根拠には使わない。刊行年は2003年（2002年刊行とする資料もある）。ISBN は確認できていない。
   curriculum:
     kokushi: null
@@ -159,6 +192,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 出典内の位置：同レビューの抄録（Main results と Authors' conclusions）と Summary of findings（偽鍼との比較で短期の痛みの標準化平均差 -0.23、証拠の質は中等度）。本文（PMC 全文）で確認した。収載試験の対象は頸部障害（むち打ち関連障害、筋筋膜性の頸部痛、変性変化による痛み、非特異的頸部痛、神経根症状を伴うものなど）であり、日本でいう「肩こり」そのものを対象にした試験ではないため、肩こりへの直接の効果として書いていない。証拠は2015年8月までの検索に基づく。出題基準の項目単位の対応は原典で確認できていないため、kokushi は空欄とした。なお、本レビュー（CD004870.pub5）は、コメントへの対応のため2016年11月に Cochrane Library から取り下げられ、PubMed でも WITHDRAWN と表示される。本カードの数値と結論は取り下げ時点の版によるもので、後継の系統的レビューへの差し替えは登録側の判断事項として §3 に残した。
   curriculum:
     kokushi: null
@@ -167,12 +206,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/AK2_acupuncture_common.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EL-007
   domain: EL
   subdomain: 月経困難症への鍼治療の臨床研究の知見
@@ -194,6 +236,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 出典内の位置：同レビューの抄録（Main results の Acupuncture versus sham or placebo control と Acupuncture versus NSAIDs、Authors' conclusions）と Plain language summary。本文（PMC 全文）で確認した。レビューの対象は鍼治療（電気鍼を含む）と経穴指圧であり、灸だけの効果は評価されていないため、本カードは鍼治療の知見に限る。有害事象は多くの比較でデータがなく、安全性が確かめられたという意味ではない。証拠は2015年9月までの検索に基づく。出題基準の項目単位の対応は原典で確認できていないため、kokushi は空欄とした。
   curriculum:
     kokushi: null
@@ -202,12 +250,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/AK2_acupuncture_common.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EL-008
   domain: EL
   subdomain: 小児鍼の方法と注意
@@ -229,6 +280,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-6467（第32回はり師・きゅう師国家試験 問題および正答。午後 問題163・174）、SRC-6300（出題基準2026年版。はり理論「3．特殊鍼法 A．小児鍼（目的・方法・適応）」の項目。本カードの内容は方法の一覧に当たるため1点に数えた）、SRC-7252（第13回国家試験 問題142（はり理論）。小児鍼として使用しないものを問い、正答は鋒鍼。いちょう鍼・車鍼・鍉鍼は小児鍼に用いる）、SRC-7246（Bloem MN, et al. BMJ Open. 2025。小児への鍼の試験プロトコルで、小児鍼（shonishin）を皮膚をなでる・押す・叩く方法として位置づける。ただし同論文の本文の該当節は二次資料の要約で確認した範囲にとどまるため、点には数えていない）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/3.0/
+      notes: null
   uncertainty: 3点の内訳：国家試験 第32回（SRC-6467。午後 問題163（はり理論）：接触鍼と摩擦鍼の両方の特徴をもつ小児鍼の器具を問い、正答はいちょう鍼。午後 問題174（きゅう理論）：小児に対して最も適した灸法を問い、正答は艾条灸）、出題基準2026年版（SRC-6300。はり理論の特殊鍼法に小児鍼の項目があり、本カードは方法の一覧そのものに当たるため1点）、査読論文 Kobayashi ら 2010（SRC-7240）の本文（大正時代以降の小児への皮膚刺激の方法の出現）の3点。第13回 問題142（SRC-7252）は、てい鍼（鍉鍼）・車鍼が小児鍼に用いられ鋒鍼は用いないことの裏づけとして使った（午前・午後の区分がない時代の試験）。第32回の採点除外等の取扱いについては、問題163・174 が対象でないことを転載2か所で正答が一致し複数正答の表示がないことから判断しており、厚生労働省の採点除外文書そのものの逐語確認は未了（AK1 追加分の未解決事項を引き継ぐ）。問題文は写していない。AK1 追加分で『3点目に教科書本文が要る』とされた点は、本回は教科書ではなく査読論文の本文で補った。集毛鍼・振子鍼などの器具の細目は、本文で確認できる資料がそろわなかったため主張文に入れていない。効果の主張は作っていない。
   curriculum:
     kokushi: あはき国試2026 基礎はり学・基礎きゅう学 III はり理論 3 特殊鍼法 A 小児鍼
@@ -237,12 +294,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/AK2_acupuncture_common.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EL-009
   domain: EL
   subdomain: 変形性膝関節症への鍼治療の臨床研究の知見
@@ -264,6 +324,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc/4.0/
+      notes: null
   uncertainty: 出典内の位置：同論文の抄録（Results と Conclusions。偽鍼との比較で痛みの標準化平均差 -0.74、視覚的アナログ尺度換算で約 -18.5mm、確実性は very low）。書誌と数値は PubMed の収載情報と PMC 全文で確認した。ネットワークメタ解析の電気鍼と手技鍼の比較は探索的な解析である。慢性疼痛全体の個別患者データメタ解析（EL-001）でも変形性関節症は対象病態の一つだが、本カードは膝に限った最新のレビューによった。出題基準の項目単位の対応は原典で確認できていないため、kokushi は空欄とした。
   curriculum:
     kokushi: null
@@ -272,12 +338,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/AK2_acupuncture_common.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EL-010
   domain: EL
   subdomain: 顔面神経麻痺（ベル麻痺）への鍼治療の臨床研究の知見
@@ -299,6 +368,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 出典内の位置：同レビューの抄録（Main results と Authors' conclusions）。書誌は PubMed の収載情報（PMID 20687071、PMCID PMC7133542）で確認した。レビューの検索は2010年5月までであり、それ以降の試験は含まれていない。発症時期（急性期か後遺症期か）に応じた鍼治療の位置づけを判断できる証拠は、このレビューでは得られていない。出題基準の項目単位の対応は原典で確認できていないため、kokushi は空欄とした。
   curriculum:
     kokushi: null
@@ -307,12 +382,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/AK2_acupuncture_common.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EL-011
   domain: EL
   subdomain: 肩痛への鍼治療の臨床研究の知見
@@ -334,6 +412,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 出典内の位置：同レビューの抄録（Main results と Authors' conclusions。9試験、Constant Murley Score の加重平均差は4週で17.3（95%信頼区間7.79〜26.81）、4か月で3.53（0.74〜6.32））と Plain language summary（対象は500人超）。本文（PMC 全文）で確認した。取り下げでないことの確認：PubMed の収載ページ（PMID 15846753）に WITHDRAWN の表示がなく、publication type は Meta-Analysis・Systematic Review であることを確認した（2026-12-07）。レビューが古く（検索は2003年12月まで）、収載試験はいずれも小規模で介入の記述も乏しい点は主張文に反映した。証拠の質（GRADE）の評価はこの版にはない。出題基準の項目単位の対応は原典で確認できていないため、kokushi は null とした。
   curriculum:
     kokushi: null
@@ -342,12 +426,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/AK3_acupuncture_common.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EL-012
   domain: EL
   subdomain: 緊張型頭痛への鍼治療の臨床研究の知見
@@ -369,6 +456,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 出典内の位置：同レビューの抄録（Main results と Authors' conclusions。通常ケアとの比較の2試験の反応割合とリスク比、偽鍼との比較の反応割合205/391人対133/312人・リスク比1.3（95%信頼区間1.09〜1.5）、GRADE は中等度または低度）と Plain language summary。本文（PMC 全文）で確認した。取り下げでないことの確認：PubMed の収載ページ（PMID 27092807）に WITHDRAWN の表示がなく、2009年版の Update として収載されていることを確認した（2026-12-07）。主張文の「much 高かった」は数値（48%対19%、45%対4%）に置き換えて書いた。検索は2016年1月まで。出題基準の項目単位の対応は原典で確認できていないため、kokushi は null とした。
   curriculum:
     kokushi: null
@@ -377,12 +470,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/AK3_acupuncture_common.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EL-013
   domain: EL
   subdomain: 術後・化学療法時の悪心嘔吐への経穴刺激（内関 PC6）の臨床研究の知見
@@ -404,6 +500,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-8033（Yan Y, et al. Cancer Med. 2023;12(11):12504-12517。化学療法による悪心嘔吐の予防に対する鍼治療の系統的レビューとメタ解析。38試験・2,503人。通常ケアへの上乗せで急性嘔吐の完全コントロールのリスク比1.13（95%信頼区間1.02〜1.25、10試験）、遅発性嘔吐で1.47（1.07〜2.00、10試験）。確実性は概して低いか非常に低く、偽鍼との比較ではいずれのアウトカムでも効果は示されなかった。用いられた経穴は24種類で、最も多かったのは足三里（ST36）・内関（PC6）・中脘（CV12））
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 出典内の位置：主出典（SRC-8032）の抄録（Included studies：77試験・9,847人。Synthesis of results：術後悪心のネットワークメタ解析63試験・7,534人で侵襲的 PC6 刺激のリスク比0.49（95%信頼区間0.38〜0.64、確信度 low）、非侵襲的刺激0.67（0.58〜0.76、low）。術後嘔吐75試験・8,627人で侵襲的刺激0.47）と Plain language summary で確認した。本文の全文（PMC 全文）の直接確認は取得制限のため抄録と Cochrane の公式要約の範囲にとどまる（(d)・(e) 参照）。同レビューの2015年版（pub4、59試験・7,667人）では偽刺激との比較で悪心のリスク比0.68・嘔吐0.60（証拠の質は低い）、制吐薬との比較では差がなかった（証拠の質は中等度）ことが報告されており、方向性は2025年版と一致する。化学療法分は SRC-8033 の抄録と本文（PMC 全文）で確認した。なお化学療法分の当初の Cochrane レビュー（Ezzo ら 2006、CD002285）は2014年11月に取り下げ済みのため主出典にしていない（(c) 参照）。検索は主出典が2025年6月まで、SRC-8033 が2020年6月まで。出題基準の項目単位の対応は原典で確認できていないため、kokushi は null とした。
   curriculum:
     kokushi: null
@@ -412,12 +514,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/AK3_acupuncture_common.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EL-014
   domain: EL
   subdomain: 過敏性腸症候群への鍼治療の臨床研究の知見
@@ -439,6 +544,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 出典内の位置：同レビューの抄録（Main results と Authors' conclusions。偽鍼との比較で症状の重さの標準化平均差 −0.11（95%信頼区間 −0.35〜0.13、4試験・281人）、生活の質 −0.03（−0.27〜0.22、3試験・253人）、GRADE は中等度。薬物療法との比較はリスク比1.28（1.12〜1.45、5試験・449人）で GRADE は低い）。本文（PMC 全文）で確認した。取り下げでないことの確認：PubMed の収載ページ（PMID 22592702）に WITHDRAWN の表示がないことを確認した（2026-12-07）。検索は2011年11月まで。灸だけの効果はこのレビューの対象に含まれていないため、本カードは鍼治療の知見に限る。出題基準の項目単位の対応は原典で確認できていないため、kokushi は null とした。
   curriculum:
     kokushi: null
@@ -447,12 +558,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/AK3_acupuncture_common.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EL-015
   domain: EL
   subdomain: 不眠症への鍼治療の臨床研究の知見
@@ -474,6 +588,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 出典内の位置：同レビューの抄録（Main results と Authors' conclusions。33試験・2,293人、対象は15〜98歳で脳卒中・末期腎疾患・周閉経期・妊娠・精神疾患に伴う不眠を含む。指圧の無治療との比較のオッズ比13.08（95%信頼区間1.79〜95.59、2試験・280人）、偽刺激との比較6.62（1.78〜24.55、2試験・112人）、上乗せの比較3.08（1.93〜4.90、13試験・883人））。本文（PMC 全文）で確認した。取り下げでないことの確認：PubMed の収載ページ（PMID 22972087）に WITHDRAWN の表示がなく、2007年版の Update として収載されていることを確認した（2026-12-07）。なお2007年版（7試験・590人）の数値は本カードでは使っていない。検索は2011年10月まで。出題基準の項目単位の対応は原典で確認できていないため、kokushi は null とした。
   curriculum:
     kokushi: null
@@ -482,12 +602,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/AK3_acupuncture_common.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EL-016
   domain: EL
   subdomain: うつ病への鍼治療の臨床研究の知見
@@ -509,6 +632,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 出典内の位置：同レビューの抄録（Main results と Authors' conclusions。無治療等との比較の標準化平均差 −0.66（95%信頼区間 −1.06〜−0.25、5試験・488人、質は低い）、対照鍼との比較はハミルトン尺度で1.69点（−3.33〜−0.05、14試験・841人、質は低い）、薬物療法との比較は標準化平均差 −0.23（質は非常に低い）、上乗せは −1.15（質は非常に低い）、心理療法との比較は結論できず）。本文（PMC 全文）で確認した。取り下げでないことの確認：PubMed の収載ページ（PMID 29502347）に WITHDRAWN の表示がないことを確認した（2026-12-07）。検索は2016年6月までで、追跡期間を設けた試験や生活の質を測った試験は少なかった点も結論に含まれる。出題基準の項目単位の対応は原典で確認できていないため、kokushi は null とした。
   curriculum:
     kokushi: null
@@ -517,12 +646,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/AK3_acupuncture_common.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EL-017
   domain: EL
   subdomain: 禁煙への鍼治療・経穴刺激の臨床研究の知見
@@ -544,6 +676,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 出典内の位置：同レビューの抄録（Main results と Authors' conclusions。38試験。待機群との比較の長期禁煙のリスク比1.79（95%信頼区間0.98〜3.28、3試験・393人）、偽鍼との比較は短期1.22（1.08〜1.38）・長期1.10（0.86〜1.40）、電気刺激は偽刺激と比べて短期1.13（0.87〜1.46）・長期0.87（0.61〜1.23））と Plain language summary（証拠の質は全体として中等度）。本文（PMC 全文）で確認した。取り下げでないことの確認：PubMed の収載ページ（PMID 24459016）に WITHDRAWN の表示がなく、旧版の Update として収載されていることを確認した（2026-12-07）。PMCID（PMC7263424）は独立検証で特定し記入した null とした（(d) 参照）。検索は2013年10月まで。出題基準の項目単位の対応は原典で確認できていないため、kokushi は null とした。
   curriculum:
     kokushi: null
@@ -552,12 +690,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/AK3_acupuncture_common.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EL-018
   domain: EL
   subdomain: 脳卒中後のリハビリテーションにおける鍼治療の臨床研究の知見
@@ -579,6 +720,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 出典内の位置：同レビューの抄録（Main results と Authors' conclusions。31試験・2,257人。偽鍼との比較2試験では運動機能・生活の質に差の証拠なし。通常治療への上乗せでは Barthel Index の平均差9.19（95%信頼区間4.34〜14.05、9試験・616人、GRADE 非常に低い）、全体的な神経学的障害のオッズ比3.89（1.78〜8.49、7試験・543人、低い）、運動機能（Fugl-Meyer）の平均差6.16（4.20〜8.11、4試験・245人、低い））と Summary of findings。本文（PMC 全文）で確認した。取り下げでないことの確認：PMC 全文の収載情報（PMID 27562656）に WITHDRAWN の表示がなく、2006年版の Update として収載されていることを確認した（2026-12-07）。収載試験の多く（29/31）は中国で実施され、検索は2015年7月まで。急性期（発症1か月以内）はこのレビューの対象ではない。出題基準の項目単位の対応は原典で確認できていないため、kokushi は null とした。
   curriculum:
     kokushi: null
@@ -587,12 +734,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/AK3_acupuncture_common.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EL-019
   domain: EL
   subdomain: 線維筋痛症への鍼治療の臨床研究の知見
@@ -614,6 +764,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 出典内の位置：同レビューの抄録（Main results と Authors' conclusions。9試験・395人。電気鍼の無治療との比較は1試験・13人で痛みが100点尺度で平均22点の改善（質は低い）。偽鍼との比較6試験・286人では中等度の質の証拠で差がなく、電気鍼のサブグループ2試験・104人では痛みの標準化平均差 −0.63（95%信頼区間 −1.02〜−0.23）。標準治療への上乗せは1試験・58人）。本文（PMC 全文）で確認した。取り下げでないことの確認：PubMed の収載ページ（PMID 23728665）に WITHDRAWN の表示がないことを確認した（2026-12-07）。検索は2012年1月までで、収載試験の総人数も395人と少ない。出題基準の項目単位の対応は原典で確認できていないため、kokushi は null とした。
   curriculum:
     kokushi: null
@@ -622,12 +778,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/AK3_acupuncture_common.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EL-020
   domain: EL
   subdomain: アレルギー性鼻炎への鍼治療の臨床研究の知見
@@ -649,6 +808,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0
+      notes: null
   uncertainty: 出典内の位置：同論文の抄録（30試験・4,413人。偽鍼との比較で鼻症状の下位尺度の平均差 −0.60（95%信頼区間 −1.16〜−0.04、489人）、RQLQ −8.47（−14.91〜−2.03、248人）。セチリジン・ロラタジンとの比較では明確な差なし。逐次解析では結果を確認できず）と本文（PMC 全文、Cochrane の方法論標準に従い PRISMA で報告する旨、収載試験のバイアスの評価）で確認した。この疾患には Cochrane レビューがないため、Cochrane 以外の系統的レビューを主出典にした。GRADE による確実性の段階づけはこの論文では行われておらず、確実性についてはバイアスの深刻さと逐次解析の結果を主張文に明記する形にした。取り下げでないことの確認：PubMed・PMC の収載ページ（PMID 35462555）に取り下げ・撤回の表示がないことを確認した（2026-12-07）。検索は2018年2月まで。出題基準の項目単位の対応は原典で確認できていないため、kokushi は null とした。
   curriculum:
     kokushi: null
@@ -657,12 +822,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/AK3_acupuncture_common.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EL-021
   domain: EL
   subdomain: 気管支喘息への鍼治療の臨床研究の知見
@@ -684,6 +852,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 出典内の位置：同レビューの PMC 全文の抄録（Main results と Authors' conclusions。12試験・350人、FEV1 の標準化平均差0.12（95%信頼区間 −0.31〜0.55、2試験の統合）、検索は Cochrane Airways Group Specialised Register を2008年8月まで）で確認した。なお PubMed の収載ページ（PMID 14973944）の抄録は旧い本文（11試験・324人、検索2003年8月まで）のままで、PMC 全文の更新内容（12試験・350人、検索2008年8月まで）と食い違う。本カードは PMC 全文の数値を採用し、その旨をここに明記する。取り下げでないことの確認：PubMed の収載ページに WITHDRAWN の表示がなく、publication type は Systematic Review であることを確認した（2026-12-07）。証拠の質（GRADE）の評価はこの版にはないため、主張文では試験の質と報告の質に関する著者らの評価をそのまま書いた。出題基準の項目単位の対応は原典で確認できていないため、kokushi は null とした。
   curriculum:
     kokushi: null
@@ -692,12 +866,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/AK4_acupuncture_common.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EL-022
   domain: EL
   subdomain: 月経前症候群への鍼治療の臨床研究の知見
@@ -719,6 +896,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 出典内の位置：同レビューの抄録（Main results と Authors' conclusions。5試験・277人、施術回数は7〜28回。偽鍼との比較で気分症状の平均差 −9.03（95%信頼区間 −10.71〜−7.35、1試験・67人、質は低い）、身体症状 −9.11（−10.82〜−7.40、同）、有害事象のリスク比1.74（0.39〜7.76、3試験・167人、質は非常に低い）。指圧と偽指圧の比較で中等度〜重度の症状のリスク比0.64（0.52〜0.79、1試験・90人、質は低い））と Plain language summary。本文（PMC 全文）で確認した。取り下げでないことの確認：PubMed の収載ページ（PMID 30105749）に WITHDRAWN の表示がないことを確認した（2026-12-07）。検索は2017年9月（中国語データベースは同年10月）まで。出題基準の項目単位の対応は原典で確認できていないため、kokushi は null とした。
   curriculum:
     kokushi: null
@@ -727,12 +910,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/AK4_acupuncture_common.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EL-023
   domain: EL
   subdomain: 子宮内膜症への鍼治療の臨床研究の知見
@@ -754,6 +940,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 出典内の位置：同レビューの抄録（Main results と Authors' conclusions。関連研究24件のうち収載基準を満たしたのは1試験・67人のみ。月経困難症スコアの平均差 −4.81（95%信頼区間 −6.25〜−3.37）、全有効率のリスク比3.04（1.65〜5.62）。痛みの尺度は『新中薬臨床研究指導原則』の骨盤内子宮内膜症の尺度による）と Plain language summary。本文（PMC 全文）で確認した。取り下げでないことの確認：PubMed の収載ページ（PMID 21901713）に WITHDRAWN の表示がないことを確認した（2026-12-07）。検索は2010年まで。収載試験の対象は腹腔鏡で診断が確定した生殖年齢の女性である。出題基準の項目単位の対応は原典で確認できていないため、kokushi は null とした。
   curriculum:
     kokushi: null
@@ -762,12 +954,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/AK4_acupuncture_common.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EL-024
   domain: EL
   subdomain: 多嚢胞性卵巣症候群への鍼治療の臨床研究の知見
@@ -789,6 +984,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 出典内の位置：同レビューの抄録（Included studies：9試験・1,606人、うち今回の更新で1試験を追加。Synthesis of results と Authors' conclusions。偽鍼との比較で生児出生率のリスク比0.97（95%信頼区間 0.76〜1.23、1試験・1,000人、確実性は低い）、臨床的妊娠率1.07（0.85〜1.35、3試験・1,117人、低い）、有害事象1.16（1.02〜1.31、3試験・1,230人、中等度）、月経間隔の平均差 −312.09日（−344.59〜−279.59、1試験・141人、非常に低い））と Plain language summary。本文（PMC 全文）で確認した。取り下げでないことの確認：PubMed の収載ページ（PMID 41147529）に WITHDRAWN の表示がなく、2019年版（pub4）の更新版として収載されていることを確認した（2026-12-07）。検索は主要データベースで2024年12月まで（CBM は2015年11月まで）。出題基準の項目単位の対応は原典で確認できていないため、kokushi は null とした。
   curriculum:
     kokushi: null
@@ -797,12 +998,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/AK4_acupuncture_common.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EL-025
   domain: EL
   subdomain: 更年期のほてり・発汗への鍼治療の臨床研究の知見
@@ -824,6 +1028,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 出典内の位置：同レビューの抄録（Main results と Authors' conclusions。16試験・1,155人。偽鍼との比較で頻度の平均差 −1.13回/日（95%信頼区間 −2.55〜0.29、8試験・414人、質は低い）、重さの標準化平均差 −0.45（−0.84〜−0.05、6試験・297人、質は非常に低い）。ホルモン療法との比較で頻度の平均差 3.18回/日（2.06〜4.29、3試験・114人、質は低い）。無治療との比較で頻度の標準化平均差 −0.50（−0.69〜−0.31、3試験・463人、質は低い））と Plain language summary。本文（PMC 全文）で確認した。取り下げでないことの確認：PubMed の収載ページ（PMID 23897589）に WITHDRAWN の表示がないことを確認した（2026-12-07）。検索は2013年1月まで。出題基準の項目単位の対応は原典で確認できていないため、kokushi は null とした。
   curriculum:
     kokushi: null
@@ -832,12 +1042,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/AK4_acupuncture_common.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EL-026
   domain: EL
   subdomain: 統合失調症への鍼治療の臨床研究の知見
@@ -859,6 +1072,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 出典内の位置：同レビューの抄録（Main results と Authors' conclusions。30試験・6種類の比較、全試験が中等度のバイアス危険。標準用量の抗精神病薬への上乗せで「改善なし」のリスク比0.40（95%信頼区間 0.28〜0.57、3試験・244人、質は非常に低い）、入院期間の平均差 −16.00日（−19.54〜−12.46、1試験・120人、質は中等度）、有害事象（不眠）のリスク比0.30（0.11〜0.83、3試験・202人、質は低い）。低用量への上乗せで再発のリスク比0.57（0.37〜0.89、1試験・170人、質は非常に低い））と Plain language summary、Summary of findings。本文（PMC 全文）で確認した。収載30試験の対象者数の合計は抄録に示されていないため、主張文には試験数だけを書き、比較ごとの対象者数で示した。取り下げでないことの確認：PubMed の収載ページ（PMID 25330045）に WITHDRAWN の表示がないことを確認した（2026-12-07）。検索は2012年2月まで。出題基準の項目単位の対応は原典で確認できていないため、kokushi は null とした。
   curriculum:
     kokushi: null
@@ -867,12 +1086,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/AK4_acupuncture_common.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EL-027
   domain: EL
   subdomain: てんかんへの鍼治療の臨床研究の知見
@@ -894,6 +1116,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 出典内の位置：同レビューの抄録（Main results と Authors' conclusions。17試験・1,538人、治療期間は7.5週〜1年、全試験が高バイアス危険で追跡は短期。漢方薬への上乗せで発作頻度50%以上減少のリスク比1.13（95%信頼区間 0.97〜1.31、2試験）、バルプロ酸への上乗せで発作消失0.97（0.72〜1.30、2試験）、フェニトインとの比較で発作頻度50%以上減少1.43（0.46〜4.44、2試験）はいずれも有効性を示さなかった）と Plain language summary。本文（PMC 全文）で確認した。取り下げでないことの確認：PubMed の収載ページ（PMID 24801225）に WITHDRAWN の表示がなく、2008年版の Update として収載されていることを確認した（2026-12-07）。検索は2013年6月まで。証拠の確実性については、全試験が高バイアス危険であることを主張文とここに明記した（比較ごとの GRADE の段階は抄録には示されていない）。出題基準の項目単位の対応は原典で確認できていないため、kokushi は null とした。
   curriculum:
     kokushi: null
@@ -902,12 +1130,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/AK4_acupuncture_common.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EL-028
   domain: EL
   subdomain: 緑内障への鍼治療の臨床研究の知見
@@ -929,6 +1160,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 出典内の位置：同レビューの抄録（Main results と Authors' conclusions。完了した試験3件（耳介指圧33人、経皮的電気神経刺激82人、眼周囲経穴への鍼22人）と進行中1件。全試験が少なくとも1領域で高バイアス危険、全ての結果で確実性は非常に低い。耳介指圧と偽手技の比較で眼圧低下の差は4週時点で右眼 −3.70mmHg（95%信頼区間 −7.11〜−0.29）・左眼 −4.90（−8.08〜−1.72）、8週時点では有意でなかった。鍼の試験では22人中11人が未完了、有害事象は針への過敏2人）と Plain language summary。本文（PMC 全文）で確認した。完了した3試験の対象者数の合計137人は、各試験の人数（33・82・22）の合計として書いた。取り下げでないことの確認：PubMed の収載ページ（PMID 32032457）に WITHDRAWN の表示がなく、2019年の更新版として収載されていることを確認した（2026-12-07）。検索は2018年11月まで。出題基準の項目単位の対応は原典で確認できていないため、kokushi は null とした。
   curriculum:
     kokushi: null
@@ -937,12 +1174,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/AK4_acupuncture_common.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EL-029
   domain: EL
   subdomain: むずむず脚症候群への鍼治療の臨床研究の知見
@@ -964,6 +1204,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 出典内の位置：同レビューの抄録（Main results と Authors' conclusions。当初14件が候補となり、収載基準を満たしたのは2試験・170人のみで、臨床的な異質性のため統合なし。鍼治療と薬物療法の比較で全体症状の軽快のリスク比0.97（95%信頼区間 0.76〜1.24）。皮内針の上乗せで不快感の軽快のリスク比1.36（1.06〜1.75）、頻度の加重平均差 −3.44（−5.15〜−1.73）、持続時間には有意差なし）と Plain language summary。本文（PMC 全文）で確認した。取り下げでないことの確認：PubMed の収載ページ（PMID 18843716）に WITHDRAWN の表示がないことを確認した（2026-12-07）。Cochrane Library にも2008年版以降の版はなく、取り下げ版もない。検索は2007年2月までと古い。証拠の質（GRADE）の評価はこの版にはないため、主張文では試験の方法・報告の不十分さを明記した。出題基準の項目単位の対応は原典で確認できていないため、kokushi は null とした。
   curriculum:
     kokushi: null
@@ -972,12 +1218,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/AK4_acupuncture_common.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EL-030
   domain: EL
   subdomain: 外側上顆炎（テニス肘）への鍼治療の臨床研究の知見
@@ -999,6 +1248,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 出典内の位置：同レビューの抄録（Main results と Reviewer's conclusions。小規模な無作為化比較試験4件、設計上の不十分さと臨床的な違いのため統合なし。Molsberger 1994 で痛みの緩和時間の加重平均差18.8時間（95%信頼区間 10.1〜27.5）、1回治療後の50%以上の痛み軽減のリスク比0.33（0.16〜0.69）。Haker 1990a で全体の改善のリスク比0.09（0.01〜0.64）。3か月・12か月では有意差なし）と Plain language summary。本文（PMC 全文）で確認した。取り下げでないことの確認：PubMed の収載ページ（PMID 11869671）に WITHDRAWN の表示がないことを確認した（2026-12-07）。検索は2001年6月までと古く、その後の更新版はない。証拠の質（GRADE）の評価はこの版にはないため、主張文では試験設計の不十分さを明記した。収載4試験の対象者数の合計は抄録に示されていないため、主張文には試験数だけを書いた。出題基準の項目単位の対応は原典で確認できていないため、kokushi は null とした。
   curriculum:
     kokushi: null
@@ -1007,9 +1262,12 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/AK4_acupuncture_common.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）

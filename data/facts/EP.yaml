@@ -19,6 +19,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: 本分類は操作的（実務的）分類であり、科学的根拠に基づく分類体系が確立していないため 1981 年分類を拡張したものと位置づけられている。
   curriculum:
     kokushi: 医学各論 Ⅸ-6-A-①（強直間代発作<全般運動発作>、a）
@@ -27,7 +33,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -36,6 +42,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-1702 の照合結果に合わせる）。作り手（Muse）のライセンス照合 第2回（reports/license_check_02_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EP-002
   domain: EP
   subdomain: てんかん
@@ -57,6 +66,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: バルプロ酸、ラモトリギン、レベチラセタムはいずれも国内承認薬であり、てんかんは保険適用の範囲内である。バルプロ酸については妊娠可能な女性への使用に関する国内の注意喚起がある（EP-003 参照）。ガイドラインの推奨文は、公表されたガイドライン紹介論文の抄録でも照合した。
   curriculum:
     kokushi: 医学各論 Ⅸ-6-A-①（強直間代発作<全般運動発作>、a）
@@ -92,6 +107,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 同研究ではラモトリギン 2.9%、レベチラセタム 2.8% と低い頻度であった。国内でもバルプロ酸の添付文書には妊娠中の投与に関する警告があり、妊娠可能な女性への使用について注意喚起がなされている。
   curriculum:
     kokushi: 医学各論 Ⅸ-6-A-①（強直間代発作<全般運動発作>、a）
@@ -100,12 +121,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/29_ns_b_std.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EP-004
   domain: EP
   subdomain: てんかん
@@ -127,6 +151,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: 同定義では、年齢依存性症候群の適用年齢を過ぎた場合、または発作が 10 年間なく抗てんかん薬を 5 年以上中止している場合に、てんかんは「解消した（resolved）」とみなされる。
   curriculum:
     kokushi: 医学各論 Ⅸ-6-A-①（強直間代発作<全般運動発作>、a）
@@ -135,7 +165,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -144,6 +174,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-1701 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EP-005
   domain: EP
   subdomain: てんかん
@@ -159,12 +192,18 @@
     source: 'Krumholz A, Wiebe S, Gronseth GS, et al. Evidence-based guideline: Management of an unprovoked first seizure in adults: Report of the Guideline Development Subcommittee of the American Academy of Neurology and the American Epilepsy Society. Neurology. 2015;84(16):1705-1713'
     doi: 10.1212/WNL.0000000000001487
     pmid: '25901057'
-    pmcid: null
+    pmcid: PMC4409581
     url: https://doi.org/10.1212/WNL.0000000000001487
     source_license: ライセンス未確認（Neurology 誌、PMC に著者原稿が収載）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 再発リスクを上げる臨床的要因として、脳の既存病変、脳波のてんかん性異常、画像の有意な異常、夜間発作が同ガイドラインで挙げられている。治療開始の判断は個別のリスクと薬剤の有害事象（7〜31% とされる）を比較して行うとされる。
   curriculum:
     kokushi: 医学各論 Ⅸ-6-A-①（強直間代発作<全般運動発作>、a）
@@ -173,7 +212,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -182,6 +221,12 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-1706 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC4409581 に設定（DOI 10.1212/WNL.0000000000001487 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EP-006
   domain: EP
   subdomain: てんかん
@@ -203,6 +248,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 定型欠神に特徴的な約 3 Hz の全般性棘徐波と過呼吸による発作の誘発は、同文書の小児欠神てんかんの診断基準（本文）に位置づけられる特徴であるが、抄録では確認できなかったため、本カードの assertion には周波数と誘発法を入れていない。
   curriculum:
     kokushi: 医学各論 Ⅸ-6-A-②（欠神発作<全般非運動発作>、a）；医学各論 Ⅸ-11-C-②（欠神発作<全般非運動発作>、a）
@@ -211,7 +262,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -220,6 +271,9 @@
   - date: '2026-10-29'
     by: claude-code
     change: 分野をまたぐ項目：出題基準の番号 Ⅸ-11-C-② を足した（医学各論 Ⅸ-6-A-②（欠神発作<全般非運動発作>、a） → 医学各論 Ⅸ-6-A-②（欠神発作<全般非運動発作>、a）；医学各論 Ⅸ-11-C-②（欠神発作<全般非運動発作>、a））。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EP-007
   domain: EP
   subdomain: てんかん
@@ -235,12 +289,18 @@
     source: Glauser TA, Cnaan A, Shinnar S, et al. Ethosuximide, valproic acid, and lamotrigine in childhood absence epilepsy. N Engl J Med. 2010;362(9):790-799
     doi: 10.1056/NEJMoa0902014
     pmid: '20200383'
-    pmcid: null
+    pmcid: PMC2924476
     url: https://doi.org/10.1056/NEJMoa0902014
     source_license: © Massachusetts Medical Society（New England Journal of Medicine、CC 表示なし）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: エトスクシミドは国内承認薬（欠神発作の適応あり）であり、保険適用の範囲内である。バルプロ酸とラモトリギンも国内承認薬である。
   curriculum:
     kokushi: 医学各論 Ⅸ-6-A-②（欠神発作<全般非運動発作>、a）；医学各論 Ⅸ-11-C-②（欠神発作<全般非運動発作>、a）
@@ -249,7 +309,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -258,6 +318,12 @@
   - date: '2026-11-01'
     by: claude-code
     change: 分野をまたぐ項目：出題基準の番号 Ⅸ-11-C-② を足した（医学各論 Ⅸ-6-A-②（欠神発作<全般非運動発作>、a） → 医学各論 Ⅸ-6-A-②（欠神発作<全般非運動発作>、a）；医学各論 Ⅸ-11-C-②（欠神発作<全般非運動発作>、a））。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC2924476 に設定（DOI 10.1056/NEJMoa0902014 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EP-008
   domain: EP
   subdomain: てんかん
@@ -273,12 +339,18 @@
     source: Glauser TA, Cnaan A, Shinnar S, et al. Ethosuximide, valproic acid, and lamotrigine in childhood absence epilepsy. N Engl J Med. 2010;362(9):790-799
     doi: 10.1056/NEJMoa0902014
     pmid: '20200383'
-    pmcid: null
+    pmcid: PMC2924476
     url: https://doi.org/10.1056/NEJMoa0902014
     source_license: © Massachusetts Medical Society（New England Journal of Medicine、CC 表示なし）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 有害事象による中止の割合には 3 剤間で有意差はなかった。エトスクシミド・バルプロ酸はいずれも国内承認薬で保険適用の範囲内である。
   curriculum:
     kokushi: 医学各論 Ⅸ-6-A-②（欠神発作<全般非運動発作>、a）；医学各論 Ⅸ-11-C-②（欠神発作<全般非運動発作>、a）
@@ -287,7 +359,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -296,6 +368,12 @@
   - date: '2026-11-01'
     by: claude-code
     change: 分野をまたぐ項目：出題基準の番号 Ⅸ-11-C-② を足した（医学各論 Ⅸ-6-A-②（欠神発作<全般非運動発作>、a） → 医学各論 Ⅸ-6-A-②（欠神発作<全般非運動発作>、a）；医学各論 Ⅸ-11-C-②（欠神発作<全般非運動発作>、a））。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC2924476 に設定（DOI 10.1056/NEJMoa0902014 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EP-009
   domain: EP
   subdomain: てんかん
@@ -317,6 +395,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: 同分類では「二次性全般化発作」の用語も廃止され「焦点両側強直間代発作」に置き換えられた。自動症は焦点発作の発作型の一つとして新たに明示されている。
   curriculum:
     kokushi: 医学各論 Ⅸ-6-B-①（単純部分発作<焦点意識保持発作>、a）
@@ -325,7 +409,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -334,6 +418,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-1702 の照合結果に合わせる）。作り手（Muse）のライセンス照合 第2回（reports/license_check_02_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EP-010
   domain: EP
   subdomain: てんかん
@@ -355,6 +442,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 挙げた薬剤はいずれも国内承認薬であり、てんかん（焦点発作）は保険適用の範囲内である。ガイドラインの推奨文は、公表されたガイドライン紹介論文の抄録でも照合した。
   curriculum:
     kokushi: 医学各論 Ⅸ-6-B-①（単純部分発作<焦点意識保持発作>、a）
@@ -390,6 +483,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 対象は欧州 12 か国 36 施設で 25 年間に手術を受けた薬剤抵抗性焦点てんかん患者であり、腫瘍（23.6%）と皮質形成異常（19.8%）がこれに次いだ。
   curriculum:
     kokushi: 医学各論 Ⅸ-6-B-②（複雑部分発作<焦点意識減損発作>、a）
@@ -398,12 +497,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/29_ns_b_std.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EP-012
   domain: EP
   subdomain: てんかん
@@ -425,6 +527,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 手術群では 10% に手術の有害事象がみられた。対象は薬物治療で発作が抑制できない側頭葉てんかん患者 80 例である。
   curriculum:
     kokushi: 医学各論 Ⅸ-6-B-②（複雑部分発作<焦点意識減損発作>、a）
@@ -433,12 +541,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/29_ns_b_std.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EP-013
   domain: EP
   subdomain: てんかん
@@ -460,6 +571,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: t1・t2 の値は動物実験と臨床研究に基づく現時点での最良の推定値とされ、強直間代性以外の重積状態については時点が定まっていない。
   curriculum:
     kokushi: 医学各論 Ⅸ-6-D-①（てんかん重積状態、a）
@@ -468,7 +585,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -477,6 +594,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-1709 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EP-014
   domain: EP
   subdomain: てんかん
@@ -492,12 +612,18 @@
     source: 'Glauser T, Shinnar S, Gloss D, et al. Evidence-based guideline: treatment of convulsive status epilepticus in children and adults: report of the Guideline Committee of the American Epilepsy Society. Epilepsy Curr. 2016;16(1):48-61'
     doi: 10.5698/1535-7597-16.1.48
     pmid: '26900382'
-    pmcid: null
+    pmcid: PMC4749120
     url: https://doi.org/10.5698/1535-7597-16.1.48
     source_license: ライセンス未確認（Epilepsy Currents 誌、PMC に収載）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（GOV_JP（PMDA、公共データ利用規約第1.0版。要約して記載）、作り手の調査 2026-11-11）：PMDA 審議結果報告書（2018-09-05）・審査報告書（ロラピタ静注2mg、ロラゼパム）：てんかん重積状態の効能で承認（成人と生後3か月以上の小児）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://journals.sagepub.com/page/policies/text-and-data-mining-license
+      notes: null
   uncertainty: 国内ではジアゼパム静注が第一段階治療の中心であり、ミダゾラムは静注・口腔用液が国内承認されている。ロラゼパム静注製剤の国内の承認・供給状況は本確認では未検証である。
   curriculum:
     kokushi: 医学各論 Ⅸ-6-D-①（てんかん重積状態、a）
@@ -506,7 +632,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -518,6 +644,12 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-1710 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC4749120 に設定（DOI 10.5698/1535-7597-16.1.48 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EP-015
   domain: EP
   subdomain: てんかん
@@ -533,12 +665,18 @@
     source: Kapur J, Elm J, Chamberlain JM, et al. Randomized trial of three anticonvulsant medications for status epilepticus. N Engl J Med. 2019;381(22):2103-2113
     doi: 10.1056/NEJMoa1905795
     pmid: '31774955'
-    pmcid: null
+    pmcid: PMC7098487
     url: https://doi.org/10.1056/NEJMoa1905795
     source_license: © Massachusetts Medical Society（New England Journal of Medicine、CC 表示なし）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.nejmgroup.org/legal/terms-of-use.htm
+      notes: null
   uncertainty: 国内の状況は国際的な試験結果と異なる：ホスフェニトイン注は国内承認薬である一方、バルプロ酸の静注製剤は国内で販売されておらず、レベチラセタム静注の重積状態への使用は国内では成人に限られると小児のガイドラインに整理されている（EP-016 参照）。
   curriculum:
     kokushi: 医学各論 Ⅸ-6-D-①（てんかん重積状態、a）
@@ -547,12 +685,18 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/29_ns_b_std.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC7098487 に設定（DOI 10.1056/NEJMoa1905795 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EP-016
   domain: EP
   subdomain: てんかん
@@ -574,6 +718,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: ミダゾラム口腔用液は国内承認薬（てんかん重積状態の適応）であり、ホスフェニトイン注・フェノバルビタール注も国内承認薬で保険適用の範囲内である。難治性重積状態には昏睡療法が推奨されると同ガイドラインに記される。
   curriculum:
     kokushi: 医学各論 Ⅸ-6-D-①（てんかん重積状態、a）
@@ -582,12 +732,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/29_ns_b_std.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EP-017
   domain: EP
   subdomain: 熱性けいれん
@@ -609,6 +762,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（OPEN、作り手の調査バッチ21 2026-11-11）：Ferretti A, et al. Ital J Pediatr. 2024（CC BY、PMID 38735928、PMC11089695）：熱性けいれんの年齢（6か月〜5歳）、中枢神経感染症の除外、複雑型の区切り（15分超・24時間以内の反復）。焦点性の要素と単純型の定義文は対象外
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 定義の文面は、ガイドライン2023 からの引用を明示した公表資料で照合した。ガイドラインは中枢神経感染症など明らかな原因による発作を熱性けいれんから除く立場をとる。
   curriculum:
     kokushi: 医学各論 Ⅸ-11-C-①（熱性けいれん、a）
@@ -647,6 +806,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 1976 年の米国のコホート研究であり、「複雑型」は 15 分を超える持続、反復、焦点性のいずれかと定義されていた。現在の日本の有病率や診療体制とは背景が異なる。
   curriculum:
     kokushi: 医学各論 Ⅸ-11-C-①（熱性けいれん、a）
@@ -655,12 +820,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/29_ns_b_std.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EP-019
   domain: EP
   subdomain: 熱性けいれん
@@ -682,6 +850,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: ジアゼパム坐剤は国内承認薬であり、熱性けいれんは保険適用の範囲内である。適応基準の細目（要注意因子の項目と発作回数の組み合わせ）は CQ4-1 に規定されるが、具体的な数値基準は旧版（2015 年版）の引用資料で確認した範囲にとどまり、2023 年版の文面そのものは未確認である。
   curriculum:
     kokushi: 医学各論 Ⅸ-11-C-①（熱性けいれん、a）
@@ -717,6 +891,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 経過観察期間の具体的な長さは CQ8-3 に規定されるが、本確認では未検証である。なお、麻しん含有ワクチン接種の 8〜14 日後に熱性けいれんのリスクが一時的に上がることが海外の大規模コホートで示されているが、その後の発作や神経発達への悪影響は認められておらず、本パートでは出典化していない。
   curriculum:
     kokushi: 医学各論 Ⅸ-11-C-①（熱性けいれん、a）
@@ -752,6 +932,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: ヒプスアリスミアは同文書で本症候群の代表的な脳波所見として扱われる（ICISS 試験でも乳児スパズムとヒプスアリスミア様脳波の組み合わせが登録条件だった）。症候群名は 2022 年の ILAE 分類で「乳児てんかん性スパズム症候群」に改められた。
   curriculum:
     kokushi: 医学各論 Ⅸ-11-C-③（West症候群<点頭てんかん>、b）
@@ -760,12 +946,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/29_ns_b_std.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EP-022
   domain: EP
   subdomain: West症候群
@@ -787,6 +976,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: ビガバトリンは国内未承認ではなく、2016 年に点頭てんかんの適応で承認されている（サブリル散分包、処方登録システムによる登録制）。ホルモン療法に用いるテトラコサクチド酢酸塩（合成 ACTH 製剤）の効能・効果にも点頭てんかんが含まれることを添付文書で確認した。ICISS のホルモン療法はプレドニゾロンまたはテトラコサクチドであった。
   curriculum:
     kokushi: 医学各論 Ⅸ-11-C-③（West症候群<点頭てんかん>、b）
@@ -795,12 +990,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/29_ns_b_std.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EP-023
   domain: EP
   subdomain: 良性小児てんかん
@@ -822,6 +1020,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 発作の多くが睡眠中に起こること、発作が少なく軽症な場合は抗てんかん薬による治療を行わず経過をみることがある点は、同文書の各論に記載される臨床的特徴であるが、抄録では確認していないため assertion には含めていない。
   curriculum:
     kokushi: 医学各論 Ⅸ-11-C-④（中心・側頭部に棘波をもつ良性小児てんかん、b）
@@ -830,12 +1034,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/29_ns_b_std.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EP-024
   domain: EP
   subdomain: 憤怒けいれん
@@ -857,6 +1064,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: チアノーゼ型と蒼白型の型分類、および予後が良好である点については、本パートの出典枠に一次資料を割り当てることができず、カード化していない（未作成）。対象はヨルダンの単施設の臨床試験（67 例）である。 鉄剤は国内で承認された薬剤であるが、憤怒けいれんへの保険適用は未確認。
   curriculum:
     kokushi: 医学各論 Ⅸ-11-C-⑤（憤怒けいれん<泣き入りひきつけ>、c）
@@ -865,12 +1078,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/29_ns_b_std.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EP-025
   domain: EP
   subdomain: Lennox-Gastaut症候群
@@ -892,6 +1108,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（OPEN、作り手の調査バッチ21 2026-11-11）：SRC-1717（Specchio 2022、CC BY、登録済み）：Lennox-Gastaut 症候群の分類上の位置づけ
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: ILAE の 2022 年症候群分類では Lennox-Gastaut 症候群は発達性・てんかん性脳症に分類される（SRC-1717）。知的発達障害を伴うことが多い点も同分類に記される。
   curriculum:
     kokushi: 医学各論 Ⅸ-11-C-⑥（Lennox-Gastaut症候群、c）
@@ -900,7 +1122,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -912,6 +1134,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-1718 の照合結果に合わせる）。作り手（Muse）のライセンス照合 第2回（reports/license_check_02_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EP-026
   domain: EP
   subdomain: Lennox-Gastaut症候群
@@ -933,6 +1158,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: ルフィナミドは国内で 2013 年に承認されており（イノベロン錠）、他の抗てんかん薬で十分な効果が認められない Lennox-Gastaut 症候群における強直発作・脱力発作に対する併用療法として保険適用の範囲内である。主な有害事象は傾眠と嘔吐であった。
   curriculum:
     kokushi: 医学各論 Ⅸ-11-C-⑥（Lennox-Gastaut症候群、c）
@@ -941,7 +1172,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -950,6 +1181,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-1718 の照合結果に合わせる）。作り手（Muse）のライセンス照合 第2回（reports/license_check_02_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EP-027
   domain: EP
   subdomain: 片頭痛
@@ -971,6 +1205,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（OPEN、作り手の調査バッチ21 2026-11-11）：Onan D, et al. Debate: differences and similarities between tension-type headache and migraine. J Headache Pain. 2023（CC BY、PMID 37474899、PMC10360340）の Table 3：前兆のない片頭痛の基準の構成と数値が一致（ICHD-3 の基準表の転載部分は国際頭痛学会の素材の可能性があり、主出典の置き換えには使わない。事実の照合として記録）'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://journals.sagepub.com/page/policies/text-and-data-mining-license
+      notes: null
   uncertainty: 診断基準はICHD-3公式サイトおよび原著で確認した。小児では持続時間が2〜72時間とされる点は本カードでは扱わない。
   curriculum:
     kokushi: 医学各論 Ⅸ-6-C-①（片頭痛、a）
@@ -979,7 +1219,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -988,6 +1228,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（OPEN、作り手の調査バッチ21 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EP-028
   domain: EP
   subdomain: 片頭痛
@@ -1009,6 +1252,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（OPEN、作り手の調査バッチ21 2026-11-11）：Onan D, et al. Debate: differences and similarities between tension-type headache and migraine. J Headache Pain. 2023（CC BY、PMID 37474899、PMC10360340）の Table 3：前兆のある片頭痛の基準の構成と数値が一致（ICHD-3 の基準表の転載部分は国際頭痛学会の素材の可能性があり、主出典の置き換えには使わない。事実の照合として記録）'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://journals.sagepub.com/page/policies/text-and-data-mining-license
+      notes: null
   uncertainty: 前兆症状の6つの特徴（徐々に広がる、継起する、5〜60分持続、一側性、陽性症状、60分以内に頭痛が伴う・続く）のうち少なくとも3つを満たすことが求められる。
   curriculum:
     kokushi: 医学各論 Ⅸ-6-C-①（片頭痛、a）
@@ -1017,7 +1266,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1026,6 +1275,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（OPEN、作り手の調査バッチ21 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EP-029
   domain: EP
   subdomain: 片頭痛
@@ -1047,6 +1299,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: トリプタン系薬はいずれも国内承認薬であり、片頭痛は保険適用の範囲内である。血管収縮作用があるため虚血性心疾患や脳血管障害の既往がある患者などでは禁忌となる点に注意が必要である。
   curriculum:
     kokushi: 医学各論 Ⅸ-6-C-①（片頭痛、a）
@@ -1076,12 +1334,18 @@
     source: Goadsby PJ, Wietecha LA, Dennehy EB, et al. Phase 3 randomized, placebo-controlled, double-blind study of lasmiditan for acute treatment of migraine (SPARTAN). Brain. 2019;142(7):1894-1904
     doi: 10.1093/brain/awz134
     pmid: '31132795'
-    pmcid: null
+    pmcid: PMC6620826
     url: https://doi.org/10.1093/brain/awz134
     source_license: CC BY-NC 4.0
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（GOV_JP（PMDA、公共データ利用規約第1.0版。要約して記載）、作り手の調査 2026-11-11）：PMDA 審査報告書（レイボー錠、ラスミジタン）：国内承認（2022年1月）と通常用量（1回100mg）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc/4.0/
+      notes: null
   uncertainty: ラスミジタン（レイボー錠）は国内承認薬であり、片頭痛発作の急性期治療は保険適用の範囲内である（2022年1月20日承認、2022年6月発売）。米国では2019年に承認されている。眠気やめまいが生じるため、投与後は自動車の運転等に従事しないよう注意が必要である。
   curriculum:
     kokushi: 医学各論 Ⅸ-6-C-①（片頭痛、a）
@@ -1090,7 +1354,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1099,6 +1363,12 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（GOV_JP（PMDA、公共データ利用規約第1.0版。要約して記載）、作り手の調査 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC6620826 に設定（DOI 10.1093/brain/awz134 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EP-031
   domain: EP
   subdomain: 片頭痛
@@ -1120,6 +1390,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（GOV_JP（PMDA、公共データ利用規約第1.0版。要約して記載）、作り手の調査 2026-11-11）：PMDA 審査報告書（2025-08-07）・審議結果報告書（2025-09-02）（ナルティークOD錠75mg、リメゲパント）：効能・効果「片頭痛発作の急性期治療及び発症抑制」、承認日2025-09-19
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: リメゲパント（ナルティークOD錠75mg）は国内承認薬であり、片頭痛発作の急性期治療と発症抑制はいずれも保険適用の範囲内である（2025年12月16日発売）。日本で急性期治療と発症抑制の両方の適応を持つ初めての経口薬とされる。
   curriculum:
     kokushi: 医学各論 Ⅸ-6-C-①（片頭痛、a）
@@ -1158,6 +1434,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: リメゲパントは米国で先行して承認された薬剤であり、日本でも2025年9月に承認された（EP-105参照）。発症抑制の根拠となった第2/3相試験はSRC-1725（Lancet 2021）。本カードの試験結果の数値（割合）は抄録で確認できる範囲の定性的結論のみを記載し、具体的な割合は扱わない。国内承認・保険適用についてはEP-105を参照。
   curriculum:
     kokushi: 医学各論 Ⅸ-6-C-①（片頭痛、a）
@@ -1166,12 +1448,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/29_ns_b_std.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EP-033
   domain: EP
   subdomain: 片頭痛
@@ -1193,6 +1478,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: ロメリジンとバルプロ酸は片頭痛の発症抑制で国内承認・保険適用がある。アミトリプチリンの片頭痛予防は国内では適応外使用であり、保険適用は薬剤ごとに添付文書での確認が必要である。
   curriculum:
     kokushi: 医学各論 Ⅸ-6-C-①（片頭痛、a）
@@ -1228,6 +1519,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（GOV_JP（PMDA、公共データ利用規約第1.0版。要約して記載）、作り手の調査 2026-11-11）：PMDA 審査報告書・承認情報（エムガルティ、アジョビ、アイモビーグ）：承認年月（ガルカネズマブ2021年1月、フレマネズマブ・エレヌマブ2021年6月）と皮下注製剤であること
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 3剤はいずれも国内承認薬であり、片頭痛発作の発症抑制は保険適用の範囲内である。投与は原則として従来の予防治療で効果不十分な場合などに検討され、最適使用推進ガイドラインの対象である。
   curriculum:
     kokushi: 医学各論 Ⅸ-6-C-①（片頭痛、a）
@@ -1266,6 +1563,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（GOV_JP（PMDA、公共データ利用規約第1.0版。要約して記載）、作り手の調査 2026-11-11）：PMDA 審査報告書・承認情報（アクイプタ錠、アトゲパント）：2026-02-19 に発症抑制で承認
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by-nc/4.0/
+      notes: null
   uncertainty: アトゲパント（アクイプタ）は国内承認薬であり、片頭痛発作の発症抑制は保険適用の範囲内である。米国では2021年に反復性片頭痛、2023年に慢性片頭痛の発症抑制で承認されている。日本での急性期治療の適応は2026年2月の承認時点では含まれていない。
   curriculum:
     kokushi: 医学各論 Ⅸ-6-C-①（片頭痛、a）
@@ -1274,7 +1577,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1283,6 +1586,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（GOV_JP（PMDA、公共データ利用規約第1.0版。要約して記載）、作り手の調査 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EP-036
   domain: EP
   subdomain: 片頭痛
@@ -1304,6 +1610,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（OPEN、作り手の調査バッチ21 2026-11-11）：Vandenbussche N, et al. J Headache Pain. 2018（CC BY、PMID 30003412、PMC6043466）：薬剤の使用過多による頭痛の基準と下位分類の閾値（月10日／15日）が一致（ICHD-3 の基準表の転載部分は国際頭痛学会の素材の可能性があり、主出典の置き換えには使わない。事実の照合として記録）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://journals.sagepub.com/page/policies/text-and-data-mining-license
+      notes: null
   uncertainty: 治療の基本は原因薬剤の中止と予防治療の導入である。ゲパント系薬は薬剤の使用過多による頭痛を引き起こしにくいと報告されているが、本カードでは扱わない。本カードは使用過多の定義に関するものであり、個別薬剤の国内承認・保険適用の状況は各薬剤のカード（EP-103〜EP-109）を参照。
   curriculum:
     kokushi: 医学各論 Ⅸ-6-C-①（片頭痛、a）
@@ -1312,7 +1624,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1321,6 +1633,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（OPEN、作り手の調査バッチ21 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EP-037
   domain: EP
   subdomain: 緊張型頭痛
@@ -1342,6 +1657,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（OPEN、作り手の調査バッチ21 2026-11-11）：Onan D, et al. Debate: differences and similarities between tension-type headache and migraine. J Headache Pain. 2023（CC BY、PMID 37474899、PMC10360340）の Table 2：緊張型頭痛の基準の構成と数値が一致（ICHD-3 の基準表の転載部分は国際頭痛学会の素材の可能性があり、主出典の置き換えには使わない。事実の照合として記録）'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://journals.sagepub.com/page/policies/text-and-data-mining-license
+      notes: null
   uncertainty: 反復性の持続時間は30分から7日、慢性では数時間から数日または持続性である。光過敏と音過敏は一方のみが許容され、慢性では軽度の悪心も許容される。
   curriculum:
     kokushi: 医学各論 Ⅸ-6-C-②（緊張型頭痛、a）
@@ -1350,7 +1671,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1359,6 +1680,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（OPEN、作り手の調査バッチ21 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EP-038
   domain: EP
   subdomain: 緊張型頭痛
@@ -1380,6 +1704,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: NSAIDsとアセトアミノフェンは国内承認薬である。アミトリプチリンの緊張型頭痛予防は国内では適応外使用であり、国内承認・保険適用はうつ病等の適応の範囲である点に注意が必要である。
   curriculum:
     kokushi: 医学各論 Ⅸ-6-C-②（緊張型頭痛、a）
@@ -1388,12 +1718,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/29_ns_b_std.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EP-039
   domain: EP
   subdomain: 群発頭痛
@@ -1415,6 +1748,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（OPEN、作り手の調査バッチ21 2026-11-11）：Vollesen AL, et al. J Headache Pain. 2018（CC BY、PMID 30242519、PMC6755613）：群発頭痛の持続15〜180分、部位、頻度、同側の自律神経症状。眼瞼浮腫と不穏の扱いは対象外
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://journals.sagepub.com/page/policies/text-and-data-mining-license
+      notes: null
   uncertainty: 反復性群発頭痛では7日から1年続く群発期と3か月以上の寛解期が交互に現れ、慢性群発頭痛では1年以上寛解がないか寛解期が3か月未満である。
   curriculum:
     kokushi: 医学各論 Ⅸ-6-C-③（群発頭痛、a）
@@ -1423,7 +1762,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1432,6 +1771,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（OPEN、作り手の調査バッチ21 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EP-040
   domain: EP
   subdomain: 群発頭痛
@@ -1453,6 +1795,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: 酸素吸入はマスクによる100%酸素の高流量投与が用いられる。スマトリプタンの国内状況はEP-115を参照（国内承認薬であり群発頭痛は保険適用の範囲内だが、国内の皮下注キットは3mg製剤である）。
   curriculum:
     kokushi: 医学各論 Ⅸ-6-C-③（群発頭痛、a）
@@ -1461,12 +1809,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/29_ns_b_std.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EP-041
   domain: EP
   subdomain: 群発頭痛
@@ -1488,6 +1839,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: スマトリプタン皮下注3mgキットは国内承認薬であり、群発頭痛発作は保険適用の範囲内である。海外で用いられる6mg製剤とは用量が異なる。自己注射の導入には医療機関で効果と安全性を確認することが求められる。
   curriculum:
     kokushi: 医学各論 Ⅸ-6-C-③（群発頭痛、a）
@@ -1523,6 +1880,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: ベラパミルは国内承認薬だが群発頭痛の予防は国内では適応外使用であり、心電図での伝導障害の確認などが必要である。ガルカネズマブの群発頭痛への適応は米国と日本で異なり、日本では群発頭痛には保険適用がない。
   curriculum:
     kokushi: 医学各論 Ⅸ-6-C-③（群発頭痛、a）
@@ -1531,12 +1894,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/29_ns_b_std.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: EP-043
   domain: EP
   subdomain: 憤怒けいれん
@@ -1558,6 +1924,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 'unresolved：https://api.crossref.org/works/10.2174/1573396314666181113094047: 再試行の上限'
   uncertainty: 発作の持続（10〜60秒）と消失時期（通常5歳まで）は総説の抄録で確認した範囲。「後遺症を残さない」点は、本総説が本症を良性（benign）と位置づけ自然消失を述べる範囲で記載したもので、長期予後の追跡研究そのものは未確認。国内の診療指針での位置づけは未確認。
   curriculum:
     kokushi: 医学各論 Ⅸ-11-C-⑤（憤怒けいれん<泣き入りひきつけ>、c）
@@ -1593,6 +1965,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 'Crossrefに license の記載なし（source_class は現状維持）／unresolved：https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi: 再試行の上限'
   uncertainty: 1978年の原著論文の抄録で確認した範囲。同論文が診断法として述べる眼球圧迫による心静止の誘発検査は現在の診療では一般的でないため assertion には含めていない。ライセンスは CC 表示を確認できず UNKNOWN とした。
   curriculum:
     kokushi: 医学各論 Ⅸ-11-C-⑤（憤怒けいれん<泣き入りひきつけ>、c）
@@ -1631,6 +2009,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 発症年齢、発作の持続・頻度、過呼吸による誘発、脳波の必須所見は、ILAE の特発性全般てんかん症候群の定義（2022年）の小児欠神てんかんの診断基準と臨床像の記述で確認した。思春期頃までに消失することが多い点は定性的な予後の記述として入れたもので、寛解率の数値は含めていない。症候群分類上の位置づけは既存カード EP-006（SRC-1717）が担う。
   curriculum:
     kokushi: 医学各論 Ⅸ-11-C-②（欠神発作<全般非運動発作>、a）
@@ -1639,9 +2023,12 @@
     created: '2026-11-01'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-01'
     by: claude-code
     change: 取り込み：raw/65_brushup_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）

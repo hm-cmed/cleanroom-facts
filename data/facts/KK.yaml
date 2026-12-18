@@ -19,6 +19,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-6421（WHO International Standard Terminologies on Traditional Medicine in the Western Pacific Region。項目5.1.79〜5.1.87に、解剖学的指標による定位、骨度法、骨度分寸、同身寸、中指同身寸、拇指同身寸、一夫法の定義がある）、SRC-6422（『新版 経絡経穴概論』第2版。取穴法として骨度法と同身寸法を扱う）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 出典内の位置：WHO 標準の General Guidelines（II 用語と定義の標準測定単位、III 体表での部位の決め方の原則と方法・骨度表・指寸法の節）で、骨度法の定義、代表的な骨度の値、同身寸法の3方法を確認した（2026-12-06）。数値は3点で一致を確認：WHO 標準、WHO 国際標準用語集（SRC-6421）、教科書『新版 経絡経穴概論』第2版の3点。出題基準2026年版では「経絡経穴概論 2-B 取穴法 a 骨度法、b 同身寸法」として項目化されている。
   curriculum:
     kokushi: あはき国試2026 基礎はり学・基礎きゅう学 II 経絡経穴概論 2-B 取穴法
@@ -54,6 +60,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-6421（WHO International Standard Terminologies on Traditional Medicine in the Western Pacific Region。項目5.1.57〜5.1.72に、五兪穴、原穴、八会穴、交会穴、八脈交会穴、下合穴、郄穴、絡穴、募穴、背部兪穴の定義がある）、SRC-6424（Deadman ら A Manual of Acupuncture。経穴の分類の章で五兪穴・原穴・絡穴・郄穴・背部兪穴・募穴・八会穴・八脈交会穴・四総穴を扱う）、SRC-6300（出題基準2026年版。「経絡経穴概論 5-A 要穴」に五兪穴から下合穴までの項目が並ぶ。あん摩の経穴数の原典でもある）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 3点で一致を確認：教科書『新版 経絡経穴概論』第2版、WHO 国際標準用語集（SRC-6421）の各要穴の定義、Deadman ら『A Manual of Acupuncture』第2版の経穴の分類の3点で、要穴の分類と性質の一致を確かめた。教科書本文の頁対照は未実施で、頁は未確認。出題基準は項目の一覧のため3点には数えていない。申し送りの処理（あん摩の経穴の数）：出題基準2026年版の原典で確かめたところ、あん摩マッサージ指圧師の経穴の範囲は、専門分野あん摩の末尾（63頁）に「あん摩マッサージ指圧師 経穴（180穴）・奇穴（4穴）一覧」として指定されている。2020年版の157穴から、正経十二経の始終経穴・解剖学的、臨床的に重要な経穴など24穴を追加し、重要度の低い1穴を削除して180穴とし、奇穴4穴が追加された（出題基準検討委員会報告書）。一方、はり師・きゅう師には経穴の一覧による限定は付されておらず、KK・TU の経穴は限定リストではなく標準的な経穴の枠組みで扱う。
   curriculum:
     kokushi: あはき国試2026 基礎はり学・基礎きゅう学 II 経絡経穴概論 5-A 要穴
@@ -89,6 +101,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-6420（WHO 経穴部位の標準2008年版。経脈の配列が同じ順序）、SRC-8471（Schroeder ら 2012。§1 の循環する気の流れ、§3.1.1 の表裏の対と3つの循環）、SRC-8463（第33回あん摩マッサージ指圧師国家試験）、SRC-8470（第10回はり師・きゅう師国家試験）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: '3点の内訳：(1) WHO 用語集＝SRC-6446 の #2909（十二経脈。本カードと同じ順序で12経脈を列挙）、#2910〜#2921（各経脈。表裏の接続への言及）。用語集が裏づけるのは順序の列挙であり、流注という循環そのものの説明ではない。WHO 経穴部位の標準（SRC-6420）も同じ配列で、合わせて1点の扱い。(2) 論文＝SRC-8471（Schroeder ら 2012）。(3) 国家試験＝SRC-8463 第33回あん摩マッサージ指圧師国家試験午後 Q96（表裏の接続）、SRC-8470 第10回はり師・きゅう師国家試験午後 Q114（小腸経から膀胱経、肝経から肺経、大腸経から胃経などの接続。胆経の次は肝経で三焦経ではないこと）。国家試験の裏づけは接続の断片の積み重ねであり、順序全体を1問で問う問題ではない（この点は限界として記録する）。第10回の午前・午後と問題番号は転載資料に基づく報告であり、採点除外の有無は未確認（未解決事項参照）。主張文から外した部分：「肝経から肺経に戻って循環する」という明示（2点のみ）、流注の4つの方向の原則（論文の裏づけなし）、3つの接続部位の決まり（国家試験のみ）。本カードは東洋医学の体系の記述である。'
   curriculum:
     kokushi: null
@@ -124,6 +142,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-6446（WHO 国際標準用語集2022年版。奇経八脈の用語）、SRC-6469（第34回はり師・きゅう師国家試験）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 3点の内訳：(1) 公的資料・専門書＝SRC-6424（Deadman ら『A Manual of Acupuncture』第2版の奇経八脈の章。8脈の構成、十二経脈との交わり、気血の調整の働き）。KK-003 でも同じ資料を経穴の分類の裏づけに使っている。(2) WHO 用語集＝SRC-6446（奇経八脈の用語。用語集の項目番号の対照は登録側で実施する）。(3) 国家試験＝SRC-6469 第34回午後 Q108（奇経八脈は正経十二経脈と交会している）、Q103（奇経八脈の病証として督脈の病証）。各脈の流注の細部は本カードでは扱わず、八脈交会穴は KK-003 が担う。本カードは東洋医学の体系の記述である。
   curriculum:
     kokushi: null
@@ -159,6 +183,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-6446（WHO 国際標準用語集2022年版。阿是穴の用語）、SRC-6469（第34回はり師・きゅう師国家試験）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 3点の内訳：(1) 公的資料・専門書＝SRC-6424（Deadman ら『A Manual of Acupuncture』第2版。阿是穴（ashi point）は定まった部位を持たず、圧痛などの反応のある部位を取る穴とする記述）。(2) WHO 用語集＝SRC-6446（阿是穴の用語。用語集の項目番号の対照は登録側で実施する）。(3) 国家試験＝SRC-6469 第34回午後 Q110（天応穴は病態と関連して出現する）。十四経脈の上に定まった経穴ではない点が、通常の経穴との違いである。本カードは東洋医学の体系の記述である。
   curriculum:
     kokushi: null

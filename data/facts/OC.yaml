@@ -19,6 +19,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 本カードの閾値と測定間隔は米国の専門家推奨（2007年）であり、国内の制度の数値ではない。国内では鉛中毒予防規則に基づく作業環境管理・作業管理と特殊健康診断（鉛）による健康管理の枠組みがあり、血中鉛濃度による区分で管理されるが、その区分の数値は本カードの出典では確認していない。水銀・カドミウム・マンガンなど他の金属は本カードでは扱っていない。キレート療法に用いる薬剤の国内承認・保険適用の状況は、本カードでは確認していない。
   curriculum:
     kokushi: 医学各論 ⅩⅢ-4-A-①（金属中毒、b）
@@ -27,12 +33,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/56_ev_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: OC-002
   domain: OC
   subdomain: ガス中毒
@@ -53,8 +62,13 @@
     source_license: CC BY-NC（全文リポジトリの表示で確認）
     legal_basis: B
     source_class: RESTRICTED
-    corroboration: '自由に使える資料による裏づけ（GOV_US／OPEN、作り手の調査バッチ91 2026-11-15）：Jiang Z, Luo S, Wu D, Yang Q, Chen F, Chen J, Nie W, Li Y, Liu H, Pei Y. Poisoning Deaths in a Workshop for Ceremonial Papermaking — China, May 2025. MMWR Morb Mortal Wkly Rep. 2026;75(30):385-390／Genjiafu A, Shi M, Zhang X, Jian X. Case report: Analysis of a case of hydrogen sulfide poisoning in a waste treatment plant. Front Public Health. 2023;11:1226282（PMID: 42560851／37965501、DOI: 10.15585/mmwr.mm7530a1／10.3389/fpubh.2023.1226282、PMCID: PMC13446640／PMC10641707、https://creativecommons.org/publicdomain/zero/1.0/／https://creativecommons.org/licenses/by/4.0/）。裏づける部分：部分：MMWR 2026 は、製紙工房の廃水タンク（閉鎖空間）の清掃中に意識を失った作業者と、救助に入った3名全員が硫化水素等の有毒ガスで死亡した事案を報告し、現場に大気モニタリング・換気・個人防護具がなかったことを指摘する（閉鎖空間・急速な意識消失・救助者を含む複数犠牲者・検知と換気の欠如という予防面を再掲）。Front Public Health 2023 は廃水処理プラントの嫌気タンク（換気不良の閉鎖空間）での症例、急速で可逆的な意識消失（“knockout”）、下水作業者の死亡例を再掲する。微生物の活動による発生という枠組み自体、バイオガスプラント、高濃度で嗅覚による感知が失われることの明示は再掲されない。数値の照合：数値なし（事案の構造で照合した）。留保：主出典の刊行版は CC BY-NC で（Europe
-      PMC の license 表示と PMC 全文のライセンス要素で個別確認）、RESTRICTED は正しく、カードの source_license 記載とも一致する。候補はいずれも全文を実際に読み、ライセンスを個別確認した（MMWR は PMC 全文のライセンス要素に「MMWR Series の全資料はパブリックドメイン」と明記）'
+    corroboration: '自由に使える資料による裏づけ（GOV_US／OPEN、作り手の調査バッチ91 2026-11-15）：Jiang Z, Luo S, Wu D, Yang Q, Chen F, Chen J, Nie W, Li Y, Liu H, Pei Y. Poisoning Deaths in a Workshop for Ceremonial Papermaking — China, May 2025. MMWR Morb Mortal Wkly Rep. 2026;75(30):385-390／Genjiafu A, Shi M, Zhang X, Jian X. Case report: Analysis of a case of hydrogen sulfide poisoning in a waste treatment plant. Front Public Health. 2023;11:1226282（PMID: 42560851／37965501、DOI: 10.15585/mmwr.mm7530a1／10.3389/fpubh.2023.1226282、PMCID: PMC13446640／PMC10641707、https://creativecommons.org/publicdomain/zero/1.0/／https://creativecommons.org/licenses/by/4.0/）。裏づける部分：部分：MMWR 2026 は、製紙工房の廃水タンク（閉鎖空間）の清掃中に意識を失った作業者と、救助に入った3名全員が硫化水素等の有毒ガスで死亡した事案を報告し、現場に大気モニタリング・換気・個人防護具がなかったことを指摘する（閉鎖空間・急速な意識消失・救助者を含む複数犠牲者・検知と換気の欠如という予防面を再掲）。Front Public Health 2023 は廃水処理プラントの嫌気タンク（換気不良の閉鎖空間）での症例、急速で可逆的な意識消失（“knockout”）、下水作業者の死亡例を再掲する。微生物の活動による発生という枠組み自体、バイオガスプラント、高濃度で嗅覚による感知が失われることの明示は再掲されない。数値の照合：数値なし（事案の構造で照合した）。留保：主出典の刊行版は CC BY-NC で（Europe PMC の license 表示と PMC 全文のライセンス要素で個別確認）、RESTRICTED は正しく、カードの source_license 記載とも一致する。候補はいずれも全文を実際に読み、ライセンスを個別確認した（MMWR は PMC 全文のライセンス要素に「MMWR Series の全資料はパブリックドメイン」と明記）'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 2026年掲載の総説であり、書誌（誌名・巻号）はEurope PMCで再確認したが、ページ番号は未確認である。一酸化炭素中毒は神経の分野（ND）で作成済みのため本項目では作り直していない。塩素ガスの医学的管理については既存出典 SRC-564（ATSDR の Medical Management Guidelines、GOV_US）が接点になるが、本パートでは使用していない。
   curriculum:
     kokushi: 医学各論 ⅩⅢ-4-A-②（ガス中毒、b）
@@ -63,7 +77,7 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
@@ -72,6 +86,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（GOV_US／OPEN、作り手の調査バッチ91 2026-11-15）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: OC-003
   domain: OC
   subdomain: 有機溶剤中毒
@@ -93,6 +110,12 @@
     legal_basis: C
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 条文・目次は厚生労働省の法令ページで確認した。2022年以降の化学物質の自律的管理への移行に伴い個別規則には適用除外等の改正が入っており、各条文の最終改正日の逐語確認はしていない。有機溶剤の依存・乱用としての側面は第55回（TX）で扱っており、本カードでは産業曝露による中毒の予防の側面のみを扱う。
   curriculum:
     kokushi: 医学各論 ⅩⅢ-4-A-③（有機溶剤中毒、b）
@@ -131,6 +154,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 制度の概略は厚生労働省の解説資料で確認した。ラベル表示・SDS交付・リスクアセスメント・ばく露低減措置の対象物質は約2,900物質へ拡大する施行が2026年4月とされていたが、本作成時点で拡大後の対象範囲の逐語確認はしていない。個別物質の中毒は金属・ガス・有機溶剤・農薬の各項目で扱い、本カードでは化学物質管理の一般的枠組みのみを扱う。
   curriculum:
     kokushi: 医学各論 ⅩⅢ-4-A-④（化学物質中毒、b）
@@ -166,6 +195,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（OPEN、作り手の調査バッチ91 2026-11-15）：Chauhan V, Goyal D, Thakur S, Galwankar S, Peredy TR. Therapeutic Interventions in Organophosphate Poisoning: An Umbrella Review of Systematic Reviews. West J Emerg Med. 2026;27(3):819-830（PMID: 42258859、DOI: 10.5811/westjem.50823、PMCID: PMC13246183、https://creativecommons.org/licenses/by/4.0/）。裏づける部分：部分：候補は「除染に続いて気道・呼吸・循環に基づく即時の安定化と蘇生が必須であり、気道確保・酸素投与・必要時の換気補助を含む」「アトロピンとオキシムが確立した治療である」「国際的に統一されたガイドラインはなく臨床的な論争と地域差がある」「ベンゾジアゼピン（ジアゼパム等）は興奮・けいれん時に使用する」を再掲し、管理の骨格と合意の所在を裏づける。致命率が15%を超えるという数値、オキシムの有益性が特定の農薬による中毒や中等症に限られるという限定、アトロピン・オキシム・ジアゼパムの最適な投与方法が確立していないという明示は再掲されない。数値の照合：致命率（15%超）は自由な全文で再掲されず照合できない。候補の数値をカードの数値の裏づけとして登録しないこと。留保：主出典の刊行版ライセンスは Crossref では Elsevier のテキストマイニング用ライセンスと STM ポリシーのみで、PMC 収載コピー（PMC2493390、著者稿）のライセンス要素も Elsevier の再配布条件への言及にとどまり CC ではない（著作権表示は © 2008 Elsevier Ltd）。UNKNOWN → RESTRICTED への区分訂正を提案する（区分訂正の節参照）'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 致命率と管理の内容は総説の抄録で確認した範囲である。硫酸アトロピンとプラリドキシムヨウ化物は、国内の公的資料（厚生労働科学研究の化学テロ対応資料）で有機リン系中毒の解毒薬として用法とともに記載されるが、同資料には国内製剤の添付文書とは用法・用量が異なる場合がある旨の注意があり、農薬中毒の通常診療における個別製剤の添付文書の効能・効果と用法・用量は本作成では未照合である。
   curriculum:
     kokushi: 医学各論 ⅩⅢ-4-A-⑤（農薬中毒、b）
@@ -174,7 +209,7 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
@@ -186,6 +221,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（OPEN、作り手の調査バッチ91 2026-11-15）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: OC-006
   domain: OC
   subdomain: 農薬中毒
@@ -206,8 +244,13 @@
     source_license: ライセンス表示を確認できず
     legal_basis: B
     source_class: RESTRICTED
-    corroboration: '自由に使える資料による裏づけ（OPEN／OPEN、作り手の調査バッチ91 2026-11-15）：Pasam SS, Majety SK, Nayeem O, Mishra D, Chakra G S, Singh R, Karuchola MP, Anumolu A. Paraquat poisoning: a case series of 15 survivors and narrative review. Ann Med Surg. 2025;87(5):2537-2546／Yang B, Ye D, Zeng F, Jiang Z, Li H, Liu N. Extracorporeal therapies in the management of paraquat poisoning: a comprehensive review of current evidence. Ann Med. 2026;58(1):2621498（PMID: 40337403／41612945、DOI: 10.1097/MS9.0000000000003174／10.1080/07853890.2026.2621498、PMCID: PMC12055129／PMC12862863、https://creativecommons.org/licenses/by/4.0/／https://creativecommons.org/licenses/by/4.0/）。裏づける部分：部分：Pasam 2025 は活性酸素種による臓器障害、腎からの排泄と腎機能低下時の血漿濃度上昇、肺への蓄積（血漿の6〜10倍）と肺線維症への進行、消化器・腎・肝・肺の多臓器障害を再掲し、胃洗浄・活性炭・血液透析・血液吸着・シクロホスファミドの有効性に疑問が呈されていることを述べる。Yang 2026 は尿ジチオナイト試験と血漿パラコート定量が診断・評価の裏づけに用いられること、血液透析についてはメタ解析で生存への有意な影響がないことを再掲する。「12〜24時間以内に大部分が未変化体として尿中に排泄される」という動態の細部、フラー土の名指し、「胃洗浄は行うべきではない」という禁止の形での明示は再掲されない。数値の照合：排泄の時間枠（12〜24時間）は自由な全文で再掲されず照合できない。肺内濃度が血漿の6〜10倍という候補の値はカードにない要素であり、カードの数値の裏づけには使わない。留保：主出典の刊行版ライセンスは
-      Crossref では Wiley の利用条件（termsAndConditions#vor）のみで、Europe PMC でも非 OA・ライセンス表示なし（PMC 収載コピーの著作権表示は © 2011 The British Pharmacological Society）。UNKNOWN → RESTRICTED への区分訂正を提案する（区分訂正の節参照）'
+    corroboration: '自由に使える資料による裏づけ（OPEN／OPEN、作り手の調査バッチ91 2026-11-15）：Pasam SS, Majety SK, Nayeem O, Mishra D, Chakra G S, Singh R, Karuchola MP, Anumolu A. Paraquat poisoning: a case series of 15 survivors and narrative review. Ann Med Surg. 2025;87(5):2537-2546／Yang B, Ye D, Zeng F, Jiang Z, Li H, Liu N. Extracorporeal therapies in the management of paraquat poisoning: a comprehensive review of current evidence. Ann Med. 2026;58(1):2621498（PMID: 40337403／41612945、DOI: 10.1097/MS9.0000000000003174／10.1080/07853890.2026.2621498、PMCID: PMC12055129／PMC12862863、https://creativecommons.org/licenses/by/4.0/／https://creativecommons.org/licenses/by/4.0/）。裏づける部分：部分：Pasam 2025 は活性酸素種による臓器障害、腎からの排泄と腎機能低下時の血漿濃度上昇、肺への蓄積（血漿の6〜10倍）と肺線維症への進行、消化器・腎・肝・肺の多臓器障害を再掲し、胃洗浄・活性炭・血液透析・血液吸着・シクロホスファミドの有効性に疑問が呈されていることを述べる。Yang 2026 は尿ジチオナイト試験と血漿パラコート定量が診断・評価の裏づけに用いられること、血液透析についてはメタ解析で生存への有意な影響がないことを再掲する。「12〜24時間以内に大部分が未変化体として尿中に排泄される」という動態の細部、フラー土の名指し、「胃洗浄は行うべきではない」という禁止の形での明示は再掲されない。数値の照合：排泄の時間枠（12〜24時間）は自由な全文で再掲されず照合できない。肺内濃度が血漿の6〜10倍という候補の値はカードにない要素であり、カードの数値の裏づけには使わない。留保：主出典の刊行版ライセンスは Crossref では Wiley の利用条件（termsAndConditions#vor）のみで、Europe PMC でも非 OA・ライセンス表示なし（PMC 収載コピーの著作権表示は © 2011 The British Pharmacological Society）。UNKNOWN → RESTRICTED への区分訂正を提案する（区分訂正の節参照）'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: 内容は総説の抄録で確認した範囲である。国内ではパラコート製剤について濃度の切り替え（24%製剤から5%製剤へ、1986年以降）と出荷の自粛の経緯が学会誌論文で報告されているが、毒物及び劇物取締法上の指定などの法制度面の一次資料は未確認である。既存出典 SRC-544（Yoon 2009、パラコート中毒の臨床転帰の短報）は接点としてあるが、本カードでは使用していない。
   curriculum:
     kokushi: 医学各論 ⅩⅢ-4-A-⑤（農薬中毒、b）
@@ -216,7 +259,7 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
@@ -228,6 +271,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（OPEN／OPEN、作り手の調査バッチ91 2026-11-15）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: OC-007
   domain: OC
   subdomain: 職業性腰痛
@@ -249,6 +295,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 数値は指針本文（別紙）から読み取ったものを含む。腰痛症そのものの診断・治療は神経・運動器の分野（SP）が正であり、本カードでは作業態様・予防・健康管理の側面のみを扱う。就業制限としての重量の基準（女性労働基準規則・年少者労働基準規則による妊婦・年少者の重量表）は就業禁止の枠組みであり、本カードの予防の目安とは異なる。
   curriculum:
     kokushi: 医学各論 ⅩⅢ-4-B-①（職業性腰痛、a）
@@ -284,6 +336,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 平成9年の通達の全文で確認した。平成22年の労働基準法施行規則別表第1の2の改正後も、該当性の判断はこの認定基準によると通知されている。神経・運動器の症候としての側面は神経・運動器の分野が正であり、本カードでは作業態様と労災認定の側面のみを扱う。
   curriculum:
     kokushi: 医学各論 ⅩⅢ-4-B-②（頸肩腕障害、a）
@@ -319,6 +377,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 数値はガイドラインの改正後全文から読み取ったものを含む。出題基準の項目名は旧称の「VDT作業による障害」であるが、現行の行政用語とガイドライン名は「情報機器作業」であり、平成14年のVDT作業のガイドラインは廃止されている。情報機器作業で生じた上肢障害の労災認定の側面は、基発第65号の認定基準（OC-008）で扱う。
   curriculum:
     kokushi: 医学各論 ⅩⅢ-4-B-③（VDT作業による障害、a）
@@ -354,6 +418,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 通達全文の逐語照合は未了であり、対象疾病と時間の目安は厚労省のパンフレットと改正ポイントで相互に照合した範囲に限る。「1か月当たりおおむね45時間を超えない場合は関連性が弱い」とする段階評価の正確な文言は、通達原文での再確認が必要である。脳血管疾患の病態・診断・治療は Ⅸ・循環器が正であり、本カードは労災認定の側面に限る。
   curriculum:
     kokushi: 医学各論 ⅩⅢ-4-C-①（脳血管疾患、a）
@@ -389,6 +459,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: パンフレット（令和4年10月版）の全文で確認した範囲に限る。認定基準の通達（基発0914第1号）本文の逐語照合は未了。虚血性心疾患そのものの病態・診断・治療は循環器が正であり、本カードは労災認定の側面に限る。
   curriculum:
     kokushi: 医学各論 ⅩⅢ-4-C-②（虚血性心疾患、a）
@@ -424,6 +500,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 自殺の取扱いに関する通達の逐語的な文言（推定の範囲）は原文で確認できておらず、枠組みの構造が確認できた範囲で記述した。通達全文の逐語照合は未了。自殺の精神医学的側面は Ⅱ が正であり、本カードは労災認定の側面に限る。
   curriculum:
     kokushi: 医学各論 ⅩⅢ-4-C-③（自殺、a）
@@ -459,6 +541,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 通達全文の逐語照合は未了であり、認定要件と令和5年改正の内容は厚労省の公表と公式発表に基づく資料で照合した範囲に限る。適応障害の診断・治療の一般論は Ⅱ が正であり、本カードは労災認定の側面に限る。
   curriculum:
     kokushi: 医学各論 ⅩⅢ-4-D-①（適応障害、a）
@@ -494,6 +582,12 @@
     legal_basis: C
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 「心身症」に特化した厚生労働省の指針・認定基準はなく、本カードは心身症を含む職業性ストレスへの職場の制度対応の側面に限る。心身症の病態・治療は Ⅱ・各臓器の章が正である。50人未満の事業場への義務化の施行日は、令和7年改正法とその施行期日を定める政令で確認した範囲であり、現行の義務範囲（50人以上）と分けて記述した。
   curriculum:
     kokushi: 医学各論 ⅩⅢ-4-D-②（心身症、a）
@@ -532,6 +626,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 通達全文の逐語照合は未了であり、評価表における長時間労働の組合せの最新表記は通達原文での再確認が必要である。うつ病の診断・治療の一般論は Ⅱ が正であり、本カードは労災認定の側面に限る。
   curriculum:
     kokushi: 医学各論 ⅩⅢ-4-D-③（うつ病、a）
@@ -566,8 +666,13 @@
     source_license: 未確認（全文公開ページに CC 表示なし）
     legal_basis: B
     source_class: RESTRICTED
-    corroboration: '自由に使える資料による裏づけ（OPEN／OPEN、作り手の調査バッチ91 2026-11-15）：Baur X. A compendium of causative agents of occupational asthma. J Occup Med Toxicol. 2013;8:15／Aasen TB, Burge PS, Henneberger PK, Schlünssen V, Baur X; ERS Task Force on the Definition, Assessment of Risk Factors, and Prevention of Occupational Asthma. Diagnostic approach in cases with suspected work-related asthma. J Occup Med Toxicol. 2013;8:17（PMID: 23706060／23768266、DOI: 10.1186/1745-6673-8-15／10.1186/1745-6673-8-17、PMCID: PMC3665602／PMC3716794、https://creativecommons.org/licenses/by/4.0/／https://creativecommons.org/licenses/by/4.0/）。裏づける部分：部分：Baur 2013 は原因物質の総覧として、イソシアネート類、小麦粉・製パン（酵素類を含む）、ラテックス、動物由来物質、グルタルアルデヒド等のアルデヒド、western red cedar の木粉じん、はんだのロジン（コロホニーとフラックスに相当）を証拠レベル付きで列挙し、カードの原因物質リストの大部分を再掲する。Aasen 2013（ERS タスクフォース報告）は「早期診断が予後を改善し、発症後数か月以内の曝露中止により完全な回復がありうる」ことと、サーベイランスにおける肺機能の縦断的モニタリングの位置づけを再掲する。「多くの国で最も頻繁に報告される職業性呼吸器疾患」という位置づけ、曝露レベルが発症リスクの主要な決定因子であること、呼吸器質問票を中心とする健康サーベイランスの形は再掲されない。数値の照合：数値なし。留保：主出典の刊行版は Crossref
-      でライセンス登録がなく、Europe PMC でも非 OA・ライセンス表示なし（PMC 収載コピーは旧来の無料公開分で CC 表示はない）ため、RESTRICTED は正しい'
+    corroboration: '自由に使える資料による裏づけ（OPEN／OPEN、作り手の調査バッチ91 2026-11-15）：Baur X. A compendium of causative agents of occupational asthma. J Occup Med Toxicol. 2013;8:15／Aasen TB, Burge PS, Henneberger PK, Schlünssen V, Baur X; ERS Task Force on the Definition, Assessment of Risk Factors, and Prevention of Occupational Asthma. Diagnostic approach in cases with suspected work-related asthma. J Occup Med Toxicol. 2013;8:17（PMID: 23706060／23768266、DOI: 10.1186/1745-6673-8-15／10.1186/1745-6673-8-17、PMCID: PMC3665602／PMC3716794、https://creativecommons.org/licenses/by/4.0/／https://creativecommons.org/licenses/by/4.0/）。裏づける部分：部分：Baur 2013 は原因物質の総覧として、イソシアネート類、小麦粉・製パン（酵素類を含む）、ラテックス、動物由来物質、グルタルアルデヒド等のアルデヒド、western red cedar の木粉じん、はんだのロジン（コロホニーとフラックスに相当）を証拠レベル付きで列挙し、カードの原因物質リストの大部分を再掲する。Aasen 2013（ERS タスクフォース報告）は「早期診断が予後を改善し、発症後数か月以内の曝露中止により完全な回復がありうる」ことと、サーベイランスにおける肺機能の縦断的モニタリングの位置づけを再掲する。「多くの国で最も頻繁に報告される職業性呼吸器疾患」という位置づけ、曝露レベルが発症リスクの主要な決定因子であること、呼吸器質問票を中心とする健康サーベイランスの形は再掲されない。数値の照合：数値なし。留保：主出典の刊行版は Crossref でライセンス登録がなく、Europe PMC でも非 OA・ライセンス表示なし（PMC 収載コピーは旧来の無料公開分で CC 表示はない）ため、RESTRICTED は正しい'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 英国のエビデンスに基づくガイドラインであり、原因物質の分布や健康管理の制度は日本と異なる場合がある。喘息の診断・薬物治療の一般論は Ⅳ が正であり、本カードは職業曝露と予防の側面に限る。ライセンス表示は全文公開ページで確認できなかったため、購読誌として RESTRICTED とした。
   curriculum:
     kokushi: 医学各論 ⅩⅢ-4-E-①（職業性喘息、b）
@@ -576,7 +681,7 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
@@ -585,6 +690,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（OPEN／OPEN、作り手の調査バッチ91 2026-11-15）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: OC-017
   domain: OC
   subdomain: 過敏性肺炎
@@ -606,6 +714,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 抄録と本文の原因抗原の表で確認した範囲に限る。過敏性肺炎の診断・治療の一般論は Ⅳ が正であり（診断の国際指針は既存の SRC-424)、本カードは職業曝露と早期発見の側面に限る。ライセンス文を特定できなかったため UNKNOWN とした。
   curriculum:
     kokushi: 医学各論 ⅩⅢ-4-E-②（過敏性肺炎、b）
@@ -614,7 +728,7 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
@@ -623,6 +737,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-4048 の区分の訂正にあわせて provenance.source_class を UNKNOWN から OPEN にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: OC-018
   domain: OC
   subdomain: 鼻アレルギー<アレルギー性鼻炎>
@@ -644,6 +761,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.springer.com/tdm
+      notes: null
   uncertainty: 鼻アレルギーの診断・治療の一般論は Ⅲ・Ⅺ が正であり、本カードは職業性鼻炎の側面に限る。国内の鼻アレルギー診療ガイドラインは2024年版（第10版）が現行であり、既存の SRC-1373（2020年版）は旧版である。
   curriculum:
     kokushi: 医学各論 ⅩⅢ-4-E-③（鼻アレルギー<アレルギー性鼻炎>、a）
@@ -678,8 +801,13 @@
     source_license: 未確認（全文公開ページでライセンス文を特定できず）
     legal_basis: B
     source_class: RESTRICTED
-    corroboration: '自由に使える資料による裏づけ（OPEN／OPEN、作り手の調査バッチ91 2026-11-15）：Uter W, Aerts O, Agner T, et al. European Society of Contact Dermatitis Guideline for Diagnostic Patch Testing — Recommendations on Best Practice (Update 2026). Contact Dermatitis. 2026;95(3):237-275／Maghiar L, Iftode A, Maghiar TA, Chioibas R, Grecu T, Neamțu C, Ioan SM, Dehelean CA, et al. Occupational Contact Dermatitis in the Post-COVID Era: From Barrier Dysfunction and Microbiome Dysbiosis to Prevention and Precision Medicine. J Clin Med. 2026;15(16):6353（PMID: 42324086／42652757、DOI: 10.1111/cod.70195／10.3390/jcm15166353、PMCID: PMC13441402／PMC13513278、https://creativecommons.org/licenses/by/4.0/／https://creativecommons.org/licenses/by/4.0/）。裏づける部分：部分：ESCD ガイドライン（2026年更新版）は「標準化されたパッチテスト製剤と患者の職場の素材によるパッチテストが、職業性接触皮膚炎の診断のゴールドスタンダードである」と明記し、カードの「アレルギー性職業性接触皮膚炎の診断にはパッチテストが必須」という要素を再掲する。Maghiar 2026 はゴム促進剤（thiuram mix を筆頭とするチウラム・ジチオカルバメート系）、理美容のパラフェニレンジアミン、エポキシ樹脂、イソチアゾリノン系防腐剤への接触アレルギーを取り上げ、高リスク職種として医療従事者・理美容師・金属作業者・清掃・建設作業を挙げる。原因を「職場の物質・個人防護具・スキンケア製品」の3群に分けて評価する枠組みそのものと、北米接触皮膚炎グループの後ろ向き解析に基づく感作物質リストの全体（carba
-      mix、diphenylguanidine、ビスフェノールAエポキシ樹脂、ホルムアルデヒド、ニッケル、重クロム酸カリウム、2-ヒドロキシエチルメタクリレート、コバルト）は再掲されない。数値の照合：数値なし。候補 Maghiar 2026 の thiuram mix のプール有病率（2.55%）等は一般の貼付試験患者集団の値であり、カードの主張の数値ではないため裏づけに使わない。留保：主出典の刊行版ライセンスは Crossref では Springer のテキストマイニング用ライセンスのみ。PMC 収載コピー（PMC8439371）のライセンス要素は WHO の宣言期間に限った再利用許可（パンデミック期間限定）で CC ではなく、著作権表示も「© The Author(s), under exclusive licence to Springer Science+Business Media, LLC 2021」である。Europe PMC の OA 表示だけで OPEN にしないこと（バッチ76 SRC-2066 の先例と同型）。UNKNOWN → RESTRICTED への区分訂正を提案する（区分訂正の節参照）'
+    corroboration: '自由に使える資料による裏づけ（OPEN／OPEN、作り手の調査バッチ91 2026-11-15）：Uter W, Aerts O, Agner T, et al. European Society of Contact Dermatitis Guideline for Diagnostic Patch Testing — Recommendations on Best Practice (Update 2026). Contact Dermatitis. 2026;95(3):237-275／Maghiar L, Iftode A, Maghiar TA, Chioibas R, Grecu T, Neamțu C, Ioan SM, Dehelean CA, et al. Occupational Contact Dermatitis in the Post-COVID Era: From Barrier Dysfunction and Microbiome Dysbiosis to Prevention and Precision Medicine. J Clin Med. 2026;15(16):6353（PMID: 42324086／42652757、DOI: 10.1111/cod.70195／10.3390/jcm15166353、PMCID: PMC13441402／PMC13513278、https://creativecommons.org/licenses/by/4.0/／https://creativecommons.org/licenses/by/4.0/）。裏づける部分：部分：ESCD ガイドライン（2026年更新版）は「標準化されたパッチテスト製剤と患者の職場の素材によるパッチテストが、職業性接触皮膚炎の診断のゴールドスタンダードである」と明記し、カードの「アレルギー性職業性接触皮膚炎の診断にはパッチテストが必須」という要素を再掲する。Maghiar 2026 はゴム促進剤（thiuram mix を筆頭とするチウラム・ジチオカルバメート系）、理美容のパラフェニレンジアミン、エポキシ樹脂、イソチアゾリノン系防腐剤への接触アレルギーを取り上げ、高リスク職種として医療従事者・理美容師・金属作業者・清掃・建設作業を挙げる。原因を「職場の物質・個人防護具・スキンケア製品」の3群に分けて評価する枠組みそのものと、北米接触皮膚炎グループの後ろ向き解析に基づく感作物質リストの全体（carba mix、diphenylguanidine、ビスフェノールAエポキシ樹脂、ホルムアルデヒド、ニッケル、重クロム酸カリウム、2-ヒドロキシエチルメタクリレート、コバルト）は再掲されない。数値の照合：数値なし。候補 Maghiar 2026 の thiuram mix のプール有病率（2.55%）等は一般の貼付試験患者集団の値であり、カードの主張の数値ではないため裏づけに使わない。留保：主出典の刊行版ライセンスは Crossref では Springer のテキストマイニング用ライセンスのみ。PMC 収載コピー（PMC8439371）のライセンス要素は WHO の宣言期間に限った再利用許可（パンデミック期間限定）で CC ではなく、著作権表示も「© The Author(s), under exclusive licence to Springer Science+Business Media, LLC 2021」である。Europe PMC の OA 表示だけで OPEN にしないこと（バッチ76 SRC-2066 の先例と同型）。UNKNOWN → RESTRICTED への区分訂正を提案する（区分訂正の節参照）'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.springernature.com/gp/researchers/text-and-data-mining
+      notes: null
   uncertainty: 北米のデータを中心とした総説であり、感作物質の分布は日本と異なる場合がある（職種別の物質は出典の本文の表から読み取り）。皮膚所見・皮膚科的治療は Ⅲ が正であり、本カードは職業性の原因物質と評価の側面に限る。ライセンス文を特定できなかったため UNKNOWN とした。
   curriculum:
     kokushi: 医学各論 ⅩⅢ-4-E-④（アレルギー性接触皮膚炎、a）
@@ -688,7 +816,7 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
@@ -700,6 +828,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（OPEN／OPEN、作り手の調査バッチ91 2026-11-15）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: OC-020
   domain: OC
   subdomain: 職業がん
@@ -721,6 +852,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 検討会報告書の概要で確認した範囲に限る。胆管がんの診断・治療は消化器が正であり、本カードは職業曝露と行政の判断の側面に限る。
   curriculum:
     kokushi: 医学各論 ⅩⅢ-4-F-①（職業がん、b）
@@ -756,6 +893,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: パンフレットの認定基準の概要で確認した範囲に限る。中皮腫・石綿肺・肺がんそのものの診断・治療は Ⅳ・各臓器の章が正であり、本カードは労災認定の側面に限る。
   curriculum:
     kokushi: 医学各論 ⅩⅢ-4-F-①（職業がん、b）
@@ -791,6 +934,12 @@
     legal_basis: C
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 管理三・管理四の定義文の逐語確認は未了であり、管理一・管理二は条文テキストで確認した範囲に限った。じん肺の画像所見・病態・治療は Ⅳ が正であり、本カードはじん肺法の健康診断と管理区分の側面に限る。
   curriculum:
     kokushi: 医学各論 ⅩⅢ-4-F-②（じん肺、b）
@@ -829,6 +978,12 @@
     legal_basis: C
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 条文の写しと厚生労働省・労働基準監督署の資料で照合した範囲であり、法令検索の原典ページでの逐語確認は未了である。
   curriculum:
     kokushi: 医学各論 ⅩⅢ-4-F-③（酸素欠乏症、b）
@@ -867,6 +1022,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 本カードは依頼文の指定する「予防と作業管理」の側面に対し、認定基準が定める負荷作業・過重業務の定義（作業管理の目安となる公的な定義）の範囲に限定した。作業時間・休憩・姿勢・作業環境の具体的な管理基準を示す厚生労働省の専用の予防指針は、本パートの調査では確認できなかった（情報機器作業に限れば既存カード OC-009 のガイドラインが作業管理を担う）。認定の3要件と頸肩腕症候群の定義は既存カード OC-008 が担う。
   curriculum:
     kokushi: 医学各論 ⅩⅢ-4-B-②（頸肩腕障害、a）
@@ -902,6 +1063,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: パンフレット（令和4年10月版）の全文で確認した範囲に限る。時間の数値（45・80・100時間）はパンフレットの図・本文の記載に基づき、80・100時間は厚生労働省の認定基準改正ポイント資料でも確認した。認定事例に示された時間外労働時間数などの個別の数値はパンフレットの図中にあり読み取れなかったため含めていない。認定基準の通達（基発0914第1号）本文の逐語照合は未了（既存カード OC-011 と同様）。対象疾病と枠組み、労働時間以外の負荷要因は既存カード OC-011 が担う。
   curriculum:
     kokushi: 医学各論 ⅩⅢ-4-C-②（虚血性心疾患、a）
@@ -937,6 +1104,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 指針の全文（厚生労働省の資料 PDF に収められた公示本文）で確認した範囲に限る。本項目に心身症に固有の認定基準・指針はなく、本カードは職場のメンタルヘルス対策の一般像として本指針を充てた。心身症そのものの診断・治療は扱わない。ストレスチェック制度そのものは既存カード OC-014 が担う。
   curriculum:
     kokushi: 医学各論 ⅩⅢ-4-D-②（心身症、a）

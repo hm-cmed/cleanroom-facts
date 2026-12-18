@@ -1,6 +1,6 @@
 # RI 呼吸器感染症 の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-16
+[← 一覧に戻る](README.md)　更新：2026-12-18
 
 全 59 件のうち、監修済み 0 件。
 
@@ -55,23 +55,23 @@
 - 出題基準：医学各論 Ⅳ-1-A-②（気管支炎、細気管支炎、a）　コアカリ：PS-02-07-05 (id: JkxnuRE)；TBL-01-00-206 (id: JlvnlxM)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20RI-003&card_id=RI-003&version=294ee373ad)　（版 `294ee373ad`）
 
-### RI-004　下書き（出典の照合前）
+### RI-004　出典照合済み・監修待ち
 
 > 米国では RS ウイルスが乳児の入院原因の第1位であり、5歳未満の小児で年間約5万〜8万人の入院がある。2023年に ACIP は、初めての RS ウイルス流行期を迎える生後8か月未満の全乳児に長時間作用型の抗体薬ニルセビマブを1回投与することを推奨した。
 
 - 条件：guideline: ACIP（2023）／region: 米国
 - 不確実性：米国の推計と推奨であり、日本の承認・定期接種の状況は確認していない。細気管支炎の治療（支持療法）の記述は含まない
-- 出典：Jones JM, Fleming-Dutra KE, Prill MM, et al. Use of Nirsevimab for the Prevention of Respiratory Syncytial Virus Disease Among Infants and Young Children: Recommendations of the Advisory Committee on Immunization Practices — United States, 2023. MMWR Morb Mortal Wkly Rep 2023;72(34):920-925　[DOI 10.15585/mmwr.mm7234a4](https://doi.org/10.15585/mmwr.mm7234a4)（区分 GOV_US）
+- 出典：Jones JM, Fleming-Dutra KE, Prill MM, et al. Use of Nirsevimab for the Prevention of Respiratory Syncytial Virus Disease Among Infants and Young Children: Recommendations of the Advisory Committee on Immunization Practices — United States, 2023. MMWR Morb Mortal Wkly Rep 2023;72(34):920-925　[DOI 10.15585/mmwr.mm7234a4](https://doi.org/10.15585/mmwr.mm7234a4)　[PMID 37616235](https://pubmed.ncbi.nlm.nih.gov/37616235/)（区分 GOV_US）
 - 出題基準：医学各論 Ⅳ-1-A-②（気管支炎、細気管支炎、a）　コアカリ：PS-02-07-05 (id: JkxnuRE)；TBL-01-00-207 (id: JlvnlxU)；TBL-01-00-416 (id: JlvnmGY)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20RI-004&card_id=RI-004&version=3c8433e354)　（版 `3c8433e354`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20RI-004&card_id=RI-004&version=6c6a8c8ea8)　（版 `6c6a8c8ea8`）
 
-**[ここまでの 3 件（RI-002〜RI-004）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20RI-002%E3%80%9CRI-004&cards=RI-002%2008311c513c%0ARI-003%20294ee373ad%0ARI-004%203c8433e354)**
+**[ここまでの 3 件（RI-002〜RI-004）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20RI-002%E3%80%9CRI-004&cards=RI-002%2008311c513c%0ARI-003%20294ee373ad%0ARI-004%206c6a8c8ea8)**
 
 ---
 
 ## 市中肺炎
 
-### RI-005　下書き（出典の照合前）
+### RI-005　出典照合済み・監修待ち
 
 > 日本呼吸器学会の成人肺炎診療ガイドライン2024（2024年4月発行）は、超高齢社会で肺炎の負担が大きいことを踏まえ、抗菌薬の適正使用と高齢者の肺炎の予防・管理を改訂の柱とした。高齢者では誤嚥性肺炎が多く抗菌薬だけでは解決しにくいため、ワクチン、リハビリテーション、口腔ケアを重視している。
 
@@ -114,16 +114,16 @@
 - 出題基準：医学各論 Ⅳ-1-B-①（市中肺炎、a）　コアカリ：PS-02-07-05 (id: JkxnuRE)；TBL-01-00-208 (id: Jlvnlxc)；TBL-01-00-592 (id: JlvnmXc)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20RI-008&card_id=RI-008&version=23b0ed81e9)　（版 `23b0ed81e9`）
 
-### RI-009　下書き（出典の照合前）
+### RI-009　出典照合済み・監修待ち
 
 > 日本呼吸器学会の A-DROP は、CURB-65 を改変した市中肺炎の重症度スコアで、年齢、脱水（臨床的な脱水所見または BUN 21 mg/dL 以上）、呼吸不全（SpO2 90%以下または PaO2 60 mmHg以下）、意識障害、低血圧（収縮期血圧90 mmHg以下）の5項目からなる。0点を軽症、1〜2点を中等症、3点を重症、4〜5点を超重症とする。
 
 - 条件：guideline: A-DROP（日本呼吸器学会）／region: 日本
 - よくある誤解：A-DROP は肺炎球菌性肺炎だけに使う指標である
 - 不確実性：論文中の BUN の基準は 210 mg/L と表記されており、21 mg/dL に換算して記載した。年齢の基準値はこの論文に記載がない（RI-010 を参照）。表から読み取り
-- 出典：Tashiro M, Fushimi K, Takazono T, et al. A mortality prediction rule for non-elderly patients with community-acquired pneumonia. BMC Pulm Med 2016;16:39　[DOI 10.1186/s12890-016-0199-z](https://doi.org/10.1186/s12890-016-0199-z)（区分 OPEN）
+- 出典：Tashiro M, Fushimi K, Takazono T, et al. A mortality prediction rule for non-elderly patients with community-acquired pneumonia. BMC Pulm Med 2016;16:39　[DOI 10.1186/s12890-016-0199-z](https://doi.org/10.1186/s12890-016-0199-z)　[PMID 26956147](https://pubmed.ncbi.nlm.nih.gov/26956147/)（区分 OPEN）
 - 出題基準：医学各論 Ⅳ-1-B-①（市中肺炎、a）　コアカリ：PS-02-07-05 (id: JkxnuRE)；TBL-01-00-208 (id: Jlvnlxc)；TBL-01-00-592 (id: JlvnmXc)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20RI-009&card_id=RI-009&version=f118326d47)　（版 `f118326d47`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20RI-009&card_id=RI-009&version=0d31ddc619)　（版 `0d31ddc619`）
 
 ### RI-010　下書き（出典の照合前）
 
@@ -131,9 +131,9 @@
 
 - 条件：guideline: A-DROP（日本呼吸器学会）／region: 米国
 - 不確実性：論文の表では BUN の基準が 210 mg/dL と印刷されており、誤植と考えられる（21 mg/dL が正しい）。表から読み取り。検証は米国の単一医療システムの後ろ向き研究
-- 出典：Jones BE, Jones JP, Vines CG, Dean NC. Validating hospital admission criteria for decision support in pneumonia. BMC Pulm Med 2014;14:149　[DOI 10.1186/1471-2466-14-149](https://doi.org/10.1186/1471-2466-14-149)（区分 OPEN）
+- 出典：Jones BE, Jones JP, Vines CG, Dean NC. Validating hospital admission criteria for decision support in pneumonia. BMC Pulm Med 2014;14:149　[DOI 10.1186/1471-2466-14-149](https://doi.org/10.1186/1471-2466-14-149)　[PMID 25244961](https://pubmed.ncbi.nlm.nih.gov/25244961/)（区分 OPEN）
 - 出題基準：医学各論 Ⅳ-1-B-①（市中肺炎、a）　コアカリ：PS-02-07-05 (id: JkxnuRE)；TBL-01-00-208 (id: Jlvnlxc)；TBL-01-00-592 (id: JlvnmXc)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20RI-010&card_id=RI-010&version=e7f1bb5e6c)　（版 `e7f1bb5e6c`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20RI-010&card_id=RI-010&version=83802248ab)　（版 `83802248ab`）
 
 ### RI-011　下書き（出典の照合前）
 
@@ -176,7 +176,7 @@
 - 出題基準：医学各論 Ⅳ-1-B-①（市中肺炎、a）　コアカリ：PS-02-07-05 (id: JkxnuRE)；TBL-01-00-208 (id: Jlvnlxc)；TBL-01-00-592 (id: JlvnmXc)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20RI-014&card_id=RI-014&version=aed5f1ebab)　（版 `aed5f1ebab`）
 
-**[ここまでの 10 件（RI-005〜RI-014）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20RI-005%E3%80%9CRI-014&cards=RI-005%20a68a4a1ac5%0ARI-006%209a8028ad4a%0ARI-007%20683aeb57d6%0ARI-008%2023b0ed81e9%0ARI-009%20f118326d47%0ARI-010%20e7f1bb5e6c%0ARI-011%205453c97d73%0ARI-012%2019ba00b10a%0ARI-013%2097c059801f%0ARI-014%20aed5f1ebab)**
+**[ここまでの 10 件（RI-005〜RI-014）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20RI-005%E3%80%9CRI-014&cards=RI-005%20a68a4a1ac5%0ARI-006%209a8028ad4a%0ARI-007%20683aeb57d6%0ARI-008%2023b0ed81e9%0ARI-009%200d31ddc619%0ARI-010%2083802248ab%0ARI-011%205453c97d73%0ARI-012%2019ba00b10a%0ARI-013%2097c059801f%0ARI-014%20aed5f1ebab)**
 
 ---
 
@@ -228,7 +228,7 @@
 
 ## 院内肺炎
 
-### RI-016　下書き（出典の照合前）
+### RI-016　出典照合済み・監修待ち
 
 > 院内肺炎（HAP）は入院後48時間以上たってから新たに発症した肺炎をいい、人工呼吸器関連肺炎（VAP）は気管挿管による人工呼吸の開始から48時間以降に新たに発症した院内肺炎をいう。
 
@@ -293,7 +293,7 @@
 - 出題基準：医学各論 Ⅳ-1-B-③（医療・介護関連肺炎、a）　コアカリ：PS-02-07-05 (id: JkxnuRE)；TBL-01-00-599 (id: JlvnmYE)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20RI-021&card_id=RI-021&version=c722441973)　（版 `c722441973`）
 
-### RI-022　下書き（出典の照合前）
+### RI-022　出典照合済み・監修待ち
 
 > 医療・介護関連肺炎（NHCAP）は、米国 ATS/IDSA の医療ケア関連肺炎（HCAP）を日本向けに改変した分類である。海外では広域抗菌薬の過剰使用への懸念から HCAP の概念が使われなくなっているが、日本の2024年版は高齢者のために NHCAP を残し、抗菌薬の使い方をより厳しく絞っている。
 
@@ -549,28 +549,28 @@
 
 ## 非結核性抗酸菌症
 
-### RI-047　下書き（出典の照合前）
+### RI-047　出典照合済み・監修待ち
 
 > 2014年の全国調査では、日本の肺非結核性抗酸菌症の推定罹患率は人口10万人年あたり14.7で、2007年（5.7）の約2.6倍に増え、同年の結核の罹患率（12.9）を上回った。菌種別では MAC が13.1と大部分を占め、M. kansasii が0.6、M. abscessus が0.5だった。
 
 - 条件：region: 日本
 - よくある誤解：日本では非結核性抗酸菌症は結核よりまれである
 - 不確実性：呼吸器学会認定施設へのアンケート（回答率62.3%）と、結核との比率からの推計値
-- 出典：Namkoong H, Kurashima A, Morimoto K, et al. Epidemiology of pulmonary nontuberculous mycobacterial disease, Japan. Emerg Infect Dis 2016;22(6):1116-1117　[DOI 10.3201/eid2206.151086](https://doi.org/10.3201/eid2206.151086)（区分 OPEN）
+- 出典：Namkoong H, Kurashima A, Morimoto K, et al. Epidemiology of pulmonary nontuberculous mycobacterial disease, Japan. Emerg Infect Dis 2016;22(6):1116-1117　[DOI 10.3201/eid2206.151086](https://doi.org/10.3201/eid2206.151086)　[PMID 27191735](https://pubmed.ncbi.nlm.nih.gov/27191735/)（区分 OPEN）
 - 出題基準：医学各論 Ⅳ-1-D-②（非結核性抗酸菌症、a）　コアカリ：PS-02-07-05 (id: JkxnuRE)；TBL-01-00-210 (id: Jlvnlxo)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20RI-047&card_id=RI-047&version=faaac610e0)　（版 `faaac610e0`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20RI-047&card_id=RI-047&version=aff84df209)　（版 `aff84df209`）
 
-### RI-048　下書き（出典の照合前）
+### RI-048　出典照合済み・監修待ち
 
 > 日本の肺 MAC 症では、M. avium の割合は北日本・東日本で高く、M. intracellulare の割合は南日本・西日本で高い。M. abscessus 症は2001年の人口10万人年あたり0.1から2014年の0.5に増えた。
 
 - 条件：region: 日本
 - 不確実性：全国調査にもとづく推計
-- 出典：Namkoong H, Kurashima A, Morimoto K, et al. Epidemiology of pulmonary nontuberculous mycobacterial disease, Japan. Emerg Infect Dis 2016;22(6):1116-1117　[DOI 10.3201/eid2206.151086](https://doi.org/10.3201/eid2206.151086)（区分 OPEN）
+- 出典：Namkoong H, Kurashima A, Morimoto K, et al. Epidemiology of pulmonary nontuberculous mycobacterial disease, Japan. Emerg Infect Dis 2016;22(6):1116-1117　[DOI 10.3201/eid2206.151086](https://doi.org/10.3201/eid2206.151086)　[PMID 27191735](https://pubmed.ncbi.nlm.nih.gov/27191735/)（区分 OPEN）
 - 出題基準：医学各論 Ⅳ-1-D-②（非結核性抗酸菌症、a）　コアカリ：PS-02-07-05 (id: JkxnuRE)；TBL-01-00-210 (id: Jlvnlxo)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20RI-048&card_id=RI-048&version=48e7f37b67)　（版 `48e7f37b67`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20RI-048&card_id=RI-048&version=66866824d4)　（版 `66866824d4`）
 
-**[ここまでの 2 件（RI-047〜RI-048）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20RI-047%E3%80%9CRI-048&cards=RI-047%20faaac610e0%0ARI-048%2048e7f37b67)**
+**[ここまでの 2 件（RI-047〜RI-048）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20RI-047%E3%80%9CRI-048&cards=RI-047%20aff84df209%0ARI-048%2066866824d4)**
 
 ---
 
@@ -613,51 +613,51 @@
 
 ## 胸膜炎
 
-### RI-052　下書き（出典の照合前）
+### RI-052　出典照合済み・監修待ち
 
 > 英国胸部学会（BTS）の2023年ガイドラインは、胸腔穿刺で明らかな膿が引けない胸膜感染症では、胸水の pH をすぐに測るよう強く推奨している。pH 7.2以下なら複雑性肺炎随伴性胸水の可能性が高く胸腔ドレーンを入れ、7.2〜7.4なら LDH が900 IU/L を超えるときにドレナージを考慮し、7.4以上ならすぐのドレナージは不要とする。pH が測れない場合は、胸水の糖が3.3 mmol/L未満であることをドレナージの判断に使える。
 
 - 条件：guideline: BTS Guideline for pleural disease 2023／region: 英国
 - よくある誤解：胸水の pH は検体を放置してからまとめて測ればよい
 - 不確実性：局所麻酔薬やヘパリンの混入で pH は低く、測定が遅れると高く出る。糖3.3 mmol/L は約60 mg/dL に相当する。表から読み取り
-- 出典：Roberts ME, Rahman NM, Maskell NA, et al. British Thoracic Society Guideline for pleural disease. Thorax 2023;78:1143-1156　[DOI 10.1136/thorax-2023-220304](https://doi.org/10.1136/thorax-2023-220304)（区分 RESTRICTED）
+- 出典：Roberts ME, Rahman NM, Maskell NA, et al. British Thoracic Society Guideline for pleural disease. Thorax 2023;78:1143-1156　[DOI 10.1136/thorax-2023-220304](https://doi.org/10.1136/thorax-2023-220304)　[PMID 37553157](https://pubmed.ncbi.nlm.nih.gov/37553157/)（区分 RESTRICTED）
 - 出題基準：医学各論 Ⅳ-1-G-①（胸膜炎、a）；医学各論 Ⅳ-1-G-②（膿胸、b）　コアカリ：PS-02-07-05 (id: JkxnuRE)；TBL-01-00-213 (id: Jlvnlx4)；TBL-01-00-240 (id: Jlvnl08)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20RI-052&card_id=RI-052&version=2ce76aa52b)　（版 `2ce76aa52b`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20RI-052&card_id=RI-052&version=0f27345d84)　（版 `0f27345d84`）
 
-### RI-059　下書き（出典の照合前）
+### RI-059　出典照合済み・監修待ち
 
 > 胸水を来す原因は多岐にわたり、感染（肺炎随伴性・結核性など）、悪性腫瘍、心不全、肺塞栓などが代表的である。英国胸部学会（BTS）の2023年ガイドラインが示す片側胸水の診断の進め方では、注意深い病歴聴取と身体診察が最も重要な第一歩とされ、胸部X線と胸部超音波による評価に続いて診断のための胸腔穿刺を行う。さらに胸膜の評価を含む造影CTを行い、それでも原因が判明しない場合は画像ガイド下の胸膜生検や胸腔鏡検査を検討する。原因が分からない場合は、肺塞栓・結核・慢性心不全・リンパ腫など治療可能な原因を見落としていないか再考することが求められる。
 
 - 条件：region: 英国／対象: 成人
 - 不確実性：原因・病型の代表例と診断の進め方に絞った。胸水の漏出性・滲出性の判定（Light の基準）は症候側の既存カード RX-003 が、肺炎随伴性胸水・胸膜感染症のドレナージの閾値は既存の RI-052 が担う。結核性胸膜炎に特化した診断（胸水中の ADA 測定など）は、本ガイドラインで確認した範囲には含まれないため主張に入れていない
-- 出典：Roberts ME, Rahman NM, Maskell NA, et al. British Thoracic Society Guideline for pleural disease. Thorax 2023;78:1143-1156　[DOI 10.1136/thorax-2023-220304](https://doi.org/10.1136/thorax-2023-220304)（区分 RESTRICTED）
+- 出典：Roberts ME, Rahman NM, Maskell NA, et al. British Thoracic Society Guideline for pleural disease. Thorax 2023;78:1143-1156　[DOI 10.1136/thorax-2023-220304](https://doi.org/10.1136/thorax-2023-220304)　[PMID 37553157](https://pubmed.ncbi.nlm.nih.gov/37553157/)（区分 RESTRICTED）
 - 出題基準：医学各論 Ⅳ-1-G-①（胸膜炎、a）　コアカリ：PS-02-07-05 (id: JkxnuRE)；TBL-01-00-213 (id: Jlvnlx4)；TBL-01-00-240 (id: Jlvnl08)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20RI-059&card_id=RI-059&version=5fe79dc136)　（版 `5fe79dc136`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20RI-059&card_id=RI-059&version=6610381085)　（版 `6610381085`）
 
-**[ここまでの 2 件（RI-052〜RI-059）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20RI-052%E3%80%9CRI-059&cards=RI-052%202ce76aa52b%0ARI-059%205fe79dc136)**
+**[ここまでの 2 件（RI-052〜RI-059）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20RI-052%E3%80%9CRI-059&cards=RI-052%200f27345d84%0ARI-059%206610381085)**
 
 ---
 
 ## 膿胸
 
-### RI-053　下書き（出典の照合前）
+### RI-053　出典照合済み・監修待ち
 
 > BTS の2023年ガイドラインは、胸膜感染症の最初のドレナージには14 Fr 以下の細いチューブを使い、ドレナージが止まっても胸水が残る場合は組織プラスミノーゲン活性化因子（tPA）と DNase の併用による胸腔内注入を考慮するとしている。どちらか一方だけの注入や、ストレプトキナーゼは推奨されない。最初の治療として早期の胸腔鏡手術を胸腔ドレナージより優先することはしない。
 
 - 条件：guideline: BTS Guideline for pleural disease 2023／region: 英国
 - よくある誤解：胸腔内の線溶療法はウロキナーゼなどの単剤で十分である
 - 不確実性：tPA・DNase の胸腔内投与の日本での承認・保険適用は確認していない
-- 出典：Roberts ME, Rahman NM, Maskell NA, et al. British Thoracic Society Guideline for pleural disease. Thorax 2023;78:1143-1156　[DOI 10.1136/thorax-2023-220304](https://doi.org/10.1136/thorax-2023-220304)（区分 RESTRICTED）
+- 出典：Roberts ME, Rahman NM, Maskell NA, et al. British Thoracic Society Guideline for pleural disease. Thorax 2023;78:1143-1156　[DOI 10.1136/thorax-2023-220304](https://doi.org/10.1136/thorax-2023-220304)　[PMID 37553157](https://pubmed.ncbi.nlm.nih.gov/37553157/)（区分 RESTRICTED）
 - 出題基準：医学各論 Ⅳ-1-G-②（膿胸、b）　コアカリ：PS-02-07-05 (id: JkxnuRE)；TBL-01-00-213 (id: Jlvnlx4)；TBL-01-00-240 (id: Jlvnl08)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20RI-053&card_id=RI-053&version=030fa3345e)　（版 `030fa3345e`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20RI-053&card_id=RI-053&version=2243350fb3)　（版 `2243350fb3`）
 
-**[ここまでの 1 件（RI-053）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20RI-053&cards=RI-053%20030fa3345e)**
+**[ここまでの 1 件（RI-053）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20RI-053&cards=RI-053%202243350fb3)**
 
 ---
 
 ## 肺吸虫症
 
-### RI-054　下書き（出典の照合前）
+### RI-054　出典照合済み・監修待ち
 
 > 肺吸虫症は、喀痰中の虫卵の証明で診断できた例と、便中の虫卵でのみ証明できた例があり、プラジカンテル75 mg/kg/日を2日間経口投与した報告では、投与を完遂した7例中6例で90日までに喀痰と便の虫卵が陰性化し、残る1例も120日までに陰性化した。
 
@@ -673,7 +673,7 @@
 
 ## 縦隔炎
 
-### RI-055　下書き（出典の照合前）
+### RI-055　出典照合済み・監修待ち
 
 > 下行性壊死性縦隔炎は、口腔咽頭の感染が深頸部の間隙を下行して縦隔へ広がる重篤な縦隔炎で、死亡率は約20%とされる。治療は集中治療下での抗菌薬投与と頸部の感染源の除去が前提で、縦隔の進展範囲に応じた適切な外科的ドレナージが基盤となり、外科・麻酔科・耳鼻咽喉科・歯科口腔外科などによる集学的治療を要する。
 

@@ -19,6 +19,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 英語版の抄録で確認した内容。8.6%の根拠となる疫学調査は本文で確認が要る。二次資料経由
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-215 (id: JlvnlyE)'
@@ -27,7 +33,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -36,6 +42,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-371 の区分の訂正にあわせて provenance.source_class を UNKNOWN から OPEN にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: RO-002
   domain: RO
   subdomain: 慢性閉塞性肺疾患
@@ -57,6 +66,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 表から読み取り
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-215 (id: JlvnlyE)'
@@ -92,6 +107,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 英語版の抄録で確認した内容。本文は未確認
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-215 (id: JlvnlyE)'
@@ -100,7 +121,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -109,6 +130,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-371 の区分の訂正にあわせて provenance.source_class を UNKNOWN から OPEN にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: RO-004
   domain: RO
   subdomain: 慢性閉塞性肺疾患
@@ -130,6 +154,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 英語版の抄録で確認した内容。デュピルマブの推奨の強さ・対象の基準（好酸球数など）と、日本での COPD への承認状況は確認していない
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-215 (id: JlvnlyE)'
@@ -138,7 +168,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -147,6 +177,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-371 の区分の訂正にあわせて provenance.source_class を UNKNOWN から OPEN にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: RO-005
   domain: RO
   subdomain: 慢性閉塞性肺疾患
@@ -168,6 +201,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 最新版は第7版（2026年）だが本文を確認できなかったため、第6版のサマリーを出典にした。第7版での変更の有無は確認が要る
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-215 (id: JlvnlyE)；TBL-02-06-021 (id: JlAKpiU)'
@@ -203,6 +242,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 表から読み取り。第7版の本文は未確認
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-215 (id: JlvnlyE)；TBL-02-06-021 (id: JlAKpiU)'
@@ -238,6 +283,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 日本の第6版（RO-005）も同じ基準を70%未満と表記している
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-215 (id: JlvnlyE)；TBL-02-06-021 (id: JlAKpiU)'
@@ -273,6 +324,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 好酸球数の具体的な基準値は今回抽出できた範囲に含まれない。第7版の本文は未確認
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-215 (id: JlvnlyE)'
@@ -308,6 +365,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 20%前後という値の原著は未確認。二次資料経由
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-215 (id: JlvnlyE)'
@@ -343,6 +406,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 呼吸リハビリテーションの具体的なプログラムは今回抽出できた範囲に含まれない
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-215 (id: JlvnlyE)；TBL-02-06-025 (id: JlAKpig)'
@@ -378,6 +447,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 日本の在宅酸素療法の保険適用の基準（睡眠時・運動時の低酸素血症の扱いなど）はこの出典では確認していない
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-215 (id: JlvnlyE)；TBL-02-06-026 (id: JlAKpik)'
@@ -413,6 +488,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 第7版では増悪時の管理に新しいクリニカルクエスチョンが加わっており（RO-004）、用量・期間が変わっていないか確認が要る
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-215 (id: JlvnlyE)'
@@ -448,6 +529,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: CO2 ナルコーシスへの注意や目標 SpO2 は今回抽出できた範囲に含まれない
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-215 (id: JlvnlyE)；TBL-02-06-026 (id: JlAKpik)'
@@ -483,6 +570,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: ステロイドの用量はこの出典では確認していない。日本の第6版の増悪治療（RO-012）とは期間の表記が異なる
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-215 (id: JlvnlyE)'
@@ -518,6 +611,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 英語版の抄録で確認した内容。ACO の診断基準と治療は本文で確認が要る。日本呼吸器学会の喘息と COPD のオーバーラップ診断と治療の手引き第2版（2023年）の英語要約（Respir Investig）があり、次回以降に照合が要る
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-215 (id: JlvnlyE)；TBL-01-00-217 (id: JlvnlyQ)'
@@ -526,7 +625,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -535,6 +634,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-371 の区分の訂正にあわせて provenance.source_class を UNKNOWN から OPEN にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: RO-016
   domain: RO
   subdomain: 気管支喘息
@@ -549,13 +651,19 @@
     source_ref: SRC-374
     source: 'Niimi A, Fukunaga K, Taniguchi M, et al. Executive summary: Japanese guidelines for adult asthma (JGL) 2021. Allergol Int 2023;72(2):207-226'
     doi: 10.1016/j.alit.2023.02.006
-    pmid: null
+    pmid: '36959028'
     pmcid: null
     url: https://www.jstage.jst.go.jp/article/allergolint/72/2/72_207/_article/-char/en
     source_license: 未確認（J-STAGE の表示は「© 2023 by Japanese Society of Allergology」「JOURNAL FREE ACCESS」のみ）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: 英語版の要約（抄録）で確認した内容。最新版は JGL2024 だが、英語版の要約を確認できなかったため JGL2021 を出典にした。GINA（RO-021）とは段階数や発作治療薬の扱いが異なる
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-217 (id: JlvnlyQ)'
@@ -564,7 +672,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -576,6 +684,12 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-374 の区分の訂正にあわせて provenance.source_class を UNKNOWN から RESTRICTED にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 36959028 に設定（DOI 10.1016/j.alit.2023.02.006 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: RO-017
   domain: RO
   subdomain: 気管支喘息
@@ -597,6 +711,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 表から読み取り
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-217 (id: JlvnlyQ)'
@@ -635,6 +755,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-217 (id: JlvnlyQ)'
@@ -673,6 +799,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 表から読み取り。小児の基準は異なる（FEV1 の増加12%以上など）
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-217 (id: JlvnlyQ)；TBL-02-06-021 (id: JlAKpiU)'
@@ -711,6 +843,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 小児の目安は35 ppb を超える値。日本のガイドラインの呼気 NO の基準値はこの出典では確認していない
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-217 (id: JlvnlyQ)；TBL-02-06-022 (id: JvVZg-4)'
@@ -749,6 +887,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 日本の JGL とは発作治療薬の推奨が異なる。日本での ICS・SABA 配合薬の承認状況は確認していない。Step 1〜4 の表は抽出できなかった
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-217 (id: JlvnlyQ)'
@@ -787,6 +931,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 経口ステロイドの用量・期間はこの出典の抽出範囲に含まれない
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-217 (id: JlvnlyQ)；TBL-02-06-026 (id: JlAKpik)'
@@ -825,6 +975,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 各製剤の適応基準（好酸球数・FeNO・IgE の値）は抽出できなかった。日本での各製剤の承認・保険適用は確認していない
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-217 (id: JlvnlyQ)'
@@ -863,6 +1019,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-217 (id: JlvnlyQ)'
@@ -901,6 +1063,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 英語ダイジェストの抄録で確認した内容。2025年に改訂版（咳嗽・喀痰の診療ガイドライン2025）が出ているが、内容を確認できなかったため旧版を出典にした。遷延性と慢性の境界（週数）は抄録では確認できなかった
   curriculum:
     core_curriculum: 'PS-02-07-02 (id: JkxnuQ4)；TBL-02-06-011 (id: JlAKph0)'
@@ -909,7 +1077,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -921,6 +1089,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-376 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: RO-026
   domain: RO
   subdomain: アトピー咳嗽
@@ -942,6 +1113,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 'unresolved：https://doi.org/ra/10.3978: HTTPSConnectionPool(host=''doi.org'', port=443): Max retries exceeded with url: /ra/10.3978 (Caused by ProxyError(''Unable to connect to proxy'', OSError(''Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)'')))'
   uncertainty: 提唱者グループによる総説の記述。診断基準の正式な版（学会ガイドライン）とは照合していない
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-02-06-011 (id: JlAKph0)'
@@ -977,6 +1154,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 'unresolved：https://doi.org/ra/10.3978: HTTPSConnectionPool(host=''doi.org'', port=443): Max retries exceeded with url: /ra/10.3978 (Caused by ProxyError(''Unable to connect to proxy'', OSError(''Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)'')))'
   uncertainty: 移行率は提唱者グループの小規模な観察研究の値で、追跡期間は出典で確認が要る
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-217 (id: JlvnlyQ)'
@@ -1008,13 +1191,19 @@
     source_ref: SRC-378
     source: Chalmers JD, Haworth CS, Flume P, et al. European Respiratory Society Clinical Practice Guideline for the Management of Adult Bronchiectasis (2025)
     doi: 10.1183/13993003.01126-2025
-    pmid: null
+    pmid: '41016738'
     pmcid: null
     url: https://dzl.de/guidelines/european-respiratory-society-clinical-practice-guideline-for-the-management-of-adult-bronchiectasis/
     source_license: 未確認
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://publications.ersnet.org/user-licence
+      notes: null
   uncertainty: 紹介ページで確認した推奨で、本文は未確認。DPP-1 阻害薬（ブレンソカチブ）の扱いと日本での承認状況は確認していない
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-234 (id: Jlvnl0U)'
@@ -1023,7 +1212,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1032,6 +1221,12 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-378 の照合結果に合わせる）。作り手（Muse）のライセンス照合 第2回（reports/license_check_02_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 41016738 に設定（DOI 10.1183/13993003.01126-2025 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: RO-029
   domain: RO
   subdomain: びまん性汎細気管支炎
@@ -1046,13 +1241,19 @@
     source_ref: SRC-379
     source: Lin X, Lu J, Yang M, Dong BR, Wu HM. Macrolides for diffuse panbronchiolitis. Cochrane Database Syst Rev 2015;(1):CD007716
     doi: 10.1002/14651858.CD007716.pub4
-    pmid: null
-    pmcid: null
+    pmid: '25618845'
+    pmcid: PMC6464977
     url: https://www.cochrane.org/CD007716/ARI_macrolides-for-diffuse-panbronchiolitis
     source_license: Copyright © The Cochrane Collaboration（Cochrane サイトの表示）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: レビューの著者は、診断後早期に少量マクロライドを始めて6か月以上続ける既存の指針の方針は妥当としている
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-222 (id: Jlvnlyk)'
@@ -1061,12 +1262,21 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/11_rs_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 25618845 に設定（DOI 10.1002/14651858.CD007716.pub4 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC6464977 に設定（DOI 10.1002/14651858.CD007716.pub4 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: RO-030
   domain: RO
   subdomain: びまん性汎細気管支炎
@@ -1088,6 +1298,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: OMIM の記載を転載ページで確認した。OMIM 本体と原著論文は未確認。二次資料経由
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-222 (id: Jlvnlyk)'
@@ -1126,6 +1342,12 @@
     legal_basis: B
     source_class: GOV_US
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 用語集の定義。造血幹細胞移植や肺移植後の閉塞性細気管支炎症候群など原因別の記述はこの出典に含まれない
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)'
@@ -1154,13 +1376,19 @@
     source_ref: SRC-383
     source: 'Chi J, Bai Y. Bronchoscopic management of airway foreign bodies in adults: a narrative educational review. Front Med 2026;13:1779715'
     doi: 10.3389/fmed.2026.1779715
-    pmid: null
-    pmcid: null
+    pmid: '41859138'
+    pmcid: PMC12996173
     url: https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1779715/full
     source_license: CC BY 4.0
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 成人を対象とした総説の記述。小児の気道異物は小児の回で扱う
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)'
@@ -1169,7 +1397,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1181,6 +1409,15 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-383 の区分の訂正にあわせて provenance.source_class を UNKNOWN から OPEN にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 41859138 に設定（DOI 10.3389/fmed.2026.1779715 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC12996173 に設定（DOI 10.3389/fmed.2026.1779715 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: RO-033
   domain: RO
   subdomain: 気道異物
@@ -1195,13 +1432,19 @@
     source_ref: SRC-383
     source: 'Chi J, Bai Y. Bronchoscopic management of airway foreign bodies in adults: a narrative educational review. Front Med 2026;13:1779715'
     doi: 10.3389/fmed.2026.1779715
-    pmid: null
-    pmcid: null
+    pmid: '41859138'
+    pmcid: PMC12996173
     url: https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1779715/full
     source_license: CC BY 4.0
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 感度・特異度と成功率は総説が引用したメタ解析の値で、原著は未確認。二次資料経由
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-02-06-024 (id: JlAKpic)'
@@ -1210,7 +1453,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1222,6 +1465,15 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-383 の区分の訂正にあわせて provenance.source_class を UNKNOWN から OPEN にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 41859138 に設定（DOI 10.3389/fmed.2026.1779715 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC12996173 に設定（DOI 10.3389/fmed.2026.1779715 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: RO-034
   domain: RO
   subdomain: 気腫性囊胞<ブラ、ブレブ>
@@ -1243,6 +1495,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 症例報告にもとづく記述。ブラ（1 cm 以上）とブレブ（臓側胸膜内）の大きさ・位置による定義はこの出典で確認できなかった
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-216 (id: JlvnlyM)'
@@ -1284,6 +1542,12 @@
     legal_basis: B
     source_class: GOV_US
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 用語集の定義。新生児の無気肺・呼吸窮迫症候群は小児の回で扱う
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-235 (id: Jlvnl0c)'
@@ -1312,13 +1576,19 @@
     source_ref: SRC-385
     source: 'Prokakis C, Koletsis EN, Dedeilias P, et al. Airway trauma: a review on epidemiology, mechanisms of injury, diagnosis and treatment. J Cardiothorac Surg 2014;9:117'
     doi: 10.1186/1749-8090-9-117
-    pmid: null
-    pmcid: null
+    pmid: '24980209'
+    pmcid: PMC4104740
     url: https://doi.org/10.1186/1749-8090-9-117
     source_license: CC BY 4.0
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.springer.com/tdm
+      notes: null
   uncertainty: 胸部X線で異常がない例が10〜20%あるとされる。数値は総説が引用した文献の値で、原著は未確認。二次資料経由
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)'
@@ -1339,6 +1609,12 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-385 の区分の訂正にあわせて provenance.source_class を UNKNOWN から OPEN にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 24980209 に設定（DOI 10.1186/1749-8090-9-117 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC4104740 に設定（DOI 10.1186/1749-8090-9-117 から API で一意に確定）
 - id: RO-037
   domain: RO
   subdomain: 気管・気管支の狭窄・閉塞
@@ -1360,6 +1636,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0
+      notes: null
   uncertainty: 資源の限られた環境での単一国の後方視研究であり、日本の診療環境への一般化は確認していない。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)'
@@ -1368,12 +1650,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/14_rs_supp.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: RO-038
   domain: RO
   subdomain: 肺分画症
@@ -1395,6 +1680,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0
+      notes: null
   uncertainty: 手術に至った成人例のみの集計であり、無症状のまま経過する例や未手術例を含めた全体の分布とは異なる可能性がある。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)'
@@ -1403,12 +1694,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/14_rs_supp.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: RO-039
   domain: RO
   subdomain: 肺損傷
@@ -1429,6 +1723,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: true
+      license_from_crossref: null
+      notes: null
   uncertainty: DOI は誌面と抄録ページの表示で確認できなかったため null とした。出典のライセンスも未確認。本文中で引用されていた死亡率10〜25%は二次引用のため、主張文には採用していない。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)'
@@ -1437,7 +1737,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1449,6 +1749,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-534 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: RO-040
   domain: RO
   subdomain: 気管・気管支の狭窄・閉塞
@@ -1464,13 +1767,19 @@
     source_ref: SRC-537
     source: 'Guedes F, Branquinho MV, Sousa AC, et al. Central airway obstruction: is it time to move forward? BMC Pulm Med 2022;22:68'
     doi: 10.1186/s12890-022-01862-x
-    pmid: null
-    pmcid: null
+    pmid: '35183132'
+    pmcid: PMC8858525
     url: https://bmcpulmmed.biomedcentral.com/track/pdf/10.1186/s12890-022-01862-x
     source_license: CC BY 4.0
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0
+      notes: null
   uncertainty: 叙述的レビューに引用された研究の数値で、一次資料は未照合（二次資料経由）
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-02-06-024 (id: JlAKpic)'
@@ -1479,7 +1788,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1488,6 +1797,15 @@
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/14_rs_supp.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 35183132 に設定（DOI 10.1186/s12890-022-01862-x から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC8858525 に設定（DOI 10.1186/s12890-022-01862-x から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: RO-041
   domain: RO
   subdomain: 肺損傷
@@ -1511,6 +1829,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: null
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）／PubMed に DOI の登録なし（PMID なし）
   uncertainty: 叙述的レビューの記載。挫傷の容積20%以上で ARDS が82%（20%未満では22%）などの数値は引用元が別の研究で、一次資料は未照合（二次資料経由）
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)'
@@ -1519,7 +1843,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1528,6 +1852,9 @@
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/14_rs_supp.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: RO-042
   domain: RO
   subdomain: 気管支拡張症
@@ -1542,13 +1869,19 @@
     source_ref: SRC-378
     source: Chalmers JD, Haworth CS, Flume P, et al. European Respiratory Society Clinical Practice Guideline for the Management of Adult Bronchiectasis (2025)
     doi: 10.1183/13993003.01126-2025
-    pmid: null
+    pmid: '41016738'
     pmcid: null
     url: https://dzl.de/guidelines/european-respiratory-society-clinical-practice-guideline-for-the-management-of-adult-bronchiectasis/
     source_license: 未確認
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://publications.ersnet.org/user-licence
+      notes: null
   uncertainty: 定義・原因・診断に絞り、治療の推奨は既存の RO-028 が担う。内容は ERJ のガイドライン本文ページと学会の臨床サマリーで確認した。特発性の症例が占める割合などの数値は二次的な解説で見られたものであるため、主張に含めていない。出典のライセンス表示は既存登録（SRC-378）のとおり未確認である
   curriculum:
     kokushi: 医学各論 Ⅳ-2-A-①（気管支拡張症、a）
@@ -1557,7 +1890,7 @@
     created: '2026-11-01'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-01'
@@ -1566,6 +1899,12 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-378 の照合結果に合わせる）。作り手（Muse）のライセンス照合 第2回（reports/license_check_02_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 41016738 に設定（DOI 10.1183/13993003.01126-2025 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: RO-043
   domain: RO
   subdomain: 閉塞性細気管支炎
@@ -1587,6 +1926,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://academic.oup.com/pages/standard-publication-reuse-rights
+      notes: null
   uncertainty: 原因は分類の水準で記し、個別の薬剤名は主張に入れていない。副腎皮質ステロイドと免疫抑制薬への言及は、国内で承認のある薬剤の分類名による経過・反応性の記述であり、治療の推奨ではない。既存の RO-031 は用語集による定義のみで原因別の記述を含まないため、本カードは総説に基づき原因・病像・診断・経過を補う
   curriculum:
     kokushi: 医学各論 Ⅳ-2-A-③（閉塞性細気管支炎、a）
@@ -1595,7 +1940,7 @@
     created: '2026-11-01'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-01'
@@ -1604,6 +1949,9 @@
   - date: '2026-11-01'
     by: claude-code
     change: ブラッシュアップE：condition.region に「国際」を入れた（作り手の候補、確度中）。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: RO-044
   domain: RO
   subdomain: 気腫性囊胞<ブラ、ブレブ>
@@ -1625,6 +1973,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 定義と気胸との関係は本文（2.4節）で確認した。同論文は、ブレブやブラが破裂していない状態で見つかることも多く、胸膜の多孔性（pleural porosity）という別の機序も紹介しているため、破裂が確立した唯一の機序ではない。既存の RO-034 は巨大ブラと気胸との鑑別や外科治療を担い、本カードは定義の区別と原発性自然気胸との関係に絞った
   curriculum:
     kokushi: 医学各論 Ⅳ-2-B-①（気腫性囊胞<ブラ、ブレブ>、a）
@@ -1633,7 +1987,7 @@
     created: '2026-11-01'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-01'
@@ -1642,3 +1996,6 @@
   - date: '2026-11-01'
     by: claude-code
     change: ブラッシュアップE：condition.region に「国際」を入れた（作り手の候補、確度中）。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）

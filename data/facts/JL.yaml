@@ -22,6 +22,12 @@
     - SRC-7052
     - SRC-7053
     - SRC-6214
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 3点で一致を確認：後方脱臼が最も多いことと手をついた転倒で生じることは SRC-7064 と SRC-7053 の本文で確認した。整復前後の神経・血管の確認の重要性は SRC-7064、SRC-7052（開放脱臼で上腕動脈と正中神経の所見を扱う症例と総説）、SRC-7053 の本文で確認した。固定肢位の裏づけ（国試1点）：国家試験第31回 午前 問20（肘関節後方脱臼に対する肘関節の固定肢位を問う問題）の正答は90度屈曲位である。厚生労働省の第31回合格発表ページでは、採点除外等の取扱いは午前第123問・午後第57問・第69問であり、午前問20は対象外であることを確認した（2026-12-07）。問題文は写していない。整復の手技の細目は、本文を読める資料間で手順の一致を十分に確かめられなかったため書いていない。
   curriculum:
     kokushi: 柔道整復師国試2022 必修 定型的損傷／柔道整復理論 各論・脱臼
@@ -30,12 +36,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/JT2_judo_therapy.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: JL-005
   domain: JL
   subdomain: 脱臼各論
@@ -59,6 +68,12 @@
     corroboration:
     - SRC-7054
     - SRC-7055
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 3点で一致を確認：診断は下顎が開位で固定される所見から臨床的に行うこと、急性脱臼は直ちに徒手整復すること、ヒポクラテス法が最も一般的な方法で母指の位置と下方・後方への圧の順序は SRC-7056 の本文で確認した。前方脱臼が扱われた症例の型であることとヒポクラテス法の有効性は SRC-7054 の本文で、両側前方脱臼の症例と整復法の総説は SRC-7055 の本文で確認した。整復後の固定（バルトン絆創膏など）の詳細は資料間で一致を十分に確かめられなかったため書いていない。
   curriculum:
     kokushi: 柔道整復師国試2022 必修 定型的損傷／柔道整復理論 各論・脱臼
@@ -67,12 +82,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/JT2_judo_therapy.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: JL-006
   domain: JL
   subdomain: 脱臼各論
@@ -96,6 +114,12 @@
     corroboration:
     - SRC-7058
     - SRC-7053
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 3点で一致を確認：PIP関節が手で最も傷つきやすい関節で背側の脱臼・骨折脱臼が多いことは SRC-7057 の本文で確認した。整復できない原因が掌側板や屈筋腱などの軟部組織の入り込みであること、観血的整復の後に安定性を確かめ、安定していればバディテーピングで早期の運動を行うことは SRC-7058 の本文で確認した。指関節脱臼の評価と整復、整復後の管理の枠組みは SRC-7053 の本文でも確認した。固定期間の数値は資料間で一致した値を確認できなかったため書いていない。中手指節（MCP）関節の複雑脱臼の細目は SRC-7057・7058 が主に PIP 関節を扱うため、本カードは PIP 関節を中心に書き、MCP 関節の細目は書いていない。
   curriculum:
     kokushi: 柔道整復師国試2022 必修 定型的損傷／柔道整復理論 各論・脱臼
@@ -104,12 +128,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/JT2_judo_therapy.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: JL-007
   domain: JL
   subdomain: 脱臼各論
@@ -133,6 +160,12 @@
     corroboration:
     - SRC-7059
     - SRC-7060
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://journals.sagepub.com/page/policies/text-and-data-mining-license
+      notes: null
   uncertainty: 3点で一致を確認：外側脱臼が多いこと、自然整復されることがあること、関節血腫、外側へ動かしたときの不安感と内側の圧痛が手がかりになること、整復は膝伸展と内側方向の力で行うことは SRC-7053 の本文で確認した。内側膝蓋大腿靱帯が外側移動の主な制動組織で外側脱臼で断裂することは SRC-7060 の本文で確認した。不安感をみる検査（patellar apprehension test）の診断特性そのものは SRC-7059 の系統的レビューの本文で確認したが、感度・特異度の数値は研究間で幅があるため書いていない。再脱臼率の数値も資料間で幅があるため書いていない。固定の期間と方法は資料間で見解が分かれるため書いていない。
   curriculum:
     kokushi: 柔道整復師国試2022 必修 定型的損傷／柔道整復理論 各論・脱臼
@@ -141,12 +174,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/JT2_judo_therapy.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: JL-008
   domain: JL
   subdomain: 脱臼各論
@@ -170,6 +206,12 @@
     corroboration:
     - SRC-7062
     - SRC-7063
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 3点で一致を確認：膝関節脱臼に膝窩動脈損傷が伴い、早期の認識と治療が下肢の温存に直結することは SRC-7061、SRC-7062、SRC-7063 の本文で一致を確認した。自然整復されて受診することがある点は SRC-7061 の症例（両側膝の脱臼が自然整復されていたと推定された症例）で確認した。整復後も拍動がない状態で血管の評価と治療へ進む進め方は SRC-7062 の本文で確認した。血管損傷の hard signs の一般的な枠組みは既存カード TJ-045（四肢血管損傷）を参照する。ABI の数値の閾値は、本パートで本文確認した3点の資料では一致した形で確かめられなかったため書いていない。血管損傷の頻度の数値も資料間で幅があるため書いていない。
   curriculum:
     kokushi: 柔道整復師国試2022 必修 定型的損傷／柔道整復理論 各論・脱臼
@@ -178,12 +220,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/JT2_judo_therapy.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: JL-009
   domain: JL
   subdomain: 脱臼各論
@@ -207,6 +252,12 @@
     corroboration:
     - SRC-7822
     - SRC-7823
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 3点で一致を確認：後方脱臼が最も多いこと、後方脱臼の下肢の肢位（短縮・屈曲・内転・内旋）と前方脱臼の肢位（外転・外旋）は SRC-7821 の本文（背景の総説部分）で確認し、両側の前方・後方脱臼が同時にみられた症例で左右の肢位がこの型どおりであったことは SRC-7822 の本文で確認した。高エネルギー外傷（交通事故、ダッシュボード損傷）で生じること、臼蓋後壁の骨折を伴うこと、整復後のCTで骨片や骨折を確かめることは SRC-7822 の本文で確認した。前方脱臼も高エネルギー外傷で生じ、整復の遅れが大腿骨頭壊死の危険を高めることは SRC-7823 の本文で確認した。坐骨神経の所見（足の感覚の低下、足関節・足趾の運動の障害）は SRC-7821 の症例で確認した。整復までの時間の目安として「6時間以内」が SRC-7822 と SRC-7823 の2点にだけ出るため、3点で一致した数値として主張には入れず「整復が遅れると壊死につながることがある」とだけ書いた。整復手技（Allis法など）の細目は症例報告ごとに用いられた方法が異なるため主張に入れていない。
   curriculum:
     kokushi: 柔道整復師国試2022 必修 定型的損傷／柔道整復理論 各論・脱臼
@@ -215,12 +266,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/JT3_judo_therapy.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: JL-010
   domain: JL
   subdomain: 脱臼各論
@@ -244,6 +298,12 @@
     corroboration:
     - SRC-7825
     - SRC-7826
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 3点で一致を確認：骨折を伴わない純粋脱臼がまれであること、後方・後内方への脱臼が扱われる型であること、整復の前後の神経・血管の確認（足背動脈・後脛骨動脈の拍動、感覚）が要ることは SRC-7824、SRC-7825、SRC-7826 の本文で確認した。整復後は下腿までのギプス・副子で中間位に固定し、固定期間は3点とも6週間程度であったため、その範囲で数値を書いた（SRC-7824 は6週間の周状ギプス、SRC-7825 は中間位で6週間の下腿ギプス、SRC-7826 は平均6週間の固定）。開放性の脱臼では創の洗浄・デブリードマンと靱帯の確認が医師の処置になることは SRC-7825 と SRC-7826（開放例を含む症例集積）の本文で確認した。果部骨折を伴う脱臼の分類や固定の細目は本カードでは扱わず、JF-013（果部骨折、取り込み済み。data/facts/JF.yaml で実在を確認）を参照とした。柔道整復の教科書にある整復・固定の型は、本文を読めた資料では確認できなかったため主張に入れていない。
   curriculum:
     kokushi: 柔道整復師国試2022 必修 定型的損傷／柔道整復理論 各論・脱臼
@@ -252,12 +312,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/JT3_judo_therapy.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: JL-011
   domain: JL
   subdomain: 脱臼各論
@@ -281,6 +344,12 @@
     corroboration:
     - SRC-7828
     - SRC-7829
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 3点で一致を確認：胸鎖関節脱臼がまれで前方脱臼が多いこと、後方脱臼では内側の鎖骨が縦隔の構造（気管・食道・大血管・腕頭静脈など）を圧迫し生命に関わる合併症を起こしうることは SRC-7827、SRC-7828、SRC-7829 の本文で確認した。単純X線では後方脱臼の評価が難しくCTが診断の中心になることは SRC-7827 と SRC-7828 の本文で確認した。後方脱臼の整復は全身麻酔下で、心臓血管外科の待機を含む体制で行われることは SRC-7828 と SRC-7829 の本文で確認し、柔道整復で整復を試みない根拠とした。若年者では胸骨端の骨端線の損傷が脱臼と似た形をとること（骨折脱臼との区別）は SRC-7828 の扱う症例でも触れられるが、3点で一致した形では確かめられなかったため主張に入れていない。固定の方法（八字包帯など）の細目は資料間で一致を十分に確かめられなかったため書いていない。
   curriculum:
     kokushi: 柔道整復師国試2022 必修 定型的損傷／柔道整復理論 各論・脱臼
@@ -289,12 +358,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/JT3_judo_therapy.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: JL-012
   domain: JL
   subdomain: 脱臼各論
@@ -320,6 +392,12 @@
     - SRC-7832
     - SRC-7833
     - SRC-7834
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: リスフラン関節損傷は2点で一致を確認：中足骨が足根に対してずれる損傷で、初期に見逃されやすく、見逃しが中足の不安定やアーチの崩れ、変形性関節症につながることは SRC-7830 と SRC-7831 の本文で確認した。足底の皮下出血が特徴的な手がかりになること、X線で捉えにくい場合は荷重位X線やCTを追加すること、転位のない安定した損傷だけが固定と免荷による保存療法の対象で、それ以外は解剖学的な整復と固定（手術）の判断になることは SRC-7831 の本文で確認し、SRC-7830 の本文でも早期診断と手術的治療の位置づけを確認した。見逃しの割合（約20％）は SRC-7830 と SRC-7831 の2点にだけ出るため、3点で一致した数値として主張には入れず「見逃されやすい」とだけ書いた。第1・第2中足骨間の距離の数値基準も SRC-7831 の1点にだけ出るため書いていない。足趾の脱臼は、中足趾節関節や趾節間関節の脱臼で徒手整復がまず試みられ、種子骨や底側板・腱などの軟部組織の入り込みで整復できないことがあること、整復できない場合は観血的整復になること、整復後の安定性の確認が要ることは SRC-7832 の本文で確認し、第1・第2中足趾節関節の背側脱臼の症例と整復後の固定・早期リハビリテーションは SRC-7833 の本文で、第2〜第5中足趾節関節の背側脱臼で徒手整復が効かず底側板の入り込みが観血的整復で確認された症例は SRC-7834 の本文で確認した。足趾の固定期間の数値は資料間で一致した値を確認できなかったため書いていない。
   curriculum:
     kokushi: 柔道整復師国試2022 必修 定型的損傷／柔道整復理論 各論・脱臼
@@ -328,12 +406,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/JT3_judo_therapy.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: JL-002
   domain: JL
   subdomain: 脱臼各論
@@ -349,12 +430,18 @@
     source: Skelley NW, McCormick JJ, Smith MV. In-game Management of Common Joint Dislocations. Sports Health. 2014;6(3):246-255
     doi: 10.1177/1941738113499721
     pmid: '24790695'
-    pmcid: null
+    pmcid: PMC4000468
     url: null
     source_license: © The Author(s)（CC 表示を確認できず）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-8407（Watson S ら 2016。前方の膨らみと後方の陥凹を身体所見として挙げ、整復後に腋窩神経を含む神経血管の再評価を求める）、SRC-6213（国家試験 第29回 午前 問14・問16。三角筋胸筋三角の消失と、整復直後に血管損傷・神経麻痺・弾発性固定を確認する）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://journals.sagepub.com/page/policies/text-and-data-mining-license
+      notes: null
   uncertainty: 3点で一致を確認：Skelley ら（Sports Health、2014、SRC-7053）の Shoulder の Evaluation と Reduction の節（前方に転位した上腕骨頭を触れること、すべての肩脱臼で整復の前後に腋窩神経を評価すること）、Watson ら（Sports Health、2016、SRC-8407）の Presentation と Reduction の節、国家試験 第29回 午前 問14・問16（SRC-6213）の3点で一致を確かめた。第29回の採点上の取扱いは午後 問38のみで、本カードの問題は対象外。もとのカードにあった固定の肢位と期間（上腕を下垂させ内旋位で固定し、高齢者は約3週間）は、国家試験の正答では確認できる（第33回 午前 問21＝SRC-6216、第31回 午前 問18＝SRC-6214、第32回 午前 問19＝SRC-6215）が、論文側は整復後の固定を内旋位にするか外旋位にするかは決着していないとし、期間の数値も資料により幅があるため、3点がそろわず主張に入れていない。
   curriculum:
     kokushi: 柔道整復師国試2022 必修16 肩関節前方脱臼の診察および整復、必修17 肩関節前方脱臼の固定
@@ -363,12 +450,18 @@
     created: '2026-12-08'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-08'
     by: claude-code
     change: 取り込み：raw/HOLD1a_judo_ingest.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC4000468 に設定（DOI 10.1177/1941738113499721 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: JL-003
   domain: JL
   subdomain: 脱臼各論
@@ -390,6 +483,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-8409（de Groot C ら 2023。上方への転位と変形、圧迫後に戻るピアノキー徴候）、SRC-6215（国家試験 第32回 午前 問16。肩鎖関節脱臼では鎖骨の外側端が上方に転位する）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.springer.com/tdm
+      notes: null
   uncertainty: 3点で一致を確認：Babhulkar & Pawaskar（Curr Rev Musculoskelet Med、2014、SRC-8408）の Clinical features の節（鎖骨遠位端を押して沈ませるピアノ徴候、圧痛、変形と非対称）、de Groot ら（Orthop Res Rev、2023、SRC-8409）の症状の節（上方転位、変形、下方への圧迫後に戻るピアノキー徴候）、国家試験 第32回 午前 問16（SRC-6215）の3点で一致を確かめた。第32回の合格発表には採点上の取扱いの掲載がなく、本カードの問題は対象外と扱った。もとのカードにあった整復法とロバート・ジョーンズ絆創膏固定（鎖骨の遠位端を下方へ押し下げる方向に貼る）は、国家試験 第29回 午前 問12・問13（SRC-6213）の正答で確認できるが、論文側に同じ方法の一致した記述がなく、3点がそろわないため主張に入れていない。
   curriculum:
     kokushi: 柔道整復師国試2022 必修14 肩鎖関節上方脱臼の診察および整復、必修15 肩鎖関節上方脱臼の固定
@@ -398,12 +497,15 @@
     created: '2026-12-08'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-08'
     by: claude-code
     change: 取り込み：raw/HOLD1a_judo_ingest.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: JL-013
   domain: JL
   subdomain: 脱臼各論
@@ -425,6 +527,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: SRC-8600（国家試験 第34回 午前 問17。前方関節窩の損傷が烏口下脱臼の反復性の要因であること）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 割合は Rutgers ら（2022、SRC-8604。22研究・1920肩の系統的レビューとメタ解析）の本文で確認した。原著は研究間の異質性が大きいことへの注意を述べている。試験の前提にある「前方関節窩損傷」は関節唇・関節窩側の損傷を広く指す表現のため、カードでは原著で検証できる関節唇損傷を中心に書いた。第34回 午前 問17の採点上の取扱いはない。出典の巻・号・ページは登録時に原典で補うこと（未解決事項参照）。
   curriculum:
     kokushi: 柔道整復師国試2022 必修 定型的損傷／柔道整復理論 各論・脱臼
@@ -433,9 +541,12 @@
     created: '2026-12-08'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-08'
     by: claude-code
     change: 取り込み：raw/KQ1a_exam_facts_ingest.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）

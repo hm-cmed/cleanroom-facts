@@ -19,6 +19,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 出典内の位置：リハビリテーションの章の急性期の CQ「脳卒中急性期のリハビリテーションはいつから開始することが推奨されるか」への回答（24〜48時間以内に病態に合わせたリハビリテーションの計画を立てることが勧められる、推奨度A、エビデンスレベル高）と、リスク管理のもとで早期離床や装具を用いた歩行訓練など積極的なリハビリテーションを早期から実施するとの推奨に基づく。超早期離床の量と負荷については ST-050（AVERT 試験、SRC-1607）を参照：発症24時間以内の頻回・高用量の超早期離床は通常ケアより3か月後の転帰良好のオッズを下げた（46%対50%、調整オッズ比0.73）ため、本カードでは「できるだけ早期から」と書く場合でも量と負荷への注意を必ず入れた。版の確認：登録済みの現行版は改訂2025（第3版、2025年）で、急性期の推奨の骨格は改訂2025でも維持されることを公開された改訂概要で確認したが、書籍本文の逐語照合は未実施。脳卒中の病型・急性期治療そのものは医学カードを参照。
   curriculum:
     kokushi: PT国試R6 専門分野 Ⅳ 理学療法治療学
@@ -54,6 +60,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 出典内の位置：脳卒中治療ガイドライン2021 の装具療法の項（p.265）の推奨文「脳卒中片麻痺で膝伸展筋力もしくは股関節周囲筋力が十分でない患者に対して、歩行機能を訓練するために長下肢装具を使用することは妥当である（推奨度B、エビデンスレベル低）」と、歩行訓練の項の「歩行機能を改善するために、頻回な歩行訓練を行うことが勧められる（推奨度A）」に基づく。登録済みの改訂2025（SRC-4431）を出典とし、改訂2025の本文の逐語照合は未実施。分割案の候補文にあった「麻痺側下肢の筋活動とアライメントが改善する」という効果の記述は、ガイドラインの推奨文では確認できなかったため主張に入れていない。
   curriculum:
     kokushi: PT国試R6 専門分野 Ⅳ 理学療法治療学
@@ -89,6 +101,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 理学療法診療ガイドライン第1版（日本理学療法士協会）では、パーキンソン病に対する理学療法全般（複合的運動）とトレッドミル歩行は推奨グレードA、筋力増強運動、バランス運動、全身運動、ホームプログラム・在宅運動療法は推奨グレードBとされた（作業療法ガイドライン パーキンソン病（日本作業療法士協会）の引用で確認）。
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 出典内の位置：パーキンソン病診療ガイドライン2018のリハビリテーションに関する記載。運動療法が運動症状の改善に有用かという問いに対し、薬物療法または手術療法と運動療法の併用が運動症状の改善に有用であるとされた。外的キューイングとトレッドミル歩行訓練の位置づけは corroboration の資料でも裏づけられるが、本ガイドライン本文の逐語照合は未実施。版の確認：2026-12-06 の時点で新しい版は確認できず、2018年版が現行。病態・診断・薬物治療は医学カード（ND 等）を参照し、本カードは理学療法の介入に限る。OT の回では作業療法の介入に絞ったカードが別に置かれる。
   curriculum:
     kokushi: PT国試R6 専門分野 Ⅳ 理学療法治療学
@@ -124,6 +142,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 出典内の位置：Q&A 8-1（リハビリテーション医療の目的、p.172）、Q&A 8-2（四肢体幹に対するリハビリテーション医療、p.173-174）、Q&A 7-2（呼吸機能障害に対するリハビリテーション、p.146）。Q&A 8-2 では、軽度から中等度の筋力低下の症例に対する20〜45分/回・週3〜5回程度の筋力増強運動・エルゴメーター運動が、5つの無作為化比較試験で有害事象の増加なく施行可能であったこと、半年から1年後の日常生活動作の改善・維持への効果は乏しかったことも併記されているため、本カードでは効果を断定せず「一時的に有効である可能性がある」とした。ガイドライン本文（日本神経学会ホームページ掲載の公式PDF）で直接確認した。ALS の病態・診断・薬物治療（リルゾール、エダラボン等）は医学カードを参照し、本カードは理学療法の考え方に限る。
   curriculum:
     kokushi: PT国試R6 専門分野 Ⅳ 理学療法治療学
@@ -159,6 +183,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-1771（Birnkrant ら、Lancet Neurol 2018、part 1。リハビリテーション管理の章で、ストレッチ・装具・福祉用具による拘縮管理を扱う）、SRC-6773（同 part 2。筋骨格系ケアの目標と呼吸管理の閾値を本文で確認）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 'unresolved：https://doi.org/ra/10.15106: HTTPSConnectionPool(host=''doi.org'', port=443): Max retries exceeded with url: /ra/10.15106 (Caused by ProxyError(''Unable to connect to proxy'', OSError(''Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)'')))'
   uncertainty: 版の確認：国内の診療ガイドラインは2014年版（南江堂、2014年6月）が刊行済みの最新版で、改訂作業は厚生労働科学研究「筋ジストロフィーの標準的医療普及のための調査研究」班で進められたが、2023年度の総括研究報告書の時点でシステマティックレビュー段階から停滞し、新版は刊行されていない（§5）。2014年版の書籍本文の逐語照合はできていないため、主張の数値と目標は、国際的なケア指針の更新版である Birnkrant ら（2018、part 2）の本文（PMC 掲載の著者原稿）で確認した範囲に限った：筋骨格系ケアの目標（運動機能の維持、拘縮の最小化、脊柱をまっすぐに保つこと、骨の健康）、肺容量リクルートメントの開始基準（肺活量が予測値の60パーセント以下）、咳嗽補助の導入基準（肺活量50パーセント未満、最大咳嗽流量270 L/分未満、最大呼気圧60 cmH2O未満）、非歩行期の呼吸機能の測定間隔（少なくとも6か月ごと）。理学療法ガイドライン第2版（SRC-5901）にもデュシェンヌ型筋ジストロフィーの章があることは医学書院の公式ページで確認したが、その本文の照合は未実施。疾患の病態・遺伝・薬物治療は医学カード（NM 等）を参照する。
   curriculum:
     kokushi: PT国試R6 専門分野 Ⅳ 理学療法治療学
@@ -194,6 +224,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 出典内の位置：第7章「リハビリテーション・福祉サービス」CQ 7-1 a．理学療法（p.258-259）の推奨文と解説。感覚性失調を呈する変性疾患ではバランス練習の効果は明確でないこと、下肢装具による感覚フィードバックの検証は十分でないことも同CQに記されている。ガイドライン本文（日本神経学会ホームページ掲載の公式PDF）で直接確認した。版の確認：2018年版の後に改訂版が刊行された形跡は確認できず、2018年版が現行（§5）。疾患の病態・診断は医学カードを参照し、本カードは理学療法に限る。
   curriculum:
     kokushi: PT国試R6 専門分野 Ⅳ 理学療法治療学
@@ -229,6 +265,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 出典内の位置：亜急性期以後の障害に対するリハビリテーション診療「痙縮」の項（改訂2025、p.275-277）の推奨文と解説。改訂2025では痙縮については解説文のみが改定され、推奨文の改定はなかったことが、改訂内容の解説資料で確認できる。推奨文そのものは、改訂2025の該当ページを引用した講演資料（藤田医科大学のリハビリテーション医学講座の研修会資料）で確認したもので、書籍本文の逐語照合は未実施（§4）。薬剤の国内承認・保険適用：A型ボツリヌス毒素製剤（ボトックス注用）は、国内で上肢痙縮・下肢痙縮を含む効能・効果で承認されていることを、PMDA の審査報告書（令和8年4月27日、下肢痙縮に対する最大投与量の増量に関する一部変更承認の審査報告書。効能・効果の一覧に上肢痙縮・下肢痙縮が含まれる）で確認した。本カードでは個別製剤の用量・投与間隔には触れない。脳卒中の病態・急性期治療は医学カード、脳卒中の理学療法の総論は NP-001・NP-002 を参照する。
   curriculum:
     kokushi: PT国試R6 専門分野 Ⅳ 理学療法治療学
@@ -264,6 +306,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-7548（Novakら、2020。有効と判定された関連職種の介入の一覧を PMC 掲載の本文で確認）、SRC-6062（Novakら、2013。同系統の系統的レビューで、介入を根拠の強さで整理する枠組みの前身）による
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 出典内の位置：理学療法ガイドライン第2版 第4章「小児理学療法ガイドライン」の脳性麻痺の項（軽度な児へのCQ1〜CQ4、中等度な児へのCQ5〜CQ6）。CQの構成は Minds ガイドラインライブラリ掲載の同ガイドラインの CQ 一覧で確認した。各CQへの推奨文の本文は書籍本文で照合できなかったため、本カードでは推奨の向きや強さは書いていない。Novakら（2020、SRC-7548）の有効な介入の一覧は、PMC 掲載本文の抄録と本文で確認したもので、個別の介入の効果量は本カードでは扱わない。GMFCSレベルⅤの児へのCQは同章には置かれておらず、本カードの枠組みはレベルⅠ〜Ⅳの範囲である。
   curriculum:
     kokushi: PT国試R6 専門分野 Ⅳ 理学療法治療学 疾患、障害
@@ -299,6 +347,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-7549（Heineら、2015。疲労への効果と再発件数の比較を PubMed 掲載の抄録で確認）、SRC-7550（Latimer-Cheungら、2013。有酸素運動と筋力トレーニングの量の目安を抄録で確認）、SRC-7551（兵庫県難病相談センターの公表資料。ウートフ徴候と体温への配慮、適度な運動の位置づけ）による
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 版の確認：2023年版（医学書院、2023年9月発行、B5判324頁）が現行版で、2017年版からの改訂であること、2023年版の後に新しい版が出ていないことを出版社の書籍ページと国立国会図書館の書誌で確認した。出典マスター SRC-1696 の監修表記は「日本神経免疫学会」となっているが、出版社と国立国会図書館の書誌では「日本神経学会 監修」（作成には日本神経免疫学会等が協力）であり、本カードの source は書誌の表記に合わせた（(d) 参照）。同ガイドラインのリハビリテーションや疲労を扱うQ&Aの本文は公開範囲では読めなかったため、効果と進め方の主張は裏づけ3点に置き、ガイドラインについては痙縮への対処が第III章のQ&Aの対象であること（分担執筆者の業績一覧で同ガイドライン pp.244-246 の痙縮のQ&Aを確認）までに限った。コクランレビューの対象は主に再発寛解型で総合障害度（EDSS）が6.0未満の患者であり、重度の障害のある患者への当てはめには注意が要る。再発の定義と報告は試験ごとに不十分だったことも同レビューに記されている。本カードでは薬剤名には触れていない。
   curriculum:
     kokushi: PT国試R6 専門分野 Ⅳ 理学療法治療学 疾患、障害

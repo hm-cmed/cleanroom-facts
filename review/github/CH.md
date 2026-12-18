@@ -1,6 +1,6 @@
 # CH 先天性心疾患 の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-16
+[← 一覧に戻る](README.md)　更新：2026-12-18
 
 全 25 件のうち、監修済み 0 件。
 
@@ -58,16 +58,16 @@
 - 出題基準：医学各論 Ⅴ-3-C-②（完全大血管転位症、b）；医学各論 Ⅴ-3-C-④（総肺静脈還流異常症、b）；医学各論 Ⅴ-3-B-①（Fallot四徴症、b）；医学各論 Ⅴ-3-B-②（三尖弁閉鎖症、c）；医学各論 Ⅴ-3-B-③（肺動脈閉鎖症、c）　コアカリ：PS-02-06-05 (id: JkxnuQw)；PS-02-06-03 (id: JkxnuQo)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20CH-023&card_id=CH-023&version=57d6373b7c)　（版 `57d6373b7c`）
 
-### CH-025　下書き（出典の照合前）
+### CH-025　出典照合済み・監修待ち
 
 > 日本胸部外科学会の2021年の集計では、先天性心疾患の手術は8,349件（うち開心術6,510件）で、院内死亡率は全体で1.7%、新生児では7.1%だった。病変別の院内死亡率は、Fallot 四徴症0.5%、完全型房室中隔欠損症2.0%、心室中隔欠損症1.7%、Fontan 型手術（385件）0.8%だった。
 
 - 条件：region: 日本／period: 2021年の手術件数
-- 出典：Committee for Scientific Affairs, The Japanese Association for Thoracic Surgery; Yoshimura N, Sato Y, et al. Thoracic and cardiovascular surgeries in Japan during 2021: Annual report by the Japanese Association for Thoracic Surgery. Gen Thorac Cardiovasc Surg 2024;72:254-291　[DOI 10.1007/s11748-023-01997-6](https://doi.org/10.1007/s11748-023-01997-6)（区分 OPEN）
+- 出典：Committee for Scientific Affairs, The Japanese Association for Thoracic Surgery; Yoshimura N, Sato Y, et al. Thoracic and cardiovascular surgeries in Japan during 2021: Annual report by the Japanese Association for Thoracic Surgery. Gen Thorac Cardiovasc Surg 2024;72:254-291　[DOI 10.1007/s11748-023-01997-6](https://doi.org/10.1007/s11748-023-01997-6)　[PMID 38421591](https://pubmed.ncbi.nlm.nih.gov/38421591/)（区分 OPEN）
 - 出題基準：医学各論 Ⅴ-3-B-①（Fallot四徴症、b）；医学各論 Ⅴ-3-A-④（房室中隔欠損症<心内膜床欠損症>、c）；医学各論 Ⅴ-3-A-②（心室中隔欠損症、a）；医学各論 Ⅴ-3-C-⑦（単心房、単心室、c）　コアカリ：PS-02-06-05 (id: JkxnuQw)；PS-02-06-04 (id: JkxnuQs)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20CH-025&card_id=CH-025&version=2ee08fa0e5)　（版 `2ee08fa0e5`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20CH-025&card_id=CH-025&version=d233f7f026)　（版 `d233f7f026`）
 
-**[ここまでの 6 件（CH-001〜CH-025）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20CH-001%E3%80%9CCH-025&cards=CH-001%207e7162cc65%0ACH-002%2006bae19745%0ACH-003%20094e982fc5%0ACH-004%20bb780bc0f0%0ACH-023%2057d6373b7c%0ACH-025%202ee08fa0e5)**
+**[ここまでの 6 件（CH-001〜CH-025）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20CH-001%E3%80%9CCH-025&cards=CH-001%207e7162cc65%0ACH-002%2006bae19745%0ACH-003%20094e982fc5%0ACH-004%20bb780bc0f0%0ACH-023%2057d6373b7c%0ACH-025%20d233f7f026)**
 
 ---
 
@@ -196,17 +196,17 @@
 - 出題基準：医学各論 Ⅴ-3-B-①（Fallot四徴症、b）　コアカリ：PS-02-06-05 (id: JkxnuQw)；TBL-01-00-188 (id: JlvnlvM)；TBL-02-05-029 (id: JlAKpgA)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20CH-012&card_id=CH-012&version=aa5dbff0d1)　（版 `aa5dbff0d1`）
 
-### CH-013　下書き（出典の照合前）
+### CH-013　出典照合済み・監修待ち
 
 > 心臓MRIで肺動脈弁逆流の逆流率が40%を超えると重症とされる。Fallot 四徴症の修復後で、重症の肺動脈弁逆流と高度の右室拡大（右室拡張末期容積係数160 mL/m²超、または収縮末期容積係数82 mL/m²超）がある例では、肺動脈弁置換後も右室のリバースリモデリングが起こりにくい。微量の肺動脈弁逆流は健常者の最大75%にみられる。
 
 - 条件：guideline: 英国心エコー図学会（BSE）三尖弁・肺動脈弁の心エコー評価ガイドライン 2020／region: 英国
 - 不確実性：著者最終稿で確認した。刊行版の表記は未確認
-- 出典：Zaidi A, Oxborough D, Augustine DX, et al. Echocardiographic assessment of the tricuspid and pulmonary valves: a practical guideline from the British Society of Echocardiography. Echo Res Pract 2020;7:G95-G122　[DOI 10.1530/ERP-20-0033](https://doi.org/10.1530/ERP-20-0033)（区分 RESTRICTED）
+- 出典：Zaidi A, Oxborough D, Augustine DX, et al. Echocardiographic assessment of the tricuspid and pulmonary valves: a practical guideline from the British Society of Echocardiography. Echo Res Pract 2020;7:G95-G122　[DOI 10.1530/ERP-20-0033](https://doi.org/10.1530/ERP-20-0033)　[PMID 33339003](https://pubmed.ncbi.nlm.nih.gov/33339003/)（区分 RESTRICTED）
 - 出題基準：医学各論 Ⅴ-3-B-①（Fallot四徴症、b）　コアカリ：PS-02-06-05 (id: JkxnuQw)；TBL-01-00-188 (id: JlvnlvM)；TBL-02-05-029 (id: JlAKpgA)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20CH-013&card_id=CH-013&version=4ab4997d1f)　（版 `4ab4997d1f`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20CH-013&card_id=CH-013&version=127e33f6ee)　（版 `127e33f6ee`）
 
-**[ここまでの 5 件（CH-009〜CH-013）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20CH-009%E3%80%9CCH-013&cards=CH-009%20a036a4a3d8%0ACH-010%206df956bd49%0ACH-011%20cf875e52ae%0ACH-012%20aa5dbff0d1%0ACH-013%204ab4997d1f)**
+**[ここまでの 5 件（CH-009〜CH-013）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20CH-009%E3%80%9CCH-013&cards=CH-009%20a036a4a3d8%0ACH-010%206df956bd49%0ACH-011%20cf875e52ae%0ACH-012%20aa5dbff0d1%0ACH-013%20127e33f6ee)**
 
 ---
 

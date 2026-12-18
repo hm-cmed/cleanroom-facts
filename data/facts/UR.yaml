@@ -19,6 +19,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（OPEN、作り手の調査バッチ51 2026-11-12）：Mavridis C, Bouchalakis A, Tsagkaraki V, Somani BK, Mamoulakis C, Tokas T. Recurrent Urinary Stone Formers: Imaging Assessment and Endoscopic Treatment Strategies: A Systematic Search and Review. J Clin Med. 2024;13(12):3461（CC BY、PMID 38929988、DOI 10.3390/jcm13123461、PMC11204450、新規 SRC 候補）。裏づける部分：候補（CC BY の系統的レビュー）の全文に、超音波検査は尿管結石では感度45%と低いが特異度94%と高く、容易に利用でき費用対効果に優れるため特定の患者群では第一選択となりうることが明記され、超音波の感度・特異度と第一選択という位置づけが裏づけられる。数値の照合：超音波の尿管結石での感度45%・特異度94%はカードと一致。低線量CTの感度93.1%・特異度96.6%と、超音波で確定できない場合の標準は非造影CTであるという逐条の位置づけ、結石の成分分析と負荷の評価が治療選択を左右するという要素は候補に再掲がなく、その部分を留保する。留保：候補は出典マスター未登録のため新規 SRC 登録候補'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 欧州のガイドラインに基づく内容であり、日本における画像診断の実施体制や診療報酬上の扱いは本調査では未確認である。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-341 (id: Jlvnl_I)'
@@ -27,7 +33,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -36,6 +42,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（OPEN、作り手の調査バッチ51 2026-11-12）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: UR-002
   domain: UR
   subdomain: 尿路結石症
@@ -51,12 +60,18 @@
     source: 'Hollingsworth JM, et al. Alpha blockers for treatment of ureteric stones: systematic review and meta-analysis. BMJ. 2016;355:i6112.'
     doi: 10.1136/bmj.i6112
     pmid: '27908918'
-    pmcid: null
+    pmcid: PMC5131734
     url: https://doi.org/10.1136/bmj.i6112
     source_license: 未確認
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（OPEN、作り手の調査バッチ51 2026-11-12）：Almaghthawi MM, Alotaibi EA, Alotaibi MS, Alomari RW, Alsulami YD, Alahamdi MA, Aljaddua SIS, Alruhaili WAA, Hijazi EM, Alkharboosh AS, Almurshed OA, Alshammari AH. Efficacy of alpha-blockers in medical expulsive therapy for ureteral stones: A systematic review and meta-analysis of randomized controlled trials between 2010 and 2025. Arab J Urol. 2026;24(1):1-14（CC BY、PMID 41509089、DOI 10.1080/20905998.2025.2532196、PMC12777816、新規 SRC 候補）。裏づける部分：候補（CC BY の系統的レビュー・メタアナリシス、2010〜2025年の無作為化試験）の全文に、α遮断薬は対照に比べて排石率を高め（70.9%対56.5%）、排石までの期間を短縮し、利益は5 mm未満の小さな結石では控えめで5〜10 mmの結石で大きいことが明記され、主張の方向と結石サイズによる利益の違いが裏づけられる。数値の照合：候補の統合値はカード（主出典の2016年のメタアナリシス）と異なる。排石のリスク比はカード1.49に対し候補1.25（95%信頼区間1.20〜1.32）、大きな結石ではカード1.57に対し候補は5〜10 mmで1.35、排石までの期間の短縮はカード平均3.79日に対し候補は平均差−2.96日。方向は一致するが候補の値が小さく、両値を記録してフラグにも挙げた。手術介入と入院のリスク低下は候補の副次アウトカムに含まれず、その部分を留保する。留保：候補は出典マスター未登録のため新規 SRC 登録候補。主出典 SRC-692 自体は CC BY-NC で自由利用にならない（区分の節に記録）'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.bmj.org/licenses/tdm/1.0/terms-and-conditions.html
+      notes: null
   uncertainty: タムスロシンなどのα遮断薬には、国内では尿管結石の排石を効能・効果とする承認がなく、排石目的の使用は適応外となる。保険適用の詳細は本調査では未確認である。また、体外衝撃波結石破砕術や内視鏡的治療の選択基準は本出典の対象範囲外であり、本カードでは扱っていない。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-341 (id: Jlvnl_I)'
@@ -65,7 +80,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -77,6 +92,12 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（OPEN、作り手の調査バッチ51 2026-11-12）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC5131734 に設定（DOI 10.1136/bmj.i6112 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: UR-003
   domain: UR
   subdomain: 尿路結石症
@@ -98,6 +119,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（OPEN、作り手の調査バッチ51 2026-11-12）：Collingridge A, O''Callaghan M. Seminal papers in urology: urinary volume, water and recurrences in idiopathic calcium nephrolithiasis: a 5-year randomized prospective study. BMC Urol. 2024;24(1):30（CC BY、PMID 38310269、DOI 10.1186/s12894-024-01416-9、PMC10838424、新規 SRC 候補）。裏づける部分：候補（CC BY の古典論文レビュー）の全文に、主出典の試験（初発の特発性カルシウム結石の患者99例を尿量2 L/日以上を目指して水分摂取を増やす群、100例を通常群に割り付けた5年間の無作為化前向き試験）について、再発率が12.1%対27%（p=0.008）、再発までの期間が38.7か月対25か月と再掲され、主張の数値の核が裏づけられる。数値の照合：再発率27.0%から12.1%への低下（p=0.008）はカードと一致。再発までの平均期間はカード25.1か月に対し候補は25か月（±16.4）と概数で示され、38.7か月は一致する。留保：候補は出典マスター未登録のため新規 SRC 登録候補。主出典 SRC-693 の区分訂正（UNKNOWN→RESTRICTED）は区分の節に記録する'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: null
+      license_from_crossref: http://www.elsevier.com/tdm/userlicense/1.0/
+      notes: PubMed に DOI の登録なし（PMID なし）
   uncertainty: 対象は代謝異常のない初発の特発性カルシウム結石患者であり、再発例や代謝異常を伴う患者に対する食事療法・薬物療法は本出典では扱われていない。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-341 (id: Jlvnl_I)'
@@ -106,7 +133,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -118,6 +145,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（OPEN、作り手の調査バッチ51 2026-11-12）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: UR-004
   domain: UR
   subdomain: 尿路結石症
@@ -139,6 +169,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: 韓国の3施設における成人男性の後ろ向き研究であり、女性・小児の下部尿路結石にはそのまま当てはまらない。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-341 (id: Jlvnl_I)'
@@ -147,12 +183,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/17_ku_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: UR-005
   domain: UR
   subdomain: 尿路閉塞
@@ -174,6 +213,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 総説に基づく記述であり、頻度や時間経過に関する数値は、引用された原著の対象集団に依存する。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)'
@@ -182,12 +227,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/17_ku_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: UR-006
   domain: UR
   subdomain: 尿路閉塞
@@ -209,6 +257,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 総説に基づく記述であり、残尿量の目安は患者の状態により変わりうる。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)'
@@ -217,12 +271,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/17_ku_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: UR-007
   domain: UR
   subdomain: 尿路閉塞
@@ -244,6 +301,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（OPEN、作り手の調査バッチ51 2026-11-12）：Been RA, Voets PJGM, van Rhijn-Brouwer FCC, Vogtländer NPJ. A lesson for the clinical nephrologist: desmopressin and its unforeseen efficacy in clinical post-obstructive diuresis. J Nephrol. 2024;37(2):515-517／Rigonalli U, Sigg S, Moos SV, Baumeister P, Mattei A, Fankhauser CD, Affentranger A. Prevalence and Clinical Implications of Post-obstruction Hyperdiuresis Among Patients with Urinary Retention: A Mini Review. Eur Urol Open Sci. 2025;73:68-70（CC BY、PMID 37856066（候補2は 40041096）、DOI 10.1007/s40620-023-01782-x（候補2は 10.1016/j.euros.2025.01.017）、PMC11043196（候補2は PMC11879703）、新規 SRC 候補）。裏づける部分：候補1（CC BY の症例レビュー）の全文に、「閉塞後利尿は、閉塞の原因の解除後に200 mL/時を超える利尿が少なくとも2時間続くこと、または24時間で3,000 mLを超えることと定義される」と明記され、カードの定義が裏づけられる。候補2（CC BY のミニレビュー）も同じ定義（200 mL/時が2時間連続、または24時間で3 Lを超える）を挙げ、危険因子として血清クレアチニン高値（オッズ比4.83）と膀胱内尿量の多さ（100 mL増えるごとのオッズ比1.21）を統計的に示した研究を再掲しており、危険因子の方向も裏づけられる。数値の照合：定義（尿量200 mL/時以上が2時間以上、または3 L/日以上）は両候補と一致。頻度はカード「完全な両側閉塞の解除後では最大で約半数」に対し、候補2は尿閉のコホート全体で15〜78%の範囲を示し、対象集団が異なる（両値を記録）。輸液補充はカード「前1時間の尿量の50%を輸液で補う方法」に対し、候補2が再掲する唯一の管理の研究は尿量の67%の補充で、割合が異なる（両値を記録し、フラグにも挙げた）。留保：候補はいずれも出典マスター未登録のため新規 SRC 登録候補'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 総説に基づく記述であり、輸液補充の具体的方法は施設や患者の状態により異なる。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)'
@@ -252,7 +315,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -261,6 +324,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（OPEN、作り手の調査バッチ51 2026-11-12）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: UR-008
   domain: UR
   subdomain: 神経因性膀胱
@@ -282,6 +348,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 中国の診療を中心にまとめた総説であり、評価法の実施体制は国内と異なる場合がある。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-342 (id: Jlvnl_g)'
@@ -290,12 +362,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/17_ku_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: UR-009
   domain: UR
   subdomain: 神経因性膀胱
@@ -317,6 +392,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 抗ムスカリン薬およびボツリヌス毒素Aについて、神経因性膀胱に対する国内承認・保険適用の範囲は本調査では未確認である。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-342 (id: Jlvnl_g)'
@@ -325,12 +406,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/17_ku_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: UR-010
   domain: UR
   subdomain: 膀胱尿管逆流
@@ -352,6 +436,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 欧州の総説に基づく内容であり、検査の実施方針は国内の小児診療の指針と異なる場合がある。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-339 (id: Jlvnl-8)'
@@ -360,12 +450,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/17_ku_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: UR-011
   domain: UR
   subdomain: 膀胱尿管逆流
@@ -387,6 +480,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（GOV_US、作り手の調査バッチ51 2026-11-12）：ClinicalTrials.gov 結果レコード NCT00405704（Randomized Intervention for Children With Vesicoureteral Reflux（RIVUR））（GOV_US、新規 SRC 候補、API で取得）（GOV_US、PMID NCT NCT00405704、https://clinicaltrials.gov/study/NCT00405704、新規 SRC 候補）。裏づける部分：登録レコードの結果セクションに、主要アウトカム（2年間の有熱性または症候性の尿路感染症の再発）がトリメトプリム・スルファメトキサゾール合剤群39例・プラセボ群72例（開始時は302例・305例）と掲載され、腎瘢痕のアウトカムも27例対24例と、瘢痕の発生が減らなかったことと整合する数値が掲載される。数値の照合：再発39例対72例はカードと一致。ハザード比0.50（95%信頼区間0.34〜0.74）そのものはレコードに掲載がない。再発時の大腸菌における同合剤への耐性の割合（予防群63%・プラセボ群19%）もレコードになく、レコードにあるのは直腸スワブでの耐性大腸菌の保有（56例対41例）と、耐性大腸菌による再発（19例対11例）で、指標が異なる。その2要素を留保する。留保：候補は出典マスター未登録のため新規 SRC 登録候補。主出典 SRC-698 の区分訂正（UNKNOWN→RESTRICTED）は区分の節に記録する
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: トリメトプリム・スルファメトキサゾール合剤の小児膀胱尿管逆流に対する予防投与について、国内承認・保険適用は本調査では未確認である。米国で実施された試験であり、起炎菌の耐性状況は国内と異なる可能性がある。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-339 (id: Jlvnl-8)'
@@ -395,7 +494,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -407,6 +506,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（GOV_US、作り手の調査バッチ51 2026-11-12）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: UR-012
   domain: UR
   subdomain: 尿路感染症
@@ -428,6 +530,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc/3.0
+      notes: null
   uncertainty: 韓国の大学病院における入院例の後ろ向き集計であり、起炎菌の分布や薬剤耐性の状況は国内と異なる可能性がある。複雑性腎盂腎炎の割合は出典の抄録と本文で数値が異なるため、本カードでは採用していない。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-331 (id: Jlvnl-M)'
@@ -436,12 +544,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/17_ku_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: UR-013
   domain: UR
   subdomain: 尿路感染症
@@ -463,6 +574,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 'unresolved：https://api.crossref.org/works/10.1186/s12916-017-0835-3: 再試行の上限'
   uncertainty: 本試験では2週目にシプロフロキサシン500 mg 1日2回またはプラセボが用いられた。この用法が国内承認の用法・用量と一致するか、および腎盂腎炎に対する国内の保険適用の範囲は、本調査では未確認である。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-331 (id: Jlvnl-M)'
@@ -498,6 +615,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 'unresolved：https://api.crossref.org/works/10.1093/cid/ciq257: 再試行の上限'
   uncertainty: ニトロフラントイン、ホスホマイシンの単回投与製剤、ピブメシリナムは、国内での承認・供給状況が本調査では未確認であり、国内の標準的な膀胱炎治療とは異なる。薬剤の選択は地域の耐性率に基づくことが前提となる。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-343 (id: Jlvnl_Q)'
@@ -533,6 +656,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（OPEN／GOV_US、作り手の調査バッチ51 2026-11-12）：Sochowska J, Buczkowska A, Danieluk J, Adamaszek N, Glinski M, Kacprzak U, Stochaj L, Flejszman M, Wojcik J, Dolega-Mostowska D. Recurrent Urinary Tract Infections in Women: Current Management Guidelines and Therapeutic Options. Cureus. 2026;18(8):e114267／US Preventive Services Task Force; Owens DK, Davidson KW, Krist AH, et al. Screening for Asymptomatic Bacteriuria in Adults: US Preventive Services Task Force Recommendation Statement. （USPSTF の公式サイトの勧告文。JAMA 掲載版は © AMA のため使わない）（CC BY／GOV_US、PMID 42719353（候補2は 31550038）、DOI 10.7759/cureus.114267（候補2は 10.1001/jama.2019.13069）、PMC13556986（候補2はなし）、https://europepmc.org/article/MED/42719353、新規 SRC 候補）。裏づける部分：候補1（CC BY のガイドライン総説）の全文に、各エピソードを尿培養で確認することがガイドラインで強く求められること、無症候性細菌尿への不要な抗菌薬治療を避けることが管理の要であること、定型例では膀胱鏡検査や画像検査をルーチンに行う適応はないことが明記され、評価と管理の原則が裏づけられる。候補2（USPSTF 2019、政府の全文）は、妊娠していない成人では無症候性細菌尿のスクリーニングを行わないことを推奨し（グレードD）、「無症候性細菌尿は治療せず、無症状時の監視培養も行わない」という要素を政府の全文で裏づける。数値の照合：—。留保：第一選択の治療薬の顔ぶれは候補1では各国ガイドラインで一部異なり（ポーランドの指針ではニトロキシリンやフラジディンを含む）、治療期間を可能な範囲で7日以内とする明示は候補に再掲がなかったため、その部分を留保して B。候補はいずれも出典マスター未登録のため新規 SRC 登録候補'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 本ガイドラインの対象は再発性単純性尿路感染症であり、複雑性尿路感染症は対象に含まれない。ニトロフラントイン等の第一選択薬の国内承認・供給状況は本調査では未確認である。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-343 (id: Jlvnl_Q)'
@@ -541,7 +670,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -550,6 +679,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（OPEN／GOV_US、作り手の調査バッチ51 2026-11-12）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: UR-016
   domain: UR
   subdomain: 尿路感染症
@@ -571,6 +703,12 @@
     legal_basis: B
     source_class: GOV_US
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: ドキシサイクリンおよびアジスロマイシンは国内承認薬であるが、尿道炎に対する用法・用量および保険適用の詳細は本調査では未確認である。米国の指針であり、国内の性感染症診療の指針とは異なる場合がある。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-345 (id: Jlvnl_c)'
@@ -579,12 +717,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/17_ku_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: UR-017
   domain: UR
   subdomain: 尿路感染症
@@ -606,6 +747,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc/3.0
+      notes: null
   uncertainty: 韓国の単一施設における後ろ向き研究であり、対象は5 cm以下の膿瘍に限られる。これより大きな膿瘍における治療方針は本出典では示されていない。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)'
@@ -614,12 +761,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/17_ku_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: UR-018
   domain: UR
   subdomain: 尿路感染症
@@ -641,6 +791,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 本カードは膀胱尿管逆流と逆流性腎症を扱った総説に基づく。閉塞など他の機序による慢性腎盂腎炎および成人例の経過については本出典では詳述されておらず、慢性腎盂腎炎に特化した一次資料は本調査では確認できなかった。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)'
@@ -649,12 +805,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/17_ku_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: UR-019
   domain: UR
   subdomain: 淋菌性尿道炎
@@ -676,6 +835,12 @@
     legal_basis: B
     source_class: GOV_US
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 薬剤（セフトリアキソン、ドキシサイクリン）を含むカードである。本カードは米国の推奨であり、日本の性感染症の診断・治療の推奨とは用量・用法が異なる場合がある。両薬剤の国内の承認・保険適用の状況は、本調査では未確認である。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-345 (id: Jlvnl_c)'
@@ -684,7 +849,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -693,6 +858,9 @@
   - date: '2026-10-29'
     by: claude-code
     change: 分野をまたぐ項目：出題基準の番号 Ⅻ-2-B-⑥ を足した（医学各論 Ⅷ-5-D-①（淋菌性尿道炎、a） → 医学各論 Ⅷ-5-D-①（淋菌性尿道炎、a）；医学各論 Ⅻ-2-B-⑥（淋菌感染症、a））。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: UR-020
   domain: UR
   subdomain: 非淋菌性尿道炎
@@ -714,6 +882,12 @@
     legal_basis: B
     source_class: GOV_US
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 薬剤（ドキシサイクリン、アジスロマイシン、レボフロキサシン）を含むカードである。本カードは米国の推奨であり、日本の推奨とは異なる場合がある。各薬剤の国内の承認・保険適用の状況は、本調査では未確認である。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-345 (id: Jlvnl_c)'
@@ -722,7 +896,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -731,6 +905,9 @@
   - date: '2026-10-29'
     by: claude-code
     change: 分野をまたぐ項目：出題基準の番号 Ⅻ-2-A-② を足した（医学各論 Ⅷ-5-D-②（非淋菌性尿道炎、a） → 医学各論 Ⅷ-5-D-②（非淋菌性尿道炎、a）；医学各論 Ⅻ-2-A-②（性器クラミジア感染症、a））。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: UR-021
   domain: UR
   subdomain: 性器ヘルペス
@@ -752,6 +929,12 @@
     legal_basis: B
     source_class: GOV_US
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 薬剤（アシクロビル、ファムシクロビル、バラシクロビル）を含むカードである。本カードは米国の推奨であり、日本の用法・用量とは異なる場合がある。各薬剤の国内の承認・保険適用の状況は、本調査では未確認である。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)'
@@ -760,12 +943,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/17_ku_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: UR-022
   domain: UR
   subdomain: 尖圭コンジローマ
@@ -787,6 +973,12 @@
     legal_basis: B
     source_class: GOV_US
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 薬剤（イミキモド、ポドフィロックス、シネカテキン）を含むカードである。本カードは米国の推奨であり、日本で使用可能な薬剤や適応は異なる場合がある。各薬剤の国内の承認・保険適用の状況は、本調査では未確認である。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)'
@@ -795,12 +987,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/17_ku_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: UR-023
   domain: UR
   subdomain: 重複腎盂尿管
@@ -822,6 +1017,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 数値はトルコの単施設の後方視的検討の本文から読み取ったものであり、受診した小児に限られるため、一般集団での頻度とは異なる。Weigert-Meyerの法則の割合は同論文の総説的記載に基づく。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-429 (id: JlvnmHg)'
@@ -830,12 +1031,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/17_ku_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: UR-024
   domain: UR
   subdomain: 異所性尿管開口
@@ -857,6 +1061,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 1992年の単施設症例集積の抄録で確認した範囲であり、現在の画像診断や術式の実情とは異なる場合がある。出典のライセンス表示は確認できなかった。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-429 (id: JlvnmHg)'
@@ -865,7 +1075,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -874,6 +1084,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-709 の区分の訂正にあわせて provenance.source_class を UNKNOWN から RESTRICTED にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: UR-025
   domain: UR
   subdomain: 膀胱瘤
@@ -895,6 +1108,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 数値は同指針の抄録で確認した米国の疫学であり、日本の頻度や診療実態とは異なる場合がある。膀胱瘤の病期分類や術式の詳細は本文で確認できなかったため、本カードには含めていない。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)'
@@ -903,12 +1122,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/17_ku_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: UR-026
   domain: UR
   subdomain: 単純性腎嚢胞
@@ -930,6 +1152,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: null
+      license_from_crossref: http://www.elsevier.com/tdm/userlicense/1.0/
+      notes: PubMed に DOI の登録なし（PMID なし）
   uncertainty: 数値は2002年の日本の健診集団の抄録で確認した範囲である。出典のライセンス表示は確認できなかった。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)'
@@ -938,7 +1166,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -947,6 +1175,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-711 の区分の訂正にあわせて provenance.source_class を UNKNOWN から RESTRICTED にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: UR-027
   domain: UR
   subdomain: 嚢胞腎
@@ -968,6 +1199,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 薬剤（トルバプタン）を含むカードである。総説では承認の事実のみが述べられており、トルバプタンの国内の承認・保険適用の状況（適応や投与条件を含む）は、本調査では未確認である。有病率は総説に引用された推定値である。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-338 (id: Jlvnl-4)'
@@ -976,12 +1213,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/17_ku_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: UR-028
   domain: UR
   subdomain: 馬蹄腎
@@ -1003,6 +1243,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 頻度と割合は系統的レビューの本文と表から読み取ったもので、原著研究の集計値を含む（二次資料経由）。個々の割合の原典は本カードではたどっていない。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-429 (id: JlvnmHg)'
@@ -1011,12 +1257,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/17_ku_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: UR-029
   domain: UR
   subdomain: 膀胱憩室
@@ -1038,6 +1287,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 数値は抄録で確認した範囲であり、対象は手術適応となった前立腺肥大症の患者に限られるため、膀胱憩室のある一般集団への一般化には注意がいる。先天性憩室は原著で除外されており、本カードは後天性の憩室に関するものである。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)'
@@ -1046,12 +1301,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/17_ku_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: UR-030
   domain: UR
   subdomain: 夜尿症
@@ -1073,6 +1331,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（OPEN、作り手の調査バッチ51 2026-11-12）：Liao J, Zhu L, Xie D, Wang X, Zhou P. Improving the quality of life of children and parents with nocturnal enuresis: the role of health education. Front Pediatr. 2024;12:1464465（CC BY、PMID 39776645、DOI 10.3389/fped.2024.1464465、PMC11703977、新規 SRC 候補）。裏づける部分：候補（CC BY の総説）の全文に、夜尿症の背景として夜間の尿量の増加、膀胱容量の低下、睡眠からの覚醒の障害が関与することが挙げられ、治療ではアラーム療法が第一選択の一つ、デスモプレシンが第一選択薬の一つと明記され、病態の枠組みと第一選択の治療が裏づけられる。有病率は小児で4〜18%の範囲とされ、カードの「5歳で約15%」はその範囲内にある。数値の照合：5歳時点での頻度約15%は候補の範囲（4〜18%）内にあるが、年齢別の逐条の値ではない。一次夜尿症が約80%を占めるという割合と、男児は女児の約2倍多いという比は、候補に明示がなく、その2要素を留保する。留保：候補は出典マスター未登録のため新規 SRC 登録候補。主出典は CC BY-NC-SA 3.0 で現行の RESTRICTED が正しい。PMCID PMC4251068 は補完候補として区分の節に記録する'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: 頻度の数値は総説の本文から読み取ったもので、引用された疫学研究の集計を含む（二次資料経由）。薬物療法の代表薬であるデスモプレシンについて、夜尿症に対する国内の承認・保険適用の状況は、本調査では未確認である。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)'
@@ -1081,7 +1345,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1090,6 +1354,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（OPEN、作り手の調査バッチ51 2026-11-12）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: UR-031
   domain: UR
   subdomain: 過活動膀胱
@@ -1111,6 +1378,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 薬剤（抗ムスカリン薬、β3アドレナリン受容体作動薬、オキシブチニン、オナボツリヌストキシンA）を含むカードである。本カードは米国のガイドラインに基づき、日本で使用可能な薬剤・手技やその適応は異なる場合がある。各薬剤の国内の承認・保険適用の状況は、本調査では未確認である。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)'
@@ -1119,12 +1392,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/17_ku_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: UR-032
   domain: UR
   subdomain: 腹圧性尿失禁
@@ -1146,6 +1422,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions
+      notes: null
   uncertainty: 数値は抄録で確認した短期成績の範囲であり、長期成績と有害事象（膀胱穿孔や排尿障害など）の詳細は本カードには含めていない。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)'
@@ -1154,12 +1436,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/17_ku_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: UR-033
   domain: UR
   subdomain: 腎・尿路損傷
@@ -1181,6 +1466,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 本カードはガイドラインの抄録で確認した原則の範囲であり、損傷の重症度分類ごとの具体的な治療選択や観察期間は本文で確認できなかったため含めていない。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-340 (id: Jlvnl_E)'
@@ -1189,12 +1480,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/17_ku_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: UR-034
   domain: UR
   subdomain: 尿路・性器異物
@@ -1216,6 +1510,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/3.0/
+      notes: null
   uncertainty: 単一の症例報告に基づく記載であり、尿道狭窄5%と成人20例の数値は、同論文の本文中で引用された既報シリーズの値である（二次資料経由）。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)'
@@ -1224,12 +1524,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/17_ku_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: UR-035
   domain: UR
   subdomain: 重複腎盂尿管
@@ -1251,6 +1554,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 出典のEAU小児泌尿器ガイドライン（2026年版）第19章に基づく。同章は重複系の閉塞性病態（尿管瘤と異所開口）を中心に扱い、完全重複と不完全重複の定義そのものや不完全重複に特有の経過は扱っていないため、本カードは尿管瘤や逆流を伴う重複系の評価と管理に限った。本カードでは予防的抗菌薬を系統の記載にとどめ、特定の薬剤名は含まない。
   curriculum:
     kokushi: 医学各論 Ⅷ-10-A-①（重複腎盂尿管、a）
@@ -1286,6 +1595,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 出典のEAU小児泌尿器ガイドライン（2026年版）第19章の異所性尿管の節に基づく。単施設の治療成績ではなくガイドラインの一般論であり、術式の選択は症例ごとの解剖と分腎機能による。本カードに薬剤名は含まれない。
   curriculum:
     kokushi: 医学各論 Ⅷ-10-A-②（異所性尿管開口、a）
@@ -1321,6 +1636,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 出典は英国のガイドラインであり、主張はその推奨本文（§1.6〜§1.8）で確認した範囲である。POP-Q のステージ判定の具体的な測定基準は同ガイドライン本文に明記されておらず含めていない。NICE の権利表示（Notice of rights、OGL の適用範囲を含む）の最終確認は取り込み側に委ねる。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)'
@@ -1356,6 +1677,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 出典は英国のガイドラインであり、主張はその推奨本文（§1.3〜§1.5）で確認した範囲である。個々の術式の国内での実施状況・保険適用の扱いは同ガイドラインでは分からず、本カードには含めていない。同ガイドラインにはデュロキセチンを腹圧性尿失禁の第一選択としない旨の記載があるが、国内では腹圧性尿失禁への適応がないため主張には含めなかった。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)'
@@ -1391,6 +1718,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: AAST グレードごとの解剖学的な定義は出典論文では図（Figure 2）に示されており、本文テキストでは確認できなかったため、グレード別の基準は含めていない。血尿は腎外傷の88〜94%にみられるが損傷グレードの予測にはならないこと、E-FAST は腎外傷に対する感度・特異度が低いことも同ガイドラインに記載がある。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-340 (id: Jlvnl_E)'
@@ -1399,12 +1732,15 @@
     created: '2026-11-01'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-01'
     by: claude-code
     change: 取り込み：raw/64_brushup_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: UR-040
   domain: UR
   subdomain: 膀胱結石、尿道結石
@@ -1426,6 +1762,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 出典は欧州泌尿器科学会（EAU）の膀胱結石ガイドライン（2021年版、2021年3月 limited update）の本文で確認した。感度・特異度や原因の割合は同ガイドラインの記載範囲の数値である。薬剤名は含まない（尿アルカリ化薬の具体名は本カードでは特定しなかった）。既存の UR-004（SRC-694）は成人男性の疫学と関連因子であり、症状・診断・治療の一般論は本出典で補った。同じ出題項目の尿道結石の側面は UR-043（仮）（SRC-9744）が担う。出典内の位置：本文の Prevalence, aetiology and risk factors、Presentation、Diagnostic evaluation、Disease Management の各項。
   curriculum:
     kokushi: 医学各論 Ⅷ-4-A-②（膀胱結石、尿道結石、a）
@@ -1461,6 +1803,12 @@
     legal_basis: B
     source_class: GOV_US
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 薬剤（ドキシサイクリン、アジスロマイシン、モキシフロキサシン、メトロニダゾール）を含むカードである。本カードは米国CDCの性感染症治療ガイドライン2021年版の記載であり、日本の性感染症の診断・治療の推奨とは薬剤選択や用量が異なる場合がある。ドキシサイクリンは国内承認薬で適応症に尿道炎を含み、アジスロマイシンはクラミジア性尿道炎が、メトロニダゾール内服薬はトリコモナス症が、それぞれ適応症に含まれる。一方、モキシフロキサシンは国内承認薬だが、尿道炎・M. genitalium 感染症は適応症に含まれず、本カードに基づく使用は適応外となる。性器クラミジア感染症そのものの臨床像・合併症・日本の位置づけは本カードの対象外とした（第64回の CM-007 が担う範囲）。出典内の位置：Diseases Characterized by Urethritis and Cervicitis の Urethritis、Nongonococcal Urethritis、Persistent or Recurrent Nongonococcal Urethritis の各節。
   curriculum:
     kokushi: 医学各論 Ⅷ-5-D-②（非淋菌性尿道炎、a）
@@ -1469,12 +1817,15 @@
     created: '2026-11-01'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-01'
     by: claude-code
     change: 取り込み：raw/64_brushup_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: UR-042
   domain: UR
   subdomain: 性器ヘルペス
@@ -1496,6 +1847,12 @@
     legal_basis: B
     source_class: GOV_US
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 薬剤（アシクロビル、バラシクロビル）を含むカードである。バラシクロビルは国内で「性器ヘルペスの再発抑制」の承認適応があり（バルトレックス錠500、通常は成人に1回500mgを1日1回経口投与、PMDA の添付文書情報で確認）、CDC の抑制療法の用法の一部は国内適応の範囲内である。一方、アシクロビルの国内適応は単純疱疹、帯状疱疹、造血幹細胞移植における単純ヘルペスウイルス感染症の発症抑制などであり、成人への性器ヘルペス再発抑制の明示的な適応はバラシクロビルにあるため、CDC 記載のアシクロビル抑制療法（400mgを1日2回）と妊娠36週からの抑制療法は国内の承認用法と異なり、適応外使用となる場合がある。ファムシクロビルは CDC の抑制療法の選択肢に挙がるが、性器ヘルペス再発抑制の国内適応を確認していないため主張には含めなかった。出典は米国 CDC の性感染症治療ガイドライン2021年版であり、日本の性感染症ガイドラインにおける位置づけは本カードの範囲外である。初発例の治療レジメンは既存の UR-021 が担う。出典内の位置：Genital Herpes の Diagnosis、再発と抑制療法、Genital Herpes During Pregnancy の各項。
   curriculum:
     kokushi: 医学各論 Ⅷ-5-D-③（性器ヘルペス、a）
@@ -1504,12 +1861,15 @@
     created: '2026-11-01'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-01'
     by: claude-code
     change: 取り込み：raw/64_brushup_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: UR-043
   domain: UR
   subdomain: 膀胱結石、尿道結石
@@ -1531,6 +1891,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: 数値は症例報告と症例集積の系統的レビュー（95例）の集計であり、頻度の解釈には報告バイアスの影響がありうる。同レビューでは膀胱・上部尿路結石の併存割合が抄録（16.8%）と Table 1（33.7%）で異なるため、その数値は主張に含めなかった。薬剤名は含まない。同じ出題項目の膀胱結石の側面は UR-040（仮）（SRC-9743）が担う。出典内の位置：抄録および本文の臨床像・検査・Table 1・治療の各項。
   curriculum:
     kokushi: 医学各論 Ⅷ-4-A-②（膀胱結石、尿道結石、a）
@@ -1539,9 +1905,12 @@
     created: '2026-11-01'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-01'
     by: claude-code
     change: 取り込み：raw/64_brushup_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）

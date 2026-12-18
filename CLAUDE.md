@@ -95,6 +95,13 @@ Claude Code はこのリポジトリで、取り込み・照合・検証・レ�
 
 `verified_sources` は「出典が実在し、書誌が合っている」という意味にとどまる。医学的に正しいことの保証ではない。
 
+- **照合が終わったら、登録側（Claude Code）が status を verified_sources に上げる**（2026-12-18 三原の決定）。作った側（作り手）は自分では上げない。上げる条件は次の3つで、昇格したカードの一覧を `reports/03_promotions_<日付>.md` に残す。
+  1. 識別子（DOI・PMID・PMCID）とライセンスを、API（Crossref・NCBI E-utilities）で `scripts/verify_ids.py` により照合し、食い違い・unresolved がない。
+  2. 主張文の数値が出典の本文と一致することを、作り手の独立検証の記録、または登録側の照合で確かめてある。
+  3. `uncertainty` に「要確認」が残っていない。
+- 識別子のない資料（公的資料・学会資料・法令・教科書など）を出典とするカードは、API で照合できない。これらの扱いは三原の判断を待つ（2026-12-18 時点）。
+- それまでの経緯：最初の4領域（ES・GD・IN・LV）は 2026-10 に Phase 3（API 照合）と内容照合を済ませて昇格させた。それ以降の領域は、納品ごとに作り手の独立検証と受け入れ検査は通したが、Phase 3 を回していなかった（2026-12-18 に判明）。
+
 ---
 
 ## 4. IDの規則
@@ -323,9 +330,10 @@ cleanroom-facts/
 
 - **Crossref**：`https://api.crossref.org/works/{DOI}`
   - 取得するもの：書誌と `license`（URL・開始日・content-version）。
-  - `mailto` パラメータに `CONTACT_EMAIL` を付ける。
+  - `mailto` パラメータに `CONTACT_EMAIL` を付ける。値が空のときは付けない（空の mailto を送ると 403 になる）。
+  - Crossref 以外の DOI（JaLC など）は doi.org で実在を確かめるが、クラウドの作業環境では doi.org への通信が許可されていないため unresolved になる（2026-12-18 時点）。
 - **NCBI**
-  - ID変換：`https://www.ncbi.nlm.nih.gov/pmc/utils/idconv/v1.0/?ids=...&format=json`
+  - ID変換：E-utilities の `esearch`（DOI・PMCID から PMID）と `esummary`（articleids から PMCID）で行う。以前使っていた idconv（www.ncbi.nlm.nih.gov）は作業環境の通信設定で止められているため使わない（2026-12-18）。
   - E-utilities：`esearch`（`{DOI}[doi]` 検索）、`esummary`
   - `tool` と `email` を付ける。APIキーなしは毎秒3回まで、キーありは毎秒10回まで。
 - 応答は `.cache/` にJSONで保存し、同じ問い合わせを繰り返さない。

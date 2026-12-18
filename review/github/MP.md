@@ -1,6 +1,6 @@
 # MP 心筋・心膜疾患、心臓腫瘍、外傷 の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-16
+[← 一覧に戻る](README.md)　更新：2026-12-18
 
 全 44 件のうち、監修済み 0 件。
 
@@ -256,23 +256,23 @@
 - 出題基準：医学各論 Ⅴ-6-A-①（ウイルス性心筋炎、a）；医学各論 Ⅴ-6-D-①（急性心膜炎、a）　コアカリ：PS-02-06-05 (id: JkxnuQw)；TBL-01-00-180 (id: JlvnluY)；TBL-01-00-182 (id: Jlvnluk)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20MP-021&card_id=MP-021&version=da8f2c74e5)　（版 `da8f2c74e5`）
 
-### MP-022　下書き（出典の照合前）
+### MP-022　出典照合済み・監修待ち
 
 > 日本の全国調査（2002年報告）では、経皮的心肺補助（PCPS）で治療した劇症型心筋炎52人のうち30人（57.7%）が救命されて社会復帰し、平均962日の追跡で再入院は10%、死亡は10%だった。
 
 - 条件：region: 日本／period: 2002年の報告
 - 不確実性：現在の補助循環（IMPELLA など）を含む治療成績とは異なる可能性がある。2023年改訂版の心筋炎ガイドラインの本文は取得できず未確認
-- 出典：Aoyama N, Izumi T, Hiramori K, et al. National Survey of Fulminant Myocarditis in Japan: Therapeutic Guidelines and Long-Term Prognosis of Using Percutaneous Cardiopulmonary Support for Fulminant Myocarditis. Circ J 2002;66:133-144　[DOI 10.1253/circj.66.133](https://doi.org/10.1253/circj.66.133)（区分 RESTRICTED）
+- 出典：Aoyama N, Izumi T, Hiramori K, et al. National Survey of Fulminant Myocarditis in Japan: Therapeutic Guidelines and Long-Term Prognosis of Using Percutaneous Cardiopulmonary Support for Fulminant Myocarditis. Circ J 2002;66:133-144　[DOI 10.1253/circj.66.133](https://doi.org/10.1253/circj.66.133)　[PMID 11999637](https://pubmed.ncbi.nlm.nih.gov/11999637/)（区分 RESTRICTED）
 - 出題基準：医学各論 Ⅴ-6-A-①（ウイルス性心筋炎、a）　コアカリ：PS-02-06-05 (id: JkxnuQw)；TBL-01-00-180 (id: JlvnluY)；PS-02-06-04 (id: JkxnuQs)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20MP-022&card_id=MP-022&version=0b17b5e5c5)　（版 `0b17b5e5c5`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20MP-022&card_id=MP-022&version=77ac0e43e4)　（版 `77ac0e43e4`）
 
-**[ここまでの 2 件（MP-021〜MP-022）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20MP-021%E3%80%9CMP-022&cards=MP-021%20da8f2c74e5%0AMP-022%200b17b5e5c5)**
+**[ここまでの 2 件（MP-021〜MP-022）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20MP-021%E3%80%9CMP-022&cards=MP-021%20da8f2c74e5%0AMP-022%2077ac0e43e4)**
 
 ---
 
 ## 急性心膜炎
 
-### MP-023　下書き（出典の照合前）
+### MP-023　出典照合済み・監修待ち
 
 > 急性心膜炎は、心膜炎に特徴的な胸痛、心膜摩擦音、広範な ST 上昇または PR 低下、心膜液貯留の4つのうち2つ以上で診断する。CRP・赤沈・白血球などの炎症所見や、CT・MRI での心膜の炎症所見が診断を支持する。
 
@@ -283,7 +283,7 @@
 - 出題基準：医学各論 Ⅴ-6-D-①（急性心膜炎、a）　コアカリ：PS-02-06-05 (id: JkxnuQw)；TBL-01-00-182 (id: Jlvnluk)；TBL-02-05-021 (id: JlAKpfI)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20MP-023&card_id=MP-023&version=dab520def0)　（版 `dab520def0`）
 
-### MP-024　下書き（出典の照合前）
+### MP-024　出典照合済み・監修待ち
 
 > 急性心膜炎の初期治療は、アスピリンか NSAIDs にコルヒチンを加える（コルヒチンの併用は推奨クラスI、エビデンスレベルA）。コルヒチンは体重70 kg未満では0.5 mgを1日1回、70 kg以上では1日2回とし、3か月続ける。副腎皮質ステロイドは第一選択にしない（クラスIII、C）。38℃超の発熱、亜急性の発症、大量の心膜液、心タンポナーデ、1週間以上のアスピリン・NSAIDs に反応しないことは予後不良の主要因子で、入院を考える。
 
@@ -300,7 +300,7 @@
 
 ## 心タンポナーデ
 
-### MP-025　下書き（出典の照合前）
+### MP-025　出典照合済み・監修待ち
 
 > 心膜液の量・分布・循環への影響はまず心エコーで評価する。心タンポナーデでは、心エコーか透視で誘導した緊急の心膜穿刺、または外科的ドレナージ（化膿性心膜炎や出血の場合）を行う。内科治療に反応しない症状のある中等量〜大量の心膜液や、細菌性・腫瘍性が疑われる心膜液も心膜穿刺の対象となる。
 
@@ -310,7 +310,7 @@
 - 出題基準：医学各論 Ⅴ-6-E（心タンポナーデ、a）；医学各論 Ⅴ-6-D-②（心囊液貯留、a）　コアカリ：PS-02-06-05 (id: JkxnuQw)；TBL-01-00-184 (id: Jlvnluw)；TBL-02-05-027 (id: JlAKpf4)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20MP-025&card_id=MP-025&version=6fbc66e4a4)　（版 `6fbc66e4a4`）
 
-### MP-044　下書き（出典の照合前）
+### MP-044　出典照合済み・監修待ち
 
 > 同ガイドライン（2025年版）によれば、心タンポナーデは心囊液貯留が心臓の拡張期充満を妨げて心拍出量が低下した状態で、診断は示唆的な病歴・症状・徴候に基づく臨床診断に心エコーによる確認を組み合わせて行う。身体所見では頻脈、低血圧（収縮期血圧90 mmHg 未満。亜急性・慢性では低下が軽いこともある）、頸静脈圧の上昇を伴う怒張、吸気時の収縮期血圧低下が10 mmHg 以上の奇脈、心音の減弱がみられる。低血圧・頸静脈怒張・心音減弱の Beck の三徴は、外傷や心筋・大動脈破裂による急性の心囊内出血（外科的タンポナーデ）で同定されたもので、緩徐に貯留する内科的タンポナーデでは欠けることがある。心電図では頻脈のほか QRS 低電位と電気的交互脈がみられる。心エコー所見としては、大きな貯留と心臓の揺れ（swinging heart）、右房の虚脱（持続時間が心周期の0.34を超える場合は特異度が高い）、右室の拡張期虚脱、僧帽弁 E 波速度の呼吸性変動25〜30%超と三尖弁 E 波速度の呼吸性変動40〜60%超、下大静脈の拡張（20 mm 超）と呼吸性変動の減弱（径の減少が50%未満）が挙げられる。心膜は硬く伸展性に乏しいため、急速な貯留では200〜300 mL でタンポナーデに至り、緩徐な貯留では1〜2 L に達することもある。
 
@@ -326,7 +326,7 @@
 
 ## 収縮性心膜炎
 
-### MP-026　下書き（出典の照合前）
+### MP-026　出典照合済み・監修待ち
 
 > 収縮性心膜炎になるリスクは原因によって異なり、ウイルス性・特発性では低く、細菌性（とくに化膿性）では高い。右心不全の徴候と心エコーでの拡張期の充満障害から診断し、CT・MRI は二次的な検査、非侵襲的検査で決まらなければ心臓カテーテル検査を行う。3〜6か月を超えて続く慢性の収縮には心膜切除術が基本で、炎症に伴う一過性の収縮は内科治療で改善することがある。
 
@@ -343,7 +343,7 @@
 
 ## たこつぼ心筋症
 
-### MP-027　下書き（出典の照合前）
+### MP-027　出典照合済み・監修待ち
 
 > 欧米26施設の登録研究（1,750人）では、たこつぼ症候群の89.8%が女性で、平均年齢は66.8歳だった。身体的な誘因（36.0%）が精神的な誘因（27.7%）より多く、28.5%は誘因がなかった。神経・精神疾患の合併は55.8%で、年齢・性別をそろえた急性冠症候群（25.7%）より多かった。
 
@@ -351,63 +351,63 @@
 - 鑑別・補足：急性冠症候群
 - よくある誤解：たこつぼ症候群の誘因はほとんどが精神的ストレスである
 - 不確実性：ライセンスは未確認
-- 出典：Templin C, Ghadri JR, Diekmann J, et al. Clinical Features and Outcomes of Takotsubo (Stress) Cardiomyopathy. N Engl J Med 2015;373:929-938　[DOI 10.1056/NEJMoa1406761](https://doi.org/10.1056/NEJMoa1406761)（区分 RESTRICTED）
+- 出典：Templin C, Ghadri JR, Diekmann J, et al. Clinical Features and Outcomes of Takotsubo (Stress) Cardiomyopathy. N Engl J Med 2015;373:929-938　[DOI 10.1056/NEJMoa1406761](https://doi.org/10.1056/NEJMoa1406761)　[PMID 26332547](https://pubmed.ncbi.nlm.nih.gov/26332547/)（区分 RESTRICTED）
 - 出題基準：医学各論 Ⅴ-6-H-①（たこつぼ心筋症、b）　コアカリ：PS-02-06-05 (id: JkxnuQw)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20MP-027&card_id=MP-027&version=bc675b4058)　（版 `bc675b4058`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20MP-027&card_id=MP-027&version=29e4dce1d6)　（版 `29e4dce1d6`）
 
-### MP-028　下書き（出典の照合前）
+### MP-028　出典照合済み・監修待ち
 
 > 同じ登録研究で、たこつぼ症候群の入院時の LVEF は平均40.7%と急性冠症候群（51.5%）より低く、院内のショックと死亡の頻度は急性冠症候群と差がなかった。長期には主要心脳血管イベントが1人年あたり9.9%、死亡が1人年あたり5.6%で起きた。身体的な誘因、急性の神経・精神疾患、高いトロポニン値、入院時の低い駆出率が院内合併症の予測因子だった。
 
 - 条件：population: InterTAK 登録／region: 欧州・米国
 - よくある誤解：たこつぼ症候群は予後のよい良性の病態である
 - 不確実性：ライセンスは未確認
-- 出典：Templin C, Ghadri JR, Diekmann J, et al. Clinical Features and Outcomes of Takotsubo (Stress) Cardiomyopathy. N Engl J Med 2015;373:929-938　[DOI 10.1056/NEJMoa1406761](https://doi.org/10.1056/NEJMoa1406761)（区分 RESTRICTED）
+- 出典：Templin C, Ghadri JR, Diekmann J, et al. Clinical Features and Outcomes of Takotsubo (Stress) Cardiomyopathy. N Engl J Med 2015;373:929-938　[DOI 10.1056/NEJMoa1406761](https://doi.org/10.1056/NEJMoa1406761)　[PMID 26332547](https://pubmed.ncbi.nlm.nih.gov/26332547/)（区分 RESTRICTED）
 - 出題基準：医学各論 Ⅴ-6-H-①（たこつぼ心筋症、b）　コアカリ：PS-02-06-05 (id: JkxnuQw)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20MP-028&card_id=MP-028&version=fbdae0344c)　（版 `fbdae0344c`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20MP-028&card_id=MP-028&version=3654aa340f)　（版 `3654aa340f`）
 
-**[ここまでの 2 件（MP-027〜MP-028）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20MP-027%E3%80%9CMP-028&cards=MP-027%20bc675b4058%0AMP-028%20fbdae0344c)**
+**[ここまでの 2 件（MP-027〜MP-028）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20MP-027%E3%80%9CMP-028&cards=MP-027%2029e4dce1d6%0AMP-028%203654aa340f)**
 
 ---
 
 ## 心臓震盪
 
-### MP-029　下書き（出典の照合前）
+### MP-029　出典照合済み・監修待ち
 
 > 心臓震盪は、前胸部への鈍的な打撃で心室細動（または心室頻拍）が起こる病態である。動物実験では、T波の上行脚の約15ミリ秒（心周期の約1%）の間に衝撃が加わったときだけ心室細動が起きた。米国の登録（2012年7月までに216例）では95%が男性、平均年齢15歳で、野球が51%を占め、多くはボールなどの硬い投射物によるものだった。
 
 - 条件：region: 米国（登録研究）
 - よくある誤解：心臓震盪は胸部に強い外傷や骨折があるときに起こる
 - 不確実性：総説の記載で、元の登録研究・動物実験の論文は未確認（二次資料経由）。ライセンスの種類は未確認
-- 出典：Peng T, Trollinger Derry L, Yogeswaran V, et al. Commotio Cordis in 2023. Sports Med 2023;53:1527-1536　[DOI 10.1007/s40279-023-01873-6](https://doi.org/10.1007/s40279-023-01873-6)（区分 OPEN）
+- 出典：Peng T, Trollinger Derry L, Yogeswaran V, et al. Commotio Cordis in 2023. Sports Med 2023;53:1527-1536　[DOI 10.1007/s40279-023-01873-6](https://doi.org/10.1007/s40279-023-01873-6)　[PMID 37382827](https://pubmed.ncbi.nlm.nih.gov/37382827/)（区分 OPEN）
 - 出題基準：医学各論 Ⅴ-6-H-②（心臓震盪、b）；医学各論 Ⅴ-1-B-③（心室細動、a）　コアカリ：PS-02-06-05 (id: JkxnuQw)；TBL-01-00-171 (id: JlvnltA)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20MP-029&card_id=MP-029&version=35fcc10c37)　（版 `35fcc10c37`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20MP-029&card_id=MP-029&version=3b34c7f10f)　（版 `3b34c7f10f`）
 
-### MP-030　下書き（出典の照合前）
+### MP-030　出典照合済み・監修待ち
 
 > 心臓震盪の生存率は初期の報告では10〜15%だったが、2013年の米国登録の更新では58%に上がった。倒れてから蘇生開始までが3分未満なら生存40%、3分を超えると5%で、ただちに心肺蘇生と AED による除細動を行うことが救命の鍵である。
 
 - 条件：region: 米国（登録研究）
 - 不確実性：総説の記載で、元の登録研究の論文は未確認（二次資料経由）
-- 出典：Peng T, Trollinger Derry L, Yogeswaran V, et al. Commotio Cordis in 2023. Sports Med 2023;53:1527-1536　[DOI 10.1007/s40279-023-01873-6](https://doi.org/10.1007/s40279-023-01873-6)（区分 OPEN）
+- 出典：Peng T, Trollinger Derry L, Yogeswaran V, et al. Commotio Cordis in 2023. Sports Med 2023;53:1527-1536　[DOI 10.1007/s40279-023-01873-6](https://doi.org/10.1007/s40279-023-01873-6)　[PMID 37382827](https://pubmed.ncbi.nlm.nih.gov/37382827/)（区分 OPEN）
 - 出題基準：医学各論 Ⅴ-6-H-②（心臓震盪、b）；医学各論 Ⅴ-1-B-③（心室細動、a）　コアカリ：PS-02-06-05 (id: JkxnuQw)；TBL-01-00-171 (id: JlvnltA)；TBL-02-05-032 (id: JlAKpgM)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20MP-030&card_id=MP-030&version=eb8e240fbb)　（版 `eb8e240fbb`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20MP-030&card_id=MP-030&version=4200930087)　（版 `4200930087`）
 
-**[ここまでの 2 件（MP-029〜MP-030）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20MP-029%E3%80%9CMP-030&cards=MP-029%2035fcc10c37%0AMP-030%20eb8e240fbb)**
+**[ここまでの 2 件（MP-029〜MP-030）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20MP-029%E3%80%9CMP-030&cards=MP-029%203b34c7f10f%0AMP-030%204200930087)**
 
 ---
 
 ## 粘液腫
 
-### MP-031　下書き（出典の照合前）
+### MP-031　出典照合済み・監修待ち
 
 > 心臓粘液腫の手術例80人の単施設研究（2010〜2021年）では、67.5%が女性、平均年齢は46.3歳で、腫瘍の83.75%が左房、13.75%が右房にあった。症状は息切れが86.25%と最も多く、脳卒中が6.25%にみられた。再発は11.25%、術後30日死亡は3.75%だった。
 
 - 条件：population: 1施設の手術例／region: 単施設（国名は本文で未確認）
 - 不確実性：単施設の後ろ向き研究で、頻度は集団によって異なる
-- 出典：Alhasso AA, Ahmed OF, Mohammed-Saeed DH, et al. Operative management and outcomes in patients with myxomas: A single-center experience. Front Surg 2023;10:1084447　[DOI 10.3389/fsurg.2023.1084447](https://doi.org/10.3389/fsurg.2023.1084447)（区分 OPEN）
+- 出典：Alhasso AA, Ahmed OF, Mohammed-Saeed DH, et al. Operative management and outcomes in patients with myxomas: A single-center experience. Front Surg 2023;10:1084447　[DOI 10.3389/fsurg.2023.1084447](https://doi.org/10.3389/fsurg.2023.1084447)　[PMID 37151857](https://pubmed.ncbi.nlm.nih.gov/37151857/)（区分 OPEN）
 - 出題基準：医学各論 Ⅴ-6-F-①（粘液腫、c）　コアカリ：PS-02-06-05 (id: JkxnuQw)；TBL-01-00-642 (id: JlvnmcA)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20MP-031&card_id=MP-031&version=2f1945ef58)　（版 `2f1945ef58`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20MP-031&card_id=MP-031&version=7764704f18)　（版 `7764704f18`）
 
 ### MP-032　下書き（出典の照合前）
 
@@ -418,21 +418,21 @@
 - 出題基準：医学各論 Ⅴ-6-F-①（粘液腫、c）　コアカリ：PS-02-06-05 (id: JkxnuQw)；TBL-01-00-642 (id: JlvnmcA)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20MP-032&card_id=MP-032&version=8d64746fa1)　（版 `8d64746fa1`）
 
-**[ここまでの 2 件（MP-031〜MP-032）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20MP-031%E3%80%9CMP-032&cards=MP-031%202f1945ef58%0AMP-032%208d64746fa1)**
+**[ここまでの 2 件（MP-031〜MP-032）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20MP-031%E3%80%9CMP-032&cards=MP-031%207764704f18%0AMP-032%208d64746fa1)**
 
 ---
 
 ## 虚血性心筋症
 
-### MP-033　下書き（出典の照合前）
+### MP-033　出典照合済み・監修待ち
 
 > 虚血性心筋症は、慢性の冠動脈疾患（多くは心筋梗塞の既往）による心筋障害を背景に左室拡大と収縮機能低下を来した状態であり、特発性拡張型心筋症との鑑別には冠動脈造影などによる冠動脈疾患の確認が要る。
 
 - 条件：region: 日本／対象: 成人
 - 不確実性：「虚血性心筋症」の定義は文献により範囲が異なり、本カードは日本の心筋症診療ガイドライン（2018年改訂版）の定義に寄せた。出典の PMID は確認できなかったため null とした。
-- 出典：日本循環器学会・日本心不全学会. 心筋症診療ガイドライン（2018年改訂版）英語版. Circ J. 2021;85(9):1590-1689　[DOI 10.1253/circj.CJ-20-0910](https://doi.org/10.1253/circj.CJ-20-0910)（区分 RESTRICTED）
+- 出典：日本循環器学会・日本心不全学会. 心筋症診療ガイドライン（2018年改訂版）英語版. Circ J. 2021;85(9):1590-1689　[DOI 10.1253/circj.CJ-20-0910](https://doi.org/10.1253/circj.CJ-20-0910)　[PMID 34305070](https://pubmed.ncbi.nlm.nih.gov/34305070/)（区分 RESTRICTED）
 - 出題基準：医学各論 Ⅴ-6-C-④（虚血性心筋症、b）　コアカリ：PS-02-06-05 (id: JkxnuQw)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20MP-033&card_id=MP-033&version=2ff6089f86)　（版 `2ff6089f86`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20MP-033&card_id=MP-033&version=882188f589)　（版 `882188f589`）
 
 ### MP-034　下書き（出典の照合前）
 
@@ -444,7 +444,7 @@
 - 出題基準：医学各論 Ⅴ-6-C-④（虚血性心筋症、b）　コアカリ：PS-02-06-05 (id: JkxnuQw)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20MP-034&card_id=MP-034&version=bb2b65639e)　（版 `bb2b65639e`）
 
-### MP-035　下書き（出典の照合前）
+### MP-035　出典照合済み・監修待ち
 
 > 重症の虚血性左室機能低下（左室駆出率35%以下）に対し、PCI に至適薬物療法を併用しても、至適薬物療法単独と比べて死亡と心不全入院に差はなかった（REVIVED-BCIS2試験）。
 
@@ -454,13 +454,13 @@
 - 出題基準：医学各論 Ⅴ-6-C-④（虚血性心筋症、b）　コアカリ：PS-02-06-05 (id: JkxnuQw)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20MP-035&card_id=MP-035&version=86ce64a565)　（版 `86ce64a565`）
 
-**[ここまでの 3 件（MP-033〜MP-035）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20MP-033%E3%80%9CMP-035&cards=MP-033%202ff6089f86%0AMP-034%20bb2b65639e%0AMP-035%2086ce64a565)**
+**[ここまでの 3 件（MP-033〜MP-035）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20MP-033%E3%80%9CMP-035&cards=MP-033%20882188f589%0AMP-034%20bb2b65639e%0AMP-035%2086ce64a565)**
 
 ---
 
 ## 転移性腫瘍
 
-### MP-036　下書き（出典の照合前）
+### MP-036　出典照合済み・監修待ち
 
 > 心臓への転移は剖検例の2.3〜18.3%にみられ、原発性心腫瘍（剖検例の0.001〜0.28%）よりはるかに多い。転移が多い原発には悪性黒色腫や縦隔腫瘍が含まれる。
 
@@ -470,7 +470,7 @@
 - 出題基準：医学各論 Ⅴ-6-F-②（転移性腫瘍、c）　コアカリ：PS-02-06-05 (id: JkxnuQw)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20MP-036&card_id=MP-036&version=f435ec2da1)　（版 `f435ec2da1`）
 
-### MP-037　下書き（出典の照合前）
+### MP-037　出典照合済み・監修待ち
 
 > 心臓転移は原発性心腫瘍の20〜40倍多いとされ、多くは無症状で剖検時に発見される。症状が現れる場合は、心膜転移による心嚢液貯留・心タンポナーデや、心筋転移による不整脈・心不全の形をとる。
 
@@ -486,7 +486,7 @@
 
 ## 心臓外傷
 
-### MP-038　下書き（出典の照合前）
+### MP-038　出典照合済み・監修待ち
 
 > 鈍的心臓損傷が疑われる患者では入院時に心電図を記録し、心電図とトロポニンIがともに正常であれば鈍的心臓損傷は実質的に除外できる。
 
@@ -496,7 +496,7 @@
 - 出題基準：医学各論 Ⅴ-6-G-①（心臓外傷、c）　コアカリ：PS-02-06-05 (id: JkxnuQw)；PS-03-05-12 (id: Jkxir3g)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20MP-038&card_id=MP-038&version=75b41aa98d)　（版 `75b41aa98d`）
 
-### MP-039　下書き（出典の照合前）
+### MP-039　出典照合済み・監修待ち
 
 > 鈍的外傷後に新たな心電図異常（伝導障害・不整脈・ST変化）がみられる場合は、持続心電図モニタリング下の入院観察が推奨される。胸骨骨折があること自体は鈍的心臓損傷の予測因子にならない。
 
@@ -506,7 +506,7 @@
 - 出題基準：医学各論 Ⅴ-6-G-①（心臓外傷、c）　コアカリ：PS-02-06-05 (id: JkxnuQw)；PS-03-05-12 (id: Jkxir3g)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20MP-039&card_id=MP-039&version=dfede8a6d6)　（版 `dfede8a6d6`）
 
-### MP-040　下書き（出典の照合前）
+### MP-040　出典照合済み・監修待ち
 
 > 穿通性心臓外傷はまれだが致死的な外傷で、民間では銃創と刺創が主な原因であり、医療行為に伴うものもある。いずれの心腔の損傷でも、心膜腔への出血が急速に心タンポナーデを来たして死因になりうる一方、心膜が血液を封じ込めれば病院到着まで生存しうる。臨床像はタンポナーデによる血行動態の不安定が中心で、Beck の三徴（心音減弱、頸静脈怒張、低血圧）がそろうのはタンポナーデ例の約10%にとどまる。初期診断の標準は心エコーで心囊液（心囊内出血）を確認することであり、精度は96〜97%、感度と特異度はほぼ100%と報告される。心エコーが使えない場合は剣状突起下心膜開窓や心囊穿刺が選択肢になるが、時間を要する。
 
@@ -516,7 +516,7 @@
 - 出題基準：医学各論 Ⅴ-6-G-①（心臓外傷、c）　コアカリ：PS-02-06-05 (id: JkxnuQw)；PS-03-05-12 (id: Jkxir3g)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20MP-040&card_id=MP-040&version=59ef67bccd)　（版 `59ef67bccd`）
 
-### MP-041　下書き（出典の照合前）
+### MP-041　出典照合済み・監修待ち
 
 > EAST の診療ガイドラインは、重症外傷後に脈拍を触れない患者への救急室開胸について、GRADE に基づく推奨を示している。穿通性胸部外傷後に脈拍を触れず生命徴候がある患者では救急室開胸を強く推奨し、生命徴候がない場合も条件付きで推奨する。根拠となった集積（救急室開胸10,238例）では、穿通性胸部外傷で生命徴候があった群の生存率は21.3%、なかった群では8.3%だった。鈍的外傷後に脈拍を触れず生命徴候もない患者では、救急室開胸を条件付きで推奨しないとされる。
 
@@ -526,7 +526,7 @@
 - 出題基準：医学各論 Ⅴ-6-G-①（心臓外傷、c）　コアカリ：PS-02-06-05 (id: JkxnuQw)；PS-03-05-12 (id: Jkxir3g)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20MP-041&card_id=MP-041&version=74409737d5)　（版 `74409737d5`）
 
-### MP-042　下書き（出典の照合前）
+### MP-042　出典照合済み・監修待ち
 
 > 穿通性心臓外傷の修復では、まず指による圧迫で出血を抑え、複数の裂傷には皮膚ステープルによる一時的な止血も使われる。大きな欠損には、Foley カテーテルのバルーンを心腔内で膨らませて壁に押し当て、内側から閉塞する方法があるが、牽引が強すぎると裂傷が拡大するため注意を要する。心室の修復はプレジェット付き水平マットレス縫合が基本であり、心房の欠損は血管鉗子で把持して連続縫合で閉じる。冠動脈に近い損傷にはステープルは使えず、冠動脈損傷と心筋虚血の評価が要る。
 
@@ -542,7 +542,7 @@
 
 ## 心囊液貯留
 
-### MP-043　下書き（出典の照合前）
+### MP-043　出典照合済み・監修待ち
 
 > 欧州心臓病学会の心筋炎・心膜炎ガイドライン（2025年版）によれば、正常の心膜液は10〜50 mL で、心エコー上の拡張末期の無エコー域の最大幅で中等量を10〜20 mm、大量を20 mm 超とする。先進国における中等量〜大量の心囊液貯留の原因の内訳は、特発性が最大50%、悪性腫瘍が10〜32%、感染症が15〜30%、医原性が15〜20%、結合組織病が5〜15%で、結核が流行する地域では結核が60%超を占める。甲状腺機能低下症などの内科疾患に伴うものも多く、最大60%が既知・未知の内科疾患と関連する。貯留の相当部分は無症候で偶然に発見される。治療は原因への対応が基本で、心膜の炎症所見（CRP 上昇や画像上の炎症）がない場合の抗炎症治療は推奨されない。無症候で心膜炎を伴わない慢性の特発性大量貯留は保存的に経過をみることができ（タンポナーデの発症は年2.2%）、症状の出現や心エコーでの血行動態への影響が現れた場合にドレナージを行う。中等量以上の無症候の貯留は6か月ごとの経過観察が勧められ、軽度の無症候性特発性貯留は原則として特別な経過観察を要しない。予後は主として原因に依存する。
 

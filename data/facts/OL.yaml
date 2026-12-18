@@ -19,6 +19,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-1653（認知症疾患診療ガイドライン2017）でも、BPSDへの対応として非薬物療法を優先する方向性が示されている
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 版の確認結果：依頼文の指定は2017年版だったが、2026年5月に『認知症疾患診療ガイドライン2026』（日本神経学会監修、医学書院、B5判440頁）が刊行されているため、現行版として2026年版を主出典とした。BPSDを背景要因から評価し非薬物療法・生活支援を重視する方向性は、2017年版の記載と2026年版に関する公開資料で確認したが、2026年版の書籍本文における推奨文の逐語的な確認は未了である（未解決事項にも記載）。認知症の診断・薬物治療そのものは医学カードを参照し、本カードは作業療法の非薬物的介入に限る。
   curriculum:
     kokushi: OT国試R6 専門分野 作業療法治療学 疾患、障害
@@ -48,12 +54,18 @@
     source: 'Gitlin LN, Winter L, Dennis MP, Hodgson N, Hauck WW. A biobehavioral home-based intervention and the well-being of patients with dementia and their caregivers: the COPE randomized trial. JAMA. 2010;304(9):983-991'
     doi: 10.1001/jama.2010.1253
     pmid: '20810376'
-    pmcid: null
+    pmcid: PMC4091681
     url: null
     source_license: JAMA（American Medical Association、CC表示なし）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 出典内の位置：抄録（2群無作為化比較試験。2006年3月〜2008年6月にペンシルベニア州で登録、主要評価は4か月時点）。介入の実施者は抄録では health professionals とされ、作業療法士を含む実施体制の詳細は論文本文での確認が要る（未解決事項にも記載）。ライセンスは Crossref の登録情報（CC等のオープンライセンスの登録なし）で確認した（2026-12-06）。
   curriculum:
     kokushi: OT国試R6 専門分野 作業療法治療学 背景因子等
@@ -62,12 +74,18 @@
     created: '2026-12-06'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/OT1_occupational_therapy.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC4091681 に設定（DOI 10.1001/jama.2010.1253 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: OL-003
   domain: OL
   subdomain: 介護予防と短期集中予防サービス
@@ -89,6 +107,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 出典内の位置：序章「介護予防マニュアルについて」（介護予防の定義と介護予防が目指すもの、第4版が短期集中予防サービス（サービスC）を中心に据えたこと、通所型サービスCの実施イメージとして最低週1回の支援・3〜6か月程度の短期集中とプログラム例）。介護予防の定義の趣旨は看護の AG-004 と同じ出典に基づくが、本カードは短期集中予防サービスの実施の枠組みに焦点を置いたものである。各領域別プログラムの具体的な実施方法は本カードでは扱っていない。
   curriculum:
     kokushi: OT国試R6 専門分野 作業療法治療学 保健、予防
@@ -124,6 +148,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-6843（O'Philbin ら 2018。回想法の Cochrane レビュー（22研究・1,972人）の要約論文で、効果が小さく形態・場面で異なることを確認した）、SRC-6844（van der Steen ら 2018。音楽を用いた介入の Cochrane レビュー（22研究）で、抑うつ症状と全体的な行動の問題への効果と、認知・興奮への効果の乏しさ、根拠の質の範囲を確認した）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 3点の構成：認知症疾患診療ガイドライン2026（SRC-6043、既存登録）、回想法の系統的レビュー（SRC-6843）、音楽療法の系統的レビュー（SRC-6844）の3点。ガイドライン2026の非薬物療法の概説（回想法・音楽療法の定義と報告されている効果）は、同ガイドラインを引用した公開の解説資料で該当頁（p.67-68 付近）の記載を確認したが、書籍本文の逐語照合は未了である（OL-001 と同じ事情で、未解決事項にも記載）。効果の主張は、ガイドラインの「報告されている」という記載の範囲と、2件の Cochrane レビューの結論の範囲に限った。BPSD への非薬物療法優先の総論は OL-001 を参照する。
   curriculum:
     kokushi: OT国試R6 専門分野 IV 作業療法治療学 7 疾患、障害
@@ -159,6 +189,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-6845（WHO ガイドライン 2019。身体活動について、正常認知の成人への強い推奨と MCI の成人への条件付き推奨（根拠の質は低い）、認知訓練と地中海式に近い食事の位置づけを、推奨一覧の本文で確認した）、SRC-6846（Ngandu ら 2015、FINGER 試験。多因子介入による認知機能の維持・改善の示唆を確認した）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 3点の構成：認知症疾患診療ガイドライン2026（SRC-6043、既存登録）、WHO ガイドライン（SRC-6845）、多因子介入の無作為化比較試験（SRC-6846）の3点。ガイドライン2026の MCI に関する記載は、同ガイドラインを引用した公開の解説資料で該当頁（p.139-156 付近）の記載を確認したが、書籍本文の逐語照合は未了である（未解決事項にも記載）。FINGER の対象は認知症リスクを持つ高齢者一般であり、MCI と診断された人に限った試験ではないため、多因子介入の裏づけの位置づけにとどめた。具体的な運動量などの数値は、資料間で条件が異なるため3点で一致を確認できず、本カードには書いていない。認知症そのものの診断・治療は医学カードを、介護予防の枠組みは OL-003 を参照する。
   curriculum:
     kokushi: OT国試R6 専門分野 IV 作業療法治療学 7 疾患、障害
@@ -194,6 +230,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-6044（Gitlin et al. 2010、COPE の無作為化比較試験。237組を割付、4か月時点で介護者のウェルビーイングが改善。OL-002 の主出典）、SRC-7670（Stark et al. 2017、住環境の改修の系統的レビューで、認知症の介護の改善に中程度の根拠があること）、SRC-7671（認知症施策推進大綱。医療・ケア・介護サービス・介護者への支援の柱に、認知症の人の介護者の負担軽減の推進が含まれること）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.bmj.org/licenses/tdm/1.0/terms-and-conditions.html
+      notes: null
   uncertainty: 出典内の位置：主出典の抄録（135組、5週10回、本人の機能と介護者の力量感（sense of competence）の改善、3か月時点でも有意）。3点の構成は、地域作業療法の無作為化比較試験（SRC-7667）、COPE の無作為化比較試験（SRC-6044）、住環境改修の系統的レビュー（SRC-7670）の3点に、国の施策文書（SRC-7671）を加えた。認知症疾患診療ガイドライン2026（既存登録 SRC-6043）は書籍で、介護者支援の記載を本文で逐語確認できなかったため点に数えず、本カードの出典にも使っていない。いずれの試験も海外で実施されたもので、日本の介護保険の場での実施形態は異なる。認知症そのものの診断・治療は医学カードを、本人の活動への介入は OL-001・OL-002 を参照する。
   curriculum:
     kokushi: OT国試R6 専門分野 IV 作業療法治療学 5 背景因子等
@@ -202,12 +244,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/OT3_occupational_therapy.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: OL-008
   domain: OL
   subdomain: 高齢者の転倒予防への作業療法の関わり
@@ -229,6 +274,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-7669（Gillespie et al. 2012、転倒予防のコクランレビュー。住まいの安全の評価と改修で発生率比0.81・リスク比0.88、作業療法士が行う場合により有効）、SRC-7670（Stark et al. 2017、住環境の改修の系統的レビュー。住環境の改修を含む単独・多要素の介入が転倒の発生率とリスクを減らす強い根拠）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 出典内の位置：主出典の抄録（22研究・8,463人。自宅の危険低減は12研究・5,293人で発生率比0.74［95パーセント信頼区間0.61〜0.91、中程度の確実性］、高リスクに絞った9研究・1,513人で発生率比0.62［0.56〜0.70、高い確実性］、リスクで選んでいない6研究・3,780人では発生率比1.05で減少の根拠なし）。3点の構成は、環境介入のレビュー（SRC-7668）、転倒予防のレビュー（SRC-7669）、住環境改修のレビュー（SRC-7670）の3点で、いずれも本文（抄録・全文）を読んで確かめた。効果は対象を転倒リスクで選んだ場合に限られることを主張文に含めた。運動による転倒予防そのものは理学療法の DP-009 等が扱い、本カードは住環境と生活行為の行い方の側に限る。退院前訪問指導の制度は OI-007 を参照する。
   curriculum:
     kokushi: OT国試R6 専門分野 IV 作業療法治療学 8 保健、予防
@@ -237,9 +288,12 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/OT3_occupational_therapy.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）

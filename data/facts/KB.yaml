@@ -19,6 +19,12 @@
     legal_basis: C
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 出典内の位置：あはき法第1条（免許を受けなければならないこと）、第2条第1項（免許の資格要件）、第3条（免許を与えないことがある者）、第3条の2・第3条の3（名簿への登録による免許と免許証の交付）、第9条（業務の停止・免許の取消しと再免許）。依頼文は本カードの範囲を「第1条〜第3条」としたが、依頼文の列挙にある「免許の効力・取消し・再免許」は第9条の定めであるため、同条も含めた。視覚障害のある者の受験資格には附則第18条の2の特例があるが、本カードでは扱わない。条文は e-Gov 法令検索の収載版（令和5年5月11日時点）と厚生労働省掲載の本文で照合した（2026-12-06）。
   curriculum:
     kokushi: null
@@ -54,6 +60,12 @@
     legal_basis: C
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 出典内の位置：あはき法第4条（外科手術、薬品投与等の禁止）、第12条（医業類似行為の禁止）、第13条の7第1項第4号（第12条違反の罰則）。第12条の禁止の対象は、最高裁判所の判決（昭和35年1月27日）により、人の健康に害を及ぼすおそれのある業務行為に限られると解されており、行政の指導もこの解釈に沿って行われている（総務省の行政評価資料などで確認）。この限定解釈は条文そのものではなく判例の解釈であるため、主張文には書かなかった。法律公布時から医業類似行為を業としていた届出者には第12条の2の経過措置があるが、本カードでは扱わない。
   curriculum:
     kokushi: null
@@ -89,6 +101,12 @@
     legal_basis: C
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 出典内の位置：あはき法第7条第1項（広告できる事項の限定列挙）と第2項（技能・施術方法・経歴にわたる内容の禁止）、第13条の8第1号（罰則）。厚生労働大臣が指定する事項は告示で定められており（もみりようじ、やいと・えつ、小児鍼、施術所の届出をした旨など）、その個別の内容は本カードでは扱わない。令和7年2月には厚生労働省の「あはき・柔整広告ガイドライン」（医政発0218第1号）が策定されているが、本カードは法律の定めに限った。
   curriculum:
     kokushi: null
@@ -124,6 +142,12 @@
     legal_basis: C
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 出典内の位置：あはき法第7条の2（秘密を守る義務。本文と後段の「施術者でなくなつた後においても、同様とする」）、第13条の7第1項第3号と第2項（罰則と親告罪であること）。罰則の全体像は KB-006 を参照。
   curriculum:
     kokushi: null
@@ -159,6 +183,12 @@
     legal_basis: C
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 出典内の位置：あはき法第8条（都道府県知事の指示）、第9条の2（施術所の開設・変更・休止・廃止・再開の届出）、第9条の3（出張のみで業務を行う施術者の届出）、第9条の5（構造設備の基準と衛生上の措置）、第10条（報告と臨検検査）、第11条第2項（使用の制限・禁止、改善等の命令）。構造設備の基準の具体的な内容（施術室の面積、待合室、換気・採光など）は施行規則の定めであり、本カードでは扱わない。第9条の4（区域外に滞在して業務を行う場合の事前の届出）も本カードの範囲外とした。
   curriculum:
     kokushi: null
@@ -194,6 +224,12 @@
     legal_basis: C
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 出典内の位置：あはき法第13条の4から第13条の9（罰則の各条）と第14条（両罰規定）。第13条の7第1項の各号は第1号（無免許の業務）、第2号（虚偽・不正による免許）、第3号（秘密保持違反。親告罪）、第4号（第12条違反）、第5号（第12条の3の業務禁止処分違反）。第13条の8第1項の各号は第1号から第8号までで、主張文は主なものを挙げた。第13条の4から第13条の6までの刑は、e-Gov 法令検索の収載版（令和5年5月11日時点）では「懲役」と表記されていたが、刑法の改正（令和4年法律第68号、令和7年6月1日施行）により「拘禁刑」に改められており、厚生労働省掲載の改正履歴付き本文で確認した。
   curriculum:
     kokushi: null
@@ -229,6 +265,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 'SRC-6425（全日本鍼灸学会『鍼灸安全対策ガイドライン2025年版（改訂第2版）』。第2章「安全対策の一般的要求事項と注意事項」）、SRC-6466（NCCIH「Acupuncture: Effectiveness and Safety」。適切に行われない施術による感染・臓器の穿孔などの重篤な有害事象への注意）による'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 出典内の位置：WHO ベンチマーク 2.3（記録する情報）、4.1.1（施術前の説明と同意）、4.2（禁忌）。教科書では、服薬（抗凝固薬など出血に関わる薬）やアレルギーの確認、バイタルサインの観察といった項目も挙げられるが、それらの項目の列挙は教科書でしか確認できず、互いに独立した3点での一致確認が済んでいないため、本カードの確認項目は WHO の公的文書で確認できた範囲に限った。鍼灸安全対策ガイドライン2025年版は、章立てと改訂の要点（全日本鍼灸学会雑誌のワークショップ報告）で確認し、項目レベルの逐語確認は書籍（医歯薬出版）の照合待ちである。
   curriculum:
     kokushi: null
@@ -264,6 +306,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 'SRC-6425（全日本鍼灸学会『鍼灸安全対策ガイドライン2025年版（改訂第2版）』。安全対策の一般的要求事項と有害事象防止対策）、SRC-6466（NCCIH「Acupuncture: Effectiveness and Safety」。小児の鍼灸の安全性の系統的レビューへの言及を含む、安全性の整理）による'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 出典内の位置：WHO ベンチマーク 4.2.2（妊婦の下腹部・腰仙部、乳児の泉門部）、4.2.1（血液凝固の障害）、4.1.2（手技の強さは患者の健康状態と反応に応じて決める）。東洋医学の体系で妊娠中に避けるとされる経穴（合谷・三陰交などの列挙）や、日本の小児鍼の具体的な方法（刺入しない接触鍼など）は、教科書でしか確認できず3点確認が済んでいないため本カードには書かなかった。高齢者への注意は、WHO の文書に対象別の独立した定めがないため、施術前の確認と刺激量の調整という一般原則の範囲で書いた。鍼灸安全対策ガイドライン2025年版の項目レベルの確認は書籍の照合待ちである。
   curriculum:
     kokushi: null
@@ -299,6 +347,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 出典内の位置：鍼灸安全対策ガイドライン2025年版 II「注意すべき場合」（p11〜12。易感染性の患者の例として糖尿病患者とステロイド服用者が挙げられ、十分な説明と同意のもと細心の注意を払って施術すること、発熱のある患者は原因の特定と治療を優先し受診を勧めることが記される）。この範囲は AK1 の SF-005 で頁つきで確認済みの記載により、本パートでは項目レベルの本文の再取得はできていない。感覚障害のある部位への施灸の注意や、足の病変のある部位を避けるといった細目は、同ガイドラインの本文を本パートで確認できなかったため、本カードには書いていない（(d) 参照）。国内の承認・保険適用に関わる事項は含まない。
   curriculum:
     kokushi: null
@@ -334,6 +388,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-6464（WHO benchmarks for the practice of acupuncture 2020。4.2.1 血液凝固の障害のある人には施術を行わない、4.1 出血しやすい部位では抜鍼時に清潔な綿で圧迫する。本文で確認）、SRC-7265（McCulloch ら 2015。抗凝固薬服用中の人への鍼治療の安全性の系統的レビュー）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 出典内の位置：鍼灸安全対策ガイドライン2025年版 II「注意すべき場合」（p11〜12。AK1 の SF-005 で頁つきで確認済みの範囲で、本パートでは項目レベルの本文の再取得はできていない）。系統的レビュー（SRC-7265）の数値（384人・3,974回、中等度の出血1件）は抄録で確認した。同レビューの対象は主として抗凝固薬であり、抗血小板薬だけを服用する人への結論は限られる。また、同レビューが挙げる中等度の出血の割合の表記には本文と要約で食い違いを指摘する資料があるため、本カードには割合の数値を入れていない。WHO の「血液凝固の障害」と、治療として抗凝固薬を服用している状態とは同義ではない点に注意が要る。
   curriculum:
     kokushi: null
@@ -369,6 +429,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 出典内の位置：鍼灸安全対策ガイドライン2025年版の公開PDF本文で直接確認した（2026-12-07）。II「注意すべき場合」の柱書（p11。注意すべき場合の施術は十分な説明の後、同意を得て細心の注意を払って行う）と項4（p11。易感染性患者（糖尿病患者、ステロイド服用者など）への施術後に感染症を発症した例が報告され、病態が安定しない場合は施術の適否について医師の判断を仰ぐべきである）、IV「感染症」項1・項2（p31。標準予防策を遵守すること、易感染性患者（糖尿病患者、ステロイド長期服用者など）について同じ判断が繰り返される）、IV「施灸による有害事象」項4（p44。易感染性患者は灸痕の化膿や潰瘍のリスクが高く過剰刺激を避ける）。ガイドラインが易感染性の例として名を挙げるのは糖尿病患者とステロイド（長期）服用者までであり、免疫抑制薬や抗がん剤など他の薬剤・病態への当てはめはガイドライン本文に明示がないため、主張文では例示の範囲を超えて列挙していない。感染が成立するための3要素（感染源・感染経路・感受性宿主）として易感染性患者が感受性宿主に当たることも III「感染対策の基本」（p17）で確認した。国内の承認・保険適用に関わる事項は含まない。
   curriculum:
     kokushi: あはき国試2026 専門基礎分野 臨床医学総論 II
@@ -404,6 +470,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 出典内の位置：鍼灸安全対策ガイドライン2025年版の公開PDF本文で直接確認した（2026-12-07）。II「禁忌の場合」の柱書と項2（p10。適切な処置を受ける機会を逸する危険がある場合は施術を行ってはならないこと、バイタルサインに異常がみられた場合は施術を行うべきではなく速やかに医療施設での処置を勧めるべきであること）、II「注意すべき場合」項3（p11。局所の熱感・腫れが激しい場合は局所への施術を避け、経過が思わしくない場合は中断して精査を勧める）と項6（p11。発熱を呈する患者では原因疾患の特定と治療を優先し、施術を控えて受診を勧めることが望ましい）、II「禁忌の部位」項1〜項3（p13。化膿部・急性炎症の患部への刺鍼と、熱傷や灸痕が残るような施灸をしてはならず、近傍への施術も特段の注意）、IV「施灸による有害事象」項2（p44。炎症部位・感染部位・創傷部位・循環障害のある部位への施灸は避けるべきである）。発熱の具体的な体温の数値による線引きはガイドラインに示されていないため、主張文にも数値は入れていない。発熱・急性炎症の原因疾患の診断そのものは医学のカードを参照する範囲であり、本カードは施術の可否と受診勧奨の判断に限る。国内の承認・保険適用に関わる事項は含まない。
   curriculum:
     kokushi: あはき国試2026 専門基礎分野 臨床医学総論 II

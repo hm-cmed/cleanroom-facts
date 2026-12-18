@@ -11,7 +11,7 @@
   provenance:
     source_ref: SRC-439
     source: 'Rochwerg B, Brochard L, Elliott MW, et al. Official ERS/ATS clinical practice guidelines: noninvasive ventilation for acute respiratory failure. Eur Respir J 2017;50:1602426'
-    doi: null
+    doi: 10.1183/13993003.02426-2016
     pmid: '28860265'
     pmcid: null
     url: https://member.thoracic.org/statements/resources/cc/niv-guidelines.pdf
@@ -19,6 +19,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（OPEN、作り手の調査 2026-11-08）：Zimnoch M, Eldeiry D, Aruleba O, et al. Non-Invasive Ventilation: When, Where, How to Start, and How to Stop. J Clin Med 2025;14(14):5033（https://pmc.ncbi.nlm.nih.gov/articles/PMC12295356/）。裏づける部分：心原性肺水腫による急性呼吸不全にバイレベルNIV・CPAPのいずれもが強く推奨され、確実性は中等度とする部分(同総説Table 1にERS/ATS推奨を転記)。数値の照合：該当なし(数値なし。推奨の強さ=強い・確実性=中等度は一致)'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: ATS 掲載の本文 PDF で確認。PMID は検索結果の PubMed 表題で確認、DOI 未確認。de novo の低酸素性呼吸不全については推奨を出していない。
   curriculum:
     core_curriculum: 'PS-02-07-04 (id: JkxnuRA)；TBL-02-06-027 (id: JlAKpio)'
@@ -27,7 +33,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -36,6 +42,12 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（OPEN、作り手の調査 2026-11-08）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: doi を 10.1183/13993003.02426-2016 に設定（PMID 28860265 の esummary から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PV-002
   domain: PV
   subdomain: 急性肺血栓塞栓症
@@ -50,13 +62,19 @@
     source_ref: SRC-440
     source: Creager MA, Barnes GD, Giri J, et al. 2026 AHA/ACC/ACCP/ACEP/CHEST/SCAI/SHM/SIR/SVM/SVN Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults. Circulation 2026;153:e977-e1051
     doi: 10.1161/CIR.0000000000001415
-    pmid: null
+    pmid: '41712677'
     pmcid: null
     url: null
     source_license: 未確認
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 本文 PDF（第三者サイト掲載）の抽出テキストで確認。COR/LOE は抽出テキストどおり。米国のガイドラインで、日本の JCS/JPCPHS 2025 ガイドライン（DOI 10.1253/circj.CJ-25-1144）とは照合していない。ESC の2019年ガイドラインの後継版の有無は確認していない。表から読み取り。呼吸状態の異常が目立つ場合は R を付ける（例：C1R）。C1〜C3 の細分の基準は抽出テキストで確認できていない。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-225 (id: JlvnlzI)'
@@ -65,7 +83,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -74,6 +92,12 @@
   - date: '2026-11-23'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-440 の照合結果に合わせる）。作り手（Muse）のライセンス照合 第1回（reports/license_check_01_muse.md、2026-11-23）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 41712677 に設定（DOI 10.1161/CIR.0000000000001415 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PV-003
   domain: PV
   subdomain: 急性肺血栓塞栓症
@@ -88,13 +112,19 @@
     source_ref: SRC-440
     source: Creager MA, Barnes GD, Giri J, et al. 2026 AHA/ACC/ACCP/ACEP/CHEST/SCAI/SHM/SIR/SVM/SVN Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults. Circulation 2026;153:e977-e1051
     doi: 10.1161/CIR.0000000000001415
-    pmid: null
+    pmid: '41712677'
     pmcid: null
     url: null
     source_license: 未確認
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（OPEN、作り手の調査 2026-11-08）：Khachatryan AS, et al. Outpatient Management of Pulmonary Embolism Patients with Direct Oral Anticoagulants: A Systematic Review. J Clin Med. 2025;14(24):8931（https://pmc.ncbi.nlm.nih.gov/articles/PMC12734285/）。裏づける部分：低リスクPE（Hestia・sPESI等で選択）の外来・早期退院管理の安全性を系統的レビューで支持する部分のみ。カテゴリーBという2026分類自体とPESI I〜II等の具体的区分けは裏づけない。数値の照合：カード側の数値区分（PESI I〜II、sPESI 0、Hestia 0）は候補資料にそのままの形ではなし（不一致ではなく未記載）'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 本文 PDF（第三者サイト掲載）の抽出テキストで確認。COR/LOE は抽出テキストどおり。米国のガイドラインで、日本の JCS/JPCPHS 2025 ガイドライン（DOI 10.1253/circj.CJ-25-1144）とは照合していない。ESC の2019年ガイドラインの後継版の有無は確認していない。要点（Top 10 Take-Home Messages）から読み取り。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-225 (id: JlvnlzI)'
@@ -103,7 +133,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -115,6 +145,12 @@
   - date: '2026-11-23'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-440 の照合結果に合わせる）。作り手（Muse）のライセンス照合 第1回（reports/license_check_01_muse.md、2026-11-23）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 41712677 に設定（DOI 10.1161/CIR.0000000000001415 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PV-004
   domain: PV
   subdomain: 急性肺血栓塞栓症
@@ -129,13 +165,19 @@
     source_ref: SRC-440
     source: Creager MA, Barnes GD, Giri J, et al. 2026 AHA/ACC/ACCP/ACEP/CHEST/SCAI/SHM/SIR/SVM/SVN Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults. Circulation 2026;153:e977-e1051
     doi: 10.1161/CIR.0000000000001415
-    pmid: null
+    pmid: '41712677'
     pmcid: null
     url: null
     source_license: 未確認
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（OPEN、作り手の調査 2026-11-08）：Pandya V, Chandra AA, et al. Evolution of Pulmonary Embolism Response Teams in the United States: A Review of the Literature. J Clin Med. 2024;13(13):3984（https://pmc.ncbi.nlm.nih.gov/articles/PMC11242386/）。裏づける部分：PERTの設置・運用と、重症例に全身血栓溶解・カテーテル治療・外科的血栓摘除等の高度治療を限る考え方を支持する部分のみ。カテゴリーD1〜D2/E1への対応づけは2026分類固有で裏づけない。数値の照合：数値の照合対象なし（カテゴリー細分は候補に記載なし）'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 本文 PDF（第三者サイト掲載）の抽出テキストで確認。COR/LOE は抽出テキストどおり。米国のガイドラインで、日本の JCS/JPCPHS 2025 ガイドライン（DOI 10.1253/circj.CJ-25-1144）とは照合していない。ESC の2019年ガイドラインの後継版の有無は確認していない。要点から読み取り。全身血栓溶解・カテーテル治療の個別の COR/LOE は抽出テキストに含まれず未確認。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-225 (id: JlvnlzI)'
@@ -144,7 +186,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -156,6 +198,12 @@
   - date: '2026-11-23'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-440 の照合結果に合わせる）。作り手（Muse）のライセンス照合 第1回（reports/license_check_01_muse.md、2026-11-23）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 41712677 に設定（DOI 10.1161/CIR.0000000000001415 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PV-005
   domain: PV
   subdomain: 急性肺血栓塞栓症
@@ -170,13 +218,19 @@
     source_ref: SRC-440
     source: Creager MA, Barnes GD, Giri J, et al. 2026 AHA/ACC/ACCP/ACEP/CHEST/SCAI/SHM/SIR/SVM/SVN Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults. Circulation 2026;153:e977-e1051
     doi: 10.1161/CIR.0000000000001415
-    pmid: null
+    pmid: '41712677'
     pmcid: null
     url: null
     source_license: 未確認
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 本文 PDF（第三者サイト掲載）の抽出テキストで確認。COR/LOE は抽出テキストどおり。米国のガイドラインで、日本の JCS/JPCPHS 2025 ガイドライン（DOI 10.1253/circj.CJ-25-1144）とは照合していない。ESC の2019年ガイドラインの後継版の有無は確認していない。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-225 (id: JlvnlzI)'
@@ -185,7 +239,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -194,6 +248,12 @@
   - date: '2026-11-23'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-440 の照合結果に合わせる）。作り手（Muse）のライセンス照合 第1回（reports/license_check_01_muse.md、2026-11-23）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 41712677 に設定（DOI 10.1161/CIR.0000000000001415 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PV-006
   domain: PV
   subdomain: 急性肺血栓塞栓症
@@ -208,13 +268,19 @@
     source_ref: SRC-440
     source: Creager MA, Barnes GD, Giri J, et al. 2026 AHA/ACC/ACCP/ACEP/CHEST/SCAI/SHM/SIR/SVM/SVN Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults. Circulation 2026;153:e977-e1051
     doi: 10.1161/CIR.0000000000001415
-    pmid: null
+    pmid: '41712677'
     pmcid: null
     url: null
     source_license: 未確認
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（OPEN / GOV_US、作り手の調査 2026-11-08）：Age-Adjusted and Clinical Probability Adapted D-Dimer Cutoffs to Rule Out Pulmonary Embolism: A Narrative Review of Clinical Trials. 2024 (MDPI, CC BY) ＋ ClinicalTrials.gov登録 ADJUST-PE (NCT01134068, GOV_US)（https://pmc.ncbi.nlm.nih.gov/articles/PMC11204230/）。裏づける部分：年齢調整閾値（年齢×10 μg/L FEU、50歳超）とADJUST-PEの前向き検証、YEARSアルゴリズムの概要を裏づける（原著ADJUST-PE: JAMA 2014, DOI 10.1001/jama.2014.2135, PMID 24643601 はnew_sourcesに参考として別掲）。数値の照合：一致：年齢×10 μg/L FEU。ADJUST-P…'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 本文 PDF（第三者サイト掲載）の抽出テキストで確認。COR/LOE は抽出テキストどおり。米国のガイドラインで、日本の JCS/JPCPHS 2025 ガイドライン（DOI 10.1253/circj.CJ-25-1144）とは照合していない。ESC の2019年ガイドラインの後継版の有無は確認していない。妊娠中は妊娠用に調整した YEARS 基準が考慮されうる（COR 2b）。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-225 (id: JlvnlzI)'
@@ -223,7 +289,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -235,6 +301,12 @@
   - date: '2026-11-23'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-440 の照合結果に合わせる）。作り手（Muse）のライセンス照合 第1回（reports/license_check_01_muse.md、2026-11-23）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 41712677 に設定（DOI 10.1161/CIR.0000000000001415 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PV-007
   domain: PV
   subdomain: 急性肺血栓塞栓症
@@ -249,13 +321,19 @@
     source_ref: SRC-440
     source: Creager MA, Barnes GD, Giri J, et al. 2026 AHA/ACC/ACCP/ACEP/CHEST/SCAI/SHM/SIR/SVM/SVN Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults. Circulation 2026;153:e977-e1051
     doi: 10.1161/CIR.0000000000001415
-    pmid: null
+    pmid: '41712677'
     pmcid: null
     url: null
     source_license: 未確認
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 本文 PDF（第三者サイト掲載）の抽出テキストで確認。COR/LOE は抽出テキストどおり。米国のガイドラインで、日本の JCS/JPCPHS 2025 ガイドライン（DOI 10.1253/circj.CJ-25-1144）とは照合していない。ESC の2019年ガイドラインの後継版の有無は確認していない。妊娠中は低線量 CT 肺動脈造影を低線量の肺血流シンチグラフィより優先することが妥当（COR 2a）。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-225 (id: JlvnlzI)；TBL-02-06-023 (id: JlAKpiY)'
@@ -264,7 +342,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -273,6 +351,12 @@
   - date: '2026-11-23'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-440 の照合結果に合わせる）。作り手（Muse）のライセンス照合 第1回（reports/license_check_01_muse.md、2026-11-23）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 41712677 に設定（DOI 10.1161/CIR.0000000000001415 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PV-008
   domain: PV
   subdomain: 急性肺血栓塞栓症
@@ -287,13 +371,19 @@
     source_ref: SRC-440
     source: Creager MA, Barnes GD, Giri J, et al. 2026 AHA/ACC/ACCP/ACEP/CHEST/SCAI/SHM/SIR/SVM/SVN Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults. Circulation 2026;153:e977-e1051
     doi: 10.1161/CIR.0000000000001415
-    pmid: null
+    pmid: '41712677'
     pmcid: null
     url: null
     source_license: 未確認
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 本文 PDF（第三者サイト掲載）の抽出テキストで確認。COR/LOE は抽出テキストどおり。米国のガイドラインで、日本の JCS/JPCPHS 2025 ガイドライン（DOI 10.1253/circj.CJ-25-1144）とは照合していない。ESC の2019年ガイドラインの後継版の有無は確認していない。心エコーは重症度（右室機能）の評価には使われる。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-225 (id: JlvnlzI)；TBL-02-06-023 (id: JlAKpiY)'
@@ -302,7 +392,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -311,6 +401,12 @@
   - date: '2026-11-23'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-440 の照合結果に合わせる）。作り手（Muse）のライセンス照合 第1回（reports/license_check_01_muse.md、2026-11-23）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 41712677 に設定（DOI 10.1161/CIR.0000000000001415 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PV-009
   domain: PV
   subdomain: 急性肺血栓塞栓症
@@ -325,13 +421,19 @@
     source_ref: SRC-440
     source: Creager MA, Barnes GD, Giri J, et al. 2026 AHA/ACC/ACCP/ACEP/CHEST/SCAI/SHM/SIR/SVM/SVN Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults. Circulation 2026;153:e977-e1051
     doi: 10.1161/CIR.0000000000001415
-    pmid: null
+    pmid: '41712677'
     pmcid: null
     url: null
     source_license: 未確認
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（OPEN / GOV_US、作り手の調査 2026-11-08）：Direct Oral Anticoagulants for Pulmonary Embolism: Importance of Anatomical Extent. TH Open. 2018;2(1):e1-e7 ＋ AHRQ Evidence Report: Diagnosis and Treatment of Deep Venous Thrombosis and Pulmonary Embolism (2003, GOV_US)（https://pmc.ncbi.nlm.nih.gov/articles/PMC6524852/）。裏づける部分：DOACがVKAに対して少なくとも同等の有効性で出血が少ないこと（DOAC>VKAの向き）を支持。LMWH>UFHはAHRQ 2003報告がDVTで有効性・安全性を支持しPEでは限定的支持にとどまる。数値の照合：候補の間接メタ解析：再発VTEの相対リスク DOAC対heparin/VKA 0.8（95%CI 0.6-1.1、heparin …'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 本文 PDF（第三者サイト掲載）の抽出テキストで確認。COR/LOE は抽出テキストどおり。米国のガイドラインで、日本の JCS/JPCPHS 2025 ガイドライン（DOI 10.1253/circj.CJ-25-1144）とは照合していない。ESC の2019年ガイドラインの後継版の有無は確認していない。要点から読み取り。個別の COR/LOE は抽出テキストで未確認。国内の抗凝固薬の保険適用は JCS/JPCPHS 2025 ガイドラインと添付文書で確認する必要がある。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-225 (id: JlvnlzI)'
@@ -340,7 +442,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -352,6 +454,12 @@
   - date: '2026-11-23'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-440 の照合結果に合わせる）。作り手（Muse）のライセンス照合 第1回（reports/license_check_01_muse.md、2026-11-23）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 41712677 に設定（DOI 10.1161/CIR.0000000000001415 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PV-010
   domain: PV
   subdomain: 急性肺血栓塞栓症
@@ -366,13 +474,19 @@
     source_ref: SRC-440
     source: Creager MA, Barnes GD, Giri J, et al. 2026 AHA/ACC/ACCP/ACEP/CHEST/SCAI/SHM/SIR/SVM/SVN Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults. Circulation 2026;153:e977-e1051
     doi: 10.1161/CIR.0000000000001415
-    pmid: null
+    pmid: '41712677'
     pmcid: null
     url: null
     source_license: 未確認
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（OPEN、作り手の調査 2026-11-08）：Extended anticoagulation for VTE: what evidence justifies it? Front Pharmacol. 2023 (Frontiers, CC BY)（https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2023.1241979/full）。裏づける部分：一過性誘因のあるVTEは3〜6か月で終了し、誘因のない（unprovoked）VTEは通常無期限に継続するという期間の考え方を支持し、カードの向きと一致。数値の照合：一致：初期治療相3〜6か月という区切りは候補にも明記。ただし2025年のBlood Advancesメタ解析（PMC12138518, PMID 40198201）では初期治療としての長期対短期は短期が有利な面もあり、二次予防としての無期限継続がunprovoked/慢性危険因子で有利と整理されており、局面の区別が必要'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 本文 PDF（第三者サイト掲載）の抽出テキストで確認。COR/LOE は抽出テキストどおり。米国のガイドラインで、日本の JCS/JPCPHS 2025 ガイドライン（DOI 10.1253/circj.CJ-25-1144）とは照合していない。ESC の2019年ガイドラインの後継版の有無は確認していない。要点から読み取り。COR/LOE と、可逆的な危険因子がある場合の期間は抽出テキストで未確認。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-225 (id: JlvnlzI)'
@@ -381,7 +495,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -393,6 +507,12 @@
   - date: '2026-11-23'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-440 の照合結果に合わせる）。作り手（Muse）のライセンス照合 第1回（reports/license_check_01_muse.md、2026-11-23）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 41712677 に設定（DOI 10.1161/CIR.0000000000001415 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PV-011
   domain: PV
   subdomain: 急性肺血栓塞栓症
@@ -407,13 +527,19 @@
     source_ref: SRC-441
     source: Meyer G, Vicaut E, Danays T, et al（PEITHO Investigators）. Fibrinolysis for patients with intermediate-risk pulmonary embolism. N Engl J Med 2014;370
     doi: 10.1056/NEJMoa1302097
-    pmid: null
+    pmid: '24716681'
     pmcid: null
     url: null
     source_license: 未確認
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 参考（自由に使える資料による裏づけとしては数えない。作り手の再判定 2026-11-11：登録 NCT00639743 には結果が未掲載で、数値の出所は抄録。作り手の調査 2026-11-08 の記録）：ClinicalTrials.gov 結果登録 NCT00639743（https://clinicaltrials.gov/study/NCT00639743）。数値の照合：一致：抄録 13/506（2.6%）対28/499（5.6%）、30日死亡 12例（2.4%）対16例（3.2%）でカードと一致
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: リポジトリ（ゲッティンゲン大学）の抄録で確認。PMID は本チャットで確認できず null（API 照合で確定する）。頁は未確認。テネクテプラーゼの国内承認状況は確認していない。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-225 (id: JlvnlzI)'
@@ -422,7 +548,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -437,6 +563,12 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-441 の照合結果に合わせる）。作り手（Muse）のライセンス照合 第2回（reports/license_check_02_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 24716681 に設定（DOI 10.1056/NEJMoa1302097 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PV-012
   domain: PV
   subdomain: 急性肺血栓塞栓症
@@ -451,13 +583,19 @@
     source_ref: SRC-441
     source: Meyer G, Vicaut E, Danays T, et al（PEITHO Investigators）. Fibrinolysis for patients with intermediate-risk pulmonary embolism. N Engl J Med 2014;370
     doi: 10.1056/NEJMoa1302097
-    pmid: null
+    pmid: '24716681'
     pmcid: null
     url: null
     source_license: 未確認
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 参考（自由に使える資料による裏づけとしては数えない。作り手の再判定 2026-11-11：登録 NCT00639743 には結果が未掲載で、数値の出所は抄録。作り手の調査 2026-11-08 の記録）：ClinicalTrials.gov 結果登録 NCT00639743（https://clinicaltrials.gov/study/NCT00639743）。数値の照合：一致：抄録 頭蓋外出血 32例（6.3%）対6例（1.2%）、脳卒中 12例（2.4%）対1例（0.2%）でカードと一致
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: リポジトリの抄録で確認。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-225 (id: JlvnlzI)'
@@ -466,7 +604,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -481,6 +619,12 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-441 の照合結果に合わせる）。作り手（Muse）のライセンス照合 第2回（reports/license_check_02_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 24716681 に設定（DOI 10.1056/NEJMoa1302097 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PV-013
   domain: PV
   subdomain: 慢性肺血栓塞栓症
@@ -502,6 +646,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（OPEN、作り手の調査バッチ35 2026-11-11）：Sharma & Levine. Medicina 2021（CC BY、PMC8067524、新規 SRC 候補）。裏づける部分と留保：累積発生率（6か月1.0%・1年3.1%・2年3.8%）は総説の表と一致。「2年以降の発生なし」は未確認
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: パドヴァ大学のリポジトリ掲載の本文 PDF の抄録で確認。DOI・PMID 未確認。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-225 (id: JlvnlzI)；TBL-01-00-226 (id: JlvnlzQ)'
@@ -510,7 +660,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -525,6 +675,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: DOI・PMID を補完（SRC-442 と同じ）。作り手（Muse）のライセンス照合 第2回（reports/license_check_02_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PV-014
   domain: PV
   subdomain: 慢性肺血栓塞栓症
@@ -546,6 +699,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（OPEN、作り手の調査バッチ35 2026-11-11）：Sharma & Levine. Medicina 2021（同上）。裏づける部分と留保：関連因子のうち PE 既往・若年・大きな血流欠損の3項目は総説の表と一致。特発性 PE とオッズ比は対象外
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 抄録で確認（多変量解析のオッズ比：既往19.0、特発性5.70、血流欠損1十分位あたり2.22、年齢10歳若いごとに1.79）。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-225 (id: JlvnlzI)；TBL-01-00-226 (id: JlvnlzQ)'
@@ -554,7 +713,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -569,6 +728,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: DOI・PMID を補完（SRC-442 と同じ）。作り手（Muse）のライセンス照合 第2回（reports/license_check_02_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PV-015
   domain: PV
   subdomain: 慢性肺血栓塞栓症
@@ -583,13 +745,19 @@
     source_ref: SRC-440
     source: Creager MA, Barnes GD, Giri J, et al. 2026 AHA/ACC/ACCP/ACEP/CHEST/SCAI/SHM/SIR/SVM/SVN Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults. Circulation 2026;153:e977-e1051
     doi: 10.1161/CIR.0000000000001415
-    pmid: null
+    pmid: '41712677'
     pmcid: null
     url: null
     source_license: 未確認
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（OPEN、作り手の調査 2026-11-08）：Durrington C, Hurdman JA, Elliot CA, et al. Systematic pulmonary embolism follow-up increases diagnostic rates of chronic thromboembolic pulmonary hypertension and identifies less severe disease: results from the ASPIRE Registry. Eur Respir J. 2024;63(3):2300846（https://eprints.whiterose.ac.uk/210419/1/EMS194168.pdf）。裏づける部分：PE後の系統的フォローアップでCTEPH/CTEPDを見逃さず早期に同定できることを実証データで支持。フォローの必要性という主張の核は裏づく。数値の照合：候補は診断後3か月のPEフォロークリニック受診1956例でCTEPH累積発生2.10%。カード…'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 本文 PDF（第三者サイト掲載）の抽出テキストで確認。COR/LOE は抽出テキストどおり。米国のガイドラインで、日本の JCS/JPCPHS 2025 ガイドライン（DOI 10.1253/circj.CJ-25-1144）とは照合していない。ESC の2019年ガイドラインの後継版の有無は確認していない。要点から読み取り。COR/LOE は未確認。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-225 (id: JlvnlzI)；TBL-01-00-226 (id: JlvnlzQ)'
@@ -598,7 +766,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -610,6 +778,12 @@
   - date: '2026-11-23'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-440 の照合結果に合わせる）。作り手（Muse）のライセンス照合 第1回（reports/license_check_01_muse.md、2026-11-23）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 41712677 に設定（DOI 10.1161/CIR.0000000000001415 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PV-016
   domain: PV
   subdomain: 慢性肺血栓塞栓症
@@ -631,6 +805,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: 元の主出典：SRC-444（Humbert M, Kovacs G, Hoeper MM, et al. 2022 ESC/ERS Guidelines for the diagnosis and treatment of pulmonary hypertension. Eur Respir J 2023;61(1):2200879）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 二次資料経由（ACC の要約「Ten Points to Remember」で確認。ガイドライン本文は未入手）。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-226 (id: JlvnlzQ)'
@@ -639,7 +819,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -648,6 +828,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: '主出典を SRC-444 から自由に使える資料 SRC-4994 に置き換え、元の主出典を corroboration に記録した（作り手の判定 A：CTEPDの定義全体: 症状があり、V/Qミスマッチと慢性器質化血栓の画像所見があり、治療的抗凝固を少なくとも3か月行った後で、一部は安静時肺高血圧なし、とする部分）。三原の承認（2026-11-11）による'
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PV-017
   domain: PV
   subdomain: 慢性肺血栓塞栓症
@@ -669,6 +852,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: 元の主出典：SRC-444（Humbert M, Kovacs G, Hoeper MM, et al. 2022 ESC/ERS Guidelines for the diagnosis and treatment of pulmonary hypertension. Eur Respir J 2023;61(1):2200879）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 二次資料経由（ACC の要約で確認）。各治療の推奨クラス・レベルは本文で確認していない。日本の JCS/JPCPHS 2025 ガイドラインとは照合していない。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-226 (id: JlvnlzQ)'
@@ -677,7 +866,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -686,6 +875,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: '主出典を SRC-444 から自由に使える資料 SRC-4994 に置き換え、元の主出典を corroboration に記録した（作り手の判定 A：CTEPH治療全体: 手術(肺動脈内膜摘除術)・バルーン肺動脈形成術・肺高血圧治療薬を組み合わせる多モダリティ治療と、生涯抗凝固の部分）。三原の承認（2026-11-11）による'
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PV-018
   domain: PV
   subdomain: 慢性肺血栓塞栓症
@@ -707,6 +899,12 @@
     legal_basis: B
     source_class: GOV_US
     corroboration: 元の主出典：SRC-443（Ghofrani HA, D'Armini AM, Grimminger F, et al（CHEST-1 Study Group）. Riociguat for the treatment of chronic thromboembolic pulmonary hypertension. N Engl J Med 2013;369）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: CORE の書誌ページの抄録で確認。DOI は表示が途中で切れており未確認、PMID・頁も未確認。国内承認状況は添付文書で確認していない。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-226 (id: JlvnlzQ)'
@@ -745,6 +943,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: 元の主出典：SRC-444（Humbert M, Kovacs G, Hoeper MM, et al. 2022 ESC/ERS Guidelines for the diagnosis and treatment of pulmonary hypertension. Eur Respir J 2023;61(1):2200879）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 二次資料経由（ACC の要約で確認。ガイドライン本文は未入手）。旧版の基準（平均肺動脈圧25 mmHg 以上）からの変更点は本文で確認していない。日本の JCS/JPCPHS 2025 ガイドラインとは照合していない。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-226 (id: JlvnlzQ)'
@@ -753,7 +957,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -762,6 +966,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: '主出典を SRC-444 から自由に使える資料 SRC-4996 に置き換え、元の主出典を corroboration に記録した（作り手の判定 A：血行動態定義全体: 肺高血圧=平均肺動脈圧20 mmHg超、前毛細血管性(=PAHの血行動態)は肺血管抵抗2 WU超かつ肺動脈楔入圧15 mmHg以下、とする部分(2022 ESC/ERS定義の総説、Table 2)）。三原の承認（2026-11-11）による'
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PV-020
   domain: PV
   subdomain: 肺高血圧症
@@ -783,6 +990,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: 元の主出典：SRC-444（Humbert M, Kovacs G, Hoeper MM, et al. 2022 ESC/ERS Guidelines for the diagnosis and treatment of pulmonary hypertension. Eur Respir J 2023;61(1):2200879）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: ESC/ERS 2022 ガイドライン本文は未入手で、二次資料（ACC の要約）にも第2群の血行動態の記載はない。毛細血管後性の肺高血圧の楔入圧・肺血管抵抗の閾値（孤立性・混合性の区別）は本文で確認してからカードを追加する。心不全そのものの内容は循環器 HF で扱う。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-226 (id: JlvnlzQ)'
@@ -791,7 +1004,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -800,6 +1013,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: 主出典を SRC-444 から自由に使える資料 SRC-4996 に置き換え、元の主出典を corroboration に記録した（作り手の判定 A：臨床分類で第2群=左心系疾患に伴う肺高血圧とされる部分、および毛細血管後性(楔入圧15 mmHg超)の血行動態定義の部分）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PV-021
   domain: PV
   subdomain: 肺動脈性肺高血圧症
@@ -821,6 +1037,12 @@
     legal_basis: B
     source_class: GOV_US
     corroboration: 元の主出典：SRC-445（Galiè N, Barberà JA, Frost AE, et al（AMBITION Investigators）. Initial Use of Ambrisentan plus Tadalafil in Pulmonary Arterial Hypertension. N Engl J Med 2015;373(9):834-844）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: グラスゴー大学のリポジトリの抄録で確認。併用群では末梢浮腫・頭痛・鼻閉・貧血が多かった。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-226 (id: JlvnlzQ)'
@@ -859,6 +1081,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: 元の主出典：SRC-444（Humbert M, Kovacs G, Hoeper MM, et al. 2022 ESC/ERS Guidelines for the diagnosis and treatment of pulmonary hypertension. Eur Respir J 2023;61(1):2200879）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 二次資料経由（ACC の要約で確認）。初期併用の対象（低〜中リスクで心肺の併存症がない場合など）と推奨クラスは本文で確認していない。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-226 (id: JlvnlzQ)'
@@ -867,7 +1095,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -876,6 +1104,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: '主出典を SRC-444 から自由に使える資料 SRC-4996 に置き換え、元の主出典を corroboration に記録した（作り手の判定 A：PAH治療の進め方全体: 初期治療選択はリスク層別化に基づく、低〜中リスクは初期から2剤併用・高リスクは3剤併用、経過観察で中〜高リスクに留まれば治療強化、心肺併存症例は初期単剤で個別化、とする部分(同総説の臨床的含意の節)）。三原の承認（2026-11-11）による'
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PV-023
   domain: PV
   subdomain: 肺動脈性肺高血圧症
@@ -897,6 +1128,12 @@
     legal_basis: B
     source_class: GOV_US
     corroboration: 元の主出典：SRC-446（Hoeper MM, Badesch DB, Ghofrani HA, et al（STELLAR Trial Investigators）. Phase 3 Trial of Sotatercept for Treatment of Pulmonary Arterial Hypertension. N Engl J Med 2023;388）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: リポジトリ（DZL）の抄録で確認。鼻出血・めまい・毛細血管拡張・ヘモグロビン増加・血小板減少・血圧上昇が多かった。国内では2025年6月に承認（販売名エアウィン）との報道があるが、添付文書で確認していない。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-226 (id: JlvnlzQ)'
@@ -935,6 +1172,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（OPEN、作り手の調査 2026-11-08）：Baranska-Pawelczak K, Wojciechowska CA, Jachec W. Pregnancy in Patients with Pulmonary Arterial Hypertension in Light of New ESC Guidelines on Pulmonary Hypertension. Int J Environ Res Public Health 2023;20(5):4625（https://mdpi-res.com/d_attachment/ijerph/ijerph-20-04625/article_deploy/ijerph-20-04625.pdf?version=1678086341）。裏づける部分：妊娠中の薬剤部分の一部: エンドセリン受容体拮抗薬とリオシグアトは催奇形性のため妊娠中禁忌とする部分(FDA添付文書に基づく同総説Table 1)。FDA添付文書(マシテンタン含有製剤、accessdata.fda.gov)でも妊娠…'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.ersjournals.com/user-licence
+      notes: null
   uncertainty: 二次資料経由（ACC の要約で確認）。カルシウム拮抗薬・PDE5 阻害薬・プロスタサイクリン製剤はエビデンスは限られるが安全と考えられている。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-226 (id: JlvnlzQ)'
@@ -943,7 +1186,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -952,6 +1195,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（OPEN、作り手の調査 2026-11-08）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PV-025
   domain: PV
   subdomain: 肺疾患あるいは低酸素血症に続発する肺高血圧症
@@ -973,6 +1219,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（GOV_US、作り手の調査 2026-11-08）：ClinicalTrials.gov 結果登録 NCT02630316（https://clinicaltrials.gov/study/NCT02630316）。数値の照合：一部不一致（推定法の違い）：CMS資料とカードは最小二乗平均差 31.12m（95%CI 16.85-45.39）で一致し、臨床的悪化 22.7%対33.1%（HR 0.61）も一致。一方 ClinicalTrials.gov NCT02630316 の主要解析は Hodges-Lehmann 推定量 21.0m（中央値変化量 プラセボ-9.0m/トレプロスチニル+6.0m）で 31.12m とは異なる（同じデータの別推定法）。登録の悪化件数 37/163（22.7%）対54/163（33.1%）はカードと一致
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.nejmgroup.org/legal/terms-of-use.htm
+      notes: null
   uncertainty: ミネソタ大学の書誌ページの抄録で確認。国内でのトレプロスチニル吸入製剤の承認状況は確認していない。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-226 (id: JlvnlzQ)；TBL-01-00-218 (id: JlvnlyY)'
@@ -981,7 +1233,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -993,6 +1245,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-447 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PV-026
   domain: PV
   subdomain: 肺疾患あるいは低酸素血症に続発する肺高血圧症
@@ -1014,6 +1269,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（OPEN、作り手の調査 2026-11-08）：Reccardini N, Da Re B, Mondini L, et al. Exploring the therapeutic landscape of pulmonary hypertension associated with interstitial lung disease, with a focus on idiopathic pulmonary fibrosis: a narrative review. Front Pharmacol 2026;17:1865787（https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2026.1865787/full）。裏づける部分：第3群の管理原則(基礎疾患治療の最適化が主戦略)と、2022 ESC/ERSが第3群重症例は肺高血圧センターへ紹介し個別判断でPDE5阻害薬を考慮してよいとした、とする部分。数値の照合：該当なし(重症の定義PVR…'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.ersjournals.com/user-licence
+      notes: null
   uncertainty: 二次資料経由（ACC の要約で確認）。根拠は間質性肺疾患での1つの陽性 RCT とされる（SRC-447 の INCREASE 試験と考えられるが、本文で確認していない）。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-226 (id: JlvnlzQ)'
@@ -1022,7 +1283,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1031,6 +1292,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（OPEN、作り手の調査 2026-11-08）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PV-027
   domain: PV
   subdomain: 肺性心
@@ -1052,6 +1316,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: null
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: PubMed に DOI の登録なし（PMID なし）
   uncertainty: PEDro の書誌ページの抄録で確認。PMID 未確認。酸素は通常、鼻カニュラで2 L/分。男性では効果が現れるまで約500日を要した。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-224 (id: Jlvnly8)；TBL-02-06-026 (id: JlAKpik)'
@@ -1060,7 +1330,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1069,6 +1339,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-448 の照合結果に合わせる）。作り手（Muse）のライセンス照合 第2回（reports/license_check_02_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PV-028
   domain: PV
   subdomain: 肺性心
@@ -1090,6 +1363,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: null
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: PubMed に DOI の登録なし（PMID なし）
   uncertainty: 抄録で確認。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)；TBL-01-00-224 (id: Jlvnly8)；TBL-02-06-026 (id: JlAKpik)'
@@ -1098,7 +1377,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1107,6 +1386,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-448 の照合結果に合わせる）。作り手（Muse）のライセンス照合 第2回（reports/license_check_02_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PV-029
   domain: PV
   subdomain: 肺動静脈瘻
@@ -1122,13 +1404,19 @@
     source_ref: SRC-449
     source: Faughnan ME, Mager JJ, Hetts SW, et al. Second International Guidelines for the Diagnosis and Management of Hereditary Hemorrhagic Telangiectasia. Ann Intern Med 2020;173（2020年9月8日 早期公開）
     doi: 10.7326/M20-1443
-    pmid: null
+    pmid: '32894695'
     pmcid: null
     url: https://hhtguidelines.org/wp-content/uploads/2020/09/Second-International-HHT-GL-Supp1-Annals-2020-1.pdf
     source_license: 未確認
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（OPEN、作り手の調査 2026-11-08）：Kaufman CS, Nguyen MA, Bezold A, Chesnutt MS. Pediatric Pulmonary Arteriovenous Malformations in Patients with Hereditary Hemorrhagic Telangiectasia: Screening, Diagnosis, and Management. J Clin Med 2025;14(11):3739（https://www.mdpi.com/2077-0383/14/11/3739）。裏づける部分：小児スクリーニングの内容全体: 無症状のHHT児・HHTの可能性がある児は診断時にスクリーニング、方法は胸部X線+パルスオキシメトリまたは経胸壁コントラスト心エコー、CTはスクリーニングの第一選択ではなく陽性時の確認検査、とする部分(第2版国際HHTガイドラインを引用する総説)。数値の照合：該当なし'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: HHT ガイドライン公式サイトの補足資料（小児・妊娠の章）で確認。成人のスクリーニングの推奨は本文の該当部分で確認していない。PMID・頁未確認。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)'
@@ -1137,7 +1425,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1149,6 +1437,12 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-449 の区分の訂正にあわせて provenance.source_class を UNKNOWN から RESTRICTED にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 32894695 に設定（DOI 10.7326/M20-1443 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PV-030
   domain: PV
   subdomain: 肺動静脈瘻
@@ -1164,13 +1458,19 @@
     source_ref: SRC-449
     source: Faughnan ME, Mager JJ, Hetts SW, et al. Second International Guidelines for the Diagnosis and Management of Hereditary Hemorrhagic Telangiectasia. Ann Intern Med 2020;173（2020年9月8日 早期公開）
     doi: 10.7326/M20-1443
-    pmid: null
+    pmid: '32894695'
     pmcid: null
     url: https://hhtguidelines.org/wp-content/uploads/2020/09/Second-International-HHT-GL-Supp1-Annals-2020-1.pdf
     source_license: 未確認
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（OPEN、作り手の調査 2026-11-08）：Kaufman CS, Nguyen MA, Bezold A, Chesnutt MS. Pediatric Pulmonary Arteriovenous Malformations in Patients with Hereditary Hemorrhagic Telangiectasia: Screening, Diagnosis, and Management. J Clin Med 2025;14(11):3739（https://www.mdpi.com/2077-0383/14/11/3739）。裏づける部分：治療部分: 大きい・生理学的に有意な肺動静脈奇形は経カテーテル塞栓術で治療、酸素飽和度低下を伴うものが治療対象、流入動脈径3 mm以上が塞栓術の適応、とする部分。数値の照合：一致(流入動脈径: カード=3 mm以上 / 候補=at least 3 mm)'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 補足資料で確認。無症状の小児では通常5年ごとにスクリーニングを繰り返す（強い推奨）。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)'
@@ -1179,7 +1479,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1191,6 +1491,12 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-449 の区分の訂正にあわせて provenance.source_class を UNKNOWN から RESTRICTED にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 32894695 に設定（DOI 10.7326/M20-1443 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PV-031
   domain: PV
   subdomain: 肺動静脈瘻
@@ -1206,13 +1512,19 @@
     source_ref: SRC-449
     source: Faughnan ME, Mager JJ, Hetts SW, et al. Second International Guidelines for the Diagnosis and Management of Hereditary Hemorrhagic Telangiectasia. Ann Intern Med 2020;173（2020年9月8日 早期公開）
     doi: 10.7326/M20-1443
-    pmid: null
+    pmid: '32894695'
     pmcid: null
     url: https://hhtguidelines.org/wp-content/uploads/2020/09/Second-International-HHT-GL-Supp1-Annals-2020-1.pdf
     source_license: 未確認
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 補足資料の背景の記述で確認。妊娠に関する推奨本体（合意率・推奨の強さ）は抽出範囲外で未確認。
   curriculum:
     core_curriculum: 'PS-02-07-05 (id: JkxnuRE)'
@@ -1221,7 +1533,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1230,6 +1542,12 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-449 の区分の訂正にあわせて provenance.source_class を UNKNOWN から RESTRICTED にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 32894695 に設定（DOI 10.7326/M20-1443 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PV-032
   domain: PV
   subdomain: 左心系疾患に伴う肺高血圧症
@@ -1251,6 +1569,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（OPEN、作り手の調査 2026-11-08）：Kularatne M, Gerges C, Jevnikar M, Humbert M, Montani D. Updated Clinical Classification and Hemodynamic Definitions of Pulmonary Hypertension and Its Clinical Implications. J Cardiovasc Dev Dis 2024;11(3):78（https://mdpi-res.com/d_attachment/jcdd/jcdd-11-00078/article_deploy/jcdd-11-00078.pdf?version=1709019098）。裏づける部分：血行動態定義の全部: 第2群は毛細血管後性で平均肺動脈圧20 mmHg超かつ楔入圧15 mmHg超、肺血管抵抗2 WU以下=孤立性・2 WU超=混合性、とする部分(Table 2)。基礎疾患(左心疾患)治療が基本という原則も同総説の含意と一致。数値の照合：…'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.ersjournals.com/user-licence
+      notes: null
   uncertainty: 閾値（平均肺動脈圧・肺動脈楔入圧・肺血管抵抗）と推奨クラスは ESC/ERS 2022 ガイドライン本文（第8章の定義と推奨表22A）から読み取り。PV-020 が「楔入圧・肺血管抵抗の閾値は本文で確認してからカードを追加する」としていた血行動態の定義を本カードで補った。薬剤について、主張は肺動脈性肺高血圧症の承認薬というクラス単位の記述で個別の薬剤名は含まない。これらの薬剤は国内では肺動脈性肺高血圧症（第1群）に承認されており、左心系疾患に伴う肺高血圧症（第2群）への適応はない。心不全そのものの治療内容は循環器のカードが担う。
   curriculum:
     kokushi: 医学各論 Ⅳ-5-C-①（左心系疾患に伴う肺高血圧症、a）
@@ -1259,7 +1583,7 @@
     created: '2026-11-01'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-01'
@@ -1268,3 +1592,6 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（OPEN、作り手の調査 2026-11-08）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）

@@ -12,13 +12,19 @@
     source_ref: SRC-163
     source: 'Oakland K, Chadwick G, East JE, et al. Diagnosis and management of acute lower gastrointestinal bleeding: guidelines from the British Society of Gastroenterology. Gut 2019;68:776-789'
     doi: 10.1136/gutjnl-2018-317807
-    pmid: null
+    pmid: '30792244'
     pmcid: null
     url: https://doi.org/10.1136/gutjnl-2018-317807
     source_license: CC BY-NC 4.0（No commercial re-use）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 数値はガイドラインが引用した研究による（二次資料経由）
   curriculum:
     core_curriculum: 'PS-02-08-02 (id: JkxnuRM)；TBL-02-07-020 (id: JlAKpkk)'
@@ -27,12 +33,18 @@
     created: '2026-10-18'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-18'
     by: claude-code
     change: 取り込み：raw/07_cross_sectional.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 30792244 に設定（DOI 10.1136/gutjnl-2018-317807 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: XS-002
   domain: XS
   subdomain: 急性下部消化管出血
@@ -47,13 +59,19 @@
     source_ref: SRC-163
     source: 'Oakland K, Chadwick G, East JE, et al. Diagnosis and management of acute lower gastrointestinal bleeding: guidelines from the British Society of Gastroenterology. Gut 2019;68:776-789'
     doi: 10.1136/gutjnl-2018-317807
-    pmid: null
+    pmid: '30792244'
     pmcid: null
     url: https://doi.org/10.1136/gutjnl-2018-317807
     source_license: CC BY-NC 4.0（No commercial re-use）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（OPEN、作り手の調査バッチ40 2026-11-11）：Antonucci E, Zanichelli I, Rimondi A, et al. Acute Gastrointestinal Bleeding: An Update and a Practical Diagnostic Approach. Diagnostics (Basel). 2026（CC BY、PMID 41897593、DOI 10.3390/diagnostics16060860、PMC13024830、新規 SRC 候補）。裏づける部分と留保：血行動態が不安定でショック指数が陽性なら、出血部位の特定に緊急 CT 血管造影を行う位置づけは一致。ショック指数1超の定義、β遮断薬服用時の注意、「最も速く低侵襲」という表現は載らない'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-02 (id: JkxnuRM)；TBL-02-07-020 (id: JlAKpkk)；TBL-02-07-029 (id: JlAKplA)'
@@ -62,7 +80,7 @@
     created: '2026-10-18'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-18'
@@ -71,6 +89,12 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（OPEN、作り手の調査バッチ40 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 30792244 に設定（DOI 10.1136/gutjnl-2018-317807 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: XS-003
   domain: XS
   subdomain: 急性下部消化管出血
@@ -85,13 +109,19 @@
     source_ref: SRC-163
     source: 'Oakland K, Chadwick G, East JE, et al. Diagnosis and management of acute lower gastrointestinal bleeding: guidelines from the British Society of Gastroenterology. Gut 2019;68:776-789'
     doi: 10.1136/gutjnl-2018-317807
-    pmid: null
+    pmid: '30792244'
     pmcid: null
     url: https://doi.org/10.1136/gutjnl-2018-317807
     source_license: CC BY-NC 4.0（No commercial re-use）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 数値はガイドラインが引用した研究による（二次資料経由）
   curriculum:
     core_curriculum: 'PS-02-08-02 (id: JkxnuRM)；TBL-02-07-020 (id: JlAKpkk)；TBL-02-07-019 (id: JlAKpkg)'
@@ -100,12 +130,18 @@
     created: '2026-10-18'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-18'
     by: claude-code
     change: 取り込み：raw/07_cross_sectional.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 30792244 に設定（DOI 10.1136/gutjnl-2018-317807 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: XS-004
   domain: XS
   subdomain: 急性下部消化管出血
@@ -120,13 +156,19 @@
     source_ref: SRC-163
     source: 'Oakland K, Chadwick G, East JE, et al. Diagnosis and management of acute lower gastrointestinal bleeding: guidelines from the British Society of Gastroenterology. Gut 2019;68:776-789'
     doi: 10.1136/gutjnl-2018-317807
-    pmid: null
+    pmid: '30792244'
     pmcid: null
     url: https://doi.org/10.1136/gutjnl-2018-317807
     source_license: CC BY-NC 4.0（No commercial re-use）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（OPEN、作り手の調査バッチ40 2026-11-11）：Mohammadyari F, Aflak A, ZareDini M, et al. Risk stratification and scoring systems in upper and lower gastrointestinal bleeding: review of performance and limitations. Front Med. 2025（CC BY、PMID 40620435、DOI 10.3389/fmed.2025.1564015、PMC12226541、新規 SRC 候補）。裏づける部分と留保：Oakland スコアの構成要素（年齢、性別、入院歴、直腸診の血液、心拍数、収縮期血圧、ヘモグロビン）と8点以下のカットオフは一致。「8点以下で95%が安全に退院」の95%は載らず、総説は感度98.4%という別の枠組みで述べる（両値記録）'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-02 (id: JkxnuRM)；TBL-02-07-020 (id: JlAKpkk)'
@@ -135,7 +177,7 @@
     created: '2026-10-18'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-18'
@@ -144,6 +186,12 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（OPEN、作り手の調査バッチ40 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 30792244 に設定（DOI 10.1136/gutjnl-2018-317807 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: XS-005
   domain: XS
   subdomain: 急性下部消化管出血
@@ -158,13 +206,19 @@
     source_ref: SRC-163
     source: 'Oakland K, Chadwick G, East JE, et al. Diagnosis and management of acute lower gastrointestinal bleeding: guidelines from the British Society of Gastroenterology. Gut 2019;68:776-789'
     doi: 10.1136/gutjnl-2018-317807
-    pmid: null
+    pmid: '30792244'
     pmcid: null
     url: https://doi.org/10.1136/gutjnl-2018-317807
     source_license: CC BY-NC 4.0（No commercial re-use）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 上部消化管出血の制限輸血（UG 側のカード）と同じ考え方
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-04 (id: JkxnuRU)；TBL-02-07-020 (id: JlAKpkk)'
@@ -173,12 +227,18 @@
     created: '2026-10-18'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-18'
     by: claude-code
     change: 取り込み：raw/07_cross_sectional.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 30792244 に設定（DOI 10.1136/gutjnl-2018-317807 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: XS-006
   domain: XS
   subdomain: 急性下部消化管出血
@@ -193,13 +253,19 @@
     source_ref: SRC-163
     source: 'Oakland K, Chadwick G, East JE, et al. Diagnosis and management of acute lower gastrointestinal bleeding: guidelines from the British Society of Gastroenterology. Gut 2019;68:776-789'
     doi: 10.1136/gutjnl-2018-317807
-    pmid: null
+    pmid: '30792244'
     pmcid: null
     url: https://doi.org/10.1136/gutjnl-2018-317807
     source_license: CC BY-NC 4.0（No commercial re-use）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（OPEN、作り手の調査バッチ40 2026-11-11）：Antonucci E, Zanichelli I, Rimondi A, et al. Acute Gastrointestinal Bleeding: An Update and a Practical Diagnostic Approach. Diagnostics (Basel). 2026（CC BY、PMID 41897593、DOI 10.3390/diagnostics16060860、PMC13024830、新規 SRC 候補）。裏づける部分と留保：24時間以内の早期大腸内視鏡が待機的・後期と比べて死亡・IVR・手術を改善しなかったという整理は、ルーチンの緊急大腸内視鏡を支持しないという骨格と一致。12時間の区切りと「次に空いている検査枠でよい」という運用は載らない'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-03 (id: JkxnuRQ)；TBL-02-07-020 (id: JlAKpkk)；TBL-02-07-030 (id: JlAKplE)'
@@ -208,7 +274,7 @@
     created: '2026-10-18'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-18'
@@ -217,6 +283,12 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（OPEN、作り手の調査バッチ40 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 30792244 に設定（DOI 10.1136/gutjnl-2018-317807 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: XS-007
   domain: XS
   subdomain: 急性下部消化管出血
@@ -231,13 +303,19 @@
     source_ref: SRC-163
     source: 'Oakland K, Chadwick G, East JE, et al. Diagnosis and management of acute lower gastrointestinal bleeding: guidelines from the British Society of Gastroenterology. Gut 2019;68:776-789'
     doi: 10.1136/gutjnl-2018-317807
-    pmid: null
+    pmid: '30792244'
     pmcid: null
     url: https://doi.org/10.1136/gutjnl-2018-317807
     source_license: CC BY-NC 4.0（No commercial re-use）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 大腸憩室出血後の抗血栓薬の再開（IN 側のカード）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-04 (id: JkxnuRU)；TBL-02-07-020 (id: JlAKpkk)'
@@ -246,12 +324,18 @@
     created: '2026-10-18'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-18'
     by: claude-code
     change: 取り込み：raw/07_cross_sectional.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 30792244 に設定（DOI 10.1136/gutjnl-2018-317807 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: XS-008
   domain: XS
   subdomain: 急性下部消化管出血
@@ -266,13 +350,19 @@
     source_ref: SRC-163
     source: 'Oakland K, Chadwick G, East JE, et al. Diagnosis and management of acute lower gastrointestinal bleeding: guidelines from the British Society of Gastroenterology. Gut 2019;68:776-789'
     doi: 10.1136/gutjnl-2018-317807
-    pmid: null
+    pmid: '30792244'
     pmcid: null
     url: https://doi.org/10.1136/gutjnl-2018-317807
     source_license: CC BY-NC 4.0（No commercial re-use）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（OPEN、作り手の調査バッチ40 2026-11-11）：Antonucci E, Zanichelli I, Rimondi A, et al. Acute Gastrointestinal Bleeding: An Update and a Practical Diagnostic Approach. Diagnostics (Basel). 2026（CC BY、PMID 41897593、DOI 10.3390/diagnostics16060860、PMC13024830、新規 SRC 候補）。裏づける部分と留保：原因の頻度順（憩室症が最多、良性の肛門・直腸疾患、虚血性大腸炎など）の骨格は一致。良性の肛門・直腸疾患16.7%、23%が診断のつかないまま退院という監査の数値は載らない'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 数値はガイドラインが引用した研究による（二次資料経由）
   curriculum:
     core_curriculum: 'PS-02-08-02 (id: JkxnuRM)；TBL-02-07-020 (id: JlAKpkk)'
@@ -281,7 +371,7 @@
     created: '2026-10-18'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-18'
@@ -290,6 +380,12 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（OPEN、作り手の調査バッチ40 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 30792244 に設定（DOI 10.1136/gutjnl-2018-317807 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: XS-009
   domain: XS
   subdomain: 鉄欠乏性貧血と消化管の精査
@@ -304,13 +400,19 @@
     source_ref: SRC-164
     source: Snook J, Bhala N, Beales ILP, et al. British Society of Gastroenterology guidelines for the management of iron deficiency anaemia in adults. Gut 2021;70:2030-2051
     doi: 10.1136/gutjnl-2021-325210
-    pmid: null
-    pmcid: null
+    pmid: '34497146'
+    pmcid: PMC8515119
     url: https://doi.org/10.1136/gutjnl-2021-325210
     source_license: CC BY-NC 4.0（No commercial re-use）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc/4.0/
+      notes: null
   uncertainty: 有病率はガイドラインが引用した研究による（二次資料経由）
   curriculum:
     core_curriculum: 'PS-02-08-03 (id: JkxnuRQ)'
@@ -319,7 +421,7 @@
     created: '2026-10-18'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-18'
@@ -328,6 +430,15 @@
   - date: '2026-11-01'
     by: claude-code
     change: ブラッシュアップE：出題基準の番号を付記した（なし → 医学各論 Ⅶ-1-A-①（鉄欠乏性貧血、a）。作り手の区分A、名称は項目表に合わせた）。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 34497146 に設定（DOI 10.1136/gutjnl-2021-325210 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC8515119 に設定（DOI 10.1136/gutjnl-2021-325210 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: XS-010
   domain: XS
   subdomain: 鉄欠乏性貧血と消化管の精査
@@ -342,13 +453,19 @@
     source_ref: SRC-164
     source: Snook J, Bhala N, Beales ILP, et al. British Society of Gastroenterology guidelines for the management of iron deficiency anaemia in adults. Gut 2021;70:2030-2051
     doi: 10.1136/gutjnl-2021-325210
-    pmid: null
-    pmcid: null
+    pmid: '34497146'
+    pmcid: PMC8515119
     url: https://doi.org/10.1136/gutjnl-2021-325210
     source_license: CC BY-NC 4.0（No commercial re-use）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（GOV_US、作り手の調査バッチ40 2026-11-11）：NIH Office of Dietary Supplements「Iron - Health Professional Fact Sheet」（GOV_US、新規 SRC 候補）。裏づける部分と留保：血清フェリチン30 µg/L未満が鉄欠乏を示唆すること、炎症でフェリチンが上がり鉄欠乏でも見かけ上正常になりうることは一致。15 µg/L と BSG の45 µg/L の目安は載らない
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc/4.0/
+      notes: null
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-03 (id: JkxnuRQ)'
@@ -357,7 +474,7 @@
     created: '2026-10-18'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-18'
@@ -369,6 +486,15 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（GOV_US、作り手の調査バッチ40 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 34497146 に設定（DOI 10.1136/gutjnl-2021-325210 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC8515119 に設定（DOI 10.1136/gutjnl-2021-325210 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: XS-011
   domain: XS
   subdomain: 鉄欠乏性貧血と消化管の精査
@@ -383,13 +509,19 @@
     source_ref: SRC-164
     source: Snook J, Bhala N, Beales ILP, et al. British Society of Gastroenterology guidelines for the management of iron deficiency anaemia in adults. Gut 2021;70:2030-2051
     doi: 10.1136/gutjnl-2021-325210
-    pmid: null
-    pmcid: null
+    pmid: '34497146'
+    pmcid: PMC8515119
     url: https://doi.org/10.1136/gutjnl-2021-325210
     source_license: CC BY-NC 4.0（No commercial re-use）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（OPEN、作り手の調査バッチ40 2026-11-11）：Iqbal H. Diagnostic Yield After Negative Bidirectional Endoscopy for Iron Deficiency Anaemia: A Single-Centre Audit of Downstream Investigations in the UK Two-Week-Wait Pathway. Cureus. 2026（CC BY、PMID 42367528、DOI 10.7759/cureus.109740、PMC13308496、新規 SRC 候補）。裏づける部分と留保：新たに IDA と診断された成人男性と閉経後女性では両方向内視鏡が最初の標準検査で、代替として CT コロノグラフィーが認められることは一致。癌8〜10%、約3分の1に意味のある病変という頻度は載らない'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc/4.0/
+      notes: null
   uncertainty: 癌と病変の頻度はガイドラインが引用した研究による（二次資料経由）
   curriculum:
     core_curriculum: 'PS-02-08-03 (id: JkxnuRQ)；TBL-02-07-030 (id: JlAKplE)'
@@ -398,7 +530,7 @@
     created: '2026-10-18'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-18'
@@ -410,6 +542,15 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（OPEN、作り手の調査バッチ40 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 34497146 に設定（DOI 10.1136/gutjnl-2021-325210 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC8515119 に設定（DOI 10.1136/gutjnl-2021-325210 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: XS-012
   domain: XS
   subdomain: 鉄欠乏性貧血と消化管の精査
@@ -424,13 +565,19 @@
     source_ref: SRC-164
     source: Snook J, Bhala N, Beales ILP, et al. British Society of Gastroenterology guidelines for the management of iron deficiency anaemia in adults. Gut 2021;70:2030-2051
     doi: 10.1136/gutjnl-2021-325210
-    pmid: null
-    pmcid: null
+    pmid: '34497146'
+    pmcid: PMC8515119
     url: https://doi.org/10.1136/gutjnl-2021-325210
     source_license: CC BY-NC 4.0（No commercial re-use）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc/4.0/
+      notes: null
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-03 (id: JkxnuRQ)；TBL-02-07-030 (id: JlAKplE)'
@@ -439,7 +586,7 @@
     created: '2026-10-18'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-18'
@@ -448,6 +595,15 @@
   - date: '2026-11-01'
     by: claude-code
     change: ブラッシュアップE：出題基準の番号を付記した（なし → 医学各論 Ⅶ-1-A-①（鉄欠乏性貧血、a）。作り手の区分A、名称は項目表に合わせた）。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 34497146 に設定（DOI 10.1136/gutjnl-2021-325210 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC8515119 に設定（DOI 10.1136/gutjnl-2021-325210 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: XS-013
   domain: XS
   subdomain: 鉄欠乏性貧血と消化管の精査
@@ -462,13 +618,19 @@
     source_ref: SRC-164
     source: Snook J, Bhala N, Beales ILP, et al. British Society of Gastroenterology guidelines for the management of iron deficiency anaemia in adults. Gut 2021;70:2030-2051
     doi: 10.1136/gutjnl-2021-325210
-    pmid: null
-    pmcid: null
+    pmid: '34497146'
+    pmcid: PMC8515119
     url: https://doi.org/10.1136/gutjnl-2021-325210
     source_license: CC BY-NC 4.0（No commercial re-use）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: セリアック病の診断は IN 側のカード
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc/4.0/
+      notes: null
   uncertainty: セリアック病の頻度はガイドラインが引用した研究による（二次資料経由）
   curriculum:
     core_curriculum: 'PS-02-08-03 (id: JkxnuRQ)'
@@ -477,7 +639,7 @@
     created: '2026-10-18'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-18'
@@ -486,6 +648,15 @@
   - date: '2026-11-01'
     by: claude-code
     change: ブラッシュアップE：出題基準の番号を付記した（なし → 医学各論 Ⅶ-1-A-①（鉄欠乏性貧血、a）。作り手の区分A、名称は項目表に合わせた）。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 34497146 に設定（DOI 10.1136/gutjnl-2021-325210 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC8515119 に設定（DOI 10.1136/gutjnl-2021-325210 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: XS-014
   domain: XS
   subdomain: 鉄欠乏性貧血と消化管の精査
@@ -500,13 +671,19 @@
     source_ref: SRC-164
     source: Snook J, Bhala N, Beales ILP, et al. British Society of Gastroenterology guidelines for the management of iron deficiency anaemia in adults. Gut 2021;70:2030-2051
     doi: 10.1136/gutjnl-2021-325210
-    pmid: null
-    pmcid: null
+    pmid: '34497146'
+    pmcid: PMC8515119
     url: https://doi.org/10.1136/gutjnl-2021-325210
     source_license: CC BY-NC 4.0（No commercial re-use）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（OPEN、作り手の調査バッチ40 2026-11-11）：Iqbal H. Diagnostic Yield After Negative Bidirectional Endoscopy for Iron Deficiency Anaemia: A Single-Centre Audit of Downstream Investigations in the UK Two-Week-Wait Pathway. Cureus. 2026（CC BY、PMID 42367528、DOI 10.7759/cureus.109740、PMC13308496、新規 SRC 候補）。裏づける部分と留保：上下部内視鏡で原因が見つからない IDA で、カプセル内視鏡や CT・MR エンテログラフィーを検討する枠組みは一致。鉄剤への反応不十分・再発という発動条件と腎・尿路の評価は載らない'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc/4.0/
+      notes: null
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-03 (id: JkxnuRQ)；TBL-02-07-030 (id: JlAKplE)'
@@ -515,7 +692,7 @@
     created: '2026-10-18'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-18'
@@ -527,6 +704,15 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（OPEN、作り手の調査バッチ40 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 34497146 に設定（DOI 10.1136/gutjnl-2021-325210 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC8515119 に設定（DOI 10.1136/gutjnl-2021-325210 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: XS-015
   domain: XS
   subdomain: 鉄欠乏性貧血と消化管の精査
@@ -541,13 +727,19 @@
     source_ref: SRC-164
     source: Snook J, Bhala N, Beales ILP, et al. British Society of Gastroenterology guidelines for the management of iron deficiency anaemia in adults. Gut 2021;70:2030-2051
     doi: 10.1136/gutjnl-2021-325210
-    pmid: null
-    pmcid: null
+    pmid: '34497146'
+    pmcid: PMC8515119
     url: https://doi.org/10.1136/gutjnl-2021-325210
     source_license: CC BY-NC 4.0（No commercial re-use）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（OPEN、作り手の調査バッチ40 2026-11-11）：García-Erce JA, García-López S, Martínez-Fancés A. Iron Deficiency and Oral Treatments: Limitations, Pharmacokinetics, and the Role of Iron Protein Succinylate in Clinical Practice. J Clin Med. 2026（CC BY、PMID 42194653、DOI 10.3390/jcm15103691、PMC13208006、新規 SRC 候補）。裏づける部分と留保：第一鉄塩（硫酸鉄・フマル酸鉄・グルコン酸鉄）が中心であること、1日1回投与と隔日投与、空腹時で吸収がよいことは一致。用量はカード元素鉄50〜100 mg、総説40〜80 mg（両値記録）'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc/4.0/
+      notes: null
   uncertainty: 英国の製剤を前提とした記述。日本の製剤と用量は添付文書で確認する
   curriculum:
     core_curriculum: 'PS-02-08-04 (id: JkxnuRU)'
@@ -556,7 +748,7 @@
     created: '2026-10-18'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-18'
@@ -568,6 +760,15 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（OPEN、作り手の調査バッチ40 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 34497146 に設定（DOI 10.1136/gutjnl-2021-325210 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC8515119 に設定（DOI 10.1136/gutjnl-2021-325210 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: XS-016
   domain: XS
   subdomain: 抗血栓薬服用者の内視鏡
@@ -582,13 +783,19 @@
     source_ref: SRC-165
     source: 'Veitch AM, Radaelli F, Alikhan R, et al. Endoscopy in patients on antiplatelet or anticoagulant therapy: British Society of Gastroenterology (BSG) and European Society of Gastrointestinal Endoscopy (ESGE) guideline update. Gut 2021;70:1611-1628'
     doi: 10.1136/gutjnl-2021-325184
-    pmid: null
-    pmcid: null
+    pmid: '34362780'
+    pmcid: PMC8355884
     url: https://doi.org/10.1136/gutjnl-2021-325184
     source_license: CC BY-NC 4.0（No commercial re-use）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc/4.0/
+      notes: null
   uncertainty: 日本の消化器内視鏡学会の指針とは分類と対応が一部異なる
   curriculum:
     core_curriculum: 'PS-02-08-03 (id: JkxnuRQ)；TBL-02-07-030 (id: JlAKplE)'
@@ -597,12 +804,21 @@
     created: '2026-10-18'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-18'
     by: claude-code
     change: 取り込み：raw/07_cross_sectional.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 34362780 に設定（DOI 10.1136/gutjnl-2021-325184 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC8355884 に設定（DOI 10.1136/gutjnl-2021-325184 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: XS-017
   domain: XS
   subdomain: 抗血栓薬服用者の内視鏡
@@ -617,13 +833,19 @@
     source_ref: SRC-165
     source: 'Veitch AM, Radaelli F, Alikhan R, et al. Endoscopy in patients on antiplatelet or anticoagulant therapy: British Society of Gastroenterology (BSG) and European Society of Gastrointestinal Endoscopy (ESGE) guideline update. Gut 2021;70:1611-1628'
     doi: 10.1136/gutjnl-2021-325184
-    pmid: null
-    pmcid: null
+    pmid: '34362780'
+    pmcid: PMC8355884
     url: https://doi.org/10.1136/gutjnl-2021-325184
     source_license: CC BY-NC 4.0（No commercial re-use）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc/4.0/
+      notes: null
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-03 (id: JkxnuRQ)；TBL-02-07-030 (id: JlAKplE)'
@@ -632,12 +854,21 @@
     created: '2026-10-18'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-18'
     by: claude-code
     change: 取り込み：raw/07_cross_sectional.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 34362780 に設定（DOI 10.1136/gutjnl-2021-325184 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC8355884 に設定（DOI 10.1136/gutjnl-2021-325184 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: XS-018
   domain: XS
   subdomain: 抗血栓薬服用者の内視鏡
@@ -652,13 +883,19 @@
     source_ref: SRC-165
     source: 'Veitch AM, Radaelli F, Alikhan R, et al. Endoscopy in patients on antiplatelet or anticoagulant therapy: British Society of Gastroenterology (BSG) and European Society of Gastrointestinal Endoscopy (ESGE) guideline update. Gut 2021;70:1611-1628'
     doi: 10.1136/gutjnl-2021-325184
-    pmid: null
-    pmcid: null
+    pmid: '34362780'
+    pmcid: PMC8355884
     url: https://doi.org/10.1136/gutjnl-2021-325184
     source_license: CC BY-NC 4.0（No commercial re-use）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc/4.0/
+      notes: null
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-03 (id: JkxnuRQ)；TBL-02-07-033 (id: JlAKplQ)'
@@ -667,12 +904,21 @@
     created: '2026-10-18'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-18'
     by: claude-code
     change: 取り込み：raw/07_cross_sectional.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 34362780 に設定（DOI 10.1136/gutjnl-2021-325184 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC8355884 に設定（DOI 10.1136/gutjnl-2021-325184 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: XS-019
   domain: XS
   subdomain: 抗血栓薬服用者の内視鏡
@@ -687,13 +933,19 @@
     source_ref: SRC-165
     source: 'Veitch AM, Radaelli F, Alikhan R, et al. Endoscopy in patients on antiplatelet or anticoagulant therapy: British Society of Gastroenterology (BSG) and European Society of Gastrointestinal Endoscopy (ESGE) guideline update. Gut 2021;70:1611-1628'
     doi: 10.1136/gutjnl-2021-325184
-    pmid: null
-    pmcid: null
+    pmid: '34362780'
+    pmcid: PMC8355884
     url: https://doi.org/10.1136/gutjnl-2021-325184
     source_license: CC BY-NC 4.0（No commercial re-use）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc/4.0/
+      notes: null
   uncertainty: 「最終服用を3日前」の表現はガイドラインの記述どおり。日本の指針とは休薬期間が異なる
   curriculum:
     core_curriculum: 'PS-02-08-03 (id: JkxnuRQ)；TBL-02-07-033 (id: JlAKplQ)'
@@ -702,12 +954,21 @@
     created: '2026-10-18'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-18'
     by: claude-code
     change: 取り込み：raw/07_cross_sectional.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 34362780 に設定（DOI 10.1136/gutjnl-2021-325184 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC8355884 に設定（DOI 10.1136/gutjnl-2021-325184 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: XS-020
   domain: XS
   subdomain: 抗血栓薬服用者の内視鏡
@@ -722,13 +983,19 @@
     source_ref: SRC-165
     source: 'Veitch AM, Radaelli F, Alikhan R, et al. Endoscopy in patients on antiplatelet or anticoagulant therapy: British Society of Gastroenterology (BSG) and European Society of Gastrointestinal Endoscopy (ESGE) guideline update. Gut 2021;70:1611-1628'
     doi: 10.1136/gutjnl-2021-325184
-    pmid: null
-    pmcid: null
+    pmid: '34362780'
+    pmcid: PMC8355884
     url: https://doi.org/10.1136/gutjnl-2021-325184
     source_license: CC BY-NC 4.0（No commercial re-use）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc/4.0/
+      notes: null
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-03 (id: JkxnuRQ)；TBL-02-07-033 (id: JlAKplQ)'
@@ -737,12 +1004,21 @@
     created: '2026-10-18'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-18'
     by: claude-code
     change: 取り込み：raw/07_cross_sectional.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 34362780 に設定（DOI 10.1136/gutjnl-2021-325184 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC8355884 に設定（DOI 10.1136/gutjnl-2021-325184 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: XS-021
   domain: XS
   subdomain: 抗血栓薬服用者の内視鏡
@@ -757,13 +1033,19 @@
     source_ref: SRC-165
     source: 'Veitch AM, Radaelli F, Alikhan R, et al. Endoscopy in patients on antiplatelet or anticoagulant therapy: British Society of Gastroenterology (BSG) and European Society of Gastrointestinal Endoscopy (ESGE) guideline update. Gut 2021;70:1611-1628'
     doi: 10.1136/gutjnl-2021-325184
-    pmid: null
-    pmcid: null
+    pmid: '34362780'
+    pmcid: PMC8355884
     url: https://doi.org/10.1136/gutjnl-2021-325184
     source_license: CC BY-NC 4.0（No commercial re-use）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 下部消化管出血での抗血栓薬の扱い（SRC-163）と整合
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc/4.0/
+      notes: null
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-04 (id: JkxnuRU)；TBL-02-07-019 (id: JlAKpkg)；TBL-02-07-020 (id: JlAKpkk)'
@@ -772,12 +1054,21 @@
     created: '2026-10-18'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-18'
     by: claude-code
     change: 取り込み：raw/07_cross_sectional.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 34362780 に設定（DOI 10.1136/gutjnl-2021-325184 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC8355884 に設定（DOI 10.1136/gutjnl-2021-325184 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: XS-022
   domain: XS
   subdomain: 大腸内視鏡の質の指標
@@ -791,13 +1082,19 @@
     source_ref: SRC-167
     source: 'Kaminski MF, Thomas-Gibson S, Bugajski M, et al. Performance measures for lower gastrointestinal endoscopy: a European Society of Gastrointestinal Endoscopy (ESGE) quality improvement initiative. United European Gastroenterol J 2017;5:309-334（Endoscopy 誌と同時掲載）'
     doi: 10.1177/2050640617700014
-    pmid: null
-    pmcid: null
+    pmid: '28507745'
+    pmcid: PMC5415221
     url: https://doi.org/10.1177/2050640617700014
     source_license: 未確認（リポジトリの表示は Taverne）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（OPEN、作り手の調査バッチ40 2026-11-11）：Zagari RM, Frazzoni L, Fuccio L, et al. Adherence to ESGE Quality Performance Measures for Upper and Lower Gastrointestinal Endoscopy: A Nationwide Survey From the Italian Society of Digestive Endoscopy. Front Med. 2022（CC BY、PMID 35463020、DOI 10.3389/fmed.2022.868449、PMC9018975、新規 SRC 候補）。裏づける部分と留保：ESGE の下部消化管内視鏡の主要業績指標の枠組み、盲腸到達率90%以上・ADR 25%以上の最低基準は一致。前処置の最低基準90%と目標値95%は載らない'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-03 (id: JkxnuRQ)；TBL-02-07-030 (id: JlAKplE)'
@@ -806,7 +1103,7 @@
     created: '2026-10-18'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-18'
@@ -818,6 +1115,15 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（OPEN、作り手の調査バッチ40 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 28507745 に設定（DOI 10.1177/2050640617700014 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC5415221 に設定（DOI 10.1177/2050640617700014 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: XS-023
   domain: XS
   subdomain: 大腸内視鏡の質の指標
@@ -831,13 +1137,19 @@
     source_ref: SRC-167
     source: 'Kaminski MF, Thomas-Gibson S, Bugajski M, et al. Performance measures for lower gastrointestinal endoscopy: a European Society of Gastrointestinal Endoscopy (ESGE) quality improvement initiative. United European Gastroenterol J 2017;5:309-334（Endoscopy 誌と同時掲載）'
     doi: 10.1177/2050640617700014
-    pmid: null
-    pmcid: null
+    pmid: '28507745'
+    pmcid: PMC5415221
     url: https://doi.org/10.1177/2050640617700014
     source_license: 未確認（リポジトリの表示は Taverne）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（OPEN、作り手の調査バッチ40 2026-11-11）：Zagari RM, Frazzoni L, Fuccio L, et al. Adherence to ESGE Quality Performance Measures for Upper and Lower Gastrointestinal Endoscopy: A Nationwide Survey From the Italian Society of Digestive Endoscopy. Front Med. 2022（CC BY、PMID 35463020、DOI 10.3389/fmed.2022.868449、PMC9018975、新規 SRC 候補）。裏づける部分と留保：合併症（7日・30日の再入院を含む）の登録が主要業績指標であること、合併症率約0.5%が最低基準であることは一致。抜去時間（最低6分・目標10分）とポリープ切除の基準値（80%・90%）は載らない'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-03 (id: JkxnuRQ)；TBL-02-07-030 (id: JlAKplE)'
@@ -846,7 +1158,7 @@
     created: '2026-10-18'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-18'
@@ -858,6 +1170,15 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（OPEN、作り手の調査バッチ40 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 28507745 に設定（DOI 10.1177/2050640617700014 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC5415221 に設定（DOI 10.1177/2050640617700014 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: XS-024
   domain: XS
   subdomain: 肝機能検査値の異常と黄疸
@@ -872,13 +1193,19 @@
     source_ref: SRC-166
     source: Newsome PN, Cramb R, Davison SM, et al. Guidelines on the management of abnormal liver blood tests. Gut 2018;67:6-19
     doi: 10.1136/gutjnl-2017-314924
-    pmid: null
-    pmcid: null
+    pmid: '29122851'
+    pmcid: PMC5754852
     url: https://doi.org/10.1136/gutjnl-2017-314924
     source_license: CC BY 4.0。ユーザー提供の刊行版PDFで確認
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 異常の頻度はガイドラインが引用した研究による（二次資料経由）
   curriculum:
     core_curriculum: 'PS-02-08-03 (id: JkxnuRQ)；TBL-02-07-023 (id: JlAKpks)'
@@ -887,12 +1214,21 @@
     created: '2026-10-18'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-18'
     by: claude-code
     change: 取り込み：raw/07_cross_sectional.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 29122851 に設定（DOI 10.1136/gutjnl-2017-314924 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC5754852 に設定（DOI 10.1136/gutjnl-2017-314924 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: XS-025
   domain: XS
   subdomain: 肝機能検査値の異常と黄疸
@@ -907,13 +1243,19 @@
     source_ref: SRC-166
     source: Newsome PN, Cramb R, Davison SM, et al. Guidelines on the management of abnormal liver blood tests. Gut 2018;67:6-19
     doi: 10.1136/gutjnl-2017-314924
-    pmid: null
-    pmcid: null
+    pmid: '29122851'
+    pmcid: PMC5754852
     url: https://doi.org/10.1136/gutjnl-2017-314924
     source_license: CC BY 4.0。ユーザー提供の刊行版PDFで確認
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-03 (id: JkxnuRQ)；TBL-02-07-023 (id: JlAKpks)'
@@ -922,12 +1264,21 @@
     created: '2026-10-18'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-18'
     by: claude-code
     change: 取り込み：raw/07_cross_sectional.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 29122851 に設定（DOI 10.1136/gutjnl-2017-314924 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC5754852 に設定（DOI 10.1136/gutjnl-2017-314924 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: XS-026
   domain: XS
   subdomain: 肝機能検査値の異常と黄疸
@@ -942,13 +1293,19 @@
     source_ref: SRC-166
     source: Newsome PN, Cramb R, Davison SM, et al. Guidelines on the management of abnormal liver blood tests. Gut 2018;67:6-19
     doi: 10.1136/gutjnl-2017-314924
-    pmid: null
-    pmcid: null
+    pmid: '29122851'
+    pmcid: PMC5754852
     url: https://doi.org/10.1136/gutjnl-2017-314924
     source_license: CC BY 4.0。ユーザー提供の刊行版PDFで確認
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-03 (id: JkxnuRQ)；TBL-02-07-023 (id: JlAKpks)；TBL-02-07-029 (id: JlAKplA)'
@@ -957,12 +1314,21 @@
     created: '2026-10-18'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-18'
     by: claude-code
     change: 取り込み：raw/07_cross_sectional.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 29122851 に設定（DOI 10.1136/gutjnl-2017-314924 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC5754852 に設定（DOI 10.1136/gutjnl-2017-314924 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: XS-027
   domain: XS
   subdomain: 肝機能検査値の異常と黄疸
@@ -977,13 +1343,19 @@
     source_ref: SRC-166
     source: Newsome PN, Cramb R, Davison SM, et al. Guidelines on the management of abnormal liver blood tests. Gut 2018;67:6-19
     doi: 10.1136/gutjnl-2017-314924
-    pmid: null
-    pmcid: null
+    pmid: '29122851'
+    pmcid: PMC5754852
     url: https://doi.org/10.1136/gutjnl-2017-314924
     source_license: CC BY 4.0。ユーザー提供の刊行版PDFで確認
     legal_basis: B
     source_class: OPEN
     corroboration: Gilbert 症候群の病態は LV 側のカード
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 有病率はガイドラインが引用した研究による（二次資料経由）
   curriculum:
     core_curriculum: 'PS-02-08-03 (id: JkxnuRQ)；TBL-02-07-023 (id: JlAKpks)'
@@ -992,7 +1364,7 @@
     created: '2026-10-18'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-18'
@@ -1001,6 +1373,15 @@
   - date: '2026-11-01'
     by: claude-code
     change: ブラッシュアップE：出題基準の番号を付記した（なし → 医学各論 Ⅵ-6-E-①（ビリルビン代謝の異常、a）；医学各論 Ⅹ-9-D-①（体質性黄疸、b）。作り手の区分A、名称は項目表に合わせた）。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 29122851 に設定（DOI 10.1136/gutjnl-2017-314924 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC5754852 に設定（DOI 10.1136/gutjnl-2017-314924 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: XS-028
   domain: XS
   subdomain: 肝機能検査値の異常と黄疸
@@ -1015,13 +1396,19 @@
     source_ref: SRC-166
     source: Newsome PN, Cramb R, Davison SM, et al. Guidelines on the management of abnormal liver blood tests. Gut 2018;67:6-19
     doi: 10.1136/gutjnl-2017-314924
-    pmid: null
-    pmcid: null
+    pmid: '29122851'
+    pmcid: PMC5754852
     url: https://doi.org/10.1136/gutjnl-2017-314924
     source_license: CC BY 4.0。ユーザー提供の刊行版PDFで確認
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-03 (id: JkxnuRQ)；TBL-02-07-023 (id: JlAKpks)'
@@ -1030,12 +1417,21 @@
     created: '2026-10-18'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-18'
     by: claude-code
     change: 取り込み：raw/07_cross_sectional.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 29122851 に設定（DOI 10.1136/gutjnl-2017-314924 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC5754852 に設定（DOI 10.1136/gutjnl-2017-314924 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: XS-029
   domain: XS
   subdomain: 肝機能検査値の異常と黄疸
@@ -1050,13 +1446,19 @@
     source_ref: SRC-166
     source: Newsome PN, Cramb R, Davison SM, et al. Guidelines on the management of abnormal liver blood tests. Gut 2018;67:6-19
     doi: 10.1136/gutjnl-2017-314924
-    pmid: null
-    pmcid: null
+    pmid: '29122851'
+    pmcid: PMC5754852
     url: https://doi.org/10.1136/gutjnl-2017-314924
     source_license: CC BY 4.0。ユーザー提供の刊行版PDFで確認
     legal_basis: B
     source_class: OPEN
     corroboration: 日本の NAFLD/NASH 診療GL での FIB-4 の使い方は LV 側のカード
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-03 (id: JkxnuRQ)'
@@ -1065,7 +1467,7 @@
     created: '2026-10-18'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-18'
@@ -1074,6 +1476,15 @@
   - date: '2026-11-01'
     by: claude-code
     change: ブラッシュアップE：出題基準の番号を付記した（なし → 医学各論 Ⅵ-6-E-②（脂肪肝、a）。作り手の区分A、名称は項目表に合わせた）。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 29122851 に設定（DOI 10.1136/gutjnl-2017-314924 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC5754852 に設定（DOI 10.1136/gutjnl-2017-314924 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: XS-030
   domain: XS
   subdomain: 肝機能検査値の異常と黄疸
@@ -1088,13 +1499,19 @@
     source_ref: SRC-166
     source: Newsome PN, Cramb R, Davison SM, et al. Guidelines on the management of abnormal liver blood tests. Gut 2018;67:6-19
     doi: 10.1136/gutjnl-2017-314924
-    pmid: null
-    pmcid: null
+    pmid: '29122851'
+    pmcid: PMC5754852
     url: https://doi.org/10.1136/gutjnl-2017-314924
     source_license: CC BY 4.0。ユーザー提供の刊行版PDFで確認
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 英国の単位（1単位＝純アルコール8 g）を前提とする
   curriculum:
     core_curriculum: 'PS-02-08-03 (id: JkxnuRQ)；TBL-02-07-023 (id: JlAKpks)'
@@ -1103,12 +1520,21 @@
     created: '2026-10-18'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-18'
     by: claude-code
     change: 取り込み：raw/07_cross_sectional.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 29122851 に設定（DOI 10.1136/gutjnl-2017-314924 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC5754852 に設定（DOI 10.1136/gutjnl-2017-314924 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: XS-031
   domain: XS
   subdomain: 低栄養の診断（GLIM）
@@ -1130,6 +1556,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: 元の主出典：SRC-168（Cederholm T, Jensen GL, Correia MITD, et al. GLIM criteria for the diagnosis of malnutrition - A consensus report from the global clinical nutrition community. Clin Nutr 2019;38:1-9）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-02 (id: JkxnuRM)；TBL-02-07-032 (id: JlAKplM)'
@@ -1138,7 +1570,7 @@
     created: '2026-10-18'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-18'
@@ -1150,6 +1582,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: 主出典を SRC-168 から自由に使える資料 SRC-5010 に置き換え、元の主出典を corroboration に記録した（作り手の判定 A：GLIM の2段階の進め方、表現型3基準・病因2基準、少なくとも1つずつで診断することが CC BY の全文に明記され、主張全体と一致（作り手の調査バッチ40。Enge 2024〔CC BY〕も同じ枠組み））。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: XS-032
   domain: XS
   subdomain: 低栄養の診断（GLIM）
@@ -1164,13 +1599,19 @@
     source_ref: SRC-168
     source: Cederholm T, Jensen GL, Correia MITD, et al. GLIM criteria for the diagnosis of malnutrition - A consensus report from the global clinical nutrition community. Clin Nutr 2019;38:1-9
     doi: 10.1016/j.clnu.2018.08.002
-    pmid: null
+    pmid: '30181091'
     pmcid: null
     url: https://doi.org/10.1016/j.clnu.2018.08.002
     source_license: 出版社の著作物（Elsevier。著者最終稿で確認）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（OPEN、作り手の調査バッチ40 2026-11-11）：Enge M, Peelen FO, Nielsen RL, et al. Malnutrition prevalence according to GLIM and its feasibility in geriatric patients: a prospective cross-sectional study. Eur J Nutr. 2024（CC BY、PMID 38240774、DOI 10.1007/s00394-023-03323-5、PMC10948466、新規 SRC 候補）。裏づける部分と留保：表現型の閾値（6か月以内で5%超または長期で10%超の体重減少、BMI は70歳未満で20未満・70歳以上で22未満、筋肉量の減少）は一致。アジアの BMI 基準は載らない。長期の体重減少は運用上「2年以内で10%超」と表現が異なる'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 不等号（以上・以下）は著者最終稿の抽出で一部欠けており、刊行版で確認する
   curriculum:
     core_curriculum: 'PS-02-08-02 (id: JkxnuRM)；TBL-02-07-032 (id: JlAKplM)'
@@ -1179,7 +1620,7 @@
     created: '2026-10-18'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-18'
@@ -1191,6 +1632,12 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（OPEN、作り手の調査バッチ40 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 30181091 に設定（DOI 10.1016/j.clnu.2018.08.002 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: XS-033
   domain: XS
   subdomain: 低栄養の診断（GLIM）
@@ -1205,13 +1652,19 @@
     source_ref: SRC-168
     source: Cederholm T, Jensen GL, Correia MITD, et al. GLIM criteria for the diagnosis of malnutrition - A consensus report from the global clinical nutrition community. Clin Nutr 2019;38:1-9
     doi: 10.1016/j.clnu.2018.08.002
-    pmid: null
+    pmid: '30181091'
     pmcid: null
     url: https://doi.org/10.1016/j.clnu.2018.08.002
     source_license: 出版社の著作物（Elsevier。著者最終稿で確認）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（OPEN、作り手の調査バッチ40 2026-11-11）：Enge M, Peelen FO, Nielsen RL, et al. Malnutrition prevalence according to GLIM and its feasibility in geriatric patients: a prospective cross-sectional study. Eur J Nutr. 2024（CC BY、PMID 38240774、DOI 10.1007/s00394-023-03323-5、PMC10948466、新規 SRC 候補）。裏づける部分と留保：重度（ステージ2）の閾値（6か月以内で10%超または長期で20%超、BMI は70歳未満で18.5未満・70歳以上で20未満）と、病因の基準としての摂取量低下（必要量の50%未満）は一致。摂取量低下の期間の区切りはその形では載らない'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 不等号は著者最終稿の抽出で一部欠けており、刊行版で確認する
   curriculum:
     core_curriculum: 'PS-02-08-02 (id: JkxnuRM)；TBL-02-07-032 (id: JlAKplM)'
@@ -1220,7 +1673,7 @@
     created: '2026-10-18'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-18'
@@ -1232,6 +1685,12 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（OPEN、作り手の調査バッチ40 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 30181091 に設定（DOI 10.1016/j.clnu.2018.08.002 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: XS-034
   domain: XS
   subdomain: 周術期の栄養管理
@@ -1252,6 +1711,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（OPEN、作り手の調査バッチ40 2026-11-11）：Baji DB, Patel JP, Konanur Srinivasa NK, et al. Nutrition Care in Cancer Surgery Patients: A Narrative Review of Nutritional Screening and Assessment Methods and Nutritional Considerations. Cureus. 2022（CC BY、PMID 36721576、DOI 10.7759/cureus.33094、PMC9884126、新規 SRC 候補）。裏づける部分と留保：重度の栄養リスク（6か月以内で10%超の体重減少、BMI 18.5未満、アルブミン30 g/L未満、NRS 5超）では7〜14日の術前栄養療法を行うという ESPEN の推奨は一致。体重減少はカード「10〜15%超」、総説「10%超」（両値記録）。SGA C と肝・腎機能の留保は載らない'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-04 (id: JkxnuRU)；TBL-02-07-032 (id: JlAKplM)'
@@ -1292,6 +1757,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（OPEN、作り手の調査バッチ40 2026-11-11）：Baji DB, Patel JP, Konanur Srinivasa NK, et al. Nutrition Care in Cancer Surgery Patients: A Narrative Review of Nutritional Screening and Assessment Methods and Nutritional Considerations. Cureus. 2022（CC BY、PMID 36721576、DOI 10.7759/cureus.33094、PMC9884126、新規 SRC 候補）。裏づける部分と留保：誤嚥のリスクがなければ麻酔の2時間前まで清澄水、6時間前まで固形食という ESPEN の記載と、術後の早期経口摂取は一致。「数時間以内」という時期の明示は載らない'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-04 (id: JkxnuRU)'
@@ -1332,6 +1803,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（OPEN、作り手の調査バッチ40 2026-11-11）：Brăgaru MA, Kraft A, Moldovan CA, et al. Optimizing Perioperative Nutrition in Elective Gastrointestinal Surgery: An ERAS-Focused Narrative Review. Nutrients. 2026（CC BY、PMID 41901159、DOI 10.3390/nu18060984、PMC13029033、新規 SRC 候補）。裏づける部分と留保：術後24時間以内の早期経口・経腸摂取、経腸栄養を静脈栄養より優先し、消化管が使えない場合に静脈栄養を用いることは一致。増量のペース（5〜7日）と、必要量の50%未満が7日を超えたら静脈栄養を併用するという数値ルールは載らない'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-04 (id: JkxnuRU)；TBL-02-07-032 (id: JlAKplM)'
@@ -1372,6 +1849,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（OPEN、作り手の調査バッチ40 2026-11-11）：Borriello R, Esposto G, Ainora ME, et al. Understanding Refeeding Syndrome in Critically Ill Patients: A Narrative Review. Nutrients. 2025（CC BY、PMID 40507135、DOI 10.3390/nu17111866、PMC12157793、新規 SRC 候補）。裏づける部分と留保：段階的な栄養の開始・増量、電解質（リン・カリウム・マグネシウム）の監視と補充、チアミンへの対応は一致。心電図の監視は載らない'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-04 (id: JkxnuRU)；TBL-02-07-032 (id: JlAKplM)'

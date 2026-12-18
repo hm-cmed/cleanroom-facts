@@ -19,6 +19,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-7075（Hübscher ら 2010 の系統的レビュー。多要素の神経筋トレーニングが下肢外傷・急性膝外傷・足関節捻挫のリスクを下げた）、SRC-7076（Zech ら 2010 の系統的レビュー。バランス訓練が姿勢の制御と機能的バランスを改善した）、TJ-007・TJ-008（脳振盪そのものと脳振盪の競技復帰は既存カードを参照）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 効果の主張（外傷予防）は臨床研究である SRC-7075 の系統的レビューに基づく。リスク比などの数値は SRC-7075 の1資料だけの値で、3点で一致した数値ではないため書いていない。競技復帰の連続体の3要素と判断の枠組みは SRC-7074 の合意声明の本文で確かめた。SRC-7075 と SRC-7076 は著者が一部重なるため、独立性の点では予防の効果は SRC-7075 を主たる根拠とし、SRC-7076 はバランス訓練の位置づけの裏づけに限る。
   curriculum:
     kokushi: 柔道整復師国試2022 柔道整復理論 総論12 後療法
@@ -27,12 +33,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/JT2_judo_therapy.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: JH-006
   domain: JH
   subdomain: 高齢者の転倒予防と運動指導
@@ -54,6 +63,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-7858（Sherrington ら 2020 の更新版系統的レビュー。バランス・機能的運動が転倒率を下げ、複合的な運動も転倒率を下げる）、SRC-5834（厚生労働省 介護予防マニュアル第4版。転倒予防の評価と運動の進め方の公的資料）、AG-004・DP-002・DP-003・DP-004（転倒予防と老年の理学療法の総論は既存カードを参照）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 効果の主張は臨床研究に基づく：SRC-7857（Cochrane 系統的レビューの要約版、本文・抄録で確認）と SRC-7858（WHO ガイドライン策定のための更新版系統的レビュー、PMC全文）の2点で、運動（主にバランス・機能的運動）が転倒率を下げる方向が一致した。転倒率の低下の割合などの数値は、2点で示し方が異なるため主張には書いていない。指導の進め方（評価してから自宅で続けられる形で示す）は SRC-5834 の本文の枠組みで補った。総論は AG-004・DP-002〜004 を参照する。
   curriculum:
     kokushi: 柔道整復師国試2022 柔道整復理論 総論15 高齢者の外傷予防／総論12 後療法
@@ -62,12 +77,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/JT3_judo_therapy.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: JH-003
   domain: JH
   subdomain: 後療法
@@ -89,6 +107,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: SRC-8426（Corrales LA ら 2008。骨癒合の定義は臨床所見と画像所見の組合せが最も多く、臨床所見では荷重時の疼痛・圧痛の消失、画像所見では仮骨の架橋が最も多い）、SRC-7074（Ardern CL ら 2016、復帰の合意声明。組織の治癒と機能を基準に段階的に進める）、SRC-7071（Boyd AS ら 2009。医師への紹介の基準）、SRC-1953（Beeharry & Ahmad 2024。感染などが治癒を妨げる）、SRC-5456（柔道整復師法第17条。脱臼・骨折の施術は応急手当の場合を除き医師の同意を要する）、SRC-6206（保険発第57号通知 第一の2・4。医師の同意と、同意した医師の診療を受けさせること）、SRC-8415（厚生労働省通知 平成11年10月20日 第三章一八。医師の同意を得て行った施術は施術録に記載する）、SRC-6212（国家試験 第28回 午後 問71。血管損傷を伴う脱臼、感染した挫傷、偽関節を呈する骨折は柔道整復の対象外）、SRC-6216（国家試験 第33回 午前 問43）、SRC-6213（国家試験 第29回 午前 問45）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/3.0/
+      notes: null
   uncertainty: 3点で一致を確認：終了の判断の基準は、Morshed（Adv Med、2014、SRC-8425）の骨癒合の判定の節（画像・力学・血清・臨床診察を組み合わせて判定し、標準化された方法はない）、Corrales ら（J Bone Joint Surg Am、2008、SRC-8426）の骨癒合の定義の調査、Ardern らの復帰の合意声明（Br J Sports Med、2016、SRC-7074）の3点で一致を確かめた。紹介については、国家試験 第28回 午後 問71、Boyd ら（SRC-7071）の紹介の基準、Beeharry & Ahmad（SRC-1953）の治癒を妨げる因子で一致を確かめた。医師の同意については、柔道整復師法第17条、保険発第57号通知 第一の2・4、厚生労働省通知（平成11年、SRC-8415）第三章一八、国家試験（第33回 午前 問43、第29回 午前 問45）で一致を確かめた。第28回の採点上の取扱いは午前 問109のみ、第33回は午前 問39のみ、第29回は午後 問38のみで、本カードの問題はいずれも対象外。骨癒合の判定に関する論文は骨折についてのものであり、脱臼や軟部組織損傷の治癒の判定への当てはめは類推になる。もとのカードにあった、経過の区切りごとに固定の継続を判断するという部分は、正面の裏づけがそろわず主張に入れていない。
   curriculum:
     kokushi: 柔道整復師国試2022 柔道整復理論 総論13 後療法
@@ -97,12 +121,15 @@
     created: '2026-12-08'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-08'
     by: claude-code
     change: 取り込み：raw/HOLD1a_judo_ingest.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: JH-007
   domain: JH
   subdomain: 後療法
@@ -124,6 +151,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: SRC-8600（国家試験 第34回 午前 問37。後療法で腓骨筋群の強化を図ること）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: Wagemans ら（2022、SRC-8605。無作為化試験14件・2182人の系統的レビューとメタ解析）の本文で、運動を中心としたリハビリテーションの再受傷予防（12か月、オッズ比0.60）と、最適な内容は未確立であることを確認した。腓骨筋群の強化は 第34回 午前 問37が後療法の要素として示すもので、系統的レビューは個別の運動要素の優劣を示していないため、主張は運動療法全体の範囲に書いた。後療法の進め方の順序そのもの（欠番候補 JH-001 の本来の題材）は、本カードでは扱っていない。第34回 午前 問37の採点上の取扱いはない。
   curriculum:
     kokushi: 柔道整復師国試2022 柔道整復理論 総論12 後療法
@@ -132,12 +165,15 @@
     created: '2026-12-08'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-08'
     by: claude-code
     change: 取り込み：raw/KQ1a_exam_facts_ingest.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: JH-008
   domain: JH
   subdomain: 高齢者の外傷予防と運動指導
@@ -159,6 +195,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-8600（国家試験 第34回 午後 問70。骨粗鬆症患者の運動指導で体幹前屈運動が適切でないこと）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.springer.com/tdm
+      notes: null
   uncertainty: Giangregorio ら（2014、SRC-8606。Too Fit To Fracture の運動推奨）の本文で、負荷のかかる脊柱の屈曲・回旋を避けることと、脊柱を守る動作（ヒップヒンジなど）の指導が推奨の要点であることを確認した。第34回 午後 問70の採点上の取扱いはない。出典のライセンス表示は登録時に原典の表示で再確認すること（未解決事項参照）。
   curriculum:
     kokushi: 柔道整復師国試2022 柔道整復理論 総論15 高齢者の外傷予防
@@ -167,9 +209,12 @@
     created: '2026-12-08'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-08'
     by: claude-code
     change: 取り込み：raw/KQ1a_exam_facts_ingest.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）

@@ -19,6 +19,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: null
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）／PubMed に DOI の登録なし（PMID なし）
   uncertainty: 出典内の位置：原著論文で提示された尺度の構成。領域は概念の名前のみを記し、各領域の判定文は写していない。書誌（誌名、巻号、ページ、DOI、PMID）は Crossref と PubMed で確認した（2026-12-06）。採点の細部（合計点の扱い等）は原著本文の確認ができなかったため、本カードでは扱わない。
   curriculum:
     kokushi: OT国試R6 専門分野 作業療法評価学 活動、参加
@@ -27,12 +33,15 @@
     created: '2026-12-06'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/OT1_occupational_therapy.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: OI-002
   domain: OI
   subdomain: 生活機能評価
@@ -54,6 +63,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 出典内の位置：原著論文の本文（尺度の構成、下位尺度と項目数、採点方法）。項目の質問文は写していない。標準化の調査は1985年に東京都小金井市に居住する65歳以上の全数を対象に行われ、尺度全体の信頼性係数（α）は0.913だった。書誌は国立国会図書館サーチと CiNii Research で確認した（2026-12-06）。
   curriculum:
     kokushi: OT国試R6 専門分野 作業療法評価学 活動、参加
@@ -89,6 +104,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 'unresolved：https://doi.org/ra/10.57543: HTTPSConnectionPool(host=''doi.org'', port=443): Max retries exceeded with url: /ra/10.57543 (Caused by ProxyError(''Unable to connect to proxy'', OSError(''Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)'')))'
   uncertainty: 出典内の位置：抄録と本文（単一施設の実践報告と追跡調査）。評価項目の内訳と医師への報告、再開後のフォローの記述に基づく。この報告は評価の合否の数値基準を示すものではなく、本カードも支援の役割と範囲に限る（数値基準は書かない）。神経心理学的検査の適応と判断には、日本高次脳機能学会のフローチャートが同報告で参照されている。
   curriculum:
     kokushi: OT国試R6 専門分野 作業療法治療学 活動、参加
@@ -124,6 +145,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 出典内の位置：資料の「就労移行支援事業」の事業概要と対象者の欄（対象には、企業等への就労を希望する者、特別支援学校を卒業して就職活動を行う者などが挙げられる）。就労継続支援A型・B型、就労定着支援は別のサービスであり、本カードは就労移行支援の仕組みに限る。
   curriculum:
     kokushi: OT国試R6 専門分野 地域作業療法学 関連法規、制度
@@ -159,6 +186,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-6066（栗山ら 2024。医療機関で作業療法士が神経心理学的検査とドライビングシミュレーターによる評価を組み合わせて実施し、結果を総合して医師に報告する実践報告）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 出典内の位置：協会資料の「インテーク」と「『一定の病気等』の交通法規」の節（運転許可の法的権限は公安委員会にあること、医療機関の役割、身体機能・認知機能・神経心理学的検査等とシミュレーター・実車評価の位置づけ、医師による総合判断）。本文（PDF）で確認した（2026-12-07）。評価の合否に関する数値基準は、原典で確かめられたものがないため書いていない。制度面の総論（臨時適性検査と公安委員会の判断の仕組み）は RM-008 に置くこととされており、本カードは作業療法の評価とそのつなぎに限る。OI-003 は支援の役割と範囲の1枚で、本カードは判断に関わる評価の1枚である。
   curriculum:
     kokushi: OT国試R6 専門分野 作業療法治療学 活動、参加
@@ -194,6 +227,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-6064（Lawton & Brody 1969。服薬管理と金銭管理が IADL 尺度の8領域に含まれることの原著。OI-001 が本籍）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 出典内の位置：総説本文の「地域在住高齢者および認知症者のIADL」の節（服薬管理・金銭管理が認知的要因と強く関連し、軽度認知障害の段階から障害されやすいこと）と、「IADLへの戦略的リハビリテーション」の節（遂行の観察、単純化・細分化、過介助を避ける教示、環境調整と介護者へのアプローチを含む訪問作業療法の報告）。本文（学会誌の公開全文）で確認した（2026-12-07）。環境調整等の介入で介護者負担が軽減した等の効果の記述は原著研究（Dooley ら、Gitlin ら）の紹介に基づくもので、本カードでは効果の主張としては書かず、実践の報告の範囲にとどめた。具体的な代償手段の製品名や数値基準は書いていない。IADL の評価尺度そのものは OI-001・OI-002 が扱う。
   curriculum:
     kokushi: OT国試R6 専門分野 作業療法治療学 活動、参加
@@ -229,6 +268,12 @@
     legal_basis: C
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 出典内の位置：医科診療報酬点数表 B007 の区分と注（580点、入院中1回、入院後早期の訪問と最終調整の再度の訪問の場合に2回、交通費は患家負担）。数値（580点・1回・2回）は告示の本文で確認した（2026-12-07）。「入院後14日以内」「病状、患家の家屋構造、介護力等を考慮する」旨は、実施上の留意事項通知（医科診療報酬点数表に関する通知）の B007 の取扱いに基づく（通知は legal_basis B・GOV_JP。告示と通知で1枚にまとめた）。訪問で確認する生活動線・危険箇所の個別のチェック項目は、告示・通知には列挙がないため本カードには書いていない。PT 側の住宅環境評価の視点は LF-004 が扱い、本カードは退院時訪問指導の枠組みに限る。
   curriculum:
     kokushi: OT国試R6 専門分野 地域作業療法学 評価と支援
@@ -264,6 +309,12 @@
     legal_basis: C
     source_class: GOV_JP
     corroboration: SRC-7683（厚生労働省通知「就労定着支援の実施について」令和3年3月30日：対象は就労移行支援等を利用して通常の事業所に新たに雇用された人で、事業所側の職場定着支援の義務・努力義務期間である6か月を経過した後に利用すること、支給決定期間は最大3年間であること、企業・障害福祉サービス事業者・医療機関等との連絡調整と環境変化により生じた課題解決への支援を行うサービスであること）、SRC-7684（第59回作業療法士国家試験：就労定着支援の対象と期間の理解を前提とする問題。裏づけと3点の1点にだけ使用し、主出典にはしていない）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 出典内の位置：主出典は同法第5条の就労定着支援の定義（就労に向けた支援を受けて通常の事業所に新たに雇用された障害者につき、就労の継続を図るために必要な事業主・障害福祉サービス事業者・医療機関等との連絡調整その他の便宜を供与すること）。6か月・最大3年の期間は、法の委任を受けた運用を示す SRC-7683 の本文（就労定着支援の趣旨と支給決定の取扱いの部分）で確認し、第59回国家試験の問題の前提とも一致した。国家試験は第59回午後20（実地問題。就労定着支援の利用を勧めることが適切でない場面を問う問題で、正答は就労定着支援ではない選択肢）を使った。厚生労働省公表の採点除外等の対象問題（作業療法士：午前7・午前32、共通：午前52・53・72・87、午後71・79）に午後20は含まれず、正答の訂正の対象でもないことを同省の公表ページで確認した（2026-12-07）。問題文・選択肢の文は写していない。就労移行支援そのものは OI-004、就労支援の制度の横断整理は RB-010 が扱い、本カードは就職後の定着支援の枠組みに限る。作業療法士が医療機関側の一員として連絡調整に関わる場面は制度上想定されるが、職種固有の業務として法令に定められたものではないため、主張文には含めていない。
   curriculum:
     kokushi: OT国試R6 専門分野 V 地域作業療法学 2 評価と支援
@@ -299,6 +350,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: SRC-8541（第61回作業療法士国家試験 午後25。FAI が IADL の評価法であることを確認。同じ問題で挙がる老研式活動能力指標は既存の OI-002）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 'unresolved：https://doi.org/ra/10.20407: HTTPSConnectionPool(host=''doi.org'', port=443): Max retries exceeded with url: /ra/10.20407 (Caused by ProxyError(''Unable to connect to proxy'', OSError(''Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)'')))'
   uncertainty: 出典内の位置：Methods（FAI は15項目の質問紙で、面接により3か月または6か月の活動頻度を0〜3点で評定する）と Introduction（買い物、食事の支度、外での歩行、趣味などの項目を含む応用的ADLの評価）。原版（Holbrook & Skilbeck 1983）は抄録の範囲で確認し、項目の列挙は尺度の公表票でも照合した。
   curriculum:
     kokushi: null

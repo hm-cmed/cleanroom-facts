@@ -19,6 +19,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（作り手の調査バッチ15 2026-11-11）：PMID 40392372（CC BY、新規 SRC 提案）。裏づける部分：抄録に「高血圧性出血は深部構造、特に大脳基底核・内嚢・視床・脳幹・小脳に生じる」と明記。現出典ガイドライン（SRC-1562）は抄録未収載
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 部位の列挙はガイドライン本文の記載に基づく。各部位の頻度の数値は本カードでは扱わない。
   curriculum:
     kokushi: 医学各論 Ⅸ-1-A-①（高血圧性脳出血、a）
@@ -27,7 +33,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -36,6 +42,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（作り手の調査バッチ15 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ST-002
   domain: ST
   subdomain: 脳内出血
@@ -57,6 +66,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: ガイドラインの症候の記載に基づく。個別の頻度は示していない。
   curriculum:
     kokushi: 医学各論 Ⅸ-1-A-①（高血圧性脳出血、a）
@@ -95,6 +110,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 数値は抄録で確認。主要評価項目の群間差は有意水準に達しなかった（p=0.06）。降圧薬の種類は担当医の選択であり、特定の薬剤の効果を示す結果ではない。
   curriculum:
     kokushi: 医学各論 Ⅸ-1-A-①（高血圧性脳出血、a）
@@ -103,12 +124,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/28_ns_a_std.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ST-004
   domain: ST
   subdomain: 脳内出血
@@ -124,12 +148,18 @@
     source: Qureshi AI, et al.; ATACH-2 Trial Investigators. Intensive Blood-Pressure Lowering in Patients with Acute Cerebral Hemorrhage. N Engl J Med. 2016;375(11):1033-1043
     doi: 10.1056/NEJMoa1603460
     pmid: '27276234'
-    pmcid: null
+    pmcid: PMC5345109
     url: https://doi.org/10.1056/NEJMoa1603460
     source_license: NEJM（Massachusetts Medical Society、CC表示なし）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 数値は抄録で確認。ニカルジピンは国内で承認された降圧薬である（適応の詳細は添付文書による）。
   curriculum:
     kokushi: 医学各論 Ⅸ-1-A-①（高血圧性脳出血、a）
@@ -138,12 +168,18 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/28_ns_a_std.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC5345109 に設定（DOI 10.1056/NEJMoa1603460 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ST-005
   domain: ST
   subdomain: 脳内出血
@@ -165,6 +201,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 改訂2025の推奨文（学会公式の改訂抜粋 PDF で作り手が照合）：早期に収縮期140 mmHg未満へ降圧することは妥当（推奨度B、エビデンスレベル高）、Ca拮抗薬等の微量持続静注による安定的な降圧は妥当（B、中）、ニカルジピンを適切に用いた降圧療法は考慮しても良い（C、中）。ニカルジピンは国内承認薬である。
   curriculum:
     kokushi: 医学各論 Ⅸ-1-A-①（高血圧性脳出血、a）
@@ -197,12 +239,18 @@
     source: 'Mendelow AD, et al.; STICH II Investigators. Early surgery versus initial conservative treatment in patients with spontaneous supratentorial lobar intracerebral haematomas (STICH II): a randomised trial. Lancet. 2013;382(9890):397-408'
     doi: 10.1016/S0140-6736(13)60986-1
     pmid: '23726393'
-    pmcid: null
+    pmcid: PMC3906609
     url: https://doi.org/10.1016/S0140-6736(13)60986-1
     source_license: CC BY-NC-ND 3.0（Crossrefのlicense欄で確認）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/3.0/
+      notes: null
   uncertainty: 数値は抄録で確認。予後予測スコアが不良な群では生存の利益の可能性が示唆されたが、全体では有意差はなかった。
   curriculum:
     kokushi: 医学各論 Ⅸ-1-A-①（高血圧性脳出血、a）
@@ -211,12 +259,18 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/28_ns_a_std.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC3906609 に設定（DOI 10.1016/S0140-6736(13)60986-1 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ST-007
   domain: ST
   subdomain: 脳内出血
@@ -238,6 +292,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: ガイドラインの推奨文に基づく。血腫量の閾値を含む推奨の全文はガイドライン本文による。
   curriculum:
     kokushi: 医学各論 Ⅸ-1-A-①（高血圧性脳出血、a）
@@ -246,12 +306,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/28_ns_a_std.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ST-008
   domain: ST
   subdomain: アミロイドアンギオパチー
@@ -267,12 +330,18 @@
     source: 'Charidimou A, et al. The Boston criteria version 2.0 for cerebral amyloid angiopathy: a multicentre, retrospective, MRI-neuropathology diagnostic accuracy study. Lancet Neurol. 2022;21(8):714-725'
     doi: 10.1016/S1474-4422(22)00208-3
     pmid: '35841910'
-    pmcid: null
+    pmcid: PMC9389452
     url: https://doi.org/10.1016/S1474-4422(22)00208-3
     source_license: The Lancet Neurology（Elsevier、CC表示なし）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 基準の定義は論文のPanel（表）から読み取り。小脳の出血性病変は脳葉・深部のいずれにも数えない。
   curriculum:
     kokushi: 医学各論 Ⅸ-1-A-②（アミロイドアンギオパチー、b）
@@ -281,12 +350,18 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/28_ns_a_std.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC9389452 に設定（DOI 10.1016/S1474-4422(22)00208-3 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ST-009
   domain: ST
   subdomain: アミロイドアンギオパチー
@@ -302,12 +377,18 @@
     source: 'Charidimou A, et al. The Boston criteria version 2.0 for cerebral amyloid angiopathy: a multicentre, retrospective, MRI-neuropathology diagnostic accuracy study. Lancet Neurol. 2022;21(8):714-725'
     doi: 10.1016/S1474-4422(22)00208-3
     pmid: '35841910'
-    pmcid: null
+    pmcid: PMC9389452
     url: https://doi.org/10.1016/S1474-4422(22)00208-3
     source_license: The Lancet Neurology（Elsevier、CC表示なし）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 数値は抄録で確認。コホートにより感度・特異度は異なり、脳内出血で発症した患者以外では感度が下がる。
   curriculum:
     kokushi: 医学各論 Ⅸ-1-A-②（アミロイドアンギオパチー、b）
@@ -316,12 +397,18 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/28_ns_a_std.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC9389452 に設定（DOI 10.1016/S1474-4422(22)00208-3 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ST-010
   domain: ST
   subdomain: アミロイドアンギオパチー
@@ -343,6 +430,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（作り手の調査バッチ15 2026-11-11）：PMID 42927341（CC BY、新規 SRC 提案）。裏づける部分：全文で、CAA の再発性脳葉出血等は高い出血脆弱性を示し抗凝固が増幅しうること。「衡量して慎重に判断」の枠組み自体はガイドラインの文言
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: ガイドラインの記載に基づく一般論であり、個別の再発率の数値は本カードでは扱わない。抗血栓薬の国内承認・保険適用は薬剤ごとに添付文書での確認が必要である。
   curriculum:
     kokushi: 医学各論 Ⅸ-1-A-②（アミロイドアンギオパチー、b）
@@ -351,7 +444,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -360,6 +453,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（作り手の調査バッチ15 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ST-011
   domain: ST
   subdomain: くも膜下出血
@@ -381,6 +477,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（作り手の調査バッチ15 2026-11-11）：MedlinePlus『Subarachnoid hemorrhage』（GOV_US、新規 SRC 提案）。裏づける部分：雷鳴頭痛（人生最悪の頭痛）、嘔吐、意識低下、痙攣発作が症状の節に明記
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: ガイドラインの臨床像の記載に基づく。
   curriculum:
     kokushi: 医学各論 Ⅸ-1-B-①（脳動脈瘤、解離性脳動脈瘤、a）
@@ -389,7 +491,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -398,6 +500,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（作り手の調査バッチ15 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ST-012
   domain: ST
   subdomain: くも膜下出血
@@ -419,6 +524,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 分類の定義はガイドラインの表から読み取り。Hunt & Kosnik分類も併用されるが、本カードではWFNS分類のみを扱う。
   curriculum:
     kokushi: 医学各論 Ⅸ-1-B-①（脳動脈瘤、解離性脳動脈瘤、a）
@@ -427,12 +538,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/28_ns_a_std.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ST-013
   domain: ST
   subdomain: くも膜下出血
@@ -454,6 +568,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（作り手の調査バッチ15 2026-11-11）：PMID 42587568（CC BY、新規 SRC 提案）。裏づける部分：modified Fisher が脳室内出血の有無で分類し血管攣縮リスクと関わること。各グレードの定義はガイドラインの表の内容
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 分類の構成はガイドラインの表から読み取り。各グレードの定義の詳細は表による。
   curriculum:
     kokushi: 医学各論 Ⅸ-1-B-①（脳動脈瘤、解離性脳動脈瘤、a）
@@ -462,7 +582,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -471,6 +591,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（作り手の調査バッチ15 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ST-014
   domain: ST
   subdomain: くも膜下出血
@@ -492,6 +615,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: ガイドラインの推奨に基づく。再出血率の具体的な数値は本カードでは扱わない。
   curriculum:
     kokushi: 医学各論 Ⅸ-1-B-①（脳動脈瘤、解離性脳動脈瘤、a）
@@ -500,12 +629,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/28_ns_a_std.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ST-015
   domain: ST
   subdomain: 脳動脈瘤
@@ -527,6 +659,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 数値は抄録で確認。対象は両治療が可能と判断された症例に限られ、後方循環や中大脳動脈の動脈瘤は少数であった。治療後の再出血はコイリング群でやや多かった。
   curriculum:
     kokushi: 医学各論 Ⅸ-1-B-①（脳動脈瘤、解離性脳動脈瘤、a）
@@ -535,12 +673,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/28_ns_a_std.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ST-016
   domain: ST
   subdomain: くも膜下出血
@@ -562,6 +703,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: 数値は抄録で確認。クラゾセンタンは国内で承認されている（2022年に承認、商品名ピヴラッツ）。欧米では承認されておらず、地域差がある。有害事象として体液貯留に関連する事象（肺水腫、胸水、低ナトリウム血症など）に注意が必要である。
   curriculum:
     kokushi: 医学各論 Ⅸ-1-B-①（脳動脈瘤、解離性脳動脈瘤、a）
@@ -570,12 +717,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/28_ns_a_std.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ST-017
   domain: ST
   subdomain: くも膜下出血
@@ -597,6 +747,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 'unresolved：https://api.crossref.org/works/10.1136/bmj.298.6674.636: 再試行の上限'
   uncertainty: 数値は抄録で確認。ニモジピンは国内未承認薬であり、日本ではこの治療は行えない。
   curriculum:
     kokushi: 医学各論 Ⅸ-1-B-①（脳動脈瘤、解離性脳動脈瘤、a）
@@ -632,6 +788,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 推奨文はガイドライン本文に基づく。用量は60 mgを4時間ごと、21日間が標準とされる。ニモジピンは国内未承認薬であり、日本では使用できない。
   curriculum:
     kokushi: 医学各論 Ⅸ-1-B-①（脳動脈瘤、解離性脳動脈瘤、a）
@@ -640,12 +802,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/28_ns_a_std.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ST-019
   domain: ST
   subdomain: くも膜下出血
@@ -667,6 +832,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 改訂2025の推奨文（学会公式の改訂抜粋 PDF で作り手が照合）：クラゾセンタン（推奨度B、エビデンスレベル中）、ファスジル・オザグレルナトリウム（B、低）。いずれも国内承認薬である。ニモジピンの国内未承認は改訂2025の解説にも明記されている。
   curriculum:
     kokushi: 医学各論 Ⅸ-1-B-①（脳動脈瘤、解離性脳動脈瘤、a）
@@ -705,6 +876,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 'unresolved：https://api.crossref.org/works/10.1056/NEJMoa1113260: 再試行の上限'
   uncertainty: 数値は抄録で確認。治療を受けた動脈瘤は打ち切りとして扱われており、自然歴の解釈には選択バイアスの可能性がある。
   curriculum:
     kokushi: 医学各論 Ⅸ-1-B-①（脳動脈瘤、解離性脳動脈瘤、a）
@@ -740,6 +917,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 'unresolved：https://api.crossref.org/works/10.1056/NEJMoa1113260: 再試行の上限'
   uncertainty: 数値は抄録で確認。部位別・大きさ別の年間破裂率の表は本文による。
   curriculum:
     kokushi: 医学各論 Ⅸ-1-B-①（脳動脈瘤、解離性脳動脈瘤、a）
@@ -775,6 +958,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.springer.com/tdm
+      notes: null
   uncertainty: 数値は抄録で確認。単一施設の後ろ向き検討であり、再出血率は血管撮影上の形態（狭窄と拡張の型）と後下小脳動脈起始部との位置関係によっても異なった。
   curriculum:
     kokushi: 医学各論 Ⅸ-1-B-①（脳動脈瘤、解離性脳動脈瘤、a）
@@ -783,12 +972,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/28_ns_a_std.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ST-023
   domain: ST
   subdomain: 脳梗塞
@@ -810,6 +1002,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（作り手の調査バッチ15 2026-11-11）：PMID 42394924（CC BY、新規 SRC 提案）。裏づける部分：抄録に「心房細動は心原性脳塞栓症の主要な原因」。突発発症・重症化の臨床像は候補にない。現出典ガイドライン（SRC-1585）は抄録未収載
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 心房細動の抗凝固療法そのものの詳細は循環器領域のカードに譲る。
   curriculum:
     kokushi: 医学各論 Ⅸ-1-C-①（心原性脳塞栓症、a）
@@ -818,7 +1016,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -827,6 +1025,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（作り手の調査バッチ15 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ST-024
   domain: ST
   subdomain: 脳梗塞
@@ -848,6 +1049,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.nejmgroup.org/legal/terms-of-use.htm
+      notes: null
   uncertainty: DOACは日本で心房細動の塞栓予防に承認・保険適用がある。開始時期の最終判断は梗塞サイズと出血性変化の画像評価による。
   curriculum:
     kokushi: 医学各論 Ⅸ-1-C-①（心原性脳塞栓症、a）
@@ -856,12 +1063,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/28_ns_a_std.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ST-025
   domain: ST
   subdomain: 脳梗塞
@@ -883,6 +1093,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: DOAC・ワルファリンは日本で承認・保険適用がある。機械弁・中等度以上の僧帽弁狭窄ではワルファリンが対象となる。
   curriculum:
     kokushi: 医学各論 Ⅸ-1-C-①（心原性脳塞栓症、a）
@@ -921,6 +1137,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: ''
   curriculum:
     kokushi: 医学各論 Ⅸ-1-C-②（アテローム血栓性脳梗塞、a）
@@ -929,12 +1151,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/28_ns_a_std.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ST-027
   domain: ST
   subdomain: 脳梗塞
@@ -956,6 +1181,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: アスピリン・クロピドグレルは日本で脳梗塞再発予防に承認・保険適用がある。POINT試験では併用で大出血が増加したため長期併用は避ける。
   curriculum:
     kokushi: 医学各論 Ⅸ-1-C-②（アテローム血栓性脳梗塞、a）
@@ -964,12 +1195,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/28_ns_a_std.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ST-028
   domain: ST
   subdomain: 脳梗塞
@@ -991,6 +1225,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 対象は中国の集団であり、CYP2C19多型の頻度など日本への外挿には注意する。薬剤は国内承認・保険適用あり。
   curriculum:
     kokushi: 医学各論 Ⅸ-1-C-②（アテローム血栓性脳梗塞、a）
@@ -999,12 +1239,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/28_ns_a_std.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ST-029
   domain: ST
   subdomain: 脳梗塞
@@ -1026,6 +1269,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: シロスタゾールは日本で脳梗塞再発予防に承認・保険適用がある。うっ血性心不全では禁忌である。
   curriculum:
     kokushi: 医学各論 Ⅸ-1-C-②（アテローム血栓性脳梗塞、a）
@@ -1034,12 +1283,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/28_ns_a_std.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ST-030
   domain: ST
   subdomain: 脳梗塞
@@ -1061,6 +1313,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: アルテプラーゼは日本で虚血性脳血管障害に承認・保険適用があり、国内用量は0.6mg/kg（上限等は添付文書参照）。適応時間は国内では4.5時間以内。
   curriculum:
     kokushi: 医学各論 Ⅸ-1-C-②（アテローム血栓性脳梗塞、a）
@@ -1069,12 +1327,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/28_ns_a_std.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ST-031
   domain: ST
   subdomain: 脳梗塞
@@ -1096,6 +1357,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 本カードは米国の推奨であり、日本で0.9mg/kgを用いることは承認範囲外である。
   curriculum:
     kokushi: 医学各論 Ⅸ-1-C-②（アテローム血栓性脳梗塞、a）
@@ -1104,12 +1371,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/28_ns_a_std.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ST-032
   domain: ST
   subdomain: 脳梗塞
@@ -1131,6 +1401,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.nejmgroup.org/legal/terms-of-use.htm
+      notes: null
   uncertainty: DEFUSE 3試験では灌流画像で選択した6〜16時間の患者で血栓回収の有効性が示された（SRC-1596）。国内の時間枠・適応は日本のガイドラインと各施設基準に従う。血栓回収用デバイスは国内承認・保険適用がある。
   curriculum:
     kokushi: 医学各論 Ⅸ-1-C-②（アテローム血栓性脳梗塞、a）
@@ -1139,12 +1415,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/28_ns_a_std.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ST-033
   domain: ST
   subdomain: 脳梗塞
@@ -1160,12 +1439,18 @@
     source: Wardlaw JM et al. Neuroimaging standards for research into small vessel disease (STRIVE). Lancet Neurol 2013
     doi: 10.1016/S1474-4422(13)70124-8
     pmid: '23867200'
-    pmcid: null
+    pmcid: PMC3714437
     url: https://doi.org/10.1016/S1474-4422(13)70124-8
     source_license: Lancet Neurology（出版社著作物、CC表示なし）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: ''
   curriculum:
     kokushi: 医学各論 Ⅸ-1-C-③（ラクナ梗塞、a）
@@ -1174,12 +1459,18 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/28_ns_a_std.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC3714437 に設定（DOI 10.1016/S1474-4422(13)70124-8 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ST-034
   domain: ST
   subdomain: 脳梗塞
@@ -1195,12 +1486,18 @@
     source: SPS3 Investigators. Effects of clopidogrel added to aspirin in patients with recent lacunar stroke. N Engl J Med 2012
     doi: 10.1056/NEJMoa1204133
     pmid: '22931315'
-    pmcid: null
+    pmcid: PMC4067036
     url: https://doi.org/10.1056/NEJMoa1204133
     source_license: NEJM（出版社著作物、CC表示なし）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 薬剤はいずれも国内承認・保険適用があるが、ラクナ梗塞への長期DAPTは行わない。
   curriculum:
     kokushi: 医学各論 Ⅸ-1-C-③（ラクナ梗塞、a）
@@ -1209,12 +1506,18 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/28_ns_a_std.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC4067036 に設定（DOI 10.1056/NEJMoa1204133 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ST-035
   domain: ST
   subdomain: 一過性脳虚血発作
@@ -1236,6 +1539,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 日本のガイドラインでも組織ベースの定義が採用されている。
   curriculum:
     kokushi: 医学各論 Ⅸ-1-C-④（一過性脳虚血発作、a）
@@ -1244,12 +1553,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/28_ns_a_std.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ST-036
   domain: ST
   subdomain: 一過性脳虚血発作
@@ -1271,6 +1583,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: スコアが低くても画像・機序評価を省略せず、緊急評価の要否は総合的に判断する。
   curriculum:
     kokushi: 医学各論 Ⅸ-1-C-④（一過性脳虚血発作、a）
@@ -1279,12 +1597,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/28_ns_a_std.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ST-037
   domain: ST
   subdomain: 一過性脳虚血発作
@@ -1306,6 +1627,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 薬剤は国内承認・保険適用があるものを使用する。
   curriculum:
     kokushi: 医学各論 Ⅸ-1-C-④（一過性脳虚血発作、a）
@@ -1314,12 +1641,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/28_ns_a_std.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ST-038
   domain: ST
   subdomain: 脳動脈狭窄・閉塞
@@ -1335,12 +1665,18 @@
     source: Brott TG et al. Stenting versus endarterectomy for treatment of carotid-artery stenosis (CREST). N Engl J Med 2010
     doi: 10.1056/NEJMoa0912321
     pmid: '20505173'
-    pmcid: null
+    pmcid: PMC2932446
     url: https://doi.org/10.1056/NEJMoa0912321
     source_license: NEJM（出版社著作物、CC表示なし）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 周術期はステント群で脳卒中が、CEA群で心筋梗塞が相対的に多いことが同試験で示されている。国内での術式選択は日本のガイドラインと狭窄度・症候性で判断する。
   curriculum:
     kokushi: 医学各論 Ⅸ-1-C-⑤（脳動脈狭窄・閉塞、a）
@@ -1349,12 +1685,18 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/28_ns_a_std.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC2932446 に設定（DOI 10.1056/NEJMoa0912321 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ST-039
   domain: ST
   subdomain: 脳動脈狭窄・閉塞
@@ -1370,12 +1712,18 @@
     source: Chimowitz MI et al. Stenting versus aggressive medical therapy for intracranial arterial stenosis (SAMMPRIS). N Engl J Med 2011
     doi: 10.1056/NEJMoa1105335
     pmid: '21899409'
-    pmcid: null
+    pmcid: PMC3552515
     url: https://doi.org/10.1056/NEJMoa1105335
     source_license: NEJM（出版社著作物、CC表示なし）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 薬剤は国内承認・保険適用がある。頭蓋内ステントは国内では限られた適応で判断する。
   curriculum:
     kokushi: 医学各論 Ⅸ-1-C-⑤（脳動脈狭窄・閉塞、a）
@@ -1384,12 +1732,18 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/28_ns_a_std.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC3552515 に設定（DOI 10.1056/NEJMoa1105335 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ST-040
   domain: ST
   subdomain: その他の脳血管障害
@@ -1411,6 +1765,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 頭蓋内解離ではくも膜下出血を来す場合があり、治療方針が頭蓋外解離と異なる。
   curriculum:
     kokushi: 医学各論 Ⅸ-1-D-①（脳動脈解離、a）
@@ -1419,12 +1779,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/28_ns_a_std.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ST-041
   domain: ST
   subdomain: その他の脳血管障害
@@ -1446,6 +1809,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 抗血小板薬・抗凝固薬はいずれも国内承認・保険適用がある薬剤から選択する。頭蓋内解離・くも膜下出血例は対象外である。
   curriculum:
     kokushi: 医学各論 Ⅸ-1-D-①（脳動脈解離、a）
@@ -1454,12 +1823,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/28_ns_a_std.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ST-042
   domain: ST
   subdomain: その他の脳血管障害
@@ -1481,6 +1853,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: ''
   curriculum:
     kokushi: 医学各論 Ⅸ-1-D-②（脳動静脈奇形、b）
@@ -1489,12 +1867,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/28_ns_a_std.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ST-043
   domain: ST
   subdomain: その他の脳血管障害
@@ -1510,12 +1891,18 @@
     source: Mohr JP et al. Medical management with or without interventional therapy for unruptured brain arteriovenous malformations (ARUBA). Lancet 2014
     doi: 10.1016/S0140-6736(13)62302-8
     pmid: '24268105'
-    pmcid: null
+    pmcid: PMC4119885
     url: https://doi.org/10.1016/S0140-6736(13)62302-8
     source_license: Lancet（出版社著作物、CC表示なし）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 破裂例は対象外であり、治療は症例ごとに専門施設で判断する。
   curriculum:
     kokushi: 医学各論 Ⅸ-1-D-②（脳動静脈奇形、b）
@@ -1524,12 +1911,18 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/28_ns_a_std.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC4119885 に設定（DOI 10.1016/S0140-6736(13)62302-8 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ST-044
   domain: ST
   subdomain: その他の脳血管障害
@@ -1551,6 +1944,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 頭痛が主症状で、頭蓋内圧亢進・てんかん・局所症状を伴うことがある。
   curriculum:
     kokushi: 医学各論 Ⅸ-1-D-③（静脈洞血栓症、b）
@@ -1559,12 +1958,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/28_ns_a_std.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ST-045
   domain: ST
   subdomain: その他の脳血管障害
@@ -1580,12 +1982,18 @@
     source: Ferro JM et al. Safety and Efficacy of Dabigatran Etexilate vs Dose-Adjusted Warfarin in Patients With Cerebral Venous Thrombosis (RESPECT-CVT). JAMA Neurol 2019
     doi: 10.1001/jamaneurol.2019.2764
     pmid: '31479105'
-    pmcid: null
+    pmcid: PMC6724157
     url: https://doi.org/10.1001/jamaneurol.2019.2764
     source_license: JAMA Neurology（出版社著作物、CC表示なし）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: ダビガトラン・ワルファリンは国内承認薬だが、脳静脈血栓症への保険適用は添付文書で確認すること（本カード作成時点では個別確認未実施）。急性期はヘパリンによる抗凝固が先行する。
   curriculum:
     kokushi: 医学各論 Ⅸ-1-D-③（静脈洞血栓症、b）
@@ -1594,12 +2002,18 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/28_ns_a_std.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC6724157 に設定（DOI 10.1001/jamaneurol.2019.2764 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ST-046
   domain: ST
   subdomain: その他の脳血管障害
@@ -1615,12 +2029,18 @@
     source: Kuroda S et al. Diagnostic Criteria for Moyamoya Disease - 2021 Revised Version. Neurol Med Chir (Tokyo) 2022
     doi: 10.2176/jns-nmc.2022-0072
     pmid: '35613882'
-    pmcid: null
+    pmcid: PMC9357455
     url: https://doi.org/10.2176/jns-nmc.2022-0072
     source_license: Neurologia medico-chirurgica（CC BY-NC-ND、学会誌）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 鈴木分類は脳血管撮影による進行度分類（I〜VI期）であり、診断基準の画像所見と併せて用いる。
   curriculum:
     kokushi: 医学各論 Ⅸ-1-D-④（もやもや病、b）
@@ -1629,12 +2049,18 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/28_ns_a_std.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC9357455 に設定（DOI 10.2176/jns-nmc.2022-0072 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ST-047
   domain: ST
   subdomain: その他の脳血管障害
@@ -1656,6 +2082,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 虚血発症例へのバイパスの適応は別途、血行力学的評価に基づき判断する。
   curriculum:
     kokushi: 医学各論 Ⅸ-1-D-④（もやもや病、b）
@@ -1664,12 +2096,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/28_ns_a_std.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ST-048
   domain: ST
   subdomain: その他の脳血管障害
@@ -1691,6 +2126,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: Borden分類（J Neurosurg 1995、SRC-1606）も併せて用いられる。耳鳴・眼症状など還流先に応じた症状を来す。
   curriculum:
     kokushi: 医学各論 Ⅸ-1-D-⑤（硬膜動静脈瘻、c）
@@ -1699,12 +2140,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/28_ns_a_std.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ST-049
   domain: ST
   subdomain: 脳卒中後遺症
@@ -1726,6 +2170,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 嚥下評価・訓練の横断的総論は本カードの範囲外とし、脳卒中後の嚥下障害として扱った。　出典は改訂2025に付け替えた。該当箇所が改訂項目（Ⅶ章2-7 摂食嚥下障害）にあたる場合は書籍本文での照合が望ましい（作り手の申し送り）。
   curriculum:
     kokushi: 医学各論 Ⅸ-1-E-①（偽性球麻痺、a）
@@ -1764,6 +2214,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: 廃用性萎縮を含む廃用症候群の予防には早期からのリハビリテーションが基本だが、超早期の高負荷離床は避けるというのが本試験の含意である。
   curriculum:
     kokushi: 医学各論 Ⅸ-1-E-②（廃用性萎縮、a）
@@ -1772,12 +2228,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/28_ns_a_std.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ST-051
   domain: ST
   subdomain: 廃用性萎縮
@@ -1799,6 +2258,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 重症患者（集中治療環境）を中心とした総説に基づいており、一般病棟や在宅での臥床への当てはめは程度の問題として判断される。主張は抄録で確認できる範囲に限った。拘縮をはじめとする個々の症候の頻度や回復の時間経過の数値はこの総説では確認できず、主張に含めていない。脳卒中急性期の超早期離床の負荷については ST-050（AVERT 試験）が担う。（出典内の位置：抄録）
   curriculum:
     kokushi: 医学各論 Ⅸ-1-E-②（廃用性萎縮、a）
@@ -1807,9 +2272,12 @@
     created: '2026-11-01'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-01'
     by: claude-code
     change: 取り込み：raw/65_brushup_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）

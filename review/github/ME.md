@@ -1,6 +1,6 @@
 # ME 医療者教育（卒前・卒後の養成制度、評価、教育手法、プロフェッショナリズム・安全・連携、教員と学習者） の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-16
+[← 一覧に戻る](README.md)　更新：2026-12-18
 
 全 125 件のうち、監修済み 0 件。
 
@@ -43,7 +43,7 @@
 - 出典：Thomas PA, Kern DE, Hughes MT, Tackett SA, Chen BY (eds). Curriculum Development for Medical Education: A Six-Step Approach. 4th ed. Johns Hopkins University Press; 2022　[リンク](https://www.press.jhu.edu/books/title/12470/curriculum-development-medical-education)（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-045&card_id=ME-045&version=ad3e527fe0)　（版 `ad3e527fe0`）
 
-### ME-046　下書き（出典の照合前）
+### ME-046　出典照合済み・監修待ち
 
 > アウトカム基盤型教育（OBE）は、教育の設計を、学習者が修了時にできるようになること（アウトカム）から始める考え方である。まず卒業時点で到達すべき成果を明示し、そこから逆向きに、教育内容、教育方法、評価方法を決めていく。教える内容の網羅を起点に組み立てる従来型の計画と異なり、到達の明確化が設計の起点になるため、評価はアウトカムへの到達を測るものとして位置づけられ、学習者には到達すべき姿があらかじめ示される。医学教育では、専門職に求められる能力をアウトカムとして定める動きと結びついて広がった。
 
@@ -52,7 +52,7 @@
 - 出典：Harden RM, Crosby JR, Davis MH. AMEE Guide No. 14: Outcome-based education: Part 1 — An introduction to outcome-based education. Med Teach. 1999;21(1):7-14　[DOI 10.1080/01421599979969](https://doi.org/10.1080/01421599979969)（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-046&card_id=ME-046&version=44ccf42938)　（版 `44ccf42938`）
 
-### ME-047　下書き（出典の照合前）
+### ME-047　出典照合済み・監修待ち
 
 > コンピテンシー基盤型教育（CBME）は、履修した時間ではなく、学習者が到達した能力（コンピテンシー）を単位として教育を設計・評価する枠組みである。定義を集めた系統的レビュー（173件の資料を分析）では、CBME を特徴づける主題として、能力を組織化する枠組み、その根拠、時間との対比（時間で区切る従来型の養成との違い）、実装の進め方、の4つが整理された。その下位の要素として、アウトカムを先に定めること、能力で編んだカリキュラム、到達が実演可能であること、評価、学習者中心であること、社会のニーズに応えることが挙げられている。これらをもとに、修了時の能力に向けて方向づけられ、社会と患者のニーズの分析から導いたコンピテンシーを中心に組み立てられ、時間を基準とする養成の比重を下げる教育、という作業定義が提案されている。
 
@@ -61,7 +61,7 @@
 - 出典：Frank JR, Mungroo R, Ahmad Y, Wang M, De Rossi S, Horsley T. Toward a definition of competency-based education in medicine: a systematic review of published definitions. Med Teach. 2010;32(8):631-637　[DOI 10.3109/0142159X.2010.500898](https://doi.org/10.3109/0142159X.2010.500898)　[PMID 20662573](https://pubmed.ncbi.nlm.nih.gov/20662573/)（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-047&card_id=ME-047&version=5c0eb74d94)　（版 `5c0eb74d94`）
 
-### ME-048　下書き（出典の照合前）
+### ME-048　出典照合済み・監修待ち
 
 > 構成的整合性（constructive alignment）は、意図した学習成果、学習活動、評価の3つを互いに整合させることを教育設計の原則とする考え方である。学習は、学習者が活動を通じて意味を構成する過程（構成的）と捉えられ、設計者は、到達してほしい成果の水準に合った活動を用意し、その成果をそのまま測る評価を置く。評価の方式は学習者の実際の学習行動を強く規定するため（評価が学習を駆動する）、成果と評価の対応が整合の出発点になる。成果・活動・評価のいずれかがずれていると、学習者は評価に受かるための学習に流れ、意図した学びが実現しにくくなる。
 
@@ -79,7 +79,7 @@
 - 出典：Anderson LW, Krathwohl DR (eds). A Taxonomy for Learning, Teaching, and Assessing: A Revision of Bloom's Taxonomy of Educational Objectives. Longman; 2001（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-049&card_id=ME-049&version=1e592192f7)　（版 `1e592192f7`）
 
-### ME-050　下書き（出典の照合前）
+### ME-050　出典照合済み・監修待ち
 
 > SPICES モデルは、カリキュラムの特徴を6つの連続体（スペクトラム）で表し、カリキュラム開発の方向づけを検討するためのモデルである。6つとは、学生中心か教師中心か（Student-centred/Teacher-centred）、問題基盤か情報収集基盤か（Problem-based/Information-gathering）、統合されているか教科別か（Integrated/Discipline-based）、地域基盤か病院基盤か（Community-based/Hospital-based）、選択制か一律か（Elective/Uniform）、系統的か見習い的か（Systematic/Apprenticeship-based）であり、頭文字をとって SPICES と呼ばれる。各カリキュラムは両極の間のどこかに位置づけられ、どちらか一方が常に優れるのではなく、自校の状況に応じた位置を検討する道具として使われる。
 
@@ -88,7 +88,7 @@
 - 出典：Harden RM, Sowden S, Dunn WR. Educational strategies in curriculum development: the SPICES model. Med Educ. 1984;18(4):284-297　[DOI 10.1111/j.1365-2923.1984.tb01024.x](https://doi.org/10.1111/j.1365-2923.1984.tb01024.x)　[PMID 6738402](https://pubmed.ncbi.nlm.nih.gov/6738402/)（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-050&card_id=ME-050&version=3f48e45f17)　（版 `3f48e45f17`）
 
-### ME-051　下書き（出典の照合前）
+### ME-051　出典照合済み・監修待ち
 
 > スパイラル・カリキュラムは、同じ主題を、学年や段階が上がるにつれて深さと複雑さを増しながら繰り返し学ぶカリキュラム設計である。初めは基本的な形で学んだ内容に後の段階で再び出会い、以前の学習と結びつけながら、より難しい課題への適用へ進む。再訪のたびに難易度が上がること、既習内容との関連づけが明示されること、学習の到達度に応じて次の段階へ進むことが、単なる繰り返しと区別する条件になる。基礎と臨床を学年をまたいで繰り返し扱う医学教育のカリキュラム設計で用いられる考え方である。
 
@@ -101,7 +101,7 @@
 
 ---
 
-### ME-052　下書き（出典の照合前）
+### ME-052　出典照合済み・監修待ち
 
 > 隠れたカリキュラムとは、公式のカリキュラム（教育課程として明示された内容）とは別に、組織の文化や現場の慣行を通じて学習者が学び取る規範や価値観のことをいう。医学教育の改革が教育課程の改訂だけでは実を結ばなかった背景として、医学校を「何を教えるか」ではなく「学習者が何を学び取るか」の観点から、学習環境として捉え直す必要があると指摘された。学習環境には、公式カリキュラム、非公式カリキュラム（学習者同士や教員との日常的なやり取り）、隠れたカリキュラムの3つが区別される。自校の隠れたカリキュラムを明らかにするには、組織の方針、評価の活動、資源配分の決め方、組織内で使われる言葉遣い、の4つの領域を検討することが提案されている。
 
@@ -110,7 +110,7 @@
 - 出典：Hafferty FW. Beyond curriculum reform: confronting medicine's hidden curriculum. Acad Med. 1998;73(4):403-407　[DOI 10.1097/00001888-199804000-00013](https://doi.org/10.1097/00001888-199804000-00013)　[PMID 9580717](https://pubmed.ncbi.nlm.nih.gov/9580717/)（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-052&card_id=ME-052&version=9da5cd0696)　（版 `9da5cd0696`）
 
-### ME-053　下書き（出典の照合前）
+### ME-053　出典照合済み・監修待ち
 
 > 統合のはしご（integration ladder）は、カリキュラムの統合の程度を段階で表す枠組みである。教科ごとに隔絶して教える段階から始まり、教科間で内容を意識し合う段階、時間割をそろえる段階、主題を中心に複数教科が共同で教える段階を経て、複数教科の境界を越えて学際的に統合する段階、最終的には学習者が自ら知識を統合する段階へと、統合が深まっていく様子を11の段で表す。カリキュラムの現状を位置づけ、統合をどこまで進めるかを計画・評価する際の道具として使われる。統合の深さそのものが目的ではなく、段階ごとに必要な準備や教員間の調整の量が異なる点に注意が要る。
 
@@ -438,7 +438,7 @@
 - 出典：厚生労働省 医道審議会医師分科会. シームレスな医師養成に向けた共用試験の公的化といわゆるStudent Doctorの法的位置づけについて（報告書）. 令和2年5月　[リンク](https://www.mhlw.go.jp/content/10803000/000672617.pdf)（区分 GOV_JP）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-003&card_id=ME-003&version=99836c5666)　（版 `99836c5666`）
 
-### ME-006　下書き（出典の照合前）
+### ME-006　出典照合済み・監修待ち
 
 > Millerのピラミッドは、臨床能力の評価を4つの階層で整理する枠組みである。下位から、知識を持つ段階（knows）、知識を使って説明や問題への対応ができる段階（knows how）、模擬的な場面で実際にやって見せられる段階（shows how）、日常の診療現場で実際に行う段階（does）とされ、どの階層を評価するかによって適した評価方法が異なる。筆記試験のような方法は下位の階層の評価に適し、上位の階層には、模擬場面での観察評価や診療現場での直接観察が必要になるとされる。
 
@@ -447,7 +447,7 @@
 - 出典：Miller GE. The assessment of clinical skills/competence/performance. Acad Med. 1990;65(9 Suppl):S63-7　[DOI 10.1097/00001888-199009000-00045](https://doi.org/10.1097/00001888-199009000-00045)　[PMID 2400509](https://pubmed.ncbi.nlm.nih.gov/2400509/)（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-006&card_id=ME-006&version=ea0d1821c7)　（版 `ea0d1821c7`）
 
-### ME-007　下書き（出典の照合前）
+### ME-007　出典照合済み・監修待ち
 
 > EPA（Entrustable Professional Activities、信頼して任せられる専門的活動）は、学習者に監督なしで任せられるかどうかで判断される、具体的な診療活動の単位である。コンピテンシーが学習者の資質・能力を抽象的に表すのに対し、EPAは日常の診療で行われる活動そのものを単位とし、指導者は学習者の能力を見て、どの程度の監督のもとでその活動を任せるかを判断する。この「任せられるか」という判断（entrustment）を評価の中心に置くことで、資質・能力の評価を、臨床現場での実際の業務の委任に結びつける考え方として提案された。
 
@@ -466,7 +466,7 @@
 - 出題基準：必修の基本的事項 2-A-①（医師法、-）　コアカリ：－
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-011&card_id=ME-011&version=07e8eefd9c)　（版 `07e8eefd9c`）
 
-### ME-012　下書き（出典の照合前）
+### ME-012　出典照合済み・監修待ち
 
 > プログラム的評価は、評価を個々の試験としてではなく、学習の過程全体にわたるプログラムとして設計する考え方である。個々の評価の機会（データポイント）は、それ自体では進級や合否のような重大な判定には用いず、学習とフィードバックの価値を最大化するものとして数多く蓄積する。重大な判定は、複数の方法と時点から得られた多数のデータポイントを集約したうえで、専門家の判断を加えて行う。専門家の判断には主観が伴うため、評価のサンプリングを広げることや、質的研究の基準に由来する手続きによって偏りを減らすことが重視される。訓練・評価・学習者支援を繰り返す過程の中に、集約したデータに基づく中間と最終の評価の機会を組み込む形が、モデルとして提案されている。
 
@@ -475,7 +475,7 @@
 - 出典：van der Vleuten CPM, Schuwirth LWT, Driessen EW, Dijkstra J, Tigelaar D, Baartman LKJ, van Tartwijk J. A model for programmatic assessment fit for purpose. Med Teach. 2012;34(3):205-214　[DOI 10.3109/0142159X.2012.652239](https://doi.org/10.3109/0142159X.2012.652239)　[PMID 22364452](https://pubmed.ncbi.nlm.nih.gov/22364452/)（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-012&card_id=ME-012&version=f5106c6cb3)　（版 `f5106c6cb3`）
 
-### ME-022　下書き（出典の照合前）
+### ME-022　出典照合済み・監修待ち
 
 > ポートフォリオ（学習の記録や省察を蓄積するファイル）を医学教育で用いることの効果について、文献データベース等から得られた1,939件のうち実証研究30件を対象とした系統的レビューでは、効果の報告は一様ではなかった。肯定的な効果が最も強く示されたのは卒前教育の段階だった。成功と関連する要因として、目的と手順が明確に伝達されていること、カリキュラムや評価と統合されていること、構造に柔軟性があること、メンター（指導者）による支援があること、実施のしやすさを高め所要時間を減らす工夫があることが挙げられた。評価者間の信頼性は中程度と報告され、全体的な評価基準を用いることや評価者同士の討議が有益だった。形成的評価と総括的評価の併用は可能とされた一方、評価に用いられないポートフォリオは、他の総括的評価の手段との競合で埋没しやすいことも示された。著者らは、ポートフォリオが能力の発達を支え評価する手段として機能するには、カリキュラムへの確かな組み込みと指導者の支援が欠かせないと結論づけた。
 
@@ -484,7 +484,7 @@
 - 出典：Driessen E, van Tartwijk J, van der Vleuten C, Wass V. Portfolios in medical education: why do they meet with mixed success? A systematic review. Med Educ. 2007;41(12):1224-1233　[DOI 10.1111/j.1365-2923.2007.02944.x](https://doi.org/10.1111/j.1365-2923.2007.02944.x)　[PMID 18045373](https://pubmed.ncbi.nlm.nih.gov/18045373/)（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-022&card_id=ME-022&version=c1868c0ea5)　（版 `c1868c0ea5`）
 
-### ME-035　下書き（出典の照合前）
+### ME-035　出典照合済み・監修待ち
 
 > 評価の妥当性は、テストそのものの性質ではなく、その得点の解釈と使い方が裏づけられるかどうかで判断する、というのが現代の考え方である。顔面妥当性・内容妥当性・基準連関妥当性といった区別は、構成概念妥当性という一つの概念に統合され、根拠は5つの面から集める。すなわち、内容（項目が構成概念を代表しているか）、反応過程（受験者や観察者の思考過程）、内的構造（信頼性や因子構造）、他の変数との関係（同じ構成概念を測る別の指標との相関）、結果（得点が実際に違いを生むか）である。得点の信頼性は妥当な解釈の必要条件ではあるが、十分条件ではない。
 
@@ -493,7 +493,7 @@
 - 出典：Cook DA, Beckman TJ. Current concepts in validity and reliability for psychometric instruments: theory and application. Am J Med. 2006;119(2):166.e7-16　[DOI 10.1016/j.amjmed.2005.10.036](https://doi.org/10.1016/j.amjmed.2005.10.036)　[PMID 16443422](https://pubmed.ncbi.nlm.nih.gov/16443422/)（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-035&card_id=ME-035&version=e9eef2679f)　（版 `e9eef2679f`）
 
-### ME-036　下書き（出典の照合前）
+### ME-036　出典照合済み・監修待ち
 
 > 評価方法の有用性は、信頼性、妥当性、教育への効果、受け入れやすさ、コストの5つの要素の積として考える枠組みが提案されている（van der Vleuten の有用性の式）。積で考えるため、どれか一つの要素がゼロであれば、他の要素がどれほど優れていても有用性全体は成り立たない。各要素への重みづけは一律ではなく、評価の目的や文脈に応じて変えるもので、たとえば進級判定のような重大な決定では信頼性と妥当性が、学習を促す場面では教育への効果が重くなる。
 
@@ -502,7 +502,7 @@
 - 出典：Van Der Vleuten CP. The assessment of professional competence: developments, research and practical implications. Adv Health Sci Educ. 1996;1(1):41-67　[DOI 10.1007/BF00596229](https://doi.org/10.1007/BF00596229)　[PMID 24178994](https://pubmed.ncbi.nlm.nih.gov/24178994/)（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-036&card_id=ME-036&version=a737267f6c)　（版 `a737267f6c`）
 
-### ME-037　下書き（出典の照合前）
+### ME-037　出典照合済み・監修待ち
 
 > 試験の合格基準（合否の境目）は、受験者の出来とは別に、標準設定という手続きで決める。標準設定は、基準の種類を決め、方法を選び、判定者を選んで、判定を集めて境目の得点を算出する、という段階を踏む。代表的な Angoff 法では、判定者が「最低限できる受験者」を想定し、その受験者が各問題に正答する確率を推定して積み上げる。方法の選択では、試験の目的に合っていること、専門家の判断に基づくこと、データの裏づけがあること、研究の支持があること、透明であること、手続きを尽くすこと、が基準になるとされる。合格基準は値そのものではなく、専門職としての価値判断を一つの得点に表したものと位置づけられる。
 
@@ -511,7 +511,7 @@
 - 出典：Norcini JJ. Setting standards on educational tests. Med Educ. 2003;37(5):464-469　[DOI 10.1046/j.1365-2923.2003.01495.x](https://doi.org/10.1046/j.1365-2923.2003.01495.x)　[PMID 12709190](https://pubmed.ncbi.nlm.nih.gov/12709190/)（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-037&card_id=ME-037&version=2d3f1f60fe)　（版 `2d3f1f60fe`）
 
-### ME-038　下書き（出典の照合前）
+### ME-038　出典照合済み・監修待ち
 
 > OSCE の合格基準の設定では、判定者の全体評価を利用する経験的な方法が使われる。境界回帰法は、各ステーションについて、チェックリスト得点と判定者の全体評価（合格・境界・不合格など）の関係を回帰で表し、全体評価が「境界」にあたる受験者のチェックリスト得点を推定して、それを合格基準とする方法である。16ステーションの OSCE で Angoff 法と比較した研究では、合格基準の得点は境界回帰法で57.6%、修正 Angoff 法で73.4%（現実チェックなし）・66.0%（同あり）と方法により大きく異なり、境界回帰法の方が基準の信頼性（誤差の小ささ）と信憑性で優れていたと報告されている。
 
@@ -524,7 +524,7 @@
 
 ---
 
-### ME-039　下書き（出典の照合前）
+### ME-039　出典照合済み・監修待ち
 
 > mini-CEX（短時間の診察観察とフィードバック）と DOPS（手技の直接観察評価）は、職場で行う形成的評価として世界的に使われており、その教育効果が系統的レビューで整理されている。26件の研究を対象としたレビューでは、学習者の反応は研究によりまちまちだった一方、遂行（パフォーマンス）の改善については、mini-CEX で標準化平均差0.26、DOPS で同3.33と、肯定的な効果がメタ解析で示された。これより上の段階（行動変容や組織の成果）を見た研究はなかった。また、評価の実施の質や参加者の応答性といった実施上の特性が、教育効果と関連していた。
 
@@ -533,7 +533,7 @@
 - 出典：Lörwald AC, Lahner FM, Nouns ZM, Berendonk C, Norcini J, Greif R, Huwendiek S. The educational impact of Mini-Clinical Evaluation Exercise (Mini-CEX) and Direct Observation of Procedural Skills (DOPS) and its association with implementation: a systematic review and meta-analysis. PLoS One. 2018;13(6):e0198009　[DOI 10.1371/journal.pone.0198009](https://doi.org/10.1371/journal.pone.0198009)　[PMID 29864130](https://pubmed.ncbi.nlm.nih.gov/29864130/)（区分 OPEN）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-039&card_id=ME-039&version=2aa03c7ee6)　（版 `2aa03c7ee6`）
 
-### ME-040　下書き（出典の照合前）
+### ME-040　出典照合済み・監修待ち
 
 > 職場基盤型評価（WBA）は、診療現場で学習者の仕事ぶりを直接観察して行う評価であり、試験場の評価では測れない実際の遂行を扱う。観察にその場のフィードバックを組み合わせた形成的評価は、学習者の行動を変える力を持つことが研究で示されており、mini-CEX や DOPS などの方法が開発されてきた。一方で、評価を担う教員の参加と訓練が実施の成否を左右し、学習者のニーズに合った、遂行の重要な面に焦点を当てたフィードバックであることが効果を高める条件になる。評価者の負担や参加の確保は、導入時の課題として残されている。
 
@@ -542,7 +542,7 @@
 - 出典：Norcini J, Burch V. Workplace-based assessment as an educational tool: AMEE Guide No. 31. Med Teach. 2007;29(9):855-871　[DOI 10.1080/01421590701775453](https://doi.org/10.1080/01421590701775453)　[PMID 18158655](https://pubmed.ncbi.nlm.nih.gov/18158655/)（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-040&card_id=ME-040&version=e4203de99c)　（版 `e4203de99c`）
 
-### ME-041　下書き（出典の照合前）
+### ME-041　出典照合済み・監修待ち
 
 > 評価の専門家会議（オタワ会議）の合意枠組みは、「良い評価」の基準を、個々の評価と、評価プログラム（評価システム）の両方について示している。個々の評価の基準は2010年の合意を引き継ぎ、妥当性、再現性・一貫性、同等性、実施可能性、教育効果、触媒効果（学習と改善を促す効果）、受け入れ可能性の7つである。2018年の枠組みでは、これに加えて評価システム全体に適用する基準が新たに示され、受験者やプログラムの多様化、重大な決定を伴う評価について法的に争われた際の説明可能性、医学教育の国際的な通用性といった、実施上の論点も整理されている。
 
@@ -551,7 +551,7 @@
 - 出典：Norcini J, Anderson MB, Bollela V, Burch V, Costa MJ, Duvivier R, Hays R, Palacios Mackay MF, Roberts T, Swanson D. 2018 Consensus framework for good assessment. Med Teach. 2018;40(11):1102-1109　[DOI 10.1080/0142159X.2018.1500016](https://doi.org/10.1080/0142159X.2018.1500016)　[PMID 30299187](https://pubmed.ncbi.nlm.nih.gov/30299187/)（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-041&card_id=ME-041&version=d6bfea166e)　（版 `d6bfea166e`）
 
-### ME-042　下書き（出典の照合前）
+### ME-042　出典照合済み・監修待ち
 
 > 多肢選択問題の作問上の欠陥（手がかりを与える書き方や曖昧な表現など）は、知識とは無関係に受験者の得点や合否を左右しうる。看護学生を対象とした高ステークス試験の分析では、全問題の47.3%に作問上の欠陥があり、欠陥のない問題だけで判定すると合格率は94.3%から90.6%に下がった。医学部の基礎科学試験を対象とした別の研究でも、欠陥のある問題は36〜65%を占め、欠陥問題は正規の問題より最大で15ポイント難しくなっていた。欠陥は、測りたい構成概念とは無関係なばらつき（構成概念無関係分散）を試験に持ち込み、評価の妥当性を損なう。
 
@@ -560,7 +560,7 @@
 - 出典：Tarrant M, Ware J. Impact of item-writing flaws in multiple-choice questions on student achievement in high-stakes nursing assessments. Med Educ. 2008;42(2):198-206　[DOI 10.1111/j.1365-2923.2007.02957.x](https://doi.org/10.1111/j.1365-2923.2007.02957.x)　[PMID 18230093](https://pubmed.ncbi.nlm.nih.gov/18230093/)（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-042&card_id=ME-042&version=1991a14251)　（版 `1991a14251`）
 
-### ME-043　下書き（出典の照合前）
+### ME-043　出典照合済み・監修待ち
 
 > 評価には、学習の途中で改善のための情報を返す形成的評価と、進級・修了などの決定に用いる総括的評価とがあり、目的によって設計も扱いも異なる。形成的評価は、学習者が自分の現在地と目標との隔たりを知り、次に何をすべきかを決めるためのもので、結果に重大な帰結を伴わないことが、率直な自己開示とフィードバックの受け入れを支える。総括的評価は、能力の到達を社会に対して保証するためのもので、信頼性や手続きの公正さがより強く求められる。一つの評価に両方の役割を担わせると、学習のための情報収集と、判定のための測定とが競合し、緊張関係が生じると指摘されている。
 
@@ -569,7 +569,7 @@
 - 出典：Epstein RM. Assessment in medical education. N Engl J Med. 2007;356(4):387-396　[DOI 10.1056/NEJMra054784](https://doi.org/10.1056/NEJMra054784)　[PMID 17251535](https://pubmed.ncbi.nlm.nih.gov/17251535/)（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-043&card_id=ME-043&version=9db2a7e931)　（版 `9db2a7e931`）
 
-### ME-044　下書き（出典の照合前）
+### ME-044　出典照合済み・監修待ち
 
 > 多面評価（360度評価、多源フィードバック）は、同僚医師・協働するスタッフ・患者など、立場の異なる複数の評価者からの評価を集めて医師の遂行を把握する方法で、診療技術だけでなく、コミュニケーションや専門職としての振る舞いといった非技術的な面の評価に使われる。系統的レビュー（43件の研究）では、十分な信頼性を得るにはおおよそ、同僚医師8人、協働者8人、患者25人の評価が必要とされ、この条件で信頼性係数0.90以上、一般化可能性係数0.80以上が得られることが示されている。
 
@@ -663,7 +663,7 @@
 - 出典：歯科技工士法（昭和30年法律第168号、現行法）　[リンク](https://laws.e-gov.go.jp/law/330AC0000000168)（区分 GOV_JP）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-105&card_id=ME-105&version=2c407e8705)　（版 `2c407e8705`）
 
-### ME-124　下書き（出典の照合前）
+### ME-124　出典照合済み・監修待ち
 
 > Millerのピラミッドについては、後に拡張の提案が出されている。専門職アイデンティティ（医師としての価値観や態度が自分のアイデンティティに取り込まれた状態）への注目から、最上位の『実際に行う（does）』のさらに上に、専門職アイデンティティの存在を表す階層『Is』を第5の階層として頂点に置く提案が、Cruessらによってなされた。行動を観察できるかどうかだけでなく、その行動を支える価値観や態度が身についているかを、評価の枠組みに含めようとする考え方である。
 
@@ -672,7 +672,7 @@
 - 出典：Cruess RL, Cruess SR, Steinert Y. Amending Miller's Pyramid to Include Professional Identity Formation. Acad Med. 2016;91(2):180-185　[DOI 10.1097/ACM.0000000000000913](https://doi.org/10.1097/ACM.0000000000000913)　[PMID 26332429](https://pubmed.ncbi.nlm.nih.gov/26332429/)（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-124&card_id=ME-124&version=35daea641a)　（版 `35daea641a`）
 
-### ME-134　下書き（出典の照合前）
+### ME-134　出典照合済み・監修待ち
 
 > 卒後医学教育におけるポートフォリオ利用の系統的スコーピングレビュー（2023年）では、12,313件の抄録から76件の全文論文が対象となった。ポートフォリオは、時間・学習者・文脈に応じた小さな能力単位であるマイクロコンピテンシーを捉え、知識・技能・態度を評価する助けになるとされた。一方で、内容・質・構造のばらつきが、異なる場面での活用と効果を弱める要因として挙げられた。著者らは開発・実施・改善の3段階からなる6ステップの枠組みを提案した。
 
@@ -681,7 +681,7 @@
 - 出典：Lim AJS, Hong DZ, Pisupati A, Ong YT, Yeo JYH, Chong EJX, Koh YZ, Wang M, Tan R, Koh KK, Ting JJQ, Lam BKY, Chiam M, Lee ASI, Chin AMC, Fong W, Wijaya L, Tan LHS, Krishna LKR. Portfolio use in postgraduate medical education: a systematic scoping review. Postgrad Med J. 2023;99(1174):913-927　[DOI 10.1093/postmj/qgac007](https://doi.org/10.1093/postmj/qgac007)　[PMID 36961214](https://pubmed.ncbi.nlm.nih.gov/36961214/)（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-134&card_id=ME-134&version=d166fb1150)　（版 `d166fb1150`）
 
-### ME-135　下書き（出典の照合前）
+### ME-135　出典照合済み・監修待ち
 
 > コンピテンシー基盤型医学教育でポートフォリオとメンター制度を統合した2025年の実践報告では、成功の条件として、参加者への研修と支援、導入時期の適切さ、ポートフォリオ内容とメンター面談の進め方の標準化、利用者の使いやすさ、無理のない日程、省察の要素を重視することが挙げられた。内容の標準化、メンターに要する時間の最適化、評価中心の教育の枠組みの中でポートフォリオの価値を保つことが課題とされた。
 
@@ -690,7 +690,7 @@
 - 出典：Shadan M, Shalaby RH, Ziganshina A, Ahmed S. Integrating portfolio and mentorship in competency-based medical education: a Middle East experience. BMC Med Educ. 2025;25(1):36　[DOI 10.1186/s12909-024-06553-1](https://doi.org/10.1186/s12909-024-06553-1)　[PMID 39780167](https://pubmed.ncbi.nlm.nih.gov/39780167/)（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-135&card_id=ME-135&version=b0eca67e9d)　（版 `b0eca67e9d`）
 
-### ME-136　下書き（出典の照合前）
+### ME-136　出典照合済み・監修待ち
 
 > 日本の全国規模の電子ポートフォリオEPOC2は約800の臨床研修病院で使われている。2020年4月から2022年3月に研修した7,671人の初期研修医を対象とした縦断研究（2025年）では、評価項目ごとに成長の軌跡が6つの群に分かれ、項目の内容によって伸び方が異なることが示された。全国で統一した指標により、臨床教育の成果を国全体で分析できることが利点とされた。
 
@@ -699,7 +699,7 @@
 - 出典：Nawa N, Okada E, Akaishi Y, Kashimada A, Okada H, Okuhara T, Kiuchi T, Takahashi M, Ohde S, Fukui T, Tanaka Y, Yamawaki M. Analysis of the growth trajectories of junior residents in Japan: a longitudinal cohort study using data from a nationwide e-portfolio system (EPOC2). BMJ Open. 2025;15(1):e087625　[DOI 10.1136/bmjopen-2024-087625](https://doi.org/10.1136/bmjopen-2024-087625)　[PMID 39819923](https://pubmed.ncbi.nlm.nih.gov/39819923/)（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-136&card_id=ME-136&version=68f7e7b3ba)　（版 `68f7e7b3ba`）
 
-### ME-137　下書き（出典の照合前）
+### ME-137　出典照合済み・監修待ち
 
 > 生成AIの時代に省察的記述が総括的評価として妥当かを検討した2026年のスコーピングレビューでは、18件の公表物が対象となった。無料の生成AIチャットボットでも高い学術水準の省察文を作成でき、人にもソフトウェアにも検出が難しいことが示された。一方で、生成AIは足場かけや対話相手として省察の過程を支え、評価の再設計にも使える可能性が挙げられた。著者らは、非同期の省察的記述は生成AIの存在下では総括的評価として脆弱だと結論づけた。
 
@@ -714,7 +714,7 @@
 
 ## ティーチング＆ラーニング
 
-### ME-008　下書き（出典の照合前）
+### ME-008　出典照合済み・監修待ち
 
 > 臨床教育におけるフィードバックとは、教育者が学習者の臨床場面での行動を観察し、その観察に基づいて学習者へ情報を返すことで、学習者がその後の実践で自らの行動を改善していけるよう支える働きをいう。フィードバックは臨床技能の修得に欠かせない過程であるが、臨床現場では省略されたり、不適切に行われたりしやすい。効果を上げるためには、フィードバックと評価（判定）とを区別することと、学習者本人ではなく、観察できる行動に焦点を当てることが重要であるとされる。
 
@@ -723,7 +723,7 @@
 - 出典：Ende J. Feedback in clinical medical education. JAMA. 1983;250(6):777-781　[PMID 6876333](https://pubmed.ncbi.nlm.nih.gov/6876333/)（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-008&card_id=ME-008&version=813131233f)　（版 `813131233f`）
 
-### ME-009　下書き（出典の照合前）
+### ME-009　出典照合済み・監修待ち
 
 > 意図的練習（deliberate practice）を組み込んだシミュレーション基盤型の医学教育は、従来型の臨床教育と比べて、臨床技能の習得アウトカムで優れることがメタ解析で示されている。1990年から2010年までの文献を対象とし、組み入れ基準を満たした14件の研究を統合した結果、効果量は0.71（95%信頼区間 0.65〜0.76）で、シミュレーションと意図的練習を用いた教育の側が技能習得の目標達成で上回った。ただし統合された研究数は少なく、この教育法の導入に当たっては、各教育現場での十分な検討と厳密な評価が必要であると著者らは述べている。
 
@@ -732,7 +732,7 @@
 - 出典：McGaghie WC, Issenberg SB, Cohen ER, Barsuk JH, Wayne DB. Does simulation-based medical education with deliberate practice yield better results than traditional clinical education? A meta-analytic comparative review of the evidence. Acad Med. 2011;86(6):706-711　[DOI 10.1097/ACM.0b013e318217e119](https://doi.org/10.1097/ACM.0b013e318217e119)　[PMID 21512370](https://pubmed.ncbi.nlm.nih.gov/21512370/)（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-009&card_id=ME-009&version=2eaee9084e)　（版 `2eaee9084e`）
 
-### ME-013　下書き（出典の照合前）
+### ME-013　出典照合済み・監修待ち
 
 > 高忠実度シミュレーションを用いた医学教育について、1969年から2003年までの文献を対象としたBEME系統的レビューでは、初めの670件の論文から、シミュレーターを教育介入として用い学習成果を定量的に測った実証研究109件が選ばれ、学習効果と関連する10の特徴が整理された。最も多くの研究で重要とされたのはフィードバックの提供（51件・47%）で、次いで反復練習（43件・39%）、カリキュラムへの統合（27件・25%）、課題の難易度に幅を持たせること（15件・14%）が挙がり、以下、複数の学習方略への適応（11件・10%）、多様な臨床像の再現（11件・10%）、管理された環境（10件・9%）、個別化された学習（10件・9%）、到達目標と成果指標の明確化（7件・6%）、シミュレーターの妥当性（4件・3%）が続いた。対象研究の方法論的な質は全体として弱く、研究間のばらつきが大きいため、結果はメタ解析ではなく質的に統合された。
 
@@ -741,16 +741,16 @@
 - 出典：Issenberg SB, McGaghie WC, Petrusa ER, Lee Gordon D, Scalese RJ. Features and uses of high-fidelity medical simulations that lead to effective learning: a BEME systematic review. Med Teach. 2005;27(1):10-28　[DOI 10.1080/01421590500046924](https://doi.org/10.1080/01421590500046924)　[PMID 16147767](https://pubmed.ncbi.nlm.nih.gov/16147767/)（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-013&card_id=ME-013&version=6d3abc022a)　（版 `6d3abc022a`）
 
-### ME-014　下書き（出典の照合前）
+### ME-014　出典照合済み・監修待ち
 
 > 問題基盤型学習（PBL）のアウトカムについて、1972年から1992年までの英語文献を統合したレビューでは、アウトカムごとに方向の異なる結果が報告された。臨床面では、PBLの卒業生は従来型の教育の卒業生と同等か、臨床試験や教員による評価では時に上回る成績であり、学習環境はより育成的で楽しいと評価され、卒業生が家庭医療を選ぶ割合も高く、教員もPBLでの指導を好む傾向があった。一方、基礎科学については、一部の研究でPBLの学生の試験成績が従来型の学生より低く、学生自身も基礎科学の準備が不足していると感じる傾向があった。また、専門家が用いる前方推論とは異なる後方推論のパターンや、知識基盤の不足の可能性も指摘された。PBLは費用がかかるため、学生数の多い学校（100人超の学年規模）では導入が進みにくいとされ、著者らは、カリキュラム全体をPBLに転換することには慎重であるべきだと結論づけた。
 
 - 条件：region: 国際／対象: 教育者
 - 不確実性：各アウトカムの方向（臨床試験・教員評価では同等か優位、基礎科学の試験では一部で劣位、家庭医療への進路が多い等）は原著の抄録で確認した範囲で記載し、「異なる傾向」のような曖昧な表現は避けた。1992年までの文献に基づくレビューであり、その後のPBLの実践と研究の蓄積は反映されていない。原著の文章の翻訳は転載していない。
-- 出典：Albanese MA, Mitchell S. Problem-based learning: a review of literature on its outcomes and implementation issues. Acad Med. 1993;68(1):52-81　[PMID 8447896](https://pubmed.ncbi.nlm.nih.gov/8447896/)（区分 RESTRICTED）
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-014&card_id=ME-014&version=cb9d8b9ac1)　（版 `cb9d8b9ac1`）
+- 出典：Albanese MA, Mitchell S. Problem-based learning: a review of literature on its outcomes and implementation issues. Acad Med. 1993;68(1):52-81　[DOI 10.1097/00001888-199301000-00012](https://doi.org/10.1097/00001888-199301000-00012)　[PMID 8447896](https://pubmed.ncbi.nlm.nih.gov/8447896/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-014&card_id=ME-014&version=563a706997)　（版 `563a706997`）
 
-### ME-015　下書き（出典の照合前）
+### ME-015　出典照合済み・監修待ち
 
 > 反転授業（授業の前に動画等で学習し、対面の授業時間は演習等に充てる方法）と従来型の授業を比較した研究のメタ解析では、医療専門職教育の比較研究28件の統合で、学習アウトカムは反転授業の側が有意に高かった（標準化平均差 0.33、95%信頼区間 0.21〜0.46、p<0.001）。対面授業の開始時に小テストを行う取り組みを併用した場合に効果がより大きくなり、学習者の多くは従来型より反転授業を好んだと報告された。
 
@@ -759,7 +759,7 @@
 - 出典：Hew KF, Lo CK. Flipped classroom improves student learning in health professions education: a meta-analysis. BMC Med Educ. 2018;18:38　[DOI 10.1186/s12909-018-1144-z](https://doi.org/10.1186/s12909-018-1144-z)　[PMID 29544495](https://pubmed.ncbi.nlm.nih.gov/29544495/)（区分 OPEN）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-015&card_id=ME-015&version=b2d53aacb9)　（版 `b2d53aacb9`）
 
-### ME-023　下書き（出典の照合前）
+### ME-023　出典照合済み・監修待ち
 
 > チーム基盤型学習（TBL）は、学習者が事前に学習したうえで、個人テスト（iRAT）、チームテスト（tRAT）、応用演習の順に進める能動学習法で、他の能動学習法に比べて教員の負担が少ないとされる。保健医療職教育におけるTBLの学習成果への効果を検討したBEME系統的レビュー（BEME Guide No. 30）では、330件の題目から14件の研究が選ばれた。知識のスコアについては、14件のうち7件でTBL群の有意な上昇が報告され、4件では差がなく、3件では上昇は見られたものの統計的な有意性への言及がなかった。学習者の反応は一様ではなく、TBL群で有意な改善を報告した研究は1件、比較対照の側が有意に好意的だった研究も1件あった。著者らは、知識のスコアが改善する一方で学習者の反応が分かれたのは、学習者中心の方法であるTBLが学習者に求める負荷の大きさを反映している可能性があると考察した。
 
@@ -778,7 +778,7 @@
 - 出題基準：必修の基本的事項 16-A-②（多職種の各専門性の理解、-）　コアカリ：IP (id: JnGV11A)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-025&card_id=ME-025&version=6739c9e838)　（版 `6739c9e838`）
 
-### ME-026　下書き（出典の照合前）
+### ME-026　出典照合済み・監修待ち
 
 > 認知負荷理論は、学習の制約を作業記憶の容量の限界から説明する理論である。学習課題そのものに伴う負荷、教材や指導の提示の仕方によって生じる余分な負荷、学びを深める方向に働く負荷の3種類を区別し、合計の負荷が作業記憶の容量を超えると学習や遂行が妨げられると考える。医学教育では、知識・技能・態度を同時に統合する活動が多いため負荷が高くなりやすく、教材や実習の設計では、余分な負荷を減らす工夫（例：worked example の提示）や、学習者の発達段階に合わせて課題の複雑さを調整することが求められる。また、初学者に有効な指導法が上級者にはかえって妨げになることがある（expertise-reversal effect）ため、学習の進展に応じて設計を変える必要がある。
 
@@ -787,7 +787,7 @@
 - 出典：Young JQ, Van Merriënboer J, Durning S, Ten Cate O. Cognitive Load Theory: implications for medical education: AMEE Guide No. 86. Med Teach. 2014;36(5):371-384　[DOI 10.3109/0142159X.2014.889290](https://doi.org/10.3109/0142159X.2014.889290)　[PMID 24593808](https://pubmed.ncbi.nlm.nih.gov/24593808/)（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-026&card_id=ME-026&version=d46c294b3e)　（版 `d46c294b3e`）
 
-### ME-027　下書き（出典の照合前）
+### ME-027　出典照合済み・監修待ち
 
 > 学習した内容を時間間隔をあけて繰り返し想起する学習法（間隔反復と検索練習）は、医学教育の学習者の試験成績を高めることが系統的レビューで示されている。フラッシュカードや多肢選択問題の配信などを用いた間隔反復の研究を統合したメタ解析（13件、学習者21,415人）では、通常の学習法と比べて標準化平均差0.78（95%信頼区間 0.56〜0.99）と、間隔反復の側に有意な有利さが認められた。学部医学教育を対象とした別の系統的レビュー（21件）でも、管理された研究では成績や保持の改善がおおむね支持された一方、学習者が自発的に使うフラッシュカードの観察研究では結果が混在し、選択バイアスの影響を受けやすいことが指摘されている。
 
@@ -796,7 +796,7 @@
 - 出典：Maye JA, Hurley F. The Effectiveness of Spaced Repetition in Medical Education: A Systematic Review and Meta-Analysis. Clin Teach. 2026;23(2):e70353　[DOI 10.1111/tct.70353](https://doi.org/10.1111/tct.70353)　[PMID 41601436](https://pubmed.ncbi.nlm.nih.gov/41601436/)（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-027&card_id=ME-027&version=a2ab345be4)　（版 `a2ab345be4`）
 
-### ME-028　下書き（出典の照合前）
+### ME-028　出典照合済み・監修待ち
 
 > ワンミニッツプリセプターは、外来や病棟の短い指導場面で使われる臨床指導の進め方で、5つのマイクロスキルからなる。すなわち、学習者に考え（見立て）をまず言わせること、その根拠を尋ねること、一般原則を教えること、うまくできた点を認めて強化すること、誤りを正すこと、の5つである。学習者の報告を聞いて指導者が一方的に解説する進め方と違い、学習者の思考過程を引き出してから教える点に特徴があり、限られた時間の指導を組み立てる枠として広く使われている。
 
@@ -805,11 +805,11 @@
 - 出典：Neher JO, Stevens NG. The one-minute preceptor: shaping the teaching conversation. Fam Med. 2003;35(6):391-393　[PMID 12817861](https://pubmed.ncbi.nlm.nih.gov/12817861/)（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-028&card_id=ME-028&version=3e513c4197)　（版 `3e513c4197`）
 
-**[ここまでの 10 件（ME-008〜ME-028）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20ME-008%E3%80%9CME-028&cards=ME-008%20813131233f%0AME-009%202eaee9084e%0AME-013%206d3abc022a%0AME-014%20cb9d8b9ac1%0AME-015%20b2d53aacb9%0AME-023%20118af08ed9%0AME-025%206739c9e838%0AME-026%20d46c294b3e%0AME-027%20a2ab345be4%0AME-028%203e513c4197)**
+**[ここまでの 10 件（ME-008〜ME-028）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20ME-008%E3%80%9CME-028&cards=ME-008%20813131233f%0AME-009%202eaee9084e%0AME-013%206d3abc022a%0AME-014%20563a706997%0AME-015%20b2d53aacb9%0AME-023%20118af08ed9%0AME-025%206739c9e838%0AME-026%20d46c294b3e%0AME-027%20a2ab345be4%0AME-028%203e513c4197)**
 
 ---
 
-### ME-029　下書き（出典の照合前）
+### ME-029　出典照合済み・監修待ち
 
 > SNAPPSは、外来教育で学習者が主体となって症例提示を進めるための学習者中心の方法で、6つの段階からなる。症例を簡潔に要約し、鑑別診断を2〜3に絞り、それらを比較して分析し、不確かな点や迷う点を指導者に質問し、患者の管理計画を立て、最後に症例に関連した自己学習の課題を自ら選ぶ、という流れである。従来の、学習者が病歴と診察所見を報告し指導者が受け身に聞く提示の仕方と比べ、学習者が自分の思考と疑問を提示の中心に置く点に特徴がある。
 
@@ -818,7 +818,7 @@
 - 出典：Wolpaw TM, Wolpaw DR, Papp KK. SNAPPS: a learner-centered model for outpatient education. Acad Med. 2003;78(9):893-898　[DOI 10.1097/00001888-200309000-00010](https://doi.org/10.1097/00001888-200309000-00010)　[PMID 14507619](https://pubmed.ncbi.nlm.nih.gov/14507619/)（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-029&card_id=ME-029&version=1023d1ce93)　（版 `1023d1ce93`）
 
-### ME-030　下書き（出典の照合前）
+### ME-030　出典照合済み・監修待ち
 
 > ベッドサイド教育（患者のそばで行う教育）は、診察技能の修得に役立つだけでなく、患者・学習者・指導者のいずれからも好意的に受け止められてきた教育方法であるが、その実施は減少傾向にある。文献レビューでは、減少の背景として、入院期間の短縮と患者の回転の速さ、患者のプライバシーへの配慮、診断における技術への依存の高まりが挙げられている。対策としては、研修医やインターンを指導役に活用すること、教員にベッドサイド教育の重要性と進め方の要点を伝えることなどが提案されている。
 
@@ -827,7 +827,7 @@
 - 出典：Peters M, Ten Cate O. Bedside teaching in medical education: a literature review. Perspect Med Educ. 2014;3(2):76-88　[DOI 10.1007/s40037-013-0083-y](https://doi.org/10.1007/s40037-013-0083-y)　[PMID 24049043](https://pubmed.ncbi.nlm.nih.gov/24049043/)（区分 OPEN）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-030&card_id=ME-030&version=7f1474e5fa)　（版 `7f1474e5fa`）
 
-### ME-031　下書き（出典の照合前）
+### ME-031　出典照合済み・監修待ち
 
 > 省察（リフレクション）は、経験を振り返って意味づけ直す過程であり、医療専門職の能力の基盤の一つとされる。学部・卒後・生涯教育の各段階で省察を促す活動が取り入れられているが、医療専門職教育における省察と省察的実践の系統的レビューでは、その効果や影響を裏づける根拠は主に理論的なものにとどまり、研究文献も複数の分野に分散していて、どのような働きかけが有効かはまだ明らかでないとされている。省察を促す方法や、評価との関係づけは、教育設計上の検討課題として残されている。
 
@@ -836,7 +836,7 @@
 - 出典：Mann K, Gordon J, MacLeod A. Reflection and reflective practice in health professions education: a systematic review. Adv Health Sci Educ. 2009;14(4):595-621　[DOI 10.1007/s10459-007-9090-2](https://doi.org/10.1007/s10459-007-9090-2)　[PMID 18034364](https://pubmed.ncbi.nlm.nih.gov/18034364/)（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-031&card_id=ME-031&version=bc0f925b55)　（版 `bc0f925b55`）
 
-### ME-032　下書き（出典の照合前）
+### ME-032　出典照合済み・監修待ち
 
 > 自己主導型学習（学習者が自分の学習ニーズを把握し、目標と資源を選び、成果を振り返る学習法）は、医療専門職教育で従来型の教授法と比べて知識の習得で中程度の改善と結びつくことが系統的レビューで示されている。59件の研究（学習者8,011人）を統合した結果、知識領域では標準化平均差0.45（95%信頼区間 0.23〜0.67）と自己主導型学習が上回った一方、技能領域（標準化平均差0.05）と態度領域（同0.39）では統計学的に有意な差は認められなかった。学習資源の選択に学習者が関わる場合に効果が大きく、上級の学習者で利益が大きい傾向も報告されている。
 
@@ -845,7 +845,7 @@
 - 出典：Murad MH, Coto-Yglesias F, Varkey P, Prokop LJ, Murad AL. The effectiveness of self-directed learning in health professions education: a systematic review. Med Educ. 2010;44(11):1057-1068　[DOI 10.1111/j.1365-2923.2010.03750.x](https://doi.org/10.1111/j.1365-2923.2010.03750.x)　[PMID 20946476](https://pubmed.ncbi.nlm.nih.gov/20946476/)（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-032&card_id=ME-032&version=d203b83af2)　（版 `d203b83af2`）
 
-### ME-033　下書き（出典の照合前）
+### ME-033　出典照合済み・監修待ち
 
 > ピア学習（学習者同士が教え合う形式）は、医学教育で広く実践されており、その根拠として、教員の指導負担の軽減、下級生にとってのロールモデルの提供、学習の動機づけの高まり、将来教育者となる医師の準備になることなど、12の理由が文献の整理から挙げられている。とりわけ、教える側と学ぶ側の学年の差が小さい近ピア（ニアピア）指導は、教える側・学ぶ側の双方と教育組織のいずれにとっても有益とされる。教える側の学生は、見習いと熟練者の中間に位置する存在として、教えること自体を通じて学ぶ面がある。
 
@@ -854,7 +854,7 @@
 - 出典：Ten Cate O, Durning S. Peer teaching in medical education: twelve reasons to move from theory to practice. Med Teach. 2007;29(6):591-599　[DOI 10.1080/01421590701606799](https://doi.org/10.1080/01421590701606799)　[PMID 17922354](https://pubmed.ncbi.nlm.nih.gov/17922354/)（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-033&card_id=ME-033&version=c233a6eb9b)　（版 `c233a6eb9b`）
 
-### ME-034　下書き（出典の照合前）
+### ME-034　出典照合済み・監修待ち
 
 > マスタリー学習は、全ての学習者があらかじめ定められた到達基準に達するまで、意図的練習と再評価を繰り返す学習方式である。シミュレーションと組み合わせたマスタリー学習（SBML）の研究を批判的にレビューした検討（23件）では、教育現場内の成果にとどまらず、診療実践の改善、患者アウトカムの改善、さらには波及効果といった下流の転帰まで測定した研究が蓄積されていることが示された。こうした成果は、単発の介入ではなく、テーマを持って継続・蓄積される教育と医療サービスの統合的な研究プログラムから生じているとされる。
 
@@ -863,7 +863,7 @@
 - 出典：McGaghie WC, Issenberg SB, Barsuk JH, Wayne DB. A critical review of simulation-based mastery learning with translational outcomes. Med Educ. 2014;48(4):375-385　[DOI 10.1111/medu.12391](https://doi.org/10.1111/medu.12391)　[PMID 24606621](https://pubmed.ncbi.nlm.nih.gov/24606621/)（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-034&card_id=ME-034&version=70b5498385)　（版 `70b5498385`）
 
-### ME-138　下書き（出典の照合前）
+### ME-138　出典照合済み・監修待ち
 
 > 医学教育でチーム基盤型学習（TBL）と講義型学習を比べた2025年の系統的レビュー・メタ解析では、2022年7月までの検索で33件の研究が解析された。事後テストのスコアはTBL群で高く（標準化平均差0.96、95%信頼区間0.70〜1.22）、保持・関与・満足度もTBL群で高かった。一方、学習者は読み物と事前課題に独力で取り組む時間をより多く要した。対象研究のうちランダム化研究は9件で残り24件は非ランダム化であり、著者らは非ランダム化研究や小規模研究によるバイアスの可能性、英語文献のみに限ったことによる出版バイアスの可能性を限界として挙げた。事前テストでもTBL群が高かった（標準化平均差0.51）点も、群間のもともとの差の可能性として注意が要る。
 
@@ -878,7 +878,7 @@
 
 ## 横断
 
-### ME-010　下書き（出典の照合前）
+### ME-010　出典照合済み・監修待ち
 
 > 医師憲章（Medical professionalism in the new millennium: a physician charter）は、医師のプロフェッショナリズムを、患者の福利の最優先、患者の自律、社会正義の3つの基本原則と、それらに基づく10の職業的責務で定めた国際的な憲章である。10の責務には、専門的能力の維持、患者への誠実さ、患者の秘密の保持、患者との適切な関係の維持、医療の質の改善、医療へのアクセスの改善、限りある資源の公正な分配、科学的知識への責任、利益相反の管理による信頼の維持、専門職としての責任が含まれる。2002年に米国内科学会系の財団と欧州内科学会連合が共同で公表した。
 
@@ -888,7 +888,7 @@
 - 出題基準：必修の基本的事項 1（医師のプロフェッショナリズム、-）　コアカリ：PR (id: JnGV10M)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-010&card_id=ME-010&version=f12bf1d56d)　（版 `f12bf1d56d`）
 
-### ME-018　下書き（出典の照合前）
+### ME-018　出典照合済み・監修待ち
 
 > 医学生のうつ病・抑うつ症状と自殺念慮の有病率について、43か国の研究を統合した系統的レビュー・メタ解析では、抑うつ症状の有病率は27.2%（95%信頼区間 24.7〜29.9%）と推定された（横断研究167件・対象116,628人と、縦断研究16件・5,728人。2016年9月までに発表された研究が対象で、調査年は1982年から2015年にわたる）。自殺念慮の有病率は11.1%（95%信頼区間 9.0〜13.7%）だった（横断研究24件・21,002人、15か国）。抑うつ症状のスクリーニングで陽性となった学生のうち、精神科の治療を求めたのは15.7%にとどまった。研究のほとんどは自己記入式の尺度による測定であり、測定方法によって抑うつ症状の推定値は9.3%から55.9%まで幅があった。
 
@@ -897,7 +897,7 @@
 - 出典：Rotenstein LS, Ramos MA, Torre M, Segal JB, Peluso MJ, Guille C, Sen S, Mata DA. Prevalence of Depression, Depressive Symptoms, and Suicidal Ideation Among Medical Students: A Systematic Review and Meta-Analysis. JAMA. 2016;316(21):2214-2236　[DOI 10.1001/jama.2016.17324](https://doi.org/10.1001/jama.2016.17324)　[PMID 27923088](https://pubmed.ncbi.nlm.nih.gov/27923088/)（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-018&card_id=ME-018&version=d4c03c5388)　（版 `d4c03c5388`）
 
-### ME-019　下書き（出典の照合前）
+### ME-019　出典照合済み・監修待ち
 
 > 医師の燃え尽き（バーンアウト）に対する介入の効果について、無作為化試験15件（医師716人）とコホート研究37件（医師2,914人）を統合した系統的レビュー・メタ解析では、介入後に燃え尽き全体を示す割合が54%から44%へ下がった（差10ポイント、95%信頼区間 5〜14、p<0.0001、14件の研究に基づく）。情緒的消耗のスコアは平均で2.65ポイント（95%信頼区間 1.67〜3.64、40件）下がり、情緒的消耗が高い状態の割合は38%から24%へ下がった（21件）。脱人格化のスコアも平均で0.64ポイント（0.15〜1.14、36件）下がった。効果は、個人に向けた介入（マインドフルネス、ストレス対処の訓練、小グループでの活動など）と、組織や制度に向けた介入（勤務時間の制限、現場参加型の業務改善など）の双方で認められた。
 
@@ -948,7 +948,7 @@
 
 ## ICTを用いた教育
 
-### ME-016　下書き（出典の照合前）
+### ME-016　出典照合済み・監修待ち
 
 > 医療専門職教育におけるインターネット基盤学習の効果を統合したメタ解析（対象201件の研究）では、比較の相手によって効果の大きさが大きく異なった。教育介入のない場合との比較では効果が大きく、知識で効果量1.00（95%信頼区間 0.90〜1.10、126件）、技能で0.85（0.49〜1.20、16件）、学習者の行動と患者への効果で0.82（0.63〜1.02、32件）だった。一方、インターネットを用いない従来型の教育との比較では効果は小さく、知識で0.12（0.003〜0.24、63件）、技能で0.09（-0.26〜0.44、12件）、満足度で0.10（有意差なし、43件）にとどまり、著者らは、インターネット基盤学習の効果は従来型の方法と同程度だと結論づけた。研究間のばらつき（異質性）は大きく、I²はすべての解析で79%以上だった。
 
@@ -966,7 +966,7 @@
 - 出典：文部科学省高等教育局. 大学・高専における生成AIの教学面の取扱いについて（周知）. 令和5年7月13日　[リンク](https://www.mext.go.jp/content/20230714-koutou02-000030953-15.pdf)（区分 GOV_JP）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-062&card_id=ME-062&version=5e155fa095)　（版 `5e155fa095`）
 
-### ME-063　下書き（出典の照合前）
+### ME-063　出典照合済み・監修待ち
 
 > UNESCOは2023年、教育と研究における生成AIについての初の国際ガイダンスを公表した。ガイダンスは人間中心の考え方を原則に置き、データプライバシーの保護、提供者に対する規制の必要性、教育機関が生成AIの倫理的・教育的な適切さを検証したうえで導入することなどを示している。生成AIの急速な普及に対して、各国の政策が追いついていない状況を踏まえ、教育機関と政策立案者の双方に向けた指針として作られたもので、年齢に応じた利用の在り方や、学習者の主体性を損なわない使い方も論点になっている。
 
@@ -984,7 +984,7 @@
 - 出典：World Health Organization. Ethics and governance of artificial intelligence for health: guidance on large multi-modal models. WHO; 2024　[リンク](https://www.who.int/publications/i/item/9789240084759)（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-064&card_id=ME-064&version=02750a1309)　（版 `02750a1309`）
 
-### ME-065　下書き（出典の照合前）
+### ME-065　出典照合済み・監修待ち
 
 > 2023年に公表された検証では、大規模言語モデル（LLM）が、米国の医師免許試験（USMLE）形式の問題で、Step 1、Step 2CK、Step 3 のいずれでも合格水準（正答率約60%）に近い成績を示した。モデルは医学の専門的な追加訓練を受けておらず、汎用の言語モデルとしての学習のみでこの水準に達した。この結果は、LLM が医学知識の問題にある程度答えられることを示した初期の実証として、AI を医学教育にどう使うかという議論の出発点になった。ただし成績は問題の入力形式によって変わり、同じモデルの評価でも提示の仕方で正答率が変動することに注意が要る。
 
@@ -993,7 +993,7 @@
 - 出典：Kung TH, Cheatham M, Medenilla A, et al. Performance of ChatGPT on USMLE: potential for AI-assisted medical education using large language models. PLOS Digit Health. 2023;2(2):e0000198　[DOI 10.1371/journal.pdig.0000198](https://doi.org/10.1371/journal.pdig.0000198)　[PMID 36812645](https://pubmed.ncbi.nlm.nih.gov/36812645/)（区分 OPEN）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-065&card_id=ME-065&version=021a30c3a3)　（版 `021a30c3a3`）
 
-### ME-066　下書き（出典の照合前）
+### ME-066　出典照合済み・監修待ち
 
 > 日本の医師国家試験の問題を用いた2025年の検証では、大規模言語モデル（LLM）が、選ぶと不合格になりうる禁忌肢をどの程度見分けられるかが検討された。禁忌肢を含む15問（2019〜2024年の国家試験問題、画像問題を除く）という小規模な検証で、従来モデルでは正答率80%、禁忌肢の検出率73%だったのに対し、推論を強化した新しいモデルでは正答率100%、禁忌肢の検出率87%と、いずれも新しいモデルが上回った。著者らは、対象が15問にとどまる予備的な検討であり、結果の一般化には限界があるとしている。正答できることと、避けるべき選択肢を避けられることは別の能力であり、後者には推論の質が関わることが示唆された。
 
@@ -1002,7 +1002,7 @@
 - 出典：Yano Y, Ohashi M, Miyagami T, et al. The advanced reasoning capabilities of large language models for detecting contraindicated options in medical exams. JMIR Med Inform. 2025;13:e68527　[DOI 10.2196/68527](https://doi.org/10.2196/68527)　[PMID 40354629](https://pubmed.ncbi.nlm.nih.gov/40354629/)（区分 OPEN）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-066&card_id=ME-066&version=aeff5b7088)　（版 `aeff5b7088`）
 
-### ME-067　下書き（出典の照合前）
+### ME-067　出典照合済み・監修待ち
 
 > 生成AIの医学教育への利用については、臨床推論の練習、文献の整理、文章作成、形成的評価の補助など、学習を支える使い方が広がる一方で、批判的思考への影響が論点になっている。2025年の論説では、効率や文章の質の向上が報告される反面、AIへの過度の依存によって学習者が受け身になり、誤情報に弱くなり、考える過程そのものを省いてしまう危険が指摘されている。生成AIを、倫理的な使い方、プロンプトの工夫、出力の批判的な評価を教えるカリキュラムの中に位置づけて使えば認知の助けになるが、そうした組み込みなしでは学習者の認知的な自律を損ないうる、というのが論説の整理である。
 
@@ -1020,7 +1020,7 @@
 - 出典：文部科学省高等教育局. 大学・高専における生成AIの教学面の取扱いについて（周知）. 令和5年7月13日　[リンク](https://www.mext.go.jp/content/20230714-koutou02-000030953-15.pdf)（区分 GOV_JP）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-068&card_id=ME-068&version=2e946d42be)　（版 `2e946d42be`）
 
-### ME-069　下書き（出典の照合前）
+### ME-069　出典照合済み・監修待ち
 
 > バーチャル患者（コンピュータ上で対話できる仮想の患者症例）を用いた学習は、医療専門職教育で効果が検証されている。系統的レビューとメタ解析（51件の試験、参加者4,696人）では、従来型の教育と比べて、知識では同程度（標準化平均差0.11、95%信頼区間 −0.17〜0.39）だった一方、技能ではバーチャル患者の側が上回った（標準化平均差0.90、95%信頼区間 0.49〜1.32）。ただし、対象研究の方法論の限界と異質性のため、根拠の質は全体として低いと評価されている。画面上の仮想患者との対話で臨床推論や面接の進め方を繰り返し練習できる点が、この方法の特徴である。
 
@@ -1029,7 +1029,7 @@
 - 出典：Kononowicz AA, Woodham LA, Edelbring S, et al. Virtual patient simulations in health professions education: systematic review and meta-analysis by the Digital Health Education Collaboration. J Med Internet Res. 2019;21(7):e14676　[DOI 10.2196/14676](https://doi.org/10.2196/14676)　[PMID 31267981](https://pubmed.ncbi.nlm.nih.gov/31267981/)（区分 OPEN）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-069&card_id=ME-069&version=2bd3440b77)　（版 `2bd3440b77`）
 
-### ME-070　下書き（出典の照合前）
+### ME-070　出典照合済み・監修待ち
 
 > VR（仮想現実）を用いた教育は、医療専門職教育で、知識の習得については従来型の学習よりやや有利とするメタ解析がある。系統的レビュー（31件の研究、参加者2,407人）では、知識の事後スコアは従来型学習との比較で標準化平均差0.44（95%信頼区間 0.18〜0.69、8件の統合、中程度の確実性）、認知技能では同1.12（95%信頼区間 0.81〜1.43、4件の統合）と報告された。一方、態度や満足度については結果が混在し、患者アウトカムや行動変容を見た研究はなかった。アウトカムの種類によって証拠の強さが異なる点に注意が要る。
 
@@ -1057,7 +1057,7 @@
 
 ## 教育管理
 
-### ME-017　下書き（出典の照合前）
+### ME-017　出典照合済み・監修待ち
 
 > 医学教育における教員育成（FD：ファカルティ・ディベロップメント）の取り組みについて、1980年から2002年までの文献を対象としたBEME系統的レビューでは、初めの2,777件の抄録から53件の研究（無作為化比較試験6件、準実験的研究47件）が選ばれた。報告された効果は、参加者の満足度が高いこと、教育に対する態度の前向きな変化、教育原則の知識の増加と教育スキルの向上（知識を正式なテストで測った研究では有意な向上が示された）、参加者自身の報告と学生による検出の両方で示された教育行動の変化であり、組織の実践の変化や学生の学習への効果はほとんど検討されていなかった。効果と関連する取り組みの特徴として、体験型の学習、フィードバックの提供、同僚との良好な関係の構築、教育原則に沿った設計、1つの取り組みの中での多様な教育方法の併用が挙げられた。対象研究の方法論には限界があると著者らは述べている。
 
@@ -1129,7 +1129,7 @@
 - 出典：学校教育法（昭和22年法律第26号、現行法）　[リンク](https://laws.e-gov.go.jp/law/322AC0000000026)（区分 GOV_JP）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-060&card_id=ME-060&version=bf94b0e9c4)　（版 `bf94b0e9c4`）
 
-### ME-061　下書き（出典の照合前）
+### ME-061　出典照合済み・監修待ち
 
 > 教育プログラムの評価は、成果を測るだけでなく、評価の目的と問いを先に設計して行うものであり、そのためのモデルがいくつか整理されている。実験的・準実験的なデザインで効果を検証するモデル、Kirkpatrick の4段階モデル、活動と成果のつながりを図で表すロジックモデル、文脈・投入・過程・成果の4面から評価する CIPP モデルなどが代表的である。各モデルには理論的な背景（還元主義、システム理論、複雑性理論）があり、プログラムの複雑さと評価のニーズに照らしてモデルの基盤を選ぶことが、適切な評価設計につながるとされる。意図した成果だけでなく、意図しない変化も含めて記述することが求められる。
 
@@ -1138,7 +1138,7 @@
 - 出典：Frye AW, Hemmer PA. Program evaluation models and related theories: AMEE Guide No. 67. Med Teach. 2012;34(5):e288-99　[DOI 10.3109/0142159X.2012.668637](https://doi.org/10.3109/0142159X.2012.668637)　[PMID 22515309](https://pubmed.ncbi.nlm.nih.gov/22515309/)（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-061&card_id=ME-061&version=4a2a43a2bb)　（版 `4a2a43a2bb`）
 
-### ME-127　下書き（出典の照合前）
+### ME-127　出典照合済み・監修待ち
 
 > 医学教育における教員育成（FD）の取り組みについて、BEME Guide No. 8（2006年、対象は2002年までの文献）の10年アップデートにあたる系統的レビュー（BEME Guide No. 40、2016年）では、2002年から2012年に発表された111件の研究が選ばれた。参加者の満足度は引き続き高く、効果的な教育実践への自信・意欲・気づきの高まりが報告された。知識とスキルの獲得、自己申告による教育行動の変化も頻繁に報告された。観察で確かめられた行動の変化としては、教育実践の向上に加えて、新しい教育上の取り組みの開始、リーダーシップの役職への就任、学術的な成果の増加が具体的に挙げられた。組織レベルの変化は、このアップデートでもなお検討されることが少なかった。効果と関連する取り組みの特徴には、根拠に基づく教育設計、関連性の高い内容、体験型の学習、フィードバックと省察に加えて、新たに教育プロジェクト、意図的なコミュニティ形成、縦断的なプログラム設計、組織からの支援が挙げられた。著者らは今後の方向として、個人の教育力の向上を超えて対象を広げること、時間をかけて続くプログラム、職場での学習、コミュニティの育成、組織的支援の確保を挙げている。
 
@@ -1183,7 +1183,7 @@
 
 ## 医療者教育
 
-### ME-128　下書き（出典の照合前）
+### ME-128　出典照合済み・監修待ち
 
 > 医師の燃え尽きへの介入の効果を、無作為化試験だけに絞って統合した2024年の系統的レビュー・メタ解析（2023年1月までの検索、38件）では、介入群と対照群の差は、情緒的消耗スコアで平均マイナス1.11ポイント（95%信頼区間マイナス2.14〜マイナス0.09、20件）、脱人格化スコアで平均マイナス0.32ポイント（マイナス0.63〜マイナス0.01、17件）にとどまった。個人的達成感の差は平均プラス1.11ポイントだったが、信頼区間は差なしを含んでいた。著者らは、数値上の改善が臨床的に意味のある燃え尽きの変化につながるかは疑わしく、追跡期間の短さ、評価の偏り、介入効果のばらつきから、燃え尽きの原因のより細かな理解が必要だと結論している。
 

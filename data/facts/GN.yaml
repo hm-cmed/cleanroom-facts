@@ -19,6 +19,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: リスク層別の境界値（赤血球数・喫煙量など）はガイドラインの表から読み取ったものである（表から読み取り）。米国のガイドラインであり、日本の検尿・診療の基準と同一とは限らない。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-02-08-010 (id: JlAKpmc)'
@@ -27,12 +33,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/15_ku_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GN-002
   domain: GN
   subdomain: 蛋白尿
@@ -54,6 +63,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（OPEN、作り手の調査バッチ25 2026-11-11）：Uriarte-Ayestarán MI, et al. Implementation of KDIGO CKD Screening and Its Prognostic Implications in Community-Dwelling Adults Aged 75 Years or Older. J Clin Med 2026（PMID 42652556、PMCID PMC13512940、DOI 10.3390/jcm15166151、CC BY、新規 SRC 候補）。裏づける部分と留保：全文に A1（30 mg/g未満）・A2（30〜300 mg/g）・A3（300 mg/gを超える）の定義と GFR 区分との組み合わせによるリスク層別が明記され、カードの区分・境界値と一致する。「腎障害のマーカー・心血管リスク」「持続性の確認」という枠組み部分は対象外
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: アルブミン尿区分の境界値はガイドラインの表から読み取ったものである（表から読み取り）。日本の特定健診などで用いる試験紙法による蛋白尿の判定とは方式が異なる。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-02-08-011 (id: JlAKpmg)'
@@ -62,7 +77,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -71,6 +86,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（OPEN、作り手の調査バッチ25 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GN-003
   domain: GN
   subdomain: 急性糸球体腎炎
@@ -92,6 +110,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 長期予後の数値は著者らの単一コホートに基づくもので、成人の発症例や腎機能低下を伴う例では経過が異なる。出典のライセンスは未確認である。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-321 (id: Jlvnl9M)'
@@ -100,7 +124,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -109,6 +133,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-574 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GN-004
   domain: GN
   subdomain: 急性糸球体腎炎
@@ -130,6 +157,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: 本カードはガイドラインの一般原則であり、個別の薬剤名と用量は記載していない。支持療法で用いる利尿薬や降圧薬は国内承認薬であるが、個別製剤の適応確認はしていない。半月体形成を伴うなど非典型的な経過では扱いが異なる。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-321 (id: Jlvnl9M)'
@@ -138,12 +171,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/15_ku_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GN-005
   domain: GN
   subdomain: 急速進行性糸球体腎炎症候群
@@ -165,6 +201,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: 分類の枠組みはガイドラインに基づく。各型の頻度は年齢と地域で異なり、本カードでは頻度の数値は扱っていない。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)'
@@ -173,12 +215,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/15_ku_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GN-006
   domain: GN
   subdomain: 急速進行性糸球体腎炎症候群
@@ -200,6 +245,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（GOV_US、作り手の調査バッチ25 2026-11-11）：ClinicalTrials.gov NCT00987389（PEXIVAS、結果掲載あり）。裏づける部分と留保：主要複合転帰（死亡または末期腎不全）のイベント数 100 対 109（各群約352例）がカードの 28.4% 対 31.0% と一致する。ハザード比0.86 とグルココルチコイド減量レジメンの感染症発生率比0.69 は登録表示では確認できず対象外
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.nejmgroup.org/legal/terms-of-use.htm
+      notes: null
   uncertainty: グルココルチコイドは国内承認薬だが、本試験の減量レジメンそのものの国内の適応・保険適用は未確認である。抗GBM抗体型など対象外の病型にはこの結果をそのまま当てはめない。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)'
@@ -208,7 +259,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -217,6 +268,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（GOV_US、作り手の調査バッチ25 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GN-007
   domain: GN
   subdomain: IgA腎症
@@ -238,6 +292,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（OPEN、作り手の調査バッチ25 2026-11-11）：Alrashidi FS, Alrasheedi MZ. Clinicopathologic Spectrum and Oxford MEST-C Scores in Adult IgA Nephropathy in Middle Eastern Cohorts. Cureus 2026（PMID 41625034、PMCID PMC12860126、DOI 10.7759/cureus.100555、CC BY、新規 SRC 候補）。裏づける部分と留保：全文に「原発性糸球体腎炎の中で世界で最も頻度が高い」「蛍光抗体法でメサンギウムに IgA が優位または共優位に沈着することで定義される」と明記され、定義の中核と頻度を裏づける。IgG・IgM の共沈着、C3・プロペルジン、C1q の所見と臨床像の幅は対象外
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 免疫グロブリン沈着の内訳の頻度は施設により大きく異なることが本文に記されている。診断には腎生検が必要である。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-322 (id: Jlvnl9U)'
@@ -246,7 +306,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -255,6 +315,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（OPEN、作り手の調査バッチ25 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GN-008
   domain: GN
   subdomain: IgA腎症
@@ -276,6 +339,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（OPEN、作り手の調査バッチ25 2026-11-11）：Chellappan A, et al. Steroids for IgA Nephropathy: A #NephJC Editorial on the TESTING trial. Kidney Med 2022（PMID 36438023、PMCID PMC9681628、DOI 10.1016/j.xkme.2022.100565、CC BY、新規 SRC 候補）。裏づける部分と留保：TESTING の全数値（複合転帰 74例［28.8%］対 106例［43.1%］、ハザード比0.53、重篤な有害事象 28例［10.9%］対 7例［2.8%］）を再掲し、カードと一致する。対象集団の定義と投与期間、高用量レジメンの詳細は対象外。ClinicalTrials.gov（NCT01560052）には結果掲載がない'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: メチルプレドニゾロンは国内承認薬だが、IgA腎症に対する国内の適応・保険適用は未確認である。試験では途中で用量が減量レジメンに変更されており、用いる場合は利益と感染症のリスクを個別に評価する必要がある。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-322 (id: Jlvnl9U)'
@@ -284,7 +353,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -293,6 +362,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（OPEN、作り手の調査バッチ25 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GN-009
   domain: GN
   subdomain: IgA腎症
@@ -314,6 +386,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（OPEN、作り手の調査バッチ25 2026-11-11）：Alrashidi FS, Alrasheedi MZ. Clinicopathologic Spectrum and Oxford MEST-C Scores in Adult IgA Nephropathy in Middle Eastern Cohorts. Cureus 2026（GN-007 と同一候補）。裏づける部分と留保：MEST-C の構成（M・E・S・T・C）、2016年改訂で C が加わったこと、T・C の予後予測価値を裏づける。「糸球体8個以上」の条件と、E は未治療例でのみ予後と関連するという詳細は対象外
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.elsevier.com/open-access/userlicense/1.0/
+      notes: null
   uncertainty: M と E の判定には報告間のばらつきが指摘されており、予後予測は生検時の臨床データと組み合わせて行うものとされている。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-322 (id: Jlvnl9U)'
@@ -322,7 +400,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -331,6 +409,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（OPEN、作り手の調査バッチ25 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GN-010
   domain: GN
   subdomain: ネフローゼ症候群
@@ -352,6 +433,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0
+      notes: null
   uncertainty: 定義の数値はガイドラインの表から読み取ったものである（表から読み取り）。小児では定義が異なり、高度蛋白尿と血清アルブミン2.5 g/dL以下が用いられる。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)'
@@ -360,7 +447,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -369,6 +456,9 @@
   - date: '2026-11-01'
     by: claude-code
     change: ブラッシュアップE：出題基準の番号を付記した（なし → 医学各論 Ⅷ-1-B-①（微小変化群、a）；医学各論 Ⅷ-1-B-②（巣状分節性糸球体硬化症、a）；医学各論 Ⅷ-1-B-③（膜性腎症、a）。作り手の区分B、名称は項目表に合わせた）。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GN-011
   domain: GN
   subdomain: ネフローゼ症候群
@@ -390,6 +480,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: 本カードはガイドラインに基づく管理の総論であり、合併症の頻度などの個別の数値は扱っていない。免疫抑制薬や利尿薬、レニン・アンジオテンシン系阻害薬は国内承認薬だが、疾患ごとの適応・保険適用の確認は個別のカードで行う。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)'
@@ -398,7 +494,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -407,6 +503,9 @@
   - date: '2026-11-01'
     by: claude-code
     change: ブラッシュアップE：出題基準の番号を付記した（なし → 医学各論 Ⅷ-1-B-①（微小変化群、a）；医学各論 Ⅷ-1-B-②（巣状分節性糸球体硬化症、a）；医学各論 Ⅷ-1-B-③（膜性腎症、a）。作り手の区分B、名称は項目表に合わせた）。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GN-012
   domain: GN
   subdomain: 微小変化群
@@ -428,6 +527,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 単一国の後ろ向き集積であり、小児発症例や日本の症例構成にはそのまま当てはまらない。副腎皮質ステロイドは国内承認薬だが、成人発症例に対する用量・期間の国内の標準は未確認である。出典のライセンスは未確認である。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-325 (id: Jlvnl9k)'
@@ -436,7 +541,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -445,6 +550,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-580 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GN-013
   domain: GN
   subdomain: 巣状分節性糸球体硬化症
@@ -466,6 +574,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: '元の主出典：SRC-581（D''Agati VD, Fogo AB, Bruijn JA, Jennette JC. Pathologic classification of focal segmental glomerulosclerosis: a working proposal. Am J Kidney Dis. 2004;43(2):368-382）'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 5亜型の名称は後年の総説の引用でも確認した（二次資料経由の確認を含む）。出典のライセンスは未確認である。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-324 (id: Jlvnl9g)'
@@ -474,7 +588,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -483,6 +597,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: 主出典を SRC-581 から自由に使える資料 SRC-5004 に置き換え、元の主出典を corroboration に記録した（作り手の判定 A：CC BY 総説の Table 1 と本文で Columbia 分類の5亜型と位置づけの全体を確認）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GN-014
   domain: GN
   subdomain: 巣状分節性糸球体硬化症
@@ -504,6 +621,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: グルココルチコイドとカルシニューリン阻害薬はいずれも国内承認薬だが、原発性FSGSに対する用量と投与期間の国内の適応・保険適用は未確認である。　【承認状況の再点検 2026-10-31（作り手、PMDA・厚生労働省などの公的情報）】シクロスポリンはネフローゼ症候群の適応で承認済みであり、副腎皮質ステロイドは同症候群の標準治療として保険診療で用いられる（PMDA添付文書情報、2026-10-31確認）
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-324 (id: Jlvnl9g)'
@@ -512,7 +635,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -521,6 +644,9 @@
   - date: '2026-11-01'
     by: claude-code
     change: 提案F：uncertainty の末尾に承認状況の再点検の結果を追記（主張文は変えていない。三原の承認）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GN-015
   domain: GN
   subdomain: 膜性腎症
@@ -542,6 +668,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（OPEN、作り手の調査バッチ25 2026-11-11）：K Hemapriya, Balasubramanian S, Gunabooshanam B, et al. A Clinicopathological Analysis of Membranous Nephropathy and Its Correlation With the Immunohistochemical Expression of Phospholipase A2 Receptor (PLA2R) in Renal Biopsies in a Tertiary Care Center. Cureus 2024（PMID 39507189、PMCID PMC11538043、DOI 10.7759/cureus.70960、CC BY、新規 SRC 候補）。裏づける部分と留保：全文に「PLA2R は膜性腎症の抗原の約70%」「2009年に同定・単離された 185 kDa の分子が PLA2R」と明記され、カードの約70%・185 kDa・2009年同定と一致する。37例中26例という実数、二次性で認められなかったこと、IgG4 優位と共局在は対象外
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 70%という数値は37例の発見研究に基づくもので、測定系や対象集団により陽性割合は異なる。抗PLA2R抗体測定の国内での実施・保険適用の状況は未確認である。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-323 (id: Jlvnl9Y)'
@@ -550,7 +682,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -559,6 +691,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（OPEN、作り手の調査バッチ25 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GN-016
   domain: GN
   subdomain: 膜性腎症
@@ -580,6 +715,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（GOV_US、作り手の調査バッチ25 2026-11-11）：ClinicalTrials.gov NCT01180036（MENTOR、結果掲載あり）。裏づける部分と留保：完全・部分寛解の合計（12か月 39例［60%］対 34例［52%］、24か月 39例［60%］対 13例［20%］）がカードと一致する。24か月時点の完全寛解35% 対 0% の内訳は登録表示では確認できず対象外
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.nejmgroup.org/legal/terms-of-use.htm
+      notes: null
   uncertainty: 数値は抄録の要約と二次資料で照合したものである（二次資料経由の確認を含む）。リツキシマブは国内では難治性ネフローゼ症候群などに承認があるが、膜性腎症そのものに対する国内の適応・保険適用は未確認である。シクロスポリンは国内承認薬だが、膜性腎症に対する位置づけの国内確認はしていない。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-323 (id: Jlvnl9Y)'
@@ -588,7 +729,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -597,6 +738,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（GOV_US、作り手の調査バッチ25 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GN-017
   domain: GN
   subdomain: 膜性増殖性糸球体腎炎
@@ -618,6 +762,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: 元の主出典：SRC-584（Sethi S, Fervenza FC. Membranoproliferative glomerulonephritis — a new look at an old entity. N Engl J Med. 2012;366(12):1119-1131）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 本カードは分類の枠組みのみを扱い、個別の治療の推奨は扱っていない。2012年の総説であり、その後の補体関連の診断・治療の進歩は反映されていない。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-326 (id: Jlvnl9s)'
@@ -626,7 +776,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -635,6 +785,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: 主出典を SRC-584 から自由に使える資料 SRC-5005 に置き換え、元の主出典を corroboration に記録した（作り手の判定 A：CC BY 総説の全文で MPGN の病因に基づく大別と病因検索の出発点を確認）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GN-018
   domain: GN
   subdomain: ネフローゼ症候群
@@ -656,6 +809,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.springernature.com/gp/researchers/text-and-data-mining
+      notes: null
   uncertainty: リツキシマブは、頻回再発型・ステロイド依存性の小児発症ネフローゼ症候群に対して国内で承認され保険適用があることを国内の総説で確認した（承認は2014年）。個別の用法・用量は確認していない。出典のライセンスは未確認である。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-427 (id: JlvnmHU)'
@@ -664,7 +823,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -673,6 +832,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-586 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GN-019
   domain: GN
   subdomain: 急性糸球体腎炎
@@ -694,6 +856,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/3.0/
+      notes: null
   uncertainty: 単一施設の生検症例集積であり、弁膜症や静注薬物使用といった背景の割合は集団により異なる。治療は原疾患である心内膜炎の治療が中心であり、免疫抑制療法の位置づけは本カードでは扱っていない。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-321 (id: Jlvnl9M)'
@@ -702,12 +870,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/15_ku_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GN-020
   domain: GN
   subdomain: 腎炎症候群
@@ -729,6 +900,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 症候の定義と疾患頻度は台湾の登録データに基づく。生検の適応基準が異なるため、日本における頻度とは異なる可能性がある。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-02-08-014 (id: JlAKpmw)'
@@ -737,7 +914,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -746,6 +923,9 @@
   - date: '2026-10-28'
     by: claude-code
     change: curriculum.core_curriculum の TBL-02-08-014 の id を JlAKpm0 から JlAKpmw に訂正（コアカリの原データとの照合による機械的な訂正。受け入れ検査 reports/accept_15_ku_a.md）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GN-021
   domain: GN
   subdomain: 糖尿病性腎症
@@ -767,6 +947,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: 病期の境界値は分類表（Table 1）から読み取った（表から読み取り）。分類は糖尿病性腎症が非糖尿病性腎疾患と鑑別されていることを前提とする。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-332 (id: Jlvnl-Q)'
@@ -775,12 +961,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/15_ku_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GN-022
   domain: GN
   subdomain: 糖尿病性腎症
@@ -802,6 +991,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（GOV_US、作り手の調査バッチ25 2026-11-11）：ClinicalTrials.gov NCT02065791（CREDENCE、結果掲載あり）。裏づける部分と留保：主要複合アウトカムの発生率 43.21 対 61.24/1,000人年がカードの 43.2 対 61.2 と一致する。腎特異的複合・末期腎不全のハザード比の内訳は登録表示では確認していない
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.nejmgroup.org/legal/terms-of-use.htm
+      notes: null
   uncertainty: カナグリフロジンを含む SGLT2 阻害薬の国内の承認・保険適用の範囲（糖尿病性腎症・慢性腎臓病への適応を含む）は未確認であり、取り込み時に PMDA の添付文書で確認が必要。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-332 (id: Jlvnl-Q)'
@@ -810,7 +1005,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -819,6 +1014,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（GOV_US、作り手の調査バッチ25 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GN-023
   domain: GN
   subdomain: 糖尿病性腎症
@@ -840,6 +1038,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: 推奨の強さとエビデンスの確実性はガイドライン本文の表記どおりに書いた。SGLT2 阻害薬の国内の承認・保険適用の範囲は未確認であり、国内の eGFR 基準や適応は添付文書で別途確認が必要。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-332 (id: Jlvnl-Q)'
@@ -848,12 +1052,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/15_ku_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GN-024
   domain: GN
   subdomain: ループス腎炎
@@ -875,6 +1082,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: 各クラスの組織学的定義そのものは ISN/RPS 分類（2018年改訂で Class IV の S/G 細分が廃止され、活動性・慢性化指数が全クラスに適用されることになった）に従うものであり、本ガイドラインで定義の詳細までは確認していない。定義を扱うカードが要る場合は ISN/RPS 改訂報告を別途出典にすること。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-336 (id: Jlvnl-k)'
@@ -883,12 +1096,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/15_ku_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GN-025
   domain: GN
   subdomain: ループス腎炎
@@ -910,6 +1126,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: 推奨の強さとエビデンスの確実性はガイドライン本文の表記どおりに書いた。ここに挙げた薬剤（ミコフェノール酸誘導体、シクロホスファミド、ベリムマブ、カルシニューリン阻害薬、ヒドロキシクロロキン）のループス腎炎に対する国内の承認・保険適用の範囲は未確認であり、取り込み時に添付文書で確認が必要。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-336 (id: Jlvnl-k)'
@@ -918,12 +1140,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/15_ku_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GN-026
   domain: GN
   subdomain: ループス腎炎
@@ -945,6 +1170,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（GOV_US、作り手の調査バッチ25 2026-11-11）：ClinicalTrials.gov NCT01639339（BLISS-LN、結果掲載あり）。裏づける部分と留保：主要腎反応 43% 対 32%（オッズ比1.55）と完全腎反応 30% 対 20%（オッズ比1.74）を裏づける。カードの 1.6・1.7 は公表論文の丸めで食い違いではない（発見6）。腎関連イベントまたは死亡のハザード比0.51 は対象外
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.nejmgroup.org/legal/terms-of-use.htm
+      notes: null
   uncertainty: ベリムマブの国内の承認・保険適用（全身性エリテマトーデスに対する適応の範囲と腎炎への扱い）は未確認であり、取り込み時に PMDA の添付文書で確認が必要。反応の定義は試験の主要評価項目の定義による。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-336 (id: Jlvnl-k)'
@@ -953,7 +1184,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -962,6 +1193,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（GOV_US、作り手の調査バッチ25 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GN-027
   domain: GN
   subdomain: 顕微鏡的多発血管炎
@@ -983,6 +1217,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 中国の単一施設コホートの結果であり、日本の患者集団への外挿には注意が要る。免疫抑制治療の具体的なレジメン別の効果はこの研究では分けて示されていない。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-337 (id: Jlvnl-s)'
@@ -991,12 +1231,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/15_ku_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GN-028
   domain: GN
   subdomain: ANCA関連血管炎
@@ -1018,6 +1261,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（GOV_JP（PMDA、公共データ利用規約第1.0版。要約して記載）、作り手の調査バッチ25 2026-11-11）：ClinicalTrials.gov NCT00104299（RAVE、結果掲載あり）。あわせて PMDA 審査報告書（リツキサン、令和5年7月5日）。裏づける部分と留保：主要評価項目の達成 63例 対 52例（64% 対 53%）がカードと一致する。再発例の内訳と腎病変サブグループは対象外。PMDA 全文でリツキシマブの多発血管炎性肉芽腫症・顕微鏡的多発血管炎の国内承認を確認し、カードの「未確認」の一部が解消できる（発見7）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: リツキシマブとシクロホスファミドの国内の承認・保険適用（ANCA 関連血管炎に対する適応の範囲）は未確認であり、取り込み時に添付文書で確認が必要。対象には顕微鏡的多発血管炎と多発血管炎性肉芽腫症の両方が含まれ、腎病変に限った試験ではない。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-337 (id: Jlvnl-s)'
@@ -1026,7 +1275,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1035,6 +1284,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（GOV_JP（PMDA、公共データ利用規約第1.0版。要約して記載）、作り手の調査バッチ25 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GN-029
   domain: GN
   subdomain: 多発血管炎性肉芽腫症
@@ -1056,6 +1308,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 出典のライセンスは未確認のため、取り込み時に出版社ページで確認が必要。2001年の報告で、疾患名は現在の多発血管炎性肉芽腫症に読み替えた。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-337 (id: Jlvnl-s)'
@@ -1064,7 +1322,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1073,6 +1331,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-596 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GN-030
   domain: GN
   subdomain: 抗糸球体基底膜病
@@ -1094,6 +1355,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 出典のライセンスは未確認のため、取り込み時に出版社ページで確認が必要。治療法の比較はランダム化されていない後方視の比較である。シクロホスファミドを含む治療薬の国内の承認・保険適用は未確認。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-335 (id: Jlvnl-w)'
@@ -1102,7 +1369,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1111,6 +1378,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-597 の区分の訂正にあわせて provenance.source_class を UNKNOWN から RESTRICTED にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GN-031
   domain: GN
   subdomain: IgA血管炎
@@ -1132,6 +1402,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 出典のライセンスは未確認のため、取り込み時に出版社ページで確認が必要。対象は、診断時に腎炎・ネフローゼ症候群・腎不全を呈していなかった小児であり、成人や発症時に腎病変が強い例にはそのまま当てはまらない。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-333 (id: Jlvnl-Y)'
@@ -1140,7 +1416,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1149,6 +1425,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-598 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GN-032
   domain: GN
   subdomain: アミロイド腎症
@@ -1170,6 +1449,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（OPEN、作り手の調査バッチ25 2026-11-11）：Shafqat A, et al. Renal AL Amyloidosis: Updates on Diagnosis, Staging, and Management. J Clin Med 2024（PMID 38541968、PMCID PMC10971215、DOI 10.3390/jcm13061744、CC BY、新規 SRC 候補）。裏づける部分と留保：Table 3 が Palladini らの腎病期の閾値（尿蛋白5 g/24時間・eGFR 50）と腎反応の基準（尿蛋白30%以上の減少または0.5 g/24時間未満、かつ eGFR 25%以上の低下なし）を再掲する。「腎臓は約70%で侵される」と3年透析移行率（0〜4%・60〜85%）は対象外'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 病期と反応の基準値は出典の解析結果から読み取った（表・基準の読み取りに相当）。対象は AL アミロイドーシスであり、AA アミロイドーシスには当てはまらない。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-334 (id: Jlvnl-g)'
@@ -1178,7 +1463,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1187,6 +1472,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（OPEN、作り手の調査バッチ25 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GN-033
   domain: GN
   subdomain: 二次性膜性腎症
@@ -1208,6 +1496,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/open-access/userlicense/1.0/
+      notes: null
   uncertainty: このカードは悪性腫瘍に伴う二次性膜性腎症についてのもので、薬剤や感染症に伴う二次性の頻度はこの出典では扱っていない。2006年のコホートであり、PLA2R 抗体が普及する前の集団である。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)'
@@ -1216,12 +1510,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/15_ku_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GN-034
   domain: GN
   subdomain: ループス腎炎
@@ -1243,6 +1540,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: 生検を検討する尿蛋白の閾値はガイドラインのフローチャート（図）から読み取った（図から読み取り）。生検の実施は尿所見・腎機能・全身の活動性をあわせて判断するもので、閾値だけで決まるものではない。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)；TBL-01-00-336 (id: Jlvnl-k)'
@@ -1251,12 +1554,15 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
     by: claude-code
     change: 取り込み：raw/15_ku_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GN-035
   domain: GN
   subdomain: 関節リウマチの腎障害
@@ -1278,6 +1584,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 'unresolved：https://api.crossref.org/works/10.1007/s10157-021-02160-2: 再試行の上限'
   uncertainty: 腎生検を受けた患者に限った集計であり、関節リウマチ全体での腎障害の頻度を示すものではない。薬剤性の腎障害（鎮痛薬や抗リウマチ薬による間質性腎炎など）は、この生検集計では主要な病変としては扱われていない。メトトレキサートや生物学的製剤の国内の承認・保険適用は未確認。　【承認状況の再点検 2026-10-31（作り手、PMDA・厚生労働省などの公的情報）】メトトレキサート・生物学的製剤はいずれも関節リウマチの適応で国内承認・保険収載済み（PMDA添付文書情報、2026-10-31確認）
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)'
@@ -1316,6 +1628,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（OPEN、作り手の調査バッチ25 2026-11-11）：Torra R, et al.; ERKNet, ERA Genes&Kidney and ESPN working groups. Diagnosis, management and treatment of the Alport syndrome - 2024 guideline. Nephrol Dial Transplant 2025（PMID 39673454、PMCID PMC12209846、DOI 10.1093/ndt/gfae265、CC BY、新規 SRC 候補）。裏づける部分と留保：遺伝学的検査が診断の鍵であること、家族内発症者の同定・経過観察の重要性を裏づける。生体ドナーの扱いは表現が異なり逐語的な対応ではない（発見3）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 出典のライセンスは未確認のため、取り込み時に出版社ページで確認が必要。このガイドラインの推奨は、ランダム化試験ではなく専門家意見と記述研究に基づく水準のものである。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)'
@@ -1324,7 +1642,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1336,6 +1654,9 @@
   - date: '2026-11-23'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-602 の照合結果に合わせる）。作り手（Muse）のライセンス照合 第1回（reports/license_check_01_muse.md、2026-11-23）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GN-037
   domain: GN
   subdomain: Alport症候群
@@ -1357,6 +1678,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（OPEN、作り手の調査バッチ25 2026-11-11）：同上（Alport 2024 ガイドライン）。裏づける部分と留保：X連鎖型男性と常染色体劣性型への早期からの RAS 阻害が標準治療であることを裏づける。RAS 阻害薬の国内適応は未解消
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 本カードは早期の RAS 阻害についての専門家ガイドラインの推奨を記したもので、早期介入を検証した個別のランダム化試験（小児を対象に ACE 阻害薬を調べた試験など）の数値はこの出典には含まれていない。試験の数値を扱う場合はその試験を別途出典として確認が必要。RAS 阻害薬の Alport 症候群に対する国内の承認・保険適用は未確認。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)'
@@ -1365,7 +1692,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1377,6 +1704,9 @@
   - date: '2026-11-23'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-602 の照合結果に合わせる）。作り手（Muse）のライセンス照合 第1回（reports/license_check_01_muse.md、2026-11-23）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GN-038
   domain: GN
   subdomain: 基底膜菲薄化症候群
@@ -1398,6 +1728,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（OPEN、作り手の調査バッチ25 2026-11-11）：同上（Alport 2024 ガイドライン）。裏づける部分と留保：弱い部分裏づけ：ヘテロ接合型を Alport スペクトラムとして扱い、持続性血尿の鑑別で遺伝学的検査を位置づける枠組みを裏づける。「X連鎖型を除外するために検討する」という個別記述との逐語的な対応は確認していない
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 出典のライセンスは未確認のため、取り込み時に出版社ページで確認が必要。菲薄基底膜腎症そのものの長期予後の数値はこの出典（ガイドライン抄録）では確認していない。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)'
@@ -1406,7 +1742,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1418,6 +1754,9 @@
   - date: '2026-11-23'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-602 の照合結果に合わせる）。作り手（Muse）のライセンス照合 第1回（reports/license_check_01_muse.md、2026-11-23）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GN-039
   domain: GN
   subdomain: Fabry病
@@ -1439,6 +1778,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 出典のライセンスは未確認のため、取り込み時に出版社ページで確認が必要。登録研究の未治療例の解析であり、酵素補充療法が普及した現在の患者集団とは背景が異なる可能性がある。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)'
@@ -1447,7 +1792,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1456,6 +1801,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-603 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GN-040
   domain: GN
   subdomain: Fabry病
@@ -1477,6 +1825,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（GOV_JP（PMDA、公共データ利用規約第1.0版。要約して記載）、作り手の調査バッチ25 2026-11-11）：ClinicalTrials.gov NCT01218659（ATTRACT、結果掲載あり）。あわせて PMDA 審査報告書・審議結果報告書（ガラフォルド、2018年）。裏づける部分と留保：腎機能への影響が同等だったことを、主要評価項目の GFR スロープ（測定GFR 年変化 -3.24 対 -4.35 mL/min/1.73m²）で裏づける。複合イベント率 29% 対 44%、左室心筋重量係数、lyso-Gb3 は対象外。PMDA 全文でミガーラスタットの2018年3月の国内承認を確認し、カードの「未確認」の一部が解消できる（発見7）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: ミガーラスタットが使えるのは反応性のある GLA 変異を持つ患者に限られ、試験では変異の反応性を細胞アッセイで判定した。ミガーラスタットと酵素補充療法（アガルシダーゼ製剤）の国内の承認・保険適用の範囲は未確認であり、取り込み時に添付文書で確認が必要。
   curriculum:
     core_curriculum: 'PS-02-09-05 (id: JkxnuRs)'
@@ -1485,7 +1839,7 @@
     created: '2026-10-28'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-28'
@@ -1494,6 +1848,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（GOV_JP（PMDA、公共データ利用規約第1.0版。要約して記載）、作り手の調査バッチ25 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: GN-041
   domain: GN
   subdomain: 蛋白尿
@@ -1515,6 +1872,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: KDIGO 2024 CKDガイドライン第1章のPractice Point 1.3.1.1〜1.3.1.2、Table 6、Table 16の記載に基づく。同ガイドラインは、蛋白尿の原因を糸球体性・尿細管性・溢出性に分ける三分法や、ネフローゼ域蛋白尿の数値定義を直接には示していないため、それらは本カードの主張に含めていない。本カードに薬剤名は含まれない。
   curriculum:
     kokushi: 医学各論 Ⅷ-1-E-②（蛋白尿、a）
@@ -1523,9 +1886,12 @@
     created: '2026-11-01'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-01'
     by: claude-code
     change: 取り込み：raw/64_brushup_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）

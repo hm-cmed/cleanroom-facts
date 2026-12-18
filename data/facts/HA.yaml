@@ -19,6 +19,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-6442（神戸鍼灸針株式会社『カーボ鍼灸針』添付文書。「JIS T9301:2016 単回使用ごうしん（毫鍼）に適合」と明記。線径と番手、鍼長の規格を記載）、SRC-6443（セラピ株式会社『醫鍼』添付文書。線径0.10〜0.35mmと番手の対応表、鍼長7〜60mmを記載）、SRC-6425（鍼灸安全対策ガイドライン2025年版の附録「関連用語の解説」。単回使用毫鍼は医療機器ではクラスII（管理医療機器）に分類されると明記）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 規格本文（JIS T 9301:2016）は有料のため未照合で、線径・鍼長の数値は PMDA で公表された添付文書2件で確認できた範囲に限った。番手と線径の対応は2件で一致した。版（2016年版）は、添付文書の「JIS T9301:2016 に適合」の表示と、鍼灸安全対策ガイドライン2025年版の引用文献・用語解説で確認した。分割案にあった鍼長の上限（150mm）は公開資料で確認できなかったため、主張文には入れていない。
   curriculum:
     kokushi: あはき国試2026 基礎はり学・基礎きゅう学 III はり理論
@@ -54,6 +60,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-6445（矢野忠編集主幹『図解鍼灸療法技術ガイドⅠ』第2版。第1章に伝統的な刺鍼技術を収載）、SRC-6446（WHO『WHO International Standard Terminologies on Traditional Chinese Medicine』2022年。得気の定義を収載）、SRC-6300（出題基準2026年版。はり理論の項目の枠組みの典拠。3点には数えていない）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 体系の記述として書いた。3点で一致を確認：東洋療法学校協会編『はり・きゅう理論』第3版（医道の日本社、2021年）、矢野忠編集主幹『図解鍼灸療法技術ガイドⅠ』第2版（文光堂、2024年）、WHO『WHO International Standard Terminologies on Traditional Chinese Medicine』（2022年。得気は、患者には鍼の周囲の酸・麻・脹・重の感覚、術者には鍼の下の締まる感覚として定義される）の3点で一致を確かめた。得気の有無と治療効果の関係は本カードでは主張しない。教科書本文の頁対照は未実施で、頁は未確認。
   curriculum:
     kokushi: あはき国試2026 基礎はり学・基礎きゅう学 III はり理論
@@ -89,6 +101,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-6447（全日本鍼灸学会臨床情報部安全性委員会『鍼電極低周波治療器の安全確保のための基準に関する勧告』2021年。鍼電極を使用する低周波治療器の安全確保のための学会の自主基準）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 出典内の位置：鍼灸安全対策ガイドライン2025年版 V「低周波鍼通電療法」（p46〜48）と附録「関連用語の解説」の「鍼電極低周波治療器」（クラスII（管理医療機器）に分類される）。2025年版では低周波鍼通電療法の定義が明確化され、添付文書等を確認してこれに従うよう提言された。個別製品の添付文書の照合は未実施で、製品ごとの条件は添付文書で確認する事項として主張文に含めた。
   curriculum:
     kokushi: あはき国試2026 基礎はり学・基礎きゅう学 III はり理論
@@ -124,6 +142,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: 'SRC-7243（Okada K, Kawakita K. Analgesic action of acupuncture and moxibustion: a review of unique approaches in Japan. Evid Based Complement Alternat Med. 2009;6(1):11-17。内因性オピオイドと DNIC を含む鎮痛機序の研究の進展を総説する）'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 出典内の位置：Kawakita・Okada 2014（SRC-7242）の『Action mechanisms of acupuncture therapy』の節（内因性オピオイドペプチドが主要な候補とされること、電鍼鎮痛がナロキソンで拮抗されること、ヒトで血漿・脳脊髄液中の増加が観察されたこと、Han らの周波数依存性の整理：2Hz でエンケファリン・βエンドルフィン・エンドモルフィンと μ・δ受容体、100Hz でダイノルフィン）。周波数ごとのペプチドの対応は Han らの研究の整理として同論文が紹介する内容であり、数値（2Hz・100Hz）はその研究条件の値である。厚生労働省 eJIM『鍼治療』（SRC-6461、RESTRICTED）は、分割案では作用機序の節の利用が見込まれていたが、今回その節の本文確認ができなかったため、本カードの裏づけには使っていない（(d) 参照）。本カードは研究の整理であり、効果の主張は EL-001 が担う。
   curriculum:
     kokushi: null
@@ -132,12 +156,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/AK2_acupuncture_common.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: HA-007
   domain: HA
   subdomain: 置鍼と抜鍼の手順と確認
@@ -159,6 +186,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-6464（WHO benchmarks for the practice of acupuncture 2020。4.1（出血しやすい部位では抜鍼時に清潔な綿で圧迫する）。AK2 の SF-007 で本文確認済み）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 出典内の位置：鍼灸安全対策ガイドライン2025年版 IV『臓器および神経損傷』（p33。置鍼中の鍼の上にタオルなどをかけてはならないこと）、IV『副作用（有害反応）』各論（p41〜42。出血・内出血を防ぐため抜鍼後は刺鍼部を十分に圧迫すること、綿花などを用いて鍼体を把持し直接の接触を避けること、抜鍼困難を防ぐため置鍼中は体動を控えるよう指導し、筋内刺鍼中に随意的な筋収縮をさせる施術を控えること、強引な抜鍼を避けること）、IV『鍼の抜き忘れ』（p43。体位変換前と施術終了前に使用した鍼の本数を確認すること、ダブルチェック・クロスチェックの推奨、判明時は速やかな回収と身体の異常・鍼の損傷の確認）を、ガイドライン本文（学会の安全対策サイトで公開されている PDF）で直接確認した（2026-12-07）。同ガイドラインの序文では、具体的な行動や手順は補助教材の『鍼灸安全対策マニュアル』が担う位置づけとされており、本カードはガイドライン本文に書かれた確認事項の範囲に限った。留置の時間（何分置くか）の目安はガイドライン本文に示されていないため主張文に入れていない。
   curriculum:
     kokushi: あはき国試2026 基礎はり学・基礎きゅう学 III はり理論

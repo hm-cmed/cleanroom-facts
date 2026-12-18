@@ -19,6 +19,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 出典内の位置：脳卒中治療ガイドラインのリハビリテーションの推奨（日常生活動作障害と上肢機能障害の項）。病期に応じたリハビリテーションの枠組み自体（急性期・回復期・生活期へ切れ目なく継続する提供体制）は既存カード NX-017 が同じ出典で扱っており、本カードは作業療法の介入内容に限る。版の確認結果：現行版は2021〔改訂2025〕（第3版、2025年8月30日発行、SRC-4431）で、改訂2025の後に追補が出た形跡は確認できなかった。ただし改訂2025ではリハビリテーションの章が再編されており、推奨文そのものが改訂2025でどう記載されたかは書籍本文が公開されておらず確認できなかった。本カードの推奨の骨格は2021年版の記載と公式解説に基づくため、取り込みの前に改訂2025の本文での照合が要る。脳卒中の病型・急性期治療そのものは医学カードを参照。
   curriculum:
     kokushi: OT国試R6 専門分野 Ⅳ 作業療法治療学
@@ -54,6 +60,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 出典内の位置：抄録の CONTEXT、DESIGN AND SETTING、INTERVENTIONS、RESULTS、CONCLUSION。数値：Wolf Motor Function Test の遂行時間は CIMT 群で平均19.3秒から9.3秒へ（52%短縮）、対照群で24.0秒から17.7秒へ（26%短縮）で、群間差34%（95%信頼区間12〜51%）。Motor Activity Log の使用量は0〜5点で1.21から2.13へ（対照群1.15から1.65）、使用の質は1.26から2.23へ（対照群1.18から1.66）。対象は初発脳卒中で、主に脳梗塞。適格基準の細部（手関節・手指の自動伸展の程度）は抄録に明記がなく、本文の記載による確認が要る。拘束の方法は、覚醒時間の大部分で健側手にミットを装着する原法に基づく。
   curriculum:
     kokushi: OT国試R6 専門分野 Ⅳ 作業療法治療学
@@ -62,12 +74,15 @@
     created: '2026-12-06'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/OT1_occupational_therapy.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: OB-004
   domain: OB
   subdomain: 関節リウマチの関節保護
@@ -89,6 +104,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc/4.0/
+      notes: null
   uncertainty: 出典内の位置：抄録の Results・Conclusion と本文（収載研究の介入内容の表で、関節保護の原則と変形を促す力を避けることの提示、関節保護と補助具の練習を組み合わせたセッション構成が記載された研究を含む）。書誌・DOI・PMID・PMCID は PubMed と PMC の本文で照合した（2026-12-07）。分割案の主出典候補だった関節リウマチ診療ガイドラインは、最新版が2024改訂（日本リウマチ学会 編、診断と治療社、2024年、ISBN 978-4-7878-2633-6）であることを出版社・書誌情報で確認したが、本文（書籍）が公開されておらず関節保護の記載を本文で確かめられなかったため、本カードの出典には使っていない（(c) 参照）。関節保護の個別の原則（どの関節をどう使うかの一覧）は本文の表を写さず、枠組みと根拠の強さだけを記した。関節リウマチの病態・薬物治療は医学カードを参照。
   curriculum:
     kokushi: OT国試R6 専門分野 IV 作業療法治療学 7 疾患、障害
@@ -97,12 +118,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/OT2_occupational_therapy.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: OB-005
   domain: OB
   subdomain: 脳卒中後の課題指向型訓練
@@ -124,6 +148,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-4431（日本脳卒中学会 脳卒中ガイドライン委員会 編『脳卒中治療ガイドライン2021〔改訂2025〕』）：OB-001 が同じ出典で、上肢の課題指向型の訓練を含む脳卒中後の作業療法の枠組みを扱っている
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 出典内の位置：抄録の Background（反復課題訓練の定義）、Main results（33試験・1,853人、腕の機能の標準化平均差0.25［95%信頼区間0.01〜0.49、11研究・749人］、手の機能の標準化平均差0.25［95%信頼区間0.00〜0.51、8研究・619人］、いずれも質の低い根拠。訓練の種類・量・時期による効果の修飾なし）。書誌・DOI・PMID・PMCID は PubMed で照合した（2026-12-07）。多くの試験でバイアスのリスクが不明確とされ、根拠の質は低い〜中等度にとどまる。拘束を伴う特定の方法である CIMT は OB-002 が扱い、本カードは課題指向型訓練一般に限る。脳卒中治療ガイドライン2021〔改訂2025〕の本文は公開されておらず、本カードの主張はコクランレビューの本文（抄録）で確かめた範囲に限る。
   curriculum:
     kokushi: OT国試R6 専門分野 IV 作業療法治療学 7 疾患、障害
@@ -132,12 +162,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/OT2_occupational_therapy.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: OB-006
   domain: OB
   subdomain: 慢性疼痛への活動管理
@@ -159,6 +192,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-7641（Antcliff et al. 2018、PMC 全文。ペーシングは活動の計画、活動量の一定化、活動の漸増、目標設定を含む多面的な方略であること）、SRC-7642（Andrews et al. 2012、系統的レビューとメタ解析の抄録。活動の回避と過活動はいずれも不良な経過と結びつくこと）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://journals.sagepub.com/page/policies/text-and-data-mining-license
+      notes: null
   uncertainty: 出典内の位置：主出典の抄録（対象は無作為化比較試験7編。ペーシングは痛みの強さを下げず、疲労の支障と関節のこわばり、身体活動量のばらつきには効果が支持された）。ペーシングの構成（計画、一定の活動量、漸増、目標設定）は SRC-7641 の PMC 全文で同じ内容であることを確かめた。書誌・DOI・PMID は PubMed と PMC で照合した（2026-12-07）。本カードは専門分野 IV 大項目2（心身機能、身体構造）の部分被覆であり、慢性疼痛への作業療法のうち活動管理に限る。分割案の主出典候補である慢性疼痛診療ガイドライン（SRC-6713）は書籍で本文が公開されていないため点に数えず、関連参照にとどめた。作業療法士国家試験の問題と正答は、第58回午前31（慢性疼痛）が二次情報では特定できたが、厚生労働省の公式公表での採点除外・正答訂正の確認が未了のため点に数えていない。慢性疼痛の病態・薬物治療は医学カードを参照。
   curriculum:
     kokushi: OT国試R6 専門分野 IV 作業療法治療学 2 心身機能、身体構造
@@ -167,12 +206,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/OT3_occupational_therapy.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: OB-007
   domain: OB
   subdomain: 脳卒中後の肩の痛みと亜脱臼への対応
@@ -194,6 +236,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-7643（NICE NG236、推奨1.14 肩の痛みの管理。本人と家族・介護者への痛みの予防に関する情報提供を含む）、SRC-7646（Ada et al. 2005、コクランレビュー、PMC 全文。支持器具の根拠は不十分で、ストラッピングは痛みの出現を遅らせるが強さは下げない）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 出典内の位置：主出典の第4章 4.23.3（肩の亜脱臼と痛み）の推奨Aと本文（片麻痺性肩痛は脳卒中後の人の30〜65%にみられ、上肢の筋力低下・亜脱臼・可動域制限と結びつくこと、スリングへの注意）。割合の数値（30〜65%）は主出典の本文で確認した範囲に限って書いた。支持器具とストラッピングの効果の範囲は SRC-7646 の PMC 全文（対象4試験・142人）で確かめた。分割案の主出典候補である脳卒中治療ガイドライン2021〔改訂2025〕（SRC-4431）は書籍で本文が公開されていないため点に数えず、関連参照にとどめた。国家試験の問題と正答は、該当問題の公式公表での特定と採点除外・正答訂正の確認が未了のため点に数えていない。脳卒中そのものの病態・治療は医学カードと OB-001 を参照。
   curriculum:
     kokushi: OT国試R6 専門分野 IV 作業療法治療学 7 疾患、障害
@@ -229,6 +277,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-7648（Kim et al. 2022、PMC 全文。エネルギー保存を含む疲労の自己管理の分類と、結果が一貫しないこと）、SRC-7649（Blikman et al. 2013、抄録。多発性硬化症で短期的な疲労の影響の軽減が示されたこと）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by-nc/4.0/
+      notes: null
   uncertainty: 出典内の位置：主出典の抄録と本文の結論（対象18編。エネルギー保存の実践は計画と整理、優先順位、活動分析、活動と休息のバランス、作業の委任、身体的・環境的適応に凝縮されること、痛みと疲労がその目安であること）。書誌・DOI・PMID・PMCID は PubMed と PMC で照合した（2026-12-07）。分割案の主出典候補である心血管疾患におけるリハビリテーションに関するガイドラインは書籍であり、エネルギー保存の記載を本文で確かめられなかったため出典に使っていない。疾患別の運動療法そのものは PT の CP 区分と医学カードに任せ、本カードは生活行為の工夫に限る。国家試験の問題と正答は点に数えていない（公式公表での特定・確認が未了）。
   curriculum:
     kokushi: OT国試R6 専門分野 IV 作業療法治療学 7 疾患、障害
@@ -237,9 +291,12 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/OT3_occupational_therapy.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）

@@ -19,6 +19,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-6521（Ferris ら 1982。ETDRS チャートは1行5文字の Sloan 文字を用い、行ごとに等比級数的に文字の大きさを変える設計である）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 出典内の位置：Bailey & Lovie 1976 の抄録（文字の等しい読みやすさ、行ごとの文字数の統一、間隔の均一化、対数的な大きさの進行を設計原則として提示）、Ferris ら 1982 の抄録（各行5文字の Sloan 文字、行間の等比級数的な進行）。logMAR 値と小数視力の換算値（1.0→0.0、0.5→0.3、0.1→1.0、2.0→−0.3）は定義式からの計算値で、両原著の設計（1行0.1 logMAR、1文字0.02 logMAR）と整合する。ETDRS チャートの検査距離やチャートの版（1・2・R）の使い分けは本カードでは扱わない。
   curriculum:
     kokushi: 視能訓練士国試R9 Ⅵ 視能検査（視力検査）
@@ -27,12 +33,15 @@
     created: '2026-12-06'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/VT1a_orthoptics_primary.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: VN-003
   domain: VN
   subdomain: 静的量的視野検査の信頼性指標と結果の読み方
@@ -54,6 +63,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-6527（Yohannan ら 2017。HFA の信頼性の目安として偽陽性・偽陰性33%、固視損失20%のカットオフが用いられてきたことと、各指標が MD に与える影響の検討）、SRC-6528（Newkirk ら 2006。メーカーの基準として固視損失20%超、偽陽性・偽陰性33%超は信頼できないとされること）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 3点で一致を確認：ZEISS の公式解釈ガイド（SRC-6526、固視損失20%超と SITA の偽陽性15%超で警告表示）、Yohannan ら 2017（SRC-6527）、Newkirk ら 2006（SRC-6528）の3点で、3つの信頼性指標の意味と、固視損失20%・偽陽性/偽陰性33%という目安の一致を確かめた。SITA の偽陽性15%超という表示基準は ZEISS の公式文書に基づく。数値は Humphrey 視野計のもので、他の自動視野計では指標の定義や目安が異なる。緑内障の検査としての診断精度は EY-029 が担い、本カードでは扱わない。疾患ごとの視野欠損パターンの読み分けは本カードの範囲外とした。
   curriculum:
     kokushi: 視能訓練士国試R9 Ⅵ 視能検査（視野検査）
@@ -89,6 +104,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-1302（Simunovic 2010。色覚異常の検査法の整理で EY-043 の出典でもある）、SRC-6530（Farnsworth 1943。Panel D-15 のもとになった dichotomous test を提示した原著）、SRC-6522（『視能学』第3版。色覚検査の進め方）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://doi.wiley.com/10.1002/tdm_license_1.1
+      notes: null
   uncertainty: 3点で一致を確認：Cole 2007（SRC-6529、石原式をスクリーニングに、Panel D-15 を型と程度の評価に用いる臨床の進め方）、Simunovic 2010（SRC-1302、仮性同色表はスクリーニング、アノマロスコープが型と程度の判定の基準）、『視能学』第3版（SRC-6522）の3点で、3つの検査の役割分担の一致を確かめた。Panel D-15 の方法そのものは Farnsworth 1943（SRC-6530）の原著に基づく。教科書本文の頁対照は未実施で、頁は未確認。色覚異常の分類と遺伝は EY-043 が担い、本カードでは扱わない。石原式以外の仮性同色表（標準色覚検査表など）の使い分けの細目は本カードでは扱わない。
   curriculum:
     kokushi: 視能訓練士国試R9 Ⅵ 視能検査（色覚検査）
@@ -97,12 +118,15 @@
     created: '2026-12-06'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/VT1a_orthoptics_primary.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: VN-005
   domain: VN
   subdomain: 中心フリッカ値と変視症の検査
@@ -124,6 +148,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-6532（Matsumoto 2010 の総説。アムスラー表は変視症の定性的な検出法で定量化はできず、M-CHARTS は1999年に開発された定量化の方法である）、SRC-6533（Fu ら 2021。脱髄性視神経炎で中心フリッカ値が健常より有意に低下し、視力や視野の指標と相関する）、SRC-6534（Young ら 2018。視神経症で中心フリッカ値が低下することの検討）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 中心フリッカ値の定義（点滅光が連続光に見える境界の周波数）と視神経障害で低下することは、Fu ら 2021（SRC-6533）と Young ら 2018（SRC-6534）の2点の原著・検討で一致を確認し、変視症の検査（アムスラー表は定性的、M-CHARTS は点線の間隔で定量化する）は Matsumoto ら 2003 の原著（SRC-6531）と Matsumoto 2010 の総説（SRC-6532）で一致を確認した。中心フリッカ値の正常値の範囲は測定機器や条件で異なるため、本カードでは数値を書かなかった。M-CHARTS のスコアの目安（0.2〜2.0度の点間隔）は原著の方法の記載に基づく範囲であり、疾患ごとの基準値ではない。黄斑疾患そのものの診断・治療は医学カード（RE など）が担う。
   curriculum:
     kokushi: 視能訓練士国試R9 Ⅵ 視能検査（中心フリッカ検査、変視症の検査）
@@ -132,12 +162,15 @@
     created: '2026-12-06'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/VT1a_orthoptics_primary.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: VN-006
   domain: VN
   subdomain: 視野検査の疾患別の読み方
@@ -159,6 +192,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-7326（Vandersnickt ら 2024。緑内障の視野欠損は弓状欠損・鼻側ステップ・傍中心暗点など神経線維束に沿った形で、鼻側水平子午線を尊重し、中心は末期まで保たれやすいこと）、SRC-7327（Patel ら 2021。視野欠損と病変部位の対応表：片眼の中心暗点は同側の視神経、両耳側半盲は視交叉、同名半盲は反対側の視索、上方の同名四半盲は反対側の側頭葉の視放線、下方の同名四半盲は反対側の頭頂葉の視放線）、SRC-7328（Glisson 2014。視交叉病変の典型は両耳側半盲で、最も多い原因は下垂体腺腫であること、交叉後方の病変では同名性の欠損になること）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.springernature.com/gp/researchers/text-and-data-mining
+      notes: null
   uncertainty: 出典内の位置：主出典は緑内障診療ガイドライン第5版（SRC-1266）の視野検査の項で、緑内障の欠損の形は SRC-7326 の系統的レビューの本文でも同じ形で確認した。神経疾患のパターンは SRC-7327 の対応表と SRC-7328 の本文で一致を確認した。緑内障の進行判定の基準（イベント解析・トレンド解析の進め方）や、視野の感度低下の程度を示す数値基準は本カードでは扱わない。視神経炎や虚血性視神経症など個別の神経眼科疾患の欠損の細目は、疾患ごとの医学カードを参照する。
   curriculum:
     kokushi: 視能訓練士国試R9 VI 視能検査（視野検査）
@@ -167,12 +206,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/VT2_orthoptics.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: VN-007
   domain: VN
   subdomain: 屈折検査の機器別の操作手順
@@ -194,6 +236,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-7331（Cordero 2017。検影法は患者の応答に依らない他覚的な屈折測定で、反射の同行はプラスレンズ、逆行はマイナスレンズで中和すること、検影器にはストリーク型とスポット型があること）、SRC-7330（Prabakaran ら 2009。就学前児の調節麻痺下で、据置型オートレフラクトメータ・手持ち型オートレフラクトメータ・検影法の値を比べた研究）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: true
+      license_from_crossref: null
+      notes: null
   uncertainty: 出典内の位置：SRC-7329 の本文（非調節麻痺下では、熟練者が行う検影法の方がオートレフラクトメータより自覚的屈折に近い出発点になり、オートレフラクトメータは近視寄りの値を出すこと）。作動距離の補正の数値（67センチメートルでおよそ1.50D）は、作動距離の逆数という定義からの計算値である。SRC-7329 の DOI は NCBI の書誌に表示がなく確認できなかったため null とした（(d) 参照）。検影法の軸や乱視の細かい求め方（スキューの見方など）の手順は、本文で3点を組めなかったため本カードでは扱わない。
   curriculum:
     kokushi: 視能訓練士国試R9 VI 視能検査（屈折検査）
@@ -202,12 +250,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/VT2_orthoptics.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: VN-008
   domain: VN
   subdomain: コントラスト感度検査とグレア検査
@@ -229,6 +280,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-7333（Thayaparan ら 2007。Pelli-Robson 表は大きさ一定の Sloan 文字を16組の3文字組で並べ、1メートルで測り、1文字0.05 log単位の数え方と、組で2文字外した時点で終える進め方）、SRC-7334（Williamson ら 1992。白内障の眼で、ペンライトの光源によるグレアの条件を加えるとコントラスト感度が最も大きく下がったこと）、SRC-7335（Pelli & Bex 2013。コントラスト感度の測定法の総説）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 出典内の位置：SRC-7332 の原著の要旨と本文（文字の大きさは変えずコントラストだけを下げ、組ごとにコントラストが下がり、組の3文字のうち2文字以上が正答できた最も低いコントラストを閾値とすること）。組ごとの低下幅0.15 log単位は、原著の「組ごとにコントラストが下がる」設計と SRC-7333・SRC-7335 の記載で一致を確認した。Pelli-Robson 表の正常値の具体的な数値（log値の範囲）は資料によって対象や条件が異なり3点で一致しなかったため、カードには書かなかった。グレア検査の専用器械（輝度を使うグレアテスター類）の機種ごとの手順は本カードでは扱わない。
   curriculum:
     kokushi: 視能訓練士国試R9 VI 視能検査（視力検査）
@@ -264,6 +321,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-7337（Ramsay ら 2024。霧視法の具体的な進め方：良い方の眼を強い度数のレンズや、正負の円柱レンズの組み合わせの軸をずらす方法で霧視し、訴えのある眼の視機能を示すこと。視機能の所見を治療の説明にも使う進め方）、SRC-7338（Kini ら 2020。霧視法や垂直プリズムなどの検査で視機能の保たれ方を示す進め方と、所見が客観的な検査と食い違うことが手がかりになること）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 出典内の位置：SRC-7336 の本文（機能性視覚障害は除外診断ではなく、正常な視機能を示す積極的な所見が必要であること、器質的疾患を同時に持つ例があること）。霧視法で使うレンズの度数の具体的な数値（良い方の眼にプラス5D程度など）は SRC-7337 と SRC-7338 でおおむね一致するが、資料により幅があるため、カードには数値を書かず「強いプラスレンズ」とした。詐瞞と心因性（本人の意識に上らないもの）の区別は検査だけでは決められないため、本カードは検査の進め方に限り、診断の確定は医師の判断とする。国家試験の問題と正答は点に数えていない（(c) 参照）。
   curriculum:
     kokushi: 視能訓練士国試R9 VI 視能検査（視力検査）
@@ -272,12 +335,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/VT2_orthoptics.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: VN-010
   domain: VN
   subdomain: 動的量的視野検査（Goldmann視野計）の進め方と読み方
@@ -299,6 +365,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-8127（Christoforidis 2011。Goldmann 視野計で I4e、I3e、I2e、I1e の視標を用いて動的検査を行い、各イソプターの範囲で視野を量的に表したこと）、SRC-8128（Dersu ら 2006。周辺は I4e、中心は I2e が常用の視標であること、視標を見えない領域から見える領域へ動かしてイソプターを描く手順、中心30度では年齢に応じた加入を入れた矯正レンズを使うこと）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 出典内の位置：SRC-8126 の「Goldmann field test」と「Interpreting the Goldmann field test」の節（固視距離、視標記号の読み方、慣例として3本のイソプターを描くこと、イソプターの交差は信頼できないこと）。視標を動かす速さは SRC-8128 のみに具体的な幅の記載があり、他の資料で一致を確認できなかったため、カードには速さの数値を書かなかった。正常視野の広がりの角度（鼻側・耳側・上方・下方）は SRC-8126 に記載があるが、本カードは手順と記録の読み方に絞ったため数値は入れなかった。静的量的視野検査は VN-003、疾患別のパターンは VN-006 が担う。国家試験の問題と正答は、個別の問題番号を原典で特定できなかったため点に数えていない。
   curriculum:
     kokushi: 視能訓練士国試R9 VI 視能検査（視野検査）
@@ -307,12 +379,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/VT3_orthoptics.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: VN-011
   domain: VN
   subdomain: 視力検査の測定条件
@@ -334,6 +409,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: SRC-8130（Chen ら 2012。3種類の文字視力表で値が異なり表の種類が値の差の要因になったこと、室内照明の有無の条件をそろえて比較したこと）、SRC-8131（ISO 8596:2017。背景輝度80〜320 cd/m2・推奨200 cd/m2、視標の輝度は背景の15%以下、グレア源を視野内に置かないこと）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0
+      notes: null
   uncertainty: 出典内の位置：SRC-8129 の本文（照度を50〜8000ルクスの範囲で変えると視力が動き、照度の対数1単位の変化で0.06 logMARの変化、近視性のぼけで影響が増すこと。ただしこの数値は本研究の条件での値であり、他の資料で同じ値を確認できなかったためカードには入れなかった）。SRC-8131 の輝度の数値（80〜320 cd/m2）は規格の公開サンプルで条項（4.6 Luminance）を読んで確認したもので、規格本文全体の購入確認は登録側への申し送りとする。日本の臨床で標準とされる検査距離（5メートル）そのものは、本パートで読んだ3点の本文では共通の根拠を確認できなかったため、カードには距離の数値を書かず、距離が視標の前提である旨にとどめた。視力値の表記間の読み替えは VN-001、心因性を疑うときの検査は VN-009 が担う。国家試験の問題と正答は、個別の問題番号を原典で特定できなかったため点に数えていない。
   curriculum:
     kokushi: 視能訓練士国試R9 VI 視能検査（視力検査）
@@ -342,12 +423,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/VT3_orthoptics.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: VN-012
   domain: VN
   subdomain: 視野検査による緑内障の進行判定
@@ -369,6 +453,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-8132（Medeiros ら 2012。イベント解析はベースラインとの差が基準を超えたかどうかで進行の有無を判定し GPA がその方法であること、トレンド解析は VFI の傾きで変化の速さを求めること、両者を統合する方法が単独より良かったこと）、SRC-8133（Wu & Medeiros 2018。GPA の「進行の可能性あり」は2回連続、「進行の可能性が高い」は3回連続で有意な変化が再現される段階であること、MD と VFI による全体のトレンド解析と特異度をそろえると検出能は同程度だったこと）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.springernature.com/gp/researchers/text-and-data-mining
+      notes: null
   uncertainty: 出典内の位置：主出典は緑内障診療ガイドライン第5版（SRC-1266）の視野検査の項で、視野が病期・進行の評価に用いられる位置づけを確認した。イベント解析とトレンド解析の定義そのものは SRC-8132 と SRC-8133 の本文で一致を確認した。進行とみなす傾きの具体的なカットオフ値（1年あたりの VFI 低下幅など）は資料によって基準が異なり3点で一致しなかったため、カードには書かなかった。VN-006 は進行判定の基準を範囲外としており、本カードがその残りを担う。緑内障の検査の診断精度は EY-029 を参照する。国家試験の問題と正答は、個別の問題番号を原典で特定できなかったため点に数えていない。
   curriculum:
     kokushi: 視能訓練士国試R9 VI 視能検査（視野検査）
@@ -377,12 +467,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/VT3_orthoptics.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: VN-002
   domain: VN
   subdomain: 他覚的屈折検査と自覚的屈折検査の使い分けと調節麻痺下屈折検査の位置づけ
@@ -404,6 +497,12 @@
     legal_basis: B
     source_class: UNKNOWN
     corroboration: SRC-6525（Sainani 2013。小児では調節が強いため調節麻痺下屈折検査が原則で、6〜7歳までは処方は他覚的所見を主体に決める）、SRC-6574（第56回視能訓練士国家試験。午前第23問＝検影法、午前第28問＝調節麻痺薬点眼前に行う検査、午後第67問＝他覚的屈折スクリーニングと調節性輻輳）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: null
+      license_from_crossref: https://creativecommons.org/licenses/by-nc/4.0
+      notes: PubMed に DOI の登録なし（PMID なし）
   uncertainty: 3点確認の内訳（教科書は点に数えない）：論文2点（SRC-6524＝調節麻痺下の他覚値を出発点に自覚的屈折検査で調整する、SRC-6525＝小児では調節麻痺下屈折検査が原則で低年齢では他覚値が処方の主体。いずれも独立した著者グループ）と、国家試験1点（SRC-6574、第56回視能訓練士国家試験の午前第23問・午前第28問・午後第67問で、検影法による他覚的屈折検査と調節麻痺下検査の位置づけが問われている）で、他覚値＝出発点、自覚的検査で処方決定、調節の影響が強い場合は調節麻痺下で測る、という一致を確かめた。第56回の採点除外は午前第1問・午前第37問のみで、対象の3問は含まれず、正答の訂正の公表もない（厚生労働省の合格発表で確認）。もとのカードで3点目に数えていた『視能学』第3版（SRC-6522）は教科書のため点から外した。調節麻痺下で仮性近視が消失することは EY-060 が担い、本カードでは位置づけまでに限る。調節麻痺薬の種類や濃度の使い分けは本カードでは扱わない。
   curriculum:
     kokushi: 視能訓練士国試R9 Ⅵ 視能検査（屈折検査）
@@ -412,12 +511,15 @@
     created: '2026-12-08'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-08'
     by: claude-code
     change: 取り込み：raw/HOLD1d_orthoptics_rehab_nursing_ingest.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: VN-013
   domain: VN
   subdomain: 中心フリッカ値に影響する因子
@@ -439,6 +541,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: SRC-8682（Muth ら 2023。CFF の交絡因子の総説で、加齢で CFF が下がることの一部は網膜照度の低下によるとし、参加者特性・光学的因子などを交絡因子に分類する）、SRC-6574（第56回視能訓練士国家試験。午前第41問＝CFF 値に影響しないものとして軽度近視を問う）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 確認の内訳：論文2点（SRC-8681 の本文＝CFF は刺激の平均照度と、年齢・疲労などの個人内因子に依存する。SRC-8682 の本文＝交絡因子の分類と、加齢による低下の一部は網膜照度の低下によるという説明）と国家試験1点（SRC-6574、第56回午前第41問）の一致を確かめた。留保：SRC-8682 は、眼疾患を対象とする研究の文脈では屈折異常や中間透光体の混濁が CFF の変化の原因になりうることも挙げており、「軽度の近視は影響しない」は軽微な屈折異常に限った前提として読む。第56回の採点除外は午前第1問・午前第37問のみで午前第41問は含まれず、正答の訂正の公表もない。
   curriculum:
     kokushi: 視能訓練士国試R9 Ⅵ 視能検査（中心フリッカ検査、変視症の検査）
@@ -447,9 +555,12 @@
     created: '2026-12-08'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-08'
     by: claude-code
     change: 取り込み：raw/KQ1a_exam_facts_ingest.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）

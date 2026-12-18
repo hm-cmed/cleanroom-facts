@@ -19,6 +19,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（精神領域バッチ1、作り手の調査 2026-11-11）：NIMH 統合失調症ページ（症状3領域・現行分類）。
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 亜型は ICD-10 に基づく病名として国内臨床に残る場合があるが、現行の分類体系での位置づけは本カードのとおりである。DSM-5 の変更点は DSM-5 の定義を解説した論文の抄録で確認した範囲に限る
   curriculum:
     kokushi: 医学各論 Ⅱ-2-B-①（妄想型統合失調症、a）；医学各論 Ⅱ-2-B-②（破瓜型統合失調症、a）；医学各論 Ⅱ-2-B-③（緊張型統合失調症、a）
@@ -27,7 +33,7 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
@@ -36,6 +42,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（精神領域バッチ1、作り手の調査 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: SZ-002
   domain: SZ
   subdomain: 統合失調症
@@ -57,6 +66,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（精神領域バッチ1、作り手の調査 2026-11-11）：MedlinePlus／NIMH（定性的）。VA/DoD 統合失調症CPG は追加候補（未確認）。
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: 国内ガイドライン『統合失調症薬物治療ガイドライン2022』（医学書院、ISBN 978-4-260-04987-0）の英語版（NPR 2025）第1部の診断の章で確認した範囲であり、個別の推奨文ではなく診断の枠組みの記述に基づく
   curriculum:
     kokushi: 医学各論 Ⅱ-2-B-①（妄想型統合失調症、a）
@@ -65,7 +80,7 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
@@ -74,6 +89,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（精神領域バッチ1、作り手の調査 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: SZ-003
   domain: SZ
   subdomain: 統合失調症
@@ -95,6 +113,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: 国内ガイドライン英語版（NPR 2025）第1部の総論で確認した範囲。13.5% の数値はガイドライン本文が引用する報告の中央値で、原著の数値を直接照合したものではない（ガイドライン経由の数値）
   curriculum:
     kokushi: 医学各論 Ⅱ-2-B-①（妄想型統合失調症、a）
@@ -103,12 +127,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/51_ps_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: SZ-004
   domain: SZ
   subdomain: 統合失調症
@@ -130,6 +157,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: 推奨文は英語版（NPR 2025）の CQ1-1 と CQ2-5 の本文を直接読んで確認した。持効性注射剤は国内でも承認されており、リスパリドン（2009年）、パリペリドン月1回製剤（2013年、3か月製剤は2020年）、アリピプラゾール（2015年）が該当する
   curriculum:
     kokushi: 医学各論 Ⅱ-2-B-①（妄想型統合失調症、a）
@@ -138,12 +171,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/51_ps_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: SZ-005
   domain: SZ
   subdomain: 統合失調症
@@ -165,6 +201,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 抄録で確認した範囲に限る。クロザピンは国内では治療抵抗性統合失調症の適応で2009年に承認され、適正使用の管理体制（CPMS）への登録と定期的な血液検査が求められる。国内ガイドライン（統合失調症薬物治療ガイドライン2022）でも治療抵抗性統合失調症に対するクロザピンの使用が推奨されている（英語版 NPR 2025 の CQ5-1 で確認）
   curriculum:
     kokushi: 医学各論 Ⅱ-2-B-①（妄想型統合失調症、a）
@@ -173,12 +215,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/51_ps_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: SZ-006
   domain: SZ
   subdomain: 妄想性障害
@@ -200,6 +245,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 抄録で確認した範囲に限る。組み入れられた研究はいずれも小規模である。本カードは国際的な治療研究の集計であり、ピモジドを含む個別の抗精神病薬の国内承認・保険適用の状況を示すものではない
   curriculum:
     kokushi: 医学各論 Ⅱ-2-C（妄想性障害、b）
@@ -208,12 +259,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/51_ps_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: SZ-007
   domain: SZ
   subdomain: 急性一過性精神病性障害
@@ -235,6 +289,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.cambridge.org/core/terms
+      notes: null
   uncertainty: 100編の文献レビューに基づく論文の抄録で確認した範囲に限る。本論文が扱うのは ICD-10 と DSM-5 のカテゴリーであり、出題基準の項目名にある「非定型精神病」との対応は項目名に基づく位置づけである
   curriculum:
     kokushi: 医学各論 Ⅱ-2-D（急性一過性精神病性障害<非定型精神病>、b）
@@ -243,12 +303,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/51_ps_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: SZ-008
   domain: SZ
   subdomain: 統合失調感情障害
@@ -270,6 +333,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: DSM-5 の改訂を解説した論文の抄録で確認した範囲に限る。ICD-10 の統合失調感情障害は枠組みが異なるため、診断基準をそのまま同一視はできない
   curriculum:
     kokushi: 医学各論 Ⅱ-2-E（統合失調感情障害、b）
@@ -278,12 +347,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/51_ps_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: SZ-009
   domain: SZ
   subdomain: 破瓜型統合失調症
@@ -305,6 +377,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 本カードは ICD-10 第1巻（分類表）の F20.1 の定義文に基づく。依頼表の側面に挙げられた潜行性の発症については、採用した定義文に発症様式の明記がないため主張に含めなかった。亜型分類そのものの位置づけ（DSM-5・ICD-11 では不採用）は既存カード SZ-001 が担う。
   curriculum:
     kokushi: 医学各論 Ⅱ-2-B-②（破瓜型統合失調症、a）
@@ -340,6 +418,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 出典は英国精神薬理学会（BAP）の緊張病ガイドライン（2023年）で、緊張病は統合失調症に限らず気分障害や身体疾患にも伴う症候群として扱われている。本カードは緊張型統合失調症の項目として、緊張病症候群の一般像を記載した。薬剤の国内承認：ベンゾジアゼピン系薬の代表であるロラゼパムは国内で承認されているが、効能・効果は神経症等における不安・緊張等であり、緊張病への使用は適応外となる。修正型電気けいれん療法は国内で保険適用のある治療手技である。
   curriculum:
     kokushi: 医学各論 Ⅱ-2-B-③（緊張型統合失調症、a）
@@ -348,12 +432,15 @@
     created: '2026-11-01'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-01'
     by: claude-code
     change: 取り込み：raw/67_brushup_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: SZ-011
   domain: SZ
   subdomain: 統合失調症
@@ -375,6 +462,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 基準Aの構成と症状記述の照合：SRC-3622（日本神経精神薬理学会 統合失調症薬物治療ガイドライン2022 英語版、Neuropsychopharmacol Rep. 2025）。自由に使える資料による裏づけ（精神領域バッチ1、作り手の調査 2026-11-11）：NIMH（日常語彙の症状説明）。
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 書籍のため DOI・PMID はない。書誌は出典マスターの SRC-4976 の登録内容どおり（American Psychiatric Association Publishing、2022年、ISBN 978-0-89042-575-6（Hardcover）／978-0-89042-576-3（Paperback））。基準Aの5項目の構成（2つ以上・1か月・少なくとも1つは妄想・幻覚・まとまりのない発話）と各症状の現れ方は、DSM-5 の診断を解説した国内ガイドライン英語版（統合失調症薬物治療ガイドライン2022 の英語版、Neuropsychopharmacol Rep. 2025、既存 SRC-3622）の PMC 全文の診断の章で照合した（幻覚・解体した言語・著しく異常な精神運動行動・陰性症状として感情表出の減少と意欲低下、の記述）。本下書きでは DSM-5-TR の書籍本文を直接照合していないため、登録時に本文で最終照合すること。既存の SZ-002 は同じ基準Aを診断手順の一部として簡潔に述べるカードであり、本カードは症状そのものの具体像（日常生活で見られる形）を主張するもので、主張の焦点が異なるため実質的な重複には当たらないと判断した。末尾の基準Aの要件（5領域のうち2つ以上・1か月の大半・少なくとも1つは妄想・幻覚・まとまりのない発話）は SZ-002 と重なる。妄想・幻覚などの日常の例（誰かに狙われている、など）が出典に書かれた例か、作り手の言い換えかは、取り込み側では確認していない（監修で確認する。取り込み側の申し送り、2026-11-08）
   curriculum:
     kokushi: 医学各論 Ⅱ-2-B-①（妄想型統合失調症、a）
@@ -416,6 +509,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（精神領域バッチ1、作り手の調査 2026-11-11）：NIMH（発症初期の徴候）。原典は CC BY-NC-SA で RESTRICTED のまま。
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: PMC 全文で確認した範囲に限る（前駆症状としての不安・抑うつ・気分変動・睡眠の乱れ・イライラ、微細な変化としての社会的引きこもり・学業遂行の低下、減衰型陽性症状としての関係念慮・奇妙な信念や思考・知覚の障害・被害念慮・奇妙な行動や外見、認知面の変化としての記憶・注意・集中の障害）。ライセンスは PMC ページ表示の CC BY-NC-SA 4.0（NC を含むため RESTRICTED）。本出典は総説であり、個々の変化の頻度や感度・特異度などの数値は主張に含めていない。前駆期の変化は発症後に振り返って同定されることが多く、前駆期にある人がすべて統合失調症を発症するわけではない。移行率などの数値は本下書きでは照合していないため、登録時に必要なら別途一次資料で確認すること。PMCID は API 未照合（--online での照合待ち）
   curriculum:
     kokushi: 医学各論 Ⅱ-2-B-①（妄想型統合失調症、a）
@@ -424,7 +523,7 @@
     created: '2026-11-08'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-08'
@@ -436,6 +535,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（精神領域バッチ1、作り手の調査 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: SZ-013
   domain: SZ
   subdomain: 統合失調症
@@ -457,6 +559,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.cambridge.org/core/terms
+      notes: null
   uncertainty: 抄録で確認した範囲に限る。相関係数 0.13〜0.18 と関連のあった・なかった転帰の内訳は抄録の記載どおりで、各転帰ごとの個別の相関係数や、組み入れ研究ごとの DUP の定義・長短の区切りは本文（購読誌）を確認していないため主張に含めていない。本メタ解析の示すのは観察研究の相関であり、DUP を短縮する介入そのものが転帰を改善するかどうかは介入試験で検証すべき論点である（出典の結論も「少なくともわずかな良い影響を与えうる」という表現にとどまる）。裏付け候補として、初回エピソード精神病の前向きコホート26研究・4,490人を対象とした系統的レビュー（Marshall M, et al. Arch Gen Psychiatry. 2005;62(9):975-983、DOI 10.1001/archpsyc.62.9.975、PMID 16143729）があり、DUP が長い群では寛解に至る可能性が有意に低かったことが抄録で確認できた（本下書きの主出典にはしていない）
   curriculum:
     kokushi: 医学各論 Ⅱ-2-B-①（妄想型統合失調症、a）
@@ -465,9 +573,12 @@
     created: '2026-11-08'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-08'
     by: claude-code
     change: 取り込み：raw/sz_extra_20261108.md（作り手の下書き SZ-仮3）から。ID を SZ-013、出典を SRC-4985 に確定し、curriculum を既存 SZ カードと登録依頼文（round51_PS.md）の Ⅱ-2-B-① の行にそろえて付けた。三原の承認（2026-11-08）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）

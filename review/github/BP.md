@@ -1,6 +1,6 @@
 # BP 胆・膵 の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-16
+[← 一覧に戻る](README.md)　更新：2026-12-18
 
 全 77 件のうち、監修済み 0 件。
 
@@ -368,80 +368,80 @@
 
 ## 慢性膵炎
 
-### BP-025　下書き（出典の照合前）
+### BP-025　出典照合済み・監修待ち
 
 > 慢性膵炎の画像診断の感度・特異度は、腹部超音波で感度67%、CTで75%・91%、MRCPで78%・96%、EUS（Rosemont分類）で81%・97%と報告されている。診断にはMRI/MRCPとEUSが提案される（いずれも弱い推奨、エビデンスレベルB）。
 
 - 条件：guideline: JSGE 慢性膵炎GL 2021／region: 日本
 - よくある誤解：慢性膵炎は腹部単純X線の膵石だけで診断する
 - 不確実性：感度・特異度はGLが引用したメタ解析の値（二次資料経由）
-- 出典：日本消化器病学会. Evidence-based clinical practice guidelines for chronic pancreatitis 2021. J Gastroenterol 2022（著者・巻・頁はCrossrefで確定）　[DOI 10.1007/s00535-022-01911-6](https://doi.org/10.1007/s00535-022-01911-6)（区分 OPEN）
+- 出典：日本消化器病学会. Evidence-based clinical practice guidelines for chronic pancreatitis 2021. J Gastroenterol 2022（著者・巻・頁はCrossrefで確定）　[DOI 10.1007/s00535-022-01911-6](https://doi.org/10.1007/s00535-022-01911-6)　[PMID 35994093](https://pubmed.ncbi.nlm.nih.gov/35994093/)（区分 OPEN）
 - 出題基準：医学各論 Ⅵ-8-A-②（慢性膵炎・膵石症、a）　コアカリ：PS-02-08-05 (id: JkxnuRY)；TBL-01-00-306 (id: Jlvnl7o)；TBL-02-07-029 (id: JlAKplA)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BP-025&card_id=BP-025&version=99d65ea2c7)　（版 `99d65ea2c7`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BP-025&card_id=BP-025&version=f0185bfc9d)　（版 `f0185bfc9d`）
 
-### BP-026　下書き（出典の照合前）
+### BP-026　出典照合済み・監修待ち
 
 > 日本の慢性膵炎臨床診断基準2019では早期慢性膵炎の概念があり、早期慢性膵炎と診断された例のうち確診・準確診に進んだのは約5%と報告されている。
 
 - 条件：guideline: JSGE 慢性膵炎GL 2021／region: 日本
 - よくある誤解：早期慢性膵炎の大半は数年で確診例に進む
 - 不確実性：早期慢性膵炎の診断項目の詳細はGL本文で確認が必要
-- 出典：日本消化器病学会. Evidence-based clinical practice guidelines for chronic pancreatitis 2021. J Gastroenterol 2022（著者・巻・頁はCrossrefで確定）　[DOI 10.1007/s00535-022-01911-6](https://doi.org/10.1007/s00535-022-01911-6)（区分 OPEN）
+- 出典：日本消化器病学会. Evidence-based clinical practice guidelines for chronic pancreatitis 2021. J Gastroenterol 2022（著者・巻・頁はCrossrefで確定）　[DOI 10.1007/s00535-022-01911-6](https://doi.org/10.1007/s00535-022-01911-6)　[PMID 35994093](https://pubmed.ncbi.nlm.nih.gov/35994093/)（区分 OPEN）
 - 出題基準：医学各論 Ⅵ-8-A-②（慢性膵炎・膵石症、a）　コアカリ：PS-02-08-05 (id: JkxnuRY)；TBL-01-00-306 (id: Jlvnl7o)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BP-026&card_id=BP-026&version=d5652cc10b)　（版 `d5652cc10b`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BP-026&card_id=BP-026&version=96cf9bdcd4)　（版 `96cf9bdcd4`）
 
-### BP-027　下書き（出典の照合前）
+### BP-027　出典照合済み・監修待ち
 
 > アルコール性急性膵炎の後に慢性膵炎へ進む割合は、完全禁酒で13.6%、節酒で23.3%、飲酒量が変わらない場合は40.9%と報告されている。喫煙は慢性膵炎の発症リスクを高め（相対危険2.29）、発症後5年以内の禁煙は膵石灰化のリスクを下げる。
 
 - 条件：guideline: JSGE 慢性膵炎GL 2021／region: 日本
 - よくある誤解：慢性膵炎の危険因子は飲酒だけである
 - 不確実性：GLが引用した研究の値（二次資料経由）
-- 出典：日本消化器病学会. Evidence-based clinical practice guidelines for chronic pancreatitis 2021. J Gastroenterol 2022（著者・巻・頁はCrossrefで確定）　[DOI 10.1007/s00535-022-01911-6](https://doi.org/10.1007/s00535-022-01911-6)（区分 OPEN）
+- 出典：日本消化器病学会. Evidence-based clinical practice guidelines for chronic pancreatitis 2021. J Gastroenterol 2022（著者・巻・頁はCrossrefで確定）　[DOI 10.1007/s00535-022-01911-6](https://doi.org/10.1007/s00535-022-01911-6)　[PMID 35994093](https://pubmed.ncbi.nlm.nih.gov/35994093/)（区分 OPEN）
 - 出題基準：医学各論 Ⅵ-8-A-②（慢性膵炎・膵石症、a）　コアカリ：PS-02-08-05 (id: JkxnuRY)；TBL-01-00-306 (id: Jlvnl7o)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BP-027&card_id=BP-027&version=b0c82e1ad2)　（版 `b0c82e1ad2`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BP-027&card_id=BP-027&version=33d25b33d4)　（版 `33d25b33d4`）
 
-### BP-028　下書き（出典の照合前）
+### BP-028　出典照合済み・監修待ち
 
 > 慢性膵炎の患者には禁煙指導が推奨される（強い推奨、エビデンスレベルC）。発症後の禁煙で疼痛の再燃が減ると報告されている。
 
 - 条件：guideline: JSGE 慢性膵炎GL 2021／region: 日本
 - よくある誤解：禁煙は慢性膵炎の経過に影響しない
-- 出典：日本消化器病学会. Evidence-based clinical practice guidelines for chronic pancreatitis 2021. J Gastroenterol 2022（著者・巻・頁はCrossrefで確定）　[DOI 10.1007/s00535-022-01911-6](https://doi.org/10.1007/s00535-022-01911-6)（区分 OPEN）
+- 出典：日本消化器病学会. Evidence-based clinical practice guidelines for chronic pancreatitis 2021. J Gastroenterol 2022（著者・巻・頁はCrossrefで確定）　[DOI 10.1007/s00535-022-01911-6](https://doi.org/10.1007/s00535-022-01911-6)　[PMID 35994093](https://pubmed.ncbi.nlm.nih.gov/35994093/)（区分 OPEN）
 - 出題基準：医学各論 Ⅵ-8-A-②（慢性膵炎・膵石症、a）　コアカリ：PS-02-08-05 (id: JkxnuRY)；TBL-01-00-306 (id: Jlvnl7o)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BP-028&card_id=BP-028&version=a340ecb42a)　（版 `a340ecb42a`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BP-028&card_id=BP-028&version=c897289a38)　（版 `c897289a38`）
 
-### BP-029　下書き（出典の照合前）
+### BP-029　出典照合済み・監修待ち
 
 > 慢性膵炎の疼痛には、NSAIDが無効な場合に弱オピオイドが推奨される（弱い推奨、エビデンスレベルC）。内視鏡治療で疼痛が改善しない場合には外科手術が推奨される（強い推奨、エビデンスレベルB）。
 
 - 条件：guideline: JSGE 慢性膵炎GL 2021／region: 日本
 - よくある誤解：慢性膵炎の疼痛には最初から強オピオイドを使う
-- 出典：日本消化器病学会. Evidence-based clinical practice guidelines for chronic pancreatitis 2021. J Gastroenterol 2022（著者・巻・頁はCrossrefで確定）　[DOI 10.1007/s00535-022-01911-6](https://doi.org/10.1007/s00535-022-01911-6)（区分 OPEN）
+- 出典：日本消化器病学会. Evidence-based clinical practice guidelines for chronic pancreatitis 2021. J Gastroenterol 2022（著者・巻・頁はCrossrefで確定）　[DOI 10.1007/s00535-022-01911-6](https://doi.org/10.1007/s00535-022-01911-6)　[PMID 35994093](https://pubmed.ncbi.nlm.nih.gov/35994093/)（区分 OPEN）
 - 出題基準：医学各論 Ⅵ-8-A-②（慢性膵炎・膵石症、a）　コアカリ：PS-02-08-05 (id: JkxnuRY)；TBL-01-00-306 (id: Jlvnl7o)；TBL-02-07-017 (id: JlAKpkM)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BP-029&card_id=BP-029&version=24cfb352ab)　（版 `24cfb352ab`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BP-029&card_id=BP-029&version=80f3383785)　（版 `80f3383785`）
 
-### BP-030　下書き（出典の照合前）
+### BP-030　出典照合済み・監修待ち
 
 > 慢性膵炎の脂肪便や体重減少にはパンクレリパーゼによる膵消化酵素補充療法が推奨される（強い推奨、エビデンスレベルA）。一方、疼痛の軽減を目的とした消化酵素補充は推奨されない。
 
 - 条件：guideline: JSGE 慢性膵炎GL 2021／region: 日本
 - よくある誤解：消化酵素薬は慢性膵炎の痛みに有効
-- 出典：日本消化器病学会. Evidence-based clinical practice guidelines for chronic pancreatitis 2021. J Gastroenterol 2022（著者・巻・頁はCrossrefで確定）　[DOI 10.1007/s00535-022-01911-6](https://doi.org/10.1007/s00535-022-01911-6)（区分 OPEN）
+- 出典：日本消化器病学会. Evidence-based clinical practice guidelines for chronic pancreatitis 2021. J Gastroenterol 2022（著者・巻・頁はCrossrefで確定）　[DOI 10.1007/s00535-022-01911-6](https://doi.org/10.1007/s00535-022-01911-6)　[PMID 35994093](https://pubmed.ncbi.nlm.nih.gov/35994093/)（区分 OPEN）
 - 出題基準：医学各論 Ⅵ-8-A-②（慢性膵炎・膵石症、a）　コアカリ：PS-02-08-05 (id: JkxnuRY)；TBL-01-00-306 (id: Jlvnl7o)；TBL-02-07-009 (id: JlAKpjw)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BP-030&card_id=BP-030&version=409420d6d2)　（版 `409420d6d2`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BP-030&card_id=BP-030&version=13db8aad49)　（版 `13db8aad49`）
 
-### BP-031　下書き（出典の照合前）
+### BP-031　出典照合済み・監修待ち
 
 > 非代償期の慢性膵炎では一律の脂肪制限は推奨されず（強い推奨）、脂肪摂取量は1日40〜70 gが勧められる。膵性糖尿病でも一律のカロリー制限は低栄養と低血糖の危険があるため推奨されない。
 
 - 条件：guideline: JSGE 慢性膵炎GL 2021／region: 日本
 - よくある誤解：慢性膵炎では脂肪を厳しく制限すべき
-- 出典：日本消化器病学会. Evidence-based clinical practice guidelines for chronic pancreatitis 2021. J Gastroenterol 2022（著者・巻・頁はCrossrefで確定）　[DOI 10.1007/s00535-022-01911-6](https://doi.org/10.1007/s00535-022-01911-6)（区分 OPEN）
+- 出典：日本消化器病学会. Evidence-based clinical practice guidelines for chronic pancreatitis 2021. J Gastroenterol 2022（著者・巻・頁はCrossrefで確定）　[DOI 10.1007/s00535-022-01911-6](https://doi.org/10.1007/s00535-022-01911-6)　[PMID 35994093](https://pubmed.ncbi.nlm.nih.gov/35994093/)（区分 OPEN）
 - 出題基準：医学各論 Ⅵ-8-A-②（慢性膵炎・膵石症、a）　コアカリ：PS-02-08-05 (id: JkxnuRY)；TBL-01-00-306 (id: Jlvnl7o)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BP-031&card_id=BP-031&version=9fc51d1bad)　（版 `9fc51d1bad`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BP-031&card_id=BP-031&version=a39b912468)　（版 `a39b912468`）
 
-### BP-032　下書き（出典の照合前）
+### BP-032　出典照合済み・監修待ち
 
 > インスリン依存状態の膵性糖尿病にはインスリン治療が推奨される（強い推奨、エビデンスレベルC）。日本の調査では、慢性膵炎に伴う糖尿病患者の66.7%がインスリンを使用していた。
 
@@ -449,32 +449,32 @@
 - 鑑別・補足：2型糖尿病と異なり、グルカゴン分泌も低下し低血糖を起こしやすい
 - よくある誤解：膵性糖尿病は経口血糖降下薬で十分にコントロールできる
 - 不確実性：使用率はGLが引用した調査の値（二次資料経由）
-- 出典：日本消化器病学会. Evidence-based clinical practice guidelines for chronic pancreatitis 2021. J Gastroenterol 2022（著者・巻・頁はCrossrefで確定）　[DOI 10.1007/s00535-022-01911-6](https://doi.org/10.1007/s00535-022-01911-6)（区分 OPEN）
+- 出典：日本消化器病学会. Evidence-based clinical practice guidelines for chronic pancreatitis 2021. J Gastroenterol 2022（著者・巻・頁はCrossrefで確定）　[DOI 10.1007/s00535-022-01911-6](https://doi.org/10.1007/s00535-022-01911-6)　[PMID 35994093](https://pubmed.ncbi.nlm.nih.gov/35994093/)（区分 OPEN）
 - 出題基準：医学各論 Ⅵ-8-A-②（慢性膵炎・膵石症、a）　コアカリ：PS-02-08-05 (id: JkxnuRY)；TBL-01-00-306 (id: Jlvnl7o)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BP-032&card_id=BP-032&version=d1252be0aa)　（版 `d1252be0aa`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BP-032&card_id=BP-032&version=7ea6dd1eaa)　（版 `7ea6dd1eaa`）
 
-### BP-033　下書き（出典の照合前）
+### BP-033　出典照合済み・監修待ち
 
 > 症状のある膵仮性嚢胞には内視鏡的ドレナージが第一選択として推奨される（強い推奨、エビデンスレベルC）。無症状の慢性膵炎に対する内視鏡治療（ESWLを含む）は推奨されない。
 
 - 条件：guideline: JSGE 慢性膵炎GL 2021／region: 日本
 - よくある誤解：膵石があれば無症状でも内視鏡治療を行う
-- 出典：日本消化器病学会. Evidence-based clinical practice guidelines for chronic pancreatitis 2021. J Gastroenterol 2022（著者・巻・頁はCrossrefで確定）　[DOI 10.1007/s00535-022-01911-6](https://doi.org/10.1007/s00535-022-01911-6)（区分 OPEN）
+- 出典：日本消化器病学会. Evidence-based clinical practice guidelines for chronic pancreatitis 2021. J Gastroenterol 2022（著者・巻・頁はCrossrefで確定）　[DOI 10.1007/s00535-022-01911-6](https://doi.org/10.1007/s00535-022-01911-6)　[PMID 35994093](https://pubmed.ncbi.nlm.nih.gov/35994093/)（区分 OPEN）
 - 出題基準：医学各論 Ⅵ-8-A-②（慢性膵炎・膵石症、a）　コアカリ：PS-02-08-05 (id: JkxnuRY)；TBL-01-00-306 (id: Jlvnl7o)；TBL-02-07-033 (id: JlAKplQ)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BP-033&card_id=BP-033&version=820877bbee)　（版 `820877bbee`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BP-033&card_id=BP-033&version=a6201d0b68)　（版 `a6201d0b68`）
 
-### BP-034　下書き（出典の照合前）
+### BP-034　出典照合済み・監修待ち
 
 > 慢性膵炎の患者506例を追跡した研究では、中央値5.6年で19例（3.7%）に膵癌が発生した（標準化罹患比11.8）。膵癌の発生をとらえるためのスクリーニング法は確立していない。
 
 - 条件：guideline: JSGE 慢性膵炎GL 2021／region: 日本
 - よくある誤解：慢性膵炎は膵癌のリスクにならない
 - 不確実性：GLが引用した研究の値（二次資料経由）
-- 出典：日本消化器病学会. Evidence-based clinical practice guidelines for chronic pancreatitis 2021. J Gastroenterol 2022（著者・巻・頁はCrossrefで確定）　[DOI 10.1007/s00535-022-01911-6](https://doi.org/10.1007/s00535-022-01911-6)（区分 OPEN）
+- 出典：日本消化器病学会. Evidence-based clinical practice guidelines for chronic pancreatitis 2021. J Gastroenterol 2022（著者・巻・頁はCrossrefで確定）　[DOI 10.1007/s00535-022-01911-6](https://doi.org/10.1007/s00535-022-01911-6)　[PMID 35994093](https://pubmed.ncbi.nlm.nih.gov/35994093/)（区分 OPEN）
 - 出題基準：医学各論 Ⅵ-8-A-②（慢性膵炎・膵石症、a）　コアカリ：PS-03-04-14 (id: JkxnuYE)；TBL-01-00-306 (id: Jlvnl7o)；TBL-01-00-655 (id: JlvnmdQ)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BP-034&card_id=BP-034&version=30ac807a32)　（版 `30ac807a32`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BP-034&card_id=BP-034&version=1714f1efdc)　（版 `1714f1efdc`）
 
-**[ここまでの 10 件（BP-025〜BP-034）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20BP-025%E3%80%9CBP-034&cards=BP-025%2099d65ea2c7%0ABP-026%20d5652cc10b%0ABP-027%20b0c82e1ad2%0ABP-028%20a340ecb42a%0ABP-029%2024cfb352ab%0ABP-030%20409420d6d2%0ABP-031%209fc51d1bad%0ABP-032%20d1252be0aa%0ABP-033%20820877bbee%0ABP-034%2030ac807a32)**
+**[ここまでの 10 件（BP-025〜BP-034）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20BP-025%E3%80%9CBP-034&cards=BP-025%20f0185bfc9d%0ABP-026%2096cf9bdcd4%0ABP-027%2033d25b33d4%0ABP-028%20c897289a38%0ABP-029%2080f3383785%0ABP-030%2013db8aad49%0ABP-031%20a39b912468%0ABP-032%207ea6dd1eaa%0ABP-033%20a6201d0b68%0ABP-034%201714f1efdc)**
 
 ---
 
@@ -527,65 +527,65 @@
 
 ## 膵癌
 
-### BP-039　下書き（出典の照合前）
+### BP-039　出典照合済み・監修待ち
 
 > 日本の膵癌診療ガイドライン2022は、新規発症や増悪した糖尿病、慢性膵炎、IPMN、膵癌の家族歴を膵癌のリスクとして扱い、これらの患者には精査や経過観察を提案している（いずれも弱い推奨、エビデンスレベルC）。
 
 - 条件：guideline: 日本膵臓学会 膵癌診療GL 2022／region: 日本
 - よくある誤解：糖尿病の悪化は膵癌と無関係
-- 出典：Okusaka T, et al. Clinical Practice Guidelines for Pancreatic Cancer 2022 from the Japan Pancreas Society: a synopsis. Int J Clin Oncol 2023;28:493-511　[DOI 10.1007/s10147-023-02317-x](https://doi.org/10.1007/s10147-023-02317-x)（区分 OPEN）
+- 出典：Okusaka T, et al. Clinical Practice Guidelines for Pancreatic Cancer 2022 from the Japan Pancreas Society: a synopsis. Int J Clin Oncol 2023;28:493-511　[DOI 10.1007/s10147-023-02317-x](https://doi.org/10.1007/s10147-023-02317-x)　[PMID 36920680](https://pubmed.ncbi.nlm.nih.gov/36920680/)（区分 OPEN）
 - 出題基準：医学各論 Ⅵ-8-B-①（膵癌、a）　コアカリ：PS-03-04-14 (id: JkxnuYE)；TBL-01-00-655 (id: JlvnmdQ)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BP-039&card_id=BP-039&version=a54f0079ac)　（版 `a54f0079ac`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BP-039&card_id=BP-039&version=70c762025d)　（版 `70c762025d`）
 
-### BP-040　下書き（出典の照合前）
+### BP-040　出典照合済み・監修待ち
 
 > 膵癌の診断では、最初に腹部超音波検査を行うことが提案される（弱い推奨、エビデンスレベルB）。EUSは他の画像検査より感度が高いとされ、膵腫瘤の病理診断にはEUS-FNAや生検が提案される。PETは膵癌の診断目的には推奨されない。
 
 - 条件：guideline: 日本膵臓学会 膵癌診療GL 2022／region: 日本
 - よくある誤解：膵癌の診断にはPETが最も有用
-- 出典：Okusaka T, et al. Clinical Practice Guidelines for Pancreatic Cancer 2022 from the Japan Pancreas Society: a synopsis. Int J Clin Oncol 2023;28:493-511　[DOI 10.1007/s10147-023-02317-x](https://doi.org/10.1007/s10147-023-02317-x)（区分 OPEN）
+- 出典：Okusaka T, et al. Clinical Practice Guidelines for Pancreatic Cancer 2022 from the Japan Pancreas Society: a synopsis. Int J Clin Oncol 2023;28:493-511　[DOI 10.1007/s10147-023-02317-x](https://doi.org/10.1007/s10147-023-02317-x)　[PMID 36920680](https://pubmed.ncbi.nlm.nih.gov/36920680/)（区分 OPEN）
 - 出題基準：医学各論 Ⅵ-8-B-①（膵癌、a）　コアカリ：PS-03-04-14 (id: JkxnuYE)；TBL-01-00-655 (id: JlvnmdQ)；TBL-02-07-029 (id: JlAKplA)；TBL-02-07-031 (id: JlAKplI)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BP-040&card_id=BP-040&version=bf3b573c43)　（版 `bf3b573c43`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BP-040&card_id=BP-040&version=dbd3803946)　（版 `dbd3803946`）
 
-### BP-041　下書き（出典の照合前）
+### BP-041　出典照合済み・監修待ち
 
 > 切除可能膵癌には、術前補助化学療法としてゲムシタビン＋S-1療法が提案される（弱い推奨、エビデンスレベルC）。肉眼的に治癒切除した後の術後補助化学療法が推奨され、S-1単独療法が強く推奨される（強い推奨、エビデンスレベルA）。
 
 - 条件：guideline: 日本膵臓学会 膵癌診療GL 2022／region: 日本
 - よくある誤解：切除できれば術後化学療法は不要
-- 出典：Okusaka T, et al. Clinical Practice Guidelines for Pancreatic Cancer 2022 from the Japan Pancreas Society: a synopsis. Int J Clin Oncol 2023;28:493-511　[DOI 10.1007/s10147-023-02317-x](https://doi.org/10.1007/s10147-023-02317-x)（区分 OPEN）
+- 出典：Okusaka T, et al. Clinical Practice Guidelines for Pancreatic Cancer 2022 from the Japan Pancreas Society: a synopsis. Int J Clin Oncol 2023;28:493-511　[DOI 10.1007/s10147-023-02317-x](https://doi.org/10.1007/s10147-023-02317-x)　[PMID 36920680](https://pubmed.ncbi.nlm.nih.gov/36920680/)（区分 OPEN）
 - 出題基準：医学各論 Ⅵ-8-B-①（膵癌、a）　コアカリ：PS-03-04-14 (id: JkxnuYE)；TBL-01-00-655 (id: JlvnmdQ)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BP-041&card_id=BP-041&version=66bf8f9d02)　（版 `66bf8f9d02`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BP-041&card_id=BP-041&version=42c45ade13)　（版 `42c45ade13`）
 
-### BP-042　下書き（出典の照合前）
+### BP-042　出典照合済み・監修待ち
 
 > 遠隔転移のある膵癌の一次化学療法として、FOLFIRINOX療法とゲムシタビン＋ナブパクリタキセル療法が推奨される（いずれも強い推奨、エビデンスレベルA）。
 
 - 条件：guideline: 日本膵臓学会 膵癌診療GL 2022／region: 日本
 - よくある誤解：転移性膵癌に有効な化学療法はない
-- 出典：Okusaka T, et al. Clinical Practice Guidelines for Pancreatic Cancer 2022 from the Japan Pancreas Society: a synopsis. Int J Clin Oncol 2023;28:493-511　[DOI 10.1007/s10147-023-02317-x](https://doi.org/10.1007/s10147-023-02317-x)（区分 OPEN）
+- 出典：Okusaka T, et al. Clinical Practice Guidelines for Pancreatic Cancer 2022 from the Japan Pancreas Society: a synopsis. Int J Clin Oncol 2023;28:493-511　[DOI 10.1007/s10147-023-02317-x](https://doi.org/10.1007/s10147-023-02317-x)　[PMID 36920680](https://pubmed.ncbi.nlm.nih.gov/36920680/)（区分 OPEN）
 - 出題基準：医学各論 Ⅵ-8-B-①（膵癌、a）　コアカリ：PS-03-04-14 (id: JkxnuYE)；TBL-01-00-655 (id: JlvnmdQ)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BP-042&card_id=BP-042&version=ce6160bf7d)　（版 `ce6160bf7d`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BP-042&card_id=BP-042&version=7c4cb035b8)　（版 `7c4cb035b8`）
 
-### BP-043　下書き（出典の照合前）
+### BP-043　出典照合済み・監修待ち
 
 > 生殖細胞系列のBRCA1/2病的バリアントをもつ膵癌では、白金製剤を含むレジメンや、オラパリブによる維持療法が提案される。MSI-highの膵癌にはペムブロリズマブ単剤療法が提案される（いずれも弱い推奨、エビデンスレベルC）。
 
 - 条件：guideline: 日本膵臓学会 膵癌診療GL 2022／region: 日本
 - よくある誤解：膵癌では遺伝子検査は治療選択に関係しない
-- 出典：Okusaka T, et al. Clinical Practice Guidelines for Pancreatic Cancer 2022 from the Japan Pancreas Society: a synopsis. Int J Clin Oncol 2023;28:493-511　[DOI 10.1007/s10147-023-02317-x](https://doi.org/10.1007/s10147-023-02317-x)（区分 OPEN）
+- 出典：Okusaka T, et al. Clinical Practice Guidelines for Pancreatic Cancer 2022 from the Japan Pancreas Society: a synopsis. Int J Clin Oncol 2023;28:493-511　[DOI 10.1007/s10147-023-02317-x](https://doi.org/10.1007/s10147-023-02317-x)　[PMID 36920680](https://pubmed.ncbi.nlm.nih.gov/36920680/)（区分 OPEN）
 - 出題基準：医学各論 Ⅵ-8-B-①（膵癌、a）　コアカリ：PS-03-04-14 (id: JkxnuYE)；TBL-01-00-655 (id: JlvnmdQ)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BP-043&card_id=BP-043&version=38e0ddbbe0)　（版 `38e0ddbbe0`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BP-043&card_id=BP-043&version=738da98e79)　（版 `738da98e79`）
 
-### BP-044　下書き（出典の照合前）
+### BP-044　出典照合済み・監修待ち
 
 > 膵癌手術で予防的にリンパ節や神経叢を拡大郭清しても生存期間の延長は示されておらず、推奨されない（強い推奨、エビデンスレベルA）。
 
 - 条件：guideline: 日本膵臓学会 膵癌診療GL 2022／region: 日本
 - よくある誤解：拡大郭清ほど予後がよくなる
-- 出典：Okusaka T, et al. Clinical Practice Guidelines for Pancreatic Cancer 2022 from the Japan Pancreas Society: a synopsis. Int J Clin Oncol 2023;28:493-511　[DOI 10.1007/s10147-023-02317-x](https://doi.org/10.1007/s10147-023-02317-x)（区分 OPEN）
+- 出典：Okusaka T, et al. Clinical Practice Guidelines for Pancreatic Cancer 2022 from the Japan Pancreas Society: a synopsis. Int J Clin Oncol 2023;28:493-511　[DOI 10.1007/s10147-023-02317-x](https://doi.org/10.1007/s10147-023-02317-x)　[PMID 36920680](https://pubmed.ncbi.nlm.nih.gov/36920680/)（区分 OPEN）
 - 出題基準：医学各論 Ⅵ-8-B-①（膵癌、a）　コアカリ：PS-03-04-14 (id: JkxnuYE)；TBL-01-00-655 (id: JlvnmdQ)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BP-044&card_id=BP-044&version=925f774642)　（版 `925f774642`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BP-044&card_id=BP-044&version=f06ce1e4d5)　（版 `f06ce1e4d5`）
 
 ### BP-045　下書き（出典の照合前）
 
@@ -610,13 +610,13 @@
 - 出題基準：医学各論 Ⅵ-8-B-①（膵癌、a）　コアカリ：PS-03-04-14 (id: JkxnuYE)；TBL-01-00-655 (id: JlvnmdQ)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BP-046&card_id=BP-046&version=3315501a62)　（版 `3315501a62`）
 
-**[ここまでの 8 件（BP-039〜BP-046）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20BP-039%E3%80%9CBP-046&cards=BP-039%20a54f0079ac%0ABP-040%20bf3b573c43%0ABP-041%2066bf8f9d02%0ABP-042%20ce6160bf7d%0ABP-043%2038e0ddbbe0%0ABP-044%20925f774642%0ABP-045%209e4e708186%0ABP-046%203315501a62)**
+**[ここまでの 8 件（BP-039〜BP-046）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20BP-039%E3%80%9CBP-046&cards=BP-039%2070c762025d%0ABP-040%20dbd3803946%0ABP-041%2042c45ade13%0ABP-042%207c4cb035b8%0ABP-043%20738da98e79%0ABP-044%20f06ce1e4d5%0ABP-045%209e4e708186%0ABP-046%203315501a62)**
 
 ---
 
 ## 膵嚢胞性腫瘍
 
-### BP-047　下書き（出典の照合前）
+### BP-047　出典照合済み・監修待ち
 
 > 2024年の京都ガイドラインは、2017年の国際コンセンサスを改訂してIPMNの新しい管理アルゴリズムを示し、high-risk stigmataとworrisome featuresの評価にEUS所見とEUS-FNAの細胞診を加えた。5年間変化のない小さな分枝型IPMNでは、サーベイランスを終了するか、併存膵癌に備えて継続するかの2つの選択肢を示している。
 
@@ -693,7 +693,7 @@
 
 ## 胆石症
 
-### BP-053　下書き（出典の照合前）
+### BP-053　出典照合済み・監修待ち
 
 > ビリルビンカルシウム石の主な原因は胆道感染である。コレステロール石は胆汁のコレステロール過飽和、結晶化、胆嚢の収縮能低下と関係し、黒色石は非抱合型ビリルビンの過剰と関係して肝硬変でもみられる。
 
@@ -701,11 +701,11 @@
 - 鑑別・補足：肝内結石はビリルビンカルシウム石が多い
 - よくある誤解：胆石はすべてコレステロール石である
 - 不確実性：GL本文のBQ1-2の要旨。石の種類別の頻度は今回未取得
-- 出典：Fujita N, et al. Evidence-based clinical practice guidelines for cholelithiasis 2021. J Gastroenterol 2023;58:801-833　[DOI 10.1007/s00535-023-02014-6](https://doi.org/10.1007/s00535-023-02014-6)（区分 OPEN）
+- 出典：Fujita N, et al. Evidence-based clinical practice guidelines for cholelithiasis 2021. J Gastroenterol 2023;58:801-833　[DOI 10.1007/s00535-023-02014-6](https://doi.org/10.1007/s00535-023-02014-6)　[PMID 37452855](https://pubmed.ncbi.nlm.nih.gov/37452855/)（区分 OPEN）
 - 出題基準：医学各論 Ⅵ-7-D-①（胆石症、a）　コアカリ：PS-02-08-05 (id: JkxnuRY)；TBL-01-00-299 (id: Jlvnl5M)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BP-053&card_id=BP-053&version=27404cc711)　（版 `27404cc711`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BP-053&card_id=BP-053&version=36156b96b3)　（版 `36156b96b3`）
 
-### BP-054　下書き（出典の照合前）
+### BP-054　出典照合済み・監修待ち
 
 > 胆嚢結石の約70%は無症状で見つかり、多くは無症状のまま経過する。無症状胆嚢結石の10年間の累積有症状化率は約10〜20%、診断から1年以内の有症状化は2〜4%と推定されている。
 
@@ -713,32 +713,32 @@
 - 鑑別・補足：急性胆管炎・胆嚢炎診療GL 2018はより高い有症状化率を挙げている（BP-001）
 - よくある誤解：無症状胆石の大半は数年で症状が出る
 - 不確実性：GLが引用した研究の値（二次資料経由）。BP-001の値と食い違うため、人間が原典で確認する
-- 出典：Fujita N, et al. Evidence-based clinical practice guidelines for cholelithiasis 2021. J Gastroenterol 2023;58:801-833　[DOI 10.1007/s00535-023-02014-6](https://doi.org/10.1007/s00535-023-02014-6)（区分 OPEN）
+- 出典：Fujita N, et al. Evidence-based clinical practice guidelines for cholelithiasis 2021. J Gastroenterol 2023;58:801-833　[DOI 10.1007/s00535-023-02014-6](https://doi.org/10.1007/s00535-023-02014-6)　[PMID 37452855](https://pubmed.ncbi.nlm.nih.gov/37452855/)（区分 OPEN）
 - 出題基準：医学各論 Ⅵ-7-D-①（胆石症、a）　コアカリ：PS-02-08-05 (id: JkxnuRY)；TBL-01-00-299 (id: Jlvnl5M)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BP-054&card_id=BP-054&version=00f0571a4b)　（版 `00f0571a4b`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BP-054&card_id=BP-054&version=ec0e15c31d)　（版 `ec0e15c31d`）
 
-### BP-055　下書き（出典の照合前）
+### BP-055　出典照合済み・監修待ち
 
 > 無症状胆嚢結石から起こる合併症のリスクは、急性胆嚢炎0.3%、閉塞性黄疸0.2%、急性膵炎0.04〜1.5%と報告されている。
 
 - 条件：region: 日本／guideline: JSGE 胆石症GL 2021
 - よくある誤解：無症状胆石は高率に急性膵炎を起こす
 - 不確実性：GLが引用した研究の値（二次資料経由）。観察期間はGL本文で確認する
-- 出典：Fujita N, et al. Evidence-based clinical practice guidelines for cholelithiasis 2021. J Gastroenterol 2023;58:801-833　[DOI 10.1007/s00535-023-02014-6](https://doi.org/10.1007/s00535-023-02014-6)（区分 OPEN）
+- 出典：Fujita N, et al. Evidence-based clinical practice guidelines for cholelithiasis 2021. J Gastroenterol 2023;58:801-833　[DOI 10.1007/s00535-023-02014-6](https://doi.org/10.1007/s00535-023-02014-6)　[PMID 37452855](https://pubmed.ncbi.nlm.nih.gov/37452855/)（区分 OPEN）
 - 出題基準：医学各論 Ⅵ-7-D-①（胆石症、a）　コアカリ：PS-02-08-05 (id: JkxnuRY)；TBL-01-00-299 (id: Jlvnl5M)；TBL-01-00-300 (id: Jlvnl5U)；TBL-01-00-305 (id: Jlvnl7k)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BP-055&card_id=BP-055&version=c9d65b8085)　（版 `c9d65b8085`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BP-055&card_id=BP-055&version=486e08ca05)　（版 `486e08ca05`）
 
-### BP-056　下書き（出典の照合前）
+### BP-056　出典照合済み・監修待ち
 
 > 無症状胆嚢結石に対する予防的胆嚢摘出術は一般には勧められない。ただし、3 cmを超える結石、10 mmを超えるポリープ、陶器様胆嚢、胆嚢壁の肥厚、胆嚢内に結石が充満している例など、胆嚢癌の高リスク例では胆嚢摘出術を考慮する（弱い推奨、エビデンスレベルC）。
 
 - 条件：region: 日本／guideline: JSGE 胆石症GL 2021
 - よくある誤解：胆石があれば全例に胆嚢摘出術を行う
-- 出典：Fujita N, et al. Evidence-based clinical practice guidelines for cholelithiasis 2021. J Gastroenterol 2023;58:801-833　[DOI 10.1007/s00535-023-02014-6](https://doi.org/10.1007/s00535-023-02014-6)（区分 OPEN）
+- 出典：Fujita N, et al. Evidence-based clinical practice guidelines for cholelithiasis 2021. J Gastroenterol 2023;58:801-833　[DOI 10.1007/s00535-023-02014-6](https://doi.org/10.1007/s00535-023-02014-6)　[PMID 37452855](https://pubmed.ncbi.nlm.nih.gov/37452855/)（区分 OPEN）
 - 出題基準：医学各論 Ⅵ-7-D-①（胆石症、a）　コアカリ：PS-02-08-05 (id: JkxnuRY)；TBL-01-00-299 (id: Jlvnl5M)；TBL-01-00-651 (id: Jlvnmc4)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BP-056&card_id=BP-056&version=d06fd43e01)　（版 `d06fd43e01`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BP-056&card_id=BP-056&version=a6f0fb6af1)　（版 `a6f0fb6af1`）
 
-### BP-057　下書き（出典の照合前）
+### BP-057　出典照合済み・監修待ち
 
 > 胆嚢結石が胆嚢癌の危険因子であるという明確な根拠はないとされる（推奨なし、エビデンスレベルD）。胆石保有者からの胆嚢癌の発生は約0.1〜0.5%と報告されている。
 
@@ -746,59 +746,59 @@
 - 鑑別・補足：胆嚢癌患者には高率に胆石がみられる
 - よくある誤解：胆石は胆嚢癌の確立した原因である
 - 不確実性：胆嚢癌患者の胆石保有率はGL本文の中で69〜96%と40〜70%の2つの値が示されており不整合があるため主張文に入れていない
-- 出典：Fujita N, et al. Evidence-based clinical practice guidelines for cholelithiasis 2021. J Gastroenterol 2023;58:801-833　[DOI 10.1007/s00535-023-02014-6](https://doi.org/10.1007/s00535-023-02014-6)（区分 OPEN）
+- 出典：Fujita N, et al. Evidence-based clinical practice guidelines for cholelithiasis 2021. J Gastroenterol 2023;58:801-833　[DOI 10.1007/s00535-023-02014-6](https://doi.org/10.1007/s00535-023-02014-6)　[PMID 37452855](https://pubmed.ncbi.nlm.nih.gov/37452855/)（区分 OPEN）
 - 出題基準：医学各論 Ⅵ-7-C-②（胆囊癌、胆管癌、a）　コアカリ：PS-03-04-14 (id: JkxnuYE)；TBL-01-00-299 (id: Jlvnl5M)；TBL-01-00-651 (id: Jlvnmc4)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BP-057&card_id=BP-057&version=dea1e2b89f)　（版 `dea1e2b89f`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BP-057&card_id=BP-057&version=75468cf023)　（版 `75468cf023`）
 
-### BP-058　下書き（出典の照合前）
+### BP-058　出典照合済み・監修待ち
 
 > 総胆管結石が疑われ、急性胆管炎の症状がある場合はERCPが推奨される。他の画像検査で判断がつかない場合は、ERCPの前にEUSを行うことが提案される（弱い推奨、エビデンスレベルB）。EUSの総胆管結石の診断能は、メタ解析で感度0.94、特異度0.95と報告されている。
 
 - 条件：region: 日本／guideline: JSGE 胆石症GL 2021
 - よくある誤解：総胆管結石の疑いがあれば全例にまず診断的ERCPを行う
 - 不確実性：感度・特異度はGLが引用したメタ解析の値（二次資料経由）
-- 出典：Fujita N, et al. Evidence-based clinical practice guidelines for cholelithiasis 2021. J Gastroenterol 2023;58:801-833　[DOI 10.1007/s00535-023-02014-6](https://doi.org/10.1007/s00535-023-02014-6)（区分 OPEN）
+- 出典：Fujita N, et al. Evidence-based clinical practice guidelines for cholelithiasis 2021. J Gastroenterol 2023;58:801-833　[DOI 10.1007/s00535-023-02014-6](https://doi.org/10.1007/s00535-023-02014-6)　[PMID 37452855](https://pubmed.ncbi.nlm.nih.gov/37452855/)（区分 OPEN）
 - 出題基準：医学各論 Ⅵ-7-D-①（胆石症、a）　コアカリ：PS-02-08-05 (id: JkxnuRY)；TBL-01-00-299 (id: Jlvnl5M)；TBL-01-00-301 (id: Jlvnl5Y)；TBL-02-07-030 (id: JlAKplE)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BP-058&card_id=BP-058&version=71164adadb)　（版 `71164adadb`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BP-058&card_id=BP-058&version=7892d4e0ad)　（版 `7892d4e0ad`）
 
-### BP-059　下書き（出典の照合前）
+### BP-059　出典照合済み・監修待ち
 
 > 肝内結石は肝内胆管癌の強い危険因子であり、肝内結石の患者では肝内胆管癌のリスク評価のために腫瘍マーカーの測定が勧められる。
 
 - 条件：region: 日本／guideline: JSGE 胆石症GL 2021
 - よくある誤解：肝内結石は良性疾患で癌との関係はない
-- 出典：Fujita N, et al. Evidence-based clinical practice guidelines for cholelithiasis 2021. J Gastroenterol 2023;58:801-833　[DOI 10.1007/s00535-023-02014-6](https://doi.org/10.1007/s00535-023-02014-6)（区分 OPEN）
+- 出典：Fujita N, et al. Evidence-based clinical practice guidelines for cholelithiasis 2021. J Gastroenterol 2023;58:801-833　[DOI 10.1007/s00535-023-02014-6](https://doi.org/10.1007/s00535-023-02014-6)　[PMID 37452855](https://pubmed.ncbi.nlm.nih.gov/37452855/)（区分 OPEN）
 - 出題基準：医学各論 Ⅵ-7-D-①（胆石症、a）　コアカリ：PS-02-08-05 (id: JkxnuRY)；TBL-01-00-299 (id: Jlvnl5M)；TBL-01-00-651 (id: Jlvnmc4)；TBL-02-07-028 (id: JlAKpk8)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BP-059&card_id=BP-059&version=06088340b4)　（版 `06088340b4`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BP-059&card_id=BP-059&version=904bc567e5)　（版 `904bc567e5`）
 
-### BP-060　下書き（出典の照合前）
+### BP-060　出典照合済み・監修待ち
 
 > 胆石発作の予防にはウルソデオキシコール酸の内服が選択肢となる。体外衝撃波結石破砕療法（ESWL）や経口胆石溶解療法は、かつて行われたが近年はほとんど行われていない。
 
 - 条件：region: 日本／guideline: JSGE 胆石症GL 2021
 - よくある誤解：胆嚢結石の標準治療は経口溶解療法である
-- 出典：Fujita N, et al. Evidence-based clinical practice guidelines for cholelithiasis 2021. J Gastroenterol 2023;58:801-833　[DOI 10.1007/s00535-023-02014-6](https://doi.org/10.1007/s00535-023-02014-6)（区分 OPEN）
+- 出典：Fujita N, et al. Evidence-based clinical practice guidelines for cholelithiasis 2021. J Gastroenterol 2023;58:801-833　[DOI 10.1007/s00535-023-02014-6](https://doi.org/10.1007/s00535-023-02014-6)　[PMID 37452855](https://pubmed.ncbi.nlm.nih.gov/37452855/)（区分 OPEN）
 - 出題基準：医学各論 Ⅵ-7-D-①（胆石症、a）　コアカリ：PS-02-08-05 (id: JkxnuRY)；TBL-01-00-299 (id: Jlvnl5M)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BP-060&card_id=BP-060&version=ef2b848cfd)　（版 `ef2b848cfd`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BP-060&card_id=BP-060&version=a152c8d5d9)　（版 `a152c8d5d9`）
 
-### BP-061　下書き（出典の照合前）
+### BP-061　出典照合済み・監修待ち
 
 > 内視鏡的乳頭括約筋切開術（EST）やバルーン拡張術は乳頭機能を損なう可能性があるのに対し、腹腔鏡下総胆管探査は乳頭機能を保つため、とくに若年者で適切な選択肢と考えられている。
 
 - 条件：region: 日本／guideline: JSGE 胆石症GL 2021
 - よくある誤解：総胆管結石の治療は内視鏡治療以外に選択肢がない
 - 不確実性：GLのコラムの記述で、推奨文ではない
-- 出典：Fujita N, et al. Evidence-based clinical practice guidelines for cholelithiasis 2021. J Gastroenterol 2023;58:801-833　[DOI 10.1007/s00535-023-02014-6](https://doi.org/10.1007/s00535-023-02014-6)（区分 OPEN）
+- 出典：Fujita N, et al. Evidence-based clinical practice guidelines for cholelithiasis 2021. J Gastroenterol 2023;58:801-833　[DOI 10.1007/s00535-023-02014-6](https://doi.org/10.1007/s00535-023-02014-6)　[PMID 37452855](https://pubmed.ncbi.nlm.nih.gov/37452855/)（区分 OPEN）
 - 出題基準：医学各論 Ⅵ-7-D-①（胆石症、a）　コアカリ：PS-02-08-05 (id: JkxnuRY)；TBL-01-00-299 (id: Jlvnl5M)；TBL-02-07-033 (id: JlAKplQ)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BP-061&card_id=BP-061&version=ecccff2a48)　（版 `ecccff2a48`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BP-061&card_id=BP-061&version=e21173bc26)　（版 `e21173bc26`）
 
-**[ここまでの 9 件（BP-053〜BP-061）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20BP-053%E3%80%9CBP-061&cards=BP-053%2027404cc711%0ABP-054%2000f0571a4b%0ABP-055%20c9d65b8085%0ABP-056%20d06fd43e01%0ABP-057%20dea1e2b89f%0ABP-058%2071164adadb%0ABP-059%2006088340b4%0ABP-060%20ef2b848cfd%0ABP-061%20ecccff2a48)**
+**[ここまでの 9 件（BP-053〜BP-061）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20BP-053%E3%80%9CBP-061&cards=BP-053%2036156b96b3%0ABP-054%20ec0e15c31d%0ABP-055%20486e08ca05%0ABP-056%20a6f0fb6af1%0ABP-057%2075468cf023%0ABP-058%207892d4e0ad%0ABP-059%20904bc567e5%0ABP-060%20a152c8d5d9%0ABP-061%20e21173bc26)**
 
 ---
 
 ## 膵・胆管合流異常症
 
-### BP-069　下書き（出典の照合前）
+### BP-069　出典照合済み・監修待ち
 
 > 膵・胆管合流異常症は、膵管と胆管が十二指腸壁外で合流し共通管が長くなる先天異常で、膵液の胆道への逆流が持続する。診断は、ERCP や MRCP などでの合流形態の描出による。
 
@@ -808,7 +808,7 @@
 - 出題基準：医学各論 Ⅵ-7-A-①（膵・胆管合流異常症、c）　コアカリ：PS-02-08-05 (id: JkxnuRY)；TBL-01-00-304 (id: Jlvnl5s)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BP-069&card_id=BP-069&version=40e244af61)　（版 `40e244af61`）
 
-### BP-070　下書き（出典の照合前）
+### BP-070　出典照合済み・監修待ち
 
 > 膵・胆管合流異常症は胆道癌の高リスク病態で、予防的手術が原則である。胆管拡張型では胆囊摘出と肝外胆管切除・分流手術、胆管非拡張型では予防的胆囊摘出が推奨される（いずれも推奨グレード1）。発癌部位は、胆管拡張型では胆管と胆囊の双方、胆管非拡張型では主に胆囊である。
 
@@ -824,7 +824,7 @@
 
 ## 胆囊ポリープ
 
-### BP-071　下書き（出典の照合前）
+### BP-071　出典照合済み・監修待ち
 
 > 胆囊ポリープの初期評価は腹部超音波検査である。大半はコレステロールポリープなどの偽ポリープで、悪性化しない。
 
@@ -834,7 +834,7 @@
 - 出題基準：医学各論 Ⅵ-7-C-①（胆囊ポリープ、a）　コアカリ：PS-02-08-05 (id: JkxnuRY)；PS-03-04-14 (id: JkxnuYE)；TBL-01-00-302 (id: Jlvnl5g)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BP-071&card_id=BP-071&version=2c75ee9bce)　（版 `2c75ee9bce`）
 
-### BP-072　下書き（出典の照合前）
+### BP-072　出典照合済み・監修待ち
 
 > 胆囊ポリープは、径10mm以上で胆囊摘出を推奨する。6〜9mmでも、悪性リスク因子（60歳超、原発性硬化性胆管炎の既往、アジア人、無茎性、限局性壁肥厚4mm超）があれば胆囊摘出を推奨する。
 
@@ -844,7 +844,7 @@
 - 出題基準：医学各論 Ⅵ-7-C-①（胆囊ポリープ、a）　コアカリ：PS-02-08-05 (id: JkxnuRY)；PS-03-04-14 (id: JkxnuYE)；TBL-01-00-302 (id: Jlvnl5g)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BP-072&card_id=BP-072&version=61a749f71a)　（版 `61a749f71a`）
 
-### BP-073　下書き（出典の照合前）
+### BP-073　出典照合済み・監修待ち
 
 > 悪性リスク因子のない6〜9mmの胆囊ポリープは、超音波検査で6か月後、1年後、2年後にフォローし、増大がなければフォローを終了する。悪性リスク因子のない5mm以下のポリープはフォロー不要である。
 
@@ -860,7 +860,7 @@
 
 ## 胆囊腺筋腫症
 
-### BP-074　下書き（出典の照合前）
+### BP-074　出典照合済み・監修待ち
 
 > 胆囊腺筋腫症は、粘膜の壁内陥入（Rokitansky-Aschoff洞）を伴う胆囊壁の過形成性変化による良性病変である。超音波でのcomet-tail artifact、MRI や MRCP でのpearl-necklace sign が特徴的所見で、胆囊癌との鑑別が要点である。
 
@@ -870,7 +870,7 @@
 - 出題基準：医学各論 Ⅵ-7-C-③（胆囊腺筋腫症、b）　コアカリ：PS-02-08-05 (id: JkxnuRY)；PS-03-04-14 (id: JkxnuYE)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BP-074&card_id=BP-074&version=1890bddd2a)　（版 `1890bddd2a`）
 
-### BP-075　下書き（出典の照合前）
+### BP-075　出典照合済み・監修待ち
 
 > 胆囊腺筋腫症には普遍的に受け入れられたガイドラインはなく、無症状で診断が確実な例では経過観察が原則である。胆囊摘出は有症状例、または画像で悪性を否定できない場合に限られ、分節型やびまん型では手術が検討される。
 
@@ -886,7 +886,7 @@
 
 ## 肝内胆管癌
 
-### BP-076　下書き（出典の照合前）
+### BP-076　出典照合済み・監修待ち
 
 > 肝内胆管癌を含む胆道癌の診断では、非外科的治療の前にコア生検で病理診断を得ることが勧められ、進行例では全身療法の適応となる患者に分子プロファイリングが推奨される。腫瘍マーカーCA19-9の高値は予後不良と関連し、治療効果の評価に利用できる。根治を目指す治療はリンパ節郭清を含む外科切除のみであり、切除後はS-1またはカペシタビンによる補助化学療法が検討される。手術ができない肝限局の小さい腫瘍（3 cm以下）ではアブレーションが選択肢となる。進行例の一次治療は、ゲムシタビンとシスプラチンにデュルバルマブまたはペムブロリズマブを併用する治療が標準とされる。
 

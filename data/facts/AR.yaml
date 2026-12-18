@@ -19,6 +19,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-06-05 (id: JkxnuQw)；TBL-01-00-166 (id: Jlvnlsg)'
@@ -27,12 +33,15 @@
     created: '2026-10-25'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-25'
     by: claude-code
     change: 取り込み：raw/08_cv_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AR-002
   domain: AR
   subdomain: 心房細動
@@ -54,6 +63,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 健診受診者に基づく推計で、受診しない高齢者や発作性の見逃しを含まない可能性がある。
   curriculum:
     core_curriculum: 'PS-02-06-05 (id: JkxnuQw)；TBL-01-00-166 (id: Jlvnlsg)'
@@ -62,12 +77,15 @@
     created: '2026-10-25'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-25'
     by: claude-code
     change: 取り込み：raw/08_cv_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AR-003
   domain: AR
   subdomain: 心房細動
@@ -89,6 +107,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 発生率は抗血栓薬を使っていない高齢者集団の値で、現在の日本の患者にそのまま当てはまるとは限らない。
   curriculum:
     core_curriculum: 'PS-02-06-05 (id: JkxnuQw)；TBL-01-00-166 (id: Jlvnlsg)'
@@ -97,12 +121,15 @@
     created: '2026-10-25'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-25'
     by: claude-code
     change: 取り込み：raw/08_cv_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AR-004
   domain: AR
   subdomain: 心房細動
@@ -124,6 +151,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-06-05 (id: JkxnuQw)；TBL-01-00-166 (id: Jlvnlsg)'
@@ -132,12 +165,15 @@
     created: '2026-10-25'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-25'
     by: claude-code
     change: 取り込み：raw/08_cv_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AR-005
   domain: AR
   subdomain: 心房細動
@@ -159,6 +195,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-06-05 (id: JkxnuQw)；TBL-01-00-166 (id: Jlvnlsg)'
@@ -167,12 +209,15 @@
     created: '2026-10-25'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-25'
     by: claude-code
     change: 取り込み：raw/08_cv_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AR-006
   domain: AR
   subdomain: 心房細動
@@ -194,6 +239,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 予測能（C統計量）はいずれのスコアも中等度であった。
   curriculum:
     core_curriculum: 'PS-02-06-05 (id: JkxnuQw)；TBL-01-00-166 (id: Jlvnlsg)'
@@ -202,12 +253,15 @@
     created: '2026-10-25'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-25'
     by: claude-code
     change: 取り込み：raw/08_cv_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AR-007
   domain: AR
   subdomain: 心房細動
@@ -229,6 +283,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 各項目の詳しい定義は抄録に記載がない。
   curriculum:
     core_curriculum: 'PS-02-06-05 (id: JkxnuQw)；TBL-01-00-166 (id: Jlvnlsg)'
@@ -237,12 +297,15 @@
     created: '2026-10-25'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-25'
     by: claude-code
     change: 取り込み：raw/08_cv_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AR-008
   domain: AR
   subdomain: 心房細動
@@ -264,6 +327,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-06-04 (id: JkxnuQs)；TBL-01-00-166 (id: Jlvnlsg)'
@@ -272,12 +341,15 @@
     created: '2026-10-25'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-25'
     by: claude-code
     change: 取り込み：raw/08_cv_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AR-009
   domain: AR
   subdomain: 心房細動
@@ -299,6 +371,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 用量は2020年版の表による。その後の添付文書改訂は本出典では確認していない。
   curriculum:
     core_curriculum: 'PS-02-06-04 (id: JkxnuQs)；TBL-01-00-166 (id: Jlvnlsg)'
@@ -307,12 +385,15 @@
     created: '2026-10-25'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-25'
     by: claude-code
     change: 取り込み：raw/08_cv_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AR-010
   domain: AR
   subdomain: 心房細動
@@ -333,6 +414,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-06-04 (id: JkxnuQs)；TBL-01-00-166 (id: Jlvnlsg)'
@@ -341,12 +428,15 @@
     created: '2026-10-25'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-25'
     by: claude-code
     change: 取り込み：raw/08_cv_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AR-011
   domain: AR
   subdomain: 心房細動
@@ -368,6 +458,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（GOV_US、作り手の調査バッチ52 2026-11-13）：ClinicalTrials.gov 結果レコード NCT02801669（Study of DU-176b Aged 80 Years or Older、ELDERCARE-AF）（GOV_US、新規 SRC 候補、API で取得）（GOV_US、https://clinicaltrials.gov/study/NCT02801669、新規 SRC 候補）。裏づける部分：登録レコードの結果セクションに、主要アウトカム（脳卒中と全身性塞栓症の複合）の発症数がエドキサバン15 mg 1日1回群15例・プラセボ群44例と掲載され、解析のハザード比も0.339（95%信頼区間0.188〜0.608）と掲載される。大出血の発症数も20例対11例と掲載され、カードの主張の核（脳卒中・全身性塞栓症の減少と、大出血に有意差がないこと）が登録レコードで裏づけられる。数値の照合：ハザード比0.339はカードの0.34と一致する。発症数15例対44例と大出血20例対11例は、カードの年率換算値（脳卒中・全身性塞栓症は年2.3%対6.7%、大出血は年3.3%対1.8%）と方向が一致するが、年率そのものはレコードに掲載がない。消化管出血がエドキサバン群で多かったという要素は、レコードの内訳では直接には裏づけていない。留保：候補は出典マスター未登録のため新規 SRC 登録候補。カードの uncertainty（エドキサバン15 mg の国内承認の条件は未確認）は解消可能で、フラグに挙げた
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.nejmgroup.org/legal/terms-of-use.htm
+      notes: null
   uncertainty: エドキサバン15 mgの国内承認の条件は本出典では確認していない。
   curriculum:
     core_curriculum: 'PS-02-06-04 (id: JkxnuQs)；TBL-01-00-166 (id: Jlvnlsg)'
@@ -376,7 +472,7 @@
     created: '2026-10-25'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-25'
@@ -385,6 +481,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（GOV_US、作り手の調査バッチ52 2026-11-13）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AR-012
   domain: AR
   subdomain: 心房細動
@@ -406,6 +505,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 「超高齢」「出血リスクが高い」の定義は表の注に記載があるが、本カードでは扱っていない。
   curriculum:
     core_curriculum: 'PS-02-06-04 (id: JkxnuQs)；TBL-01-00-166 (id: Jlvnlsg)'
@@ -414,12 +519,15 @@
     created: '2026-10-25'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-25'
     by: claude-code
     change: 取り込み：raw/08_cv_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AR-013
   domain: AR
   subdomain: 心房細動
@@ -441,6 +549,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-06-04 (id: JkxnuQs)；TBL-01-00-166 (id: Jlvnlsg)'
@@ -449,12 +563,15 @@
     created: '2026-10-25'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-25'
     by: claude-code
     change: 取り込み：raw/08_cv_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AR-014
   domain: AR
   subdomain: 心房細動
@@ -476,6 +593,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-06-04 (id: JkxnuQs)；TBL-01-00-166 (id: Jlvnlsg)'
@@ -484,12 +607,15 @@
     created: '2026-10-25'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-25'
     by: claude-code
     change: 取り込み：raw/08_cv_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AR-015
   domain: AR
   subdomain: 心房細動
@@ -511,6 +637,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.nejmgroup.org/legal/terms-of-use.htm
+      notes: null
   uncertainty: リズムコントロール関連の重篤な有害事象は早期治療群で多かった（4.9%対1.4%）。
   curriculum:
     core_curriculum: 'PS-02-06-04 (id: JkxnuQs)；TBL-01-00-166 (id: Jlvnlsg)'
@@ -519,12 +651,15 @@
     created: '2026-10-25'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-25'
     by: claude-code
     change: 取り込み：raw/08_cv_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AR-016
   domain: AR
   subdomain: 心房細動
@@ -546,6 +681,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-06-04 (id: JkxnuQs)；TBL-01-00-166 (id: Jlvnlsg)'
@@ -554,12 +695,15 @@
     created: '2026-10-25'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-25'
     by: claude-code
     change: 取り込み：raw/08_cv_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AR-017
   domain: AR
   subdomain: 心房細動
@@ -581,6 +725,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-06-04 (id: JkxnuQs)；TBL-01-00-166 (id: Jlvnlsg)；TBL-02-05-032 (id: JlAKpgM)'
@@ -589,12 +739,15 @@
     created: '2026-10-25'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-25'
     by: claude-code
     change: 取り込み：raw/08_cv_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AR-018
   domain: AR
   subdomain: 心房細動
@@ -616,6 +769,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-06-04 (id: JkxnuQs)；TBL-01-00-166 (id: Jlvnlsg)；TBL-02-05-032 (id: JlAKpgM)'
@@ -624,12 +783,15 @@
     created: '2026-10-25'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-25'
     by: claude-code
     change: 取り込み：raw/08_cv_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AR-019
   domain: AR
   subdomain: 心房細動
@@ -651,6 +813,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.nejmgroup.org/legal/terms-of-use.htm
+      notes: null
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-06-04 (id: JkxnuQs)；TBL-01-00-166 (id: Jlvnlsg)；TBL-01-00-159 (id: Jlvnlr4)；TBL-02-05-032 (id: JlAKpgM)'
@@ -659,12 +827,15 @@
     created: '2026-10-25'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-25'
     by: claude-code
     change: 取り込み：raw/08_cv_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AR-020
   domain: AR
   subdomain: 心房粗動
@@ -686,6 +857,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-06-04 (id: JkxnuQs)；TBL-01-00-167 (id: Jlvnlso)；TBL-02-05-032 (id: JlAKpgM)'
@@ -694,12 +871,15 @@
     created: '2026-10-25'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-25'
     by: claude-code
     change: 取り込み：raw/08_cv_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AR-021
   domain: AR
   subdomain: 発作性上室頻拍
@@ -721,6 +901,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-06-04 (id: JkxnuQs)；TBL-01-00-168 (id: Jlvnlsw)'
@@ -729,12 +915,15 @@
     created: '2026-10-25'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-25'
     by: claude-code
     change: 取り込み：raw/08_cv_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AR-022
   domain: AR
   subdomain: WPW症候群
@@ -756,6 +945,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-06-04 (id: JkxnuQs)；TBL-01-00-173 (id: JlvnltU)；TBL-02-05-032 (id: JlAKpgM)'
@@ -764,12 +959,15 @@
     created: '2026-10-25'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-25'
     by: claude-code
     change: 取り込み：raw/08_cv_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AR-023
   domain: AR
   subdomain: WPW症候群
@@ -791,6 +989,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-06-04 (id: JkxnuQs)；TBL-01-00-173 (id: JlvnltU)'
@@ -799,12 +1003,15 @@
     created: '2026-10-25'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-25'
     by: claude-code
     change: 取り込み：raw/08_cv_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AR-024
   domain: AR
   subdomain: 心室期外収縮
@@ -826,6 +1033,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-06-04 (id: JkxnuQs)；TBL-01-00-172 (id: JlvnltI)'
@@ -834,12 +1047,15 @@
     created: '2026-10-25'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-25'
     by: claude-code
     change: 取り込み：raw/08_cv_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AR-025
   domain: AR
   subdomain: 心室期外収縮
@@ -861,6 +1077,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-06-04 (id: JkxnuQs)；TBL-01-00-172 (id: JlvnltI)；TBL-01-00-163 (id: JlvnlsQ)'
@@ -869,12 +1091,15 @@
     created: '2026-10-25'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-25'
     by: claude-code
     change: 取り込み：raw/08_cv_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AR-026
   domain: AR
   subdomain: 心室頻拍
@@ -896,6 +1121,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-06-04 (id: JkxnuQs)；TBL-01-00-169 (id: Jlvnls0)；TBL-02-05-032 (id: JlAKpgM)'
@@ -904,12 +1135,15 @@
     created: '2026-10-25'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-25'
     by: claude-code
     change: 取り込み：raw/08_cv_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AR-027
   domain: AR
   subdomain: 心室細動
@@ -931,6 +1165,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-06-04 (id: JkxnuQs)；TBL-01-00-171 (id: JlvnltA)；TBL-02-05-032 (id: JlAKpgM)'
@@ -939,12 +1179,15 @@
     created: '2026-10-25'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-25'
     by: claude-code
     change: 取り込み：raw/08_cv_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AR-028
   domain: AR
   subdomain: 致死性不整脈
@@ -966,6 +1209,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-06-04 (id: JkxnuQs)；TBL-01-00-171 (id: JlvnltA)；TBL-02-05-032 (id: JlAKpgM)'
@@ -974,12 +1223,15 @@
     created: '2026-10-25'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-25'
     by: claude-code
     change: 取り込み：raw/08_cv_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AR-029
   domain: AR
   subdomain: 致死性不整脈
@@ -1001,6 +1253,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-06-04 (id: JkxnuQs)；TBL-01-00-163 (id: JlvnlsQ)；TBL-02-05-032 (id: JlAKpgM)'
@@ -1009,12 +1267,15 @@
     created: '2026-10-25'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-25'
     by: claude-code
     change: 取り込み：raw/08_cv_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AR-030
   domain: AR
   subdomain: 洞不全症候群
@@ -1036,6 +1297,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: 無症状の洞房ブロック・洞停止はクラスIIb、レベルCとされている。
   curriculum:
     core_curriculum: 'PS-02-06-04 (id: JkxnuQs)；TBL-01-00-164 (id: JlvnlsU)；TBL-02-05-032 (id: JlAKpgM)'
@@ -1044,12 +1311,15 @@
     created: '2026-10-25'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-25'
     by: claude-code
     change: 取り込み：raw/08_cv_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AR-031
   domain: AR
   subdomain: 房室ブロック
@@ -1071,6 +1341,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-06-04 (id: JkxnuQs)；TBL-01-00-165 (id: Jlvnlsc)；TBL-02-05-032 (id: JlAKpgM)'
@@ -1079,12 +1355,15 @@
     created: '2026-10-25'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-25'
     by: claude-code
     change: 取り込み：raw/08_cv_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AR-032
   domain: AR
   subdomain: QT延長症候群
@@ -1106,6 +1385,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（OPEN、作り手の調査バッチ52 2026-11-13）：Wilde AAM, Amin AS, Postema PG. Diagnosis, management and therapeutic strategies for congenital long QT syndrome. Heart. 2022;108:332-338（CC BY、PMID 34039680、DOI 10.1136/heartjnl-2020-318259、PMC8862104、新規 SRC 候補）。裏づける部分：候補（CC BY の総説）の全文に、Schwartz スコア（LQTS のリスクスコア）が3.5点以上で LQTS の高確率（確定診断の枠組み）となること、病的変異を持つ人はスコアとは独立に現行の診断基準を満たすことが明記され、カードの診断経路のうち2つ（スコア3.5点以上、明らかな病的変異）が裏づけられる。数値の照合：スコアの閾値3.5点はカードと一致する。繰り返し記録した12誘導心電図で QTc 500 ms 以上という単独の診断経路と、原因不明の失神があり QTc 480〜499 ms の場合にも診断できるという経路は、候補の本文に明示がなく、その2要素を留保する。留保：候補は出典マスター未登録のため新規 SRC 登録候補。カードの基準は 2013 年の HRS/EHRA/APHRS 専門家合意に基づき、ESC 2022 の基準（閾値が異なる）との世代差はフラグに挙げた
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-06-03 (id: JkxnuQo)；TBL-01-00-170 (id: Jlvnls8)；TBL-02-05-026 (id: JlAKpf0)'
@@ -1114,7 +1399,7 @@
     created: '2026-10-25'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-25'
@@ -1123,6 +1408,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（OPEN、作り手の調査バッチ52 2026-11-13）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AR-033
   domain: AR
   subdomain: QT延長症候群
@@ -1144,6 +1432,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-06-05 (id: JkxnuQw)；TBL-01-00-170 (id: Jlvnls8)；TBL-02-05-026 (id: JlAKpf0)'
@@ -1152,12 +1446,15 @@
     created: '2026-10-25'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-25'
     by: claude-code
     change: 取り込み：raw/08_cv_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AR-034
   domain: AR
   subdomain: Brugada症候群
@@ -1179,6 +1476,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-06-03 (id: JkxnuQo)；TBL-01-00-174 (id: Jlvnltc)；TBL-02-05-026 (id: JlAKpf0)'
@@ -1187,12 +1490,15 @@
     created: '2026-10-25'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-25'
     by: claude-code
     change: 取り込み：raw/08_cv_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AR-035
   domain: AR
   subdomain: Brugada症候群
@@ -1214,6 +1520,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（OPEN、作り手の調査バッチ52 2026-11-13）：McBenedict B, Alphonse B, Devan JN, Singh G, Goh KS, Yau RCC, Elamin S, Jamched V, Abraham AA, Valentim G, Lima Pessôa B, Hauwanga WN. Advances and Challenges in the Management of Brugada Syndrome: A Comprehensive Review. Cureus. 2024;16:e61837（CC BY、PMID 38975383、DOI 10.7759/cureus.61837、PMC11227351、新規 SRC 候補）。裏づける部分：候補（CC BY の総説）の全文に、植込み型除細動器が Brugada 症候群の高リスク患者に対する主要な介入であり、とくに蘇生された心停止の患者と、不整脈性の失神が示唆される病歴を持つ患者で重要であることが明記され、カードの推奨の2層の構造（心停止からの蘇生歴がある患者への推奨と、不整脈性の失神を伴う場合への考慮）の方向が裏づけられる。数値の照合：—。留保：推奨のクラスとレベルの表記（クラスI・レベルB、IIa・レベルC）、心室頻拍・心室細動の記録という要素、夜間の苦悶様呼吸は候補に明示がなく、その部分を留保して B とした。候補は出典マスター未登録のため新規 SRC 登録候補'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-06-04 (id: JkxnuQs)；TBL-01-00-174 (id: Jlvnltc)；TBL-02-05-032 (id: JlAKpgM)'
@@ -1222,7 +1534,7 @@
     created: '2026-10-25'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-25'
@@ -1231,6 +1543,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（OPEN、作り手の調査バッチ52 2026-11-13）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AR-036
   domain: AR
   subdomain: 上室期外収縮
@@ -1252,6 +1567,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 観察研究による関連であり、因果関係を示すものではない。「過度の上室性期外収縮活動」の定義は本研究独自の基準である。
   curriculum:
     kokushi: 医学各論 Ⅴ-1-A-①（上室期外収縮、a）
@@ -1260,12 +1581,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/60_supp_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AR-037
   domain: AR
   subdomain: 上室期外収縮
@@ -1287,6 +1611,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（OPEN、作り手の調査バッチ52 2026-11-13）：Guichard JB, Guasch E, Roche F, Da Costa A, Mont L. Premature atrial contractions: A predictor of atrial fibrillation and a relevant marker of atrial cardiomyopathy. Front Physiol. 2022;13:971691（CC BY、PMID 36353376、DOI 10.3389/fphys.2022.971691、PMC9638131、新規 SRC 候補）。裏づける部分：候補（CC BY の総説）の全文に、心房期外収縮の発生に関連する危険因子として加齢が挙げられ、期外収縮の負荷の増加は長く良性の現象とみなされてきたが、心房細動の発症をはじめとする転帰との関連を示す強い証拠があることが明記され、カードの「加齢とともに増加する」「将来の心房細動発症との関連に注意すべきだ」の2要素が裏づけられる。数値の照合：—。留保：「頻発しても血行動態の破綻は来さない」という要素は候補に明示がなく、その部分を留保して B とした。候補は出典マスター未登録のため新規 SRC 登録候補。主出典（SRC-4379）自体のライセンス確認は区分の節に記録した'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: 本ガイドラインは診断とリスク評価を扱う版であり、心房期外収縮の記述は運動耐容能に関する節（9.3）で確認した。英語版（J Arrhythm誌版）を出典とし、Circulation Journal誌版（DOI 10.1253/circj.CJ-22-0827）と二重掲載の関係にある。
   curriculum:
     kokushi: 医学各論 Ⅴ-1-A-①（上室期外収縮、a）
@@ -1295,7 +1625,7 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
@@ -1304,6 +1634,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（OPEN、作り手の調査バッチ52 2026-11-13）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AR-038
   domain: AR
   subdomain: 発作性上室頻拍
@@ -1325,6 +1658,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 出典は JCS/JHRS 2020 不整脈薬物治療ガイドライン第IV章で、推奨のクラスとレベルは同ガイドラインの表16から読み取った。薬剤の国内承認：ベラパミル（経口）は頻脈性不整脈（発作性上室性頻拍を含む）に適応がある。ジルチアゼムは注射剤に頻脈性不整脈の適応があり、経口剤の適応は狭心症・本態性高血圧症である。β遮断薬の不整脈への適応は薬剤ごとに異なる。発作停止法は既存カード AR-021、WPW 症候群側のアブレーションは AR-022・AR-023 が担う。
   curriculum:
     kokushi: 医学各論 Ⅴ-1-A-②（発作性上室頻拍、a）
@@ -1333,12 +1672,15 @@
     created: '2026-11-01'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-01'
     by: claude-code
     change: 取り込み：raw/67_brushup_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AR-039
   domain: AR
   subdomain: 心房粗動
@@ -1360,6 +1702,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 出典は JCS/JHRS 2020 不整脈薬物治療ガイドライン第VI章2節で、心房拍数の範囲と粗動波の所見は病態生理の記述、推奨のクラスとレベルは表54から読み取った。薬剤の国内承認：ジルチアゼム注射剤とベラパミルには頻脈性不整脈の適応がある。抗凝固薬（ワルファリン、直接経口抗凝固薬）の国内の効能・効果は心房細動における血栓塞栓症の抑制であり、心房粗動に対する抗凝固は心房細動に準じた位置づけである。典型的心房粗動へのアブレーション推奨は既存カード AR-020 が担う。
   curriculum:
     kokushi: 医学各論 Ⅴ-1-A-④（心房粗動、a）
@@ -1368,12 +1716,15 @@
     created: '2026-11-01'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-01'
     by: claude-code
     change: 取り込み：raw/67_brushup_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AR-040
   domain: AR
   subdomain: 心室頻拍
@@ -1395,6 +1746,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 出典は JCS/JHRS 2020 不整脈薬物治療ガイドライン第VII章。治療（直流通電・ICD・アブレーション・静注薬）は既存カード AR-026 が担う。「ベラパミル感受性」は機序に基づく呼称であり、本カードはベラパミルの投与法を主張しない。ベラパミルの国内承認の効能・効果は頻脈性不整脈（心房細動・粗動、発作性上室性頻拍）等で、心室頻拍は適応に含まれない。
   curriculum:
     kokushi: 医学各論 Ⅴ-1-B-②（心室頻拍、a）
@@ -1403,12 +1760,15 @@
     created: '2026-11-01'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-01'
     by: claude-code
     change: 取り込み：raw/67_brushup_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AR-041
   domain: AR
   subdomain: 洞不全症候群
@@ -1430,6 +1790,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: 分類の数値基準はガイドライン本文と図で確認した（洞徐脈の閾値は図では50/分未満、本文では50/分以下の持続と表記される）。英語版（J Arrhythm 誌版）を出典とし、Circulation Journal 誌版（DOI 10.1253/circj.CJ-22-0827）と二重掲載の関係にある。ペースメーカーの適応そのものは既存の AR-030 が担い、本カードは分類と診断の枠組みに限る。原因として挙げた薬剤は分類上の総称で、個別の薬剤名は含まない。
   curriculum:
     kokushi: 医学各論 Ⅴ-1-C-①（洞不全症候群、a）
@@ -1438,12 +1804,15 @@
     created: '2026-11-01'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-01'
     by: claude-code
     change: 取り込み：raw/67_brushup_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AR-042
   domain: AR
   subdomain: 房室ブロック
@@ -1465,6 +1834,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: ガイドライン英語版の本文にはブロック部位に関する訳語の不統一がみられる箇所があり、アトロピンへの反応に関する記述は本カードに含めなかった。部位診断の記述は同ガイドラインの検査手順（運動負荷心電図・心臓電気生理検査）の論理に沿って標準的な表現に整えた。ペースメーカーの適応は既存の AR-031 が担い、本カードは分類・心電図所見・部位診断に限る。
   curriculum:
     kokushi: 医学各論 Ⅴ-1-C-②（房室ブロック、a）
@@ -1473,9 +1848,12 @@
     created: '2026-11-01'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-01'
     by: claude-code
     change: 取り込み：raw/67_brushup_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）

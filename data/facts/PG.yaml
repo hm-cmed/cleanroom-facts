@@ -19,6 +19,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 内容は学会公式のパブリックコメント原案（2025-06-20）の CQ201 で確認した範囲であり、2026年版の刊行版本文での再照合は未了（書籍の ISBN・奥付も未確認）。制吐薬（ドパミン拮抗薬、H1受容体拮抗薬、5-HT3受容体拮抗薬など）は国内では保険適用になっていないものが多く、適応外使用となる（CQ201 解説）。ドキシラミンは国内未発売で、海外の第一選択（ビタミンB6とドキシラミンの併用）は国内ではそのまま実施できない
   curriculum:
     kokushi: 医学各論 Ⅰ-1-A-①（妊娠悪阻、a）
@@ -54,6 +60,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: 英国のガイドライン（2024年版）の推奨。国内の産科編2026原案（CQ201）では尿中ケトン体強陽性の持続が輸液開始の目安の一つに挙がっており、尿ケトンの扱いは国内と異なる。オンダンセトロンの国内の効能・効果に妊娠悪阻は含まれない（適応外使用。添付文書の逐語照合は未実施）
   curriculum:
     kokushi: 医学各論 Ⅰ-1-A-①（妊娠悪阻、a）
@@ -62,12 +74,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/46_pn_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PG-003
   domain: PG
   subdomain: 異所性妊娠
@@ -89,6 +104,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 内容はパブリックコメント原案の CQ203 で確認した範囲で、刊行版本文は未照合。メトトレキサート療法は諸外国では異所性妊娠の薬物療法の第一選択とされているが、日本では異所性妊娠への適応外使用である（CQ203 解説に明記。国内未承認の用法）
   curriculum:
     kokushi: 医学各論 Ⅰ-1-A-②（異所性妊娠、a）
@@ -124,6 +145,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 米国のガイドライン（2018年刊、reaffirmed 2025、INTERIM UPDATE あり）。日本ではメトトレキサートの異所性妊娠への使用は適応外である
   curriculum:
     kokushi: 医学各論 Ⅰ-1-A-②（異所性妊娠、a）
@@ -132,12 +159,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/46_pn_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PG-005
   domain: PG
   subdomain: 流産、切迫流産
@@ -159,6 +189,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 内容はパブリックコメント原案の CQ202・CQ206 で確認した範囲で、刊行版本文は未照合。胎嚢平均径25mmの基準は CQ202 解説が引用する SRU の基準（Doubilet ら、2013）による。国内で承認されたミフェプリストン／ミソプロストール合剤（メフィーゴパック）の効能は人工妊娠中絶（妊娠63日以下）のみで、流産の管理は承認の範囲外である
   curriculum:
     kokushi: 医学各論 Ⅰ-1-A-③（流産、切迫流産、a）
@@ -194,6 +230,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.nejmgroup.org/legal/terms-of-use.htm
+      notes: null
   uncertainty: 米国の無作為化試験（300例）。日本では流産（稽留流産・不全流産）へのミフェプリストン／ミソプロストールの使用は認められていない（国内の承認は人工妊娠中絶のみ）
   curriculum:
     kokushi: 医学各論 Ⅰ-1-A-③（流産、切迫流産、a）
@@ -202,12 +244,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/46_pn_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PG-007
   domain: PG
   subdomain: 胞状奇胎
@@ -229,6 +274,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 国内の管理方式は絨毛性疾患取扱い規約第3版（2011、金原出版）に準じた運用で、内容は CQ207 のパブリックコメント原案で確認した（刊行版本文は未照合）。規約第3版の奥付・ISBN は未確認
   curriculum:
     kokushi: 医学各論 Ⅰ-1-A-④（胞状奇胎、b）
@@ -264,6 +315,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: CQ301 は頸管無力症など流早産ハイリスク妊婦の抽出と対応を扱う CQ で、内容はパブリックコメント原案で確認した（刊行版本文は未照合）。早産予防目的の腟プロゲステロンは国内では保険適用がない
   curriculum:
     kokushi: 医学各論 Ⅰ-1-A-⑤（頸管無力症、b）
@@ -299,6 +356,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: null
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）／PubMed に DOI の登録なし（PMID なし）
   uncertainty: 2018年の日本の新定義・分類（日本妊娠高血圧学会の声明）の全文で確認した。子癇は2018年の改定で大分類から外された。国内の診療指針は『妊娠高血圧症候群の診療指針 2021』が現行で、第4版が準備中とされる。ライセンス表示を確認できなかったため source_class は UNKNOWN とした
   curriculum:
     kokushi: 医学各論 Ⅰ-1-B-①（妊娠高血圧症候群、子癇、HELLP症候群、加重型妊娠高血圧腎症、a）
@@ -307,7 +370,7 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
@@ -316,6 +379,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-3165 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PG-010
   domain: PG
   subdomain: 妊娠高血圧症候群、子癇、HELLP症候群、加重型妊娠高血圧腎症
@@ -337,6 +403,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 国内では硫酸マグネシウム水和物・ブドウ糖製剤（マグセント注ほか）が「重症妊娠高血圧症候群における子癇の発症抑制及び治療」の効能・効果で承認され、保険適用がある（PMDA の資料で確認）。国内の用法は初回量4gを20分以上かけて静脈内投与し、毎時1gから持続投与（最大毎時2g）
   curriculum:
     kokushi: 医学各論 Ⅰ-1-B-①（妊娠高血圧症候群、子癇、HELLP症候群、加重型妊娠高血圧腎症、a）
@@ -345,12 +417,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/46_pn_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PG-011
   domain: PG
   subdomain: 妊娠高血圧症候群、子癇、HELLP症候群、加重型妊娠高血圧腎症
@@ -372,6 +447,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.springer.com/tdm
+      notes: null
   uncertainty: 診断基準の数値は出典の PMC 全文の表（Table 1）と本文から読み取り。2009年の総説であり、診断の骨格として用いた。重症所見の扱いなどは新しいガイドラインで補う必要がある
   curriculum:
     kokushi: 医学各論 Ⅰ-1-B-①（妊娠高血圧症候群、子癇、HELLP症候群、加重型妊娠高血圧腎症、a）
@@ -407,6 +488,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: コクランレビュー（27試験、女性11,272例・新生児11,925例）の抄録で数値を確認した。出典のライセンス表示を確認できなかったため source_class は UNKNOWN とした。出生前ステロイドの国内承認：ベタメタゾン（リンデロン注）は「早産が予期される場合における、母体投与による胎児肺成熟を介した新生児呼吸窮迫症候群の発症抑制」の効能・効果で2009年11月に国内承認されており、保険適用がある（厚生労働省の適正使用協力依頼通知で確認）
   curriculum:
     kokushi: 医学各論 Ⅰ-1-B-②（早産、切迫早産、a）
@@ -415,7 +502,7 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
@@ -427,6 +514,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-3168 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PG-013
   domain: PG
   subdomain: 早産、切迫早産
@@ -448,6 +538,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 個人データメタ解析（5試験、974例）。日本では早産予防目的の腟プロゲステロンは保険適用がなく、使用は困難とされる（適応外）。頸管長25mmという閾値は国際的な研究の基準であり、日本の切迫早産の臨床診断（規則的子宮収縮・頸管の変化など）の基準ではない
   curriculum:
     kokushi: 医学各論 Ⅰ-1-B-②（早産、切迫早産、a）
@@ -456,12 +552,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/46_pn_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PG-014
   domain: PG
   subdomain: 早産、切迫早産
@@ -483,6 +582,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 米国の無作為化試験（2,241例、硫酸マグネシウム6gボーラス後に2g/時で持続投与）。日本では硫酸マグネシウムに胎児神経保護の効能は承認されておらず、この目的の投与は適応外となる。国内承認の効能は切迫早産における子宮収縮の抑制と、重症妊娠高血圧症候群における子癇の発症抑制・治療
   curriculum:
     kokushi: 医学各論 Ⅰ-1-B-②（早産、切迫早産、a）
@@ -491,12 +596,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/46_pn_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PG-015
   domain: PG
   subdomain: 常位胎盤早期剝離
@@ -518,6 +626,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 常位胎盤早期剝離に特化した診療ガイドラインは国際的にも存在せず、本カードは近正期〜正期を扱った総説に基づく。危険因子の関連の強さや再発率の数値は出典の全文での照合が未了のため主張に入れていない。出典のライセンス表示を確認できなかったため source_class は UNKNOWN とした
   curriculum:
     kokushi: 医学各論 Ⅰ-1-B-③（常位胎盤早期剝離、a）
@@ -526,7 +640,7 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
@@ -535,6 +649,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-3171 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PG-016
   domain: PG
   subdomain: 常位胎盤早期剝離
@@ -556,6 +673,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 'SMFM Consult Series #44 は後期早産期の出血全般を対象とする文書で、常位胎盤早期剝離に特化したガイドラインではない。国内の標準的扱いは産科編2026が土台になるが、その CQ の本文は未照合。出生前ステロイド（ベタメタゾン）は胎児肺成熟目的の効能・効果で国内承認があり保険適用がある（PG-012 の uncertainty 参照）'
   curriculum:
     kokushi: 医学各論 Ⅰ-1-B-③（常位胎盤早期剝離、a）
@@ -564,12 +687,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/46_pn_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PG-017
   domain: PG
   subdomain: 前置胎盤、癒着胎盤
@@ -591,6 +717,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 米国のコンセンサス文書（2018）。超音波所見がなくても癒着胎盤スペクトラムを除外できないため、臨床的危険因子も超音波所見と同等に重要とされる
   curriculum:
     kokushi: 医学各論 Ⅰ-1-B-④（前置胎盤、癒着胎盤、a）；医学各論 Ⅰ-2-F-①（癒着胎盤、b）
@@ -599,12 +731,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/46_pn_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PG-018
   domain: PG
   subdomain: 前置胎盤、癒着胎盤
@@ -626,6 +761,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: RCOG Green-top Guideline No. 27a の第5版（2026年）の推奨本文は未照合で、本カードの主張は RCOG の更新告知で確認した範囲に限る。前置胎盤の定義（胎盤辺縁が内子宮口から20mm未満の場合を低置胎盤とする）や分娩時期の数値は2018年版（第4版）のもので、2026年版のものとして書いていない。出典のライセンス表示を確認できなかったため source_class は UNKNOWN とした
   curriculum:
     kokushi: 医学各論 Ⅰ-1-B-④（前置胎盤、癒着胎盤、a）
@@ -634,7 +775,7 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
@@ -643,6 +784,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-3174 の区分の訂正にあわせて provenance.source_class を UNKNOWN から RESTRICTED にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PG-019
   domain: PG
   subdomain: 多胎妊娠
@@ -664,6 +808,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 数値と要因は ACOG Practice Bulletin No. 231 の抄録に基づく米国の疫学であり、日本の頻度は本出典では扱っていない。膜性ごとの健診間隔・分娩時期の具体的な推奨は本文未照合のため主張に入れていない。双胎間輸血症候群などの胎児合併症の本体は第48回 FT の範囲。
   curriculum:
     kokushi: 医学各論 Ⅰ-1-B-⑤（多胎妊娠、b）
@@ -672,12 +822,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/46_pn_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PG-020
   domain: PG
   subdomain: 多胎妊娠
@@ -699,6 +852,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（作り手の調査バッチ18 2026-11-11）：膜性判定の超音波研究（BMC Pregnancy Childbirth 2025、CC BY、新規 SRC 提案）。裏づける部分：胎盤の数・羊膜の有無と厚さ・lambda/T サインによる判定方法の部分。第1三半期の実施、膜性でリスクが決まること、未確定時は単絨毛膜として管理することは対象外。現出典 NICE NG137 は OGL で区分枠の外
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: false
+      license_from_crossref: null
+      notes: PubMed の書誌と source が合わない：著者 None・雑誌 ・巻  のいずれも source にない
   uncertainty: NICE（英国）のガイドライン NG137 の推奨に基づく。膜性ごとの監視間隔や計画分娩の時期の詳細は本カードでは扱っていない。日本の健診体制での扱いは産婦人科診療ガイドライン産科編2026の該当 CQ との突き合わせが要るが、刊行版の文言は未照合である。
   curriculum:
     kokushi: 医学各論 Ⅰ-1-B-⑤（多胎妊娠、b）
@@ -737,6 +896,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 頻度と判断の枠組みは ACOG Practice Bulletin No. 217 の抄録に基づく。待機的管理での抗菌薬レジメンやステロイド投与の週数範囲などの具体的な推奨文は本文未照合のため主張に入れていない。産婦人科診療ガイドライン産科編2026の該当 CQ の文言は刊行版で未照合である。
   curriculum:
     kokushi: 医学各論 Ⅰ-1-B-⑥（前期破水、b）
@@ -745,12 +910,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/46_pn_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PG-022
   domain: PG
   subdomain: 前期破水
@@ -772,6 +940,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: ACOG Practice Bulletin No. 217 の抄録が扱う範囲（前期破水の診断、正期産での待機的管理、34週0日〜36週6日の分娩時期）に基づく枠組みであり、各週数での具体的な推奨文は本文未照合のため主張に入れていない。本カードは登録時の決定により Ⅰ-1-B-⑥ と Ⅰ-2-A-① の両番号を付け、分娩時の扱いの詳細は第47回 DL と側面を分ける前提で妊娠中管理側の枠組みに留めた。
   curriculum:
     kokushi: 医学各論 Ⅰ-1-B-⑥（前期破水、b）；医学各論 Ⅰ-2-A-①（前期破水、早期破水、b）
@@ -780,12 +954,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/46_pn_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PG-023
   domain: PG
   subdomain: 血液型不適合妊娠
@@ -807,6 +984,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 数値は ACOG Practice Bulletin No. 181 の抄録に基づく。weak D 表現型の扱いなどの詳細は本文未照合である。抗D免疫グロブリンは国内でも承認された製剤があり（PG-056）、日本の投与場面と用法はそちらに基づく。感作後の胎児評価・治療は第48回 FT の範囲。
   curriculum:
     kokushi: 医学各論 Ⅰ-1-B-⑦（血液型不適合妊娠、b）
@@ -815,12 +998,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/46_pn_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PG-024
   domain: PG
   subdomain: 血液型不適合妊娠
@@ -842,6 +1028,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 国内承認は PMDA 公表の添付文書（2023年11月改訂、承認番号 22700AMX00629）で確認した。本剤は特定生物由来製品・処方箋医薬品であり、上記の効能での投与は通常の保険診療の枠組みで扱われるが、診療報酬上の個別の取扱い（算定上の注意）の逐語確認はしていない。抗D製剤固有の供給状況（限定出荷の有無）は未確認である。
   curriculum:
     kokushi: 医学各論 Ⅰ-1-B-⑦（血液型不適合妊娠、b）
@@ -877,6 +1069,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 病態総説の抄録に基づく骨格であり、診断基準は扱っていない。胎盤機能不全に独立した国際ガイドラインは見当たらず、本項目は病態文献で構成した。胎児の発育評価・診断・分娩時期の管理は第48回 FT（Ⅰ-3-A-③）の範囲。
   curriculum:
     kokushi: 医学各論 Ⅰ-1-B-⑧（胎盤機能不全、b）
@@ -885,12 +1083,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/46_pn_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PG-026
   domain: PG
   subdomain: 胎盤機能不全
@@ -912,6 +1113,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 病態総説の抄録に基づく。妊娠高血圧症候群そのものの診断・管理は Ⅰ-1-B-① の範囲であり、本カードは胎盤側の所見との関連に留めた。
   curriculum:
     kokushi: 医学各論 Ⅰ-1-B-⑧（胎盤機能不全、b）
@@ -920,12 +1127,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/46_pn_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PG-027
   domain: PG
   subdomain: ハイリスク妊娠
@@ -947,6 +1157,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 米国の周産期医療体制の枠組みであり、日本の周産期母子医療センターの整備区分とは直接対応しない。国内のハイリスク妊娠の運用（ハイリスク妊娠管理加算等の診療報酬上の定義を含む）は厚生労働省資料での別途照合が要る。
   curriculum:
     kokushi: 医学各論 Ⅰ-1-B-⑨（ハイリスク妊娠、c）
@@ -955,12 +1171,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/46_pn_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PG-028
   domain: PG
   subdomain: 過期妊娠
@@ -982,6 +1201,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: Practice Bulletin No. 146 は2014年版が2024年に再確認されて現行である。41週での胎児監視の具体的方法と分娩誘発の推奨文は本文未照合のため主張に入れていない。産婦人科診療ガイドライン産科編2026の過期妊娠の扱いとの突き合わせは未了である。
   curriculum:
     kokushi: 医学各論 Ⅰ-1-B-⑩（過期妊娠、c）
@@ -990,12 +1215,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/46_pn_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PG-029
   domain: PG
   subdomain: 羊水過多症、羊水過少症
@@ -1017,6 +1245,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: '定義と推奨は SMFM Consult Series #46 の抄録に基づき、推奨グレードは同文書の表記どおりである。同文書は羊水を減らす目的だけのインドメタシン使用を推奨しない（GRADE 1B）としているが、インドメタシンの羊水過多に対する国内の適応・保険適用は未確認であり、本カードは SMFM の推奨の紹介に留まる。'
   curriculum:
     kokushi: 医学各論 Ⅰ-1-B-⑪（羊水過多症、羊水過少症、c）
@@ -1025,12 +1259,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/46_pn_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PG-030
   domain: PG
   subdomain: 羊水過多症、羊水過少症
@@ -1052,6 +1289,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 羊水量の用語・測定法に関する総説（2013）の抄録に基づく。羊水過少そのものの管理（原因検索、羊水注入、分娩時期）を主題とする学会ガイドラインは特定できておらず、管理の詳細は本カードでは扱っていない。Potter症候群に直接当たる一次資料は未確定のためカード化していない。
   curriculum:
     kokushi: 医学各論 Ⅰ-1-B-⑪（羊水過多症、羊水過少症、c）
@@ -1060,12 +1303,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/46_pn_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PG-031
   domain: PG
   subdomain: 絨毛膜羊膜炎
@@ -1087,6 +1333,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 定義と転帰は Committee Opinion No. 712 の抄録に基づく。臨床診断は母体発熱などの臨床所見に基づく診断であり、羊水培養や胎盤病理による確定診断とは区別される。具体的な診断基準の組み合わせは2024年の更新文書（PG-064）の範囲とし、本カードでは扱っていない。Committee Opinion No. 712 の再確認年は未確認である。
   curriculum:
     kokushi: 医学各論 Ⅰ-1-B-⑫（絨毛膜羊膜炎、c）
@@ -1095,12 +1347,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/46_pn_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PG-032
   domain: PG
   subdomain: 絨毛膜羊膜炎
@@ -1122,6 +1377,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 更新文書の存在と位置づけは抄録で確認したが、更新された診断基準の具体的な項目と閾値（発熱の基準値と追加所見の組み合わせ）は本文未照合のため主張に入れていない。臨床所見による疑い診断と、羊水・胎盤の検査による確定診断は区別される。
   curriculum:
     kokushi: 医学各論 Ⅰ-1-B-⑫（絨毛膜羊膜炎、c）
@@ -1130,12 +1391,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/46_pn_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PG-033
   domain: PG
   subdomain: 耐糖能異常合併妊娠(妊娠糖尿病、糖尿病、妊娠中の明らかな糖尿病)
@@ -1195,6 +1459,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 数値・手順は学会公式のパブリックコメント原案の CQ004-2 で確認した範囲であり、2026年版の刊行版本文での再照合は未了。インスリン製剤は国内承認・保険適用あり。原案ではスルホニル尿素薬とメトホルミンは妊婦禁忌とされるが、メトホルミンは2022年12月の添付文書改訂で妊婦禁忌が削除されており（治療上の有益性が危険性を上回ると判断される場合にのみ投与）、国内の産科診療ではインスリンへの変更が基本という位置づけに変わりはない
   curriculum:
     kokushi: 医学各論 Ⅰ-1-C-①（耐糖能異常合併妊娠(妊娠糖尿病、糖尿病、妊娠中の明らかな糖尿病)、a）
@@ -1230,6 +1500,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.diabetesjournals.org/content/license
+      notes: null
   uncertainty: ADA 2026 §15 の抄録で確認した範囲。日本の管理目標は PG-034（産科編2026 の系統）が正で、目標値の細部は地域で異なる。メトホルミンは海外では妊娠中の選択肢とされるが、国内では2022年12月に妊婦禁忌が削除されたものの産科診療ではインスリンが基本である
   curriculum:
     kokushi: 医学各論 Ⅰ-1-C-①（耐糖能異常合併妊娠(妊娠糖尿病、糖尿病、妊娠中の明らかな糖尿病)、a）
@@ -1238,7 +1514,7 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
@@ -1247,6 +1523,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-3252 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PG-036
   domain: PG
   subdomain: 妊娠貧血、鉄欠乏性貧血
@@ -1268,6 +1547,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（作り手の調査バッチ18 2026-11-11）：Fiji の妊婦貧血症例対照研究の抄録レコード（BMC Pregnancy Childbirth 2026、CC BY、新規 SRC 提案）（抄録レコードの部分は使わない）。裏づける部分：第1・第3三半期 Hb 11.0 g/dL 未満・第2三半期 10.5 g/dL 未満という WHO カットオフの運用値。日本の基準との整合部分は対象外。WHO 本体は CC BY-NC-SA で対象外（発見7）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: WHO 2024 の公式 PDF で版・ISBN・ライセンスを確認した。日本の数値は産科編の2023年版 CQ002 の系統で確認したもので、2026年版の刊行版での再照合は未了。全三半期で統一する FIGO 2025 の基準との違いは PG-037 を参照
   curriculum:
     kokushi: 医学各論 Ⅰ-1-C-②（妊娠貧血、鉄欠乏性貧血、b）
@@ -1306,6 +1591,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: PMC 全文で確認した。どちらの基準を採用するかで貧血の診断が変わりうる。鉄欠乏の指標（フェリチンなど）や鉄剤治療の詳細は本カードでは扱わない（鉄剤は国内承認・保険適用あり）
   curriculum:
     kokushi: 医学各論 Ⅰ-1-C-②（妊娠貧血、鉄欠乏性貧血、b）
@@ -1314,12 +1605,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/47_pn_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PG-038
   domain: PG
   subdomain: 甲状腺機能異常合併妊娠(亢進症・低下症)
@@ -1341,6 +1635,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（作り手の調査バッチ18 2026-11-11）：ATA 2026／RCOG 2025 解説論文（Case Rep Womens Health 2026、CC BY、新規 SRC 提案）。裏づける部分：三半期別 TSH 目標の不使用、基準範囲が得られない場合の診断閾値4.0、治療目標0.5〜2.5、TSH 10超は治療適応、第1三半期はプロピルチオウラシル第一選択、レボチロキシン20〜30%増量の全変更点。解説論文であり本文の逐語確認の代替にはならない
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://journals.sagepub.com/page/policies/text-and-data-mining-license
+      notes: null
   uncertainty: 2026年版の変更点は解説論文・ガイドライン要約で確認した範囲で、本文の逐語確認は未了。レボチロキシン・プロピルチオウラシル・チアマゾールはいずれも国内承認薬で、レボチロキシンは国内承認・保険適用がある。日本の産科診療での扱いは PG-039 を参照
   curriculum:
     kokushi: 医学各論 Ⅰ-1-C-③（甲状腺機能異常合併妊娠(亢進症・低下症)、b）
@@ -1349,7 +1649,7 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
@@ -1361,6 +1661,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-3255 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PG-039
   domain: PG
   subdomain: 甲状腺機能異常合併妊娠(亢進症・低下症)
@@ -1382,6 +1685,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 学会公式のパブリックコメント原案の CQ005 で確認した範囲であり、2026年版の刊行版本文での再照合は未了。MMI・プロピルチオウラシルはいずれも国内承認薬で、妊娠中の使用は添付文書上の注意の下で行われる
   curriculum:
     kokushi: 医学各論 Ⅰ-1-C-③（甲状腺機能異常合併妊娠(亢進症・低下症)、b）
@@ -1417,6 +1726,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 国際コンセンサス報告（2019）の妊娠の章の本文で確認した。血小板数の目安は国際値であり、日本の産科診療ガイドライン発行版の記載との照合は未了。副腎皮質ステロイドと免疫グロブリン大量療法はいずれも国内承認・保険適用があり、ITP への免疫グロブリン大量療法は保険適用がある。TPO 受容体作動薬は妊娠中は原則として推奨されない。ITP の疾患本体は第Ⅶ章 HS が正
   curriculum:
     kokushi: 医学各論 Ⅰ-1-C-④（免疫性血小板減少症<ITP>、c）
@@ -1425,7 +1740,7 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
@@ -1434,6 +1749,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-3256 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PG-041
   domain: PG
   subdomain: 膠原病と類縁疾患
@@ -1455,6 +1773,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: 抄録で確認した範囲で、個別の推奨文の逐語確認は未了。個別薬剤の国内承認・保険適用は薬剤ごとに異なり、例えばヒドロキシクロロキンは全身性エリテマトーデス・皮膚エリテマトーデスで国内承認・保険適用がある（2015年承認）。膠原病の疾患本体は第Ⅺ章が正
   curriculum:
     kokushi: 医学各論 Ⅰ-1-C-⑤（膠原病と類縁疾患、c）
@@ -1463,7 +1787,7 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
@@ -1472,6 +1796,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-3257 の区分の訂正にあわせて provenance.source_class を UNKNOWN から RESTRICTED にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PG-042
   domain: PG
   subdomain: 膠原病と類縁疾患
@@ -1487,12 +1814,18 @@
     source: Andreoli L, Bertsias GK, Agmon-Levin N, et al. EULAR recommendations for women's health and the management of family planning, assisted reproduction, pregnancy and menopause in patients with systemic lupus erythematosus and/or antiphospholipid syndrome. Ann Rheum Dis. 2017;76(3):476-485
     doi: 10.1136/annrheumdis-2016-209770
     pmid: '27457513'
-    pmcid: null
+    pmcid: PMC5446003
     url: https://doi.org/10.1136/annrheumdis-2016-209770
     source_license: CC BY-NC
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.elsevier.com/open-access/userlicense/1.0/
+      notes: null
   uncertainty: EULAR の SLE/APS 推奨（2017）で確認した。薬剤適合性の最新の正は EULAR の2024年改訂推奨（PG-041）。低用量アスピリン・未分画ヘパリンはいずれも国内承認・保険適用があるが、産科 APS へのヘパリンの保険適用範囲の添付文書での確認は未了。ヒドロキシクロロキンは国内で SLE・皮膚エリテマトーデスに承認・保険適用があり、SLE では妊娠中も継続が推奨される
   curriculum:
     kokushi: 医学各論 Ⅰ-1-C-⑤（膠原病と類縁疾患、c）
@@ -1501,12 +1834,18 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/47_pn_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC5446003 に設定（DOI 10.1136/annrheumdis-2016-209770 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PG-043
   domain: PG
   subdomain: HBV、HCV、HIV、HTLV-Ⅰ、パルボウイルスB19(伝染性紅斑)、B群連鎖球菌、TORCH症候群
@@ -1528,6 +1867,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（作り手の調査バッチ18 2026-11-11）：厚生労働省告示第226号（妊婦に対する健康診査についての望ましい基準）・実施通知（GOV_JP、新規 SRC 提案）。裏づける部分：妊娠初期検査（B型肝炎抗原・C型肝炎抗体・HIV抗体・梅毒血清反応・風疹ウイルス抗体）、HTLV-1抗体は初期〜30週の間に1回、GBS は妊娠後期の培養。CMV の啓発の部分は学会固有で、政府基準では項目に含まれないことと整合するにとどまる
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 学会公式のパブリックコメント原案の CQ002 で確認した範囲であり、2026年版の刊行版本文での再照合は未了。各病原体の周産期管理の詳細は PG-044〜048 と既存の感染症分野（第33・34回）のカードが正
   curriculum:
     kokushi: 医学各論 Ⅰ-1-D-①（HBV、HCV、HIV、HTLV-Ⅰ、パルボウイルスB19(伝染性紅斑)、B群連鎖球菌、TORCH症候群、b）
@@ -1566,6 +1911,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: SMFM の2024年指針の抄録で確認した（2026年に corrigendum あり）。テノフォビルは国内承認薬だが、母子感染予防目的での保険適用は未確認。日本での新生児への B型肝炎ワクチン・HBIG の実施（保険診療による母子感染予防）は第34回 HV-013・014 で作成済みの範囲であり、本カードは母体管理側に絞った
   curriculum:
     kokushi: 医学各論 Ⅰ-1-D-①（HBV、HCV、HIV、HTLV-Ⅰ、パルボウイルスB19(伝染性紅斑)、B群連鎖球菌、TORCH症候群、b）
@@ -1574,7 +1925,7 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
@@ -1583,6 +1934,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-3259 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PG-045
   domain: PG
   subdomain: HBV、HCV、HIV、HTLV-Ⅰ、パルボウイルスB19(伝染性紅斑)、B群連鎖球菌、TORCH症候群
@@ -1604,6 +1958,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: SMFM の2021年指針の抄録で確認した範囲。DAA は国内承認薬だが妊娠中の投与は確立しておらず、国内添付文書での個別確認は未了。日本の妊婦健診でも HCV抗体は妊娠初期検査に含まれている（PG-043）
   curriculum:
     kokushi: 医学各論 Ⅰ-1-D-①（HBV、HCV、HIV、HTLV-Ⅰ、パルボウイルスB19(伝染性紅斑)、B群連鎖球菌、TORCH症候群、b）
@@ -1612,7 +1972,7 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
@@ -1621,6 +1981,9 @@
   - date: '2026-11-24'
     by: claude-code
     change: source_class を UNKNOWN から RESTRICTED に変更（出典 SRC-3260 の照合結果に合わせる）。作り手（Muse）のライセンス一括ふるい分け（reports/license_screen_all_muse.md、2026-11-24）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: PG-046
   domain: PG
   subdomain: HBV、HCV、HIV、HTLV-Ⅰ、パルボウイルスB19(伝染性紅斑)、B群連鎖球菌、TORCH症候群
@@ -1642,6 +2005,12 @@
     legal_basis: B
     source_class: GOV_US
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 米国保健福祉省の周産期ガイドライン本文（分娩時管理の節は2025年更新）で確認した米国の推奨であり、日本の管理（妊娠中の薬剤選択、児への予防投与、授乳の扱い）は産科編2026の CQ610 の発行版などでの確認が必要。ART・ジドブジンはいずれも国内承認・保険適用があるが、周産期管理の個別の用法の確認は未了
   curriculum:
     kokushi: 医学各論 Ⅰ-1-D-①（HBV、HCV、HIV、HTLV-Ⅰ、パルボウイルスB19(伝染性紅斑)、B群連鎖球菌、TORCH症候群、b）
@@ -1677,6 +2046,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 学会公式のパブリックコメント原案の CQ603 で確認した範囲であり、2026年版の刊行版本文での再照合は未了。米国式の投与レジメンの用量は国内の保険適用範囲を超える場合があり、その場合は説明と同意のうえで行うとされる（同原案）。新生児の早発型 GBS 感染症そのものは第49回 NB の範囲
   curriculum:
     kokushi: 医学各論 Ⅰ-1-D-①（HBV、HCV、HIV、HTLV-Ⅰ、パルボウイルスB19(伝染性紅斑)、B群連鎖球菌、TORCH症候群、b）
@@ -1712,6 +2087,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: PMC 全文で確認した（2024年に訂正あり）。バラシクロビルは国内承認薬だが、母子感染予防目的での国内承認・保険適用は未確認で、示した用量は欧州コンセンサスの推奨である。日本では妊婦への一律の CMV スクリーニングは推奨されていない（PG-043）。症候性先天性 CMV 感染症へのバルガンシクロビル治療は新生児側の範囲で、本カードでは扱わない
   curriculum:
     kokushi: 医学各論 Ⅰ-1-D-①（HBV、HCV、HIV、HTLV-Ⅰ、パルボウイルスB19(伝染性紅斑)、B群連鎖球菌、TORCH症候群、b）
@@ -1720,9 +2101,12 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/47_pn_b.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）

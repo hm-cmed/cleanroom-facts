@@ -19,6 +19,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-1957（Dubois & Esculier 2020。RICE・PRICE が急性期のみを対象としたのに対し受傷直後の PEACE と数日以降の LOVE で回復の全期間を対象とする枠組み。カード TJ-040 に本籍）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 本出典は編集記事（editorial）としての提言であり、POLICE そのものを検証したランダム化比較試験ではない。RICE・PRICE・PEACE & LOVE の枠組み自体は TJ-040 に本籍があり、本カードは POLICE の位置づけと、あん摩マッサージ指圧師の適否判断への接続に絞った。適否の判断の位置づけは、出題基準2026年版 東洋医学臨床論 5-A（スポーツ障害・外傷に対する応急手当（RICE処置を含む）、スポーツ障害・外傷の適否の判断）による。
   curriculum:
     kokushi: あはき国試2026 東洋医学臨床論 5-A（スポーツ障害・外傷の一般：応急手当（RICE処置を含む）、適否の判断）
@@ -27,12 +33,15 @@
     created: '2026-12-06'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/AM1a_anma_primary.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AE-002
   domain: AE
   subdomain: スポーツ障害への施術
@@ -54,6 +63,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: SRC-6362（Poppendieck ら 2016。運動後のパフォーマンス回復に対するマッサージのメタ解析）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 代表例として、対照研究の統合が存在する遅発性筋肉痛を取り上げた。出題基準2026年版 5-C に並ぶ個別のスポーツ障害（野球肩、野球肘、テニス肘、ジャンパー膝、オスグッド病、腸脛靱帯炎、鵞足炎、シンスプリント、コンパートメント症候群、アキレス腱炎、足底筋膜炎、筋筋膜性腰痛）については、あん摩・マッサージ・指圧の効果を直接検証したガイドラインやメタ解析を今回の探索（PubMed、2026-12-06）では特定できなかったため、それらの障害への効果は本カードに含めていない。各障害の診断・治療は医学カード（OS・TJ 等）に本籍がある。遅発性筋肉痛は出題基準 5-B（筋疲労・筋肉痛・筋緊張に対する処置）にも対応する。
   curriculum:
     kokushi: あはき国試2026 東洋医学臨床論 5-B・5-C（スポーツ障害・外傷の発症予防及び対応、スポーツ障害に対するあん摩マッサージ指圧治療）
@@ -62,12 +77,15 @@
     created: '2026-12-06'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/AM1a_anma_primary.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AE-003
   domain: AE
   subdomain: 女性アスリートの三主徴
@@ -89,6 +107,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-6364（Mountjoy ら 2023。IOC の REDs コンセンサス声明の最新版）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: IOC は2014年に、低エネルギー利用可能性の影響を女性の三主徴にとどめず、男性アスリートも含む健康とパフォーマンスの障害として RED-S（Relative Energy Deficiency in Sport）の枠組みを提唱し、2023年に最新のコンセンサス声明（Mountjoy ら、Br J Sports Med 2023;57(17):1073-1097）を公表した。三主徴は RED-S の中核的な現れ方の一つと位置づけられる関係にあり、出題基準2026年版 5-E は三主徴の定義と分類、生活指導並びに治療を置くため、本カードは三主徴そのものに絞り、RED-S の詳細（臨床アセスメントツール等）は扱わない。De Souza ら2014年声明には Clinical Journal of Sport Medicine 掲載版（PMID 24569429）もあり、本カードは依頼の指定どおり Br J Sports Med 版を用いた。
   curriculum:
     kokushi: あはき国試2026 東洋医学臨床論 5-E（女性アスリート特有の健康障害：三主徴の定義と分類、生活指導並びに治療）
@@ -97,12 +121,15 @@
     created: '2026-12-06'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/AM1a_anma_primary.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AE-004
   domain: AE
   subdomain: 診察法と記録法
@@ -124,6 +151,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: Weed の同題の論文は第2部（N Engl J Med. 1968;278(12):652-657、doi:10.1056/NEJM196803212781204）も刊行されている。本カードの主出典は第1部である。SOAP の4要素の構成は POMR の実践形式として確立したもので、出題基準2026年版 東洋医学臨床論 2-B（記録法：施術記録記載の意義・目的・作成責任、POS と POMR、SOAP 形式）の配列に沿って整理した。
   curriculum:
     kokushi: あはき国試2026 東洋医学臨床論 2（診察法と記録法：POS と POMR、SOAP 形式）
@@ -132,12 +165,15 @@
     created: '2026-12-06'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/AM1a_anma_primary.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AE-005
   domain: AE
   subdomain: 研究倫理とエビデンス
@@ -159,6 +195,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 本文と利用条件は WMA の公式ページ（2026-12-06 確認）で照合した。同ページの権利表示は「©2024 World Medical Association. All Rights Reserved」で、宣言の知的財産権は WMA に帰属するため、本カードは内容を自作文で記述するにとどめた。本カードは研究倫理の文脈に限る。エビデンスレベルと確実性の段階づけの枠組みは EB-001〜012（特に EB-008 の GRADE によるエビデンスの確実性）を参照することとし、本カードでは繰り返さない。ヘルシンキ宣言を扱う既存カードはない（data/facts 全体を検索して確認、2026-12-06）。
   curriculum:
     kokushi: あはき国試2026 東洋医学臨床論 8（根拠に基づいたあん摩マッサージ指圧治療：臨床研究の種類とエビデンスレベル、研究倫理（ヘルシンキ宣言、インフォームド・コンセント））
@@ -194,6 +236,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-6363（De Souza ら 2014。女性アスリートの三主徴コンセンサス声明。リスクの層別化と多職種チームによる管理のもとで競技参加と復帰を判断する枠組み。AE-003 の主出典）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 出典内の位置：2023年版声明の抄録と本文の構成（REDsの定義は2014年にIOCが導入し2018年に更新されたこと、2018年以降に170を超える原著研究が公表されたこと、新しい生理学的モデルと健康・パフォーマンス概念モデルの更新、体組成評価の安全で効果的な実施の指針、IOC REDs CAT2の導入と重症度・リスク層別化に基づく練習・競技の推奨）。表記は2014・2018年版の「RED-S」から2023年版では「REDs」に改められている。三主徴そのもの（定義・分類・生活指導と治療）は AE-003 が担い、本カードは枠組みの更新と施術の適否判断への関わりに限る。CAT2による層別化と参加判断は臨床家向けの道具であり、施術者が単独でREDsの診断や競技参加の可否を決めるものではない。本カードの「紹介につなげる」という位置づけは、声明が多職種チームによる管理を前提とすることに基づく整理である。
   curriculum:
     kokushi: あはき国試2026 東洋医学臨床論 5-E（女性アスリート特有の健康障害：三主徴の定義と分類、生活指導並びに治療）
@@ -202,12 +250,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/AM3_anma_massage_shiatsu.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AE-009
   domain: AE
   subdomain: アンチ・ドーピングと施術者の注意
@@ -229,6 +280,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-7961（日本ソフトボール協会医事委員会『ドーピング防止のために』2025年度版。JADAの手続きに基づく実務資料で、市販薬購入時のGlobal DROでの確認とスポーツファーマシストへの相談、特に注意すべき市販薬、漢方薬・滋養強壮薬とサプリメントの注意、TUE申請の時期と宛先（JADA TUE委員会）、確認履歴の保管を本文で確認）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 出典内の位置：禁止表国際基準の糖質コルチコイド（S9）の項（注射・経口［口腔粘膜を含む］・経直腸の使用は競技会時にすべて禁止、その他の投与経路［吸入、皮膚・鼻腔内・眼・耳などの局所投与を含む］は承認された用量と治療適応の範囲では禁止されない旨の注意書き）と、興奮薬（S6）にメチルエフェドリンが含まれること。糖質コルチコイドの経路の定めは2024年版の日本語版全文で本文確認し、2026年版の主な変更点（JADA公表資料に基づく競技団体資料）にこの経路の定めの変更がないことを確かめたが、2026年版の日本語版全文そのものの逐語確認は未了である（§4）。サポートスタッフの義務（適用される規則の理解と遵守、検査プログラムへの協力、正当な理由なく禁止物質・禁止方法を使用しないこと）は、日本アンチ・ドーピング規程に基づく各競技団体のアンチ・ドーピング規程の本文で確認した。あん摩マッサージ指圧師を名指しした公的資料は確認できなかったため、本カードの施術者への当てはめは「競技者支援者」の枠組みに基づく整理であり、その旨を主張文でも「なりうる」の形にとどめた。国家試験でアンチ・ドーピングにおける施術者の確認事項を直接問う問題は、本パートの探索（公開の過去問資料の検索）では確認できなかったため、国試は点に数えていない（回・問題番号を書ける問題がないため、採点除外の確認も行っていない）。
   curriculum:
     kokushi: あはき国試2026 東洋医学臨床論 5（スポーツ）
@@ -264,6 +321,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-7965（横堀將司 2025。ガイドライン2024の作成経緯と特徴を述べた解説で、従来のⅢ度を細分化してⅣ度を新設したこと、Ⅳ度の定義（深部体温40.0℃以上、意識障害［GCS 8以下］）、Ⅳ度では即時にActive Coolingを含む治療が推奨されること、Active Coolingの個別の冷却法に推奨の順位がないことを確認。既存カード EV-001 の裏づけと同じ資料）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 出典内の位置：ガイドライン2024の熱中症分類と診療アルゴリズム（重症度ごとの症状と治療の対応表）。2024年版の要点は、2015年版のⅢ度の中から最重症群をⅣ度として分けたことであり、従来の症状による分類では熱痙攣・熱失神がⅠ度、熱疲労がⅡ度、熱射病がⅢ度・Ⅳ度におおむね対応する。ガイドライン本文そのものの逐語確認は、分類とアルゴリズムを引用する日本スポーツ協会のアスレティックトレーナー専門科目テキストの本文と、作成経緯の解説論文（SRC-7965）で行い、ガイドライン単行本の現物照合は未実施である（既存カード EV-001 でも同じ留保が記録されている）。深部体温の測定は医療機関での対応が前提であり、現場の施術者に求められるのは測定そのものではなく、重症度の目安に当たる所見（意識障害、高体温のうかがわれ方、改善の有無）での搬送判断である旨を主張文に反映した。熱中症の病態と予防の総論は医学カード（EV-001ほか）が担う。
   curriculum:
     kokushi: あはき国試2026 東洋医学臨床論 5-A（スポーツ障害・外傷に対する応急手当、適否の判断）

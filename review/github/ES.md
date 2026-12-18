@@ -1,6 +1,6 @@
 # ES 食道 の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-16
+[← 一覧に戻る](README.md)　更新：2026-12-18
 
 全 92 件のうち、監修済み 0 件。
 
@@ -54,7 +54,7 @@
 - 出題基準：医学各論 Ⅵ-1-B-②（逆流性食道炎（備考：Barrett上皮、Barrett食道）、a）　コアカリ：PS-02-08-05 (id: JkxnuRY)；TBL-02-07-030 (id: JlAKplE)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ES-004&card_id=ES-004&version=c6c7411190)　（版 `c6c7411190`）
 
-### ES-005　下書き（出典の照合前）
+### ES-005　出典照合済み・監修待ち
 
 > ロサンゼルス（LA）分類は、粘膜傷害の長さと広がりで重症度を分ける。粘膜ひだの間で連続しない5 mm以下の傷害をA、5 mm超をB、2条以上のひだにまたがり全周の75%未満のものをC、75%以上をDとする。
 
@@ -102,7 +102,7 @@
 - 出題基準：医学各論 Ⅵ-1-B-①（胃食道逆流症<GERD>、非びらん性胃食道逆流症<NERD>、a）　コアカリ：PS-02-08-05 (id: JkxnuRY)；TBL-02-07-025 (id: JlAKpkw)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ES-008&card_id=ES-008&version=6af43e3303)　（版 `6af43e3303`）
 
-### ES-009　下書き（出典の照合前）
+### ES-009　出典照合済み・監修待ち
 
 > Lyon consensus 2.0では、酸分泌抑制薬を中止して行う逆流モニタリングで、酸曝露時間（AET）が6%を超えればGERDの確定的根拠、4%未満なら生理的範囲、4〜6%は判定保留とする。内視鏡ではLA分類B以上の逆流性食道炎も確定的根拠とされた。
 
@@ -142,7 +142,7 @@
 - 出題基準：医学各論 Ⅵ-1-B-①（胃食道逆流症<GERD>、非びらん性胃食道逆流症<NERD>、a）　コアカリ：PS-02-08-05 (id: JkxnuRY)；TBL-02-07-033 (id: JlAKplQ)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ES-011&card_id=ES-011&version=64e32ef016)　（版 `64e32ef016`）
 
-### ES-012　下書き（出典の照合前）
+### ES-012　出典照合済み・監修待ち
 
 > 日本では食道胃接合部を柵状血管の下端で定義し、Barrett食道を全周3 cm以上のLSBEとそれ以外のSSBEに分ける。組織学的な腸上皮化生は必須としない。
 
@@ -280,7 +280,7 @@
 - 出題基準：医学各論 Ⅵ-5-A-②（消化管アレルギー、好酸球性胃腸炎、好酸球性食道炎、b）　コアカリ：PS-02-08-05 (id: JkxnuRY)；TBL-02-07-030 (id: JlAKplE)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ES-021&card_id=ES-021&version=b987ac0813)　（版 `b987ac0813`）
 
-### ES-022　下書き（出典の照合前）
+### ES-022　出典照合済み・監修待ち
 
 > EoEの初期治療には、PPI、嚥下させる局所ステロイド、除去食療法の3つがある。治療目標の目安は、組織学的に好酸球15個/HPF未満である。
 
@@ -346,7 +346,7 @@
 
 ## 食道運動障害
 
-### ES-025　下書き（出典の照合前）
+### ES-025　出典照合済み・監修待ち
 
 > Chicago分類v4.0では、アカラシアを、IRP中央値の異常と蠕動の完全消失で定義する。そのうえで、20%以上の嚥下で食道全体の同時加圧（PEP）を示すものをII型、PEPのないものをI型とする。
 
@@ -358,7 +358,7 @@
 - 出題基準：医学各論 Ⅵ-1-A-①（食道アカラシア、b）　コアカリ：PS-02-08-05 (id: JkxnuRY)；TBL-02-07-004 (id: JlAKpjc)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ES-025&card_id=ES-025&version=7e97360406)　（版 `7e97360406`）
 
-### ES-026　下書き（出典の照合前）
+### ES-026　出典照合済み・監修待ち
 
 > III型アカラシアは、IRP中央値が異常で、20%以上の嚥下が早期・痙攣性収縮を示し、正常な蠕動を伴わないものである。
 
@@ -544,7 +544,7 @@
 - 出題基準：医学各論 Ⅵ-1-C-①（食道癌、a）　コアカリ：PS-03-04-14 (id: JkxnuYE)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ES-041&card_id=ES-041&version=8d5fa6e857)　（版 `8d5fa6e857`）
 
-### ES-043　下書き（出典の照合前）
+### ES-043　出典照合済み・監修待ち
 
 > 日本食道学会の拡大内視鏡分類では、微小血管を境界病変のType Aと癌のType Bに分ける。Type Bはさらに、ループ様構造が保たれるB1、ループが消失するB2、高度に拡張したB3に分ける。
 
@@ -556,7 +556,7 @@
 - 出題基準：医学各論 Ⅵ-1-C-①（食道癌、a）　コアカリ：PS-03-04-14 (id: JkxnuYE)；TBL-02-07-030 (id: JlAKplE)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ES-043&card_id=ES-043&version=7c29248ee6)　（版 `7c29248ee6`）
 
-### ES-044　下書き（出典の照合前）
+### ES-044　出典照合済み・監修待ち
 
 > B1はT1a-EP/LPM、B2はT1a-MM/T1b-SM1、B3はT1b-SM2以深に対応する。B1とB3の正診率は高いが、B2は深達度を深読みしやすい。
 
@@ -568,7 +568,7 @@
 - 出題基準：医学各論 Ⅵ-1-C-①（食道癌、a）　コアカリ：PS-03-04-14 (id: JkxnuYE)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ES-044&card_id=ES-044&version=c124023fe4)　（版 `c124023fe4`）
 
-### ES-045　下書き（出典の照合前）
+### ES-045　出典照合済み・監修待ち
 
 > 表在食道扁平上皮癌の内視鏡切除は、EP/LPMにとどまる病変が良い適応である。MM/SM1は相対的適応、SM2以深は原則として外科切除か化学放射線療法の対象となる。
 
@@ -580,7 +580,7 @@
 - 出題基準：医学各論 Ⅵ-1-C-①（食道癌、a）　コアカリ：PS-03-04-14 (id: JkxnuYE)；TBL-02-07-033 (id: JlAKplQ)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ES-045&card_id=ES-045&version=4a45eea6d7)　（版 `4a45eea6d7`）
 
-### ES-046　下書き（出典の照合前）
+### ES-046　出典照合済み・監修待ち
 
 > 食道ESDで全周の3/4を超える粘膜欠損が生じる場合は、術後狭窄の予防にステロイドを使うことが勧められる。長径5 cmを超える全周性病変はESDの適応外とされる。
 
@@ -608,7 +608,7 @@
 - 出題基準：医学各論 Ⅵ-1-C-①（食道癌、a）　コアカリ：PS-03-04-14 (id: JkxnuYE)；TBL-02-07-033 (id: JlAKplQ)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ES-047&card_id=ES-047&version=f48ffcda9e)　（版 `f48ffcda9e`）
 
-### ES-048　下書き（出典の照合前）
+### ES-048　出典照合済み・監修待ち
 
 > 病期分類には、日本食道学会の食道癌取扱い規約（現行12版）とUICC/AJCCのTNM分類がある。両者は異なるため、試験結果を読むときはどちらの分類のどの版を使ったかを確認する必要がある。
 
@@ -632,7 +632,7 @@
 - 出題基準：医学各論 Ⅵ-1-C-①（食道癌、a）　コアカリ：PS-03-04-14 (id: JkxnuYE)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ES-049&card_id=ES-049&version=44dd577d87)　（版 `44dd577d87`）
 
-### ES-050　下書き（出典の照合前）
+### ES-050　出典照合済み・監修待ち
 
 > JCOG1109の病理学的完全奏効（pCR）率は、CF＋放射線療法38.5%、DCF 19.8%、CF 2.0%だった。CRT群のpCR率の高さは全生存の改善につながらなかった。
 
@@ -732,7 +732,7 @@
 - 出題基準：医学各論 Ⅵ-1-C-①（食道癌、a）　コアカリ：PS-03-04-14 (id: JkxnuYE)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ES-090&card_id=ES-090&version=48fc6093b4)　（版 `48fc6093b4`）
 
-### ES-092　下書き（出典の照合前）
+### ES-092　出典照合済み・監修待ち
 
 > ALDH2の低活性ヘテロ型の人が飲酒すると、食道扁平上皮癌のリスクが大きく上がる。日本と台湾の症例対照研究では、飲酒量で調整したオッズ比は3.7〜18.1だった。日本人男性で中等量以上飲酒するヘテロ型の人がすべて少量飲酒にとどまれば、食道扁平上皮癌の53%を予防できる可能性があると試算されている。
 
@@ -774,7 +774,7 @@
 - 出題基準：医学各論 Ⅵ-6-D-①（門脈圧亢進症、a）　コアカリ：PS-02-08-05 (id: JkxnuRY)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ES-058&card_id=ES-058&version=c93094ee02)　（版 `c93094ee02`）
 
-### ES-059　下書き（出典の照合前）
+### ES-059　出典照合済み・監修待ち
 
 > AASLD 2024は、門脈圧亢進症に用いるNSBBとしてカルベジロールを第一に勧め、維持量を1日6.25〜12.5 mgとしている。
 
@@ -786,7 +786,7 @@
 - 出題基準：医学各論 Ⅵ-6-D-①（門脈圧亢進症、a）　コアカリ：PS-02-08-05 (id: JkxnuRY)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ES-059&card_id=ES-059&version=860bdad822)　（版 `860bdad822`）
 
-### ES-060　下書き（出典の照合前）
+### ES-060　出典照合済み・監修待ち
 
 > AASLD 2024は、高リスク静脈瘤の一次予防としてNSBBとEVLの両方を認めるが、NSBBを優先する。EVLは、NSBBを使えない場合に行う。
 
@@ -858,7 +858,7 @@
 - 出題基準：医学各論 Ⅵ-1-D-①（食道静脈瘤（備考：胃静脈瘤、BRTO）、a）　コアカリ：PS-02-08-05 (id: JkxnuRY)；TBL-02-07-019 (id: JlAKpkg)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ES-065&card_id=ES-065&version=0157e67614)　（版 `0157e67614`）
 
-### ES-066　下書き（出典の照合前）
+### ES-066　出典照合済み・監修待ち
 
 > 日本の肝硬変診療ガイドライン2020では、食道静脈瘤の初回出血予防にEVLとNSBBがともに有用とされる。再発予防ではEVLとEISの両方が提案されている。胃静脈瘤にはB-RTOが有用とされ、国内研究ではNBCAによるEISより再出血の予防に優れていた。
 
@@ -876,7 +876,7 @@
 
 ## その他の食道疾患
 
-### ES-069　下書き（出典の照合前）
+### ES-069　出典照合済み・監修待ち
 
 > 食道を完全に閉塞した異物、食道内の鋭的異物、食道内の電池は、緊急（できれば2時間以内、遅くとも6時間以内）に内視鏡で摘出する。
 
@@ -888,7 +888,7 @@
 - 出題基準：該当なし　コアカリ：PS-02-08-05 (id: JkxnuRY)；TBL-02-07-030 (id: JlAKplE)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ES-069&card_id=ES-069&version=4807f4c732)　（版 `4807f4c732`）
 
-### ES-070　下書き（出典の照合前）
+### ES-070　出典照合済み・監修待ち
 
 > 完全閉塞のない食道異物は24時間以内に摘出する。胃内の鋭的異物、磁石、電池、大きい・長い異物も24時間以内の内視鏡摘出が推奨される。
 
@@ -900,7 +900,7 @@
 - 出題基準：該当なし　コアカリ：PS-02-08-05 (id: JkxnuRY)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ES-070&card_id=ES-070&version=6dfdf700c6)　（版 `6dfdf700c6`）
 
-### ES-071　下書き（出典の照合前）
+### ES-071　出典照合済み・監修待ち
 
 > 鋭的異物を内視鏡で摘出するときは、食道・胃・咽頭の損傷と誤嚥を防ぐため保護具（オーバーチューブやフード）を使う。
 
@@ -912,7 +912,7 @@
 - 出題基準：該当なし　コアカリ：PS-02-08-05 (id: JkxnuRY)；TBL-02-07-030 (id: JlAKplE)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ES-071&card_id=ES-071&version=232b993928)　（版 `232b993928`）
 
-### ES-072　下書き（出典の照合前）
+### ES-072　出典照合済み・監修待ち
 
 > 食道の食物塊嵌頓は、内視鏡で胃内へ静かに押し込む方法が提案されている。食物塊嵌頓の背景には食道の基礎疾患（EoE、狭窄など）があることが多い。
 
@@ -924,7 +924,7 @@
 - 出題基準：医学総論 Ⅵ-5-B（嚥下障害（嚥下痛・通過障害・誤嚥）、-）　コアカリ：PS-02-08-05 (id: JkxnuRY)；TBL-02-07-030 (id: JlAKplE)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ES-072&card_id=ES-072&version=92be8a9d1b)　（版 `92be8a9d1b`）
 
-### ES-073　下書き（出典の照合前）
+### ES-073　出典照合済み・監修待ち
 
 > 腐食性物質を飲み込んだときは、嘔吐を誘発しない。胃洗浄もしない（再曝露で食道傷害が増える）。弱酸・弱アルカリによる中和は発熱反応で傷害を悪化させるおそれがあり推奨されない。
 
@@ -948,7 +948,7 @@
 - 出題基準：該当なし　コアカリ：PS-02-08-05 (id: JkxnuRY)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ES-074&card_id=ES-074&version=ae70a85801)　（版 `ae70a85801`）
 
-### ES-075　下書き（出典の照合前）
+### ES-075　出典照合済み・監修待ち
 
 > 腐食性食道傷害後の狭窄は、Zargar 2bで約71%、3でほぼ100%と報告されている。重症度が高いほど狭窄のリスクが高い。
 
@@ -1000,7 +1000,7 @@
 
 ---
 
-### ES-079　下書き（出典の照合前）
+### ES-079　出典照合済み・監修待ち
 
 > ヘルペス（HSV）食道炎では、ウイルス性の細胞変化（多核化、核の圧排、すりガラス状の核、Cowdry A型封入体）は潰瘍辺縁の扁平上皮に見られるため、辺縁から生検する。CMV食道炎の変化は潰瘍底の内皮細胞・間質細胞に見られるため、底部から生検する。
 
@@ -1072,7 +1072,7 @@
 - 出題基準：医学各論 Ⅵ-1-E-①（Mallory-Weiss症候群、a）　コアカリ：PS-02-08-05 (id: JkxnuRY)；TBL-02-07-033 (id: JlAKplQ)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ES-084&card_id=ES-084&version=ad7876eaba)　（版 `ad7876eaba`）
 
-### ES-085　下書き（出典の照合前）
+### ES-085　出典照合済み・監修待ち
 
 > Boerhaave症候群（特発性食道破裂）が疑われるとき、経口造影剤を併用した造影CTが優先される検査であり、感度は92〜100%と報告されている。CTでは縦隔気腫、縦隔の液体貯留、胸水、縦隔炎の評価もできる。
 
@@ -1096,7 +1096,7 @@
 - 出題基準：医学各論 Ⅵ-1-E-②（食道穿孔・破裂（備考：Boerhaave症候群）、b）　コアカリ：PS-02-08-05 (id: JkxnuRY)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ES-086&card_id=ES-086&version=dad868b42d)　（版 `dad868b42d`）
 
-### ES-087　下書き（出典の照合前）
+### ES-087　出典照合済み・監修待ち
 
 > Boerhaave症候群の治療は、穿孔の早期の閉鎖・制御と感染（縦隔・胸腔）のドレナージが原則である。現在は、外科的修復に加え、ステントや内視鏡的陰圧閉鎖療法などの低侵襲治療を組み合わせる。
 
@@ -1108,7 +1108,7 @@
 - 出題基準：医学各論 Ⅵ-1-E-②（食道穿孔・破裂（備考：Boerhaave症候群）、b）　コアカリ：PS-02-08-05 (id: JkxnuRY)；TBL-02-07-033 (id: JlAKplQ)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ES-087&card_id=ES-087&version=5d0ddffdd4)　（版 `5d0ddffdd4`）
 
-### ES-089　下書き（出典の照合前）
+### ES-089　出典照合済み・監修待ち
 
 > ヨード（ルゴール）染色では、グリコーゲンを含む正常な扁平上皮が褐色に染まり、扁平上皮癌や異形成は不染帯となる。多発する不染帯（まだら食道）は食道癌の高リスクの指標となる。
 
@@ -1126,23 +1126,23 @@
 
 ## Mallory-Weiss症候群
 
-### ES-094　下書き（出典の照合前）
+### ES-094　出典照合済み・監修待ち
 
 > Mallory-Weiss症候群では自然止血が多い一方、抗血栓薬の使用や肝硬変などの出血しやすい背景がある例では出血が遷延しうる。出血が遷延する例や高リスク例に対しては、機械的止血法による内視鏡的止血が強く推奨される（推奨グレード1、エビデンスレベルC）。機械的止血にはクリッピングと内視鏡的結紮術があり、責任血管が食道側にある場合は、食道の筋層が薄く局所注射や凝固法では穿孔の危険があるため機械的止血が優先される。局所注射は心疾患のある例では循環器系への影響にも注意が要る。内視鏡的止血が困難なまれな例ではIVRや外科治療が検討される。再出血予防は消化性潰瘍出血に準じ、絶食と輸液管理の後に酸分泌抑制薬と粘膜保護薬を投与し、症状と血液検査所見に応じて経口摂取を再開する。初期対応の一般原則として、高リスクの非静脈瘤性上部消化管出血では循環動態の安定化後24時間以内の内視鏡が強く推奨され（推奨グレード1、エビデンスレベルA）、心血管疾患のない例の輸血はHb 8 g/dLを目標上限として過剰な輸血を避けることが強く推奨される（推奨グレード1、エビデンスレベルA）。
 
 - 条件：region: 日本／対象: 成人
 - 不確実性：出典は日本消化器内視鏡学会の非静脈瘤性上部消化管出血における内視鏡診療ガイドライン第2版で、Mallory-Weiss症候群の扱いはCQ11と同節の解説、内視鏡のタイミングと輸血は同ガイドラインのCQ3・CQ4（非静脈瘤性上部消化管出血全般へのステートメント）に基づく（出版社サイトの全文で確認）。PMIDは、他文献の引用リストでPubMedへのリンクが示され収載自体はうかがえたが、番号を確認できなかったためnullとした（DOIで一意に特定可能）。ESGEの2021年改訂は内視鏡的止血の推奨を消化性潰瘍出血に限定し、それ以外の病因は2015年版に委ねており、2026年改訂も潰瘍出血が対象のため、現行の国内ガイドラインを出典とした。薬剤は酸分泌抑制薬・粘膜保護薬を薬効群としてのみ言及し、個別の薬剤名は主張に含めていない。
-- 出典：Fujishiro M, Iguchi M, Ono S, et al. Guidelines for endoscopic management of nonvariceal upper gastrointestinal bleeding (second edition). Dig Endosc. 2025;37(5):447-469　[DOI 10.1111/den.15019](https://doi.org/10.1111/den.15019)（区分 RESTRICTED）
+- 出典：Fujishiro M, Iguchi M, Ono S, et al. Guidelines for endoscopic management of nonvariceal upper gastrointestinal bleeding (second edition). Dig Endosc. 2025;37(5):447-469　[DOI 10.1111/den.15019](https://doi.org/10.1111/den.15019)　[PMID 40114631](https://pubmed.ncbi.nlm.nih.gov/40114631/)（区分 RESTRICTED）
 - 出題基準：医学各論 Ⅵ-1-E-①（Mallory-Weiss症候群、a）　コアカリ：PS-02-08-05 (id: JkxnuRY)；TBL-02-07-033 (id: JlAKplQ)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ES-094&card_id=ES-094&version=e278f13b8a)　（版 `e278f13b8a`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ES-094&card_id=ES-094&version=cf39ba1c81)　（版 `cf39ba1c81`）
 
-**[ここまでの 1 件（ES-094）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20ES-094&cards=ES-094%20e278f13b8a)**
+**[ここまでの 1 件（ES-094）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20ES-094&cards=ES-094%20cf39ba1c81)**
 
 ---
 
 ## 食道裂孔ヘルニア
 
-### ES-095　下書き（出典の照合前）
+### ES-095　出典照合済み・監修待ち
 
 > 食道裂孔ヘルニアは型によって分類される。I型（滑脱型）は胃食道接合部が裂孔より上方に位置するもの、II型は胃食道接合部が正常な位置にあるまま胃底部が裂孔より上方へ突出するもの、III型はその混合で胃食道接合部と胃の両方が裂孔より上方にあるもの、IV型は胃に加えて他の臓器も脱出するものである。外科的修復の検討対象は主にII〜IV型（傍食道型）である。無症状のII〜IV型については、修復術を受けた患者では貧血（24〜57%）、呼吸困難（21〜67%）、胸痛（40〜60%）が高率にみられるため、まず本当に無症状かどうかを確認することが前提とされる。症状がヘルニアに帰属する場合や客観的な逆流・微小誤嚥の所見がある場合は、手術に耐えられる患者に修復術を提示でき、精査で異常がなく患者が胃軸捻転のリスクを受け入れる場合は経過観察も妥当であり、共有意思決定が重要とされる（エキスパートオピニオン）。II〜IV型の修復術に噴門形成術を併施することは、条件付きで推奨される（エビデンスの確実性は低い）。
 
@@ -1158,7 +1158,7 @@
 
 ## 胃食道逆流症の食道外症状
 
-### ES-096　下書き（出典の照合前）
+### ES-096　出典照合済み・監修待ち
 
 > 胃食道逆流症（GERD）は、胸やけや呑酸といった食道症状だけでなく、食道の外の症状（食道外症状）の原因となることがある。代表的な食道外症状に慢性咳嗽があり、長く続く咳の鑑別では、胃食道逆流が原因の一つとして考えられる。ほかに、喉頭炎や喘息、歯の酸蝕なども食道外症状として挙げられる。
 

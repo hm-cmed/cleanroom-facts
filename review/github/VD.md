@@ -1,6 +1,6 @@
 # VD 弁膜症・感染性心内膜炎 の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-16
+[← 一覧に戻る](README.md)　更新：2026-12-18
 
 全 34 件のうち、監修済み 0 件。
 
@@ -49,16 +49,16 @@
 - 出題基準：医学各論 Ⅴ-4-A-②（僧帽弁閉鎖不全症、a）　コアカリ：PS-02-06-05 (id: JkxnuQw)；TBL-01-00-175 (id: Jlvnltg)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VD-004&card_id=VD-004&version=20c286201e)　（版 `20c286201e`）
 
-### VD-021　下書き（出典の照合前）
+### VD-021　出典照合済み・監修待ち
 
 > 僧帽弁の動きによる Carpentier 分類では、I型は弁尖の動きが正常で弁輪拡大（ときに弁尖穿孔）による逆流、II型は弁尖の過剰な動き（逸脱・弁尖翻転）による逆流、IIIa型は収縮期・拡張期とも弁尖の動きが制限されるもの（リウマチ性の肥厚・癒合が典型）、IIIb型は収縮期だけ動きが制限されるもの（虚血や左室拡大による牽引）である。
 
 - 条件：guideline: 英国心エコー図学会（BSE）僧帽弁疾患の評価ガイドライン 2021／region: 英国（心エコー評価の基準）
-- 出典：Robinson S, Ring L, Augustine DX, et al. The assessment of mitral valve disease: a guideline from the British Society of Echocardiography. Echo Res Pract 2021;8:G87-G136　[DOI 10.1530/ERP-20-0034](https://doi.org/10.1530/ERP-20-0034)（区分 RESTRICTED）
+- 出典：Robinson S, Ring L, Augustine DX, et al. The assessment of mitral valve disease: a guideline from the British Society of Echocardiography. Echo Res Pract 2021;8:G87-G136　[DOI 10.1530/ERP-20-0034](https://doi.org/10.1530/ERP-20-0034)　[PMID 34061768](https://pubmed.ncbi.nlm.nih.gov/34061768/)（区分 RESTRICTED）
 - 出題基準：医学各論 Ⅴ-4-A-②（僧帽弁閉鎖不全症、a）；医学各論 Ⅴ-4-A-①（僧帽弁狭窄症、a）　コアカリ：PS-02-06-05 (id: JkxnuQw)；TBL-01-00-175 (id: Jlvnltg)；TBL-02-05-027 (id: JlAKpf4)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VD-021&card_id=VD-021&version=ee436015af)　（版 `ee436015af`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VD-021&card_id=VD-021&version=32fad694c5)　（版 `32fad694c5`）
 
-**[ここまでの 5 件（VD-001〜VD-021）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20VD-001%E3%80%9CVD-021&cards=VD-001%2095417d845c%0AVD-002%208a00a6cc8c%0AVD-003%206f8847f173%0AVD-004%2020c286201e%0AVD-021%20ee436015af)**
+**[ここまでの 5 件（VD-001〜VD-021）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20VD-001%E3%80%9CVD-021&cards=VD-001%2095417d845c%0AVD-002%208a00a6cc8c%0AVD-003%206f8847f173%0AVD-004%2020c286201e%0AVD-021%2032fad694c5)**
 
 ---
 
@@ -86,36 +86,36 @@
 - 出題基準：医学各論 Ⅴ-4-B-①（大動脈弁狭窄症、a）　コアカリ：PS-02-06-05 (id: JkxnuQw)；TBL-01-00-176 (id: Jlvnlts)；PS-02-06-04 (id: JkxnuQs)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VD-006&card_id=VD-006&version=8fe2746bce)　（版 `8fe2746bce`）
 
-### VD-007　下書き（出典の照合前）
+### VD-007　出典照合済み・監修待ち
 
 > 米国の ACC/AHA 2020 ガイドラインは、大動脈弁最大血流速度4 m/秒以上または平均圧較差40 mmHg以上を重症 AS とする。弁口面積は通常1.0 cm²以下（体表面積あたり0.6 cm²/m²以下）だが、重症の定義に必須ではない。最大血流速度5 m/秒以上または平均圧較差60 mmHg以上は超重症とされる。
 
 - 条件：guideline: ACC/AHA 2020 弁膜症ガイドライン／region: 米国
 - よくある誤解：弁口面積が1.0 cm²を超えていれば重症 AS ではない
-- 出典：Otto CM, Nishimura RA, Bonow RO, et al. 2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease. Circulation 2021;143:e72-e227　[DOI 10.1161/CIR.0000000000000923](https://doi.org/10.1161/CIR.0000000000000923)（区分 RESTRICTED）
+- 出典：Otto CM, Nishimura RA, Bonow RO, et al. 2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease. Circulation 2021;143:e72-e227　[DOI 10.1161/CIR.0000000000000923](https://doi.org/10.1161/CIR.0000000000000923)　[PMID 33332150](https://pubmed.ncbi.nlm.nih.gov/33332150/)（区分 RESTRICTED）
 - 出題基準：医学各論 Ⅴ-4-B-①（大動脈弁狭窄症、a）　コアカリ：PS-02-06-05 (id: JkxnuQw)；TBL-01-00-176 (id: Jlvnlts)；TBL-02-05-027 (id: JlAKpf4)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VD-007&card_id=VD-007&version=01ae550fa4)　（版 `01ae550fa4`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VD-007&card_id=VD-007&version=5b8ec10a3e)　（版 `5b8ec10a3e`）
 
-### VD-008　下書き（出典の照合前）
+### VD-008　出典照合済み・監修待ち
 
 > ACC/AHA 2020 の病期分類では、重症 AS のうち無症状で LVEF が保たれたものを C1、無症状で LVEF 50%未満のものを C2、症状のある高圧較差のものを D1 とする。D1 の症状として、労作時の呼吸困難・運動耐容能の低下・心不全、労作時の狭心痛、労作時の失神や前失神があげられている。
 
 - 条件：guideline: ACC/AHA 2020 弁膜症ガイドライン／region: 米国
-- 出典：Otto CM, Nishimura RA, Bonow RO, et al. 2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease. Circulation 2021;143:e72-e227　[DOI 10.1161/CIR.0000000000000923](https://doi.org/10.1161/CIR.0000000000000923)（区分 RESTRICTED）
+- 出典：Otto CM, Nishimura RA, Bonow RO, et al. 2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease. Circulation 2021;143:e72-e227　[DOI 10.1161/CIR.0000000000000923](https://doi.org/10.1161/CIR.0000000000000923)　[PMID 33332150](https://pubmed.ncbi.nlm.nih.gov/33332150/)（区分 RESTRICTED）
 - 出題基準：医学各論 Ⅴ-4-B-①（大動脈弁狭窄症、a）　コアカリ：PS-02-06-05 (id: JkxnuQw)；TBL-01-00-176 (id: Jlvnlts)；TBL-02-05-017 (id: JlAKpfo)；TBL-02-05-021 (id: JlAKpfI)；TBL-02-05-020 (id: JlAKpfU)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VD-008&card_id=VD-008&version=da578869f2)　（版 `da578869f2`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VD-008&card_id=VD-008&version=b1a405bb48)　（版 `b1a405bb48`）
 
-### VD-009　下書き（出典の照合前）
+### VD-009　出典照合済み・監修待ち
 
 > 弁口面積1.0 cm²以下なのに安静時の最大血流速度4 m/秒未満・平均圧較差40 mmHg未満の重症 AS には、LVEF 50%未満の古典的な低流量・低圧較差 AS（D2）と、LVEF 50%以上で1回拍出量係数35 mL/m²未満の逆説的な低流量・低圧較差 AS（D3）がある。D2 では低用量ドブタミン負荷で、どの流量でも弁口面積1.0 cm²未満のまま最大血流速度4 m/秒以上に達することが重症の根拠となる（負荷検査は推奨2a、B-NR）。D3 の評価は収縮期血圧140 mmHg未満で行い（推奨1、B-NR）、CT による大動脈弁の石灰化スコアも参考にする（推奨2a、B-NR）。
 
 - 条件：guideline: ACC/AHA 2020 弁膜症ガイドライン／region: 米国
 - よくある誤解：圧較差が低ければ軽症の AS である
-- 出典：Otto CM, Nishimura RA, Bonow RO, et al. 2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease. Circulation 2021;143:e72-e227　[DOI 10.1161/CIR.0000000000000923](https://doi.org/10.1161/CIR.0000000000000923)（区分 RESTRICTED）
+- 出典：Otto CM, Nishimura RA, Bonow RO, et al. 2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease. Circulation 2021;143:e72-e227　[DOI 10.1161/CIR.0000000000000923](https://doi.org/10.1161/CIR.0000000000000923)　[PMID 33332150](https://pubmed.ncbi.nlm.nih.gov/33332150/)（区分 RESTRICTED）
 - 出題基準：医学各論 Ⅴ-4-B-①（大動脈弁狭窄症、a）　コアカリ：PS-02-06-05 (id: JkxnuQw)；TBL-01-00-176 (id: Jlvnlts)；TBL-02-05-027 (id: JlAKpf4)；TBL-02-05-029 (id: JlAKpgA)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VD-009&card_id=VD-009&version=dac0ffad61)　（版 `dac0ffad61`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VD-009&card_id=VD-009&version=c25716512e)　（版 `c25716512e`）
 
-### VD-015　下書き（出典の照合前）
+### VD-015　出典照合済み・監修待ち
 
 > PARTNER 3 試験では、手術リスクの低い重症 AS の患者1,000人（平均73歳、STS スコア平均1.9%）をバルーン拡張型弁による TAVI と外科的弁置換に割り付け、1年時点の死亡・脳卒中・再入院の複合は TAVI で8.5%、外科で15.1%だった（ハザード比0.54、95%信頼区間0.37〜0.79）。TAVI では30日時点の脳卒中と新規の心房細動が少なく、入院期間も短かった。主要な血管合併症、ペースメーカー植込み、中等度以上の弁周囲逆流には差がなかった。
 
@@ -125,21 +125,21 @@
 - 出題基準：医学各論 Ⅴ-4-B-①（大動脈弁狭窄症、a）　コアカリ：PS-02-06-05 (id: JkxnuQw)；TBL-01-00-176 (id: Jlvnlts)；PS-02-06-04 (id: JkxnuQs)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VD-015&card_id=VD-015&version=19e46708ee)　（版 `19e46708ee`）
 
-**[ここまでの 6 件（VD-005〜VD-015）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20VD-005%E3%80%9CVD-015&cards=VD-005%20434fa5f5d6%0AVD-006%208fe2746bce%0AVD-007%2001ae550fa4%0AVD-008%20da578869f2%0AVD-009%20dac0ffad61%0AVD-015%2019e46708ee)**
+**[ここまでの 6 件（VD-005〜VD-015）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20VD-005%E3%80%9CVD-015&cards=VD-005%20434fa5f5d6%0AVD-006%208fe2746bce%0AVD-007%205b8ec10a3e%0AVD-008%20b1a405bb48%0AVD-009%20c25716512e%0AVD-015%2019e46708ee)**
 
 ---
 
 ## 感染性心内膜炎
 
-### VD-010　下書き（出典の照合前）
+### VD-010　出典照合済み・監修待ち
 
 > ACC/AHA 2020 は、人工弁（経カテーテル弁・ホモグラフトを含む）、弁形成に用いた人工材料（人工弁輪・人工腱索・クリップ）、感染性心内膜炎の既往、未修復のチアノーゼ性先天性心疾患、人工パッチやデバイスの近くに遺残短絡や逆流がある修復後の先天性心疾患、構造異常のある弁の逆流を伴う心移植後の患者に限り、歯肉の操作や口腔粘膜の穿孔を伴う歯科処置の前の抗菌薬予防を妥当としている（推奨2a、C-LD）。経食道心エコー、上部・下部消化管内視鏡、膀胱鏡など歯科以外の処置では、活動性の感染がなければ予防投与の利益はない（推奨3：利益なし、B-NR）。
 
 - 条件：guideline: ACC/AHA 2020 弁膜症ガイドライン／region: 米国
 - よくある誤解：感染性心内膜炎の高リスク患者には、内視鏡検査の前にも抗菌薬の予防投与が必要である
-- 出典：Otto CM, Nishimura RA, Bonow RO, et al. 2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease. Circulation 2021;143:e72-e227　[DOI 10.1161/CIR.0000000000000923](https://doi.org/10.1161/CIR.0000000000000923)（区分 RESTRICTED）
+- 出典：Otto CM, Nishimura RA, Bonow RO, et al. 2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease. Circulation 2021;143:e72-e227　[DOI 10.1161/CIR.0000000000000923](https://doi.org/10.1161/CIR.0000000000000923)　[PMID 33332150](https://pubmed.ncbi.nlm.nih.gov/33332150/)（区分 RESTRICTED）
 - 出題基準：医学各論 Ⅴ-4-C-②（感染性心内膜炎、a）　コアカリ：PS-02-06-05 (id: JkxnuQw)；TBL-01-00-181 (id: Jlvnlug)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VD-010&card_id=VD-010&version=7cb8ac6036)　（版 `7cb8ac6036`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VD-010&card_id=VD-010&version=9d093e8871)　（版 `9d093e8871`）
 
 ### VD-027　下書き（出典の照合前）
 
@@ -203,21 +203,21 @@
 - 出題基準：医学各論 Ⅴ-4-C-②（感染性心内膜炎、a）　コアカリ：PS-02-06-05 (id: JkxnuQw)；TBL-01-00-181 (id: Jlvnlug)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VD-032&card_id=VD-032&version=227a801c4f)　（版 `227a801c4f`）
 
-**[ここまでの 7 件（VD-010〜VD-032）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20VD-010%E3%80%9CVD-032&cards=VD-010%207cb8ac6036%0AVD-027%205caca7df4e%0AVD-028%208d430e03c5%0AVD-029%20a5877e2cb7%0AVD-030%204e361d84be%0AVD-031%20d7d971ad00%0AVD-032%20227a801c4f)**
+**[ここまでの 7 件（VD-010〜VD-032）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20VD-010%E3%80%9CVD-032&cards=VD-010%209d093e8871%0AVD-027%205caca7df4e%0AVD-028%208d430e03c5%0AVD-029%20a5877e2cb7%0AVD-030%204e361d84be%0AVD-031%20d7d971ad00%0AVD-032%20227a801c4f)**
 
 ---
 
 ## リウマチ性心炎
 
-### VD-011　下書き（出典の照合前）
+### VD-011　出典照合済み・監修待ち
 
 > リウマチ性心疾患の患者にはリウマチ熱の二次予防が推奨される（推奨1、C-EO）。予防の期間は、心炎があり弁膜症が残った場合は10年間か40歳までの長い方、心炎があったが弁膜症が残らなかった場合は10年間か21歳までの長い方、心炎がなかった場合は5年間か21歳までの長い方で、弁置換後も続ける。方法の例は、ベンザチンペニシリンG 120万単位の筋注を4週ごと（一部の高リスクの状況では3週ごと）に行うものである。
 
 - 条件：guideline: ACC/AHA 2020 弁膜症ガイドライン／region: 米国
 - 不確実性：米国のガイドラインの推奨。日本でのベンザチンペニシリンG筋注製剤のリウマチ熱予防への承認・保険適用は確認していない
-- 出典：Otto CM, Nishimura RA, Bonow RO, et al. 2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease. Circulation 2021;143:e72-e227　[DOI 10.1161/CIR.0000000000000923](https://doi.org/10.1161/CIR.0000000000000923)（区分 RESTRICTED）
+- 出典：Otto CM, Nishimura RA, Bonow RO, et al. 2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease. Circulation 2021;143:e72-e227　[DOI 10.1161/CIR.0000000000000923](https://doi.org/10.1161/CIR.0000000000000923)　[PMID 33332150](https://pubmed.ncbi.nlm.nih.gov/33332150/)（区分 RESTRICTED）
 - 出題基準：医学各論 Ⅴ-4-C-④（リウマチ性心炎、c）　コアカリ：PS-02-06-05 (id: JkxnuQw)；PS-02-06-04 (id: JkxnuQs)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VD-011&card_id=VD-011&version=af58c67901)　（版 `af58c67901`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VD-011&card_id=VD-011&version=ab1439b90e)　（版 `ab1439b90e`）
 
 ### VD-024　下書き（出典の照合前）
 
@@ -239,31 +239,31 @@
 - 出題基準：医学各論 Ⅴ-4-C-④（リウマチ性心炎、c）　コアカリ：PS-02-06-05 (id: JkxnuQw)；TBL-02-05-027 (id: JlAKpf4)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VD-025&card_id=VD-025&version=63da4fa546)　（版 `63da4fa546`）
 
-**[ここまでの 3 件（VD-011〜VD-025）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20VD-011%E3%80%9CVD-025&cards=VD-011%20af58c67901%0AVD-024%20a0008bc45c%0AVD-025%2063da4fa546)**
+**[ここまでの 3 件（VD-011〜VD-025）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20VD-011%E3%80%9CVD-025&cards=VD-011%20ab1439b90e%0AVD-024%20a0008bc45c%0AVD-025%2063da4fa546)**
 
 ---
 
 ## 僧帽弁狭窄症
 
-### VD-012　下書き（出典の照合前）
+### VD-012　出典照合済み・監修待ち
 
 > 心房細動を伴う弁膜症の抗凝固療法として、ACC/AHA 2020 は、リウマチ性の僧帽弁狭窄症ではビタミンK拮抗薬（ワルファリン）の長期投与を推奨する（推奨1、C-EO）。リウマチ性僧帽弁狭窄症以外の自己弁の弁膜症や、置換後3か月を超えた生体弁では、CHA2DS2-VASc スコアにもとづいて直接経口抗凝固薬（DOAC）をワルファリンの代わりに使える（推奨1、A）。
 
 - 条件：guideline: ACC/AHA 2020 弁膜症ガイドライン／region: 米国
 - よくある誤解：弁膜症を伴う心房細動には DOAC は使えない
-- 出典：Otto CM, Nishimura RA, Bonow RO, et al. 2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease. Circulation 2021;143:e72-e227　[DOI 10.1161/CIR.0000000000000923](https://doi.org/10.1161/CIR.0000000000000923)（区分 RESTRICTED）
+- 出典：Otto CM, Nishimura RA, Bonow RO, et al. 2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease. Circulation 2021;143:e72-e227　[DOI 10.1161/CIR.0000000000000923](https://doi.org/10.1161/CIR.0000000000000923)　[PMID 33332150](https://pubmed.ncbi.nlm.nih.gov/33332150/)（区分 RESTRICTED）
 - 出題基準：医学各論 Ⅴ-4-A-①（僧帽弁狭窄症、a）　コアカリ：PS-02-06-05 (id: JkxnuQw)；TBL-01-00-175 (id: Jlvnltg)；TBL-01-00-166 (id: Jlvnlsg)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VD-012&card_id=VD-012&version=f9c4e7069d)　（版 `f9c4e7069d`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VD-012&card_id=VD-012&version=e2c6c92356)　（版 `e2c6c92356`）
 
-### VD-014　下書き（出典の照合前）
+### VD-014　出典照合済み・監修待ち
 
 > ACC/AHA 2020 は、症状のない僧帽弁狭窄症の心エコーによる経過観察の間隔を、弁口面積1.5 cm²超では3〜5年ごと、1.0〜1.5 cm²では1〜2年ごと、1.0 cm²未満では毎年としている。
 
 - 条件：guideline: ACC/AHA 2020 弁膜症ガイドライン／region: 米国
 - 不確実性：MS の病期（重症の弁口面積の定義）と経皮的僧帽弁交連切開術の適応の章は取得範囲外で未確認
-- 出典：Otto CM, Nishimura RA, Bonow RO, et al. 2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease. Circulation 2021;143:e72-e227　[DOI 10.1161/CIR.0000000000000923](https://doi.org/10.1161/CIR.0000000000000923)（区分 RESTRICTED）
+- 出典：Otto CM, Nishimura RA, Bonow RO, et al. 2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease. Circulation 2021;143:e72-e227　[DOI 10.1161/CIR.0000000000000923](https://doi.org/10.1161/CIR.0000000000000923)　[PMID 33332150](https://pubmed.ncbi.nlm.nih.gov/33332150/)（区分 RESTRICTED）
 - 出題基準：医学各論 Ⅴ-4-A-①（僧帽弁狭窄症、a）　コアカリ：PS-02-06-05 (id: JkxnuQw)；TBL-01-00-175 (id: Jlvnltg)；TBL-02-05-027 (id: JlAKpf4)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VD-014&card_id=VD-014&version=f5bb849f26)　（版 `f5bb849f26`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VD-014&card_id=VD-014&version=961aa10e6a)　（版 `961aa10e6a`）
 
 ### VD-016　下書き（出典の照合前）
 
@@ -276,31 +276,31 @@
 - 出題基準：医学各論 Ⅴ-4-A-①（僧帽弁狭窄症、a）　コアカリ：PS-02-06-05 (id: JkxnuQw)；TBL-01-00-175 (id: Jlvnltg)；TBL-01-00-166 (id: Jlvnlsg)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VD-016&card_id=VD-016&version=18e0e20450)　（版 `18e0e20450`）
 
-**[ここまでの 3 件（VD-012〜VD-016）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20VD-012%E3%80%9CVD-016&cards=VD-012%20f9c4e7069d%0AVD-014%20f5bb849f26%0AVD-016%2018e0e20450)**
+**[ここまでの 3 件（VD-012〜VD-016）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20VD-012%E3%80%9CVD-016&cards=VD-012%20e2c6c92356%0AVD-014%20961aa10e6a%0AVD-016%2018e0e20450)**
 
 ---
 
 ## 弁膜症
 
-### VD-013　下書き（出典の照合前）
+### VD-013　出典照合済み・監修待ち
 
 > 機械弁の患者では、心房細動の有無にかかわらず DOAC は使わず、ワルファリンなどのビタミンK拮抗薬で抗凝固を行う（DOAC は推奨3：有害、エビデンスB-R）。
 
 - 条件：guideline: ACC/AHA 2020 弁膜症ガイドライン／region: 米国
 - よくある誤解：機械弁の抗凝固はワルファリンでも DOAC でもよい
-- 出典：Otto CM, Nishimura RA, Bonow RO, et al. 2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease. Circulation 2021;143:e72-e227　[DOI 10.1161/CIR.0000000000000923](https://doi.org/10.1161/CIR.0000000000000923)（区分 RESTRICTED）
+- 出典：Otto CM, Nishimura RA, Bonow RO, et al. 2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease. Circulation 2021;143:e72-e227　[DOI 10.1161/CIR.0000000000000923](https://doi.org/10.1161/CIR.0000000000000923)　[PMID 33332150](https://pubmed.ncbi.nlm.nih.gov/33332150/)（区分 RESTRICTED）
 - 出題基準：医学各論 Ⅴ-4-B-①（大動脈弁狭窄症、a）；医学各論 Ⅴ-4-A-①（僧帽弁狭窄症、a）　コアカリ：PS-02-06-05 (id: JkxnuQw)；PS-02-06-04 (id: JkxnuQs)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VD-013&card_id=VD-013&version=bf497b97c9)　（版 `bf497b97c9`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VD-013&card_id=VD-013&version=b5078e960d)　（版 `b5078e960d`）
 
-### VD-017　下書き（出典の照合前）
+### VD-017　出典照合済み・監修待ち
 
 > 日本胸部外科学会の2021年の集計では、TAVI が12,202件で、単独の大動脈弁置換・形成術（冠動脈バイパス術の併施を含む）8,206件を上回った。単独の僧帽弁手術（同）は4,415件で、僧帽弁手術全体のうち形成術が64.4%を占めた。
 
 - 条件：region: 日本／period: 2021年の手術件数
 - 不確実性：TAVI の件数の集計方法（登録の範囲）は本文で確認していない
-- 出典：Committee for Scientific Affairs, The Japanese Association for Thoracic Surgery; Yoshimura N, Sato Y, et al. Thoracic and cardiovascular surgeries in Japan during 2021: Annual report by the Japanese Association for Thoracic Surgery. Gen Thorac Cardiovasc Surg 2024;72:254-291　[DOI 10.1007/s11748-023-01997-6](https://doi.org/10.1007/s11748-023-01997-6)（区分 OPEN）
+- 出典：Committee for Scientific Affairs, The Japanese Association for Thoracic Surgery; Yoshimura N, Sato Y, et al. Thoracic and cardiovascular surgeries in Japan during 2021: Annual report by the Japanese Association for Thoracic Surgery. Gen Thorac Cardiovasc Surg 2024;72:254-291　[DOI 10.1007/s11748-023-01997-6](https://doi.org/10.1007/s11748-023-01997-6)　[PMID 38421591](https://pubmed.ncbi.nlm.nih.gov/38421591/)（区分 OPEN）
 - 出題基準：医学各論 Ⅴ-4-B-①（大動脈弁狭窄症、a）；医学各論 Ⅴ-4-A-②（僧帽弁閉鎖不全症、a）　コアカリ：PS-02-06-05 (id: JkxnuQw)；PS-02-06-04 (id: JkxnuQs)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VD-017&card_id=VD-017&version=10b13d56b2)　（版 `10b13d56b2`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VD-017&card_id=VD-017&version=312f5eac6a)　（版 `312f5eac6a`）
 
 ### VD-026　下書き（出典の照合前）
 
@@ -311,74 +311,74 @@
 - 出題基準：医学各論 Ⅴ-4-B-①（大動脈弁狭窄症、a）；医学各論 Ⅴ-4-A-①（僧帽弁狭窄症、a）　コアカリ：PS-02-06-05 (id: JkxnuQw)；PS-02-06-04 (id: JkxnuQs)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VD-026&card_id=VD-026&version=91547a7e61)　（版 `91547a7e61`）
 
-**[ここまでの 3 件（VD-013〜VD-026）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20VD-013%E3%80%9CVD-026&cards=VD-013%20bf497b97c9%0AVD-017%2010b13d56b2%0AVD-026%2091547a7e61)**
+**[ここまでの 3 件（VD-013〜VD-026）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20VD-013%E3%80%9CVD-026&cards=VD-013%20b5078e960d%0AVD-017%20312f5eac6a%0AVD-026%2091547a7e61)**
 
 ---
 
 ## 大動脈弁閉鎖不全症
 
-### VD-018　下書き（出典の照合前）
+### VD-018　出典照合済み・監修待ち
 
 > 英国心エコー図学会（BSE）2025 は、慢性の重症大動脈弁閉鎖不全症（AR）を示す所見として、縮流部幅0.6 cm超、圧半減時間200 ms未満、下行大動脈の全拡張期逆流（拡張末期流速20 cm/秒以上）、逆流量60 mL超、逆流率50%超、有効逆流弁口面積0.30 cm²超、ジェット幅の左室流出路径に対する比65%超をあげている。腹部大動脈に拡張期の逆流があることは、重症 AR に特異性の高い所見である。
 
 - 条件：guideline: 英国心エコー図学会（BSE）大動脈弁閉鎖不全症の心エコー評価ガイドライン 2025／region: 英国（心エコー評価の基準）
-- 出典：Victor K, Ring L, Tsampasian V, et al. Echocardiographic assessment of aortic regurgitation: a practical guideline from the British Society of Echocardiography. Echo Res Pract 2025;12:3　[DOI 10.1186/s44156-024-00067-8](https://doi.org/10.1186/s44156-024-00067-8)（区分 OPEN）
+- 出典：Victor K, Ring L, Tsampasian V, et al. Echocardiographic assessment of aortic regurgitation: a practical guideline from the British Society of Echocardiography. Echo Res Pract 2025;12:3　[DOI 10.1186/s44156-024-00067-8](https://doi.org/10.1186/s44156-024-00067-8)　[PMID 39871328](https://pubmed.ncbi.nlm.nih.gov/39871328/)（区分 OPEN）
 - 出題基準：医学各論 Ⅴ-4-B-②（大動脈弁閉鎖不全症、a）　コアカリ：PS-02-06-05 (id: JkxnuQw)；TBL-01-00-176 (id: Jlvnlts)；TBL-02-05-027 (id: JlAKpf4)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VD-018&card_id=VD-018&version=d4738c5f5b)　（版 `d4738c5f5b`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VD-018&card_id=VD-018&version=651ad328d5)　（版 `651ad328d5`）
 
-### VD-019　下書き（出典の照合前）
+### VD-019　出典照合済み・監修待ち
 
 > BSE 2025 は、AR の患者で左室収縮末期径50 mm超、体表面積あたり25 mm/m²以上、LVEF 55%以下、上行大動脈径55 mm以上（Marfan 症候群・二尖弁・大動脈縮窄では45 mm以上）、手術の閾値に近づく急速な左室拡大を、専門施設への紹介を考える高リスクの所見としている。
 
 - 条件：guideline: 英国心エコー図学会（BSE）大動脈弁閉鎖不全症の心エコー評価ガイドライン 2025／region: 英国（心エコー評価の基準）
 - 不確実性：心エコー評価にもとづく紹介の目安で、手術適応の推奨（推奨クラス）ではない
-- 出典：Victor K, Ring L, Tsampasian V, et al. Echocardiographic assessment of aortic regurgitation: a practical guideline from the British Society of Echocardiography. Echo Res Pract 2025;12:3　[DOI 10.1186/s44156-024-00067-8](https://doi.org/10.1186/s44156-024-00067-8)（区分 OPEN）
+- 出典：Victor K, Ring L, Tsampasian V, et al. Echocardiographic assessment of aortic regurgitation: a practical guideline from the British Society of Echocardiography. Echo Res Pract 2025;12:3　[DOI 10.1186/s44156-024-00067-8](https://doi.org/10.1186/s44156-024-00067-8)　[PMID 39871328](https://pubmed.ncbi.nlm.nih.gov/39871328/)（区分 OPEN）
 - 出題基準：医学各論 Ⅴ-4-B-②（大動脈弁閉鎖不全症、a）　コアカリ：PS-02-06-05 (id: JkxnuQw)；TBL-01-00-176 (id: Jlvnlts)；TBL-02-05-027 (id: JlAKpf4)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VD-019&card_id=VD-019&version=5649086bf1)　（版 `5649086bf1`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VD-019&card_id=VD-019&version=36d7522b7b)　（版 `36d7522b7b`）
 
-### VD-020　下書き（出典の照合前）
+### VD-020　出典照合済み・監修待ち
 
 > 慢性の AR は弁尖の異常、大動脈基部の拡大、またはその両方で起こる。弁の形態異常では二尖弁が最も多く、大動脈の拡大を伴いやすい。急性の重症 AR の原因として多いのは感染性心内膜炎と大動脈解離で、まれに経カテーテル手技のあとや鈍的胸部外傷でも起こる。
 
 - 条件：guideline: 英国心エコー図学会（BSE）大動脈弁閉鎖不全症の心エコー評価ガイドライン 2025／region: 英国（心エコー評価の基準）
 - 鑑別・補足：急性の重症 AR では大動脈解離と感染性心内膜炎を考える
-- 出典：Victor K, Ring L, Tsampasian V, et al. Echocardiographic assessment of aortic regurgitation: a practical guideline from the British Society of Echocardiography. Echo Res Pract 2025;12:3　[DOI 10.1186/s44156-024-00067-8](https://doi.org/10.1186/s44156-024-00067-8)（区分 OPEN）
+- 出典：Victor K, Ring L, Tsampasian V, et al. Echocardiographic assessment of aortic regurgitation: a practical guideline from the British Society of Echocardiography. Echo Res Pract 2025;12:3　[DOI 10.1186/s44156-024-00067-8](https://doi.org/10.1186/s44156-024-00067-8)　[PMID 39871328](https://pubmed.ncbi.nlm.nih.gov/39871328/)（区分 OPEN）
 - 出題基準：医学各論 Ⅴ-4-B-②（大動脈弁閉鎖不全症、a）　コアカリ：PS-02-06-05 (id: JkxnuQw)；TBL-01-00-176 (id: Jlvnlts)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VD-020&card_id=VD-020&version=f8dc167032)　（版 `f8dc167032`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VD-020&card_id=VD-020&version=44426ca047)　（版 `44426ca047`）
 
-**[ここまでの 3 件（VD-018〜VD-020）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20VD-018%E3%80%9CVD-020&cards=VD-018%20d4738c5f5b%0AVD-019%205649086bf1%0AVD-020%20f8dc167032)**
+**[ここまでの 3 件（VD-018〜VD-020）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20VD-018%E3%80%9CVD-020&cards=VD-018%20651ad328d5%0AVD-019%2036d7522b7b%0AVD-020%2044426ca047)**
 
 ---
 
 ## 三尖弁閉鎖不全症
 
-### VD-022　下書き（出典の照合前）
+### VD-022　出典照合済み・監修待ち
 
 > 三尖弁の異常で最も多いのは二次性（機能性）の三尖弁閉鎖不全症（TR）で、主に心房細動や左心系の疾患による弁輪拡大で起こる。一次性の原因には Ebstein 奇形、リウマチ熱、感染性心内膜炎、粘液腫様変性、カルチノイド、放射線、一部のセロトニン作動薬、ペースメーカーなどのリードやカテーテルによる損傷がある。僧帽弁疾患の患者の約30%は、毛細血管後性の肺高血圧のために有意な TR を合併する。
 
 - 条件：guideline: 英国心エコー図学会（BSE）三尖弁・肺動脈弁の心エコー評価ガイドライン 2020／region: 英国（心エコー評価の基準）
 - 不確実性：約30%は総説部分の記載（二次資料経由）。著者最終稿で確認
-- 出典：Zaidi A, Oxborough D, Augustine DX, et al. Echocardiographic assessment of the tricuspid and pulmonary valves: a practical guideline from the British Society of Echocardiography. Echo Res Pract 2020;7:G95-G122　[DOI 10.1530/ERP-20-0033](https://doi.org/10.1530/ERP-20-0033)（区分 RESTRICTED）
+- 出典：Zaidi A, Oxborough D, Augustine DX, et al. Echocardiographic assessment of the tricuspid and pulmonary valves: a practical guideline from the British Society of Echocardiography. Echo Res Pract 2020;7:G95-G122　[DOI 10.1530/ERP-20-0033](https://doi.org/10.1530/ERP-20-0033)　[PMID 33339003](https://pubmed.ncbi.nlm.nih.gov/33339003/)（区分 RESTRICTED）
 - 出題基準：医学各論 Ⅴ-4-C-①（三尖弁閉鎖不全症、a）　コアカリ：PS-02-06-05 (id: JkxnuQw)；TBL-01-00-177 (id: Jlvnlt4)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VD-022&card_id=VD-022&version=6dd12579cb)　（版 `6dd12579cb`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VD-022&card_id=VD-022&version=d2af75a965)　（版 `d2af75a965`）
 
-### VD-023　下書き（出典の照合前）
+### VD-023　出典照合済み・監修待ち
 
 > BSE は重症 TR の目安として、3D心エコーの縮流部面積0.4 cm²超、2D の PISA 法による逆流量45 mL超（3D の PISA 法では75 mL超）、心臓MRIでの逆流率50%以上をあげている。弁の構造が正常で右房・右室の拡大がない軽い TR は、健常者にもよくみられる。
 
 - 条件：guideline: 英国心エコー図学会（BSE）三尖弁・肺動脈弁の心エコー評価ガイドライン 2020／region: 英国（心エコー評価の基準）
 - 不確実性：2D の縮流部幅、有効逆流弁口面積、肝静脈の収縮期逆流などの数値は、取得した著者最終稿の表が途中で切れていて未確認
-- 出典：Zaidi A, Oxborough D, Augustine DX, et al. Echocardiographic assessment of the tricuspid and pulmonary valves: a practical guideline from the British Society of Echocardiography. Echo Res Pract 2020;7:G95-G122　[DOI 10.1530/ERP-20-0033](https://doi.org/10.1530/ERP-20-0033)（区分 RESTRICTED）
+- 出典：Zaidi A, Oxborough D, Augustine DX, et al. Echocardiographic assessment of the tricuspid and pulmonary valves: a practical guideline from the British Society of Echocardiography. Echo Res Pract 2020;7:G95-G122　[DOI 10.1530/ERP-20-0033](https://doi.org/10.1530/ERP-20-0033)　[PMID 33339003](https://pubmed.ncbi.nlm.nih.gov/33339003/)（区分 RESTRICTED）
 - 出題基準：医学各論 Ⅴ-4-C-①（三尖弁閉鎖不全症、a）　コアカリ：PS-02-06-05 (id: JkxnuQw)；TBL-01-00-177 (id: Jlvnlt4)；TBL-02-05-027 (id: JlAKpf4)；TBL-02-05-029 (id: JlAKpgA)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VD-023&card_id=VD-023&version=68ec334b03)　（版 `68ec334b03`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VD-023&card_id=VD-023&version=19f8d01592)　（版 `19f8d01592`）
 
-**[ここまでの 2 件（VD-022〜VD-023）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20VD-022%E3%80%9CVD-023&cards=VD-022%206dd12579cb%0AVD-023%2068ec334b03)**
+**[ここまでの 2 件（VD-022〜VD-023）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20VD-022%E3%80%9CVD-023&cards=VD-022%20d2af75a965%0AVD-023%2019f8d01592)**
 
 ---
 
 ## 連合弁膜症
 
-### VD-033　下書き（出典の照合前）
+### VD-033　出典照合済み・監修待ち
 
 > 連合弁膜症（2つ以上の弁に狭窄・閉鎖不全が併存する状態）の病態は、病変の組み合わせによって決まる。一方の病変が他方の血行動態を修飾するため、狭窄・逆流の重症度評価に用いられる心エコーの指標の多くは単弁病変で検証されたものであり、単弁病変の重症度基準をそのまま適用できず、複数の指標と所見を統合して評価する必要がある。
 
@@ -388,7 +388,7 @@
 - 出題基準：医学各論 Ⅴ-4-C-③（連合弁膜症、b）　コアカリ：PS-02-06-05 (id: JkxnuQw)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VD-033&card_id=VD-033&version=016c967ff8)　（版 `016c967ff8`）
 
-### VD-034　下書き（出典の照合前）
+### VD-034　出典照合済み・監修待ち
 
 > 連合弁膜症では、介入の時期と方法は主病変を軸に、併存病変を含めた全体の重症度と手術リスクを踏まえて判断される。重症の大動脈弁狭窄に重症の一次性僧帽弁閉鎖不全を合併する場合は、外科的大動脈弁置換と僧帽弁手術の同時施行が基本とされ、手術リスクが高い場合は経カテーテル治療を段階的に組み合わせる選択肢がある。また、大動脈弁の狭窄と閉鎖不全が中等症同士で合併する混合性病変でも、左室機能低下があれば外科的大動脈弁置換の適応となりうる。
 

@@ -1,6 +1,6 @@
 # AB 腹膜・腹壁・急性腹症 の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-16
+[← 一覧に戻る](README.md)　更新：2026-12-18
 
 全 119 件のうち、監修済み 0 件。
 
@@ -579,438 +579,438 @@
 
 ## 急性虫垂炎
 
-### AB-055　下書き（出典の照合前）
+### AB-055　出典照合済み・監修待ち
 
 > 急性虫垂炎の生涯リスクは米国で9%、欧州で8%、アフリカで2%と報告されている。
 
 - 条件：guideline: WSES Jerusalem GL 2020／region: 国際
 - 不確実性：数値はWSES ガイドラインが引用した研究による（二次資料経由）
-- 出典：Di Saverio S, Podda M, De Simone B, et al. Diagnosis and treatment of acute appendicitis: 2020 update of the WSES Jerusalem guidelines. World J Emerg Surg 2020;15:27　[DOI 10.1186/s13017-020-00306-3](https://doi.org/10.1186/s13017-020-00306-3)（区分 OPEN）
+- 出典：Di Saverio S, Podda M, De Simone B, et al. Diagnosis and treatment of acute appendicitis: 2020 update of the WSES Jerusalem guidelines. World J Emerg Surg 2020;15:27　[DOI 10.1186/s13017-020-00306-3](https://doi.org/10.1186/s13017-020-00306-3)　[PMID 32295644](https://pubmed.ncbi.nlm.nih.gov/32295644/)（区分 OPEN）
 - 出題基準：医学各論 Ⅵ-3-B-②（虫垂炎、a）　コアカリ：PS-02-08-05 (id: JkxnuRY)；TBL-01-00-264 (id: Jlvnl3k)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-055&card_id=AB-055&version=1970f89af9)　（版 `1970f89af9`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-055&card_id=AB-055&version=d0ef64cc9f)　（版 `d0ef64cc9f`）
 
-### AB-056　下書き（出典の照合前）
+### AB-056　出典照合済み・監修待ち
 
 > WSES 2020 は、成人の急性虫垂炎の予測に AIR スコアと AAS スコアを使うことを推奨し、Alvarado スコアは虫垂炎の確定には使わないよう提案している。Alvarado スコア5点未満は感度99%で除外に使える。小児では臨床スコアだけで診断しないよう提案している。
 
 - 条件：guideline: WSES Jerusalem GL 2020／region: 国際
 - よくある誤解：Alvarado スコアが高ければ虫垂炎と確定できる
-- 出典：Di Saverio S, Podda M, De Simone B, et al. Diagnosis and treatment of acute appendicitis: 2020 update of the WSES Jerusalem guidelines. World J Emerg Surg 2020;15:27　[DOI 10.1186/s13017-020-00306-3](https://doi.org/10.1186/s13017-020-00306-3)（区分 OPEN）
+- 出典：Di Saverio S, Podda M, De Simone B, et al. Diagnosis and treatment of acute appendicitis: 2020 update of the WSES Jerusalem guidelines. World J Emerg Surg 2020;15:27　[DOI 10.1186/s13017-020-00306-3](https://doi.org/10.1186/s13017-020-00306-3)　[PMID 32295644](https://pubmed.ncbi.nlm.nih.gov/32295644/)（区分 OPEN）
 - 出題基準：医学各論 Ⅵ-3-B-②（虫垂炎、a）　コアカリ：PS-02-08-05 (id: JkxnuRY)；TBL-01-00-264 (id: Jlvnl3k)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-056&card_id=AB-056&version=0ca6fabdac)　（版 `0ca6fabdac`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-056&card_id=AB-056&version=bcc8bcddb7)　（版 `bcc8bcddb7`）
 
-### AB-057　下書き（出典の照合前）
+### AB-057　出典照合済み・監修待ち
 
 > WSES 2020 は、成人・小児とも最初の画像検査としてベッドサイドの超音波検査（POCUS）を推奨し、CT を撮る場合は標準線量より低線量の造影 CT を推奨している。小児では CT を最初の画像検査としてルーチンに使わないよう提案している。
 
 - 条件：guideline: WSES Jerusalem GL 2020／region: 国際
-- 出典：Di Saverio S, Podda M, De Simone B, et al. Diagnosis and treatment of acute appendicitis: 2020 update of the WSES Jerusalem guidelines. World J Emerg Surg 2020;15:27　[DOI 10.1186/s13017-020-00306-3](https://doi.org/10.1186/s13017-020-00306-3)（区分 OPEN）
+- 出典：Di Saverio S, Podda M, De Simone B, et al. Diagnosis and treatment of acute appendicitis: 2020 update of the WSES Jerusalem guidelines. World J Emerg Surg 2020;15:27　[DOI 10.1186/s13017-020-00306-3](https://doi.org/10.1186/s13017-020-00306-3)　[PMID 32295644](https://pubmed.ncbi.nlm.nih.gov/32295644/)（区分 OPEN）
 - 出題基準：医学各論 Ⅵ-3-B-②（虫垂炎、a）　コアカリ：PS-02-08-05 (id: JkxnuRY)；TBL-01-00-264 (id: Jlvnl3k)；TBL-02-07-029 (id: JlAKplA)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-057&card_id=AB-057&version=9bb7803a11)　（版 `9bb7803a11`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-057&card_id=AB-057&version=1dacb190ab)　（版 `1dacb190ab`）
 
-### AB-058　下書き（出典の照合前）
+### AB-058　出典照合済み・監修待ち
 
 > 妊婦で虫垂炎を疑う場合、WSES 2020 は最初に段階的圧迫法の経腹超音波検査を行い、診断がつかなければ MRI を行うことを提案している。妊娠中の虫垂炎は抗菌薬による非手術的治療を行わず、手術は腹腔鏡下で行うことを提案している。
 
 - 条件：guideline: WSES Jerusalem GL 2020／region: 国際
 - よくある誤解：妊娠中の虫垂炎はまず抗菌薬で治療する
-- 出典：Di Saverio S, Podda M, De Simone B, et al. Diagnosis and treatment of acute appendicitis: 2020 update of the WSES Jerusalem guidelines. World J Emerg Surg 2020;15:27　[DOI 10.1186/s13017-020-00306-3](https://doi.org/10.1186/s13017-020-00306-3)（区分 OPEN）
+- 出典：Di Saverio S, Podda M, De Simone B, et al. Diagnosis and treatment of acute appendicitis: 2020 update of the WSES Jerusalem guidelines. World J Emerg Surg 2020;15:27　[DOI 10.1186/s13017-020-00306-3](https://doi.org/10.1186/s13017-020-00306-3)　[PMID 32295644](https://pubmed.ncbi.nlm.nih.gov/32295644/)（区分 OPEN）
 - 出題基準：医学各論 Ⅵ-3-B-②（虫垂炎、a）　コアカリ：PS-02-08-05 (id: JkxnuRY)；TBL-01-00-264 (id: Jlvnl3k)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-058&card_id=AB-058&version=2650f83988)　（版 `2650f83988`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-058&card_id=AB-058&version=5eb24de60d)　（版 `5eb24de60d`）
 
-### AB-059　下書き（出典の照合前）
+### AB-059　出典照合済み・監修待ち
 
 > WSES 2020 は、糞石のない単純性虫垂炎の一部の患者には、抗菌薬による非手術的治療を手術に代わる選択肢として話し合うことを推奨している。ただし1年以内の再発は27.4%、APPAC 試験の5年追跡では遅発性の再発の可能性が39.1%と報告され、糞石は治療失敗の独立した危険因子である。
 
 - 条件：guideline: WSES Jerusalem GL 2020／region: 国際
 - よくある誤解：抗菌薬で治った虫垂炎は再発しない
 - 不確実性：再発率はガイドラインが引用した研究による（二次資料経由）
-- 出典：Di Saverio S, Podda M, De Simone B, et al. Diagnosis and treatment of acute appendicitis: 2020 update of the WSES Jerusalem guidelines. World J Emerg Surg 2020;15:27　[DOI 10.1186/s13017-020-00306-3](https://doi.org/10.1186/s13017-020-00306-3)（区分 OPEN）
+- 出典：Di Saverio S, Podda M, De Simone B, et al. Diagnosis and treatment of acute appendicitis: 2020 update of the WSES Jerusalem guidelines. World J Emerg Surg 2020;15:27　[DOI 10.1186/s13017-020-00306-3](https://doi.org/10.1186/s13017-020-00306-3)　[PMID 32295644](https://pubmed.ncbi.nlm.nih.gov/32295644/)（区分 OPEN）
 - 出題基準：医学各論 Ⅵ-3-B-②（虫垂炎、a）　コアカリ：PS-02-08-05 (id: JkxnuRY)；TBL-01-00-264 (id: Jlvnl3k)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-059&card_id=AB-059&version=a0743d2ab3)　（版 `a0743d2ab3`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-059&card_id=AB-059&version=35664cae2e)　（版 `35664cae2e`）
 
-### AB-060　下書き（出典の照合前）
+### AB-060　出典照合済み・監修待ち
 
 > WSES 2020 は、手術が必要な虫垂炎では24時間以内の次の手術枠で腹腔鏡下虫垂切除術を予定し、24時間を超えて遅らせないことを推奨している。小児の複雑性虫垂炎では8時間以内の早期手術を勧めている。術式は、設備と技術があれば開腹より腹腔鏡下を推奨している。
 
 - 条件：guideline: WSES Jerusalem GL 2020／region: 国際
 - よくある誤解：虫垂炎は診断したら夜間でも直ちに手術しなければならない
-- 出典：Di Saverio S, Podda M, De Simone B, et al. Diagnosis and treatment of acute appendicitis: 2020 update of the WSES Jerusalem guidelines. World J Emerg Surg 2020;15:27　[DOI 10.1186/s13017-020-00306-3](https://doi.org/10.1186/s13017-020-00306-3)（区分 OPEN）
+- 出典：Di Saverio S, Podda M, De Simone B, et al. Diagnosis and treatment of acute appendicitis: 2020 update of the WSES Jerusalem guidelines. World J Emerg Surg 2020;15:27　[DOI 10.1186/s13017-020-00306-3](https://doi.org/10.1186/s13017-020-00306-3)　[PMID 32295644](https://pubmed.ncbi.nlm.nih.gov/32295644/)（区分 OPEN）
 - 出題基準：医学各論 Ⅵ-3-B-②（虫垂炎、a）　コアカリ：PS-02-08-05 (id: JkxnuRY)；TBL-01-00-264 (id: Jlvnl3k)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-060&card_id=AB-060&version=4f5f0b3bd2)　（版 `4f5f0b3bd2`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-060&card_id=AB-060&version=b5945e2139)　（版 `b5945e2139`）
 
-### AB-061　下書き（出典の照合前）
+### AB-061　出典照合済み・監修待ち
 
 > WSES 2020 は、急性虫垂炎の手術前に広域抗菌薬を1回投与し、単純性虫垂炎では術後の抗菌薬を投与しないことを推奨している。複雑性虫垂炎でも感染源の制御が十分なら、術後の抗菌薬を3〜5日より延ばさないことを推奨している。
 
 - 条件：guideline: WSES Jerusalem GL 2020／region: 国際
 - よくある誤解：虫垂切除後は全例に抗菌薬を数日続ける
-- 出典：Di Saverio S, Podda M, De Simone B, et al. Diagnosis and treatment of acute appendicitis: 2020 update of the WSES Jerusalem guidelines. World J Emerg Surg 2020;15:27　[DOI 10.1186/s13017-020-00306-3](https://doi.org/10.1186/s13017-020-00306-3)（区分 OPEN）
+- 出典：Di Saverio S, Podda M, De Simone B, et al. Diagnosis and treatment of acute appendicitis: 2020 update of the WSES Jerusalem guidelines. World J Emerg Surg 2020;15:27　[DOI 10.1186/s13017-020-00306-3](https://doi.org/10.1186/s13017-020-00306-3)　[PMID 32295644](https://pubmed.ncbi.nlm.nih.gov/32295644/)（区分 OPEN）
 - 出題基準：医学各論 Ⅵ-3-B-②（虫垂炎、a）　コアカリ：PS-02-08-05 (id: JkxnuRY)；TBL-01-00-264 (id: Jlvnl3k)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-061&card_id=AB-061&version=b57c869704)　（版 `b57c869704`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-061&card_id=AB-061&version=6c2e3a0f19)　（版 `6c2e3a0f19`）
 
-### AB-062　下書き（出典の照合前）
+### AB-062　出典照合済み・監修待ち
 
 > WSES 2020 は、膿瘍を伴う虫垂炎では、腹腔鏡の技術がない施設では抗菌薬と（可能なら）経皮的ドレナージによる非手術的治療を提案している。40歳未満と小児では非手術的治療のあとにルーチンの待機的虫垂切除術を行わないことを推奨し、40歳以上では大腸内視鏡と造影 CT で腫瘍を確認することを提案している。
 
 - 条件：guideline: WSES Jerusalem GL 2020／region: 国際
 - よくある誤解：膿瘍形成性虫垂炎は治癒後に全例で待機的虫垂切除術を行う
-- 出典：Di Saverio S, Podda M, De Simone B, et al. Diagnosis and treatment of acute appendicitis: 2020 update of the WSES Jerusalem guidelines. World J Emerg Surg 2020;15:27　[DOI 10.1186/s13017-020-00306-3](https://doi.org/10.1186/s13017-020-00306-3)（区分 OPEN）
+- 出典：Di Saverio S, Podda M, De Simone B, et al. Diagnosis and treatment of acute appendicitis: 2020 update of the WSES Jerusalem guidelines. World J Emerg Surg 2020;15:27　[DOI 10.1186/s13017-020-00306-3](https://doi.org/10.1186/s13017-020-00306-3)　[PMID 32295644](https://pubmed.ncbi.nlm.nih.gov/32295644/)（区分 OPEN）
 - 出題基準：医学各論 Ⅵ-3-B-②（虫垂炎、a）　コアカリ：PS-02-08-05 (id: JkxnuRY)；TBL-01-00-264 (id: Jlvnl3k)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-062&card_id=AB-062&version=6e8d5c356b)　（版 `6e8d5c356b`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-062&card_id=AB-062&version=6a5031a8a6)　（版 `6a5031a8a6`）
 
-**[ここまでの 8 件（AB-055〜AB-062）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20AB-055%E3%80%9CAB-062&cards=AB-055%201970f89af9%0AAB-056%200ca6fabdac%0AAB-057%209bb7803a11%0AAB-058%202650f83988%0AAB-059%20a0743d2ab3%0AAB-060%204f5f0b3bd2%0AAB-061%20b57c869704%0AAB-062%206e8d5c356b)**
+**[ここまでの 8 件（AB-055〜AB-062）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20AB-055%E3%80%9CAB-062&cards=AB-055%20d0ef64cc9f%0AAB-056%20bcc8bcddb7%0AAB-057%201dacb190ab%0AAB-058%205eb24de60d%0AAB-059%2035664cae2e%0AAB-060%20b5945e2139%0AAB-061%206c2e3a0f19%0AAB-062%206a5031a8a6)**
 
 ---
 
 ## 癒着性小腸閉塞
 
-### AB-063　下書き（出典の照合前）
+### AB-063　出典照合済み・監修待ち
 
 > 小腸閉塞の原因で最も多いのは術後の癒着で、約60%を占める。大腸切除後には10人に1人が3年以内に少なくとも1回の小腸閉塞を起こす。
 
 - 条件：guideline: Bologna ASBO GL 2017 update（WSES）／region: 国際
 - 不確実性：数値はガイドラインが引用した研究による（二次資料経由）
-- 出典：Ten Broek RPG, Krielen P, Di Saverio S, et al. Bologna guidelines for diagnosis and management of adhesive small bowel obstruction (ASBO): 2017 update. World J Emerg Surg 2018;13:24　[DOI 10.1186/s13017-018-0185-2](https://doi.org/10.1186/s13017-018-0185-2)（区分 OPEN）
+- 出典：Ten Broek RPG, Krielen P, Di Saverio S, et al. Bologna guidelines for diagnosis and management of adhesive small bowel obstruction (ASBO): 2017 update. World J Emerg Surg 2018;13:24　[DOI 10.1186/s13017-018-0185-2](https://doi.org/10.1186/s13017-018-0185-2)　[PMID 29946347](https://pubmed.ncbi.nlm.nih.gov/29946347/)（区分 OPEN）
 - 出題基準：医学各論 Ⅵ-10-A-①（単純性腸閉塞、a）　コアカリ：PS-02-08-05 (id: JkxnuRY)；TBL-01-00-265 (id: Jlvnl3o)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-063&card_id=AB-063&version=be499a9fd1)　（版 `be499a9fd1`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-063&card_id=AB-063&version=08dafa66b6)　（版 `08dafa66b6`）
 
-### AB-064　下書き（出典の照合前）
+### AB-064　出典照合済み・監修待ち
 
 > 癒着性小腸閉塞では、CT は絞扼と緊急手術の必要性を約90%の精度で予測する。閉鎖ループ、腸管虚血の所見、腹水は、手術を遅らせるべきでないことを示す。
 
 - 条件：guideline: Bologna ASBO GL 2017 update（WSES）／region: 国際
 - よくある誤解：腸閉塞の手術適応は腹部単純 X 線で判断する
-- 出典：Ten Broek RPG, Krielen P, Di Saverio S, et al. Bologna guidelines for diagnosis and management of adhesive small bowel obstruction (ASBO): 2017 update. World J Emerg Surg 2018;13:24　[DOI 10.1186/s13017-018-0185-2](https://doi.org/10.1186/s13017-018-0185-2)（区分 OPEN）
+- 出典：Ten Broek RPG, Krielen P, Di Saverio S, et al. Bologna guidelines for diagnosis and management of adhesive small bowel obstruction (ASBO): 2017 update. World J Emerg Surg 2018;13:24　[DOI 10.1186/s13017-018-0185-2](https://doi.org/10.1186/s13017-018-0185-2)　[PMID 29946347](https://pubmed.ncbi.nlm.nih.gov/29946347/)（区分 OPEN）
 - 出題基準：医学各論 Ⅵ-10-D-②（絞扼性腸閉塞、a）　コアカリ：PS-02-08-05 (id: JkxnuRY)；TBL-01-00-265 (id: Jlvnl3o)；TBL-02-07-029 (id: JlAKplA)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-064&card_id=AB-064&version=267dd9d9de)　（版 `267dd9d9de`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-064&card_id=AB-064&version=e1110e1d93)　（版 `e1110e1d93`）
 
-### AB-065　下書き（出典の照合前）
+### AB-065　出典照合済み・監修待ち
 
 > 腹膜炎、絞扼、腸管虚血の徴候がない癒着性小腸閉塞は、絶飲食と経鼻胃管または長いイレウス管による減圧で、まず非手術的治療を行う。成功率は約70〜90%で、改善しない場合に手術に移るまでの期間は72時間が安全で適切とされている。
 
 - 条件：guideline: Bologna ASBO GL 2017 update（WSES）／region: 国際
 - よくある誤解：癒着性腸閉塞は改善するまで何日でも保存的治療を続けてよい
-- 出典：Ten Broek RPG, Krielen P, Di Saverio S, et al. Bologna guidelines for diagnosis and management of adhesive small bowel obstruction (ASBO): 2017 update. World J Emerg Surg 2018;13:24　[DOI 10.1186/s13017-018-0185-2](https://doi.org/10.1186/s13017-018-0185-2)（区分 OPEN）
+- 出典：Ten Broek RPG, Krielen P, Di Saverio S, et al. Bologna guidelines for diagnosis and management of adhesive small bowel obstruction (ASBO): 2017 update. World J Emerg Surg 2018;13:24　[DOI 10.1186/s13017-018-0185-2](https://doi.org/10.1186/s13017-018-0185-2)　[PMID 29946347](https://pubmed.ncbi.nlm.nih.gov/29946347/)（区分 OPEN）
 - 出題基準：医学各論 Ⅵ-10-A-①（単純性腸閉塞、a）　コアカリ：PS-02-08-05 (id: JkxnuRY)；TBL-01-00-265 (id: Jlvnl3o)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-065&card_id=AB-065&version=520518747a)　（版 `520518747a`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-065&card_id=AB-065&version=b2b7d5f318)　（版 `b2b7d5f318`）
 
-### AB-066　下書き（出典の照合前）
+### AB-066　出典照合済み・監修待ち
 
 > 癒着性小腸閉塞では水溶性造影剤を投与し、24時間後の腹部 X 線で造影剤が大腸に達していなければ、非手術的治療の失敗を強く示唆する。水溶性造影剤の検査は手術の必要性を予測し、入院期間を短くし、手術の必要性を減らすとする報告もある。
 
 - 条件：guideline: Bologna ASBO GL 2017 update（WSES）／region: 国際
 - 不確実性：造影剤の量は本文に記載がない
-- 出典：Ten Broek RPG, Krielen P, Di Saverio S, et al. Bologna guidelines for diagnosis and management of adhesive small bowel obstruction (ASBO): 2017 update. World J Emerg Surg 2018;13:24　[DOI 10.1186/s13017-018-0185-2](https://doi.org/10.1186/s13017-018-0185-2)（区分 OPEN）
+- 出典：Ten Broek RPG, Krielen P, Di Saverio S, et al. Bologna guidelines for diagnosis and management of adhesive small bowel obstruction (ASBO): 2017 update. World J Emerg Surg 2018;13:24　[DOI 10.1186/s13017-018-0185-2](https://doi.org/10.1186/s13017-018-0185-2)　[PMID 29946347](https://pubmed.ncbi.nlm.nih.gov/29946347/)（区分 OPEN）
 - 出題基準：医学各論 Ⅵ-10-A-①（単純性腸閉塞、a）　コアカリ：PS-02-08-05 (id: JkxnuRY)；TBL-01-00-265 (id: Jlvnl3o)；TBL-02-07-029 (id: JlAKplA)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-066&card_id=AB-066&version=8b18fde180)　（版 `8b18fde180`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-066&card_id=AB-066&version=0889c6fbc8)　（版 `0889c6fbc8`）
 
-### AB-067　下書き（出典の照合前）
+### AB-067　出典照合済み・監修待ち
 
 > 癒着性小腸閉塞の再発は、非手術的治療後で1年12%・5年20%、手術後で1年8%・5年16%と報告されている。ヒアルロン酸・カルボキシメチルセルロースの癒着防止材は、癒着の形成と、癒着性小腸閉塞による再手術を減らす（大腸手術での再手術の相対リスク0.49）。
 
 - 条件：guideline: Bologna ASBO GL 2017 update（WSES）／region: 国際
 - よくある誤解：癒着性腸閉塞は一度治れば再発しにくい
 - 不確実性：数値はガイドラインが引用した研究による（二次資料経由）
-- 出典：Ten Broek RPG, Krielen P, Di Saverio S, et al. Bologna guidelines for diagnosis and management of adhesive small bowel obstruction (ASBO): 2017 update. World J Emerg Surg 2018;13:24　[DOI 10.1186/s13017-018-0185-2](https://doi.org/10.1186/s13017-018-0185-2)（区分 OPEN）
+- 出典：Ten Broek RPG, Krielen P, Di Saverio S, et al. Bologna guidelines for diagnosis and management of adhesive small bowel obstruction (ASBO): 2017 update. World J Emerg Surg 2018;13:24　[DOI 10.1186/s13017-018-0185-2](https://doi.org/10.1186/s13017-018-0185-2)　[PMID 29946347](https://pubmed.ncbi.nlm.nih.gov/29946347/)（区分 OPEN）
 - 出題基準：医学各論 Ⅵ-10-A-①（単純性腸閉塞、a）　コアカリ：PS-02-08-05 (id: JkxnuRY)；TBL-01-00-265 (id: Jlvnl3o)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-067&card_id=AB-067&version=1c3f7543d2)　（版 `1c3f7543d2`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-067&card_id=AB-067&version=0b5a56815e)　（版 `0b5a56815e`）
 
-### AB-068　下書き（出典の照合前）
+### AB-068　出典照合済み・監修待ち
 
 > 癒着性小腸閉塞の手術では、選ばれた症例で腹腔鏡下の癒着剝離術が合併症を減らす可能性がある。ただし腸管損傷が6.3〜26.9%に起きたとする報告がある。
 
 - 条件：guideline: Bologna ASBO GL 2017 update（WSES）／region: 国際
 - 不確実性：腸管損傷の頻度はガイドラインが引用した研究による（二次資料経由）
-- 出典：Ten Broek RPG, Krielen P, Di Saverio S, et al. Bologna guidelines for diagnosis and management of adhesive small bowel obstruction (ASBO): 2017 update. World J Emerg Surg 2018;13:24　[DOI 10.1186/s13017-018-0185-2](https://doi.org/10.1186/s13017-018-0185-2)（区分 OPEN）
+- 出典：Ten Broek RPG, Krielen P, Di Saverio S, et al. Bologna guidelines for diagnosis and management of adhesive small bowel obstruction (ASBO): 2017 update. World J Emerg Surg 2018;13:24　[DOI 10.1186/s13017-018-0185-2](https://doi.org/10.1186/s13017-018-0185-2)　[PMID 29946347](https://pubmed.ncbi.nlm.nih.gov/29946347/)（区分 OPEN）
 - 出題基準：医学各論 Ⅵ-10-A-①（単純性腸閉塞、a）　コアカリ：PS-02-08-05 (id: JkxnuRY)；TBL-01-00-265 (id: Jlvnl3o)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-068&card_id=AB-068&version=1503de59d1)　（版 `1503de59d1`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-068&card_id=AB-068&version=cd515d9e94)　（版 `cd515d9e94`）
 
-**[ここまでの 6 件（AB-063〜AB-068）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20AB-063%E3%80%9CAB-068&cards=AB-063%20be499a9fd1%0AAB-064%20267dd9d9de%0AAB-065%20520518747a%0AAB-066%208b18fde180%0AAB-067%201c3f7543d2%0AAB-068%201503de59d1)**
+**[ここまでの 6 件（AB-063〜AB-068）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20AB-063%E3%80%9CAB-068&cards=AB-063%2008dafa66b6%0AAB-064%20e1110e1d93%0AAB-065%20b2b7d5f318%0AAB-066%200889c6fbc8%0AAB-067%200b5a56815e%0AAB-068%20cd515d9e94)**
 
 ---
 
 ## 鼠径部ヘルニア
 
-### AB-069　下書き（出典の照合前）
+### AB-069　出典照合済み・監修待ち
 
 > 鼠径部ヘルニアの生涯の発生率は、男性で27〜43%、女性で3〜6%と報告されている。
 
 - 条件：guideline: HerniaSurge 国際GL 2018／region: 国際
 - 不確実性：数値はHerniaSurge ガイドラインが引用した研究による（二次資料経由）
-- 出典：HerniaSurge Group. International guidelines for groin hernia management. Hernia 2018;22:1-165　[DOI 10.1007/s10029-017-1668-x](https://doi.org/10.1007/s10029-017-1668-x)（区分 RESTRICTED）
+- 出典：HerniaSurge Group. International guidelines for groin hernia management. Hernia 2018;22:1-165　[DOI 10.1007/s10029-017-1668-x](https://doi.org/10.1007/s10029-017-1668-x)　[PMID 29330835](https://pubmed.ncbi.nlm.nih.gov/29330835/)（区分 RESTRICTED）
 - 出題基準：医学各論 Ⅵ-9-A-②（鼠径ヘルニア、a）　コアカリ：PS-02-08-05 (id: JkxnuRY)；TBL-01-00-309 (id: Jlvnl78)；TBL-01-00-310 (id: Jlvnl8E)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-069&card_id=AB-069&version=271427c1d0)　（版 `271427c1d0`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-069&card_id=AB-069&version=32853aa43e)　（版 `32853aa43e`）
 
-### AB-070　下書き（出典の照合前）
+### AB-070　出典照合済み・監修待ち
 
 > 鼠径部ヘルニアの多くは身体診察で診断でき、超音波検査が必要になることはまれである。再発ヘルニアが疑われる場合は、診察に超音波検査を組み合わせることが勧められている。
 
 - 条件：guideline: HerniaSurge 国際GL 2018／region: 国際
-- 出典：HerniaSurge Group. International guidelines for groin hernia management. Hernia 2018;22:1-165　[DOI 10.1007/s10029-017-1668-x](https://doi.org/10.1007/s10029-017-1668-x)（区分 RESTRICTED）
+- 出典：HerniaSurge Group. International guidelines for groin hernia management. Hernia 2018;22:1-165　[DOI 10.1007/s10029-017-1668-x](https://doi.org/10.1007/s10029-017-1668-x)　[PMID 29330835](https://pubmed.ncbi.nlm.nih.gov/29330835/)（区分 RESTRICTED）
 - 出題基準：医学各論 Ⅵ-9-A-②（鼠径ヘルニア、a）　コアカリ：PS-02-08-05 (id: JkxnuRY)；TBL-01-00-309 (id: Jlvnl78)；TBL-01-00-310 (id: Jlvnl8E)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-070&card_id=AB-070&version=314f66f5ac)　（版 `314f66f5ac`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-070&card_id=AB-070&version=518051bfd2)　（版 `518051bfd2`）
 
-### AB-071　下書き（出典の照合前）
+### AB-071　出典照合済み・監修待ち
 
 > 症状がないか軽い男性の鼠径ヘルニアは、経過観察（watchful waiting）で管理してよい。ただし経過観察した患者の多くは最終的に手術を受け、5年で54%、10年で推定68%が手術に移行したと報告されている。
 
 - 条件：guideline: HerniaSurge 国際GL 2018／region: 国際
 - よくある誤解：鼠径ヘルニアは見つけたら全例すぐに手術が必要である
 - 不確実性：移行率はガイドラインが引用した研究による（二次資料経由）
-- 出典：HerniaSurge Group. International guidelines for groin hernia management. Hernia 2018;22:1-165　[DOI 10.1007/s10029-017-1668-x](https://doi.org/10.1007/s10029-017-1668-x)（区分 RESTRICTED）
+- 出典：HerniaSurge Group. International guidelines for groin hernia management. Hernia 2018;22:1-165　[DOI 10.1007/s10029-017-1668-x](https://doi.org/10.1007/s10029-017-1668-x)　[PMID 29330835](https://pubmed.ncbi.nlm.nih.gov/29330835/)（区分 RESTRICTED）
 - 出題基準：医学各論 Ⅵ-9-A-②（鼠径ヘルニア、a）　コアカリ：PS-02-08-05 (id: JkxnuRY)；TBL-01-00-309 (id: Jlvnl78)；TBL-01-00-310 (id: Jlvnl8E)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-071&card_id=AB-071&version=7bacead37a)　（版 `7bacead37a`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-071&card_id=AB-071&version=893afe23c4)　（版 `893afe23c4`）
 
-### AB-072　下書き（出典の照合前）
+### AB-072　出典照合済み・監修待ち
 
 > 鼠径ヘルニアの修復はメッシュを使う方法が第1選択で、開腹（Lichtenstein 法など）でも腹腔鏡・内視鏡下でもよい。腹腔鏡・内視鏡下の修復は、資源と技術があれば回復が早く、慢性疼痛が少なく、費用対効果もよい。
 
 - 条件：guideline: HerniaSurge 国際GL 2018／region: 国際
-- 出典：HerniaSurge Group. International guidelines for groin hernia management. Hernia 2018;22:1-165　[DOI 10.1007/s10029-017-1668-x](https://doi.org/10.1007/s10029-017-1668-x)（区分 RESTRICTED）
+- 出典：HerniaSurge Group. International guidelines for groin hernia management. Hernia 2018;22:1-165　[DOI 10.1007/s10029-017-1668-x](https://doi.org/10.1007/s10029-017-1668-x)　[PMID 29330835](https://pubmed.ncbi.nlm.nih.gov/29330835/)（区分 RESTRICTED）
 - 出題基準：医学各論 Ⅵ-9-A-②（鼠径ヘルニア、a）　コアカリ：PS-02-08-05 (id: JkxnuRY)；TBL-01-00-309 (id: Jlvnl78)；TBL-01-00-310 (id: Jlvnl8E)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-072&card_id=AB-072&version=caa2f62fe4)　（版 `caa2f62fe4`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-072&card_id=AB-072&version=a90e8c7688)　（版 `a90e8c7688`）
 
-### AB-073　下書き（出典の照合前）
+### AB-073　出典照合済み・監修待ち
 
 > 嵌頓・絞扼の危険因子には、女性、大腿ヘルニア、鼠径部ヘルニアによる入院歴がある。大腿ヘルニアは、技術があれば腹腔鏡・内視鏡下のメッシュ修復を時機を逃さず行うことが提案されている。
 
 - 条件：guideline: HerniaSurge 国際GL 2018／region: 国際
 - よくある誤解：大腿ヘルニアも症状がなければ経過観察でよい
-- 出典：HerniaSurge Group. International guidelines for groin hernia management. Hernia 2018;22:1-165　[DOI 10.1007/s10029-017-1668-x](https://doi.org/10.1007/s10029-017-1668-x)（区分 RESTRICTED）
+- 出典：HerniaSurge Group. International guidelines for groin hernia management. Hernia 2018;22:1-165　[DOI 10.1007/s10029-017-1668-x](https://doi.org/10.1007/s10029-017-1668-x)　[PMID 29330835](https://pubmed.ncbi.nlm.nih.gov/29330835/)（区分 RESTRICTED）
 - 出題基準：医学各論 Ⅵ-9-A-③（大腿ヘルニア、a）　コアカリ：PS-02-08-05 (id: JkxnuRY)；TBL-01-00-309 (id: Jlvnl78)；TBL-01-00-310 (id: Jlvnl8E)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-073&card_id=AB-073&version=f656632058)　（版 `f656632058`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-073&card_id=AB-073&version=c6b448c0a9)　（版 `c6b448c0a9`）
 
-### AB-074　下書き（出典の照合前）
+### AB-074　出典照合済み・監修待ち
 
 > 鼠径部ヘルニアの緊急手術は待機手術より合併症と死亡が多い。プールした解析では、待機手術の合併症は約8%・死亡0.2〜0.5%、緊急手術では合併症約32%・死亡4〜5.5%と報告されている。
 
 - 条件：guideline: HerniaSurge 国際GL 2018／region: 国際
 - 不確実性：数値はガイドラインが引用した研究による（二次資料経由）
-- 出典：HerniaSurge Group. International guidelines for groin hernia management. Hernia 2018;22:1-165　[DOI 10.1007/s10029-017-1668-x](https://doi.org/10.1007/s10029-017-1668-x)（区分 RESTRICTED）
+- 出典：HerniaSurge Group. International guidelines for groin hernia management. Hernia 2018;22:1-165　[DOI 10.1007/s10029-017-1668-x](https://doi.org/10.1007/s10029-017-1668-x)　[PMID 29330835](https://pubmed.ncbi.nlm.nih.gov/29330835/)（区分 RESTRICTED）
 - 出題基準：医学各論 Ⅵ-9-A-②（鼠径ヘルニア、a）　コアカリ：PS-02-08-05 (id: JkxnuRY)；TBL-01-00-309 (id: Jlvnl78)；TBL-01-00-310 (id: Jlvnl8E)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-074&card_id=AB-074&version=4b96787e3a)　（版 `4b96787e3a`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-074&card_id=AB-074&version=cdc5dce2e6)　（版 `cdc5dce2e6`）
 
-**[ここまでの 6 件（AB-069〜AB-074）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20AB-069%E3%80%9CAB-074&cards=AB-069%20271427c1d0%0AAB-070%20314f66f5ac%0AAB-071%207bacead37a%0AAB-072%20caa2f62fe4%0AAB-073%20f656632058%0AAB-074%204b96787e3a)**
+**[ここまでの 6 件（AB-069〜AB-074）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20AB-069%E3%80%9CAB-074&cards=AB-069%2032853aa43e%0AAB-070%20518051bfd2%0AAB-071%20893afe23c4%0AAB-072%20a90e8c7688%0AAB-073%20c6b448c0a9%0AAB-074%20cdc5dce2e6)**
 
 ---
 
 ## 腹膜炎・腹腔内感染症
 
-### AB-075　下書き（出典の照合前）
+### AB-075　出典照合済み・監修待ち
 
 > 腹腔内感染症は、感染が1つの臓器にとどまり腹膜に及んでいない「単純性」と、臓器を越えて限局性または汎発性の腹膜炎を起こした「複雑性」に分けられる。
 
 - 条件：guideline: WSES 腹腔内感染症 GL 2017／region: 国際
-- 出典：Sartelli M, Chichom-Mefire A, Labricciosa FM, et al. The management of intra-abdominal infections from a global perspective: 2017 WSES guidelines for management of intra-abdominal infections. World J Emerg Surg 2017;12:29　[DOI 10.1186/s13017-017-0141-6](https://doi.org/10.1186/s13017-017-0141-6)（区分 OPEN）
+- 出典：Sartelli M, Chichom-Mefire A, Labricciosa FM, et al. The management of intra-abdominal infections from a global perspective: 2017 WSES guidelines for management of intra-abdominal infections. World J Emerg Surg 2017;12:29　[DOI 10.1186/s13017-017-0141-6](https://doi.org/10.1186/s13017-017-0141-6)　[PMID 28702076](https://pubmed.ncbi.nlm.nih.gov/28702076/)（区分 OPEN）
 - 出題基準：医学各論 Ⅵ-9-B-①（細菌性腹膜炎、a）；医学各論 Ⅵ-10-C-①（急性腹膜炎、a）　コアカリ：PS-02-08-05 (id: JkxnuRY)；TBL-01-00-308 (id: Jlvnl70)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-075&card_id=AB-075&version=976ab63a6f)　（版 `976ab63a6f`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-075&card_id=AB-075&version=2e0116f858)　（版 `2e0116f858`）
 
-### AB-076　下書き（出典の照合前）
+### AB-076　出典照合済み・監修待ち
 
 > 腹膜炎は、消化管の連続性が保たれたまま起こる一次性（特発性細菌性腹膜炎など）、最も多い二次性（消化管穿孔などによる）、一次性または二次性の腹膜炎のあとに再燃する三次性に分けられる。
 
 - 条件：guideline: WSES 腹腔内感染症 GL 2017／region: 国際
 - 鑑別・補足：特発性細菌性腹膜炎の診断は LV 側のカードで扱い済み
 - よくある誤解：腹膜炎の多くは特発性細菌性腹膜炎である
-- 出典：Sartelli M, Chichom-Mefire A, Labricciosa FM, et al. The management of intra-abdominal infections from a global perspective: 2017 WSES guidelines for management of intra-abdominal infections. World J Emerg Surg 2017;12:29　[DOI 10.1186/s13017-017-0141-6](https://doi.org/10.1186/s13017-017-0141-6)（区分 OPEN）
+- 出典：Sartelli M, Chichom-Mefire A, Labricciosa FM, et al. The management of intra-abdominal infections from a global perspective: 2017 WSES guidelines for management of intra-abdominal infections. World J Emerg Surg 2017;12:29　[DOI 10.1186/s13017-017-0141-6](https://doi.org/10.1186/s13017-017-0141-6)　[PMID 28702076](https://pubmed.ncbi.nlm.nih.gov/28702076/)（区分 OPEN）
 - 出題基準：医学各論 Ⅵ-9-B-①（細菌性腹膜炎、a）；医学各論 Ⅵ-10-C-①（急性腹膜炎、a）；医学各論 Ⅵ-10-E-①（消化管穿孔、a）　コアカリ：PS-02-08-05 (id: JkxnuRY)；TBL-01-00-308 (id: Jlvnl70)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-076&card_id=AB-076&version=93c469862c)　（版 `93c469862c`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-076&card_id=AB-076&version=4adfe6b9c9)　（版 `4adfe6b9c9`）
 
-### AB-077　下書き（出典の照合前）
+### AB-077　出典照合済み・監修待ち
 
 > 腹腔内感染症の治療では、感染源の制御を可能な限り早く完全に行うことが重要で、手術などの処置が遅れたり不十分だったりすると転帰が大きく悪化する。適切な抗菌薬を早く始めることも治療の柱の1つである。世界の多施設研究（WISS）では、腹腔内感染症の全体の死亡率は9.2%だった。
 
 - 条件：guideline: WSES 腹腔内感染症 GL 2017／region: 国際
 - よくある誤解：腹膜炎は抗菌薬だけで治せる
 - 不確実性：死亡率はガイドラインが引用した研究による（二次資料経由）
-- 出典：Sartelli M, Chichom-Mefire A, Labricciosa FM, et al. The management of intra-abdominal infections from a global perspective: 2017 WSES guidelines for management of intra-abdominal infections. World J Emerg Surg 2017;12:29　[DOI 10.1186/s13017-017-0141-6](https://doi.org/10.1186/s13017-017-0141-6)（区分 OPEN）
+- 出典：Sartelli M, Chichom-Mefire A, Labricciosa FM, et al. The management of intra-abdominal infections from a global perspective: 2017 WSES guidelines for management of intra-abdominal infections. World J Emerg Surg 2017;12:29　[DOI 10.1186/s13017-017-0141-6](https://doi.org/10.1186/s13017-017-0141-6)　[PMID 28702076](https://pubmed.ncbi.nlm.nih.gov/28702076/)（区分 OPEN）
 - 出題基準：医学各論 Ⅵ-9-B-①（細菌性腹膜炎、a）；医学各論 Ⅵ-10-C-①（急性腹膜炎、a）　コアカリ：PS-02-08-05 (id: JkxnuRY)；TBL-01-00-308 (id: Jlvnl70)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-077&card_id=AB-077&version=30fcfe5955)　（版 `30fcfe5955`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-077&card_id=AB-077&version=aa02629a0d)　（版 `aa02629a0d`）
 
-**[ここまでの 3 件（AB-075〜AB-077）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20AB-075%E3%80%9CAB-077&cards=AB-075%20976ab63a6f%0AAB-076%2093c469862c%0AAB-077%2030fcfe5955)**
+**[ここまでの 3 件（AB-075〜AB-077）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20AB-075%E3%80%9CAB-077&cards=AB-075%202e0116f858%0AAB-076%204adfe6b9c9%0AAB-077%20aa02629a0d)**
 
 ---
 
 ## 急性腸間膜虚血
 
-### AB-078　下書き（出典の照合前）
+### AB-078　出典照合済み・監修待ち
 
 > 急性腸間膜虚血は、緊急外科入院の0.09〜0.2%とまれだが、年齢とともに増え、死亡率は50%を超える。原因は、上腸間膜動脈の塞栓症が約50%、血栓症が15〜25%、静脈血栓症が5〜15%で、非閉塞性腸間膜虚血（NOMI）は約20%を占める。
 
 - 条件：guideline: WSES 急性腸間膜虚血 GL 2022／region: 国際
 - よくある誤解：腸間膜虚血は血管が詰まった場合にしか起こらない
 - 不確実性：NOMI の割合は本文で約20%と25%の2通りに書かれている。数値はガイドラインが引用した研究による（二次資料経由）
-- 出典：Bala M, Catena F, Kashuk J, et al. Acute mesenteric ischemia: updated guidelines of the World Society of Emergency Surgery. World J Emerg Surg 2022;17:54　[DOI 10.1186/s13017-022-00443-x](https://doi.org/10.1186/s13017-022-00443-x)（区分 OPEN）
+- 出典：Bala M, Catena F, Kashuk J, et al. Acute mesenteric ischemia: updated guidelines of the World Society of Emergency Surgery. World J Emerg Surg 2022;17:54　[DOI 10.1186/s13017-022-00443-x](https://doi.org/10.1186/s13017-022-00443-x)　[PMID 36261857](https://pubmed.ncbi.nlm.nih.gov/36261857/)（区分 OPEN）
 - 出題基準：医学各論 Ⅵ-10-D-③（腸間膜動脈閉塞症、非閉塞性腸管虚血症<NOMI>、b）；医学各論 Ⅵ-10-D-④（腸間膜静脈血栓症、c）　コアカリ：PS-02-08-05 (id: JkxnuRY)；TBL-02-07-017 (id: JlAKpkM)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-078&card_id=AB-078&version=71c3006191)　（版 `71c3006191`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-078&card_id=AB-078&version=f77aba0478)　（版 `f77aba0478`）
 
-### AB-079　下書き（出典の照合前）
+### AB-079　出典照合済み・監修待ち
 
 > 身体所見に比べて不釣り合いに強い腹痛は、否定されるまで急性腸間膜虚血として扱うことが強く推奨されている。乳酸値2 mmol/L 超は不可逆的な腸管虚血と関連するが、単独で診断できるほど正確なバイオマーカーはない。
 
 - 条件：guideline: WSES 急性腸間膜虚血 GL 2022／region: 国際
 - よくある誤解：乳酸値が正常なら腸間膜虚血は否定できる
-- 出典：Bala M, Catena F, Kashuk J, et al. Acute mesenteric ischemia: updated guidelines of the World Society of Emergency Surgery. World J Emerg Surg 2022;17:54　[DOI 10.1186/s13017-022-00443-x](https://doi.org/10.1186/s13017-022-00443-x)（区分 OPEN）
+- 出典：Bala M, Catena F, Kashuk J, et al. Acute mesenteric ischemia: updated guidelines of the World Society of Emergency Surgery. World J Emerg Surg 2022;17:54　[DOI 10.1186/s13017-022-00443-x](https://doi.org/10.1186/s13017-022-00443-x)　[PMID 36261857](https://pubmed.ncbi.nlm.nih.gov/36261857/)（区分 OPEN）
 - 出題基準：医学各論 Ⅵ-10-D-③（腸間膜動脈閉塞症、非閉塞性腸管虚血症<NOMI>、b）　コアカリ：PS-02-08-05 (id: JkxnuRY)；TBL-02-07-017 (id: JlAKpkM)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-079&card_id=AB-079&version=cf58545a94)　（版 `cf58545a94`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-079&card_id=AB-079&version=da5a27b5ad)　（版 `da5a27b5ad`）
 
-### AB-080　下書き（出典の照合前）
+### AB-080　出典照合済み・監修待ち
 
 > 急性腸間膜虚血を疑ったら、遅滞なく CT 血管造影を行うことが強く推奨されている。診断（CT 血管造影）が6時間遅れるごとに死亡率が2倍になると述べられている。
 
 - 条件：guideline: WSES 急性腸間膜虚血 GL 2022／region: 国際
 - 不確実性：死亡率の倍増はガイドラインの記述による
-- 出典：Bala M, Catena F, Kashuk J, et al. Acute mesenteric ischemia: updated guidelines of the World Society of Emergency Surgery. World J Emerg Surg 2022;17:54　[DOI 10.1186/s13017-022-00443-x](https://doi.org/10.1186/s13017-022-00443-x)（区分 OPEN）
+- 出典：Bala M, Catena F, Kashuk J, et al. Acute mesenteric ischemia: updated guidelines of the World Society of Emergency Surgery. World J Emerg Surg 2022;17:54　[DOI 10.1186/s13017-022-00443-x](https://doi.org/10.1186/s13017-022-00443-x)　[PMID 36261857](https://pubmed.ncbi.nlm.nih.gov/36261857/)（区分 OPEN）
 - 出題基準：医学各論 Ⅵ-10-D-③（腸間膜動脈閉塞症、非閉塞性腸管虚血症<NOMI>、b）　コアカリ：PS-02-08-05 (id: JkxnuRY)；TBL-02-07-017 (id: JlAKpkM)；TBL-02-07-029 (id: JlAKplA)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-080&card_id=AB-080&version=140e81b4a2)　（版 `140e81b4a2`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-080&card_id=AB-080&version=96947b1878)　（版 `96947b1878`）
 
-### AB-081　下書き（出典の照合前）
+### AB-081　出典照合済み・監修待ち
 
 > 急性腸間膜虚血の治療では、動脈閉塞には技術があれば血管内治療による血行再建を第1選択とし、壊死した腸はすぐに切除する。再開腹（セカンドルック）は多くの場合24〜48時間以内に行う。腸間膜静脈血栓症は未分画ヘパリンの持続投与で治療できることが多い。
 
 - 条件：guideline: WSES 急性腸間膜虚血 GL 2022／region: 国際
-- 出典：Bala M, Catena F, Kashuk J, et al. Acute mesenteric ischemia: updated guidelines of the World Society of Emergency Surgery. World J Emerg Surg 2022;17:54　[DOI 10.1186/s13017-022-00443-x](https://doi.org/10.1186/s13017-022-00443-x)（区分 OPEN）
+- 出典：Bala M, Catena F, Kashuk J, et al. Acute mesenteric ischemia: updated guidelines of the World Society of Emergency Surgery. World J Emerg Surg 2022;17:54　[DOI 10.1186/s13017-022-00443-x](https://doi.org/10.1186/s13017-022-00443-x)　[PMID 36261857](https://pubmed.ncbi.nlm.nih.gov/36261857/)（区分 OPEN）
 - 出題基準：医学各論 Ⅵ-10-D-③（腸間膜動脈閉塞症、非閉塞性腸管虚血症<NOMI>、b）；医学各論 Ⅵ-10-D-④（腸間膜静脈血栓症、c）　コアカリ：PS-02-08-05 (id: JkxnuRY)；TBL-02-07-017 (id: JlAKpkM)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-081&card_id=AB-081&version=75c024d658)　（版 `75c024d658`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-081&card_id=AB-081&version=cc2ac09a86)　（版 `cc2ac09a86`）
 
-**[ここまでの 4 件（AB-078〜AB-081）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20AB-078%E3%80%9CAB-081&cards=AB-078%2071c3006191%0AAB-079%20cf58545a94%0AAB-080%20140e81b4a2%0AAB-081%2075c024d658)**
+**[ここまでの 4 件（AB-078〜AB-081）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20AB-078%E3%80%9CAB-081&cards=AB-078%20f77aba0478%0AAB-079%20da5a27b5ad%0AAB-080%2096947b1878%0AAB-081%20cc2ac09a86)**
 
 ---
 
 ## 腹腔内圧上昇と腹部コンパートメント症候群
 
-### AB-082　下書き（出典の照合前）
+### AB-082　出典照合済み・監修待ち
 
 > 重症成人の腹腔内圧は通常5〜7 mmHg である。腹腔内高血圧は12 mmHg 以上が持続または反復する状態と定義され、12〜15（I度）、16〜20（II度）、21〜25（III度）、25超（IV度）に分けられる。腹部コンパートメント症候群は、腹腔内圧が20 mmHg を超えて持続し、新たな臓器障害を伴う状態をいう。
 
 - 条件：guideline: WSACS 合意定義 2013／region: 国際
-- 出典：Kirkpatrick AW, Roberts DJ, De Waele J, et al. Intra-abdominal hypertension and the abdominal compartment syndrome: updated consensus definitions and clinical practice guidelines from the World Society of the Abdominal Compartment Syndrome. Intensive Care Med 2013;39:1190-1206　[DOI 10.1007/s00134-013-2906-z](https://doi.org/10.1007/s00134-013-2906-z)（区分 RESTRICTED）
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-082&card_id=AB-082&version=a997622ba8)　（版 `a997622ba8`）
+- 出典：Kirkpatrick AW, Roberts DJ, De Waele J, et al. Intra-abdominal hypertension and the abdominal compartment syndrome: updated consensus definitions and clinical practice guidelines from the World Society of the Abdominal Compartment Syndrome. Intensive Care Med 2013;39:1190-1206　[DOI 10.1007/s00134-013-2906-z](https://doi.org/10.1007/s00134-013-2906-z)　[PMID 23673399](https://pubmed.ncbi.nlm.nih.gov/23673399/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-082&card_id=AB-082&version=1e82e3f014)　（版 `1e82e3f014`）
 
-### AB-083　下書き（出典の照合前）
+### AB-083　出典照合済み・監修待ち
 
 > 腹腔内圧は膀胱内圧で測るのが標準で、滅菌生理食塩水を最大25 mL 注入し、仰臥位で腹筋の収縮がないことを確かめ、中腋窩線で零点を合わせ、呼気終末に mmHg で表す。腹部灌流圧は平均動脈圧から腹腔内圧を引いて求める。明らかな腹部コンパートメント症候群には減圧開腹術が推奨されている。
 
 - 条件：guideline: WSACS 合意定義 2013／region: 国際
-- 出典：Kirkpatrick AW, Roberts DJ, De Waele J, et al. Intra-abdominal hypertension and the abdominal compartment syndrome: updated consensus definitions and clinical practice guidelines from the World Society of the Abdominal Compartment Syndrome. Intensive Care Med 2013;39:1190-1206　[DOI 10.1007/s00134-013-2906-z](https://doi.org/10.1007/s00134-013-2906-z)（区分 RESTRICTED）
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-083&card_id=AB-083&version=1722941c84)　（版 `1722941c84`）
+- 出典：Kirkpatrick AW, Roberts DJ, De Waele J, et al. Intra-abdominal hypertension and the abdominal compartment syndrome: updated consensus definitions and clinical practice guidelines from the World Society of the Abdominal Compartment Syndrome. Intensive Care Med 2013;39:1190-1206　[DOI 10.1007/s00134-013-2906-z](https://doi.org/10.1007/s00134-013-2906-z)　[PMID 23673399](https://pubmed.ncbi.nlm.nih.gov/23673399/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-083&card_id=AB-083&version=230f232586)　（版 `230f232586`）
 
-**[ここまでの 2 件（AB-082〜AB-083）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20AB-082%E3%80%9CAB-083&cards=AB-082%20a997622ba8%0AAB-083%201722941c84)**
+**[ここまでの 2 件（AB-082〜AB-083）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20AB-082%E3%80%9CAB-083&cards=AB-082%201e82e3f014%0AAB-083%20230f232586)**
 
 ---
 
 ## 腹部外傷の基本
 
-### AB-084　下書き（出典の照合前）
+### AB-084　出典照合済み・監修待ち
 
 > 腹部外傷では、E-FAST（拡大した迅速超音波検査）が腹腔内の液体貯留を速やかに見つけるのに有効で、循環が安定しているか安定化した患者では造影 CT が標準の検査である。循環動態の不安定は、来院時の収縮期血圧90 mmHg 未満で皮膚の血管収縮を伴う状態などで定義される。
 
 - 条件：guideline: WSES 脾損傷 GL 2017／region: 国際
 - よくある誤解：腹部外傷では循環が不安定でもまず CT を撮る
-- 出典：Coccolini F, Montori G, Catena F, et al. Splenic trauma: WSES classification and guidelines for adult and pediatric patients. World J Emerg Surg 2017;12:40　[DOI 10.1186/s13017-017-0151-4](https://doi.org/10.1186/s13017-017-0151-4)（区分 OPEN）
+- 出典：Coccolini F, Montori G, Catena F, et al. Splenic trauma: WSES classification and guidelines for adult and pediatric patients. World J Emerg Surg 2017;12:40　[DOI 10.1186/s13017-017-0151-4](https://doi.org/10.1186/s13017-017-0151-4)　[PMID 28828034](https://pubmed.ncbi.nlm.nih.gov/28828034/)（区分 OPEN）
 - 出題基準：医学各論 Ⅵ-11-A-①（腹部外傷、a）　コアカリ：－
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-084&card_id=AB-084&version=9d591ca4e1)　（版 `9d591ca4e1`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-084&card_id=AB-084&version=d711c63ddd)　（版 `d711c63ddd`）
 
-### AB-085　下書き（出典の照合前）
+### AB-085　出典照合済み・監修待ち
 
 > 循環が安定し、ほかに手術を要する損傷がない脾損傷では、損傷の程度にかかわらず、まず非手術的治療を試みることが勧められている。CT で造影剤の血管外漏出がある安定した患者では、血管造影・塞栓術を第1の介入として考えてよい。
 
 - 条件：guideline: WSES 脾損傷 GL 2017／region: 国際
 - よくある誤解：脾損傷は重症度が高ければ全例で脾摘出術を行う
-- 出典：Coccolini F, Montori G, Catena F, et al. Splenic trauma: WSES classification and guidelines for adult and pediatric patients. World J Emerg Surg 2017;12:40　[DOI 10.1186/s13017-017-0151-4](https://doi.org/10.1186/s13017-017-0151-4)（区分 OPEN）
+- 出典：Coccolini F, Montori G, Catena F, et al. Splenic trauma: WSES classification and guidelines for adult and pediatric patients. World J Emerg Surg 2017;12:40　[DOI 10.1186/s13017-017-0151-4](https://doi.org/10.1186/s13017-017-0151-4)　[PMID 28828034](https://pubmed.ncbi.nlm.nih.gov/28828034/)（区分 OPEN）
 - 出題基準：医学各論 Ⅵ-11-B-⑤（脾損傷、b）　コアカリ：－
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-085&card_id=AB-085&version=a1214e5a69)　（版 `a1214e5a69`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-085&card_id=AB-085&version=999fdc3eb5)　（版 `999fdc3eb5`）
 
-### AB-086　下書き（出典の照合前）
+### AB-086　出典照合済み・監修待ち
 
 > 脾摘出術後のワクチン接種は術後14日以降に始めることが提案されている。脾摘出術や脾動脈塞栓術のあと15日より前に退院する場合は、退院前の接種が望ましい。
 
 - 条件：guideline: WSES 脾損傷 GL 2017／region: 国際
-- 出典：Coccolini F, Montori G, Catena F, et al. Splenic trauma: WSES classification and guidelines for adult and pediatric patients. World J Emerg Surg 2017;12:40　[DOI 10.1186/s13017-017-0151-4](https://doi.org/10.1186/s13017-017-0151-4)（区分 OPEN）
+- 出典：Coccolini F, Montori G, Catena F, et al. Splenic trauma: WSES classification and guidelines for adult and pediatric patients. World J Emerg Surg 2017;12:40　[DOI 10.1186/s13017-017-0151-4](https://doi.org/10.1186/s13017-017-0151-4)　[PMID 28828034](https://pubmed.ncbi.nlm.nih.gov/28828034/)（区分 OPEN）
 - 出題基準：医学各論 Ⅵ-11-B-⑤（脾損傷、b）　コアカリ：－
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-086&card_id=AB-086&version=c3625355a6)　（版 `c3625355a6`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-086&card_id=AB-086&version=99b65b5d4e)　（版 `99b65b5d4e`）
 
-**[ここまでの 3 件（AB-084〜AB-086）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20AB-084%E3%80%9CAB-086&cards=AB-084%209d591ca4e1%0AAB-085%20a1214e5a69%0AAB-086%20c3625355a6)**
+**[ここまでの 3 件（AB-084〜AB-086）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20AB-084%E3%80%9CAB-086&cards=AB-084%20d711c63ddd%0AAB-085%20999fdc3eb5%0AAB-086%2099b65b5d4e)**
 
 ---
 
 ## 嵌頓・絞扼ヘルニアの緊急手術
 
-### AB-087　下書き（出典の照合前）
+### AB-087　出典照合済み・監修待ち
 
 > 嵌頓ヘルニアは脱出した内容が還納できなくなった状態で、腸閉塞を伴うことがある。絞扼ヘルニアは、脱出した大網や腸管への血流が障害された状態をいう。腹壁ヘルニアは、鼠径部ヘルニア（鼠径ヘルニア、大腿ヘルニア）と腹壁瘢痕ヘルニア・臍ヘルニアなどの腹側ヘルニアに分けられる。
 
 - 条件：guideline: WSES 腹壁ヘルニア緊急修復 GL（Hernia 2020 要約版）／region: 国際
 - よくある誤解：還納できないヘルニアはすべて絞扼している
-- 出典：De Simone B, Birindelli A, Ansaloni L, et al. Emergency repair of complicated abdominal wall hernias: WSES guidelines. Hernia 2020;24:359-368（2017年改訂版 WSES GL の要約版）　[DOI 10.1007/s10029-019-02021-8](https://doi.org/10.1007/s10029-019-02021-8)（区分 RESTRICTED）
+- 出典：De Simone B, Birindelli A, Ansaloni L, et al. Emergency repair of complicated abdominal wall hernias: WSES guidelines. Hernia 2020;24:359-368（2017年改訂版 WSES GL の要約版）　[DOI 10.1007/s10029-019-02021-8](https://doi.org/10.1007/s10029-019-02021-8)　[PMID 31407109](https://pubmed.ncbi.nlm.nih.gov/31407109/)（区分 RESTRICTED）
 - 出題基準：医学各論 Ⅵ-10-D-①（嵌頓ヘルニア、a）；医学各論 Ⅵ-10-D-②（絞扼性腸閉塞、a）　コアカリ：PS-02-08-05 (id: JkxnuRY)；TBL-01-00-309 (id: Jlvnl78)；TBL-01-00-310 (id: Jlvnl8E)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-087&card_id=AB-087&version=2033d31cc8)　（版 `2033d31cc8`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-087&card_id=AB-087&version=f7cd253a39)　（版 `f7cd253a39`）
 
-### AB-088　下書き（出典の照合前）
+### AB-088　出典照合済み・監修待ち
 
 > 腸管の絞扼が疑われるヘルニアは直ちに緊急手術を行うことが推奨されている（推奨度 1C）。全身性炎症反応症候群（SIRS）、造影 CT の所見、乳酸、CPK、D ダイマーは腸管の絞扼の予測に役立つ（1C）。腹壁の硬さや SIRS などの臨床所見だけでは、嵌頓から絞扼への進行を見つけるには不十分である。
 
 - 条件：guideline: WSES 腹壁ヘルニア緊急修復 GL（Hernia 2020 要約版）／region: 国際
 - よくある誤解：嵌頓ヘルニアは痛みが強くなるまで様子をみてよい
-- 出典：De Simone B, Birindelli A, Ansaloni L, et al. Emergency repair of complicated abdominal wall hernias: WSES guidelines. Hernia 2020;24:359-368（2017年改訂版 WSES GL の要約版）　[DOI 10.1007/s10029-019-02021-8](https://doi.org/10.1007/s10029-019-02021-8)（区分 RESTRICTED）
+- 出典：De Simone B, Birindelli A, Ansaloni L, et al. Emergency repair of complicated abdominal wall hernias: WSES guidelines. Hernia 2020;24:359-368（2017年改訂版 WSES GL の要約版）　[DOI 10.1007/s10029-019-02021-8](https://doi.org/10.1007/s10029-019-02021-8)　[PMID 31407109](https://pubmed.ncbi.nlm.nih.gov/31407109/)（区分 RESTRICTED）
 - 出題基準：医学各論 Ⅵ-10-D-①（嵌頓ヘルニア、a）；医学各論 Ⅵ-10-D-②（絞扼性腸閉塞、a）　コアカリ：PS-02-08-05 (id: JkxnuRY)；TBL-01-00-309 (id: Jlvnl78)；TBL-01-00-310 (id: Jlvnl8E)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-088&card_id=AB-088&version=c142c1b9a1)　（版 `c142c1b9a1`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-088&card_id=AB-088&version=a771d9eec0)　（版 `a771d9eec0`）
 
-### AB-089　下書き（出典の照合前）
+### AB-089　出典照合済み・監修待ち
 
 > 自然に還納した絞扼性の鼠径部ヘルニアでは、腸管の生存性を確かめるために診断的腹腔鏡が役立つことがある（推奨度 2B）。絞扼がなく腸切除の必要も疑われない嵌頓ヘルニアは、腹側・鼠径部とも腹腔鏡で修復してよいが、腸切除が疑われる場合は開腹の腹膜前到達法がよいとされる（2C）。
 
 - 条件：guideline: WSES 腹壁ヘルニア緊急修復 GL（Hernia 2020 要約版）／region: 国際
 - よくある誤解：嵌頓ヘルニアが自然に戻れば腸管の評価は不要である
-- 出典：De Simone B, Birindelli A, Ansaloni L, et al. Emergency repair of complicated abdominal wall hernias: WSES guidelines. Hernia 2020;24:359-368（2017年改訂版 WSES GL の要約版）　[DOI 10.1007/s10029-019-02021-8](https://doi.org/10.1007/s10029-019-02021-8)（区分 RESTRICTED）
+- 出典：De Simone B, Birindelli A, Ansaloni L, et al. Emergency repair of complicated abdominal wall hernias: WSES guidelines. Hernia 2020;24:359-368（2017年改訂版 WSES GL の要約版）　[DOI 10.1007/s10029-019-02021-8](https://doi.org/10.1007/s10029-019-02021-8)　[PMID 31407109](https://pubmed.ncbi.nlm.nih.gov/31407109/)（区分 RESTRICTED）
 - 出題基準：医学各論 Ⅵ-10-D-①（嵌頓ヘルニア、a）　コアカリ：PS-02-08-05 (id: JkxnuRY)；TBL-01-00-309 (id: Jlvnl78)；TBL-01-00-310 (id: Jlvnl8E)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-089&card_id=AB-089&version=6cfa02b93c)　（版 `6cfa02b93c`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-089&card_id=AB-089&version=07d591c7d5)　（版 `07d591c7d5`）
 
-### AB-090　下書き（出典の照合前）
+### AB-090　出典照合済み・監修待ち
 
 > 汚染のない術野（米国 CDC の創分類 I）で、絞扼や腸切除を伴わない嵌頓ヘルニアには、合成メッシュによる修復が推奨されている（推奨度 1A）。腸管の絞扼や腸切除があっても腸内容の大量の漏れがなければ（創分類 II）、合成メッシュで修復でき、30日以内の創合併症を増やさずに再発を減らせる（1A）。
 
 - 条件：guideline: WSES 腹壁ヘルニア緊急修復 GL（Hernia 2020 要約版）／region: 国際
 - よくある誤解：腸切除を伴うヘルニア手術ではメッシュを使ってはいけない
-- 出典：De Simone B, Birindelli A, Ansaloni L, et al. Emergency repair of complicated abdominal wall hernias: WSES guidelines. Hernia 2020;24:359-368（2017年改訂版 WSES GL の要約版）　[DOI 10.1007/s10029-019-02021-8](https://doi.org/10.1007/s10029-019-02021-8)（区分 RESTRICTED）
+- 出典：De Simone B, Birindelli A, Ansaloni L, et al. Emergency repair of complicated abdominal wall hernias: WSES guidelines. Hernia 2020;24:359-368（2017年改訂版 WSES GL の要約版）　[DOI 10.1007/s10029-019-02021-8](https://doi.org/10.1007/s10029-019-02021-8)　[PMID 31407109](https://pubmed.ncbi.nlm.nih.gov/31407109/)（区分 RESTRICTED）
 - 出題基準：医学各論 Ⅵ-10-D-①（嵌頓ヘルニア、a）　コアカリ：PS-02-08-05 (id: JkxnuRY)；TBL-01-00-309 (id: Jlvnl78)；TBL-01-00-310 (id: Jlvnl8E)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-090&card_id=AB-090&version=fdb3a533b8)　（版 `fdb3a533b8`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-090&card_id=AB-090&version=883114ba9f)　（版 `883114ba9f`）
 
-### AB-091　下書き（出典の照合前）
+### AB-091　出典照合済み・監修待ち
 
 > 腸管壊死や腸内容の大量の漏れ（創分類 III）、腸穿孔による腹膜炎（創分類 IV）を伴う絞扼ヘルニアでは、循環が安定していれば、ヘルニア門が3 cm 未満なら直接縫合による修復が推奨される（推奨度 2C）。直接縫合ができなければ生体由来メッシュを使ってよく、手に入らない場合は吸収性メッシュか、創を開放して後日修復する方法がある（2C）。
 
 - 条件：guideline: WSES 腹壁ヘルニア緊急修復 GL（Hernia 2020 要約版）／region: 国際
-- 出典：De Simone B, Birindelli A, Ansaloni L, et al. Emergency repair of complicated abdominal wall hernias: WSES guidelines. Hernia 2020;24:359-368（2017年改訂版 WSES GL の要約版）　[DOI 10.1007/s10029-019-02021-8](https://doi.org/10.1007/s10029-019-02021-8)（区分 RESTRICTED）
+- 出典：De Simone B, Birindelli A, Ansaloni L, et al. Emergency repair of complicated abdominal wall hernias: WSES guidelines. Hernia 2020;24:359-368（2017年改訂版 WSES GL の要約版）　[DOI 10.1007/s10029-019-02021-8](https://doi.org/10.1007/s10029-019-02021-8)　[PMID 31407109](https://pubmed.ncbi.nlm.nih.gov/31407109/)（区分 RESTRICTED）
 - 出題基準：医学各論 Ⅵ-10-D-①（嵌頓ヘルニア、a）　コアカリ：PS-02-08-05 (id: JkxnuRY)；TBL-01-00-309 (id: Jlvnl78)；TBL-01-00-308 (id: Jlvnl70)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-091&card_id=AB-091&version=625d869dab)　（版 `625d869dab`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-091&card_id=AB-091&version=5b9e6d8142)　（版 `5b9e6d8142`）
 
-### AB-092　下書き（出典の照合前）
+### AB-092　出典照合済み・監修待ち
 
 > 重症敗血症や敗血症性ショックで循環が不安定な患者では、腹部コンパートメント症候群を防ぐため開腹管理（open abdomen）が推奨され、術中に腹腔内圧を測ってもよい（推奨度 2C）。安定したら早期の閉腹を目指し、筋膜を閉じられなければ皮膚だけを閉じて、後日合成メッシュで修復する方法がある（1C）。
 
 - 条件：guideline: WSES 腹壁ヘルニア緊急修復 GL（Hernia 2020 要約版）／region: 国際
-- 出典：De Simone B, Birindelli A, Ansaloni L, et al. Emergency repair of complicated abdominal wall hernias: WSES guidelines. Hernia 2020;24:359-368（2017年改訂版 WSES GL の要約版）　[DOI 10.1007/s10029-019-02021-8](https://doi.org/10.1007/s10029-019-02021-8)（区分 RESTRICTED）
+- 出典：De Simone B, Birindelli A, Ansaloni L, et al. Emergency repair of complicated abdominal wall hernias: WSES guidelines. Hernia 2020;24:359-368（2017年改訂版 WSES GL の要約版）　[DOI 10.1007/s10029-019-02021-8](https://doi.org/10.1007/s10029-019-02021-8)　[PMID 31407109](https://pubmed.ncbi.nlm.nih.gov/31407109/)（区分 RESTRICTED）
 - 出題基準：医学各論 Ⅵ-10-D-①（嵌頓ヘルニア、a）　コアカリ：PS-02-08-05 (id: JkxnuRY)；TBL-01-00-309 (id: Jlvnl78)；TBL-01-00-308 (id: Jlvnl70)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-092&card_id=AB-092&version=801fbe3389)　（版 `801fbe3389`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-092&card_id=AB-092&version=0306fcebb0)　（版 `0306fcebb0`）
 
-### AB-093　下書き（出典の照合前）
+### AB-093　出典照合済み・監修待ち
 
 > 嵌頓ヘルニアの手術の抗菌薬は、虚血も腸切除もない場合（創分類 I）は短期間の予防投与、絞扼や腸切除を伴う場合（創分類 II・III）は48時間の予防投与、腹膜炎（創分類 IV）では治療としての投与が推奨されている（推奨度 2C）。腸の壊死がない鼠径ヘルニアの緊急手術では局所麻酔も使え、術後の合併症が少ない（1C）。
 
 - 条件：guideline: WSES 腹壁ヘルニア緊急修復 GL（Hernia 2020 要約版）／region: 国際
-- 出典：De Simone B, Birindelli A, Ansaloni L, et al. Emergency repair of complicated abdominal wall hernias: WSES guidelines. Hernia 2020;24:359-368（2017年改訂版 WSES GL の要約版）　[DOI 10.1007/s10029-019-02021-8](https://doi.org/10.1007/s10029-019-02021-8)（区分 RESTRICTED）
+- 出典：De Simone B, Birindelli A, Ansaloni L, et al. Emergency repair of complicated abdominal wall hernias: WSES guidelines. Hernia 2020;24:359-368（2017年改訂版 WSES GL の要約版）　[DOI 10.1007/s10029-019-02021-8](https://doi.org/10.1007/s10029-019-02021-8)　[PMID 31407109](https://pubmed.ncbi.nlm.nih.gov/31407109/)（区分 RESTRICTED）
 - 出題基準：医学各論 Ⅵ-9-A-②（鼠径ヘルニア、a）；医学各論 Ⅵ-10-D-①（嵌頓ヘルニア、a）　コアカリ：PS-02-08-05 (id: JkxnuRY)；TBL-01-00-309 (id: Jlvnl78)；TBL-01-00-310 (id: Jlvnl8E)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-093&card_id=AB-093&version=be6d373c53)　（版 `be6d373c53`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-093&card_id=AB-093&version=22fc2b5c58)　（版 `22fc2b5c58`）
 
-**[ここまでの 7 件（AB-087〜AB-093）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20AB-087%E3%80%9CAB-093&cards=AB-087%202033d31cc8%0AAB-088%20c142c1b9a1%0AAB-089%206cfa02b93c%0AAB-090%20fdb3a533b8%0AAB-091%20625d869dab%0AAB-092%20801fbe3389%0AAB-093%20be6d373c53)**
+**[ここまでの 7 件（AB-087〜AB-093）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20AB-087%E3%80%9CAB-093&cards=AB-087%20f7cd253a39%0AAB-088%20a771d9eec0%0AAB-089%2007d591c7d5%0AAB-090%20883114ba9f%0AAB-091%205b9e6d8142%0AAB-092%200306fcebb0%0AAB-093%2022fc2b5c58)**
 
 ---
 
 ## 腹壁瘢痕ヘルニア
 
-### AB-094　下書き（出典の照合前）
+### AB-094　出典照合済み・監修待ち
 
 > 正中切開後の腹壁瘢痕ヘルニアの発生率は高く、14,000例超を含むメタ解析では術後2年時点の加重平均発生率は12.8%であった。危険因子として肥満、創感染、糖尿病、喫煙、閉腹法が挙げられ、修復後の再発率は23〜50%とされる。
 
@@ -1020,7 +1020,7 @@
 - 出題基準：医学各論 Ⅵ-9-A-⑤（腹壁瘢痕ヘルニア、b）　コアカリ：PS-02-08-05 (id: JkxnuRY)；TBL-01-00-309 (id: Jlvnl78)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-094&card_id=AB-094&version=130a5b37bb)　（版 `130a5b37bb`）
 
-### AB-095　下書き（出典の照合前）
+### AB-095　出典照合済み・監修待ち
 
 > 腹壁瘢痕ヘルニアの修復では筋膜の閉鎖が推奨され、メッシュによるブリッジング（欠損を架橋するだけの修復）は避ける。メッシュの使用は再発を減らし、手術アプローチとメッシュの留置位置は欠損の大きさと汚染の有無に応じて選択する。
 
@@ -1036,7 +1036,7 @@
 
 ## 横隔膜下・Douglas窩膿瘍
 
-### AB-096　下書き（出典の照合前）
+### AB-096　出典照合済み・監修待ち
 
 > 手術後や穿孔性腹膜炎の後に残存・再発する局在性腹腔内膿瘍（横隔膜下膿瘍、Douglas窩膿瘍など）は、持続する発熱や炎症反応で疑い、造影CTで診断する。治療の原則は感染源の制御（ソースコントロール）で、画像ガイド下の経皮ドレナージが第一選択となり、抗菌薬は補助的に用いる。ドレナージが不能・無効な場合、多房性の場合、壊死組織を含む場合は外科的ドレナージを検討する。
 
@@ -1062,7 +1062,7 @@
 - 出題基準：医学各論 Ⅵ-9-C-①（癌性腹膜炎、a）　コアカリ：PS-02-08-05 (id: JkxnuRY)；PS-03-04-14 (id: JkxnuYE)；TBL-01-00-308 (id: Jlvnl70)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-097&card_id=AB-097&version=6083e16b75)　（版 `6083e16b75`）
 
-### AB-098　下書き（出典の照合前）
+### AB-098　出典照合済み・監修待ち
 
 > 腹膜播種に伴う大量腹水は、骨盤底から横隔膜下まで連続する腹水と定義される。単純排液では1回あたり1〜3Lが安全域の目安とされる。腹水濾過濃縮再静注法（CART）は1981年から保険適用があるが実施施設は限られ、Denverシャントは多施設報告で症状緩和が83%にみられた一方、DIC・血栓症・感染などのリスクがある。
 
@@ -1072,7 +1072,7 @@
 - 出題基準：医学各論 Ⅵ-9-C-①（癌性腹膜炎、a）　コアカリ：PS-02-08-05 (id: JkxnuRY)；PS-03-04-14 (id: JkxnuYE)；TBL-01-00-308 (id: Jlvnl70)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-098&card_id=AB-098&version=aae0fe2b46)　（版 `aae0fe2b46`）
 
-### AB-099　下書き（出典の照合前）
+### AB-099　出典照合済み・監修待ち
 
 > 胃癌腹膜転移に対する腹腔内パクリタキセル併用療法は、第III相試験（PHOENIX-GC、183例）で全生存期間の中央値が17.7か月対15.2か月と優越性が示されず、確立した標準治療ではない。
 
@@ -1088,7 +1088,7 @@
 
 ## 腹膜中皮腫
 
-### AB-100　下書き（出典の照合前）
+### AB-100　出典照合済み・監修待ち
 
 > 腹膜中皮腫は腹膜原発の稀な悪性腫瘍で、腹水や腹部膨満を主症状として発症する。アスベスト曝露との関連は胸膜中皮腫より弱い。診断は腹腔鏡下生検と免疫染色（中皮マーカー）によって行う。
 
@@ -1098,7 +1098,7 @@
 - 出題基準：医学各論 Ⅵ-9-C-②（腹膜中皮腫、c）　コアカリ：PS-02-08-05 (id: JkxnuRY)；PS-03-04-14 (id: JkxnuYE)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-100&card_id=AB-100&version=2020c2f9a2)　（版 `2020c2f9a2`）
 
-### AB-101　下書き（出典の照合前）
+### AB-101　出典照合済み・監修待ち
 
 > 腹膜中皮腫では、上皮型で播種が限局し全身状態が良好な選ばれた症例に対し、専門施設での腫瘍減量手術（CRS）と腹腔内温熱化学療法（HIPEC）の併用が検討される。切除不能例には胸膜中皮腫に準じた全身化学療法（ペメトレキセドとプラチナ製剤の併用など）が行われる。
 
@@ -1114,7 +1114,7 @@
 
 ## 腹膜偽粘液腫
 
-### AB-102　下書き（出典の照合前）
+### AB-102　出典照合済み・監修待ち
 
 > 腹膜偽粘液腫の多くは虫垂粘液性腫瘍（低異型度虫垂粘液性腫瘍 LAMN など）の破裂・播種によるもので、粘液性腹水の貯留を来たす。増殖活性は低く遠隔転移は稀だが腹腔内で進行するため、専門施設での完全な腫瘍減量手術（CRS）と腹腔内温熱化学療法（HIPEC）が標準治療とされ、完全減量の程度（CCスコア）が予後を規定する。病理組織の悪性度（低異型度・高異型度・印環細胞成分の有無）が治療方針と予後を左右する。
 
@@ -1130,7 +1130,7 @@
 
 ## 後腹膜腫瘍
 
-### AB-103　下書き（出典の照合前）
+### AB-103　出典照合済み・監修待ち
 
 > 後腹膜腫瘍の代表は後腹膜肉腫（脂肪肉腫、平滑筋肉腫など）であり、後腹膜は広い空間であるため巨大化するまで無症状のことが多い。診断は造影CT・MRIによる評価と、経腹膜経路を避けて行うコア針生検による組織診断が基本となる。
 
@@ -1140,7 +1140,7 @@
 - 出題基準：医学各論 Ⅵ-9-C-④（後腹膜腫瘍、c）　コアカリ：PS-02-08-05 (id: JkxnuRY)；PS-03-04-14 (id: JkxnuYE)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-103&card_id=AB-103&version=e14da3fda4)　（版 `e14da3fda4`）
 
-### AB-116　下書き（出典の照合前）
+### AB-116　出典照合済み・監修待ち
 
 > 原発性後腹膜肉腫の治療は、専門施設で多診療科チームのもとに行うことが前提で、標準治療は腫瘍と癒着・近接する臓器を含めた一括（コンパートメント）切除である。再発様式は組織型で異なり、脂肪肉腫では局所再発が中心で死因ともなり、平滑筋肉腫では遠隔転移のリスクが高い。
 
@@ -1156,7 +1156,7 @@
 
 ## 腸管軸捻転症
 
-### AB-104　下書き（出典の照合前）
+### AB-104　出典照合済み・監修待ち
 
 > 大腸軸捻転症は、過長な腸管が腸間膜を軸に捻転して閉塞と絞扼を来たす疾患である。部位別では S状結腸が60〜75%、盲腸が25〜40%を占め、横行結腸・脾彎曲部は稀である。初期評価では病歴・身体所見・血液検査に加え、安定した症例では腹部単純X線とCTで部位の確定と虚血・穿孔の有無を確認する。腹膜炎・穿孔・ショックを伴う場合は緊急手術が優先される。
 
@@ -1166,7 +1166,7 @@
 - 出題基準：医学各論 Ⅵ-10-A-②（腸管軸捻転症、a）　コアカリ：PS-02-08-05 (id: JkxnuRY)；TBL-01-00-265 (id: Jlvnl3o)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-104&card_id=AB-104&version=a1c9e72d7c)　（版 `a1c9e72d7c`）
 
-### AB-105　下書き（出典の照合前）
+### AB-105　出典照合済み・監修待ち
 
 > S状結腸軸捻転では、虚血や穿孔が疑われない場合に内視鏡的減圧（整復）が第一選択である。減圧に成功した後は再発予防のため S状結腸切除を提案し、可能であれば同一入院中に行うことが望ましい。内視鏡整復のみでは再発率が45〜71%と高い。CT の診断陽性率は89%とされる。
 
@@ -1176,7 +1176,7 @@
 - 出題基準：医学各論 Ⅵ-10-A-②（腸管軸捻転症、a）　コアカリ：PS-02-08-05 (id: JkxnuRY)；TBL-01-00-265 (id: Jlvnl3o)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-105&card_id=AB-105&version=c78916f52d)　（版 `c78916f52d`）
 
-### AB-106　下書き（出典の照合前）
+### AB-106　出典照合済み・監修待ち
 
 > 盲腸軸捻転では内視鏡的整復は穿孔のリスクが高く通常は行われず、区域切除（右半結腸切除）が標準治療である。
 
@@ -1192,7 +1192,7 @@
 
 ## 消化管損傷
 
-### AB-107　下書き（出典の照合前）
+### AB-107　出典照合済み・監修待ち
 
 > 外傷による管腔臓器・腸間膜損傷の頻度は鈍的外傷の約1%、穿通性外傷の約17%とされる。シートベルトサインを認める場合はCT検査と高い臨床的疑いが必要である。管腔外のガスや造影剤の漏出、腸管壁の欠損など特異度の高いCT所見があれば試験開腹に進み、循環動態が保たれた症例で感度の高い所見がある場合は診断的腹腔鏡も選択肢となる。
 
@@ -1202,7 +1202,7 @@
 - 出題基準：医学各論 Ⅵ-11-B-①（消化管損傷、a）　コアカリ：PS-02-08-05 (id: JkxnuRY)；PS-03-05-12 (id: Jkxir3g)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-107&card_id=AB-107&version=59e1b49570)　（版 `59e1b49570`）
 
-### AB-108　下書き（出典の照合前）
+### AB-108　出典照合済み・監修待ち
 
 > 小腸損傷では可能な限り一期的修復が優先される。結腸損傷では、循環が安定し汚染が軽度な選ばれた症例では一期的吻合が可能であり、高リスク例やダメージコントロール手術の症例ではストーマ造設が安全な選択肢となる。診断の遅延は腹膜炎や敗血症を招くため、不確実な場合は診断的腹腔鏡や開腹をためらわないことが重要である。
 
@@ -1218,7 +1218,7 @@
 
 ## 肝損傷
 
-### AB-109　下書き（出典の照合前）
+### AB-109　出典照合済み・監修待ち
 
 > 肝損傷の治療方針を決める軸は解剖学的な重症度ではなく循環動態である。AAST 分類で IV〜V 度の重症例でも、循環動態が安定していれば、手術室・血管造影・輸血の体制が整った施設では非手術的管理（NOM）が選択できる。重症度分類には AAST-OIS と WSES 分類（I〜IV）が併用される。
 
@@ -1228,7 +1228,7 @@
 - 出題基準：医学各論 Ⅵ-11-B-②（肝損傷、a）　コアカリ：PS-02-08-05 (id: JkxnuRY)；PS-03-05-12 (id: Jkxir3g)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-109&card_id=AB-109&version=dd68c6465b)　（版 `dd68c6465b`）
 
-### AB-110　下書き（出典の照合前）
+### AB-110　出典照合済み・監修待ち
 
 > 循環不安定な肝損傷（WSES 分類 IV）では、パッキングや Pringle 法を含むダメージコントロール手術が優先される。非手術的管理中に活動性出血を認める場合は血管塞栓術が重要な補助手段となる。肝損傷に特異的な合併症として胆汁漏と遅発性出血がある。
 
@@ -1244,7 +1244,7 @@
 
 ## 胆道損傷
 
-### AB-111　下書き（出典の照合前）
+### AB-111　出典照合済み・監修待ち
 
 > 外傷性肝外胆道損傷は稀な損傷で、他の臓器損傷を合併することが多い。中等度以上の損傷、循環不安定、腹膜炎を伴う場合は即時手術が優先される。内視鏡的逆行性胆管膵管造影（ERCP）は損傷の診断と治療の双方に用いることができる。
 
@@ -1254,7 +1254,7 @@
 - 出題基準：医学各論 Ⅵ-11-B-③（胆道損傷、b）　コアカリ：PS-02-08-05 (id: JkxnuRY)；PS-03-05-12 (id: Jkxir3g)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-111&card_id=AB-111&version=d48c38c142)　（版 `d48c38c142`）
 
-### AB-112　下書き（出典の照合前）
+### AB-112　出典照合済み・監修待ち
 
 > 臨床的に問題となる胆道損傷の多くは胆嚢摘出術に伴う医原性損傷である。術中に発見された場合は専門医による修復（肝管空腸吻合など）が原則で、不完全な修復は術後の狭窄や胆管炎を招く。術後に胆汁漏を認めた場合は、まずドレナージと胆道減圧（内視鏡的ステントなど）を行い、炎症が治まってから根治的な修復を行う。
 
@@ -1270,7 +1270,7 @@
 
 ## 膵損傷
 
-### AB-113　下書き（出典の照合前）
+### AB-113　出典照合済み・監修待ち
 
 > 膵損傷の治療方針を分けるのは主膵管損傷の有無である。評価では受傷後3〜6時間以降に繰り返し測定するアミラーゼ・リパーゼと造影CTが中心となり、主膵管の評価には MRCP や ERCP を用いる。主膵管損傷のない軽症例では保存的治療やドレナージが管理の中心となる。
 
@@ -1280,7 +1280,7 @@
 - 出題基準：医学各論 Ⅵ-11-B-④（膵損傷、b）　コアカリ：PS-02-08-05 (id: JkxnuRY)；PS-03-05-12 (id: Jkxir3g)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-113&card_id=AB-113&version=8c1a09f948)　（版 `8c1a09f948`）
 
-### AB-114　下書き（出典の照合前）
+### AB-114　出典照合済み・監修待ち
 
 > 膵体尾部の主膵管損傷（AAST 分類 III 度）では尾側膵切除が標準的な治療となる。膵頭部・十二指腸の破壊的損傷では、専門施設における段階的な膵頭十二指腸切除が検討される。ハンドル外傷やシートベルト外傷などの鈍的機序による膵損傷は、初期に所見が乏しく診断が遅れやすい。
 
@@ -1312,23 +1312,23 @@
 
 ## 消化管穿孔
 
-### AB-117　下書き（出典の照合前）
+### AB-117　出典照合済み・監修待ち
 
 > 二次性腹膜炎は腹腔内臓器の完全性の喪失によって生じ、その代表的な機序が消化管の穿孔である。原因には消化性潰瘍の穿孔（胃十二指腸穿孔）のほか、大腸の非憩室性穿孔、小腸穿孔、外傷性穿孔、術後の吻合部縫合不全などがある。国際的な腹腔内感染症の調査（WISS）では、感染源の内訳として胃十二指腸穿孔が11%、大腸の非憩室性穿孔が5.9%、小腸穿孔が5.4%、外傷後穿孔が2.5%であった。診断はまず臨床評価に基づいて行われ、腹痛と腹部の硬直が手がかりとなり、診断が不確かな場合などにCTが有用で、高所得国では画像診断の標準とされる。治療の柱は、早期の認識、適切な蘇生、早期の適切な抗菌薬投与、早期かつ有効な感染源制御であり、外科的な感染源制御には病変部・穿孔部の切除や縫合閉鎖が含まれる。
 
 - 条件：region: 国際／対象: 成人
 - 不確実性：出典は既存登録SRC-157（WSES腹腔内感染症ガイドライン2017、AB-075・076の出典）の再利用で、書誌と識別子はAB-076の登録にそろえた。依頼表の側面のうち画像所見としての腹腔内遊離ガスは、本ガイドラインに遊離ガス自体の記載が確認できなかったため主張に含めず、CTの位置づけまでにとどめた。感染源の割合はガイドライン本文中のWISS研究（4,553例）の表から読み取った数値である。抗菌薬は薬効群としての言及で、個別の薬剤名は含めていない。
-- 出典：Sartelli M, Chichom-Mefire A, Labricciosa FM, et al. The management of intra-abdominal infections from a global perspective: 2017 WSES guidelines for management of intra-abdominal infections. World J Emerg Surg 2017;12:29　[DOI 10.1186/s13017-017-0141-6](https://doi.org/10.1186/s13017-017-0141-6)（区分 OPEN）
+- 出典：Sartelli M, Chichom-Mefire A, Labricciosa FM, et al. The management of intra-abdominal infections from a global perspective: 2017 WSES guidelines for management of intra-abdominal infections. World J Emerg Surg 2017;12:29　[DOI 10.1186/s13017-017-0141-6](https://doi.org/10.1186/s13017-017-0141-6)　[PMID 28702076](https://pubmed.ncbi.nlm.nih.gov/28702076/)（区分 OPEN）
 - 出題基準：医学各論 Ⅵ-10-E-①（消化管穿孔、a）　コアカリ：PS-02-08-05 (id: JkxnuRY)；TBL-01-00-308 (id: Jlvnl70)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-117&card_id=AB-117&version=bc1b09988b)　（版 `bc1b09988b`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-117&card_id=AB-117&version=c0b8b07ad8)　（版 `c0b8b07ad8`）
 
-**[ここまでの 1 件（AB-117）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20AB-117&cards=AB-117%20bc1b09988b)**
+**[ここまでの 1 件（AB-117）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20AB-117&cards=AB-117%20c0b8b07ad8)**
 
 ---
 
 ## 腹部外傷
 
-### AB-118　下書き（出典の照合前）
+### AB-118　出典照合済み・監修待ち
 
 > 腹部外傷の治療方針は、解剖学的な損傷の程度だけでなく、循環動態と合併損傷をあわせて判断する。来院時の診断手続きは循環動態によって決まり、E-FASTは腹腔内遊離液体の迅速な検出に有効である（推奨グレード1A）。循環が安定し、手術を要する他の腹腔内損傷がない患者では、軽症から重症（WSES分類I〜III）まで非手術的管理（NOM）が治療の第一選択となり（推奨グレード2A）、その間は臨床所見と検査の反復評価で状態の変化を捉えることが必須とされる（推奨グレード2A）。CTで動脈性の造影剤漏出を認める安定した患者では、血管造影・動脈塞栓術が第一選択の介入となりうる（推奨グレード2B）。一方、輸液・輸血に反応しない循環不安定な患者（WSES分類IV）は手術的管理の対象であり（推奨グレード2A）、手術の第一の目的は出血と胆汁漏の制御と、できるだけ早期のダメージコントロール蘇生の開始とされる（推奨グレード2A）。不安定な患者のダメージコントロール手術では解剖学的切除は避け、肝臓のパッキングなどの一時的な止血手段や、二期的手術を前提とした一時的な腹壁閉鎖が用いられる。
 
@@ -1344,17 +1344,17 @@
 
 ## 大腿ヘルニア
 
-### AB-119　下書き（出典の照合前）
+### AB-119　出典照合済み・監修待ち
 
 > 大腿ヘルニアは、内臓または脂肪組織が大腿管を通って脱出する鼠径部ヘルニアである。待機的・緊急をあわせた大腿ヘルニア修復術は、全鼠径部ヘルニア修復術のおよそ2〜4%を占める。大腿ヘルニアは鼠径ヘルニアより嵌頓・絞扼のリスクが高く、嵌頓・絞扼の危険因子として女性であることと大腿ヘルニア自体が挙げられ、女性の鼠径部ヘルニアでは約17%が緊急修復を要するとされる。絞扼や腸管切除といった重篤で致死的となりうる合併症のリスクが許容できないほど高いため、無症状の大腿ヘルニアでも経過観察は勧められず、症状が曖昧な場合や無症状の場合でも時期を逸しない手術が推奨される。緊急修復は待機的修復に比べて小腸切除のリスクが高く、在院期間も長い。
 
 - 条件：region: 国際／対象: 成人
 - 不確実性：出典は既存登録SRC-158（HerniaSurge国際ガイドライン2018、AB-069・073の出典）の再利用で、第17章（大腿ヘルニア）と全体要約に基づき、書誌と識別子は既存登録にそろえた。依頼表の側面のうち大腿輪の境界（前方の鼠径靱帯、内側の裂孔靱帯、後方の恥骨筋膜・クーパー靱帯、外側の大腿静脈）などの解剖の細部は、本ガイドラインに記載が確認できなかったため主張に含めず、大腿管を介する脱出という定義の範囲にとどめた。2〜4%は修復術に占める割合であり、真の発生頻度はこれより低いとガイドラインは述べている。
-- 出典：HerniaSurge Group. International guidelines for groin hernia management. Hernia 2018;22:1-165　[DOI 10.1007/s10029-017-1668-x](https://doi.org/10.1007/s10029-017-1668-x)（区分 RESTRICTED）
+- 出典：HerniaSurge Group. International guidelines for groin hernia management. Hernia 2018;22:1-165　[DOI 10.1007/s10029-017-1668-x](https://doi.org/10.1007/s10029-017-1668-x)　[PMID 29330835](https://pubmed.ncbi.nlm.nih.gov/29330835/)（区分 RESTRICTED）
 - 出題基準：医学各論 Ⅵ-9-A-③（大腿ヘルニア、a）　コアカリ：PS-02-08-05 (id: JkxnuRY)；TBL-01-00-309 (id: Jlvnl78)；TBL-01-00-310 (id: Jlvnl8E)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-119&card_id=AB-119&version=e0f52071cb)　（版 `e0f52071cb`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-119&card_id=AB-119&version=adcb486caa)　（版 `adcb486caa`）
 
-**[ここまでの 1 件（AB-119）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20AB-119&cards=AB-119%20e0f52071cb)**
+**[ここまでの 1 件（AB-119）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20AB-119&cards=AB-119%20adcb486caa)**
 
 ---
 

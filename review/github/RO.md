@@ -1,12 +1,12 @@
 # RO 気道・閉塞性肺疾患（COPD・喘息） の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-16
+[← 一覧に戻る](README.md)　更新：2026-12-18
 
 全 44 件のうち、監修済み 0 件。
 
 ## 慢性閉塞性肺疾患
 
-### RO-001　下書き（出典の照合前）
+### RO-001　出典照合済み・監修待ち
 
 > 日本では40歳以上の約8.6%が COPD を有すると推定されているが、正式に診断されているのはそのうち10%未満である。
 
@@ -27,7 +27,7 @@
 - 出題基準：医学各論 Ⅳ-2-C-①（慢性閉塞性肺疾患<COPD>、喘息COPDオーバーラップ<ACO>、a）　コアカリ：PS-02-07-05 (id: JkxnuRE)；TBL-01-00-215 (id: JlvnlyE)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20RO-002&card_id=RO-002&version=4f462612e6)　（版 `4f462612e6`）
 
-### RO-003　下書き（出典の照合前）
+### RO-003　出典照合済み・監修待ち
 
 > 日本呼吸器学会の COPD ガイドライン第7版（2026年3月発行）は、GOLD 2023 の病因別分類（etiotype）を正式に採り入れ、CT で見つかる粘液栓を独立した予後因子とし、細胞老化を病態の機序として加えた。日本人の COPD の特徴として、やせ型が多いこと、増悪が少ないこと、喘息 COPD オーバーラップの割合が高いことを挙げている。
 
@@ -37,7 +37,7 @@
 - 出題基準：医学各論 Ⅳ-2-C-①（慢性閉塞性肺疾患<COPD>、喘息COPDオーバーラップ<ACO>、a）　コアカリ：PS-02-07-05 (id: JkxnuRE)；TBL-01-00-215 (id: JlvnlyE)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20RO-003&card_id=RO-003&version=177a0d0eb5)　（版 `177a0d0eb5`）
 
-### RO-004　下書き（出典の照合前）
+### RO-004　出典照合済み・監修待ち
 
 > COPD ガイドライン第7版（2026年）は、第6版の15のクリニカルクエスチョンに長期マクロライド療法、気管支鏡的肺容量減少術、増悪時の包括的管理などの7つを加えた。2型炎症があり増悪を繰り返す患者にデュピルマブを新たに推奨し、増悪中・増悪後の心血管リスクの管理を管理目標の中心に置いている。
 
@@ -157,7 +157,7 @@
 - 出題基準：医学各論 Ⅳ-2-C-①（慢性閉塞性肺疾患<COPD>、喘息COPDオーバーラップ<ACO>、a）　コアカリ：PS-02-07-05 (id: JkxnuRE)；TBL-01-00-215 (id: JlvnlyE)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20RO-014&card_id=RO-014&version=a8bca19dc5)　（版 `a8bca19dc5`）
 
-### RO-015　下書き（出典の照合前）
+### RO-015　出典照合済み・監修待ち
 
 > 日本呼吸器学会の COPD ガイドライン第7版（2026年）は、日本の COPD 患者では喘息 COPD オーバーラップ（ACO）の割合が高いことを日本人の特徴の一つとし、こうした特徴が日本独自の管理の方針を形づくっているとしている。
 
@@ -174,16 +174,16 @@
 
 ## 気管支喘息
 
-### RO-016　下書き（出典の照合前）
+### RO-016　出典照合済み・監修待ち
 
 > 日本の成人喘息ガイドライン（JGL2021）では、長期管理の薬物療法を重症度に応じた4段階のステップで行い、どのステップでも毎日の吸入ステロイドを基本として、ステップが上がるほど低用量から高用量に増やす。追加薬には長時間作用性β2刺激薬、ロイコトリエン受容体拮抗薬、徐放性テオフィリン、長時間作用性抗コリン薬がある。日本の喘息死は増え続ける有病率とは逆に減り、2020年には人口10万対0.94になった。
 
 - 条件：guideline: 喘息予防・管理ガイドライン（JGL2021、日本アレルギー学会）／region: 日本
 - よくある誤解：喘息の長期管理は症状のあるときだけ短時間作用性β2刺激薬を使えばよい
 - 不確実性：英語版の要約（抄録）で確認した内容。最新版は JGL2024 だが、英語版の要約を確認できなかったため JGL2021 を出典にした。GINA（RO-021）とは段階数や発作治療薬の扱いが異なる
-- 出典：Niimi A, Fukunaga K, Taniguchi M, et al. Executive summary: Japanese guidelines for adult asthma (JGL) 2021. Allergol Int 2023;72(2):207-226　[DOI 10.1016/j.alit.2023.02.006](https://doi.org/10.1016/j.alit.2023.02.006)（区分 RESTRICTED）
+- 出典：Niimi A, Fukunaga K, Taniguchi M, et al. Executive summary: Japanese guidelines for adult asthma (JGL) 2021. Allergol Int 2023;72(2):207-226　[DOI 10.1016/j.alit.2023.02.006](https://doi.org/10.1016/j.alit.2023.02.006)　[PMID 36959028](https://pubmed.ncbi.nlm.nih.gov/36959028/)（区分 RESTRICTED）
 - 出題基準：医学各論 Ⅳ-3-A-①（気管支喘息、咳喘息、a）；医学各論 Ⅺ-1-C-①（気管支喘息、a）　コアカリ：PS-02-07-05 (id: JkxnuRE)；TBL-01-00-217 (id: JlvnlyQ)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20RO-016&card_id=RO-016&version=e8938fc4eb)　（版 `e8938fc4eb`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20RO-016&card_id=RO-016&version=96f6e6f5bb)　（版 `96f6e6f5bb`）
 
 ### RO-017　下書き（出典の照合前）
 
@@ -267,13 +267,13 @@
 - 出題基準：医学各論 Ⅳ-3-A-①（気管支喘息、咳喘息、a）；医学各論 Ⅺ-1-C-①（気管支喘息、a）　コアカリ：PS-02-07-05 (id: JkxnuRE)；TBL-01-00-217 (id: JlvnlyQ)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20RO-024&card_id=RO-024&version=7f1bfdf5bf)　（版 `7f1bfdf5bf`）
 
-**[ここまでの 9 件（RO-016〜RO-024）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20RO-016%E3%80%9CRO-024&cards=RO-016%20e8938fc4eb%0ARO-017%20f838140f03%0ARO-018%207a222455d9%0ARO-019%20286248a372%0ARO-020%2040306d2879%0ARO-021%207b4432353f%0ARO-022%20df50aa5cd4%0ARO-023%20cc1309a50c%0ARO-024%207f1bfdf5bf)**
+**[ここまでの 9 件（RO-016〜RO-024）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20RO-016%E3%80%9CRO-024&cards=RO-016%2096f6e6f5bb%0ARO-017%20f838140f03%0ARO-018%207a222455d9%0ARO-019%20286248a372%0ARO-020%2040306d2879%0ARO-021%207b4432353f%0ARO-022%20df50aa5cd4%0ARO-023%20cc1309a50c%0ARO-024%207f1bfdf5bf)**
 
 ---
 
 ## アトピー咳嗽
 
-### RO-025　下書き（出典の照合前）
+### RO-025　出典照合済み・監修待ち
 
 > 日本呼吸器学会の咳嗽・喀痰の診療ガイドライン（2019年版の英語ダイジェスト）は、3週間以内の咳を急性咳嗽、それより長い咳を遷延性・慢性咳嗽とする。急性咳嗽の多くは感染症で、ピークを過ぎた咳には抗菌薬を推奨しない。長引く乾性咳嗽の主な原因は、咳喘息、アトピー咳嗽・喉頭アレルギー、胃食道逆流、感染後咳嗽である。
 
@@ -312,43 +312,43 @@
 
 ## 気管支拡張症
 
-### RO-028　下書き（出典の照合前）
+### RO-028　出典照合済み・監修待ち
 
 > 欧州呼吸器学会（ERS）の2025年の成人気管支拡張症ガイドラインは、多くの患者への気道クリアランス法、運動耐容能が落ちた患者への呼吸リハビリテーション、増悪の危険が高い患者への長期マクロライド療法、緑膿菌の慢性感染があり増悪の危険が高い患者への長期吸入抗菌薬を、いずれも強く推奨している。一方、マクロライド以外の長期経口抗菌薬と吸入ステロイドのルーチン使用は推奨していない。
 
 - 条件：guideline: ERS Clinical Practice Guideline for the Management of Adult Bronchiectasis 2025／region: 欧州
 - よくある誤解：気管支拡張症には吸入ステロイドを一律に使う
 - 不確実性：紹介ページで確認した推奨で、本文は未確認。DPP-1 阻害薬（ブレンソカチブ）の扱いと日本での承認状況は確認していない
-- 出典：Chalmers JD, Haworth CS, Flume P, et al. European Respiratory Society Clinical Practice Guideline for the Management of Adult Bronchiectasis (2025)　[DOI 10.1183/13993003.01126-2025](https://doi.org/10.1183/13993003.01126-2025)（区分 RESTRICTED）
+- 出典：Chalmers JD, Haworth CS, Flume P, et al. European Respiratory Society Clinical Practice Guideline for the Management of Adult Bronchiectasis (2025)　[DOI 10.1183/13993003.01126-2025](https://doi.org/10.1183/13993003.01126-2025)　[PMID 41016738](https://pubmed.ncbi.nlm.nih.gov/41016738/)（区分 RESTRICTED）
 - 出題基準：医学各論 Ⅳ-2-A-①（気管支拡張症、a）　コアカリ：PS-02-07-05 (id: JkxnuRE)；TBL-01-00-234 (id: Jlvnl0U)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20RO-028&card_id=RO-028&version=bb82c4d2ed)　（版 `bb82c4d2ed`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20RO-028&card_id=RO-028&version=8d2c3ae00f)　（版 `8d2c3ae00f`）
 
-### RO-042　下書き（出典の照合前）
+### RO-042　出典照合済み・監修待ち
 
 > 気管支拡張症は、気管支の永続的な拡張と、それに伴う特徴的な臨床症候群によって定義され、診断は高分解能CTで拡張した気管支を確認することによる。背景となる病態は幅広く、感染、免疫異常、自己免疫・アレルギー性の病態、遺伝性疾患などが関わりうる。欧州呼吸器学会（ERS）の2025年ガイドラインは、新規に診断されたすべての患者について、血清免疫グロブリン（IgG・IgM・IgA）の測定による免疫不全の検索、アレルギー性気管支肺アスペルギルス症の検索（総IgE、アスペルギルス特異的IgG・IgE、血中好酸球数）、非結核性抗酸菌の検索（抗酸菌の顕微鏡検査と培養）を行うことを示している。
 
 - 条件：region: 欧州／対象: 成人
 - 不確実性：定義・原因・診断に絞り、治療の推奨は既存の RO-028 が担う。内容は ERJ のガイドライン本文ページと学会の臨床サマリーで確認した。特発性の症例が占める割合などの数値は二次的な解説で見られたものであるため、主張に含めていない。出典のライセンス表示は既存登録（SRC-378）のとおり未確認である
-- 出典：Chalmers JD, Haworth CS, Flume P, et al. European Respiratory Society Clinical Practice Guideline for the Management of Adult Bronchiectasis (2025)　[DOI 10.1183/13993003.01126-2025](https://doi.org/10.1183/13993003.01126-2025)（区分 RESTRICTED）
+- 出典：Chalmers JD, Haworth CS, Flume P, et al. European Respiratory Society Clinical Practice Guideline for the Management of Adult Bronchiectasis (2025)　[DOI 10.1183/13993003.01126-2025](https://doi.org/10.1183/13993003.01126-2025)　[PMID 41016738](https://pubmed.ncbi.nlm.nih.gov/41016738/)（区分 RESTRICTED）
 - 出題基準：医学各論 Ⅳ-2-A-①（気管支拡張症、a）　コアカリ：PS-02-07-05 (id: JkxnuRE)；TBL-01-00-234 (id: Jlvnl0U)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20RO-042&card_id=RO-042&version=ad2ccb6bc6)　（版 `ad2ccb6bc6`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20RO-042&card_id=RO-042&version=7de889b269)　（版 `7de889b269`）
 
-**[ここまでの 2 件（RO-028〜RO-042）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20RO-028%E3%80%9CRO-042&cards=RO-028%20bb82c4d2ed%0ARO-042%20ad2ccb6bc6)**
+**[ここまでの 2 件（RO-028〜RO-042）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20RO-028%E3%80%9CRO-042&cards=RO-028%208d2c3ae00f%0ARO-042%207de889b269)**
 
 ---
 
 ## びまん性汎細気管支炎
 
-### RO-029　下書き（出典の照合前）
+### RO-029　出典照合済み・監修待ち
 
 > びまん性汎細気管支炎（DPB）は進行性の気流制限と気道感染の反復を特徴とする慢性気道疾患で、主に東アジアの人に起こり、日本の有病率は人口10万人あたり約11人とされる。1980年代からマクロライド系抗菌薬が第一選択とされてきたが、2015年の Cochrane レビューで見つかったランダム化比較試験は19人の1件だけで、質の高い根拠は乏しい。
 
 - 条件：region: 日本
 - よくある誤解：DPB へのマクロライド少量長期療法は大規模ランダム化比較試験で確立している
 - 不確実性：レビューの著者は、診断後早期に少量マクロライドを始めて6か月以上続ける既存の指針の方針は妥当としている
-- 出典：Lin X, Lu J, Yang M, Dong BR, Wu HM. Macrolides for diffuse panbronchiolitis. Cochrane Database Syst Rev 2015;(1):CD007716　[DOI 10.1002/14651858.CD007716.pub4](https://doi.org/10.1002/14651858.CD007716.pub4)（区分 RESTRICTED）
+- 出典：Lin X, Lu J, Yang M, Dong BR, Wu HM. Macrolides for diffuse panbronchiolitis. Cochrane Database Syst Rev 2015;(1):CD007716　[DOI 10.1002/14651858.CD007716.pub4](https://doi.org/10.1002/14651858.CD007716.pub4)　[PMID 25618845](https://pubmed.ncbi.nlm.nih.gov/25618845/)（区分 RESTRICTED）
 - 出題基準：医学各論 Ⅳ-2-A-②（びまん性汎細気管支炎、a）　コアカリ：PS-02-07-05 (id: JkxnuRE)；TBL-01-00-222 (id: Jlvnlyk)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20RO-029&card_id=RO-029&version=ba4567fe80)　（版 `ba4567fe80`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20RO-029&card_id=RO-029&version=fe1aef14fa)　（版 `fe1aef14fa`）
 
 ### RO-030　下書き（出典の照合前）
 
@@ -360,7 +360,7 @@
 - 出題基準：医学各論 Ⅳ-2-A-②（びまん性汎細気管支炎、a）　コアカリ：PS-02-07-05 (id: JkxnuRE)；TBL-01-00-222 (id: Jlvnlyk)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20RO-030&card_id=RO-030&version=7967a249d3)　（版 `7967a249d3`）
 
-**[ここまでの 2 件（RO-029〜RO-030）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20RO-029%E3%80%9CRO-030&cards=RO-029%20ba4567fe80%0ARO-030%207967a249d3)**
+**[ここまでの 2 件（RO-029〜RO-030）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20RO-029%E3%80%9CRO-030&cards=RO-029%20fe1aef14fa%0ARO-030%207967a249d3)**
 
 ---
 
@@ -376,7 +376,7 @@
 - 出題基準：医学各論 Ⅳ-2-A-③（閉塞性細気管支炎、a）　コアカリ：PS-02-07-05 (id: JkxnuRE)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20RO-031&card_id=RO-031&version=9c5d57be24)　（版 `9c5d57be24`）
 
-### RO-043　下書き（出典の照合前）
+### RO-043　出典照合済み・監修待ち
 
 > 閉塞性細気管支炎（狭窄性細気管支炎）は、細気管支の線維化による狭窄・閉塞で閉塞性換気障害を来す病態である。原因は多様で、有毒ガスの吸入（二酸化窒素によるサイロ充填者肺が古典的とされる）、薬剤、呼吸器感染の後遺症（アデノウイルス感染後など）、膠原病、同種造血幹細胞移植や肺移植後の合併症（閉塞性細気管支炎症候群）などがある。進行性の呼吸困難と咳嗽を呈し、胸部X線は正常か非特異的な所見にとどまることが多い。診断では呼気相の高分解能CTが重要で、モザイク状の低吸収域と血管影の減少、呼気相で強調されるエアトラッピングが特徴的である。多くの場合、副腎皮質ステロイドへの反応に乏しく進行性で、気流制限が進めば呼吸不全に至る。移植後の症例では免疫抑制の増強がしばしば無効で、再移植の検討が必要になることがある。
 
@@ -392,29 +392,29 @@
 
 ## 気道異物
 
-### RO-032　下書き（出典の照合前）
+### RO-032　出典照合済み・監修待ち
 
 > 成人の気道異物は右主気管支に多く、右主気管支が左より短く太く、気管からの角度が垂直に近いことが理由とされる。主な症状は慢性の咳（60〜85%）で、呼吸困難、片側性の喘鳴、血痰、同じ肺葉の肺炎の反復もみられる。むせた病歴がないことが多く、見逃されやすい。
 
 - 条件：region: 国際
 - よくある誤解：気道異物は必ずむせた病歴がある
 - 不確実性：成人を対象とした総説の記述。小児の気道異物は小児の回で扱う
-- 出典：Chi J, Bai Y. Bronchoscopic management of airway foreign bodies in adults: a narrative educational review. Front Med 2026;13:1779715　[DOI 10.3389/fmed.2026.1779715](https://doi.org/10.3389/fmed.2026.1779715)（区分 OPEN）
+- 出典：Chi J, Bai Y. Bronchoscopic management of airway foreign bodies in adults: a narrative educational review. Front Med 2026;13:1779715　[DOI 10.3389/fmed.2026.1779715](https://doi.org/10.3389/fmed.2026.1779715)　[PMID 41859138](https://pubmed.ncbi.nlm.nih.gov/41859138/)（区分 OPEN）
 - 出題基準：医学各論 Ⅳ-2-A-④（気道異物、a）　コアカリ：PS-02-07-05 (id: JkxnuRE)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20RO-032&card_id=RO-032&version=0055214c59)　（版 `0055214c59`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20RO-032&card_id=RO-032&version=8a9bc0175e)　（版 `8a9bc0175e`）
 
-### RO-033　下書き（出典の照合前）
+### RO-033　出典照合済み・監修待ち
 
 > 成人の気道異物の診断は CT が第一で、統合した感度は98.8%、特異度は96.6%と報告されているが、X線透過性の有機物は見逃されることがある。間接所見として過膨張（エアトラッピング）、無気肺、閉塞後肺炎がある。末梢の異物には全身麻酔下の軟性気管支鏡が選ばれることが多く（成功率約90%）、大きい・鋭い・中枢の異物には硬性気管支鏡が標準とされる。
 
 - 条件：region: 国際
 - よくある誤解：CT で異物が見えなければ気道異物は否定できる
 - 不確実性：感度・特異度と成功率は総説が引用したメタ解析の値で、原著は未確認。二次資料経由
-- 出典：Chi J, Bai Y. Bronchoscopic management of airway foreign bodies in adults: a narrative educational review. Front Med 2026;13:1779715　[DOI 10.3389/fmed.2026.1779715](https://doi.org/10.3389/fmed.2026.1779715)（区分 OPEN）
+- 出典：Chi J, Bai Y. Bronchoscopic management of airway foreign bodies in adults: a narrative educational review. Front Med 2026;13:1779715　[DOI 10.3389/fmed.2026.1779715](https://doi.org/10.3389/fmed.2026.1779715)　[PMID 41859138](https://pubmed.ncbi.nlm.nih.gov/41859138/)（区分 OPEN）
 - 出題基準：医学各論 Ⅳ-2-A-④（気道異物、a）　コアカリ：PS-02-07-05 (id: JkxnuRE)；TBL-02-06-024 (id: JlAKpic)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20RO-033&card_id=RO-033&version=c09296475d)　（版 `c09296475d`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20RO-033&card_id=RO-033&version=afbc90ecf8)　（版 `afbc90ecf8`）
 
-**[ここまでの 2 件（RO-032〜RO-033）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20RO-032%E3%80%9CRO-033&cards=RO-032%200055214c59%0ARO-033%20c09296475d)**
+**[ここまでの 2 件（RO-032〜RO-033）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20RO-032%E3%80%9CRO-033&cards=RO-032%208a9bc0175e%0ARO-033%20afbc90ecf8)**
 
 ---
 
@@ -431,7 +431,7 @@
 - 出題基準：医学各論 Ⅳ-2-B-①（気腫性囊胞<ブラ、ブレブ>、a）　コアカリ：PS-02-07-05 (id: JkxnuRE)；TBL-01-00-216 (id: JlvnlyM)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20RO-034&card_id=RO-034&version=1d7aec95f7)　（版 `1d7aec95f7`）
 
-### RO-044　下書き（出典の照合前）
+### RO-044　出典照合済み・監修待ち
 
 > ブレブは、臓側胸膜の内・外弾性板の間に空気が入って生じる胸膜の膨らみで、通常は直径1 cm未満である。ブラは、壁の厚さが1 mm以下の薄い壁で明瞭に境された、直径1 cmを超える含気腔である。原発性自然気胸は、既知の肺疾患のない若年者に典型的に起こり、胸膜直下のブレブやブラの破裂によって空気が胸腔内に漏れることが原因と考えられている。
 
@@ -470,17 +470,17 @@
 - 条件：region: 国際
 - よくある誤解：胸部X線が正常なら気管・気管支損傷は否定できる
 - 不確実性：胸部X線で異常がない例が10〜20%あるとされる。数値は総説が引用した文献の値で、原著は未確認。二次資料経由
-- 出典：Prokakis C, Koletsis EN, Dedeilias P, et al. Airway trauma: a review on epidemiology, mechanisms of injury, diagnosis and treatment. J Cardiothorac Surg 2014;9:117　[DOI 10.1186/1749-8090-9-117](https://doi.org/10.1186/1749-8090-9-117)（区分 OPEN）
+- 出典：Prokakis C, Koletsis EN, Dedeilias P, et al. Airway trauma: a review on epidemiology, mechanisms of injury, diagnosis and treatment. J Cardiothorac Surg 2014;9:117　[DOI 10.1186/1749-8090-9-117](https://doi.org/10.1186/1749-8090-9-117)　[PMID 24980209](https://pubmed.ncbi.nlm.nih.gov/24980209/)（区分 OPEN）
 - 出題基準：医学各論 Ⅳ-2-D-①（気管・気管支損傷、b）　コアカリ：PS-02-07-05 (id: JkxnuRE)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20RO-036&card_id=RO-036&version=4994336319)　（版 `4994336319`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20RO-036&card_id=RO-036&version=4e2a393f19)　（版 `4e2a393f19`）
 
-**[ここまでの 1 件（RO-036）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20RO-036&cards=RO-036%204994336319)**
+**[ここまでの 1 件（RO-036）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20RO-036&cards=RO-036%204e2a393f19)**
 
 ---
 
 ## 気管・気管支の狭窄・閉塞
 
-### RO-037　下書き（出典の照合前）
+### RO-037　出典照合済み・監修待ち
 
 > 非悪性の気管狭窄60例を集計した後方視研究では、原因の93.3%（56例）が挿管後で、平均の挿管期間は13.8日、狭窄部位は気管の上部3分の1が81.7%を占め、外科的な切除と端々吻合で良好な転帰を得た割合は89.1%で、気管支鏡下の拡張術の75.0%を上回った。
 
@@ -490,7 +490,7 @@
 - 出題基準：医学各論 Ⅳ-2-A-⑤（気管・気管支の狭窄・閉塞、b）　コアカリ：PS-02-07-05 (id: JkxnuRE)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20RO-037&card_id=RO-037&version=61b94bf83c)　（版 `61b94bf83c`）
 
-### RO-040　下書き（出典の照合前）
+### RO-040　出典照合済み・監修待ち
 
 > 中枢気道狭窄では、労作時の呼吸困難は内腔が約8 mmまで、安静時の呼吸困難は5 mm未満まで狭くなって現れるとされ、初発症状は呼吸困難と喘鳴（stridor）が約半数を占める。診断には気管用の撮像条件の胸部 CT が有用である（感度約97%）。治療に使う気道ステントのうち、金属ステントは肉芽形成や破損の問題から良性狭窄には勧められず（2005年の米国 FDA の警告）、シリコンステントは抜去や位置の調整がしやすいが、移動や痰の貯留が起こりやすい。
 
@@ -498,17 +498,17 @@
 - 鑑別・補足：良性の気管狭窄への CO2 レーザー治療の成功率は、Myer-Cotton 分類のⅠ度92%、Ⅱ度46%、Ⅲ度13%と、狭窄が高度なほど低い
 - よくある誤解：気管の内腔が半分程度に狭くなれば、必ず安静時にも呼吸困難が出る
 - 不確実性：叙述的レビューに引用された研究の数値で、一次資料は未照合（二次資料経由）
-- 出典：Guedes F, Branquinho MV, Sousa AC, et al. Central airway obstruction: is it time to move forward? BMC Pulm Med 2022;22:68　[DOI 10.1186/s12890-022-01862-x](https://doi.org/10.1186/s12890-022-01862-x)（区分 OPEN）
+- 出典：Guedes F, Branquinho MV, Sousa AC, et al. Central airway obstruction: is it time to move forward? BMC Pulm Med 2022;22:68　[DOI 10.1186/s12890-022-01862-x](https://doi.org/10.1186/s12890-022-01862-x)　[PMID 35183132](https://pubmed.ncbi.nlm.nih.gov/35183132/)（区分 OPEN）
 - 出題基準：医学各論 Ⅳ-2-A-⑤（気管・気管支の狭窄・閉塞、b）　コアカリ：PS-02-07-05 (id: JkxnuRE)；TBL-02-06-024 (id: JlAKpic)
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20RO-040&card_id=RO-040&version=f138161343)　（版 `f138161343`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20RO-040&card_id=RO-040&version=7795afa4af)　（版 `7795afa4af`）
 
-**[ここまでの 2 件（RO-037〜RO-040）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20RO-037%E3%80%9CRO-040&cards=RO-037%2061b94bf83c%0ARO-040%20f138161343)**
+**[ここまでの 2 件（RO-037〜RO-040）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20RO-037%E3%80%9CRO-040&cards=RO-037%2061b94bf83c%0ARO-040%207795afa4af)**
 
 ---
 
 ## 肺分画症
 
-### RO-038　下書き（出典の照合前）
+### RO-038　出典照合済み・監修待ち
 
 > 成人の肺分画症の手術例97例では、病変の96例が脊椎に近い下葉にあり、栄養動脈の起始は胸部大動脈が87.4%、腹部大動脈が10.5%で、肺葉内型が90.7%、肺葉外型が9.3%を占めた。CTでの形態は、腫瘤状が50.5%と最も多く、次いで嚢胞状が20.6%だった。
 
@@ -524,7 +524,7 @@
 
 ## 肺損傷
 
-### RO-039　下書き（出典の照合前）
+### RO-039　出典照合済み・監修待ち
 
 > 肺挫傷は鈍的胸部外傷の25〜35%に生じ、肺組織の裂傷を伴わずに肺胞の毛細血管が損傷して血液や液体が肺組織内にたまり、ガス交換が障害される病態である。治療は支持療法が中心で、酸素投与と、適応がある場合の人工呼吸を行う。
 
@@ -534,7 +534,7 @@
 - 出題基準：医学各論 Ⅳ-2-D-②（肺損傷、b）　コアカリ：PS-02-07-05 (id: JkxnuRE)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20RO-039&card_id=RO-039&version=eaebee45a1)　（版 `eaebee45a1`）
 
-### RO-041　下書き（出典の照合前）
+### RO-041　出典照合済み・監修待ち
 
 > 肺挫傷による呼吸不全は受傷後24〜48時間で明らかになることが多い。胸部エックス線は受傷早期の感度が低く、CT のほうが早く検出でき重症度の評価にも用いられる。管理では肺保護換気（1回換気量 約6 mL/kg 予測体重、プラトー圧30 cmH2O未満）と、最初の72時間の過剰な水分負荷を避けることが勧められ、副腎皮質ステロイドや感染のない時期の予防的抗菌薬のルーチン投与は勧められない。
 

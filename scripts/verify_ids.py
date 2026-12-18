@@ -200,7 +200,7 @@ class Checker:
         elif cls != p.get("source_class"):
             self.class_diffs.append((cid, p.get("source_class"), cls, url))
             if domain in APPLY_LICENSE_CLASS:
-                card["history"].append(h(f"source_class {p.get('source_class')} → {cls}（Crossref の license：{url}）"))
+                card.setdefault("history", []).append(h(f"source_class {p.get('source_class')} → {cls}（Crossref の license：{url}）"))
                 p["source_class"] = cls
 
         rec = idconv(doi)
@@ -232,7 +232,7 @@ class Checker:
             return
         if cur is None:
             p[key] = str(api_value)
-            card["history"].append(h(f"{key} を {api_value} に設定（{via} から API で一意に確定）"))
+            card.setdefault("history", []).append(h(f"{key} を {api_value} に設定（{via} から API で一意に確定）"))
             self.filled.append((cid, key, api_value, via))
             if key == "pmid":
                 idc["pmid_matched"] = True

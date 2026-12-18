@@ -13,12 +13,18 @@
     source: 'Pappas PG, Kauffman CA, Andes DR, et al. Clinical Practice Guideline for the Management of Candidiasis: 2016 Update by the Infectious Diseases Society of America. Clin Infect Dis. 2016;62(4):e1-e50.'
     doi: 10.1093/cid/civ933
     pmid: '26679628'
-    pmcid: null
+    pmcid: PMC4725385
     url: https://doi.org/10.1093/cid/civ933
     source_license: CCライセンス表示なし（学会ガイドライン）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（CC BY 4.0（OPEN）、作り手の調査バッチ80 2026-11-15）：Mallick DC, Kaushik N, Goyal L, Mallick L, Singh P. A Comprehensive Review of Candidemia and Invasive Candidiasis in Adults: Focus on the Emerging Multidrug-Resistant Fungal Pathogens. Diseases. 2025;13(4):93.（PMID: 40277804、DOI: 10.3390/diseases13040093、PMCID: PMC12026337、https://creativecommons.org/licenses/by/4.0/）。裏づける部分：部分：2016年IDSAガイドラインの存在を明記し、それに基づくカンジダ血症・侵襲性カンジダ症の管理枠組み（初期治療・移行・治療期間）を再掲する。数値の照合：数値の主張なし（ガイドラインの存在と範囲）。留保：主出典は RESTRICTED で確定（PMC版は非OAでライセンス表示なし）。CDCの Clinical Overview of Invasive Candidiasis ページ（GOV_US）も同ガイドライン準拠の治療を掲載するが2016年改訂自体は明記しないため、候補はCC BYレビューを採った'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: ガイドライン個別の推奨の数値は本リサーチでは抽出していないため、主張はガイドラインの位置づけの範囲にとどめた。皮膚・粘膜・口腔・食道・腟のカンジダ症は既存カード（SD・OR・ES・GY）の範囲で、本カードでは扱わない。国内の診療には日本の指針と承認状況が別途適用される。
   curriculum:
     kokushi: 医学各論 Ⅻ-4-A-①（カンジダ症、a）
@@ -27,7 +33,7 @@
     created: '2026-10-29'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-29'
@@ -36,6 +42,12 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（CC BY 4.0（OPEN）、作り手の調査バッチ80 2026-11-15）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC4725385 に設定（DOI 10.1093/cid/civ933 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: FG-002
   domain: FG
   subdomain: カンジダ症
@@ -57,6 +69,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（CC BY 4.0（OPEN）、作り手の調査バッチ80 2026-11-15）：Finkina EI, Shevchenko OV, Gerasimova AA, Fateeva SI, Balandin SV, Ovchinnikova TV. WHO Critical Priority Fungi: A Comprehensive Review of Antifungal Resistance, Emerging Therapeutic Strategies, and the Potential of Antifungal Peptides. Int J Mol Sci. 2026;27:8141.（PMID: 42794569、DOI: 10.3390/ijms27188141、PMCID: PMC13607290、https://creativecommons.org/licenses/by/4.0/）。裏づける部分：部分：カンジダ血症・侵襲性カンジダ症の年間新規症例数と死亡数を主出典（Denning 2024）を引いて再掲する。数値の照合：死亡数995,000人は一致。症例数は候補が「およそ150万件」と概数化（カード1,565,000件）。死亡割合63.6%は候補に記載なし。留保：FG-004と同一候補'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 2019〜2021年のリスク人口を分母とした推計値である。
   curriculum:
     kokushi: 医学各論 Ⅻ-4-A-①（カンジダ症、a）
@@ -65,7 +83,7 @@
     created: '2026-10-29'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-29'
@@ -74,6 +92,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（CC BY 4.0（OPEN）、作り手の調査バッチ80 2026-11-15）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: FG-003
   domain: FG
   subdomain: アスペルギルス症
@@ -89,12 +110,18 @@
     source: Latgé JP, Chamilos G. Aspergillus fumigatus and Aspergillosis in 2019. Clin Microbiol Rev. 2019;33(1):e00140-18.
     doi: 10.1128/CMR.00140-18
     pmid: '31722890'
-    pmcid: null
+    pmcid: PMC6860006
     url: https://doi.org/10.1128/CMR.00140-18
     source_license: CCライセンス表示なし
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（CC BY 4.0（OPEN）、作り手の調査バッチ80 2026-11-15）：Corrêa-Junior D, Zamith-Miranda D, Frases S, Nosanchuk JD. From the Ground to the Clinic: The Evolution and Adaptation of Fungi. J Fungi. 2025;12(1):8.（PMID: 41590420、DOI: 10.3390/jof12010008、PMCID: PMC12842708、https://creativecommons.org/licenses/by/4.0/）。裏づける部分：部分：腐生性（腐敗植生）の環境生息、耐熱性（約50℃）が宿主内生存を可能にする重要な病原因子であること、肺感染・侵襲性アスペルギルス症の原因であることを再掲する。数値の照合：耐熱温度（約50℃）は一致。留保：「主たる生息地は土壌」の点は候補では腐敗植生・環境リザーバーとしての記載にとどまる。主出典は RESTRICTED で確定（PMC収載は著者稿でライセンス表示なし）'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://journals.asm.org/non-commercial-tdm-license
+      notes: null
   uncertainty: 肺の臨床像と診断（抗原検査など）は RI-030・031 の範囲で、本カードでは扱わない。
   curriculum:
     kokushi: 医学各論 Ⅻ-4-A-②（アスペルギルス症、a）
@@ -103,7 +130,7 @@
     created: '2026-10-29'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-29'
@@ -112,6 +139,12 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（CC BY 4.0（OPEN）、作り手の調査バッチ80 2026-11-15）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC6860006 に設定（DOI 10.1128/CMR.00140-18 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: FG-004
   domain: FG
   subdomain: アスペルギルス症
@@ -133,6 +166,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（CC BY 4.0（OPEN）、作り手の調査バッチ80 2026-11-15）：Finkina EI, Shevchenko OV, Gerasimova AA, Fateeva SI, Balandin SV, Ovchinnikova TV. WHO Critical Priority Fungi: A Comprehensive Review of Antifungal Resistance, Emerging Therapeutic Strategies, and the Potential of Antifungal Peptides. Int J Mol Sci. 2026;27:8141.（PMID: 42794569、DOI: 10.3390/ijms27188141、PMCID: PMC13607290、https://creativecommons.org/licenses/by/4.0/）。裏づける部分：部分：侵襲性アスペルギルス症の年間罹患者数（210万人超）と死亡率（85%超）を再掲する。数値の照合：罹患者数・死亡率は概ね一致（カード2,113,000人超・85.2%）。死亡絶対数約1,801,000人は候補に記載なし。留保：リスク文脈（COPD・ICU・肺がん・血液悪性腫瘍）の列挙は候補で確認できなかった。FG-002と同一候補'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: リスク人口に基づく推計値である。FG-002 と同じ出典から、対象疾患を分けて記載した。
   curriculum:
     kokushi: 医学各論 Ⅻ-4-A-②（アスペルギルス症、a）
@@ -141,7 +180,7 @@
     created: '2026-10-29'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-29'
@@ -150,6 +189,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（CC BY 4.0（OPEN）、作り手の調査バッチ80 2026-11-15）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: FG-005
   domain: FG
   subdomain: クリプトコックス症
@@ -165,12 +207,18 @@
     source: 'Rajasingham R, Govender NP, Jordan A, et al. The global burden of HIV-associated cryptococcal infection in adults in 2020: a modelling analysis. Lancet Infect Dis. 2022;22(12).'
     doi: 10.1016/S1473-3099(22)00499-6
     pmid: '36049486'
-    pmcid: null
+    pmcid: PMC9701154
     url: https://doi.org/10.1016/S1473-3099(22)00499-6
     source_license: CC BY 4.0
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: モデルによる推計で、対象群でのクリプトコックス抗原血症の平均有病率4.4%（95%CI 1.6〜7.4）を前提とする。髄膜炎の治療は NI-014・015 の範囲、生息環境は RI-032 の範囲で、本カードでは扱わない。
   curriculum:
     kokushi: 医学各論 Ⅻ-4-A-⑦（クリプトコックス症、b）
@@ -185,6 +233,9 @@
   - date: '2026-10-29'
     by: claude-code
     change: 取り込み：raw/36_if_d.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC9701154 に設定（DOI 10.1016/S1473-3099(22)00499-6 から API で一意に確定）
 - id: FG-006
   domain: FG
   subdomain: 白癬
@@ -200,12 +251,18 @@
     source: de Hoog GS, Dukik K, Monod M, et al. Toward a Novel Multilocus Phylogenetic Taxonomy for the Dermatophytes. Mycopathologia. 2017;182(1-2):5-31.
     doi: 10.1007/s11046-016-0073-9
     pmid: '27783317'
-    pmcid: null
+    pmcid: PMC5283515
     url: https://doi.org/10.1007/s11046-016-0073-9
     source_license: CC BY 4.0
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0
+      notes: null
   uncertainty: 再編で新属として提案された Guarromyces・Paraphyton を含め、分類の細部は出典の提案に基づく。皮膚所見・部位別の分類・治療は SD-038・039 の範囲とし、本カードでは扱わない。
   curriculum:
     kokushi: 医学各論 Ⅻ-4-A-③（白癬、a）
@@ -214,12 +271,18 @@
     created: '2026-10-29'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-29'
     by: claude-code
     change: 取り込み：raw/36_if_d.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC5283515 に設定（DOI 10.1007/s11046-016-0073-9 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: FG-007
   domain: FG
   subdomain: 白癬
@@ -241,6 +304,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 数値は同学会の疫学調査で報告された症例の集計であり、人口あたりの罹患率ではない。出典のライセンスは Crossref に表示がなく、source_class は UNKNOWN とした。
   curriculum:
     kokushi: 医学各論 Ⅻ-4-A-③（白癬、a）
@@ -249,7 +318,7 @@
     created: '2026-10-29'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-29'
@@ -258,6 +327,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: 出典 SRC-2156 の区分の訂正にあわせて provenance.source_class を UNKNOWN から RESTRICTED にした。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: FG-008
   domain: FG
   subdomain: ニューモシスチス肺炎
@@ -279,6 +351,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（CC BY 4.0（OPEN）、作り手の調査バッチ80 2026-11-15）：Jaramillo Cartagena A, Asowata OE, Ng D, Babady NE. An overview of the laboratory diagnosis of Pneumocystis jirovecii pneumonia. J Clin Microbiol. 2025;63(5):e00361-24.（PMID: 39898657、DOI: 10.1128/jcm.00361-24、PMCID: PMC11898755、https://creativecommons.org/licenses/by/4.0/）。裏づける部分：部分：当初は原虫に分類され激しい議論があったこと、1988年に配列データにより子嚢菌類の真菌へ再分類されたこと（主出典Edman 1988を引用）、シスト（ascus）と栄養型の二型を持つことを再掲する。数値の照合：再分類の年（1988年）は一致。留保：生活環の「シスト内に8個の小体」の点は候補に再掲がない。主出典は区分訂正（D）の対象'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.springer.com/tdm
+      notes: null
   uncertainty: 本カードは分類上の位置づけを示した一次資料に基づく主張に限る。ニューモシスチス肺炎の臨床像・確定診断・予防投与の開始基準は RI-033〜035 の範囲とし、本カードでは扱わない。
   curriculum:
     kokushi: 医学各論 Ⅻ-4-A-④（ニューモシスチス肺炎、a）
@@ -287,7 +365,7 @@
     created: '2026-10-29'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-29'
@@ -299,6 +377,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（CC BY 4.0（OPEN）、作り手の調査バッチ80 2026-11-15）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: FG-009
   domain: FG
   subdomain: ニューモシスチス肺炎
@@ -314,12 +395,18 @@
     source: Apostolopoulou A, Fishman JA. The Pathogenesis and Diagnosis of Pneumocystis jiroveci Pneumonia. J Fungi. 2022;8(11):1167.
     doi: 10.3390/jof8111167
     pmid: '36354934'
-    pmcid: null
+    pmcid: PMC9696632
     url: https://doi.org/10.3390/jof8111167
     source_license: CC BY 4.0
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 副腎皮質ステロイドは発症の宿主因子として触れたもので、治療の推奨ではない（国内の承認・保険適用は本カードの照合範囲では個別に確認していない）。臨床像・診断の各論は RI-033・034、予防投与の開始基準は RI-035 の範囲とし、本カードでは扱わない。
   curriculum:
     kokushi: 医学各論 Ⅻ-4-A-④（ニューモシスチス肺炎、a）
@@ -328,12 +415,18 @@
     created: '2026-10-29'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-29'
     by: claude-code
     change: 取り込み：raw/36_if_d.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC9696632 に設定（DOI 10.3390/jof8111167 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: FG-010
   domain: FG
   subdomain: マラリア
@@ -355,6 +448,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（CC BY 4.0（OPEN）、作り手の調査バッチ80 2026-11-15）：Tague C, Akilimali A, Makeda D, Yokolo H, Ekouo J, Cebweru Murhola G, Domga J, Silatchom Kamgang J, Koba Mjumbe C. Malaria Elimination in Suriname, Timor-Leste and Georgia: Strategic Lessons for Sub-Saharan Africa. J Trop Med. 2026;2026:2927281.（PMID: 42688838、DOI: 10.1155/jotm/2927281、PMCID: PMC13537102、https://creativecommons.org/licenses/by/4.0/）。裏づける部分：部分：2023年の推計症例数2億6,300万件・死亡数59.7万人、アフリカ地域の割合（症例94%・死亡95%）を再掲する。数値の照合：4数値とも一致。留保：前年比（症例+1,100万件・死亡は横ばい）と2000年以降の回避累計（症例22億件・死亡1,270万人）は候補に再掲がない。主出典は CC BY-NC-SA 3.0 IGO のため RESTRICTED のままで正しい'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 数値は WHO の年次報告書による推計値である。同報告書には DOI・PMID がなく、識別は ISBN によるため url は null とした。マラリア原虫の生活史の段階別の詳細は、確認できた一次資料の範囲では盛り込んでいない。
   curriculum:
     kokushi: 医学各論 Ⅻ-4-A-⑤（マラリア、a）
@@ -393,6 +492,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 治療薬の国内状況（IASR 特集で確認）：国内で承認されている経口抗マラリア薬は、リアメット（アルテメテル／ルメファントリン配合錠、2016年12月承認）、マラロン（アトバコン／プログアニル配合錠）、メファキン（メフロキン）、プリマキン（2016年3月承認）の4剤である。クロロキン、注射用キニーネ、アルテスネートは国内未承認で、熱帯病治療薬研究班が輸入・保管し、研究班の参加施設を通じて供給される体制にある。経口キニーネは古くから承認薬として存在した。
   curriculum:
     kokushi: 医学各論 Ⅻ-4-A-⑤（マラリア、a）
@@ -422,12 +527,18 @@
     source: Gaitanis G, Magiatis P, Hantschke M, Bassukas ID, Velegraki A. The Malassezia genus in skin and systemic diseases. Clin Microbiol Rev. 2012;25(1):106-141.
     doi: 10.1128/CMR.00021-11
     pmid: '22232373'
-    pmcid: null
+    pmcid: PMC3255962
     url: https://doi.org/10.1128/CMR.00021-11
     source_license: © American Society for Microbiology（CC表示なし）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（GOV_US（OPEN、米国政府刊行物でpublic domain。本文にその旨の明記あり。Europe PMCのライセンス要素も cc by）、作り手の調査バッチ80 2026-11-15）：Sellera FP, Ollhoff RD, Pogliani FC. "Malassezia" [mal″ə-sē′zhə]（Etymologia）. Emerg Infect Dis. 2025;31(10):2063.（DOI: 10.3201/eid3110.221743、PMCID: PMC12483015、https://doi.org/10.3201/eid3110.221743）。裏づける部分：部分：この属が現在18種を含むことと、癜風（pityriasis versicolor）との関連を再掲する。数値の照合：現行の種数18は主出典の「2012年時点で14種」と時点の異なる更新値であり、不一致ではない。留保：1996年に7種へ再整理された経緯と2012年時点の14種という数値は候補に再掲がない。主出典は区分訂正（D）の対象'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://journals.asm.org/non-commercial-tdm-license
+      notes: null
   uncertainty: 種数は2012年時点の総説に基づく（その後の総説では種数はさらに増えている）。癜風の臨床像と菌種ごとの位置づけは SD-040 の範囲とし、本カードでは扱わない。出典のライセンスは Crossref・Europe PMC の双方で CC 表示がなく、source_class は UNKNOWN とした。
   curriculum:
     kokushi: 医学各論 Ⅻ-4-A-⑧（癜風、b）
@@ -436,7 +547,7 @@
     created: '2026-10-29'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-29'
@@ -448,6 +559,12 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（GOV_US（OPEN、米国政府刊行物でpublic domain。本文にその旨の明記あり。Europe PMCのライセンス要素も cc by）、作り手の調査バッチ80 2026-11-15）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC3255962 に設定（DOI 10.1128/CMR.00021-11 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: FG-013
   domain: FG
   subdomain: スポロトリコーシス
@@ -463,12 +580,18 @@
     source: Barros MBL, de Almeida Paes R, Schubach AO. Sporothrix schenckii and Sporotrichosis. Clin Microbiol Rev. 2011;24(4):633-654.
     doi: 10.1128/CMR.00007-11
     pmid: '21976602'
-    pmcid: null
+    pmcid: PMC3194828
     url: https://doi.org/10.1128/CMR.00007-11
     source_license: © American Society for Microbiology（CC表示なし）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（CC BY 4.0（OPEN）、作り手の調査バッチ80 2026-11-15）：Cunha-E-Silva RR, Bedoya-Pacheco SJ, Vasconcelos AO, Magalhães MAFM, Dias CMG, Freitas DFS, Pereira SA, Figueiredo ABF, Reis JGD, Almeida PMP, Alzuguir CLC, Oliveira LFA, Pimentel MIF. Temporal tendencies and spatial patterns of human sporotrichosis in Rio de Janeiro State, Brazil, 2007 to 2023. Rev Inst Med Trop Sao Paulo. 2026;68:e2.（PMID: 41637341、DOI: 10.1590/s1678-9946202668002、PMCID: PMC12858175、https://creativecommons.org/licenses/by/4.0/）。裏づける部分：部分：汚染された有機物の創傷性植込みによる古典的感染（「バラ園芸家の病気」）、猫の掻傷・咬傷による動物原性感染、1990年代後半以降リオデジャネイロが動物原性流行の中心であることを再掲する。数値の照合：流行の症例数（ヒト2,000例超・動物3,000例超）は候補に再掲がない。留保：隠蔽種・種複合体の点は別のCC BY論文（Brunner-Mendoza C, et al. Cryptic Diversity and Ecological Overlap in Sporothrix schenckii. J Fungi. 2025;11(11):759. PMCID PMC12653030）が裏づける。主出典は区分訂正（D）の対象'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://journals.asm.org/non-commercial-tdm-license
+      notes: null
   uncertainty: 臨床像は SD-041 の範囲とし、本カードでは扱わない。出典は既存の SRC-1190 を再利用し、書誌・ライセンス・source_class は出典マスターの登録どおりとした。
   curriculum:
     kokushi: 医学各論 Ⅻ-4-A-⑫（スポロトリコーシス、c）
@@ -477,7 +600,7 @@
     created: '2026-10-29'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-29'
@@ -489,6 +612,12 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（CC BY 4.0（OPEN）、作り手の調査バッチ80 2026-11-15）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC3194828 に設定（DOI 10.1128/CMR.00007-11 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: FG-014
   domain: FG
   subdomain: アニサキス症
@@ -510,6 +639,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（CC BY 4.0（OPEN）、作り手の調査バッチ80 2026-11-15）：González-Fernández J, Cuéllar C, Daschner A, Nieuwenhuizen NE. Anisakiasis: A Decade of Molecular and Diagnostic Advancements (2015-2026). Int J Mol Sci. 2026;27(14):6456.（PMID: 42511799、DOI: 10.3390/ijms27146456、PMCID: PMC13410091、https://creativecommons.org/licenses/by/4.0/）。裏づける部分：部分：胃型・腸型・異所性（腹腔外）型の症候型分類とアレルギー型（胃アレルギー性アニサキス症を含む）、内視鏡的摘出が標準治療であること、合併症時の外科的切除、アニサキス特異的IgE検査を再掲する。数値の照合：数値の主張なし。留保：「死んだ幼虫でもアレルギーを起こしうる」点は近年の文献で見解が分かれる（下記の申し送り参照）。主出典の記述を優先しカードは変更しない'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 胃アニサキス症の臨床像・内視鏡所見は既存カード（GD-081〜085）の範囲とし、本カードでは症候群の整理に限った。抄録ではアルベンダゾールが時に使われるとされるが、アニサキス症への国内承認・保険適用はない（アルベンダゾールの国内承認適応は包虫症のみ）。
   curriculum:
     kokushi: 医学各論 Ⅻ-4-A-⑥（アニサキス症、a）
@@ -518,7 +653,7 @@
     created: '2026-10-29'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-29'
@@ -527,6 +662,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（CC BY 4.0（OPEN）、作り手の調査バッチ80 2026-11-15）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: FG-015
   domain: FG
   subdomain: アニサキス症
@@ -548,6 +686,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 出典ページは2014年改訂で「更新作業中」の注記があり、ページの URL を特定できなかったため url は null とした。発生件数の新しい推計は既存カード（GD-084）の範囲である。幼虫に有効な駆虫薬は開発されておらず、アニサキス症への駆虫薬の国内承認・保険適用はない。
   curriculum:
     kokushi: 医学各論 Ⅻ-4-A-⑥（アニサキス症、a）
@@ -583,6 +727,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（GOV_US（OPEN）、作り手の調査バッチ80 2026-11-15）：CDC DPDx "Amebiasis" Treatment Information（米国疾病予防管理センター）（https://www.cdc.gov/dpdx/amebiasis/tx.html）。裏づける部分：部分：症候性の腸管疾患または肝膿瘍等の腸管外感染ではメトロニダゾールまたはチニダゾールを第一選択とし、直後にパロモマイシンまたはヨードキノールによる治療を引き継ぐ二段構えを明記する。数値の照合：数値の主張なし。留保：「ニトロイミダゾール単独ではシストを根絶できない」理由づけはCDCページに逐語的にはない。主出典自体は刊行版が CC BY-NC-ND のため RESTRICTED で正しい
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
+      notes: null
   uncertainty: メトロニダゾールとチニダゾールはアメーバ赤痢への適応で国内承認されており、パロモマイシンも腸管アメーバ症への適応で国内承認されている（2012年承認）。JIHS の古いページにある薬価未収載時代の記述は現行の事実ではない。肝膿瘍の臨床像は既存カード（LV-103・104）の範囲とし、本カードは治療原則に限った。
   curriculum:
     kokushi: 医学各論 Ⅻ-4-A-⑨（アメーバ赤痢、b）
@@ -591,7 +741,7 @@
     created: '2026-10-29'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-29'
@@ -600,6 +750,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（GOV_US（OPEN）、作り手の調査バッチ80 2026-11-15）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: FG-017
   domain: FG
   subdomain: トキソプラズマ症
@@ -621,6 +774,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（CC BY 4.0（OPEN）、作り手の調査バッチ80 2026-11-15）：Borráz-León JI, Rantala MJ, Krams I, Maestripieri D. Wealth, health, cats and Toxoplasma gondii: An ecological correlational study of subjective well-being and self-esteem. PLoS One. 2026;21(9):e0357911.（PMID: 42814692、DOI: 10.1371/journal.pone.0357911、PMCID: PMC13626322、https://creativecommons.org/licenses/by/4.0/）。裏づける部分：部分：猫の糞便中オーシストと加熱不十分な汚染食肉による感染経路、健常者では感染しても多くが無症状であること、成人の感染率（約10〜30%）を再掲する。数値の照合：感染率は候補の約10〜30%で、カードの「最大で世界の成人の約3分の1」と概ね一致。留保：免疫不全での再活性化による致死的脳炎の点は候補に再掲がない。妊娠時の胎児影響は候補では先天性感染のスクリーニング文脈のみ'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 先天感染の管理は医学各論 Ⅰ の範囲とし、本カードは感染経路と疫学に限った。標準治療のピリメタミンとスルファジアジンはいずれも国内未承認で、熱帯病治療薬研究班の保管薬として供給される。スピラマイシン（先天性トキソプラズマ症の発症抑制）は2018年に国内承認された。
   curriculum:
     kokushi: 医学各論 Ⅻ-4-A-⑩（トキソプラズマ症、b）
@@ -629,7 +788,7 @@
     created: '2026-10-29'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-29'
@@ -638,6 +797,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（CC BY 4.0（OPEN）、作り手の調査バッチ80 2026-11-15）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: FG-018
   domain: FG
   subdomain: 回虫症
@@ -659,6 +821,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（CC BY 4.0（OPEN）、作り手の調査バッチ80 2026-11-15）：Wang T, Tan Q, Wu Q, Chen Y, Zhou Q, Luo X. Ascariasis in a child with recurrent gastrointestinal hemorrhage: case report and literature review. Front Pediatr. 2025;13:1712272.（PMID: 41488892、DOI: 10.3389/fped.2025.1712272、PMCID: PMC12756500、https://creativecommons.org/licenses/by/4.0/）。裏づける部分：部分：世界の感染者推計（12億人、その40%が小児）と、重感染では重篤な合併症に至りうることを再掲する。数値の照合：感染者数12億人は一致。留保：「感染が少数の宿主に偏る過分散（偏在）」そのものは候補に記載がない'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.elsevier.com/open-access/userlicense/1.0/
+      notes: null
   uncertainty: 感染者数の推計（約12億人）は2011年時点の総説に基づくもので、現在の推計とは異なり得る。
   curriculum:
     kokushi: 医学各論 Ⅻ-4-A-⑬（回虫症、c）
@@ -667,7 +835,7 @@
     created: '2026-10-29'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-29'
@@ -676,6 +844,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（CC BY 4.0（OPEN）、作り手の調査バッチ80 2026-11-15）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: FG-019
   domain: FG
   subdomain: 吸虫症
@@ -697,6 +868,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 個別の吸虫症（肝吸虫症・肺吸虫症など）の臨床像は本カードでは扱わず、生活史の総論に限った。
   curriculum:
     kokushi: 医学各論 Ⅻ-4-A-⑭（吸虫症、c）
@@ -705,12 +882,15 @@
     created: '2026-10-29'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-29'
     by: claude-code
     change: 取り込み：raw/36_if_d.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: FG-020
   domain: FG
   subdomain: エキノコックス症
@@ -732,6 +912,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 特集ページの URL を特定できなかったため url は null とした。肝病変の基本像は既存カード（LV-072・073）の範囲に寄せ、本カードは生活史・届出・治療原則に限った。アルベンダゾールは包虫症への適応で国内承認・保険適用がある。
   curriculum:
     kokushi: 医学各論 Ⅻ-4-A-⑮（エキノコックス症、c）
@@ -767,6 +953,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 集団発生の数値は IASR 特集に基づく。オーシストの塩素耐性への対策（ろ過・紫外線・オゾン処理など浄水技術の詳細）は水道行政の資料の範囲であり、本カードでは水系集団感染の側面に限った。特効薬はなく、薬剤名は本カードでは扱わない。
   curriculum:
     kokushi: 医学各論 Ⅻ-4-A-⑯（クリプトスポリジウム症、c）
@@ -802,6 +994,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（CC BY 4.0（OPEN）、作り手の調査バッチ80 2026-11-15）：Bhetwal A, Stenlund E, Svärd SG. Pathogenicity and virulence of Giardia intestinalis. Virulence. 2026;17(1):2745308.（PMID: 42836554、DOI: 10.1080/21505594.2026.2745308、PMCID: PMC13671459、https://creativecommons.org/licenses/by/4.0/）。裏づける部分：全面：非侵襲性の腸管寄生虫であること、無症候性保虫から急性・慢性の下痢と体重減少までの病像の幅、感染後過敏性腸症候群、小児では無症候感染でも成長・発育の障害をきたすことをいずれも再掲する。数値の照合：数値の主張なし'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://doi.org/10.1128/ASMCopyrightv2
+      notes: null
   uncertainty: 世界の有症者数の推計は資料により幅が大きく、一次資料で確定できなかったため主張に入れていない。本カードは生物学と病態の総論に限った。
   curriculum:
     kokushi: 医学各論 Ⅻ-4-A-⑰（ジアルジア症、c）
@@ -810,7 +1008,7 @@
     created: '2026-10-29'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-29'
@@ -819,3 +1017,6 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（CC BY 4.0（OPEN）、作り手の調査バッチ80 2026-11-15）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）

@@ -19,6 +19,12 @@
     legal_basis: C
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 出典内の位置：あはき法第1条（医師以外の者で、はり又はきゅうを業としようとする者は、それぞれ、はり師免許又はきゅう師免許を受けなければならないこと）、第2条（免許の資格要件）。免許の資格要件・名簿登録・取消しなどの制度そのものは KB-001（免許、AM1 で起票済み）が担い、本カードは2免許が別であることに絞った。条文は AM1 の KB-001 作成時に e-Gov 法令検索の現行条文で照合済みのものを用いた（2026-12-06）。出題基準の項目単位の対応は原典で確認できていないため、kokushi は空欄とした。
   curriculum:
     kokushi: null
@@ -54,6 +60,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-7241（九州大学附属図書館の展示「第7章 ヨーロッパへ伝わる『東洋医学』」。管鍼法を発明した杉山和一（1610-1694年）の生没年と考案の経緯、管鍼法・打鍼法がヨーロッパへ紹介されたことを本文で示す）、SRC-7247（第12回はり師・きゅう師国家試験 問題143（はり理論）。管鍼法の創始者を問い、正答は杉山和一）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/3.0/
+      notes: null
   uncertainty: 3点で一致を確認：査読論文 Kobayashi ら 2010（SRC-7240）の本文（6世紀の伝来、701年の医疾令、984年の『医心方』、御園意斎の打鍼法、杉山和一の管鍼法、鎖国期の普及、明治期の一時的な抑制）、九州大学附属図書館の展示ページ（SRC-7241）の本文（杉山和一の生没年1610〜1694年、管鍼法の考案、ヨーロッパへの紹介）、第12回国家試験の問題と正答（SRC-7247、問題143）の3点。杉山和一が視覚障害者教育施設を開設した年については資料により1693年（九州大学）などの記載があり、3点で一致しないため主張文には入れなかった。第12回は午前・午後の区分がない時代の試験で、問題番号は143。採点除外・正答の訂正の有無は、厚生労働省の公表文書そのものでは確認できておらず、転載2か所で正答が一致したことによる（(d) 参照）。問題文は写していない。
   curriculum:
     kokushi: null
@@ -62,12 +74,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/AK2_acupuncture_common.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AK-004
   domain: AK
   subdomain: 鍼灸の国際的な位置づけ（WHO の実践ベンチマーク）
@@ -89,6 +104,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 出典内の位置：同ベンチマークの目次と Executive summary（4部の構成＝Introduction、Procedures、Facilities、Safety。1999年の Guidelines on basic training and safety in acupuncture を土台とすること、訓練のベンチマークと一体をなすこと）、WHO の公表ページの Overview（段階的な手引き、最低限の基盤、安全の要点を示し、政策立案者・医療従事者・教育提供者・一般の人々の参照点になること）を本文で確認した（2026-12-07）。AK2 の SF-007 では同文書の 4.4、2.3・4.1.3、Annex 2 を本文で確認済みである。分割案の題材は『教育・安全・実践の枠組み』とされていたが、教育・訓練の基準そのものは実践ベンチマーク本文ではなく併行文書（訓練のベンチマーク）の担当であるため、主張文ではその切り分けを明記した。訓練のベンチマーク本文の時間数などの細目は本カードでは扱わない。
   curriculum:
     kokushi: あはき国試2026 鍼灸総論
@@ -124,6 +145,12 @@
     legal_basis: C
     source_class: GOV_JP
     corroboration: SRC-5460（あん摩マツサージ指圧師、はり師及びきゆう師に係る学校養成施設認定規則（昭和26年文部省・厚生省令第2号）。第1条（趣旨）、第2条（認定基準：入学資格、修業年限3年以上、教育内容は別表第一以上、教員・専任教員、一学級の定員30人以下、教室・実習室の面積など）、別表第一（教育内容と単位数））
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 出典内の位置：あはき法第2条（免許の資格要件。AK1 の KB-001・AK-001 で e-Gov の現行条文により照合済みの範囲）と、認定規則第1条・第2条・別表第一。認定規則の条文は、文部科学省の『あはき関係条文』（学校の関係手続きの手引、令和4年10月）に再録された条文本文と、e-Gov の現行本文を引く公表資料で確認した。e-Gov 法令検索のページ自体は、本パートの取得ツールでは条文本文が描画されず直接の逐語照合ができなかったため、登録側で e-Gov 現行本文との最終照合を行われたい（(d) 参照）。単位数（はり師88・きゅう師86・両課程94、臨床実習4単位のうち3単位以上を附属の実習施設または施術所で行う）は別表第一による。視覚障害者に対する特例（認定規則第5条）の細目は本カードでは扱わない。養成施設の指定という言い方は、法令上は文部科学大臣の『認定』（学校）と厚生労働大臣の『認定』（養成施設）であり、主張文はその用語にそろえた。
   curriculum:
     kokushi: あはき国試2026 鍼灸総論／あはき国試2026 専門基礎分野 関係法規 I あはき法
@@ -159,6 +186,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 出典内の位置：同概況の「3 就業あん摩マッサージ指圧師・はり師・きゅう師・柔道整復師及び施術所」の本文と表5（就業者数の年次推移）・表6（施術所数の年次推移）、および「利用上の注意」（就業者は施術所で従事する者、専ら出張のみで従事する者、届け出た区域外に滞在して施術を行う者に限ること）で数値を確認した（2026-12-07）。数値は令和6年版概況が示す前回（令和4年末）との比較の値をそのまま用い、旧版（令和4年版）概況の本文に載る令和4年末の絶対数とは版によって集計の置き方に差があるため、令和4年末の絶対数は主張文に入れていない。国民生活基礎調査については、最も気になる症状の治療状況の区分が「あんま・はり・きゅう・柔道整復師（施術所）にかかっている」という合算であることを統計表の区分で確認したにとどめ、合算の人数そのものは本カードの主張には使っていない。施術所数・就業者数の増減の原因は統計からは読み取れないため主張文に入れていない。
   curriculum:
     kokushi: あはき国試2026 鍼灸総論
@@ -194,6 +227,12 @@
     legal_basis: C
     source_class: GOV_JP
     corroboration: SRC-6446（WHO 国際標準用語集2022年版。#3008 ステンレス鍼、#3106 毫鍼、#3138 灸法、#3139 艾）、SRC-8455（Chiu 2013。鍼は細い金属鍼を経穴に刺入する施術、灸は艾などの薬材を経穴で燃焼させる施術とする導入部の定義）、SRC-7240（Kobayashi ら 2010。日本の鍼灸の歴史と進展）、SRC-7244（Deng & Shen 2013。灸の作用機序）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: '3点の内訳：(1) 公的資料＝あはき法第1条（はりときゅうが別々の行為として列挙され、別の免許の対象であること）。(2) WHO 用語集＝SRC-6446 の #3008・#3106（鍼の材質と毫鍼）、#3138（灸法は艾を経穴の近くまたは上で燃焼させて温める方法）、#3139（艾）。2007年版と2022年版は合わせて1点の扱い。(3) 論文＝SRC-8455（Chiu 2013、導入部で鍼と灸の定義が一致）、SRC-7240・SRC-7244（鍼灸の歴史・進展と灸の作用機序）。国家試験は第32回午後 Q163（小児鍼の接触鍼）・Q171（透熱灸の艾）が前提として関わるが、定義そのものを問う問題ではないため点には数えていない。もとのカードの裏づけだった教科書3点（SRC-6400〜6402）は、依頼文の決まりにより点に数えず、本ラウンドの資料に置き換えた。鍼の規格や刺入の方法は HA、施灸法の分類は KY の担当とし、本カードでは扱わない。'
   curriculum:
     kokushi: null

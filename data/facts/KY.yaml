@@ -19,6 +19,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-6445（矢野忠編集主幹『図解鍼灸療法技術ガイドⅠ』第2版。第1章に伝統的な施灸技術を収載）、SRC-6446（WHO『WHO International Standard Terminologies on Traditional Chinese Medicine』2022年。直接灸・間接灸の用語と定義を収載）、SRC-6425（鍼灸安全対策ガイドライン2025年版。直接灸・間接灸・有痕灸・無痕灸の区別が用いられ、灸頭鍼は関連療法の独立の項として扱われる）、SRC-6300（出題基準2026年版。きゅう理論の項目の枠組みの典拠。3点には数えていない）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 3点で一致を確認：東洋療法学校協会編『はり・きゅう理論』第3版（医道の日本社、2021年）、矢野忠編集主幹『図解鍼灸療法技術ガイドⅠ』第2版（文光堂、2024年）、WHO『WHO International Standard Terminologies on Traditional Chinese Medicine』（2022年。間接灸は艾炷と皮膚の間に物を介する方法として定義される）の3点で、分類の骨格の一致を確かめた。教科書本文の頁対照は未実施で、頁は未確認。
   curriculum:
     kokushi: あはき国試2026 基礎はり学・基礎きゅう学 IV きゅう理論
@@ -54,6 +60,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-6445（矢野忠編集主幹『図解鍼灸療法技術ガイドⅠ』第2版。第1章に伝統的な施灸技術を収載）、SRC-6446（WHO『WHO International Standard Terminologies on Traditional Chinese Medicine』2022年。「壮」を艾炷の数を数える用量の単位として定義）、SRC-6300（出題基準2026年版。きゅう理論の項目の枠組みの典拠。3点には数えていない）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 3点で一致を確認：東洋療法学校協会編『はり・きゅう理論』第3版（医道の日本社、2021年）、矢野忠編集主幹『図解鍼灸療法技術ガイドⅠ』第2版（文光堂、2024年）、WHO『WHO International Standard Terminologies on Traditional Chinese Medicine』（2022年）の3点で、壮数が艾炷の燃焼回数を数える用量の単位であることの一致を確かめた。具体的な壮数の目安（何壮が適切か）は資料により幅があるため、主張文には入れていない。教科書本文の頁対照は未実施で、頁は未確認。
   curriculum:
     kokushi: あはき国試2026 基礎はり学・基礎きゅう学 IV きゅう理論
@@ -89,6 +101,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-6445（矢野忠編集主幹『図解鍼灸療法技術ガイドⅠ』第2版 p112〜118。灸頭鍼の項。ガイドラインの同項の参考文献）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 出典内の位置：鍼灸安全対策ガイドライン2025年版 V「灸頭鍼療法」（p49〜50）。鍼のサイズの推奨値（20号鍼以上・鍼体長50mm以上）は、同項の参考文献である『図解鍼灸療法技術ガイドⅠ』第2版（p112〜118）に基づく記載である。
   curriculum:
     kokushi: あはき国試2026 基礎はり学・基礎きゅう学 IV きゅう理論
@@ -124,6 +142,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: 'SRC-7245（Huang R, et al. Mechanisms underlying the analgesic effect of moxibustion on visceral pain in irritable bowel syndrome: a review. Evid Based Complement Alternat Med. 2014;2014:895914。内臓痛に対する灸の鎮痛機序の研究は少なく、内臓知覚過敏・脳腸軸・免疫系に焦点があるとする総説）、SRC-7243（Okada K, Kawakita K. 2009。鍼と灸の鎮痛について、内因性オピオイドと DNIC、鍼・灸刺激に関わる求心性線維を総説する）'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/3.0/
+      notes: null
   uncertainty: 出典内の位置：Deng・Shen 2013（SRC-7244）の抄録と本文（現代研究は熱効果・放射効果・艾と燃焼生成物の薬理作用に関わること、熱刺激が皮膚の浅部・深部に及び温受容器・ポリモーダル受容器と関係すること、機序の十分な理解にはなお距離があること）。同総説は燃焼する艾の放射スペクトル（0.8〜5.6μm、ピークは約1.5μmの近赤外）も報告するが、単一の総説の報告値のため主張文には入れなかった。TRPV1 が43℃以上の灸の温度で活性化されるとする報告も他の論文にあるが、本カードで本文を確認した範囲（Deng・Shen、Huang ら）では位置づけがそろわないため主張文には入れなかった。Huang ら 2014 は過敏性腸症候群の内臓痛に限った総説であり、灸一般の機序研究の状況として読み替える際の限界を主張文の書き方（『内臓痛の領域では』）に反映した。
   curriculum:
     kokushi: あはき国試2026 基礎はり学・基礎きゅう学 IV きゅう理論
@@ -132,12 +156,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/AK2_acupuncture_common.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: KY-005
   domain: KY
   subdomain: 間接灸の各論
@@ -159,6 +186,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-6445（矢野忠編集主幹『図解鍼灸療法技術ガイドⅠ』第2版。第1章に伝統的な施灸技術を収載。KY-001 で分類の一致を確認した資料）、SRC-6446（WHO『WHO International Standard Terminologies on Traditional Chinese Medicine』2022年。間接灸の用語と定義を収載）、SRC-7248（第11回国家試験 問題151（きゅう理論）。隔物灸に比較的粗悪な艾を用いる理由を問い、正答は燃焼温度が高いこと）、SRC-7249（第17回国家試験 問題153（きゅう理論）。灸術の種類の誤った組合せを問い、正答は「隔物灸―温筒灸」）、SRC-7250（第18回国家試験 問題153（きゅう理論）。隔物灸でないものを問い、正答は紅灸。味噌灸・塩灸は隔物灸に含まれる）、SRC-7251（第7回国家試験 問題152（きゅう理論）。糖尿病患者に適した灸を問い、正答は隔物灸）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 分類の骨格（間接灸・隔物灸・温灸の区別）は KY-001 で3点確認済みの範囲を引き継いだ。本カードで追加した内容の裏づけは国家試験の問題と正答である：第11回 問題151（隔物灸に粗い艾を用いる理由は燃焼温度が高いこと）、第17回 問題153（隔物灸と温筒灸の組合せは誤り）、第18回 問題153（味噌灸・塩灸は隔物灸、紅灸は隔物灸でない）、第7回 問題152（糖尿病患者に適した灸は隔物灸）。生姜・にんにくが介在物に含まれることは、第5回 問題151の正しい記述（にんにく灸は隔物灸である）などでも前提になっているが、その回の出典登録は本回では行っていない。いずれの回も午前・午後の区分がない時代の試験で、採点除外・正答の訂正の有無は厚生労働省の公表文書そのものでは確認できておらず、転載で正答が一致したことによる（(d) 参照）。問題文は写していない。分割案の題材は『方法ごとの進め方』まで含んでいたが、手順の細部（介在物の切り方・厚さ、温筒灸の当て方など）は教科書本文の頁対照ができていないため主張文に入れず、本カードは分類・介在物・艾の選び方・対象別の扱いに限った。
   curriculum:
     kokushi: あはき国試2026 基礎はり学・基礎きゅう学 IV きゅう理論
@@ -194,6 +227,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 出典内の位置：鍼灸安全対策ガイドライン2025年版 II『禁忌の部位』（p13。顔面部・外生殖器・乳頭・臍部・化膿部・悪性腫瘍部・急性炎症の患部・皮膚病の患部に熱傷や灸痕が残るような施灸をしてはならないこと、近傍への施術にも特段の注意を払うこと）、II『注意すべき部位』1. 顔面部（p14。施灸では灸痕が残らないよう刺激量を慎重に検討すること）、IV『施灸による有害事象』（p44。施灸部の衛生管理、炎症・感染・創傷・循環障害のある部位への施灸を避けること、感覚障害のある局所への注意と糖尿病などの既往の聴取、易感染性の人では過剰刺激を避けること、施術者は患者の側を離れるべきでないこと、同一部位への長期の過剰刺激への注意）を、ガイドライン本文で直接確認した（2026-12-07）。分割案の題材に例示されていた『大血管の上』『粘膜』への施灸の注意は、ガイドラインの施灸に関する列挙（禁忌の部位の施灸の項）では確認できなかったため主張文に入れていない（大血管は同項の刺鍼の列挙には含まれる）。顔面部への直接灸の表現は2025年版で『熱傷や灸痕が残るような施灸』に改められており、主張文はその現行の表現にそろえた。
   curriculum:
     kokushi: あはき国試2026 基礎はり学・基礎きゅう学 III はり理論・IV きゅう理論（安全・衛生）
@@ -229,6 +268,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 出典内の位置：鍼灸安全対策ガイドライン2025年版の公開PDF本文で直接確認した（2026-12-07）。I「有害事象の分類」（灸に関連する有害事象は熱傷・施灸部の癌化・その他と分類されること）、IV「施灸による有害事象」（p44。柱書に熱傷・灸痕の化膿・灸痕の癌化が挙がること、項5で施術者は患者の側を離れるべきでないこと、項6で意図しない熱傷が軽度（I度熱傷）の場合は速やかに流水で患部を冷却し、中等度（II度熱傷）以上で感染のリスクがある場合は専門医への受診を勧めるべきであること、項7で同一部位への長期にわたる過剰な刺激量の施灸への注意）、II「リスクマネジメント」（施術によるメリットとともに生じうるリスク（有害事象）について適切かつ十分な説明を行い理解と同意を得るよう努めなければならないこと）。温度や時間の具体的な管理値（何度で何分まで、といった数値）はガイドライン本文に示されていないため、主張文には入れていない。施灸部の衛生管理、炎症・感染・創傷・循環障害のある部位への施灸を避けること、感覚障害のある局所への注意、易感染性の人で過剰刺激を避けることは、いずれも同じ p44 の記載だが KY-007 が既に担っているため本カードの主張には重ねて書かず、範囲分けとして KY-007 への参照にとどめた。灸頭鍼に伴う熱傷の予防（艾球の落下・鍼の転倒の防止など）は KY-003 が担う。
   curriculum:
     kokushi: あはき国試2026 基礎はり学・基礎きゅう学 III はり理論・IV きゅう理論（安全・衛生）

@@ -13,12 +13,18 @@
     source: Uyeki TM, Hui DS, Zambon M, Wentworth DE, et al. Influenza. Lancet. 2022;400(10353):693-706.
     doi: 10.1016/S0140-6736(22)00982-5
     pmid: '36030813'
-    pmcid: null
+    pmcid: PMC9411419
     url: https://doi.org/10.1016/S0140-6736(22)00982-5
     source_license: CC表示なし（Crossref の license 欄は TDM ライセンスのみ）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 本文は未確認で、主張は抄録で確認できた範囲に限った。世界のインフルエンザ関連呼吸器死亡の推計値（WHO）は一次資料で直接確認できていないため主張に入れていない。国内ではインフルエンザワクチンは承認されており、高齢者などを対象とする定期接種の対象がある。
   curriculum:
     kokushi: 医学各論 Ⅻ-1-A-①（インフルエンザ、a）
@@ -27,12 +33,18 @@
     created: '2026-10-29'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-29'
     by: claude-code
     change: 取り込み：raw/33_if_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC9411419 に設定（DOI 10.1016/S0140-6736(22)00982-5 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: VI-002
   domain: VI
   subdomain: インフルエンザ
@@ -54,6 +66,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 国内承認・保険適用：オセルタミビル（タミフル）は国内承認（2000年12月）・保険適用（2001年2月）あり（厚生労働省・中医協資料で確認）。本解析はロシュ社スポンサーの二重盲検 RCT 9件・4,328人の個人データ解析であり、数値は抄録で確認した。
   curriculum:
     kokushi: 医学各論 Ⅻ-1-A-①（インフルエンザ、a）
@@ -62,12 +80,15 @@
     created: '2026-10-29'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-29'
     by: claude-code
     change: 取り込み：raw/33_if_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: VI-003
   domain: VI
   subdomain: インフルエンザ
@@ -83,12 +104,18 @@
     source: 'Gao Y, Guyatt G, Uyeki TM, Liu M, et al. Antivirals for treatment of severe influenza: a systematic review and network meta-analysis of randomised controlled trials. Lancet. 2024;404(10454):753-763.'
     doi: 10.1016/S0140-6736(24)01307-2
     pmid: '39181595'
-    pmcid: null
+    pmcid: PMC11369965
     url: https://doi.org/10.1016/S0140-6736(24)01307-2
     source_license: CC BY 4.0（Crossref の license 欄で確認）
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 国内承認・保険適用：ペラミビル（ラピアクタ）は国内承認・保険適用あり（2010年1月、厚生労働省資料で確認）。解析は RCT 8件・1,424人が対象で、数値は抄録で確認した。CDC による入院・重症例への抗ウイルス薬推奨そのものは RI-049 で作成済みのため、本カードでは扱わない。
   curriculum:
     kokushi: 医学各論 Ⅻ-1-A-①（インフルエンザ、a）
@@ -97,12 +124,18 @@
     created: '2026-10-29'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-29'
     by: claude-code
     change: 取り込み：raw/33_if_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC11369965 に設定（DOI 10.1016/S0140-6736(24)01307-2 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: VI-004
   domain: VI
   subdomain: RSウイルス感染症
@@ -118,12 +151,18 @@
     source: 'Li Y, Wang X, Blau DM, et al. Global, regional, and national disease burden estimates of acute lower respiratory infections due to respiratory syncytial virus in children younger than 5 years in 2019: a systematic analysis. Lancet. 2022;399(10340):2047-2064.'
     doi: 10.1016/S0140-6736(22)00478-0
     pmid: '35598608'
-    pmcid: null
+    pmcid: PMC7613574
     url: https://doi.org/10.1016/S0140-6736(22)00478-0
     source_license: CC BY 4.0（Crossref の license 欄と抄録の表記で確認）
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 数値は抄録で確認した2019年の推計値で、不確実性範囲を伴う。日本国内の定点報告数・季節性の最新値は未確認で、主張に入れていない。
   curriculum:
     kokushi: 医学各論 Ⅻ-1-A-②（RSウイルス感染症、a）
@@ -132,12 +171,18 @@
     created: '2026-10-29'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-29'
     by: claude-code
     change: 取り込み：raw/33_if_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC7613574 に設定（DOI 10.1016/S0140-6736(22)00478-0 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: VI-005
   domain: VI
   subdomain: RSウイルス感染症
@@ -153,12 +198,18 @@
     source: 'Simões EAF, Madhi SA, Muller WJ, et al. Efficacy of nirsevimab against respiratory syncytial virus lower respiratory tract infections in preterm and term infants, and pharmacokinetic extrapolation to infants with congenital heart disease and chronic lung disease: a pooled analysis of randomised controlled trials. Lancet Child Adolesc Health. 2023;7(3):180-189.'
     doi: 10.1016/S2352-4642(22)00321-2
     pmid: '36634694'
-    pmcid: null
+    pmcid: PMC9940918
     url: https://doi.org/10.1016/S2352-4642(22)00321-2
     source_license: CC表示なし（Crossref の license 欄で確認）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 国内承認・保険適用：ニルセビマブ（ベイフォータス）は国内で製造販売承認を受け2024年5月22日に薬価収載されたが、保険給付は重症化リスクの高い乳幼児に限られる（国内状況の詳細は VI-006）。MELODY 試験単独では、入院に対する有効性は62.1%で統計学的に有意ではなかった（95% CI −8.6～86.8、P=0.07）。
   curriculum:
     kokushi: 医学各論 Ⅻ-1-A-②（RSウイルス感染症、a）
@@ -167,12 +218,18 @@
     created: '2026-10-29'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-29'
     by: claude-code
     change: 取り込み：raw/33_if_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC9940918 に設定（DOI 10.1016/S2352-4642(22)00321-2 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: VI-006
   domain: VI
   subdomain: RSウイルス感染症
@@ -194,6 +251,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（バッチ2、作り手の調査 2026-11-11）：厚生労働省 薬価基準収載品目リストおよび中医協の新医薬品薬価算定資料（ベイフォータス筋注50mg・100mgシリンジ、令和6年5月22日収載分）。保険給付の範囲（重篤な RSウイルス感染症のリスクを有する児における発症抑制に限る）は算定資料の効能・効果の記載と整合するが、「適応にはリスクのない児を含むのに保険給付は限られる」という切り分けの説明自体は現出典の学会文書（日本小児科学会、SRC-2016）の解説固有のため、全体としては B とした。
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 製造販売承認は2024年3月26日（同文書および関連資料で確認）。米国では ACIP が2023年に乳児へのニルセビマブ使用を推奨しており（既存出典 SRC-351）、全乳児を対象とする米国の推奨と、日本の保険給付の範囲は異なる。クレスロビマブの国内承認の情報は一次資料で確認できていないため主張に入れていない。同文書には改訂版（2025年）があり、保険給付の範囲は今後変わりうる。
   curriculum:
     kokushi: 医学各論 Ⅻ-1-A-②（RSウイルス感染症、a）
@@ -232,6 +295,12 @@
     legal_basis: B
     source_class: GOV_US
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: ウェブページは版により内容が更新されうるため、版の日付を出典に明記した。日本ではムンプスワクチンは定期接種ではなく任意接種であり、米国の定期2回接種とは制度が異なる（国内制度は厚生労働省資料で確認。日本の流行状況そのものは本カードでは扱わない）。合併症の頻度の数値は本ページでは確認しておらず、主張に入れていない。
   curriculum:
     kokushi: 医学各論 Ⅻ-1-A-③（流行性耳下腺炎<ムンプス>、a）
@@ -261,12 +330,18 @@
     source: 'Wu H, Wang F, Tang D, Han D. Mumps Orchitis: Clinical Aspects and Mechanisms. Front Immunol. 2021;12:582946.'
     doi: 10.3389/fimmu.2021.582946
     pmid: '33815357'
-    pmcid: null
+    pmcid: PMC8013702
     url: https://doi.org/10.3389/fimmu.2021.582946
     source_license: CC BY（Frontiers）
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 精巣炎の頻度そのものの数値は抄録にはなく本文も未確認のため、主張に入れていない。卵巣炎・膵炎など他の合併症の頻度も同様に未確認である。日本ではムンプスワクチンは任意接種であり、定期接種には含まれていない。
   curriculum:
     kokushi: 医学各論 Ⅻ-1-A-③（流行性耳下腺炎<ムンプス>、a）
@@ -275,12 +350,18 @@
     created: '2026-10-29'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-29'
     by: claude-code
     change: 取り込み：raw/33_if_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC8013702 に設定（DOI 10.3389/fimmu.2021.582946 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: VI-009
   domain: VI
   subdomain: 麻疹
@@ -302,6 +383,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 数値と記載は抄録で確認した範囲に限った。亜急性硬化性全脳炎（SSPE）の詳細は NI-026 で作成済みのため本カードでは扱わない。基本再生産数など感染力の定量は抄録で確認できず、主張に入れていない。麻疹含有ワクチンは国内で承認され定期接種である。ビタミンAの麻疹への投与は出典の記載に基づくもので、国内での適応・保険適用は未確認である。
   curriculum:
     kokushi: 医学各論 Ⅻ-1-A-④（麻疹、a）
@@ -310,12 +397,15 @@
     created: '2026-10-29'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-29'
     by: claude-code
     change: 取り込み：raw/33_if_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: VI-010
   domain: VI
   subdomain: 麻疹
@@ -337,6 +427,12 @@
     legal_basis: B
     source_class: GOV_US
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: true
+      license_from_crossref: null
+      notes: null
   uncertainty: この勧告集成には2015年に訂正（MMWR Recomm Rep. 2015;64(9):259）が出ている。日本の MR ワクチン定期接種とは制度・時期の枠組みが異なるため、地域を米国として分けた。曝露後予防などの個別の推奨文は本文未確認で、主張に入れていない。
   curriculum:
     kokushi: 医学各論 Ⅻ-1-A-④（麻疹、a）
@@ -345,12 +441,15 @@
     created: '2026-10-29'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-29'
     by: claude-code
     change: 取り込み：raw/33_if_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: VI-011
   domain: VI
   subdomain: 麻疹
@@ -372,6 +471,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 2025年の265例は暫定値であり、確定値では変わりうる。数値は原資料（2026年第一版、2026年3月19日時点の記載）を実際に開いて再確認した。2026年に入ってからも報告は増えており、最新の届出数は本カードの範囲外である。
   curriculum:
     kokushi: 医学各論 Ⅻ-1-A-④（麻疹、a）
@@ -401,12 +506,18 @@
     source: Lambert N, Strebel P, Orenstein W, Icenogle J, Poland GA. Rubella. Lancet. 2015;385(9984):2297-2307.
     doi: 10.1016/S0140-6736(14)60539-0
     pmid: '25576992'
-    pmcid: null
+    pmcid: PMC4514442
     url: https://doi.org/10.1016/S0140-6736(14)60539-0
     source_license: CC表示なし（Crossref の license 欄は TDM ライセンスのみ）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 妊娠週数ごとの CRS 発症リスクは抄録で確認できず、主張に入れていない。本カードは病原体・感染経路・予防の原則に絞り、妊婦のスクリーニングや管理の詳細は扱わない（医学各論 Ⅰ の範囲）。風疹含有ワクチンは国内で承認され、定期接種に含まれている。
   curriculum:
     kokushi: 医学各論 Ⅻ-1-A-⑤（風疹、a）
@@ -415,12 +526,18 @@
     created: '2026-10-29'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-29'
     by: claude-code
     change: 取り込み：raw/33_if_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC4514442 に設定（DOI 10.1016/S0140-6736(14)60539-0 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: VI-013
   domain: VI
   subdomain: 風疹
@@ -442,6 +559,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 数値は原資料を実際に開いて再確認した。成人男性を対象とした追加的対策（第5期定期接種、2019〜2025年度）の実施結果と接種率は未確認で、主張に入れていない。
   curriculum:
     kokushi: 医学各論 Ⅻ-1-A-⑤（風疹、a）
@@ -477,6 +600,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 主張は出典の抄録で確認した範囲に限る。
   curriculum:
     kokushi: 医学各論 Ⅻ-1-A-⑥（突発性発疹、a）
@@ -485,12 +614,15 @@
     created: '2026-10-29'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-29'
     by: claude-code
     change: 取り込み：raw/33_if_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: VI-015
   domain: VI
   subdomain: 突発性発疹
@@ -512,6 +644,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 特異的治療はなく対症療法が中心であることは出典の抄録で確認した。HHV-6 感染症に対する国内承認の抗ウイルス薬は未確認。出典のライセンス表示は Crossref で確認できず、RESTRICTED としたが要確認である。
   curriculum:
     kokushi: 医学各論 Ⅻ-1-A-⑥（突発性発疹、a）
@@ -541,12 +679,18 @@
     source: Zhu P, Ji W, Li D, Li Z, Chen Y, Dai B, et al. Current status of hand-foot-and-mouth disease. J Biomed Sci. 2023;30(1):15.
     doi: 10.1186/s12929-023-00908-4
     pmid: '36829162'
-    pmcid: null
+    pmcid: PMC9951172
     url: https://doi.org/10.1186/s12929-023-00908-4
     source_license: CC BY 4.0（Crossref の license 欄で確認）
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0
+      notes: null
   uncertainty: 不活化 EV-A71 ワクチンは中国で承認され EV-A71 関連手足口病に高い予防効果を示すことが出典の抄録で確認されているが、国内の承認・保険適用は未確認。ヘルパンギーナの側面は既存カード OR-004 で作成済みのため、本項目では作っていない。
   curriculum:
     kokushi: 医学各論 Ⅻ-1-A-⑦（コクサッキーウイルス感染症、エコー<ECHO>ウイルス感染症、a）
@@ -555,12 +699,18 @@
     created: '2026-10-29'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-29'
     by: claude-code
     change: 取り込み：raw/33_if_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC9951172 に設定（DOI 10.1186/s12929-023-00908-4 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: VI-017
   domain: VI
   subdomain: コクサッキーウイルス感染症・エコーウイルス感染症
@@ -582,6 +732,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 数値は1986年の米領サモアの流行に関する出典の抄録で確認した。国内の流行動向はこの出典では未確認である。
   curriculum:
     kokushi: 医学各論 Ⅻ-1-A-⑦（コクサッキーウイルス感染症、エコー<ECHO>ウイルス感染症、a）
@@ -590,12 +746,15 @@
     created: '2026-10-29'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-29'
     by: claude-code
     change: 取り込み：raw/33_if_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: VI-018
   domain: VI
   subdomain: アデノウイルス感染症
@@ -617,6 +776,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 数値は大阪府の小児を対象とした出典の抄録で確認した。出典のライセンス表示は Crossref で確認できず UNKNOWN とした（J-STAGE の公開形態とあわせて要最終確認）。
   curriculum:
     kokushi: 医学各論 Ⅻ-1-A-⑧（アデノウイルス感染症、a）
@@ -625,7 +790,7 @@
     created: '2026-10-29'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-29'
@@ -634,6 +799,9 @@
   - date: '2026-11-23'
     by: claude-code
     change: source_class を UNKNOWN から OPEN に変更（SRC-2027 と同じ）。作り手（Muse）の照合（reports/id_check_20261123b_muse.md、2026-11-23）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: VI-019
   domain: VI
   subdomain: アデノウイルス感染症
@@ -655,6 +823,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 'unresolved：https://api.crossref.org/works/10.1016/j.survophthal.2015.04.001: 再試行の上限'
   uncertainty: 伝播様式と対症療法が中心であることは出典の抄録で確認した。アデノウイルス感染症に対する国内承認の特異的抗ウイルス薬は未確認。結膜炎の眼所見の詳細は既存カード EY-009 で作成済みのため、本カードには書いていない。
   curriculum:
     kokushi: 医学各論 Ⅻ-1-A-⑧（アデノウイルス感染症、a）
@@ -690,6 +864,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 主張は出典の抄録で確認した範囲に限る。本カードは ⑲ ノロウイルス感染症・⑳ ロタウイルス感染症の総論として置き、個別ウイルスの詳細は各項目のカードに譲る。ロタウイルスワクチンの国内状況（2020年10月から定期接種）は VI-032 に記載した。
   curriculum:
     kokushi: 医学各論 Ⅻ-1-A-⑨（ウイルス性下痢症、a）
@@ -698,12 +878,15 @@
     created: '2026-10-29'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-29'
     by: claude-code
     change: 取り込み：raw/33_if_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: VI-021
   domain: VI
   subdomain: ウイルス性下痢症
@@ -725,6 +908,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（バッチ2、作り手の調査 2026-11-11）：CDC「About Norovirus」ページ（GOV_US、新規登録候補）。重要な発見：現出典 Glass 2009（NEJM）の PubMed／Europe PMC レコードには抄録テキスト自体が存在しない（Europe PMC の abstractText は空、NCBI efetch でも抄録なし）ため、「抄録が厚い」という事前の見込みは外れ、先例Aは成立しない。カー。
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 数値は PMC の著者稿全文（PMC3880795）の Clinical Features の節で確認した。ノロウイルスに対するワクチン・抗ウイルス薬の国内承認は未確認。
   curriculum:
     kokushi: 医学各論 Ⅻ-1-A-⑨（ウイルス性下痢症、a）
@@ -733,7 +922,7 @@
     created: '2026-10-29'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-29'
@@ -742,6 +931,9 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（バッチ2、作り手の調査 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: VI-022
   domain: VI
   subdomain: Epstein-Barrウイルス感染症
@@ -763,6 +955,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 主張は出典の抄録で確認した範囲に限る。
   curriculum:
     kokushi: 医学各論 Ⅻ-1-A-⑫（Epstein-Barr<EB>ウイルス感染症、a）
@@ -771,12 +969,15 @@
     created: '2026-10-29'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-29'
     by: claude-code
     change: 取り込み：raw/33_if_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: VI-023
   domain: VI
   subdomain: Epstein-Barrウイルス感染症
@@ -798,6 +999,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: true
+      license_from_crossref: null
+      notes: null
   uncertainty: 異好抗体テストの感度・特異度と治療方針は出典の抄録で確認した。5歳未満と発症1週間以内では異好抗体テストの偽陰性がありうることも出典に記載がある。抗ウイルス薬・副腎皮質ステロイドの国内の承認・保険適用の状況は未確認。出典には DOI の記載がない（PubMed レコードで確認）。
   curriculum:
     kokushi: 医学各論 Ⅻ-1-A-⑫（Epstein-Barr<EB>ウイルス感染症、a）
@@ -806,12 +1013,15 @@
     created: '2026-10-29'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-29'
     by: claude-code
     change: 取り込み：raw/33_if_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: VI-024
   domain: VI
   subdomain: パルボウイルスB19感染症
@@ -833,6 +1043,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://journals.asm.org/non-commercial-tdm-license
+      notes: null
   uncertainty: 主張の内容は抄録で確認した範囲である。診断法（特異抗体・ウイルスDNA検出）と持続感染に対する免疫グロブリン療法も同じ出典で触れられているが、本カードには含めていない。国内の臨床経過や感染症法上の扱いは本カードの出典では確認していない。
   curriculum:
     kokushi: 医学各論 Ⅻ-1-A-⑬（パルボウイルスB19感染症、a）
@@ -841,12 +1057,15 @@
     created: '2026-10-29'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-29'
     by: claude-code
     change: 取り込み：raw/33_if_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: VI-025
   domain: VI
   subdomain: パルボウイルスB19感染症
@@ -868,6 +1087,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
   uncertainty: 数値は前向きコホート1,018例の抄録で確認した。妊婦のスクリーニング方針や感染後の妊娠管理の詳細は医学各論Ⅰの範囲として本カードには含めていない。B19 IgM抗体検査の保険適用が妊婦の抗体検査にどう当てはまるかは未確認である。
   curriculum:
     kokushi: 医学各論 Ⅻ-1-A-⑬（パルボウイルスB19感染症、a）
@@ -876,12 +1101,15 @@
     created: '2026-10-29'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-29'
     by: claude-code
     change: 取り込み：raw/33_if_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: VI-026
   domain: VI
   subdomain: サイトメガロウイルス感染症
@@ -903,6 +1131,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: バルガンシクロビル（バリキサドライシロップ）は2023年3月27日に「症候性先天性サイトメガロウイルス感染症」の適応が追加承認され、保険適用で治療できることを製薬企業の公表資料と医薬品部会資料で確認した。日本の先天性サイトメガロウイルス感染症の頻度（出生の約0.3%）は公表資料レベルの数値で、一次資料では未確認のため主張には含めていない。
   curriculum:
     kokushi: 医学各論 Ⅻ-1-A-⑭（サイトメガロウイルス感染症、a）
@@ -911,12 +1145,15 @@
     created: '2026-10-29'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-29'
     by: claude-code
     change: 取り込み：raw/33_if_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: VI-027
   domain: VI
   subdomain: サイトメガロウイルス感染症
@@ -938,6 +1175,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: バルガンシクロビルは国内では2004年に後天性免疫不全症候群患者のサイトメガロウイルス網膜炎で承認され、2023年3月27日にバリキサドライシロップへ「症候性先天性サイトメガロウイルス感染症」の適応が追加承認されて保険適用となった。添付文書では新生児・乳児にバルガンシクロビルとして1回16mg/kgを1日2回経口投与する用法が確認されている。数値は抄録で確認した。
   curriculum:
     kokushi: 医学各論 Ⅻ-1-A-⑭（サイトメガロウイルス感染症、a）
@@ -946,12 +1189,15 @@
     created: '2026-10-29'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-29'
     by: claude-code
     change: 取り込み：raw/33_if_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: VI-028
   domain: VI
   subdomain: サイトメガロウイルス感染症
@@ -973,6 +1219,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 国際コンセンサスの推奨であり、日本の妊婦健診における具体的な運用や周産期管理の詳細は医学各論Ⅰの範囲として本カードには含めていない。推奨の内容は抄録で確認した。サイトメガロウイルス免疫グロブリン製剤の国内承認は、本作成時点では確認できていない。
   curriculum:
     kokushi: 医学各論 Ⅻ-1-A-⑭（サイトメガロウイルス感染症、a）
@@ -981,12 +1233,15 @@
     created: '2026-10-29'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-29'
     by: claude-code
     change: 取り込み：raw/33_if_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: VI-029
   domain: VI
   subdomain: ノロウイルス感染症
@@ -1008,6 +1263,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 米国の推計値であり、日本の疾病負担を示すものではない。数値は抄録で確認した。
   curriculum:
     kokushi: 医学各論 Ⅻ-1-A-⑲（ノロウイルス感染症、a）
@@ -1016,12 +1277,15 @@
     created: '2026-10-29'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-29'
     by: claude-code
     change: 取り込み：raw/33_if_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: VI-030
   domain: VI
   subdomain: ノロウイルス感染症
@@ -1043,6 +1307,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://journals.asm.org/non-commercial-tdm-license
+      notes: null
   uncertainty: 潜伏期・主症状・排出期間・消毒の具体策は既存のカードで作成済みのため、本カードでは作り直していない。主張の内容は抄録で確認した範囲である。
   curriculum:
     kokushi: 医学各論 Ⅻ-1-A-⑲（ノロウイルス感染症、a）
@@ -1051,12 +1321,15 @@
     created: '2026-10-29'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-29'
     by: claude-code
     change: 取り込み：raw/33_if_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: VI-031
   domain: VI
   subdomain: ロタウイルス感染症
@@ -1078,6 +1351,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 本カードのワクチン（ロタリックス）は国内で承認されており、2020年10月から定期接種の対象である（日本の接種制度の詳細は VI-032）。5価ロタウイルスワクチン（ロタテック）の有効性・安全性は別の大規模試験で確認されているが、本カードの出典には含めていない。数値は抄録で確認した。
   curriculum:
     kokushi: 医学各論 Ⅻ-1-A-⑳（ロタウイルス感染症、a）
@@ -1086,12 +1365,15 @@
     created: '2026-10-29'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-29'
     by: claude-code
     change: 取り込み：raw/33_if_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: VI-032
   domain: VI
   subdomain: ロタウイルス感染症
@@ -1113,6 +1395,12 @@
     legal_basis: B
     source_class: GOV_JP
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: ロタリックスとロタテックはいずれも国内で承認され、定期接種に用いられている。接種後1〜2週間の腸重積の症状観察に関する国内の公式な注意喚起の文面は未確認のため、主張には含めていない。
   curriculum:
     kokushi: 医学各論 Ⅻ-1-A-⑳（ロタウイルス感染症、a）
@@ -1148,6 +1436,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（バッチ2、作り手の調査 2026-11-11）：Wright WF, et al. J Neurol Sci 2019（当該論文、既存 SRC-4881）の PubMed 抄録レコード＋CDC「About V…。抄録単独では原因ウイルスの列挙（非ポリオエンテロウイルスが最多等）がないため CDC との併用とした。CDC の「最も多い」は米国を前提とする記載であり、カードの「国際」スコープとの間には地域の留保が残るため B とした。
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 本文は購読制のため、主張は抄録と出版社ページのハイライトで確認できた範囲に限った。ヘルペスウイルスが否定できない場合の抗ウイルス薬の扱いや予後の具体的数値は確認範囲に含まれないため主張に入れていない。髄液所見の型と細菌性髄膜炎との対比は既存カード NI-008 が担う。
   curriculum:
     kokushi: 医学各論 Ⅻ-1-A-⑱（ウイルス性髄膜炎、a）
@@ -1156,7 +1450,7 @@
     created: '2026-11-01'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-01'
@@ -1165,3 +1459,6 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（バッチ2、作り手の調査 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）

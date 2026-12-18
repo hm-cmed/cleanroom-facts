@@ -19,6 +19,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 出典内の位置：抄録の OBJECTIVE、PARTICIPANTS、MAIN OUTCOME MEASURES、RESULTS、CONCLUSION。感度の比較対象は3種類の従来検査で、行動評価はそれらと有意に相関しつつ、より感度が高いとされた。因子分析では単一因子が分散の65.8%を説明し、Rasch分析でも10項目が単一の能力連続体を定義することが示された。各項目の評定文（項目文）は本カードに転記していない。半側空間無視そのものの病態・診断は医学カードを参照。
   curriculum:
     kokushi: OT国試R6 専門分野 Ⅳ 作業療法治療学
@@ -27,12 +33,15 @@
     created: '2026-12-06'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/OT1_occupational_therapy.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ON-002
   domain: 'ON'
   subdomain: 半側空間無視の治療
@@ -54,6 +63,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.springer.com/tdm
+      notes: null
   uncertainty: 出典内の位置：抄録全体。対象者数や対照条件の細部は抄録に記載がなく、本文による確認が要る小規模な原著研究である。示された効果はプリズム除去後少なくとも2時間の持続までで、長期的な効果や日常生活動作への効果はこの原著では示されていない。半側空間無視そのものの病態・診断は医学カードを参照。
   curriculum:
     kokushi: OT国試R6 専門分野 Ⅳ 作業療法治療学
@@ -62,12 +77,15 @@
     created: '2026-12-06'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/OT1_occupational_therapy.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ON-003
   domain: 'ON'
   subdomain: 認知リハビリテーション
@@ -89,6 +107,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 出典内の位置：抄録の OBJECTIVES、DATA SYNTHESIS、CONCLUSIONS。精査対象121編の内訳は、クラスI 41編、クラスIa 3編、クラスII 14編、クラスIII 63編で、推奨は Cognitive Rehabilitation Task Force の合意により、エビデンスの強さに応じて実践標準・実践指針・実施選択肢に分けて示された。実践標準には上記のほか、左半球損傷後の言語障害、外傷性脳損傷後の社会的コミュニケーション障害、包括的・全体的な神経心理学的リハビリテーションが含まれる。本レビューの対象は外傷性脳損傷と脳卒中に限られ、小児は対象外である。高次脳機能障害そのものの病態・診断は医学カードを参照。
   curriculum:
     kokushi: OT国試R6 専門分野 Ⅳ 作業療法治療学
@@ -97,12 +121,15 @@
     created: '2026-12-06'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/OT1_occupational_therapy.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ON-004
   domain: 'ON'
   subdomain: パーキンソン病
@@ -124,6 +151,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-6024（一般社団法人日本作業療法士協会 学術部 編『作業療法ガイドライン パーキンソン病』2022）：作業療法は、パーキンソン病患者の運動機能、ADL、作業能力、健康関連QOLの改善に有効であり、行うよう強く勧められる（推奨グレードA）。パーキンソン病診療ガイドライン2018における作業療法の位置づけ（主に上肢の機能訓練などのADLの訓練を行う）も同ガイドラインが引用している。
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 出典内の位置：パーキンソン病診療ガイドライン2018のリハビリテーションに関する記載。作業療法の位置づけの文言は、裏づけ資料（SRC-6024）の引用で確認したもので、本ガイドライン本文の逐語照合は未実施。版の確認：2026-12-06 の時点で新しい版は確認できず、Minds でも最新版として2018年版が掲載されており、2018年版が現行（PT の NP-003 の確認と同じ）。理学療法の介入は PT の NP-003 を参照し、本カードは作業療法の介入に限る。
   curriculum:
     kokushi: OT国試R6 専門分野 Ⅳ 作業療法治療学
@@ -159,6 +192,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-6822（Michel JA, Mateer CA. Attention rehabilitation following stroke and traumatic brain injury. A review. Eura Medicophys. 2006;42(1):59-67）：注意過程訓練は亜急性期以降では実践標準として受け入れられていること、環境の調整・方略の導入・外的な支援や補助がプログラムの重要な要素であること。SRC-6824（Sohlberg MM, Mateer CA. Effectiveness of an attention-training program. J Clin Exp Neuropsychol. 1987;9(2):117-130）：APT は階層的で多段階の訓練プログラムとして設計されたこと
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 出典内の位置：主出典の注意障害の治療に関する推奨（直接的注意訓練とメタ認知方略訓練の併用が実践標準）と抄録の Conclusions（注意障害への介入が実践標準に含まれること）。推奨文の内容は、主出典の本文を再掲したカナダ脳卒中ベストプラクティス推奨のエビデンス表でも照合した（2026-12-07）。裏づけ SRC-6822・SRC-6824 の書誌・PMID は PubMed で照合した。APT の新しい状況や機能的能力への般化は裏づけレビューでも不明確とされており、本カードでは効果の大きさは主張していない。Cicerone らの系統的レビューの続編（2015年以降の文献を対象とする更新版）は 2026-12-07 の確認では公表を確認できず、現行の最新版は本出典（2019年、2009〜2014年の文献が対象）のままである（(e) 参照）。高次脳機能障害そのものの病態・診断は医学カードを参照。
   curriculum:
     kokushi: OT国試R6 専門分野 IV 作業療法治療学 7 疾患、障害
@@ -167,12 +206,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/OT2_occupational_therapy.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ON-006
   domain: 'ON'
   subdomain: 記憶障害への代償手段
@@ -194,6 +236,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 出典内の位置：主出典の Table 4（記憶障害の治療に関する推奨）。軽度記憶障害への記憶方略訓練（将来の予定の記憶と日常課題の想起の2件）が実践標準、重度記憶障害への外的な代償手段の機能的活動への直接の適用が実践指針、重度記憶障害（外傷性脳損傷）への誤りの少ない学習が実施選択肢とされている。本文の当該表は、本文を再掲した二次資料（カナダ脳卒中ベストプラクティス推奨のエビデンス表、ASHA のエビデンスマップ）でも同じ内容で照合した（2026-12-07）。メモリーノートの記録様式や訓練手順の細部は本カードに写していない。Cicerone らの続編（2015年以降の更新版）は公表を確認できず、本出典が現行の最新版である。高次脳機能障害そのものの病態・診断は医学カードを参照。
   curriculum:
     kokushi: OT国試R6 専門分野 IV 作業療法治療学 7 疾患、障害
@@ -202,12 +250,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/OT2_occupational_therapy.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ON-008
   domain: 'ON'
   subdomain: 失語症のコミュニケーション支援
@@ -229,6 +280,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-6023（Cicerone KD et al. 2019）：左半球損傷後の言語障害への介入が実践標準に含まれること。SRC-4431（脳卒中治療ガイドライン2021〔改訂2025〕）：OB-001 が同じ出典で脳卒中後のリハビリテーションの枠組みを扱っている
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 出典内の位置：抄録の Study selection（全文精査25編）と Conclusions（全25編が肯定的な変化を報告し、2つの系統的レビューを通じた56研究でも肯定的、慢性期の失語症に対するパートナー訓練の推奨は変更なし、急性期については質の高い研究がさらに必要）。書誌・DOI・PMID は PubMed で照合した（2026-12-07）。会話の環境調整の個別の手法（話しかけ方の一覧など）は抄録で確かめられる範囲を超えるため本カードには含めず、パートナー訓練の枠組みと根拠に限った。分割案の主出典候補だった脳卒中治療ガイドライン2021〔改訂2025〕は本文が公開されておらず、失語症のコミュニケーション支援の記載を本文で確かめられなかったため裏づけにとどめた。失語症そのものの病態・分類は医学カードを参照。
   curriculum:
     kokushi: OT国試R6 専門分野 IV 作業療法治療学 7 疾患、障害
@@ -237,12 +294,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/OT2_occupational_therapy.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ON-009
   domain: 'ON'
   subdomain: 半側空間無視への環境調整と家族指導
@@ -264,6 +324,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-7644（英国・アイルランド脳卒中ガイドライン2023、第4章。認知の問題について本人と家族・介護者へ情報提供と教育を行うこと、家族・介護者が本人の自立を助ける方法の訓練を含むこと）、SRC-7645（Gillen et al. 2015、AOTA のエビデンスレビュー本文。無視への介入の根拠と、代償的な進め方・方略訓練に共通点があること。AOTA 実践ガイドラインの推奨では家族の治療への参加と空間的手がかり付けが無視への介入に含まれる）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 出典内の位置：主出典の推奨1.5.2（本人と家族・介護者への教育と支援）、1.5.3（標準化された評価と行動観察による機能的課題への影響の評価）、1.5.4（機能的課題に焦点を当てた介入の例）。いずれも NICE のウェブサイトの本文で確かめた（2026-12-07）。本カードは第2陣で作らなかった ON-007 の復帰分であり、第2陣で不足したガイドライン本文は、本陣では NICE NG236 と英国・アイルランド脳卒中ガイドライン2023 の本文で組めた。生活場面の物品の配置そのもの（無視側への段階的な配置替え等）を直接に述べた本文は、今回確かめた範囲ではガイドラインの推奨文にはなかったため、主張は手がかり付けと機能的課題への介入、家族への教育・参加の範囲に限った。無視の評価法そのものは OE-004（BIT）と ON-001（CBS）が扱う。国家試験の問題と正答は点に数えていない。
   curriculum:
     kokushi: OT国試R6 専門分野 IV 作業療法治療学 7 疾患、障害
@@ -299,6 +365,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-7650（Moinuddin et al. 2022、PMC 全文。方略訓練の3段階と、代償の方略を教える標準化された作業療法プログラムとしての位置づけ）、SRC-7651（Alashram et al. 2022、抄録。方略訓練と身ぶり訓練の効果が有望とされたこと）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 出典内の位置：主出典の視知覚障害の治療に関する推奨（左半球脳卒中後の失行への特定の身ぶり訓練・方略訓練が実践標準）。推奨文の内容は、主出典の本文を再掲した ASHA のエビデンスマップとカナダ脳卒中ベストプラクティス推奨のエビデンス表でも照合した（2026-12-07）。Cicerone らの推奨が指す失行には、発話に伴う身ぶり・言語面の失行を含む整理があり、肢の失行に限った効果の大きさは主張していない。方略訓練の3段階は SRC-7650 の PMC 全文で確かめた。国家試験の問題と正答は点に数えていない。高次脳機能障害そのものの病態・診断は医学カードを参照。
   curriculum:
     kokushi: OT国試R6 専門分野 IV 作業療法治療学 7 疾患、障害
@@ -307,12 +379,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/OT3_occupational_therapy.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ON-011
   domain: 'ON'
   subdomain: 遂行機能障害への代償と環境支援
@@ -334,6 +409,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: SRC-7652（Krasny-Pacini et al. 2014、抄録。GMT は他の介入と組み合わせたときに効果が大きく、単独使用を支持する根拠は不十分なこと、外的な手がかりや促しとの組み合わせが有効な介入に含まれること）、SRC-7645（Gillen et al. 2015、AOTA のエビデンスレビュー本文。脳卒中後の遂行機能障害への介入の根拠は限られること）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: 出典内の位置：主出典の遂行機能障害の治療に関する推奨（メタ認知方略訓練が実践標準。問題解決・目標管理の定式化された進め方と日常生活への当てはめを含む）。推奨文の内容は ASHA のエビデンスマップでも照合した（2026-12-07）。主出典の実践標準は主として外傷性脳損傷後の知見に基づくため、脳卒中後にそのまま当てはめる範囲には限界があり、SRC-7645 では脳卒中後の遂行機能への根拠は限られるとされている点を併記した。遂行機能障害への対応の総論は RB-011 に置き、本カードは作業療法の個別対応に限る。日課の構造化そのものを直接に述べた本文は今回確かめた範囲では限られたため、主張は外的な手がかりと目標管理の組み合わせの範囲に寄せた。国家試験の問題と正答は点に数えていない。
   curriculum:
     kokushi: OT国試R6 専門分野 IV 作業療法治療学 7 疾患、障害
@@ -342,12 +423,15 @@
     created: '2026-12-07'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-07'
     by: claude-code
     change: 取り込み：raw/OT3_occupational_therapy.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: ON-012
   domain: 'ON'
   subdomain: 失語症
@@ -369,6 +453,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: SRC-8540（第61回理学療法士国家試験 午後20。発話が流暢で言語理解が良好な症例が伝導失語に当てはまることを確認）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 出典内の位置：Discussion の Table 1（型ごとの流暢さ・理解・復唱の対応）と、伝導失語の説明文。分類は古典的な枠組みによるもので、病巣部位との対応には個人差がある。主出典は症例報告に付随する総説部分であり、分類表の内容に限って用いた。
   curriculum:
     kokushi: null
@@ -377,9 +467,12 @@
     created: '2026-12-08'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-12-08'
     by: claude-code
     change: 取り込み：raw/KQ1a_exam_facts_ingest.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）

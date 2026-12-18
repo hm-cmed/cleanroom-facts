@@ -19,6 +19,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 出典内の位置：第6章 解説4「荷重制限の必要性」、第7章 7.4・解説4「早期荷重」、第9章 Clinical Question 11（多職種連携によるリハビリテーション）と Clinical Question 12（退院後のリハビリテーション継続）。早期荷重そのものは CQ の推奨文ではなく解説の記載であり、早期荷重が術後成績を良くすると示した研究はないこと、早期荷重と生命予後・偽関節・骨壊死などの合併症との関連は明らかでないことも同ガイドラインに記されている。内容は Minds 掲載のガイドライン本文 PDF で確認した。
   curriculum:
     kokushi: PT国試R6 専門分野 Ⅳ 理学療法治療学 疾患、障害
@@ -54,6 +60,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 出典内の位置：第4章 Clinical Question 2「変形性膝関節症に運動療法は有用か」の推奨文と解説。既存カード OS-040（OARSI ガイドライン2019）は、コア治療を関節炎に関する教育と体系的な陸上での運動プログラムと述べており、運動療法を中心に置く方向性は本カードと一致し、食い違いはない。ガイドラインの解析には日本人のデータが含まれず、研究対象の重症度や年齢は一定していないため、Kellgren-Lawrence グレード4や90歳以上の超高齢者への適用には注意が要る旨が解説にある。効果的な運動の種類や長期効果は明らかでないことも同解説に記されている。内容は Minds 掲載のガイドライン本文 PDF で確認した。
   curriculum:
     kokushi: PT国試R6 専門分野 Ⅳ 理学療法治療学 疾患、障害
@@ -89,6 +101,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 出典内の位置：Clinical Question 4「腰痛に運動療法は有用か」の推奨文と解説（慢性腰痛に対する運動療法）。版の確認結果：2019年改訂第2版が現行の版で、2026年12月6日時点の検索では新しい版や改訂は確認できなかった。腰痛の鑑別や危険信号（レッドフラッグ）の判断は医学カードの担当であり、本カードは運動療法の位置づけに限る。内容は Minds 掲載のガイドライン本文 PDF で確認した。
   curriculum:
     kokushi: PT国試R6 専門分野 Ⅳ 理学療法治療学 疾患、障害
@@ -124,6 +142,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 出典内の位置：第10章 Clinical Question 13「大腿骨頚部/転子部骨折後の二次骨折予防は推奨されるか」の推奨文と解説、同章 解説1「骨折リエゾンサービス（FLS）」。骨粗鬆症の薬物療法そのものは医学カードの担当であり、本カードは予防の枠組みと理学療法士の関わり（運動療法・転倒予防）に限る。FLS による二次骨折の減少は欧米の報告に基づくもので、日本の医療保障制度と異なるため医療経済面の比較は一概にできない旨が同解説にある。内容は Minds 掲載のガイドライン本文 PDF で確認した。
   curriculum:
     kokushi: PT国試R6 専門分野 Ⅳ 理学療法治療学 疾患、障害
@@ -161,6 +185,12 @@
     corroboration:
     - SRC-6751
     - SRC-5901
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 出典内の位置：第6章「リハビリテーション・再断裂・スポーツ復帰」の Clinical Question 15（術前リハビリテーション、p.65）、Clinical Question 16（術後リハビリテーション、p.66）、Clinical Question 19（スポーツ復帰の指標、p.76）と、Background Question 15（術後の筋力低下の原因と術後成績への影響、p.63）。推奨度・合意率・エビデンスの強さと本文の結論は、Minds 掲載のガイドライン本文 PDF で確認した。理学療法ガイドライン第2版（SRC-5901）にも第13章「前十字靱帯損傷理学療法ガイドライン」があり、その CQ7 はスポーツ復帰基準として筋力・関節可動域・動作のいずれが判断材料として推奨されるかを問うており、判断材料を複合的にみる枠組みは本カードと一致する（同書の推奨文本文は未照合、未解決事項参照）。週数ごとの段階的なプロトコル（可動域や荷重の進め方の数値）は本ガイドラインに段階表として示されていないため、本カードでは扱わない。
   curriculum:
     kokushi: PT国試R6 専門分野 Ⅳ 理学療法治療学 疾患、障害
@@ -198,6 +228,12 @@
     corroboration:
     - SRC-1974
     - SRC-6752
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 出典内の位置：理学療法ガイドライン第2版 第15章の CQ1〜CQ3 の構成は、Minds ガイドラインライブラリに掲載された同書の CQ 一覧で確認した。同書の推奨文・ステートメントの本文は公開範囲では確認できなかったため（未解決事項参照）、急性期の機能的治療と再発予防の主張は、本文（抄録）で確認した裏づけ2点（SRC-1974 のガイドラインと SRC-6752 の RCT）に置いている。Hupperets らの試験で再発予防の効果が有意だったのは主に、受傷時に医療機関で治療を受けなかった競技者の群であった点に注意が要る。急性期の荷重の進め方の具体的な段階（免荷期間や荷重割合の数値）は、確認した資料の抄録の範囲では特定できなかったため、本カードでは「長期固定ではなく機能的治療へ移行する」という方向性までに限った。
   curriculum:
     kokushi: PT国試R6 専門分野 Ⅳ 理学療法治療学 疾患、障害
@@ -234,6 +270,12 @@
     source_class: RESTRICTED
     corroboration:
     - SRC-6754
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 出典内の位置：理学療法ガイドライン第2版 第9章の CQ 構成（投球障害肩 CQ1〜CQ7、投球障害肘 CQ1〜CQ10）は、Minds ガイドラインライブラリに掲載された同書の CQ 一覧で確認した。同書の推奨文・ステートメントの本文は公開範囲では確認できなかったため、本カードは同章の CQ の枠組み（病態と機能障害の分け方）までに主張を限り、各 CQ への推奨の向きや強さは書いていない（未解決事項参照）。Cools ら（SRC-6754）の運動選択は健常者45人を対象とした筋電図研究（対照実験室研究）に基づくもので、投球障害患者への治療効果を示した研究ではない。段階的な投球プログラムの段階・距離・球数は、本文で確認できる資料が確保できなかったため本カードでは扱わない（作らなかった候補参照）。同論文の PMID（17606671）は独立検証で確認し、出典表に記入した。
   curriculum:
     kokushi: PT国試R6 専門分野 Ⅳ 理学療法治療学 疾患、障害
@@ -270,6 +312,12 @@
     source_class: RESTRICTED
     corroboration:
     - SRC-6753
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 出典内の位置：理学療法ガイドライン第2版 第5章の CQ3・CQ6 の設定は、Minds ガイドラインライブラリに掲載された同書の CQ 一覧で確認した。同書の推奨文・ステートメントの本文は公開範囲では確認できなかったため（未解決事項参照）、分類・評価・介入の具体的な内容は、推奨要約とエビデンス表の本文で確認した裏づけ（SRC-6753、JOSPT 掲載のガイドライン全文）に基づく。SRC-6753 の深部頸屈筋に関する記載は、慢性の運動協調障害型への推奨文そのものではなく、可動性低下型のエビデンス表における「深部頸屈筋の動員と上肢の筋力・持久力運動の組み合わせで即時の疼痛軽減の利益」と、運動協調障害型の評価項目（頭頸部屈曲・頸屈筋持久力テスト）であり、本カードはその範囲で位置づけを述べた。訓練の負荷・回数などの具体的な処方は本カードでは扱わない。
   curriculum:
     kokushi: PT国試R6 専門分野 Ⅳ 理学療法治療学 疾患、障害
@@ -307,6 +355,12 @@
     corroboration:
     - SRC-7538
     - SRC-7539
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 出典内の位置：理学療法ガイドライン第2版 第7章の肩関節周囲炎 CQ1〜CQ8 の構成は、Minds ガイドラインライブラリに掲載された同書の CQ 一覧で確認した。同書の推奨文・ステートメントの本文は公開範囲では確認できなかったため（第2陣 MS-006〜MS-008 と同じ事情）、本カードは同章の CQ の枠組み（病期の分け方と、併用の組み合わせの問いの立て方）までに主張を限り、各 CQ への推奨の向きや強さは書いていない。効果に関する主張は、PMC で全文を確認した裏づけ2点（SRC-7538 と SRC-7539）に基づく。両レビューの対象は英語圏の文献でいう癒着性関節包炎（adhesive capsulitis、いわゆる凍結肩）であり、日本の肩関節周囲炎の診断範囲と完全には一致しない点に注意が要る。薬物療法そのもの（CQ1 で併用が問われる対象）は本カードでは扱わず、国内承認・保険適用の確認も行っていない。運動の負荷・回数などの具体的な処方は本カードでは扱わない。
   curriculum:
     kokushi: PT国試R6 専門分野 Ⅳ 理学療法治療学 疾患、障害
@@ -343,6 +397,12 @@
     source_class: RESTRICTED
     corroboration:
     - SRC-7540
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 出典内の位置：理学療法ガイドライン第2版 第6章の腰部脊柱管狭窄症の CQ が単一であることは Minds の CQ 一覧で確認し、推奨文・推奨の条件・推奨の強さ（条件付き推奨）・エビデンスの強さ（弱い）・投票結果（条件付き推奨10名、双方に対する条件付き推奨1名）と解説（中期の疼痛改善、歩行能力の改善、ADL に差がないこと）は、日本理学療法士協会の公式サイトで公開された同章のパブリックコメント原稿（背部疾患理学療法ガイドライン－腰部脊柱管狭窄症、Clinical Question 11）の本文で確認した。パブリックコメント原稿は刊行版の書籍本文そのものではないため、刊行版との差異の有無は登録側で書籍本文により照合されたい（(d) 参照）。同原稿の PICO の介入リストには超音波治療・投薬・硬膜外ブロックも含まれるが、これらは比較・複合療法の構成要素として挙げられたものであり、本カードでは理学療法の範囲を超える投薬・ブロックには触れていない。腰部脊柱管狭窄症診療ガイドライン2021（SRC-7540）の Clinical Question 2（運動療法、p.32）の推奨文・推奨度・合意率・エビデンスの強さは Minds 掲載のガイドライン本文 PDF で確認した。なお同ガイドラインの Clinical Question 3 では、装具療法・物理療法については明確な推奨ができず（エビデンスの強さD）、温熱療法の有用性は示されていないとされており、複合的理学療法の中の物理療法の位置づけはこの範囲に限られる。運動の種類・負荷などの具体的な処方は本カードでは扱わない。
   curriculum:
     kokushi: PT国試R6 専門分野 Ⅳ 理学療法治療学 疾患、障害

@@ -35,6 +35,8 @@ def _cached_get(kind: str, url: str, params: dict) -> dict | None:
     wait = _INTERVAL[kind] - (time.time() - _last_call.get(kind, 0))
     if wait > 0:
         time.sleep(wait)
+    # 空の mailto・email を送ると Crossref が 403 を返すため、値のない項目は送らない（2026-12-18）
+    params = {k: v for k, v in params.items() if v not in ("", None)}
     for attempt in range(3):
         try:
             r = requests.get(url, params=params, timeout=30)
@@ -100,11 +102,30 @@ def crossref_search(bibliographic: str, rows: int = 3) -> list[dict]:
 
 
 def idconv(ident: str) -> dict | None:
-    data = _cached_get("ncbi", IDCONV, _ncbi_params({"ids": ident, "format": "json"}))
-    recs = data.get("records") or []
-    if not recs or recs[0].get("status") == "error":
+    """DOI・PMID・PMCID から PMID と PMCID を返す。
+
+    以前は NCBI の idconv（www.ncbi.nlm.nih.gov）を使っていたが、作業環境の通信設定で止められたため、
+    E-utilities（esearch・esummary）だけで同じ対応づけをする（2026-12-18）。一意に決まらないときは None。
+    """
+    ident = (ident or "").strip()
+    if ident.upper().startswith("PMC"):
+        hits = esearch(f"{ident.upper()}[pmcid]")
+    elif ident.isdigit():
+        hits = [ident]
+    else:
+        hits = esearch_doi(ident)
+    if len(hits) != 1:
         return None
-    return recs[0]
+    doc = esummary(hits[0])
+    if not doc:
+        return None
+    rec = {"pmid": str(hits[0]), "pmcid": None, "doi": None}
+    for a in doc.get("articleids") or []:
+        if a.get("idtype") == "pmc" and a.get("value", "").startswith("PMC"):
+            rec["pmcid"] = a["value"]
+        elif a.get("idtype") == "doi":
+            rec["doi"] = a.get("value")
+    return rec
 
 
 def esearch_doi(doi: str) -> list[str]:

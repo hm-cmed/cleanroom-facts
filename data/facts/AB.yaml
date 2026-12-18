@@ -20,6 +20,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-02-07-017 (id: JlAKpkM)'
@@ -58,6 +64,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 4分類はガイドラインが引用した総説による
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-02-07-017 (id: JlAKpkM)'
@@ -96,6 +108,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-265 (id: Jlvnl3o)'
@@ -137,6 +155,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 慢性特発性偽性腸閉塞症の診断基準は NG 側のカードで扱い済み
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-265 (id: Jlvnl3o)'
@@ -178,6 +202,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（バッチ6、作り手の調査 2026-11-11）：Di Saverio S, et al. Diagnosis and treatment of acute appendicitis: 2020 update of the WSES Jerusalem guidelines. World J Emerg Surg. 2020;15:27（DOI 10.1186/s13017-020-00306-3／PMID 32295644／PMCID PMC7386163）。単純性（uncomplicated）と複雑性（complicated）の枠組み、術中の重症度 grading（壊疽性・穿孔などを含む）、複雑性の術前判定の難しさ（misdiagnosing complicated appendicitis への言及）は同ガイドラインが扱う 組織学的なカタル性・蜂窩織炎性・壊疽性という3分類の文言と、汎発性腹膜炎を伴うものを立てる日本の臨床分類そのものは候補にない'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-264 (id: Jlvnl3k)'
@@ -223,6 +253,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-02-07-017 (id: JlAKpkM)'
@@ -261,6 +297,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 数値はガイドラインが引用した研究による（二次資料経由）
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-02-07-017 (id: JlAKpkM)；TBL-01-00-264 (id: Jlvnl3k)；TBL-01-00-265 (id: Jlvnl3o)'
@@ -299,6 +341,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 数値はガイドラインが引用した研究による（二次資料経由）
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-02-07-017 (id: JlAKpkM)；TBL-01-00-264 (id: Jlvnl3k)；TBL-01-00-265 (id: Jlvnl3o)'
@@ -338,6 +386,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-02-07-017 (id: JlAKpkM)'
@@ -377,6 +431,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-02-07-017 (id: JlAKpkM)'
@@ -416,6 +476,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-02-07-017 (id: JlAKpkM)'
@@ -454,6 +520,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-02-07-017 (id: JlAKpkM)；TBL-01-00-308 (id: Jlvnl70)'
@@ -493,6 +565,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-02-07-017 (id: JlAKpkM)'
@@ -532,6 +610,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-02-07-017 (id: JlAKpkM)；TBL-01-00-265 (id: Jlvnl3o)；TBL-01-00-308 (id: Jlvnl70)'
@@ -570,6 +654,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（バッチ6、作り手の調査 2026-11-11）：Sartelli M, et al. Intra-abdominal infections survival guide: a position statement by the Global Alliance for Infections in Surgery. World J Emerg Surg. 2024（DOI 10.1186/s13017-024-00552-9／PMID 38851700／PMCID PMC11161965）。腹腔内感染・汎発性腹膜炎に対する迅速な診断と適時のソースコントロール（手術を含む）が管理の要であること、腸管虚血などへの緊急対応の枠組みは同ステートメントと整合する 血管破裂・腹腔内出血・炎症性の急性腹症までを含む緊急手術適応の列挙そのものは候補にない（枠組み部分の裏づけ）'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-02-07-017 (id: JlAKpkM)；TBL-01-00-308 (id: Jlvnl70)'
@@ -612,6 +702,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-02-07-017 (id: JlAKpkM)'
@@ -650,6 +746,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-02-07-017 (id: JlAKpkM)'
@@ -692,6 +794,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（バッチ6、作り手の調査 2026-11-11）：Sartelli M, et al. Intra-abdominal infections survival guide: a position statement by the Global Alliance for Infections in Surgery. World J Emerg Surg. 2024（DOI 10.1186/s13017-024-00552-9／PMID 38851700／PMCID PMC11161965）。迅速で正確な診断、血行動態の安定化と臓器灌流の回復を先行させる初期対応の枠組みは同ステートメントの要（cornerstones）と一致する 「自施設で根治治療ができない場合の転院」という日本の医療体制に即した手順と、バイタル異常の有無で分ける2段階の進め方そのものは候補にない'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-02-07-017 (id: JlAKpkM)'
@@ -734,6 +842,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（バッチ6、作り手の調査 2026-11-11）：Sartelli M, et al. Intra-abdominal infections survival guide: a position statement by the Global Alliance for Infections in Surgery. World J Emerg Surg. 2024（DOI 10.1186/s13017-024-00552-9／PMID 38851700／PMCID PMC11161965）。初期輸液で血圧が回復しなければ昇圧薬をできるだけ早く開始する（Statement 19：Low-quality evidence, Strong recommendation）という方向は一致する。輸液蘇生と血行動態・臓器サポートが管理の柱であることも同ステートメントが述べる 末梢静脈から昇圧薬を開始する具体（肘窩かそれより中枢、短期間）と骨髄輸液は Surviving Sepsis Campaign 2021 由来の内容で、候補にはない（SSC 20…'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-02-07-017 (id: JlAKpkM)；TBL-01-00-308 (id: Jlvnl70)'
@@ -777,6 +891,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（バッチ6、作り手の調査 2026-11-11）：Sartelli M, et al. Intra-abdominal infections survival guide: a position statement by the Global Alliance for Infections in Surgery. World J Emerg Surg. 2024（DOI 10.1186/s13017-024-00552-9／PMID 38851700／PMCID PMC11161965）。腹腔内感染への適切な抗菌薬療法を管理の要の一つとし、早期の適切な抗菌薬とソースコントロールを一体で進める枠組みは同ステートメントと一致する 「できるだけ早く」という投与タイミングの推奨度（強い推奨・確実性C）そのものと、血液培養の採取手順は候補にない。なお候補は複雑性腹腔内感染では血液培養の陽性率が低い（10%未満）とも述べており、血液培養の位置づけは敗血症一般の指針（SSC）に依る部分である'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-02-07-017 (id: JlAKpkM)；TBL-01-00-308 (id: Jlvnl70)'
@@ -818,6 +938,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-02-07-017 (id: JlAKpkM)；TBL-02-07-018 (id: JlAKpkQ)'
@@ -857,6 +983,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-02-07-017 (id: JlAKpkM)'
@@ -896,6 +1028,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-02-07-017 (id: JlAKpkM)'
@@ -934,6 +1072,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-02-07-017 (id: JlAKpkM)；TBL-01-00-265 (id: Jlvnl3o)；TBL-02-07-024 (id: JlAKpko)'
@@ -972,6 +1116,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-02-07-017 (id: JlAKpkM)；TBL-01-00-265 (id: Jlvnl3o)'
@@ -1010,6 +1160,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 数値はガイドラインが引用した研究による（二次資料経由）
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-265 (id: Jlvnl3o)'
@@ -1051,6 +1207,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-02-07-017 (id: JlAKpkM)；TBL-01-00-308 (id: Jlvnl70)'
@@ -1089,6 +1251,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: 34%はガイドラインが引用した研究による（二次資料経由）
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-02-07-017 (id: JlAKpkM)；TBL-01-00-308 (id: Jlvnl70)'
@@ -1128,6 +1296,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-02-07-017 (id: JlAKpkM)；TBL-01-00-264 (id: Jlvnl3k)；TBL-01-00-309 (id: Jlvnl78)'
@@ -1167,6 +1341,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（バッチ6、作り手の調査 2026-11-11）：Surgery for abdominal wall pain caused by cutaneous nerve entrapment in children: a review of 12 cases. Iran Red Crescent Med J. 2013（CC BY）（DOI 10.5812/ircmj.8422／PMID 23682329／PMCID PMC3652504）。腹壁痛（皮神経絞扼 ACNES）の診断に Carnett 徴候の陽性が用いられることを同論文（小児12例、全例で Carnett 徴候陽性）が示しており、「腹壁の痛みの診断に役立つ」という用途部分は裏づけられる 徴候の手技そのもの（仰臥位で頭を持ち上げ腹筋を緊張させる手順）と心因性腹痛への応用は候補にない'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-02-07-017 (id: JlAKpkM)'
@@ -1209,6 +1389,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-02-07-017 (id: JlAKpkM)'
@@ -1248,6 +1434,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-02-07-017 (id: JlAKpkM)'
@@ -1287,6 +1479,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: アセトアミノフェンの用量（1回1,000 mg、50 kg 未満は15 mg/kg）と日本の保険適応量はガイドラインの注に記載がある
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-02-07-017 (id: JlAKpkM)'
@@ -1325,6 +1523,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-02-07-017 (id: JlAKpkM)'
@@ -1365,6 +1569,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-02-07-017 (id: JlAKpkM)；TBL-01-00-265 (id: Jlvnl3o)；TBL-01-00-264 (id: Jlvnl3k)'
@@ -1405,6 +1615,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-264 (id: Jlvnl3k)'
@@ -1448,6 +1664,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-02-07-017 (id: JlAKpkM)'
@@ -1489,6 +1711,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（バッチ6、作り手の調査 2026-11-11）：Acute mesenteric ischemia: updated guidelines of the World Society of Emergency Surgery. World J Emerg Surg. 2022;17:54（DOI 10.1186/s13017-022-00443-x／PMID 36261857／PMCID PMC9580452）。腸間膜虚血の塞栓源として心房細動（左房由来）が挙げられ、塞栓性急性腸間膜虚血の約50%に心房細動があることが同ガイドラインに明記されており、「急性腹症で心房細動があれば腸間膜虚血を考える」部分は裏づけられる 心窩部痛での心筋梗塞を考えた心電図の実施と、脾梗塞・腎梗塞への言及は候補にない'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-02-07-017 (id: JlAKpkM)'
@@ -1530,6 +1758,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-02-07-017 (id: JlAKpkM)'
@@ -1570,6 +1804,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（バッチ6、作り手の調査 2026-11-11）：WSES Jerusalem ガイドライン2020（World J Emerg Surg、CC BY、DOI 10.1186/s13017-020-00306-3）：虫垂炎等の診断で超音波・CT が必須の手段である点。ACOG の部分は使わない
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-02-07-017 (id: JlAKpkM)；TBL-02-07-029 (id: JlAKplA)'
@@ -1613,6 +1853,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-02-07-029 (id: JlAKplA)'
@@ -1651,6 +1897,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-02-07-029 (id: JlAKplA)；TBL-01-00-265 (id: Jlvnl3o)'
@@ -1691,6 +1943,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（バッチ6、作り手の調査 2026-11-11）：Di Saverio S, et al. Diagnosis and treatment of acute appendicitis: 2020 update of the WSES Jerusalem guidelines. World J Emerg Surg. 2020;15:27（DOI 10.1186/s13017-020-00306-3／PMID 32295644／PMCID PMC7386163）。造影 CT が虫垂炎を含む急性腹症の診断精度の高い検査であること、超音波・CT が必須の診断手段であることは同ガイドラインの推奨と一致する 臓器虚血・血管性病変・膵炎の重症度・胆管炎・複雑性虫垂炎という適応の列挙と、絞扼性腸閉塞や大動脈病変で単純 CT を併せる運用は日本のガイドライン固有で、候補にない'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-02-07-029 (id: JlAKplA)；TBL-01-00-265 (id: Jlvnl3o)；TBL-01-00-264 (id: Jlvnl3k)'
@@ -1734,6 +1992,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-02-07-029 (id: JlAKplA)'
@@ -1774,6 +2038,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-02-07-029 (id: JlAKplA)'
@@ -1813,6 +2083,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-02-07-017 (id: JlAKpkM)'
@@ -1852,6 +2128,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-02-07-017 (id: JlAKpkM)'
@@ -1891,6 +2173,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-02-07-017 (id: JlAKpkM)；TBL-02-07-029 (id: JlAKplA)'
@@ -1930,6 +2218,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-02-07-017 (id: JlAKpkM)；TBL-01-00-308 (id: Jlvnl70)'
@@ -1969,6 +2263,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-02-07-017 (id: JlAKpkM)；TBL-01-00-265 (id: Jlvnl3o)'
@@ -2008,6 +2308,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-02-07-017 (id: JlAKpkM)'
@@ -2047,6 +2353,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-02-07-017 (id: JlAKpkM)'
@@ -2089,6 +2401,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-02-07-017 (id: JlAKpkM)；TBL-01-00-264 (id: Jlvnl3k)'
@@ -2129,6 +2447,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-02-07-017 (id: JlAKpkM)'
@@ -2163,13 +2487,19 @@
     source_ref: SRC-155
     source: 'Di Saverio S, Podda M, De Simone B, et al. Diagnosis and treatment of acute appendicitis: 2020 update of the WSES Jerusalem guidelines. World J Emerg Surg 2020;15:27'
     doi: 10.1186/s13017-020-00306-3
-    pmid: null
-    pmcid: null
+    pmid: '32295644'
+    pmcid: PMC7386163
     url: https://doi.org/10.1186/s13017-020-00306-3
     source_license: CC BY 4.0
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 数値はWSES ガイドラインが引用した研究による（二次資料経由）
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-264 (id: Jlvnl3k)'
@@ -2178,7 +2508,7 @@
     created: '2026-10-18'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-18'
@@ -2190,6 +2520,15 @@
   - date: '2026-11-01'
     by: claude-code
     change: ブラッシュアップE：condition.region に「国際」を入れた（作り手の候補、確度中）。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 32295644 に設定（DOI 10.1186/s13017-020-00306-3 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC7386163 に設定（DOI 10.1186/s13017-020-00306-3 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AB-056
   domain: AB
   subdomain: 急性虫垂炎
@@ -2204,13 +2543,19 @@
     source_ref: SRC-155
     source: 'Di Saverio S, Podda M, De Simone B, et al. Diagnosis and treatment of acute appendicitis: 2020 update of the WSES Jerusalem guidelines. World J Emerg Surg 2020;15:27'
     doi: 10.1186/s13017-020-00306-3
-    pmid: null
-    pmcid: null
+    pmid: '32295644'
+    pmcid: PMC7386163
     url: https://doi.org/10.1186/s13017-020-00306-3
     source_license: CC BY 4.0
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-264 (id: Jlvnl3k)'
@@ -2219,7 +2564,7 @@
     created: '2026-10-18'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-18'
@@ -2231,6 +2576,15 @@
   - date: '2026-11-01'
     by: claude-code
     change: ブラッシュアップE：condition.region に「国際」を入れた（作り手の候補、確度中）。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 32295644 に設定（DOI 10.1186/s13017-020-00306-3 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC7386163 に設定（DOI 10.1186/s13017-020-00306-3 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AB-057
   domain: AB
   subdomain: 急性虫垂炎
@@ -2245,13 +2599,19 @@
     source_ref: SRC-155
     source: 'Di Saverio S, Podda M, De Simone B, et al. Diagnosis and treatment of acute appendicitis: 2020 update of the WSES Jerusalem guidelines. World J Emerg Surg 2020;15:27'
     doi: 10.1186/s13017-020-00306-3
-    pmid: null
-    pmcid: null
+    pmid: '32295644'
+    pmcid: PMC7386163
     url: https://doi.org/10.1186/s13017-020-00306-3
     source_license: CC BY 4.0
     legal_basis: B
     source_class: OPEN
     corroboration: 急性腹症診療GL2025 BQ44（超音波を最初に行う）と一致
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-264 (id: Jlvnl3k)；TBL-02-07-029 (id: JlAKplA)'
@@ -2260,7 +2620,7 @@
     created: '2026-10-18'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-18'
@@ -2272,6 +2632,15 @@
   - date: '2026-11-01'
     by: claude-code
     change: ブラッシュアップE：condition.region に「国際」を入れた（作り手の候補、確度中）。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 32295644 に設定（DOI 10.1186/s13017-020-00306-3 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC7386163 に設定（DOI 10.1186/s13017-020-00306-3 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AB-058
   domain: AB
   subdomain: 急性虫垂炎
@@ -2286,13 +2655,19 @@
     source_ref: SRC-155
     source: 'Di Saverio S, Podda M, De Simone B, et al. Diagnosis and treatment of acute appendicitis: 2020 update of the WSES Jerusalem guidelines. World J Emerg Surg 2020;15:27'
     doi: 10.1186/s13017-020-00306-3
-    pmid: null
-    pmcid: null
+    pmid: '32295644'
+    pmcid: PMC7386163
     url: https://doi.org/10.1186/s13017-020-00306-3
     source_license: CC BY 4.0
     legal_basis: B
     source_class: OPEN
     corroboration: 急性腹症診療GL2025 CQ12（妊婦の MRI）と一致
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-264 (id: Jlvnl3k)'
@@ -2301,7 +2676,7 @@
     created: '2026-10-18'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-18'
@@ -2313,6 +2688,15 @@
   - date: '2026-11-01'
     by: claude-code
     change: ブラッシュアップE：condition.region に「国際」を入れた（作り手の候補、確度中）。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 32295644 に設定（DOI 10.1186/s13017-020-00306-3 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC7386163 に設定（DOI 10.1186/s13017-020-00306-3 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AB-059
   domain: AB
   subdomain: 急性虫垂炎
@@ -2327,13 +2711,19 @@
     source_ref: SRC-155
     source: 'Di Saverio S, Podda M, De Simone B, et al. Diagnosis and treatment of acute appendicitis: 2020 update of the WSES Jerusalem guidelines. World J Emerg Surg 2020;15:27'
     doi: 10.1186/s13017-020-00306-3
-    pmid: null
-    pmcid: null
+    pmid: '32295644'
+    pmcid: PMC7386163
     url: https://doi.org/10.1186/s13017-020-00306-3
     source_license: CC BY 4.0
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 再発率はガイドラインが引用した研究による（二次資料経由）
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-264 (id: Jlvnl3k)'
@@ -2342,7 +2732,7 @@
     created: '2026-10-18'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-18'
@@ -2354,6 +2744,15 @@
   - date: '2026-11-01'
     by: claude-code
     change: ブラッシュアップE：condition.region に「国際」を入れた（作り手の候補、確度中）。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 32295644 に設定（DOI 10.1186/s13017-020-00306-3 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC7386163 に設定（DOI 10.1186/s13017-020-00306-3 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AB-060
   domain: AB
   subdomain: 急性虫垂炎
@@ -2368,13 +2767,19 @@
     source_ref: SRC-155
     source: 'Di Saverio S, Podda M, De Simone B, et al. Diagnosis and treatment of acute appendicitis: 2020 update of the WSES Jerusalem guidelines. World J Emerg Surg 2020;15:27'
     doi: 10.1186/s13017-020-00306-3
-    pmid: null
-    pmcid: null
+    pmid: '32295644'
+    pmcid: PMC7386163
     url: https://doi.org/10.1186/s13017-020-00306-3
     source_license: CC BY 4.0
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-264 (id: Jlvnl3k)'
@@ -2383,7 +2788,7 @@
     created: '2026-10-18'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-18'
@@ -2395,6 +2800,15 @@
   - date: '2026-11-01'
     by: claude-code
     change: ブラッシュアップE：condition.region に「国際」を入れた（作り手の候補、確度中）。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 32295644 に設定（DOI 10.1186/s13017-020-00306-3 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC7386163 に設定（DOI 10.1186/s13017-020-00306-3 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AB-061
   domain: AB
   subdomain: 急性虫垂炎
@@ -2409,13 +2823,19 @@
     source_ref: SRC-155
     source: 'Di Saverio S, Podda M, De Simone B, et al. Diagnosis and treatment of acute appendicitis: 2020 update of the WSES Jerusalem guidelines. World J Emerg Surg 2020;15:27'
     doi: 10.1186/s13017-020-00306-3
-    pmid: null
-    pmcid: null
+    pmid: '32295644'
+    pmcid: PMC7386163
     url: https://doi.org/10.1186/s13017-020-00306-3
     source_license: CC BY 4.0
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-264 (id: Jlvnl3k)'
@@ -2424,7 +2844,7 @@
     created: '2026-10-18'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-18'
@@ -2436,6 +2856,15 @@
   - date: '2026-11-01'
     by: claude-code
     change: ブラッシュアップE：condition.region に「国際」を入れた（作り手の候補、確度中）。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 32295644 に設定（DOI 10.1186/s13017-020-00306-3 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC7386163 に設定（DOI 10.1186/s13017-020-00306-3 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AB-062
   domain: AB
   subdomain: 急性虫垂炎
@@ -2450,13 +2879,19 @@
     source_ref: SRC-155
     source: 'Di Saverio S, Podda M, De Simone B, et al. Diagnosis and treatment of acute appendicitis: 2020 update of the WSES Jerusalem guidelines. World J Emerg Surg 2020;15:27'
     doi: 10.1186/s13017-020-00306-3
-    pmid: null
-    pmcid: null
+    pmid: '32295644'
+    pmcid: PMC7386163
     url: https://doi.org/10.1186/s13017-020-00306-3
     source_license: CC BY 4.0
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-264 (id: Jlvnl3k)'
@@ -2465,7 +2900,7 @@
     created: '2026-10-18'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-18'
@@ -2477,6 +2912,15 @@
   - date: '2026-11-01'
     by: claude-code
     change: ブラッシュアップE：condition.region に「国際」を入れた（作り手の候補、確度中）。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 32295644 に設定（DOI 10.1186/s13017-020-00306-3 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC7386163 に設定（DOI 10.1186/s13017-020-00306-3 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AB-063
   domain: AB
   subdomain: 癒着性小腸閉塞
@@ -2491,13 +2935,19 @@
     source_ref: SRC-156
     source: 'Ten Broek RPG, Krielen P, Di Saverio S, et al. Bologna guidelines for diagnosis and management of adhesive small bowel obstruction (ASBO): 2017 update. World J Emerg Surg 2018;13:24'
     doi: 10.1186/s13017-018-0185-2
-    pmid: null
-    pmcid: null
+    pmid: '29946347'
+    pmcid: PMC6006983
     url: https://doi.org/10.1186/s13017-018-0185-2
     source_license: CC BY 4.0
     legal_basis: B
     source_class: OPEN
     corroboration: 急性腹症診療GL2025 BQ65（手術歴のある患者では癒着性腸閉塞に注意）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 数値はガイドラインが引用した研究による（二次資料経由）
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-265 (id: Jlvnl3o)'
@@ -2506,7 +2956,7 @@
     created: '2026-10-18'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-18'
@@ -2518,6 +2968,15 @@
   - date: '2026-11-01'
     by: claude-code
     change: ブラッシュアップE：condition.region に「国際」を入れた（作り手の候補、確度中）。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 29946347 に設定（DOI 10.1186/s13017-018-0185-2 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC6006983 に設定（DOI 10.1186/s13017-018-0185-2 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AB-064
   domain: AB
   subdomain: 癒着性小腸閉塞
@@ -2532,13 +2991,19 @@
     source_ref: SRC-156
     source: 'Ten Broek RPG, Krielen P, Di Saverio S, et al. Bologna guidelines for diagnosis and management of adhesive small bowel obstruction (ASBO): 2017 update. World J Emerg Surg 2018;13:24'
     doi: 10.1186/s13017-018-0185-2
-    pmid: null
-    pmcid: null
+    pmid: '29946347'
+    pmcid: PMC6006983
     url: https://doi.org/10.1186/s13017-018-0185-2
     source_license: CC BY 4.0
     legal_basis: B
     source_class: OPEN
     corroboration: 急性腹症診療GL2025 CQ8（造影 CT の追加）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-265 (id: Jlvnl3o)；TBL-02-07-029 (id: JlAKplA)'
@@ -2547,7 +3012,7 @@
     created: '2026-10-18'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-18'
@@ -2559,6 +3024,15 @@
   - date: '2026-11-01'
     by: claude-code
     change: ブラッシュアップE：condition.region に「国際」を入れた（作り手の候補、確度中）。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 29946347 に設定（DOI 10.1186/s13017-018-0185-2 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC6006983 に設定（DOI 10.1186/s13017-018-0185-2 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AB-065
   domain: AB
   subdomain: 癒着性小腸閉塞
@@ -2573,13 +3047,19 @@
     source_ref: SRC-156
     source: 'Ten Broek RPG, Krielen P, Di Saverio S, et al. Bologna guidelines for diagnosis and management of adhesive small bowel obstruction (ASBO): 2017 update. World J Emerg Surg 2018;13:24'
     doi: 10.1186/s13017-018-0185-2
-    pmid: null
-    pmcid: null
+    pmid: '29946347'
+    pmcid: PMC6006983
     url: https://doi.org/10.1186/s13017-018-0185-2
     source_license: CC BY 4.0
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-265 (id: Jlvnl3o)'
@@ -2588,7 +3068,7 @@
     created: '2026-10-18'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-18'
@@ -2600,6 +3080,15 @@
   - date: '2026-11-01'
     by: claude-code
     change: ブラッシュアップE：condition.region に「国際」を入れた（作り手の候補、確度中）。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 29946347 に設定（DOI 10.1186/s13017-018-0185-2 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC6006983 に設定（DOI 10.1186/s13017-018-0185-2 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AB-066
   domain: AB
   subdomain: 癒着性小腸閉塞
@@ -2614,13 +3103,19 @@
     source_ref: SRC-156
     source: 'Ten Broek RPG, Krielen P, Di Saverio S, et al. Bologna guidelines for diagnosis and management of adhesive small bowel obstruction (ASBO): 2017 update. World J Emerg Surg 2018;13:24'
     doi: 10.1186/s13017-018-0185-2
-    pmid: null
-    pmcid: null
+    pmid: '29946347'
+    pmcid: PMC6006983
     url: https://doi.org/10.1186/s13017-018-0185-2
     source_license: CC BY 4.0
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 造影剤の量は本文に記載がない
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-265 (id: Jlvnl3o)；TBL-02-07-029 (id: JlAKplA)'
@@ -2629,7 +3124,7 @@
     created: '2026-10-18'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-18'
@@ -2641,6 +3136,15 @@
   - date: '2026-11-01'
     by: claude-code
     change: ブラッシュアップE：condition.region に「国際」を入れた（作り手の候補、確度中）。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 29946347 に設定（DOI 10.1186/s13017-018-0185-2 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC6006983 に設定（DOI 10.1186/s13017-018-0185-2 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AB-067
   domain: AB
   subdomain: 癒着性小腸閉塞
@@ -2655,13 +3159,19 @@
     source_ref: SRC-156
     source: 'Ten Broek RPG, Krielen P, Di Saverio S, et al. Bologna guidelines for diagnosis and management of adhesive small bowel obstruction (ASBO): 2017 update. World J Emerg Surg 2018;13:24'
     doi: 10.1186/s13017-018-0185-2
-    pmid: null
-    pmcid: null
+    pmid: '29946347'
+    pmcid: PMC6006983
     url: https://doi.org/10.1186/s13017-018-0185-2
     source_license: CC BY 4.0
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 数値はガイドラインが引用した研究による（二次資料経由）
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-265 (id: Jlvnl3o)'
@@ -2670,7 +3180,7 @@
     created: '2026-10-18'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-18'
@@ -2682,6 +3192,15 @@
   - date: '2026-11-01'
     by: claude-code
     change: ブラッシュアップE：condition.region に「国際」を入れた（作り手の候補、確度中）。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 29946347 に設定（DOI 10.1186/s13017-018-0185-2 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC6006983 に設定（DOI 10.1186/s13017-018-0185-2 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AB-068
   domain: AB
   subdomain: 癒着性小腸閉塞
@@ -2696,13 +3215,19 @@
     source_ref: SRC-156
     source: 'Ten Broek RPG, Krielen P, Di Saverio S, et al. Bologna guidelines for diagnosis and management of adhesive small bowel obstruction (ASBO): 2017 update. World J Emerg Surg 2018;13:24'
     doi: 10.1186/s13017-018-0185-2
-    pmid: null
-    pmcid: null
+    pmid: '29946347'
+    pmcid: PMC6006983
     url: https://doi.org/10.1186/s13017-018-0185-2
     source_license: CC BY 4.0
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 腸管損傷の頻度はガイドラインが引用した研究による（二次資料経由）
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-265 (id: Jlvnl3o)'
@@ -2711,7 +3236,7 @@
     created: '2026-10-18'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-18'
@@ -2723,6 +3248,15 @@
   - date: '2026-11-01'
     by: claude-code
     change: ブラッシュアップE：condition.region に「国際」を入れた（作り手の候補、確度中）。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 29946347 に設定（DOI 10.1186/s13017-018-0185-2 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC6006983 に設定（DOI 10.1186/s13017-018-0185-2 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AB-069
   domain: AB
   subdomain: 鼠径部ヘルニア
@@ -2737,13 +3271,19 @@
     source_ref: SRC-158
     source: HerniaSurge Group. International guidelines for groin hernia management. Hernia 2018;22:1-165
     doi: 10.1007/s10029-017-1668-x
-    pmid: null
-    pmcid: null
+    pmid: '29330835'
+    pmcid: PMC5809582
     url: https://doi.org/10.1007/s10029-017-1668-x
     source_license: CC BY-NC 4.0
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc/4.0
+      notes: null
   uncertainty: 数値はHerniaSurge ガイドラインが引用した研究による（二次資料経由）
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-309 (id: Jlvnl78)；TBL-01-00-310 (id: Jlvnl8E)'
@@ -2752,7 +3292,7 @@
     created: '2026-10-18'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-18'
@@ -2761,6 +3301,15 @@
   - date: '2026-11-01'
     by: claude-code
     change: ブラッシュアップE：condition.region に「国際」を入れた（作り手の候補、確度高）。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 29330835 に設定（DOI 10.1007/s10029-017-1668-x から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC5809582 に設定（DOI 10.1007/s10029-017-1668-x から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AB-070
   domain: AB
   subdomain: 鼠径部ヘルニア
@@ -2775,13 +3324,19 @@
     source_ref: SRC-158
     source: HerniaSurge Group. International guidelines for groin hernia management. Hernia 2018;22:1-165
     doi: 10.1007/s10029-017-1668-x
-    pmid: null
-    pmcid: null
+    pmid: '29330835'
+    pmcid: PMC5809582
     url: https://doi.org/10.1007/s10029-017-1668-x
     source_license: CC BY-NC 4.0
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc/4.0
+      notes: null
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-309 (id: Jlvnl78)；TBL-01-00-310 (id: Jlvnl8E)'
@@ -2790,7 +3345,7 @@
     created: '2026-10-18'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-18'
@@ -2799,6 +3354,15 @@
   - date: '2026-11-01'
     by: claude-code
     change: ブラッシュアップE：condition.region に「国際」を入れた（作り手の候補、確度高）。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 29330835 に設定（DOI 10.1007/s10029-017-1668-x から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC5809582 に設定（DOI 10.1007/s10029-017-1668-x から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AB-071
   domain: AB
   subdomain: 鼠径部ヘルニア
@@ -2813,13 +3377,19 @@
     source_ref: SRC-158
     source: HerniaSurge Group. International guidelines for groin hernia management. Hernia 2018;22:1-165
     doi: 10.1007/s10029-017-1668-x
-    pmid: null
-    pmcid: null
+    pmid: '29330835'
+    pmcid: PMC5809582
     url: https://doi.org/10.1007/s10029-017-1668-x
     source_license: CC BY-NC 4.0
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc/4.0
+      notes: null
   uncertainty: 移行率はガイドラインが引用した研究による（二次資料経由）
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-309 (id: Jlvnl78)；TBL-01-00-310 (id: Jlvnl8E)'
@@ -2828,7 +3398,7 @@
     created: '2026-10-18'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-18'
@@ -2837,6 +3407,15 @@
   - date: '2026-11-01'
     by: claude-code
     change: ブラッシュアップE：condition.region に「国際」を入れた（作り手の候補、確度高）。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 29330835 に設定（DOI 10.1007/s10029-017-1668-x から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC5809582 に設定（DOI 10.1007/s10029-017-1668-x から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AB-072
   domain: AB
   subdomain: 鼠径部ヘルニア
@@ -2851,13 +3430,19 @@
     source_ref: SRC-158
     source: HerniaSurge Group. International guidelines for groin hernia management. Hernia 2018;22:1-165
     doi: 10.1007/s10029-017-1668-x
-    pmid: null
-    pmcid: null
+    pmid: '29330835'
+    pmcid: PMC5809582
     url: https://doi.org/10.1007/s10029-017-1668-x
     source_license: CC BY-NC 4.0
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc/4.0
+      notes: null
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-309 (id: Jlvnl78)；TBL-01-00-310 (id: Jlvnl8E)'
@@ -2866,7 +3451,7 @@
     created: '2026-10-18'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-18'
@@ -2875,6 +3460,15 @@
   - date: '2026-11-01'
     by: claude-code
     change: ブラッシュアップE：condition.region に「国際」を入れた（作り手の候補、確度高）。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 29330835 に設定（DOI 10.1007/s10029-017-1668-x から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC5809582 に設定（DOI 10.1007/s10029-017-1668-x から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AB-073
   domain: AB
   subdomain: 鼠径部ヘルニア
@@ -2889,13 +3483,19 @@
     source_ref: SRC-158
     source: HerniaSurge Group. International guidelines for groin hernia management. Hernia 2018;22:1-165
     doi: 10.1007/s10029-017-1668-x
-    pmid: null
-    pmcid: null
+    pmid: '29330835'
+    pmcid: PMC5809582
     url: https://doi.org/10.1007/s10029-017-1668-x
     source_license: CC BY-NC 4.0
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc/4.0
+      notes: null
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-309 (id: Jlvnl78)；TBL-01-00-310 (id: Jlvnl8E)'
@@ -2904,7 +3504,7 @@
     created: '2026-10-18'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-18'
@@ -2913,6 +3513,15 @@
   - date: '2026-11-01'
     by: claude-code
     change: ブラッシュアップE：condition.region に「国際」を入れた（作り手の候補、確度高）。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 29330835 に設定（DOI 10.1007/s10029-017-1668-x から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC5809582 に設定（DOI 10.1007/s10029-017-1668-x から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AB-074
   domain: AB
   subdomain: 鼠径部ヘルニア
@@ -2927,13 +3536,19 @@
     source_ref: SRC-158
     source: HerniaSurge Group. International guidelines for groin hernia management. Hernia 2018;22:1-165
     doi: 10.1007/s10029-017-1668-x
-    pmid: null
-    pmcid: null
+    pmid: '29330835'
+    pmcid: PMC5809582
     url: https://doi.org/10.1007/s10029-017-1668-x
     source_license: CC BY-NC 4.0
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc/4.0
+      notes: null
   uncertainty: 数値はガイドラインが引用した研究による（二次資料経由）
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-309 (id: Jlvnl78)；TBL-01-00-310 (id: Jlvnl8E)'
@@ -2942,7 +3557,7 @@
     created: '2026-10-18'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-18'
@@ -2951,6 +3566,15 @@
   - date: '2026-11-01'
     by: claude-code
     change: ブラッシュアップE：condition.region に「国際」を入れた（作り手の候補、確度高）。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 29330835 に設定（DOI 10.1007/s10029-017-1668-x から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC5809582 に設定（DOI 10.1007/s10029-017-1668-x から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AB-075
   domain: AB
   subdomain: 腹膜炎・腹腔内感染症
@@ -2965,13 +3589,19 @@
     source_ref: SRC-157
     source: 'Sartelli M, Chichom-Mefire A, Labricciosa FM, et al. The management of intra-abdominal infections from a global perspective: 2017 WSES guidelines for management of intra-abdominal infections. World J Emerg Surg 2017;12:29'
     doi: 10.1186/s13017-017-0141-6
-    pmid: null
-    pmcid: null
+    pmid: '28702076'
+    pmcid: PMC5504840
     url: https://doi.org/10.1186/s13017-017-0141-6
     source_license: CC BY 4.0
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-308 (id: Jlvnl70)'
@@ -2980,7 +3610,7 @@
     created: '2026-10-18'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-18'
@@ -2992,6 +3622,15 @@
   - date: '2026-11-01'
     by: claude-code
     change: ブラッシュアップE：condition.region に「国際」を入れた（作り手の候補、確度高）。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 28702076 に設定（DOI 10.1186/s13017-017-0141-6 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC5504840 に設定（DOI 10.1186/s13017-017-0141-6 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AB-076
   domain: AB
   subdomain: 腹膜炎・腹腔内感染症
@@ -3006,13 +3645,19 @@
     source_ref: SRC-157
     source: 'Sartelli M, Chichom-Mefire A, Labricciosa FM, et al. The management of intra-abdominal infections from a global perspective: 2017 WSES guidelines for management of intra-abdominal infections. World J Emerg Surg 2017;12:29'
     doi: 10.1186/s13017-017-0141-6
-    pmid: null
-    pmcid: null
+    pmid: '28702076'
+    pmcid: PMC5504840
     url: https://doi.org/10.1186/s13017-017-0141-6
     source_license: CC BY 4.0
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-308 (id: Jlvnl70)'
@@ -3021,7 +3666,7 @@
     created: '2026-10-18'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-18'
@@ -3036,6 +3681,15 @@
   - date: '2026-11-01'
     by: claude-code
     change: ブラッシュアップE：condition.region に「国際」を入れた（作り手の候補、確度高）。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 28702076 に設定（DOI 10.1186/s13017-017-0141-6 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC5504840 に設定（DOI 10.1186/s13017-017-0141-6 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AB-077
   domain: AB
   subdomain: 腹膜炎・腹腔内感染症
@@ -3050,13 +3704,19 @@
     source_ref: SRC-157
     source: 'Sartelli M, Chichom-Mefire A, Labricciosa FM, et al. The management of intra-abdominal infections from a global perspective: 2017 WSES guidelines for management of intra-abdominal infections. World J Emerg Surg 2017;12:29'
     doi: 10.1186/s13017-017-0141-6
-    pmid: null
-    pmcid: null
+    pmid: '28702076'
+    pmcid: PMC5504840
     url: https://doi.org/10.1186/s13017-017-0141-6
     source_license: CC BY 4.0
     legal_basis: B
     source_class: OPEN
     corroboration: 急性腹症診療GL2025 CQ13（抗菌薬をできるだけ早く）
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 死亡率はガイドラインが引用した研究による（二次資料経由）
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-308 (id: Jlvnl70)'
@@ -3065,7 +3725,7 @@
     created: '2026-10-18'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-18'
@@ -3077,6 +3737,15 @@
   - date: '2026-11-01'
     by: claude-code
     change: ブラッシュアップE：condition.region に「国際」を入れた（作り手の候補、確度高）。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 28702076 に設定（DOI 10.1186/s13017-017-0141-6 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC5504840 に設定（DOI 10.1186/s13017-017-0141-6 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AB-078
   domain: AB
   subdomain: 急性腸間膜虚血
@@ -3091,13 +3760,19 @@
     source_ref: SRC-159
     source: 'Bala M, Catena F, Kashuk J, et al. Acute mesenteric ischemia: updated guidelines of the World Society of Emergency Surgery. World J Emerg Surg 2022;17:54'
     doi: 10.1186/s13017-022-00443-x
-    pmid: null
-    pmcid: null
+    pmid: '36261857'
+    pmcid: PMC9580452
     url: https://doi.org/10.1186/s13017-022-00443-x
     source_license: CC BY 4.0
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0
+      notes: null
   uncertainty: NOMI の割合は本文で約20%と25%の2通りに書かれている。数値はガイドラインが引用した研究による（二次資料経由）
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-02-07-017 (id: JlAKpkM)'
@@ -3106,7 +3781,7 @@
     created: '2026-10-18'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-18'
@@ -3121,6 +3796,15 @@
   - date: '2026-11-01'
     by: claude-code
     change: ブラッシュアップE：condition.region に「国際」を入れた（作り手の候補、確度中）。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 36261857 に設定（DOI 10.1186/s13017-022-00443-x から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC9580452 に設定（DOI 10.1186/s13017-022-00443-x から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AB-079
   domain: AB
   subdomain: 急性腸間膜虚血
@@ -3135,13 +3819,19 @@
     source_ref: SRC-159
     source: 'Bala M, Catena F, Kashuk J, et al. Acute mesenteric ischemia: updated guidelines of the World Society of Emergency Surgery. World J Emerg Surg 2022;17:54'
     doi: 10.1186/s13017-022-00443-x
-    pmid: null
-    pmcid: null
+    pmid: '36261857'
+    pmcid: PMC9580452
     url: https://doi.org/10.1186/s13017-022-00443-x
     source_license: CC BY 4.0
     legal_basis: B
     source_class: OPEN
     corroboration: 急性腹症診療GL2025 CQ3（血液ガスだけでは腸管虚血を診断できない）と一致
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0
+      notes: null
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-02-07-017 (id: JlAKpkM)'
@@ -3150,7 +3840,7 @@
     created: '2026-10-18'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-18'
@@ -3162,6 +3852,15 @@
   - date: '2026-11-01'
     by: claude-code
     change: ブラッシュアップE：condition.region に「国際」を入れた（作り手の候補、確度中）。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 36261857 に設定（DOI 10.1186/s13017-022-00443-x から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC9580452 に設定（DOI 10.1186/s13017-022-00443-x から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AB-080
   domain: AB
   subdomain: 急性腸間膜虚血
@@ -3176,13 +3875,19 @@
     source_ref: SRC-159
     source: 'Bala M, Catena F, Kashuk J, et al. Acute mesenteric ischemia: updated guidelines of the World Society of Emergency Surgery. World J Emerg Surg 2022;17:54'
     doi: 10.1186/s13017-022-00443-x
-    pmid: null
-    pmcid: null
+    pmid: '36261857'
+    pmcid: PMC9580452
     url: https://doi.org/10.1186/s13017-022-00443-x
     source_license: CC BY 4.0
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0
+      notes: null
   uncertainty: 死亡率の倍増はガイドラインの記述による
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-02-07-017 (id: JlAKpkM)；TBL-02-07-029 (id: JlAKplA)'
@@ -3191,7 +3896,7 @@
     created: '2026-10-18'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-18'
@@ -3203,6 +3908,15 @@
   - date: '2026-11-01'
     by: claude-code
     change: ブラッシュアップE：condition.region に「国際」を入れた（作り手の候補、確度中）。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 36261857 に設定（DOI 10.1186/s13017-022-00443-x から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC9580452 に設定（DOI 10.1186/s13017-022-00443-x から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AB-081
   domain: AB
   subdomain: 急性腸間膜虚血
@@ -3217,13 +3931,19 @@
     source_ref: SRC-159
     source: 'Bala M, Catena F, Kashuk J, et al. Acute mesenteric ischemia: updated guidelines of the World Society of Emergency Surgery. World J Emerg Surg 2022;17:54'
     doi: 10.1186/s13017-022-00443-x
-    pmid: null
-    pmcid: null
+    pmid: '36261857'
+    pmcid: PMC9580452
     url: https://doi.org/10.1186/s13017-022-00443-x
     source_license: CC BY 4.0
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0
+      notes: null
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-02-07-017 (id: JlAKpkM)'
@@ -3232,7 +3952,7 @@
     created: '2026-10-18'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-18'
@@ -3247,6 +3967,15 @@
   - date: '2026-11-01'
     by: claude-code
     change: ブラッシュアップE：condition.region に「国際」を入れた（作り手の候補、確度中）。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 36261857 に設定（DOI 10.1186/s13017-022-00443-x から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC9580452 に設定（DOI 10.1186/s13017-022-00443-x から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AB-082
   domain: AB
   subdomain: 腹腔内圧上昇と腹部コンパートメント症候群
@@ -3261,13 +3990,19 @@
     source_ref: SRC-160
     source: 'Kirkpatrick AW, Roberts DJ, De Waele J, et al. Intra-abdominal hypertension and the abdominal compartment syndrome: updated consensus definitions and clinical practice guidelines from the World Society of the Abdominal Compartment Syndrome. Intensive Care Med 2013;39:1190-1206'
     doi: 10.1007/s00134-013-2906-z
-    pmid: null
-    pmcid: null
+    pmid: '23673399'
+    pmcid: PMC3680657
     url: https://doi.org/10.1007/s00134-013-2906-z
     source_license: CC BY-NC（Creative Commons Attribution Noncommercial License）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc/2.5
+      notes: null
   uncertainty: null
   curriculum:
     core_curriculum: null
@@ -3276,7 +4011,7 @@
     created: '2026-10-18'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-18'
@@ -3285,6 +4020,15 @@
   - date: '2026-11-01'
     by: claude-code
     change: ブラッシュアップE：condition.region に「国際」を入れた（作り手の候補、確度中）。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 23673399 に設定（DOI 10.1007/s00134-013-2906-z から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC3680657 に設定（DOI 10.1007/s00134-013-2906-z から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AB-083
   domain: AB
   subdomain: 腹腔内圧上昇と腹部コンパートメント症候群
@@ -3299,13 +4043,19 @@
     source_ref: SRC-160
     source: 'Kirkpatrick AW, Roberts DJ, De Waele J, et al. Intra-abdominal hypertension and the abdominal compartment syndrome: updated consensus definitions and clinical practice guidelines from the World Society of the Abdominal Compartment Syndrome. Intensive Care Med 2013;39:1190-1206'
     doi: 10.1007/s00134-013-2906-z
-    pmid: null
-    pmcid: null
+    pmid: '23673399'
+    pmcid: PMC3680657
     url: https://doi.org/10.1007/s00134-013-2906-z
     source_license: CC BY-NC（Creative Commons Attribution Noncommercial License）
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc/2.5
+      notes: null
   uncertainty: null
   curriculum:
     core_curriculum: null
@@ -3314,7 +4064,7 @@
     created: '2026-10-18'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-18'
@@ -3323,6 +4073,15 @@
   - date: '2026-11-01'
     by: claude-code
     change: ブラッシュアップE：condition.region に「国際」を入れた（作り手の候補、確度中）。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 23673399 に設定（DOI 10.1007/s00134-013-2906-z から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC3680657 に設定（DOI 10.1007/s00134-013-2906-z から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AB-084
   domain: AB
   subdomain: 腹部外傷の基本
@@ -3337,13 +4096,19 @@
     source_ref: SRC-161
     source: 'Coccolini F, Montori G, Catena F, et al. Splenic trauma: WSES classification and guidelines for adult and pediatric patients. World J Emerg Surg 2017;12:40'
     doi: 10.1186/s13017-017-0151-4
-    pmid: null
-    pmcid: null
+    pmid: '28828034'
+    pmcid: PMC5562999
     url: https://doi.org/10.1186/s13017-017-0151-4
     source_license: CC BY 4.0
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: null
   curriculum:
     core_curriculum: null
@@ -3352,7 +4117,7 @@
     created: '2026-10-18'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-18'
@@ -3364,6 +4129,15 @@
   - date: '2026-11-01'
     by: claude-code
     change: ブラッシュアップE：condition.region に「国際」を入れた（作り手の候補、確度中）。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 28828034 に設定（DOI 10.1186/s13017-017-0151-4 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC5562999 に設定（DOI 10.1186/s13017-017-0151-4 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AB-085
   domain: AB
   subdomain: 腹部外傷の基本
@@ -3378,13 +4152,19 @@
     source_ref: SRC-161
     source: 'Coccolini F, Montori G, Catena F, et al. Splenic trauma: WSES classification and guidelines for adult and pediatric patients. World J Emerg Surg 2017;12:40'
     doi: 10.1186/s13017-017-0151-4
-    pmid: null
-    pmcid: null
+    pmid: '28828034'
+    pmcid: PMC5562999
     url: https://doi.org/10.1186/s13017-017-0151-4
     source_license: CC BY 4.0
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: null
   curriculum:
     core_curriculum: null
@@ -3393,7 +4173,7 @@
     created: '2026-10-18'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-18'
@@ -3405,6 +4185,15 @@
   - date: '2026-11-01'
     by: claude-code
     change: ブラッシュアップE：condition.region に「国際」を入れた（作り手の候補、確度中）。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 28828034 に設定（DOI 10.1186/s13017-017-0151-4 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC5562999 に設定（DOI 10.1186/s13017-017-0151-4 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AB-086
   domain: AB
   subdomain: 腹部外傷の基本
@@ -3419,13 +4208,19 @@
     source_ref: SRC-161
     source: 'Coccolini F, Montori G, Catena F, et al. Splenic trauma: WSES classification and guidelines for adult and pediatric patients. World J Emerg Surg 2017;12:40'
     doi: 10.1186/s13017-017-0151-4
-    pmid: null
-    pmcid: null
+    pmid: '28828034'
+    pmcid: PMC5562999
     url: https://doi.org/10.1186/s13017-017-0151-4
     source_license: CC BY 4.0
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: null
   curriculum:
     core_curriculum: null
@@ -3434,7 +4229,7 @@
     created: '2026-10-18'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-18'
@@ -3446,6 +4241,15 @@
   - date: '2026-11-01'
     by: claude-code
     change: ブラッシュアップE：condition.region に「国際」を入れた（作り手の候補、確度中）。三原の承認による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 28828034 に設定（DOI 10.1186/s13017-017-0151-4 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC5562999 に設定（DOI 10.1186/s13017-017-0151-4 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AB-087
   domain: AB
   subdomain: 嵌頓・絞扼ヘルニアの緊急手術
@@ -3460,13 +4264,19 @@
     source_ref: SRC-162
     source: 'De Simone B, Birindelli A, Ansaloni L, et al. Emergency repair of complicated abdominal wall hernias: WSES guidelines. Hernia 2020;24:359-368（2017年改訂版 WSES GL の要約版）'
     doi: 10.1007/s10029-019-02021-8
-    pmid: null
+    pmid: '31407109'
     pmcid: null
     url: https://doi.org/10.1007/s10029-019-02021-8
     source_license: © Springer-Verlag France SAS, part of Springer Nature 2019（非CC）。ユーザー提供の刊行版PDFで確認
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（バッチ6、作り手の調査 2026-11-11）：Birindelli A, et al. 2017 update of the WSES guidelines for emergency repair of complicated abdominal wall hernias. World J Emerg Surg. 2017;12:37（DOI 10.1186/s13017-017-0149-y／PMID 28804507／PMCID PMC5545868）。嵌頓ヘルニア（還納できない状態で腸閉塞を伴うことがある）と絞扼ヘルニア（内容への血流が障害された状態）の定義、腹壁ヘルニアを鼠径部ヘルニア（鼠径・大腿）と腹側ヘルニア（臍・腹壁瘢痕など）に分ける分類が同ガイドライン本文に明記されており、主張全体の骨格は裏づけられる
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.springer.com/tdm
+      notes: null
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-309 (id: Jlvnl78)；TBL-01-00-310 (id: Jlvnl8E)'
@@ -3475,7 +4285,7 @@
     created: '2026-10-18'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-18'
@@ -3493,6 +4303,12 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（バッチ6、作り手の調査 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 31407109 に設定（DOI 10.1007/s10029-019-02021-8 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AB-088
   domain: AB
   subdomain: 嵌頓・絞扼ヘルニアの緊急手術
@@ -3507,13 +4323,19 @@
     source_ref: SRC-162
     source: 'De Simone B, Birindelli A, Ansaloni L, et al. Emergency repair of complicated abdominal wall hernias: WSES guidelines. Hernia 2020;24:359-368（2017年改訂版 WSES GL の要約版）'
     doi: 10.1007/s10029-019-02021-8
-    pmid: null
+    pmid: '31407109'
     pmcid: null
     url: https://doi.org/10.1007/s10029-019-02021-8
     source_license: © Springer-Verlag France SAS, part of Springer Nature 2019（非CC）。ユーザー提供の刊行版PDFで確認
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（バッチ6、作り手の調査 2026-11-11）：Birindelli A, et al. 2017 update of the WSES guidelines for emergency repair of complicated abdominal wall hernias. World J Emerg Surg. 2017;12:37（DOI 10.1186/s13017-017-0149-y／PMID 28804507／PMCID PMC5545868）。腸管絞扼が疑われれば直ちに緊急手術（グレード1C）、SIRS・造影CT所見・乳酸・CPK・Dダイマーが腸管絞扼の予測に役立つ（1C）という推奨文とグレードが同ガイドラインの推奨表に明記されており、一致する 臨床所見だけでは嵌頓から絞扼への進行を見つけるには不十分という点は、絞扼ヘルニアの診断の難しさとして本文の記述と方向は一致するが、同一の文言ではない
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.springer.com/tdm
+      notes: null
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-309 (id: Jlvnl78)；TBL-01-00-310 (id: Jlvnl8E)'
@@ -3522,7 +4344,7 @@
     created: '2026-10-18'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-18'
@@ -3540,6 +4362,12 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（バッチ6、作り手の調査 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 31407109 に設定（DOI 10.1007/s10029-019-02021-8 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AB-089
   domain: AB
   subdomain: 嵌頓・絞扼ヘルニアの緊急手術
@@ -3554,13 +4382,19 @@
     source_ref: SRC-162
     source: 'De Simone B, Birindelli A, Ansaloni L, et al. Emergency repair of complicated abdominal wall hernias: WSES guidelines. Hernia 2020;24:359-368（2017年改訂版 WSES GL の要約版）'
     doi: 10.1007/s10029-019-02021-8
-    pmid: null
+    pmid: '31407109'
     pmcid: null
     url: https://doi.org/10.1007/s10029-019-02021-8
     source_license: © Springer-Verlag France SAS, part of Springer Nature 2019（非CC）。ユーザー提供の刊行版PDFで確認
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（バッチ6、作り手の調査 2026-11-11）：Birindelli A, et al. 2017 update of the WSES guidelines for emergency repair of complicated abdominal wall hernias. World J Emerg Surg. 2017;12:37（DOI 10.1186/s13017-017-0149-y／PMID 28804507／PMCID PMC5545868）。自然に還納した絞扼性鼠径部ヘルニアで腸管の生存性確認に診断的腹腔鏡が役立つ（2B）、絞扼がなく腸切除が疑われない嵌頓ヘルニアは腹腔鏡で修復してよい（2C）という推奨が同ガイドラインに明記されている 腸切除が疑われる場合に開腹の腹膜前到達法がよいとする細部は、推奨表の確認範囲では特定できなかった
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.springer.com/tdm
+      notes: null
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-309 (id: Jlvnl78)；TBL-01-00-310 (id: Jlvnl8E)'
@@ -3569,7 +4403,7 @@
     created: '2026-10-18'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-18'
@@ -3584,6 +4418,12 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（バッチ6、作り手の調査 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 31407109 に設定（DOI 10.1007/s10029-019-02021-8 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AB-090
   domain: AB
   subdomain: 嵌頓・絞扼ヘルニアの緊急手術
@@ -3598,13 +4438,19 @@
     source_ref: SRC-162
     source: 'De Simone B, Birindelli A, Ansaloni L, et al. Emergency repair of complicated abdominal wall hernias: WSES guidelines. Hernia 2020;24:359-368（2017年改訂版 WSES GL の要約版）'
     doi: 10.1007/s10029-019-02021-8
-    pmid: null
+    pmid: '31407109'
     pmcid: null
     url: https://doi.org/10.1007/s10029-019-02021-8
     source_license: © Springer-Verlag France SAS, part of Springer Nature 2019（非CC）。ユーザー提供の刊行版PDFで確認
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（バッチ6、作り手の調査 2026-11-11）：Birindelli A, et al. 2017 update of the WSES guidelines for emergency repair of complicated abdominal wall hernias. World J Emerg Surg. 2017;12:37（DOI 10.1186/s13017-017-0149-y／PMID 28804507／PMCID PMC5545868）。汚染のない術野（CDC創分類I）で絞扼・腸切除を伴わない嵌頓ヘルニアに合成メッシュ修復を推奨（1A）、腸内容の大量漏出がなければ創分類IIでも合成メッシュで修復でき30日以内の創合併症を増やさず再発を減らせる（1A）という推奨文が同ガイドラインに明記されており、一致する
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.springer.com/tdm
+      notes: null
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-309 (id: Jlvnl78)；TBL-01-00-310 (id: Jlvnl8E)'
@@ -3613,7 +4459,7 @@
     created: '2026-10-18'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-18'
@@ -3628,6 +4474,12 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（バッチ6、作り手の調査 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 31407109 に設定（DOI 10.1007/s10029-019-02021-8 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AB-091
   domain: AB
   subdomain: 嵌頓・絞扼ヘルニアの緊急手術
@@ -3642,13 +4494,19 @@
     source_ref: SRC-162
     source: 'De Simone B, Birindelli A, Ansaloni L, et al. Emergency repair of complicated abdominal wall hernias: WSES guidelines. Hernia 2020;24:359-368（2017年改訂版 WSES GL の要約版）'
     doi: 10.1007/s10029-019-02021-8
-    pmid: null
+    pmid: '31407109'
     pmcid: null
     url: https://doi.org/10.1007/s10029-019-02021-8
     source_license: © Springer-Verlag France SAS, part of Springer Nature 2019（非CC）。ユーザー提供の刊行版PDFで確認
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（バッチ6、作り手の調査 2026-11-11）：Birindelli A, et al. 2017 update of the WSES guidelines for emergency repair of complicated abdominal wall hernias. World J Emerg Surg. 2017;12:37（DOI 10.1186/s13017-017-0149-y／PMID 28804507／PMCID PMC5545868）。腸管壊死・大量漏出（創分類III）や腸穿孔による腹膜炎（IV）では、欠損が3 cm未満なら直接縫合（一次修復）を推奨（2C）、直接縫合ができなければ生体由来メッシュ、入手できなければ吸収性メッシュか創開放・後日修復、という推奨の流れが同ガイドラインに明記されている 循環が安定している場合という条件づけの細部は推奨表の文言と完全には一致しない
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.springer.com/tdm
+      notes: null
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-309 (id: Jlvnl78)；TBL-01-00-308 (id: Jlvnl70)'
@@ -3657,7 +4515,7 @@
     created: '2026-10-18'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-18'
@@ -3672,6 +4530,12 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（バッチ6、作り手の調査 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 31407109 に設定（DOI 10.1007/s10029-019-02021-8 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AB-092
   domain: AB
   subdomain: 嵌頓・絞扼ヘルニアの緊急手術
@@ -3686,13 +4550,19 @@
     source_ref: SRC-162
     source: 'De Simone B, Birindelli A, Ansaloni L, et al. Emergency repair of complicated abdominal wall hernias: WSES guidelines. Hernia 2020;24:359-368（2017年改訂版 WSES GL の要約版）'
     doi: 10.1007/s10029-019-02021-8
-    pmid: null
+    pmid: '31407109'
     pmcid: null
     url: https://doi.org/10.1007/s10029-019-02021-8
     source_license: © Springer-Verlag France SAS, part of Springer Nature 2019（非CC）。ユーザー提供の刊行版PDFで確認
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 腹部コンパートメント症候群の定義は WSACS 2013（SRC-160）。自由に使える資料による裏づけ（バッチ6、作り手の調査 2026-11-11）：Birindelli A, et al. 2017 update of the WSES guidelines for emergency repair of complicated abdominal wall hernias. World J Emerg Surg. 2017;12:37（DOI 10.1186/s13017-017-0149-y／PMID 28804507／PMCID PMC5545868）。重症敗血症・敗血症性ショックで循環が不安定な患者では腹部コンパートメント症候群を防ぐため開腹管理を推奨し術中に腹腔内圧を測ってもよい（2C）という推奨が同ガイドラインに明記されている 安定後の早期閉腹を目指す手順（筋膜を閉じられなければ皮膚のみ閉じて後日合成メッシュで修復、1C）の細部は本文の範囲で、推奨表の確認できた範囲では文言を特定できなかった
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.springer.com/tdm
+      notes: null
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-309 (id: Jlvnl78)；TBL-01-00-308 (id: Jlvnl70)'
@@ -3701,7 +4571,7 @@
     created: '2026-10-18'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-18'
@@ -3716,6 +4586,12 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（バッチ6、作り手の調査 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 31407109 に設定（DOI 10.1007/s10029-019-02021-8 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AB-093
   domain: AB
   subdomain: 嵌頓・絞扼ヘルニアの緊急手術
@@ -3730,13 +4606,19 @@
     source_ref: SRC-162
     source: 'De Simone B, Birindelli A, Ansaloni L, et al. Emergency repair of complicated abdominal wall hernias: WSES guidelines. Hernia 2020;24:359-368（2017年改訂版 WSES GL の要約版）'
     doi: 10.1007/s10029-019-02021-8
-    pmid: null
+    pmid: '31407109'
     pmcid: null
     url: https://doi.org/10.1007/s10029-019-02021-8
     source_license: © Springer-Verlag France SAS, part of Springer Nature 2019（非CC）。ユーザー提供の刊行版PDFで確認
     legal_basis: B
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（バッチ6、作り手の調査 2026-11-11）：Birindelli A, et al. 2017 update of the WSES guidelines for emergency repair of complicated abdominal wall hernias. World J Emerg Surg. 2017;12:37（DOI 10.1186/s13017-017-0149-y／PMID 28804507／PMCID PMC5545868）。抗菌薬は創分類Iでは短期間の予防投与（2C）、絞扼・腸切除を伴うII・IIIでは48時間の予防投与（2C）、腹膜炎（IV）では治療として投与という推奨が同ガイドラインの推奨表に明記されており、一致する。腸の壊死がない鼠径ヘルニアの緊急手術で局所麻酔が選択肢になる点も本文が扱う 局所麻酔のグレード（1C）と「術後合併症が少ない」という効果の細部は推奨表の確認範囲では特定できなかった
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.springer.com/tdm
+      notes: null
   uncertainty: null
   curriculum:
     core_curriculum: 'PS-02-08-05 (id: JkxnuRY)；TBL-01-00-309 (id: Jlvnl78)；TBL-01-00-310 (id: Jlvnl8E)'
@@ -3745,7 +4627,7 @@
     created: '2026-10-18'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-18'
@@ -3760,6 +4642,12 @@
   - date: '2026-11-11'
     by: claude-code
     change: corroboration に自由に使える資料による裏づけを追記した（バッチ6、作り手の調査 2026-11-11）。三原の承認（2026-11-11）による
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 31407109 に設定（DOI 10.1007/s10029-019-02021-8 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AB-094
   domain: AB
   subdomain: 腹壁瘢痕ヘルニア
@@ -3781,6 +4669,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 数値は EHS ガイドライン2023 が引用するメタ解析の値で、ガイドライン本文で確認した。発生率は切開部位や追跡期間により幅がある。国内に専用ガイドラインはない。
   curriculum:
     kokushi: 医学各論 Ⅵ-9-A-⑤（腹壁瘢痕ヘルニア、b）
@@ -3789,12 +4683,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/58_supp_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AB-095
   domain: AB
   subdomain: 腹壁瘢痕ヘルニア
@@ -3816,6 +4713,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 筋膜閉鎖の推奨は EHS ガイドライン2023 の強い推奨（エビデンスの確実性は低い）に基づき、本文で確認した範囲の記述である。
   curriculum:
     kokushi: 医学各論 Ⅵ-9-A-⑤（腹壁瘢痕ヘルニア、b）
@@ -3824,12 +4727,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/58_supp_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AB-096
   domain: AB
   subdomain: 横隔膜下・Douglas窩膿瘍
@@ -3851,6 +4757,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: WSES 腹腔内感染症ガイドライン2017 の範囲の記述。腹膜炎の総論は既存カードと重ならないよう、局在性膿瘍の発生部位とドレナージの適応に絞った。マスターの SRC-157 は PMID・PMCID が null 登録のため、カード側には PubMed で確認した値を記入した（マスター補完を申し送り）。
   curriculum:
     kokushi: 医学各論 Ⅵ-9-B-②（横隔膜下・Douglas窩膿瘍、c）
@@ -3859,12 +4771,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/58_supp_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AB-097
   domain: AB
   subdomain: 癌性腹膜炎
@@ -3886,6 +4801,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（バッチ6、作り手の調査 2026-11-11）：Peritoneal Metastases: Evolution from a Dark Horizon to an Encouraging Present and a Promising Future. J Clin Med. 2023;12(24):7536（CC BY 総説）（DOI 10.3390/jcm12247536／PMID 38137604／PMCID PMC10743464）。腹膜転移（播種）が消化器癌・卵巣癌などから腹腔内に広がる病態であること、予後が不良とされてきたことは同総説が扱い、M1c という分類が予後の悪さを理由に設けられた経緯も述べる 悪性腹水・腸閉塞・疼痛という症状の列挙は同総説の確認範囲では特定できなかった。候補は二次資料（総説）のため裏づけ用途に限る'
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
   uncertainty: 「癌性腹膜炎」は腹膜播種とほぼ同義に用いられる用語である。書籍のため DOI・PMID はない。卵巣癌の進行期分類そのものは本カードの範囲外とした。主張はガイドラインの総論部分（定義・症状・予後の概略）で確認した範囲に限る。
   curriculum:
     kokushi: 医学各論 Ⅵ-9-C-①（癌性腹膜炎、a）
@@ -3924,6 +4845,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0
+      notes: null
   uncertainty: 定義と数値は『腹膜播種診療ガイドライン 2021年版』の悪性腹水セクション要約（Int J Clin Oncol 2022）の本文で確認した。CART は KM-CART による改良が行われているが、実施できる施設は限られる。
   curriculum:
     kokushi: 医学各論 Ⅵ-9-C-①（癌性腹膜炎、a）
@@ -3932,12 +4859,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/58_supp_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AB-099
   domain: AB
   subdomain: 癌性腹膜炎
@@ -3959,6 +4889,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 腹腔内化学療法は日本では保険適用外の研究段階の治療である。パクリタキセル自体は胃癌などに国内承認があるが、腹腔内投与は承認された用法ではない。主要評価項目では優越性が示されず、腹水量の不均衡を調整した感度分析でのみ有益性が示唆された。
   curriculum:
     kokushi: 医学各論 Ⅵ-9-C-①（癌性腹膜炎、a）
@@ -3967,12 +4903,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/58_supp_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AB-100
   domain: AB
   subdomain: 腹膜中皮腫
@@ -3994,6 +4933,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: PSOGI/EURACAN ガイドライン（Eur J Surg Oncol 2021）の範囲の記述。胸膜中皮腫とは別の疾患として作成した。
   curriculum:
     kokushi: 医学各論 Ⅵ-9-C-②（腹膜中皮腫、c）
@@ -4002,12 +4947,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/58_supp_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AB-101
   domain: AB
   subdomain: 腹膜中皮腫
@@ -4029,6 +4977,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: HIPEC は日本では保険適用外であり、実施は一部の施設における研究レベルの治療にとどまる。ペメトレキセドの国内承認は悪性胸膜中皮腫と非小細胞肺癌であり、腹膜中皮腫への使用は適応外（保険適用外）である。
   curriculum:
     kokushi: 医学各論 Ⅵ-9-C-②（腹膜中皮腫、c）
@@ -4037,12 +4991,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/58_supp_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AB-102
   domain: AB
   subdomain: 腹膜偽粘液腫
@@ -4064,6 +5021,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: PSOGI/EURACAN ガイドライン（Govaerts ら、Eur J Surg Oncol 2021）の範囲の記述。HIPEC は日本では保険適用外であり、実施は専門施設に限られる。癌性腹膜炎（腹膜播種）とは生物学的に別の疾患として扱う。
   curriculum:
     kokushi: 医学各論 Ⅵ-9-C-③（腹膜偽粘液腫、c）
@@ -4072,12 +5035,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/58_supp_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AB-103
   domain: AB
   subdomain: 後腹膜腫瘍
@@ -4099,6 +5065,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://www.elsevier.com/open-access/userlicense/1.0/
+      notes: null
   uncertainty: ESMO-EURACAN-GENTURIS ガイドライン（Ann Oncol 2021）の後腹膜肉腫に関する範囲の記述。
   curriculum:
     kokushi: 医学各論 Ⅵ-9-C-④（後腹膜腫瘍、c）
@@ -4107,12 +5079,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/58_supp_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AB-104
   domain: AB
   subdomain: 腸管軸捻転症
@@ -4134,6 +5109,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: ASCRS ガイドライン2021 の大腸軸捻転に関する範囲の記述。同ガイドラインは急性大腸偽性閉塞（ACPO）も対象とするが、本カードでは軸捻転の部分のみを用いた。腸閉塞の総論は既存カードと重ならないよう、軸捻転に特化した。
   curriculum:
     kokushi: 医学各論 Ⅵ-10-A-②（腸管軸捻転症、a）
@@ -4142,12 +5123,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/58_supp_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AB-105
   domain: AB
   subdomain: 腸管軸捻転症
@@ -4169,6 +5153,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0
+      notes: null
   uncertainty: WSES コンセンサスガイドライン2023 の推奨4（内視鏡的減圧の第一選択）と推奨6（減圧後の切除提案）に基づく。いずれも強い推奨だがエビデンスの質は低い。国内に軸捻転症専用のガイドラインはない。
   curriculum:
     kokushi: 医学各論 Ⅵ-10-A-②（腸管軸捻転症、a）
@@ -4177,12 +5167,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/58_supp_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AB-106
   domain: AB
   subdomain: 腸管軸捻転症
@@ -4204,6 +5197,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
   uncertainty: ASGE ガイドライン2020 の盲腸軸捻転に関する範囲の記述。同ガイドラインは急性大腸偽性閉塞（ACPO）も対象とするが、本カードでは軸捻転の部分のみを用いた。
   curriculum:
     kokushi: 医学各論 Ⅵ-10-A-②（腸管軸捻転症、a）
@@ -4212,12 +5211,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/58_supp_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AB-107
   domain: AB
   subdomain: 消化管損傷
@@ -4239,6 +5241,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0
+      notes: null
   uncertainty: WSES 腸管損傷ガイドライン2022 の範囲の記述で、頻度は同ガイドライン本文で確認した。外傷初期診療の総論は作り直さず、管腔臓器損傷の評価に絞った。
   curriculum:
     kokushi: 医学各論 Ⅵ-11-B-①（消化管損傷、a）
@@ -4247,12 +5255,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/58_supp_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AB-108
   domain: AB
   subdomain: 消化管損傷
@@ -4274,6 +5285,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0
+      notes: null
   uncertainty: WSES 腸管損傷ガイドライン2022 の範囲の記述。臓器別の治療方針に絞り、外傷初期診療の総論とは重ならないようにした。
   curriculum:
     kokushi: 医学各論 Ⅵ-11-B-①（消化管損傷、a）
@@ -4282,12 +5299,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/58_supp_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AB-109
   domain: AB
   subdomain: 肝損傷
@@ -4303,12 +5323,18 @@
     source: 'Coccolini F, Coimbra R, Ordonez C, et al. Liver trauma: WSES 2020 guidelines. World J Emerg Surg. 2020;15:24.'
     doi: 10.1186/s13017-020-00302-7
     pmid: '32228707'
-    pmcid: null
+    pmcid: PMC7106618
     url: https://doi.org/10.1186/s13017-020-00302-7
     source_license: CC BY 4.0（ジャーナルの OA ライセンス）
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: WSES 肝外傷ガイドライン2020 の範囲の記述。日本の実臨床では日本外傷学会の肝損傷分類も併用される。
   curriculum:
     kokushi: 医学各論 Ⅵ-11-B-②（肝損傷、a）
@@ -4317,12 +5343,18 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/58_supp_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC7106618 に設定（DOI 10.1186/s13017-020-00302-7 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AB-110
   domain: AB
   subdomain: 肝損傷
@@ -4338,12 +5370,18 @@
     source: 'Coccolini F, Coimbra R, Ordonez C, et al. Liver trauma: WSES 2020 guidelines. World J Emerg Surg. 2020;15:24.'
     doi: 10.1186/s13017-020-00302-7
     pmid: '32228707'
-    pmcid: null
+    pmcid: PMC7106618
     url: https://doi.org/10.1186/s13017-020-00302-7
     source_license: CC BY 4.0（ジャーナルの OA ライセンス）
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: WSES 肝外傷ガイドライン2020 の範囲の記述。脾損傷の非手術的管理の既存カードとは、胆汁漏など肝特異的な観点で区別した。
   curriculum:
     kokushi: 医学各論 Ⅵ-11-B-②（肝損傷、a）
@@ -4352,12 +5390,18 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/58_supp_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC7106618 に設定（DOI 10.1186/s13017-020-00302-7 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AB-111
   domain: AB
   subdomain: 胆道損傷
@@ -4379,6 +5423,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: WSES-AAST ガイドライン2019（十二指腸・膵・肝外胆道外傷）の胆道損傷に関する範囲の記述。膵損傷の2件と同一出典を用い、臓器ごとにカードを分けた。
   curriculum:
     kokushi: 医学各論 Ⅵ-11-B-③（胆道損傷、b）
@@ -4387,12 +5437,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/58_supp_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AB-112
   domain: AB
   subdomain: 胆道損傷
@@ -4408,12 +5461,18 @@
     source: de'Angelis N, Catena F, Sapienza P, et al. 2020 WSES guidelines for the detection and management of bile duct injury during cholecystectomy. World J Emerg Surg. 2021;16:30.
     doi: 10.1186/s13017-021-00369-w
     pmid: '34112197'
-    pmcid: null
+    pmcid: PMC8190978
     url: https://doi.org/10.1186/s13017-021-00369-w
     source_license: CC BY 4.0（ジャーナルの OA ライセンス）
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0
+      notes: null
   uncertainty: WSES ガイドライン（胆嚢摘出術中の胆管損傷の検出と管理、2021）の範囲の記述。外傷性損傷のカードと分けて、臨床的に頻度の高い医原性損傷を扱った。
   curriculum:
     kokushi: 医学各論 Ⅵ-11-B-③（胆道損傷、b）
@@ -4422,12 +5481,18 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/58_supp_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC8190978 に設定（DOI 10.1186/s13017-021-00369-w から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AB-113
   domain: AB
   subdomain: 膵損傷
@@ -4449,6 +5514,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: WSES-AAST ガイドライン2019 の膵損傷に関する範囲の記述。
   curriculum:
     kokushi: 医学各論 Ⅵ-11-B-④（膵損傷、b）
@@ -4457,12 +5528,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/58_supp_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AB-114
   domain: AB
   subdomain: 膵損傷
@@ -4484,6 +5558,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: WSES-AAST ガイドライン2019 の膵損傷に関する範囲の記述。
   curriculum:
     kokushi: 医学各論 Ⅵ-11-B-④（膵損傷、b）
@@ -4492,12 +5572,15 @@
     created: '2026-10-31'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-10-31'
     by: claude-code
     change: 取り込み：raw/58_supp_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AB-115
   domain: AB
   subdomain: 横隔膜損傷
@@ -4519,6 +5602,12 @@
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by-nc-nd/4.0
+      notes: null
   uncertainty: WSES-AAST 胸部外傷ガイドライン2025 の横隔膜損傷セクションの範囲の記述。左胸腹部の刺創では診断的腹腔鏡が優先される場合がある。先天性横隔膜ヘルニアとは別の外傷性損傷である。
   curriculum:
     kokushi: 医学各論 Ⅵ-11-B-⑥（横隔膜損傷、c）
@@ -4554,6 +5643,12 @@
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.springer.com/tdm
+      notes: null
   uncertainty: TARPSWG コンセンサス（Ann Surg Oncol 2021）の範囲の記述で、海外の専門施設の体制を前提とする。鑑別にはリンパ腫が含まれ、生検でリンパ腫と判明した場合は化学療法が治療の主体となる。疾患像と診断は AB-115 が担当する。
   curriculum:
     kokushi: 医学各論 Ⅵ-9-C-④（後腹膜腫瘍、c）
@@ -4562,12 +5657,15 @@
     created: '2026-11-01'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-01'
     by: claude-code
     change: 取り込み：raw/61_brushup.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AB-117
   domain: AB
   subdomain: 消化管穿孔
@@ -4582,13 +5680,19 @@
     source_ref: SRC-157
     source: 'Sartelli M, Chichom-Mefire A, Labricciosa FM, et al. The management of intra-abdominal infections from a global perspective: 2017 WSES guidelines for management of intra-abdominal infections. World J Emerg Surg 2017;12:29'
     doi: 10.1186/s13017-017-0141-6
-    pmid: null
-    pmcid: null
+    pmid: '28702076'
+    pmcid: PMC5504840
     url: https://doi.org/10.1186/s13017-017-0141-6
     source_license: CC BY 4.0
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
   uncertainty: 出典は既存登録SRC-157（WSES腹腔内感染症ガイドライン2017、AB-075・076の出典）の再利用で、書誌と識別子はAB-076の登録にそろえた。依頼表の側面のうち画像所見としての腹腔内遊離ガスは、本ガイドラインに遊離ガス自体の記載が確認できなかったため主張に含めず、CTの位置づけまでにとどめた。感染源の割合はガイドライン本文中のWISS研究（4,553例）の表から読み取った数値である。抗菌薬は薬効群としての言及で、個別の薬剤名は含めていない。
   curriculum:
     kokushi: 医学各論 Ⅵ-10-E-①（消化管穿孔、a）
@@ -4597,12 +5701,21 @@
     created: '2026-11-01'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-01'
     by: claude-code
     change: 取り込み：raw/67_brushup_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 28702076 に設定（DOI 10.1186/s13017-017-0141-6 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC5504840 に設定（DOI 10.1186/s13017-017-0141-6 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AB-118
   domain: AB
   subdomain: 腹部外傷
@@ -4618,12 +5731,18 @@
     source: 'Coccolini F, Coimbra R, Ordonez C, et al. Liver trauma: WSES 2020 guidelines. World J Emerg Surg. 2020;15:24.'
     doi: 10.1186/s13017-020-00302-7
     pmid: '32228707'
-    pmcid: null
+    pmcid: PMC7106618
     url: https://doi.org/10.1186/s13017-020-00302-7
     source_license: CC BY 4.0（ジャーナルの OA ライセンス）
     legal_basis: B
     source_class: OPEN
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by/4.0/
+      notes: null
   uncertainty: 出典は既存登録SRC-4245（WSES肝損傷ガイドライン2020、AB-109の出典）の再利用で、肝損傷に限らない総論的なステートメント（循環動態による方針決定、NOMと手術的管理の適応、ダメージコントロールの考え方）の範囲で用いた。腹膜炎所見そのものを開腹の適応として明示した文は本ガイドラインにはないため、NOMの条件はガイドラインの文言どおり「手術を要する他の腹腔内損傷がないこと」とした（腹膜炎をNOMの禁忌として明示するのは脾損傷ガイドラインSRC-161の記載であり、初期評価のAB-084側の範囲）。ダメージコントロール手術の細部（パッキング、一時的閉腹）は本文の手術管理の節に基づく。
   curriculum:
     kokushi: 医学各論 Ⅵ-11-A-①（腹部外傷、a）
@@ -4632,12 +5751,18 @@
     created: '2026-11-01'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-01'
     by: claude-code
     change: 取り込み：raw/67_brushup_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC7106618 に設定（DOI 10.1186/s13017-020-00302-7 から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
 - id: AB-119
   domain: AB
   subdomain: 大腿ヘルニア
@@ -4652,13 +5777,19 @@
     source_ref: SRC-158
     source: HerniaSurge Group. International guidelines for groin hernia management. Hernia 2018;22:1-165
     doi: 10.1007/s10029-017-1668-x
-    pmid: null
-    pmcid: null
+    pmid: '29330835'
+    pmcid: PMC5809582
     url: https://doi.org/10.1007/s10029-017-1668-x
     source_license: CC BY-NC 4.0
     legal_basis: B
     source_class: RESTRICTED
     corroboration: null
+    id_check:
+      checked_at: '2026-12-18'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://creativecommons.org/licenses/by-nc/4.0
+      notes: null
   uncertainty: 出典は既存登録SRC-158（HerniaSurge国際ガイドライン2018、AB-069・073の出典）の再利用で、第17章（大腿ヘルニア）と全体要約に基づき、書誌と識別子は既存登録にそろえた。依頼表の側面のうち大腿輪の境界（前方の鼠径靱帯、内側の裂孔靱帯、後方の恥骨筋膜・クーパー靱帯、外側の大腿静脈）などの解剖の細部は、本ガイドラインに記載が確認できなかったため主張に含めず、大腿管を介する脱出という定義の範囲にとどめた。2〜4%は修復術に占める割合であり、真の発生頻度はこれより低いとガイドラインは述べている。
   curriculum:
     kokushi: 医学各論 Ⅵ-9-A-③（大腿ヘルニア、a）
@@ -4667,9 +5798,18 @@
     created: '2026-11-01'
     verifier: null
     verified_at: null
-    status: draft
+    status: verified_sources
     superseded_by: null
   history:
   - date: '2026-11-01'
     by: claude-code
     change: 取り込み：raw/67_brushup_a.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmid を 29330835 に設定（DOI 10.1007/s10029-017-1668-x から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: pmcid を PMC5809582 に設定（DOI 10.1007/s10029-017-1668-x から API で一意に確定）
+  - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
