@@ -202,3 +202,4 @@
 - 2026-12-16: 動画補強カード追補 ME-138（TBL、Xie 2025、SRC-9307。仮出典 SRC-9111 から振り直し）を登録。最後の一文（事前テストの読み方）が原著の解釈と異なるため proposals/ME138_pretest_sentence_20261216.md で判断を求めた
 - 2026-12-17: ME_024 補強（ME-139 WHO A78/34、ME-140 Eloranta 2026）の納品文書を受領。カードの YAML が含まれていないため取り込み待ち。出典は照合済み（WHO A78/34 第68項で約20%・essentials course 開発中・カリキュラムガイド改訂中を確認、Eloranta は CC BY）。登録時は SRC-9112・9113 を SRC-9308・9309 に振り直す
 - 2026-12-18: 全領域に Phase 3（verify_ids.py）を実行し、3,025件を verified_sources に昇格（計3,366件・157領域）。識別子のない1,193件は三原の判断待ち（proposals/verified_sources_pending_20261218.md）。idconv を E-utilities に置き換え、空の mailto を送らないよう修正
+- 2026-12-18: ME_025 補強（ME-141 IPEC 第3版、ME-142 Wu 2026）の納品文書を受領。YAML なしのため取り込み待ち。出典は照合済み。登録時は SRC-9114・9115 を SRC-9310・9311 に振り直す（9308・9309 は ME-139・140 用）
