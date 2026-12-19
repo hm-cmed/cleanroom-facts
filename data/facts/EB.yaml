@@ -1808,7 +1808,7 @@
       pmid_matched: true
       license_from_crossref: null
       notes: Crossrefに license の記載なし（source_class は現状維持）
-  uncertainty: 数値は主出典と裏づけ出典の各抄録（PubMed収載）で確認した範囲に限った。WHI の対象は子宮のある女性への併用療法であり、エストロゲン単独療法の試験結果とは異なる。観察研究と試験の食い違いの理由には、交絡のほか、治療開始時期（閉経からの年数）の違いなども議論されており、本カードでは交絡を「説明の一つ」とした。薬剤（結合型エストロゲン、酢酸メドロキシプロゲステロン）の国内承認・保険適用の状況は、本バッチでは PMDA 等で個別に確認できなかったため未確認である。WHI は既存出典 SRC-848（既存カード RP-050 の主出典）を再利用した。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。数値を PubMed の抄録で照合した。
+  uncertainty: 数値は主出典と裏づけ出典の各抄録（PubMed収載）で確認した範囲に限った。WHI の対象は子宮のある女性への併用療法であり、エストロゲン単独療法の試験結果とは異なる。観察研究と試験の食い違いの理由には、交絡のほか、治療開始時期（閉経からの年数）の違いなども議論されており、本カードでは交絡を「説明の一つ」とした。薬剤（結合型エストロゲン、酢酸メドロキシプロゲステロン）の国内承認・保険適用の状況は、本バッチでは PMDA 等で個別に確認できなかったため未確認である。WHI は既存出典 SRC-848（既存カード RP-050 の主出典）を再利用した。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。数値を PubMed の抄録で照合した。 本カードは研究方法の例示であり、治療を推奨するものではない。薬剤の国内の承認・保険適用はこのカードでは扱わない。
   curriculum:
     kokushi: null
     core_curriculum: null
@@ -1825,6 +1825,9 @@
   - date: '2026-12-19'
     by: claude-code
     change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
+  - date: '2026-12-19'
+    by: claude-code
+    change: 独立検証を受けて薬剤名についての注記を追加（主張文は変更なし）
 - id: EB-043
   domain: EB
   subdomain: EBMの基礎
@@ -1852,7 +1855,7 @@
       pmid_matched: true
       license_from_crossref: null
       notes: Crossrefに license の記載なし（source_class は現状維持）
-  uncertainty: 数値（不整脈死43人対16人は主出典の抄録、総死亡56/730対22/725と相対リスク2.5は裏づけ出典の抄録）はいずれも PubMed 収載の抄録で確認した。対象は心筋梗塞後で不整脈が薬で抑えられた患者に限られ、他の不整脈治療一般にそのまま当てはまるものではない。薬剤（エンカイニド、フレカイニド、モリシジン）の国内承認・保険適用の状況は、本バッチでは PMDA 等で個別に確認できなかったため未確認である。主出典は既存出典 SRC-182（既存カード AR-025 の主出典）を再利用した。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。数値を PubMed の抄録で照合した。
+  uncertainty: 数値（不整脈死43人対16人は主出典の抄録、総死亡56/730対22/725と相対リスク2.5は裏づけ出典の抄録）はいずれも PubMed 収載の抄録で確認した。対象は心筋梗塞後で不整脈が薬で抑えられた患者に限られ、他の不整脈治療一般にそのまま当てはまるものではない。薬剤（エンカイニド、フレカイニド、モリシジン）の国内承認・保険適用の状況は、本バッチでは PMDA 等で個別に確認できなかったため未確認である。主出典は既存出典 SRC-182（既存カード AR-025 の主出典）を再利用した。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。数値を PubMed の抄録で照合した。 本カードは研究方法の例示であり、治療を推奨するものではない。薬剤の国内の承認・保険適用はこのカードでは扱わない。
   curriculum:
     kokushi: null
     core_curriculum: null
@@ -1869,6 +1872,9 @@
   - date: '2026-12-19'
     by: claude-code
     change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
+  - date: '2026-12-19'
+    by: claude-code
+    change: 独立検証を受けて薬剤名についての注記を追加（主張文は変更なし）
 - id: EB-044
   domain: EB
   subdomain: EBMの基礎
@@ -1896,7 +1902,7 @@
       pmid_matched: null
       license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
       notes: PubMed に DOI の登録なし（PMID なし）
-  uncertainty: 全体の数値（17,187人、アスピリン群の血管死804/8,587、対照群1,016/8,600）は PubMed 収載の抄録で確認した。星座別の内訳（天秤座・双子座で150対147）は ISIS-2 論文自体が示したもので、後の総説（British Journal of Cancer 2011、PMC3068511）でも同じ数値で再掲されていることを確認した。星座は治療効果と無関係な分け方として意図的に選ばれた例示であり、実際のサブグループ解析では事前の仮説、相互作用の検定、他の研究での再現性を合わせて判断する必要がある。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。全体の数値を PubMed の抄録で、星座別の死亡150対147を総説（PMC3068511）の表で照合した。
+  uncertainty: 全体の数値（17,187人、アスピリン群の血管死804/8,587、対照群1,016/8,600）は PubMed 収載の抄録で確認した。星座別の内訳（天秤座・双子座で150対147）は ISIS-2 論文自体が示したもので、後の総説（British Journal of Cancer 2011、PMC3068511）でも同じ数値で再掲されていることを確認した。星座は治療効果と無関係な分け方として意図的に選ばれた例示であり、実際のサブグループ解析では事前の仮説、相互作用の検定、他の研究での再現性を合わせて判断する必要がある。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。全体の数値を PubMed の抄録で、星座別の死亡150対147を総説（PMC3068511）の表で照合した。 本カードは研究方法の例示であり、治療を推奨するものではない。薬剤の国内の承認・保険適用はこのカードでは扱わない。
   curriculum:
     kokushi: null
     core_curriculum: null
@@ -1913,6 +1919,9 @@
   - date: '2026-12-19'
     by: claude-code
     change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
+  - date: '2026-12-19'
+    by: claude-code
+    change: 独立検証を受けて薬剤名についての注記を追加（主張文は変更なし）
 - id: EB-045
   domain: EB
   subdomain: EBMの基礎
@@ -2241,7 +2250,7 @@
     source_license: © American College of Physicians（Annals of Internal Medicine、CC 表示なし）
     legal_basis: B
     source_class: RESTRICTED
-    corroboration: 'スコーピングレビューとシステマティックレビューの使い分け（疑問の立て方、バイアスリスク評価と結果の統合を行うかどうか）は Munn Z, Peters MDJ, Stern C, Tufanaru C, McArthur A, Aromataris E. Systematic review or scoping review? Guidance for authors when choosing between a systematic or scoping review approach. BMC Medical Research Methodology. 2018;18:143（SRC-9418、DOI: 10.1186/s12874-018-0611-x、PMID: 30453902）でも裏づけられる。システマティックレビューの報告そのものは既存カード EB-004・EB-005（PRISMA 2020 と PRISMA-S）で担われており、本カードはスコーピングレビューとの違いに限定する'
+    corroboration: 'スコーピングレビューとシステマティックレビューの使い分け（疑問の立て方、バイアスリスク評価と結果の統合を行うかどうか）は Munn Z, Peters MDJ, Stern C, Tufanaru C, McArthur A, Aromataris E. Systematic review or scoping review? Guidance for authors when choosing between a systematic or scoping review approach. BMC Medical Research Methodology. 2018;18:143（SRC-9418、DOI: 10.1186/s12874-018-0611-x、PMID: 30453902、PMCID: PMC6245623）でも裏づけられる。システマティックレビューの報告そのものは既存カード EB-004・EB-005（PRISMA 2020 と PRISMA-S）で担われており、本カードはスコーピングレビューとの違いに限定する'
     id_check:
       checked_at: '2026-12-19'
       doi_resolved: true
@@ -2265,6 +2274,9 @@
   - date: '2026-12-19'
     by: claude-code
     change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
+  - date: '2026-12-19'
+    by: claude-code
+    change: 独立検証を受けて裏づけの PMCID を補った（主張文は変更なし）
 - id: EB-053
   domain: EB
   subdomain: 研究の報告と公正
@@ -2435,3 +2447,47 @@
   - date: '2026-12-19'
     by: claude-code
     change: 取り込み：raw/ME7_EB3_ingest.md から（新形式。legal_basis・source_class は原本の値）
+- id: EB-057
+  domain: EB
+  subdomain: 診療ガイドラインの作成
+  assertion:
+    plain_statement_ja: AGREE IIの後継となるAGREE IIIの開発が、国際コンソーシアム（AGREE III Consortium）によって2025年に開始された。2010年公表のAGREE IIは診療ガイドラインの質の評価の国際標準として使われてきたが、その後の変化、すなわち随時更新されるガイドライン（living guideline）の広がり、公平性への明示的な配慮、利害関係者の関与の拡大、ガイドライン作成への人工知能の統合などを反映し、信頼でき、包摂的で、実装可能なガイドラインを支える現代化した評価道具を作ることが宣言された。資金はカナダ保健研究機構（CIHR）が担い、道具の更新にとどまらず研修資料や補助ツールの開発も目指すとされる。AGREE IIIは開発段階にあり、現行の評価道具は引き続きAGREE IIである。
+    condition:
+      region: 国際
+      対象: 診療ガイドライン作成者・研究者
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9008
+    source: 'AGREE III Consortium. It''s time for an update: AGREE III, the next iteration of guideline appraisal. J Clin Epidemiol. 2025;187:111935'
+    doi: 10.1016/j.jclinepi.2025.111935
+    pmid: '40845928'
+    pmcid: null
+    url: https://doi.org/10.1016/j.jclinepi.2025.111935
+    source_license: © 2025 Elsevier（Journal of Clinical Epidemiology。Crossrefのライセンス表示はElsevierのテキスト・データマイニング用ライセンスのみで、CC表示なし）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: '開発開始の公式発表は AGREE Enterprise 公式サイト「AGREE III: A New Era for Guideline Appraisal」（2025-09-08、https://www.agreetrust.org/2025/09/agree-iii-a-new-era-for-guideline-appraisal/ ）でも確認できる。AGREE II自体の構成と使い方は既存カード EB-023（AGREE II手引き2017年12月更新版）で担われており、本カードは後継道具の開発開始という2025年の動向を補う'
+    id_check:
+      checked_at: '2026-12-19'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
+      notes: null
+  uncertainty: 主出典は論説（commentary）で、PubMedに抄録はない。主張は論説の書誌情報と AGREE Enterprise 公式発表で確認できる範囲（開発開始の宣言、反映を目指す変化の例、CIHRの資金、開発段階であること）に限った。AGREE IIIの項目・領域構成や公表時期は未定であり、主張には含めていない。 登録時（2026-12-19）に、DOI・PMID（40845928）・ライセンス（Crossref は Elsevier の TDM ライセンスのみ）を Crossref・PubMed で照合し、開発開始・2010年の AGREE II・living guideline・公平性・利害関係者の関与・AI の統合・CIHR の資金・研修資料と補助ツール・開発段階であることを AGREE Enterprise の公式発表（2025-09-08）で確かめた。最後の文（現行の評価道具は引き続き AGREE II）は、公式発表が「開発段階」とし、公式サイトで AGREE II の配布と研修が続いていることからの記述で、明示の文言ではない。出典番号 SRC-9008 は作り手の番号のまま使った（補強カード用の連番 SRC-9000〜9007 の続きで、空き番号）。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-19'
+    verifier: null
+    verified_at: null
+    status: verified_sources
+    superseded_by: null
+  history:
+  - date: '2026-12-19'
+    by: claude-code
+    change: 取り込み：raw/EB057_ingest.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-19'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）

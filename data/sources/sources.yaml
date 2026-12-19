@@ -58169,7 +58169,7 @@
   citation: 'Pelaccia T, Tardif J, Triby E, Charlin B. An analysis of clinical reasoning through a recent and comprehensive approach: the dual process theory. Med Educ Online. 2011;16:5890'
   doi: 10.3402/meo.v16i0.5890
   pmid: '21430797'
-  pmcid: null
+  pmcid: PMC3060310
   license_note: CC BY-NC 3.0（記事ページの表示。規則上 RESTRICTED）
   legacy_basis_tag: null
   legal_basis: B
@@ -58178,6 +58178,9 @@
   - date: '2026-12-19'
     by: claude-code
     change: 取り込み：raw/ME7_EB3_ingest.md の出典マスター表から
+  - date: '2026-12-19'
+    by: claude-code
+    change: 独立検証（raw/ME7_EB3_verification_20261219.md）を受けてPMCID PMC3060310 を補った（PubMed で確認）
 - id: SRC-9351
   legacy_id: null
   title: National Academies of Sciences, Engineering, and Medicine; Institute of Medicine; Committee on Diagnostic Error in Health Care; Balogh EP, Miller BT, Ball JR, eds. Improving Diagnosis in Health Care. The National Academies Press; 2015
@@ -58210,8 +58213,8 @@
     change: 取り込み：raw/ME7_EB3_ingest.md の出典マスター表から
 - id: SRC-9353
   legacy_id: null
-  title: 'Taylor DCM, Hamdy H. Adult learning theories: implications for learning and teaching in medical education: AMEE Guide No. 83. Med Teach. 2013'
-  citation: 'Taylor DCM, Hamdy H. Adult learning theories: implications for learning and teaching in medical education: AMEE Guide No. 83. Med Teach. 2013'
+  title: 'Taylor DCM, Hamdy H. Adult learning theories: implications for learning and teaching in medical education: AMEE Guide No. 83. Med Teach. 2013;35(11):e1561-e1572'
+  citation: 'Taylor DCM, Hamdy H. Adult learning theories: implications for learning and teaching in medical education: AMEE Guide No. 83. Med Teach. 2013;35(11):e1561-e1572'
   doi: 10.3109/0142159X.2013.828153
   pmid: '24004029'
   pmcid: null
@@ -58223,13 +58226,16 @@
   - date: '2026-12-19'
     by: claude-code
     change: 取り込み：raw/ME7_EB3_ingest.md の出典マスター表から
+  - date: '2026-12-19'
+    by: claude-code
+    change: 独立検証（raw/ME7_EB3_verification_20261219.md）を受けて巻号・頁を補った（Med Teach. 2013;35(11):e1561-e1572、PubMed で確認）
 - id: SRC-9354
   legacy_id: null
   title: 'Mukhalalati BA, Taylor A. Adult Learning Theories in Context: A Quick Guide for Healthcare Professional Educators. J Med Educ Curric Dev. 2019;6'
   citation: 'Mukhalalati BA, Taylor A. Adult Learning Theories in Context: A Quick Guide for Healthcare Professional Educators. J Med Educ Curric Dev. 2019;6'
   doi: 10.1177/2382120519840332
   pmid: '31008257'
-  pmcid: null
+  pmcid: PMC6458658
   license_note: CC BY-NC（Europe PMC の表示。規則上 RESTRICTED）
   legacy_basis_tag: null
   legal_basis: B
@@ -58238,6 +58244,9 @@
   - date: '2026-12-19'
     by: claude-code
     change: 取り込み：raw/ME7_EB3_ingest.md の出典マスター表から
+  - date: '2026-12-19'
+    by: claude-code
+    change: 独立検証（raw/ME7_EB3_verification_20261219.md）を受けてPMCID PMC6458658 を補った（PubMed で確認）
 - id: SRC-9355
   legacy_id: null
   title: 'Thistlethwaite JE, Bartle E, Chong AAL, Dick ML, King D, Mahoney S, Papinczak T, Tucker G. A review of longitudinal community and hospital placements in medical education: BEME Guide No. 26. Med Teach. 2013;35(8):e1340-e1364'
@@ -58255,8 +58264,8 @@
     change: 取り込み：raw/ME7_EB3_ingest.md の出典マスター表から
 - id: SRC-9356
   legacy_id: null
-  title: Walters L, Greenhill J, Richards J, Ward H, Campbell N, Ash J, Schuwirth LWT. Outcomes of longitudinal integrated clinical placements for students, clinicians and society. Med Educ. 2012
-  citation: Walters L, Greenhill J, Richards J, Ward H, Campbell N, Ash J, Schuwirth LWT. Outcomes of longitudinal integrated clinical placements for students, clinicians and society. Med Educ. 2012
+  title: Walters L, Greenhill J, Richards J, Ward H, Campbell N, Ash J, Schuwirth LWT. Outcomes of longitudinal integrated clinical placements for students, clinicians and society. Med Educ. 2012;46(11):1028-1041
+  citation: Walters L, Greenhill J, Richards J, Ward H, Campbell N, Ash J, Schuwirth LWT. Outcomes of longitudinal integrated clinical placements for students, clinicians and society. Med Educ. 2012;46(11):1028-1041
   doi: 10.1111/j.1365-2923.2012.04331.x
   pmid: '23078680'
   pmcid: null
@@ -58268,10 +58277,13 @@
   - date: '2026-12-19'
     by: claude-code
     change: 取り込み：raw/ME7_EB3_ingest.md の出典マスター表から
+  - date: '2026-12-19'
+    by: claude-code
+    change: 独立検証（raw/ME7_EB3_verification_20261219.md）を受けて巻号・頁を補った（Med Educ. 2012;46(11):1028-1041、PubMed で確認）
 - id: SRC-9357
   legacy_id: null
-  title: Towle A, Bainbridge L, Godolphin W, Katz A, Kline C, Lown B, Madularu I, Solomon P, Thistlethwaite J. Active patient involvement in the education of health professionals. Med Educ. 2010
-  citation: Towle A, Bainbridge L, Godolphin W, Katz A, Kline C, Lown B, Madularu I, Solomon P, Thistlethwaite J. Active patient involvement in the education of health professionals. Med Educ. 2010
+  title: Towle A, Bainbridge L, Godolphin W, Katz A, Kline C, Lown B, Madularu I, Solomon P, Thistlethwaite J. Active patient involvement in the education of health professionals. Med Educ. 2010;44(1):64-74
+  citation: Towle A, Bainbridge L, Godolphin W, Katz A, Kline C, Lown B, Madularu I, Solomon P, Thistlethwaite J. Active patient involvement in the education of health professionals. Med Educ. 2010;44(1):64-74
   doi: 10.1111/j.1365-2923.2009.03530.x
   pmid: '20078757'
   pmcid: null
@@ -58283,6 +58295,9 @@
   - date: '2026-12-19'
     by: claude-code
     change: 取り込み：raw/ME7_EB3_ingest.md の出典マスター表から
+  - date: '2026-12-19'
+    by: claude-code
+    change: 独立検証（raw/ME7_EB3_verification_20261219.md）を受けて巻号・頁を補った（Med Educ. 2010;44(1):64-74、PubMed で確認）
 - id: SRC-9358
   legacy_id: null
   title: 'Davis DA, Mazmanian PE, Fordis M, Van Harrison R, Thorpe KE, Perrier L. Accuracy of physician self-assessment compared with observed measures of competence: a systematic review. JAMA. 2006;296(9):1094-1102'
@@ -58300,8 +58315,8 @@
     change: 取り込み：raw/ME7_EB3_ingest.md の出典マスター表から
 - id: SRC-9359
   legacy_id: null
-  title: 'Schuwirth LWT, van der Vleuten CPM. A systemic framework for the progress test: strengths, constraints and issues: AMEE Guide No. 71. Med Teach. 2012'
-  citation: 'Schuwirth LWT, van der Vleuten CPM. A systemic framework for the progress test: strengths, constraints and issues: AMEE Guide No. 71. Med Teach. 2012'
+  title: 'Schuwirth LWT, van der Vleuten CPM. A systemic framework for the progress test: strengths, constraints and issues: AMEE Guide No. 71. Med Teach. 2012;34(9):683-697'
+  citation: 'Schuwirth LWT, van der Vleuten CPM. A systemic framework for the progress test: strengths, constraints and issues: AMEE Guide No. 71. Med Teach. 2012;34(9):683-697'
   doi: 10.3109/0142159X.2012.704437
   pmid: '22905655'
   pmcid: null
@@ -58313,10 +58328,13 @@
   - date: '2026-12-19'
     by: claude-code
     change: 取り込み：raw/ME7_EB3_ingest.md の出典マスター表から
+  - date: '2026-12-19'
+    by: claude-code
+    change: 独立検証（raw/ME7_EB3_verification_20261219.md）を受けて巻号・頁を補った（Med Teach. 2012;34(9):683-697、PubMed で確認）
 - id: SRC-9360
   legacy_id: null
-  title: Freeman A, van der Vleuten C, Nouns Z, Ricketts C. Progress testing internationally. Med Teach. 2010
-  citation: Freeman A, van der Vleuten C, Nouns Z, Ricketts C. Progress testing internationally. Med Teach. 2010
+  title: Freeman A, van der Vleuten C, Nouns Z, Ricketts C. Progress testing internationally. Med Teach. 2010;32(6):451-455
+  citation: Freeman A, van der Vleuten C, Nouns Z, Ricketts C. Progress testing internationally. Med Teach. 2010;32(6):451-455
   doi: 10.3109/0142159X.2010.485231
   pmid: '20515370'
   pmcid: null
@@ -58328,10 +58346,13 @@
   - date: '2026-12-19'
     by: claude-code
     change: 取り込み：raw/ME7_EB3_ingest.md の出典マスター表から
+  - date: '2026-12-19'
+    by: claude-code
+    change: 独立検証（raw/ME7_EB3_verification_20261219.md）を受けて巻号・頁を補った（Med Teach. 2010;32(6):451-455、PubMed で確認）
 - id: SRC-9361
   legacy_id: null
-  title: Brannick MT, Erol-Korkmaz HT, Prewett M. A systematic review of the reliability of objective structured clinical examination scores. Med Educ. 2011
-  citation: Brannick MT, Erol-Korkmaz HT, Prewett M. A systematic review of the reliability of objective structured clinical examination scores. Med Educ. 2011
+  title: Brannick MT, Erol-Korkmaz HT, Prewett M. A systematic review of the reliability of objective structured clinical examination scores. Med Educ. 2011;45(12):1181-1189
+  citation: Brannick MT, Erol-Korkmaz HT, Prewett M. A systematic review of the reliability of objective structured clinical examination scores. Med Educ. 2011;45(12):1181-1189
   doi: 10.1111/j.1365-2923.2011.04075.x
   pmid: '21988659'
   pmcid: null
@@ -58343,6 +58364,9 @@
   - date: '2026-12-19'
     by: claude-code
     change: 取り込み：raw/ME7_EB3_ingest.md の出典マスター表から
+  - date: '2026-12-19'
+    by: claude-code
+    change: 独立検証（raw/ME7_EB3_verification_20261219.md）を受けて巻号・頁を補った（Med Educ. 2011;45(12):1181-1189、PubMed で確認）
 - id: SRC-9362
   legacy_id: null
   title: 'Emirtekin E. Large Language Model-Powered Automated Assessment: A Systematic Review. Appl Sci. 2025;15(10):5683'
@@ -58379,7 +58403,7 @@
   citation: Akl EA, et al. Using alternative statistical formats for presenting risks and risk reductions. Cochrane Database Syst Rev. 2011;(3):CD006776
   doi: 10.1002/14651858.CD006776.pub2
   pmid: '21412897'
-  pmcid: null
+  pmcid: PMC6464912
   license_note: CC 表示なし（Crossref に CC の license 登録なし、2026-12-19 登録時）
   legacy_basis_tag: null
   legal_basis: B
@@ -58388,6 +58412,9 @@
   - date: '2026-12-19'
     by: claude-code
     change: 取り込み：raw/ME7_EB3_ingest.md の出典マスター表から
+  - date: '2026-12-19'
+    by: claude-code
+    change: 独立検証（raw/ME7_EB3_verification_20261219.md）を受けてPMCID PMC6464912 を補った（PubMed で確認）
 - id: SRC-9381
   legacy_id: null
   title: 'Hoffrage U, et al. Medicine: Communicating statistical information. Science. 2000;290(5500):2261-2262'
@@ -58409,7 +58436,7 @@
   citation: Altman DG, Deeks JJ, Sackett DL. Odds ratios should be avoided when events are common. BMJ. 1998;317(7168):1318
   doi: 10.1136/bmj.317.7168.1318
   pmid: '9804732'
-  pmcid: null
+  pmcid: PMC1114216
   license_note: CC 表示なし（Crossref に CC の license 登録なし、2026-12-19 登録時）
   legacy_basis_tag: null
   legal_basis: B
@@ -58418,6 +58445,9 @@
   - date: '2026-12-19'
     by: claude-code
     change: 取り込み：raw/ME7_EB3_ingest.md の出典マスター表から
+  - date: '2026-12-19'
+    by: claude-code
+    change: 独立検証（raw/ME7_EB3_verification_20261219.md）を受けてPMCID PMC1114216 を補った（PubMed で確認）
 - id: SRC-9383
   legacy_id: null
   title: Sedgwick P. Hazard ratios. BMJ. 2011;343:d5918
@@ -58439,7 +58469,7 @@
   citation: 'Deeks JJ, Altman DG. Diagnostic tests 4: likelihood ratios. BMJ. 2004;329(7458):168-169'
   doi: 10.1136/bmj.329.7458.168
   pmid: '15258077'
-  pmcid: null
+  pmcid: PMC478236
   license_note: CC 表示なし（Crossref に CC の license 登録なし、2026-12-19 登録時）
   legacy_basis_tag: null
   legal_basis: B
@@ -58448,6 +58478,9 @@
   - date: '2026-12-19'
     by: claude-code
     change: 取り込み：raw/ME7_EB3_ingest.md の出典マスター表から
+  - date: '2026-12-19'
+    by: claude-code
+    change: 独立検証（raw/ME7_EB3_verification_20261219.md）を受けてPMCID PMC478236 を補った（PubMed で確認）
 - id: SRC-9385
   legacy_id: null
   title: 'Stampfer MJ, Colditz GA, et al. Postmenopausal estrogen therapy and cardiovascular disease: ten-year follow-up from the Nurses'' Health Study. N Engl J Med. 1991;325(11):756-762'
@@ -58499,7 +58532,7 @@
   citation: Bland JM, Altman DG. Regression towards the mean. BMJ. 1994;308(6942):1499
   doi: 10.1136/bmj.308.6942.1499
   pmid: '8019287'
-  pmcid: null
+  pmcid: PMC2540330
   license_note: CC 表示なし（Crossref に CC の license 登録なし、2026-12-19 登録時）
   legacy_basis_tag: null
   legal_basis: B
@@ -58508,13 +58541,16 @@
   - date: '2026-12-19'
     by: claude-code
     change: 取り込み：raw/ME7_EB3_ingest.md の出典マスター表から
+  - date: '2026-12-19'
+    by: claude-code
+    change: 独立検証（raw/ME7_EB3_verification_20261219.md）を受けてPMCID PMC2540330 を補った（PubMed で確認）
 - id: SRC-9389
   legacy_id: null
   title: 'Hopewell S, et al. CONSORT 2025 explanation and elaboration: updated guideline for reporting randomised trials. BMJ. 2025;389:e081124'
   citation: 'Hopewell S, et al. CONSORT 2025 explanation and elaboration: updated guideline for reporting randomised trials. BMJ. 2025;389:e081124'
   doi: 10.1136/bmj-2024-081124
   pmid: '40228832'
-  pmcid: null
+  pmcid: PMC11995452
   license_note: CC BY 4.0（Crossref・PMC で確認）
   legacy_basis_tag: null
   legal_basis: B
@@ -58523,6 +58559,9 @@
   - date: '2026-12-19'
     by: claude-code
     change: 取り込み：raw/ME7_EB3_ingest.md の出典マスター表から
+  - date: '2026-12-19'
+    by: claude-code
+    change: 独立検証（raw/ME7_EB3_verification_20261219.md）を受けてPMCID PMC11995452 を補った（PubMed で確認）
 - id: SRC-9410
   legacy_id: null
   title: 'Piaggio G, Elbourne DR, Pocock SJ, Evans SJW, Altman DG. Reporting of noninferiority and equivalence randomized trials: extension of the CONSORT 2010 statement. JAMA. 2012;308(24):2594-2604'
@@ -58604,7 +58643,7 @@
   citation: Higgins JPT, Thompson SG, Deeks JJ, Altman DG. Measuring inconsistency in meta-analyses. BMJ. 2003;327(7414):557-560
   doi: 10.1136/bmj.327.7414.557
   pmid: '12958120'
-  pmcid: null
+  pmcid: PMC192859
   license_note: CC 表示なし（Crossref に CC の license 登録なし、2026-12-19 登録時）
   legacy_basis_tag: null
   legal_basis: B
@@ -58613,6 +58652,9 @@
   - date: '2026-12-19'
     by: claude-code
     change: 取り込み：raw/ME7_EB3_ingest.md の出典マスター表から
+  - date: '2026-12-19'
+    by: claude-code
+    change: 独立検証（raw/ME7_EB3_verification_20261219.md）を受けてPMCID PMC192859 を補った（PubMed で確認）
 - id: SRC-9416
   legacy_id: null
   title: Higgins JPT, Thompson SG. Quantifying heterogeneity in a meta-analysis. Stat Med. 2002;21(11):1539-1558
@@ -58649,7 +58691,7 @@
   citation: Munn Z, Peters MDJ, Stern C, Tufanaru C, McArthur A, Aromataris E. Systematic review or scoping review? BMC Med Res Methodol. 2018;18:143
   doi: 10.1186/s12874-018-0611-x
   pmid: '30453902'
-  pmcid: null
+  pmcid: PMC6245623
   license_note: CC BY 4.0（Crossref の license 欄で確認、2026-12-19 登録時）
   legacy_basis_tag: null
   legal_basis: B
@@ -58658,13 +58700,16 @@
   - date: '2026-12-19'
     by: claude-code
     change: 取り込み：raw/ME7_EB3_ingest.md の出典マスター表から
+  - date: '2026-12-19'
+    by: claude-code
+    change: 独立検証（raw/ME7_EB3_verification_20261219.md）を受けてPMCID PMC6245623 を補った（PubMed で確認）
 - id: SRC-9419
   legacy_id: null
   title: 'Hopewell S, Chan AW, Collins GS, et al. CONSORT 2025 statement: updated guideline for reporting randomised trials. BMJ. 2025;389:e081123'
   citation: 'Hopewell S, Chan AW, Collins GS, et al. CONSORT 2025 statement: updated guideline for reporting randomised trials. BMJ. 2025;389:e081123'
   doi: 10.1136/bmj-2024-081123
   pmid: '40228833'
-  pmcid: null
+  pmcid: PMC11995449
   license_note: CC BY 4.0（Crossref・PMC で確認）
   legacy_basis_tag: null
   legal_basis: B
@@ -58673,13 +58718,16 @@
   - date: '2026-12-19'
     by: claude-code
     change: 取り込み：raw/ME7_EB3_ingest.md の出典マスター表から
+  - date: '2026-12-19'
+    by: claude-code
+    change: 独立検証（raw/ME7_EB3_verification_20261219.md）を受けてPMCID PMC11995449 を補った（PubMed で確認）
 - id: SRC-9420
   legacy_id: null
   title: von Elm E, Altman DG, Egger M, et al. The Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) statement. BMJ. 2007;335(7624):806-808
   citation: von Elm E, Altman DG, Egger M, et al. The Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) statement. BMJ. 2007;335(7624):806-808
   doi: 10.1136/bmj.39335.541782.AD
   pmid: '17947786'
-  pmcid: null
+  pmcid: PMC2034723
   license_note: CC 表示なし（Crossref に CC の license 登録なし、2026-12-19 登録時）
   legacy_basis_tag: null
   legal_basis: B
@@ -58688,13 +58736,16 @@
   - date: '2026-12-19'
     by: claude-code
     change: 取り込み：raw/ME7_EB3_ingest.md の出典マスター表から
+  - date: '2026-12-19'
+    by: claude-code
+    change: 独立検証（raw/ME7_EB3_verification_20261219.md）を受けてPMCID PMC2034723 を補った（PubMed で確認）
 - id: SRC-9422
   legacy_id: null
   title: 'Chan AW, Boutron I, Hopewell S, et al. SPIRIT 2025 statement: updated guideline for protocols of randomised trials. BMJ. 2025;389:e081477'
   citation: 'Chan AW, Boutron I, Hopewell S, et al. SPIRIT 2025 statement: updated guideline for protocols of randomised trials. BMJ. 2025;389:e081477'
   doi: 10.1136/bmj-2024-081477
   pmid: '40294953'
-  pmcid: null
+  pmcid: PMC12035670
   license_note: CC BY 4.0（Crossref の license 欄で確認）
   legacy_basis_tag: null
   legal_basis: B
@@ -58703,6 +58754,9 @@
   - date: '2026-12-19'
     by: claude-code
     change: 取り込み：raw/ME7_EB3_ingest.md の出典マスター表から
+  - date: '2026-12-19'
+    by: claude-code
+    change: 独立検証（raw/ME7_EB3_verification_20261219.md）を受けてPMCID PMC12035670 を補った（PubMed で確認）
 - id: SRC-9423
   legacy_id: null
   title: 'International Committee of Medical Journal Editors (ICMJE). Recommendations: Clinical Trial Registration（オンライン版、2026-12-19参照）'
@@ -58754,7 +58808,7 @@
   citation: Fang FC, Steen RG, Casadevall A. Misconduct accounts for the majority of retracted scientific publications. Proc Natl Acad Sci U S A. 2012;109(42):17028-17033
   doi: 10.1073/pnas.1212247109
   pmid: '23027971'
-  pmcid: null
+  pmcid: PMC3479492
   license_note: CC 表示なし（Crossref に CC の license 登録なし、2026-12-19 登録時）
   legacy_basis_tag: null
   legal_basis: B
@@ -58763,6 +58817,9 @@
   - date: '2026-12-19'
     by: claude-code
     change: 取り込み：raw/ME7_EB3_ingest.md の出典マスター表から
+  - date: '2026-12-19'
+    by: claude-code
+    change: 独立検証（raw/ME7_EB3_verification_20261219.md）を受けてPMCID PMC3479492 を補った（PubMed で確認）
 - id: SRC-9427
   legacy_id: null
   title: 文部科学省・厚生労働省・経済産業省. 人を対象とする生命科学・医学系研究に関する倫理指針（令和3年三省告示第1号）
@@ -58778,3 +58835,18 @@
   - date: '2026-12-19'
     by: claude-code
     change: 取り込み：raw/ME7_EB3_ingest.md の出典マスター表から
+- id: SRC-9008
+  legacy_id: null
+  title: 'AGREE III Consortium. It''s time for an update: AGREE III, the next iteration of guideline appraisal. J Clin Epidemiol. 2025;187:111935'
+  citation: 'AGREE III Consortium. It''s time for an update: AGREE III, the next iteration of guideline appraisal. J Clin Epidemiol. 2025;187:111935'
+  doi: 10.1016/j.jclinepi.2025.111935
+  pmid: '40845928'
+  pmcid: null
+  license_note: CC 表示なし（Crossref の license は Elsevier の TDM ライセンスのみ、2026-12-19 登録時）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-19'
+    by: claude-code
+    change: 取り込み：raw/EB057_ingest.md の出典マスター表から

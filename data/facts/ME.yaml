@@ -6112,7 +6112,7 @@
     common_misconception: null
   provenance:
     source_ref: SRC-9353
-    source: 'Taylor DCM, Hamdy H. Adult learning theories: implications for learning and teaching in medical education: AMEE Guide No. 83. Med Teach. 2013'
+    source: 'Taylor DCM, Hamdy H. Adult learning theories: implications for learning and teaching in medical education: AMEE Guide No. 83. Med Teach. 2013;35(11):e1561-e1572'
     doi: 10.3109/0142159X.2013.828153
     pmid: '24004029'
     pmcid: null
@@ -6144,6 +6144,9 @@
   - date: '2026-12-19'
     by: claude-code
     change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
+  - date: '2026-12-19'
+    by: claude-code
+    change: 独立検証を受けて出典表記に巻号・頁を補った（主張文は変更なし）
 - id: ME-157
   domain: ME
   subdomain: ティーチング＆ラーニング
@@ -6200,7 +6203,7 @@
     common_misconception: null
   provenance:
     source_ref: SRC-9357
-    source: Towle A, Bainbridge L, Godolphin W, Katz A, Kline C, Lown B, Madularu I, Solomon P, Thistlethwaite J. Active patient involvement in the education of health professionals. Med Educ. 2010
+    source: Towle A, Bainbridge L, Godolphin W, Katz A, Kline C, Lown B, Madularu I, Solomon P, Thistlethwaite J. Active patient involvement in the education of health professionals. Med Educ. 2010;44(1):64-74
     doi: 10.1111/j.1365-2923.2009.03530.x
     pmid: '20078757'
     pmcid: null
@@ -6232,6 +6235,9 @@
   - date: '2026-12-19'
     by: claude-code
     change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
+  - date: '2026-12-19'
+    by: claude-code
+    change: 独立検証を受けて出典表記に巻号・頁を補った（主張文は変更なし）
 - id: ME-159
   domain: ME
   subdomain: アセスメント
@@ -6288,7 +6294,7 @@
     common_misconception: null
   provenance:
     source_ref: SRC-9359
-    source: 'Schuwirth LWT, van der Vleuten CPM. A systemic framework for the progress test: strengths, constraints and issues: AMEE Guide No. 71. Med Teach. 2012'
+    source: 'Schuwirth LWT, van der Vleuten CPM. A systemic framework for the progress test: strengths, constraints and issues: AMEE Guide No. 71. Med Teach. 2012;34(9):683-697'
     doi: 10.3109/0142159X.2012.704437
     pmid: '22905655'
     pmcid: null
@@ -6320,6 +6326,9 @@
   - date: '2026-12-19'
     by: claude-code
     change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
+  - date: '2026-12-19'
+    by: claude-code
+    change: 独立検証を受けて出典表記に巻号・頁を補った（主張文は変更なし）
 - id: ME-161
   domain: ME
   subdomain: アセスメント
@@ -6332,7 +6341,7 @@
     common_misconception: null
   provenance:
     source_ref: SRC-9361
-    source: Brannick MT, Erol-Korkmaz HT, Prewett M. A systematic review of the reliability of objective structured clinical examination scores. Med Educ. 2011
+    source: Brannick MT, Erol-Korkmaz HT, Prewett M. A systematic review of the reliability of objective structured clinical examination scores. Med Educ. 2011;45(12):1181-1189
     doi: 10.1111/j.1365-2923.2011.04075.x
     pmid: '21988659'
     pmcid: null
@@ -6364,6 +6373,9 @@
   - date: '2026-12-19'
     by: claude-code
     change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
+  - date: '2026-12-19'
+    by: claude-code
+    change: 独立検証を受けて出典表記に巻号・頁を補った（主張文は変更なし）
 - id: ME-162
   domain: ME
   subdomain: ICTを用いた教育

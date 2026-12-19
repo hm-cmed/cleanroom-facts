@@ -785,8 +785,8 @@
 
 - 条件：region: 国際／対象: 医学生および教育者
 - 不確実性：進級試験の定義の骨格（全学年が最終水準に合わせた同じ試験を繰り返し受ける形式）は、この形式を扱うAMEEガイド第71号と総説（SRC-9360）の位置づけに基づき自作の文で書いた。AMEEガイドの抄録で確認したのは、利用の広がり、多肢選択式試験の誤差への敏感さ、質と正当性を高める枠組みの提示までであり、ガイド本文の細部（枠組みの構成要素など）は未確認のため主張に含めていない。巻号・ページは未確認のため出典表記に入れていない（未解決事項参照）。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。
-- 出典：Schuwirth LWT, van der Vleuten CPM. A systemic framework for the progress test: strengths, constraints and issues: AMEE Guide No. 71. Med Teach. 2012　[DOI 10.3109/0142159X.2012.704437](https://doi.org/10.3109/0142159X.2012.704437)　[PMID 22905655](https://pubmed.ncbi.nlm.nih.gov/22905655/)（区分 RESTRICTED）
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-160&card_id=ME-160&version=1e8880034c)　（版 `1e8880034c`）
+- 出典：Schuwirth LWT, van der Vleuten CPM. A systemic framework for the progress test: strengths, constraints and issues: AMEE Guide No. 71. Med Teach. 2012;34(9):683-697　[DOI 10.3109/0142159X.2012.704437](https://doi.org/10.3109/0142159X.2012.704437)　[PMID 22905655](https://pubmed.ncbi.nlm.nih.gov/22905655/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-160&card_id=ME-160&version=23628b57bb)　（版 `23628b57bb`）
 
 ### ME-161　出典照合済み・監修待ち
 
@@ -794,10 +794,10 @@
 
 - 条件：region: 国際／対象: 教育者
 - 不確実性：数値（39件、188件、α 0.66と0.78、各95%信頼区間）は原著の抄録で確認した。信頼性を確保するのに必要な具体的なステーション数そのものは原著の抄録には示されておらず、本カードでは「多いほど高い」という方向性までにとどめた。係数はαと一般化可能性係数を集めたもので、試験の設計や対象によりばらつきが大きい点に注意が要る。既存の ME-003・ME-085 は日本の共用試験OSCEの制度と実施形態のカードであり、本カードはOSCE一般の信頼性の知見に限定する。巻号・ページは未確認のため出典表記に入れていない（未解決事項参照）。RESTRICTED のため数値と方向性だけを自作の文で書いた。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。数値を PubMed の抄録で照合した。
-- 出典：Brannick MT, Erol-Korkmaz HT, Prewett M. A systematic review of the reliability of objective structured clinical examination scores. Med Educ. 2011　[DOI 10.1111/j.1365-2923.2011.04075.x](https://doi.org/10.1111/j.1365-2923.2011.04075.x)　[PMID 21988659](https://pubmed.ncbi.nlm.nih.gov/21988659/)（区分 RESTRICTED）
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-161&card_id=ME-161&version=3dcbd25592)　（版 `3dcbd25592`）
+- 出典：Brannick MT, Erol-Korkmaz HT, Prewett M. A systematic review of the reliability of objective structured clinical examination scores. Med Educ. 2011;45(12):1181-1189　[DOI 10.1111/j.1365-2923.2011.04075.x](https://doi.org/10.1111/j.1365-2923.2011.04075.x)　[PMID 21988659](https://pubmed.ncbi.nlm.nih.gov/21988659/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-161&card_id=ME-161&version=4e949f5dc9)　（版 `4e949f5dc9`）
 
-**[ここまでの 3 件（ME-159〜ME-161）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20ME-159%E3%80%9CME-161&cards=ME-159%20f6be59ed69%0AME-160%201e8880034c%0AME-161%203dcbd25592)**
+**[ここまでの 3 件（ME-159〜ME-161）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20ME-159%E3%80%9CME-161&cards=ME-159%20f6be59ed69%0AME-160%2023628b57bb%0AME-161%204e949f5dc9)**
 
 ---
 
@@ -1016,8 +1016,8 @@
 
 - 条件：region: 国際／対象: 教育者
 - 不確実性：4段階の名称と成人学習の前提は概念名と骨格であり、AMEEガイド（SRC-9353）の抄録と、OPENの総説（SRC-9354）の抄録・整理範囲で確認し、自作の文で書いた。原典の書籍（Kolb 1984、Knowles の著作）は今回書誌の同定のみで本文を確認していないため、原典の定義文は使っていない。巻号・ページは未確認のため出典表記に入れていない（未解決事項参照）。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。裏づけの SRC-9354 は CC BY-NC のため、RESTRICTED として登録した。
-- 出典：Taylor DCM, Hamdy H. Adult learning theories: implications for learning and teaching in medical education: AMEE Guide No. 83. Med Teach. 2013　[DOI 10.3109/0142159X.2013.828153](https://doi.org/10.3109/0142159X.2013.828153)　[PMID 24004029](https://pubmed.ncbi.nlm.nih.gov/24004029/)（区分 RESTRICTED）
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-156&card_id=ME-156&version=ea871ab979)　（版 `ea871ab979`）
+- 出典：Taylor DCM, Hamdy H. Adult learning theories: implications for learning and teaching in medical education: AMEE Guide No. 83. Med Teach. 2013;35(11):e1561-e1572　[DOI 10.3109/0142159X.2013.828153](https://doi.org/10.3109/0142159X.2013.828153)　[PMID 24004029](https://pubmed.ncbi.nlm.nih.gov/24004029/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-156&card_id=ME-156&version=67f6781e14)　（版 `67f6781e14`）
 
 ### ME-157　出典照合済み・監修待ち
 
@@ -1034,10 +1034,10 @@
 
 - 条件：region: 国際／対象: 医療専門職の学生および教育者
 - 不確実性：主張は原著の抄録で確認した範囲（取り組みの広がり、単発・記述的報告が多いこと、厳密な研究と行動アウトカムの検証の不足、用語の混乱）で記載した。2010年までの文献に基づく総説であり、その後の患者参画の広がりは含まれていない。巻号・ページは未確認のため出典表記に入れていない（未解決事項参照）。RESTRICTED のため方向性だけを自作の文で書いた。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。
-- 出典：Towle A, Bainbridge L, Godolphin W, Katz A, Kline C, Lown B, Madularu I, Solomon P, Thistlethwaite J. Active patient involvement in the education of health professionals. Med Educ. 2010　[DOI 10.1111/j.1365-2923.2009.03530.x](https://doi.org/10.1111/j.1365-2923.2009.03530.x)　[PMID 20078757](https://pubmed.ncbi.nlm.nih.gov/20078757/)（区分 RESTRICTED）
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-158&card_id=ME-158&version=f849ae75aa)　（版 `f849ae75aa`）
+- 出典：Towle A, Bainbridge L, Godolphin W, Katz A, Kline C, Lown B, Madularu I, Solomon P, Thistlethwaite J. Active patient involvement in the education of health professionals. Med Educ. 2010;44(1):64-74　[DOI 10.1111/j.1365-2923.2009.03530.x](https://doi.org/10.1111/j.1365-2923.2009.03530.x)　[PMID 20078757](https://pubmed.ncbi.nlm.nih.gov/20078757/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-158&card_id=ME-158&version=cc7fdb58d7)　（版 `cc7fdb58d7`）
 
-**[ここまでの 5 件（ME-154〜ME-158）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20ME-154%E3%80%9CME-158&cards=ME-154%20a252999b27%0AME-155%20e59498993e%0AME-156%20ea871ab979%0AME-157%203f5da3d846%0AME-158%20f849ae75aa)**
+**[ここまでの 5 件（ME-154〜ME-158）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20ME-154%E3%80%9CME-158&cards=ME-154%20a252999b27%0AME-155%20e59498993e%0AME-156%2067f6781e14%0AME-157%203f5da3d846%0AME-158%20cc7fdb58d7)**
 
 ---
 

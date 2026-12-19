@@ -1,0 +1,12 @@
+# EB-057（EB_020 補強）
+round: EB057
+name: AGREE III 補強カード
+id_start:
+  "EB": 57
+src_range:
+- 9008
+- 9008
+target_cards:
+- 1
+- 1
+targets: []

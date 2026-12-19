@@ -4,8 +4,8 @@
 
 ## 1. 概要
 
-- 照合したカード：56 件（retired を除く）
-- DOI を Crossref で解決：47 件
+- 照合したカード：57 件（retired を除く）
+- DOI を Crossref で解決：48 件
 - 識別子を API で補完：0 件
 - 食い違い：0 件
 - source_class の判定差：2 件
@@ -97,3 +97,4 @@ ES・GD・IN・LV は人間の委任により判定値を反映済み。HP・UG 
 | EB-054 | False | None | — | 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力 |
 | EB-055 | True | True | — | Crossrefに license の記載なし（source_class は現状維持） |
 | EB-056 | False | None | — | 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外 |
+| EB-057 | True | True | https://www.elsevier.com/tdm/userlicense/1.0/ |  |

@@ -2,7 +2,7 @@
 
 [← 一覧に戻る](README.md)　更新：2026-12-19
 
-全 56 件のうち、監修済み 0 件。
+全 57 件のうち、監修済み 0 件。
 
 ## EBMの基礎
 
@@ -208,27 +208,27 @@
 > 閉経後ホルモン療法では、観察研究とランダム化試験で冠動脈疾患への効果の向きが逆になった。看護師の大規模観察研究（Nurses Health Study、48,470人）では、エストロゲン使用中の人の主要冠動脈疾患の相対リスクは0.56と低かった。一方、子宮のある閉経後女性16,608人を対象としたランダム化試験（WHI）では、結合型エストロゲンと酢酸メドロキシプロゲステロンの併用で冠動脈疾患のハザード比は1.29と高くなり、絶対数では1万人・年あたり7件の増加に相当し、試験は平均5.2年で中止された。観察研究では、治療を受ける人の背景の違い（交絡）を割り付けで均せないことが、この食い違いの説明の一つとされる。
 
 - 条件：region: 国際／対象: 医療者・研究者
-- 不確実性：数値は主出典と裏づけ出典の各抄録（PubMed収載）で確認した範囲に限った。WHI の対象は子宮のある女性への併用療法であり、エストロゲン単独療法の試験結果とは異なる。観察研究と試験の食い違いの理由には、交絡のほか、治療開始時期（閉経からの年数）の違いなども議論されており、本カードでは交絡を「説明の一つ」とした。薬剤（結合型エストロゲン、酢酸メドロキシプロゲステロン）の国内承認・保険適用の状況は、本バッチでは PMDA 等で個別に確認できなかったため未確認である。WHI は既存出典 SRC-848（既存カード RP-050 の主出典）を再利用した。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。数値を PubMed の抄録で照合した。
+- 不確実性：数値は主出典と裏づけ出典の各抄録（PubMed収載）で確認した範囲に限った。WHI の対象は子宮のある女性への併用療法であり、エストロゲン単独療法の試験結果とは異なる。観察研究と試験の食い違いの理由には、交絡のほか、治療開始時期（閉経からの年数）の違いなども議論されており、本カードでは交絡を「説明の一つ」とした。薬剤（結合型エストロゲン、酢酸メドロキシプロゲステロン）の国内承認・保険適用の状況は、本バッチでは PMDA 等で個別に確認できなかったため未確認である。WHI は既存出典 SRC-848（既存カード RP-050 の主出典）を再利用した。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。数値を PubMed の抄録で照合した。 本カードは研究方法の例示であり、治療を推奨するものではない。薬剤の国内の承認・保険適用はこのカードでは扱わない。
 - 出典：Rossouw JE, Anderson GL, Prentice RL, et al. Risks and Benefits of Estrogen Plus Progestin in Healthy Postmenopausal Women: Principal Results From the Women's Health Initiative Randomized Controlled Trial. JAMA. 2002;288(3):321-333　[DOI 10.1001/jama.288.3.321](https://doi.org/10.1001/jama.288.3.321)　[PMID 12117397](https://pubmed.ncbi.nlm.nih.gov/12117397/)（区分 RESTRICTED）
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-042&card_id=EB-042&version=e9a833f7ca)　（版 `e9a833f7ca`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-042&card_id=EB-042&version=78143897d4)　（版 `78143897d4`）
 
 ### EB-043　出典照合済み・監修待ち
 
 > 心筋梗塞後の心室性不整脈を抑える薬（エンカイニド、フレカイニド）は、不整脈という代替エンドポイントは抑えたが、患者にとっての真のアウトカムである死亡は増えた（CAST試験）。不整脈を抑えられた患者を無作為に割り付けた試験で、不整脈による死亡は実薬群43人に対しプラセボ群16人だった。1989年の予備報告では、総死亡も実薬群7.7%（56/730）に対しプラセボ群3.0%（22/725）で、相対リスク2.5とされ、エンカイニドとフレカイニドの投与部分は中止された。代替エンドポイントの改善が、そのまま患者の利益になるとは限らない。
 
 - 条件：region: 国際／対象: 医療者・研究者
-- 不確実性：数値（不整脈死43人対16人は主出典の抄録、総死亡56/730対22/725と相対リスク2.5は裏づけ出典の抄録）はいずれも PubMed 収載の抄録で確認した。対象は心筋梗塞後で不整脈が薬で抑えられた患者に限られ、他の不整脈治療一般にそのまま当てはまるものではない。薬剤（エンカイニド、フレカイニド、モリシジン）の国内承認・保険適用の状況は、本バッチでは PMDA 等で個別に確認できなかったため未確認である。主出典は既存出典 SRC-182（既存カード AR-025 の主出典）を再利用した。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。数値を PubMed の抄録で照合した。
+- 不確実性：数値（不整脈死43人対16人は主出典の抄録、総死亡56/730対22/725と相対リスク2.5は裏づけ出典の抄録）はいずれも PubMed 収載の抄録で確認した。対象は心筋梗塞後で不整脈が薬で抑えられた患者に限られ、他の不整脈治療一般にそのまま当てはまるものではない。薬剤（エンカイニド、フレカイニド、モリシジン）の国内承認・保険適用の状況は、本バッチでは PMDA 等で個別に確認できなかったため未確認である。主出典は既存出典 SRC-182（既存カード AR-025 の主出典）を再利用した。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。数値を PubMed の抄録で照合した。 本カードは研究方法の例示であり、治療を推奨するものではない。薬剤の国内の承認・保険適用はこのカードでは扱わない。
 - 出典：Echt DS, Liebson PR, Mitchell LB, et al. Mortality and morbidity in patients receiving encainide, flecainide, or placebo: the Cardiac Arrhythmia Suppression Trial. N Engl J Med. 1991;324(12):781-788　[DOI 10.1056/NEJM199103213241201](https://doi.org/10.1056/NEJM199103213241201)　[PMID 1900101](https://pubmed.ncbi.nlm.nih.gov/1900101/)（区分 RESTRICTED）
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-043&card_id=EB-043&version=497018efd1)　（版 `497018efd1`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-043&card_id=EB-043&version=f73fac62a6)　（版 `f73fac62a6`）
 
 ### EB-044　出典照合済み・監修待ち
 
 > 大規模で全体の結果がはっきりした試験でも、患者を細かく分けたサブグループ解析では偶然による見かけの差が出る。心筋梗塞が疑われる17,187人を対象とした ISIS-2 では、アスピリンは全体で血管死を減らした（804/8,587＝9.4% 対 1,016/8,600＝11.8%）。ところが患者を12の星座（出生の星占い）で分けると、天秤座と双子座の人ではアスピリンの利益が見られず（死亡150人 対 147人）、他の星座では大きな利益が見られるという結果になった。生物学的な根拠のない分け方でもこのような差が出ることから、事前に決めていないサブグループで見つけた差は、まず偶然を疑う必要がある。
 
 - 条件：region: 国際／対象: 医療者・研究者
-- 不確実性：全体の数値（17,187人、アスピリン群の血管死804/8,587、対照群1,016/8,600）は PubMed 収載の抄録で確認した。星座別の内訳（天秤座・双子座で150対147）は ISIS-2 論文自体が示したもので、後の総説（British Journal of Cancer 2011、PMC3068511）でも同じ数値で再掲されていることを確認した。星座は治療効果と無関係な分け方として意図的に選ばれた例示であり、実際のサブグループ解析では事前の仮説、相互作用の検定、他の研究での再現性を合わせて判断する必要がある。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。全体の数値を PubMed の抄録で、星座別の死亡150対147を総説（PMC3068511）の表で照合した。
+- 不確実性：全体の数値（17,187人、アスピリン群の血管死804/8,587、対照群1,016/8,600）は PubMed 収載の抄録で確認した。星座別の内訳（天秤座・双子座で150対147）は ISIS-2 論文自体が示したもので、後の総説（British Journal of Cancer 2011、PMC3068511）でも同じ数値で再掲されていることを確認した。星座は治療効果と無関係な分け方として意図的に選ばれた例示であり、実際のサブグループ解析では事前の仮説、相互作用の検定、他の研究での再現性を合わせて判断する必要がある。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。全体の数値を PubMed の抄録で、星座別の死亡150対147を総説（PMC3068511）の表で照合した。 本カードは研究方法の例示であり、治療を推奨するものではない。薬剤の国内の承認・保険適用はこのカードでは扱わない。
 - 出典：ISIS-2 (Second International Study of Infarct Survival) Collaborative Group. Randomised trial of intravenous streptokinase, oral aspirin, both, or neither among 17,187 cases of suspected acute myocardial infarction: ISIS-2. Lancet. 1988;2(8607):349-360　[DOI 10.1016/S0140-6736(88)92833-4](https://doi.org/10.1016/S0140-6736(88)92833-4)　[PMID 2899772](https://pubmed.ncbi.nlm.nih.gov/2899772/)（区分 RESTRICTED）
-- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-044&card_id=EB-044&version=7ac4e662a7)　（版 `7ac4e662a7`）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-044&card_id=EB-044&version=a45d6d99cb)　（版 `a45d6d99cb`）
 
 ### EB-045　出典照合済み・監修待ち
 
@@ -275,7 +275,7 @@
 - 出典：Ahn HS, Kim HJ, Welch HG. Korea's thyroid-cancer "epidemic": screening and overdiagnosis. New England Journal of Medicine. 2014;371(19):1765-1767　[DOI 10.1056/NEJMp1409841](https://doi.org/10.1056/NEJMp1409841)　[PMID 25372084](https://pubmed.ncbi.nlm.nih.gov/25372084/)（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-049&card_id=EB-049&version=15b7835cf3)　（版 `15b7835cf3`）
 
-**[ここまでの 9 件（EB-041〜EB-049）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20EB-041%E3%80%9CEB-049&cards=EB-041%207a96c65158%0AEB-042%20e9a833f7ca%0AEB-043%20497018efd1%0AEB-044%207ac4e662a7%0AEB-045%209ea81fe28c%0AEB-046%20e7d12bac69%0AEB-047%20d69222d75f%0AEB-048%2096b4ee65cc%0AEB-049%2015b7835cf3)**
+**[ここまでの 9 件（EB-041〜EB-049）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20EB-041%E3%80%9CEB-049&cards=EB-041%207a96c65158%0AEB-042%2078143897d4%0AEB-043%20f73fac62a6%0AEB-044%20a45d6d99cb%0AEB-045%209ea81fe28c%0AEB-046%20e7d12bac69%0AEB-047%20d69222d75f%0AEB-048%2096b4ee65cc%0AEB-049%2015b7835cf3)**
 
 ---
 
@@ -453,7 +453,16 @@
 - 出典：Schünemann HJ, Wiercioch W, Brozek J, et al. GRADE Evidence to Decision (EtD) frameworks for adoption, adaptation, and de novo development of trustworthy recommendations: GRADE-ADOLOPMENT. Journal of Clinical Epidemiology. 2017;81:101-110　[DOI 10.1016/j.jclinepi.2016.09.009](https://doi.org/10.1016/j.jclinepi.2016.09.009)　[PMID 27713072](https://pubmed.ncbi.nlm.nih.gov/27713072/)（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-026&card_id=EB-026&version=e43d107db6)　（版 `e43d107db6`）
 
-**[ここまでの 7 件（EB-008〜EB-026）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20EB-008%E3%80%9CEB-026&cards=EB-008%209622995336%0AEB-009%20abb77e922c%0AEB-010%20f21a347ffa%0AEB-023%20bb295a9032%0AEB-024%20cb15c7433d%0AEB-025%2091467ca031%0AEB-026%20e43d107db6)**
+### EB-057　出典照合済み・監修待ち
+
+> AGREE IIの後継となるAGREE IIIの開発が、国際コンソーシアム（AGREE III Consortium）によって2025年に開始された。2010年公表のAGREE IIは診療ガイドラインの質の評価の国際標準として使われてきたが、その後の変化、すなわち随時更新されるガイドライン（living guideline）の広がり、公平性への明示的な配慮、利害関係者の関与の拡大、ガイドライン作成への人工知能の統合などを反映し、信頼でき、包摂的で、実装可能なガイドラインを支える現代化した評価道具を作ることが宣言された。資金はカナダ保健研究機構（CIHR）が担い、道具の更新にとどまらず研修資料や補助ツールの開発も目指すとされる。AGREE IIIは開発段階にあり、現行の評価道具は引き続きAGREE IIである。
+
+- 条件：region: 国際／対象: 診療ガイドライン作成者・研究者
+- 不確実性：主出典は論説（commentary）で、PubMedに抄録はない。主張は論説の書誌情報と AGREE Enterprise 公式発表で確認できる範囲（開発開始の宣言、反映を目指す変化の例、CIHRの資金、開発段階であること）に限った。AGREE IIIの項目・領域構成や公表時期は未定であり、主張には含めていない。 登録時（2026-12-19）に、DOI・PMID（40845928）・ライセンス（Crossref は Elsevier の TDM ライセンスのみ）を Crossref・PubMed で照合し、開発開始・2010年の AGREE II・living guideline・公平性・利害関係者の関与・AI の統合・CIHR の資金・研修資料と補助ツール・開発段階であることを AGREE Enterprise の公式発表（2025-09-08）で確かめた。最後の文（現行の評価道具は引き続き AGREE II）は、公式発表が「開発段階」とし、公式サイトで AGREE II の配布と研修が続いていることからの記述で、明示の文言ではない。出典番号 SRC-9008 は作り手の番号のまま使った（補強カード用の連番 SRC-9000〜9007 の続きで、空き番号）。
+- 出典：AGREE III Consortium. It's time for an update: AGREE III, the next iteration of guideline appraisal. J Clin Epidemiol. 2025;187:111935　[DOI 10.1016/j.jclinepi.2025.111935](https://doi.org/10.1016/j.jclinepi.2025.111935)　[PMID 40845928](https://pubmed.ncbi.nlm.nih.gov/40845928/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-057&card_id=EB-057&version=f7c81989ea)　（版 `f7c81989ea`）
+
+**[ここまでの 8 件（EB-008〜EB-057）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20EB-008%E3%80%9CEB-057&cards=EB-008%209622995336%0AEB-009%20abb77e922c%0AEB-010%20f21a347ffa%0AEB-023%20bb295a9032%0AEB-024%20cb15c7433d%0AEB-025%2091467ca031%0AEB-026%20e43d107db6%0AEB-057%20f7c81989ea)**
 
 ---
 

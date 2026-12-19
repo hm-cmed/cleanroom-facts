@@ -206,3 +206,4 @@
 - 2026-12-18：ME_024・ME_025 補強カード（YAML 入りの再納品）を登録。ME-139〜142、出典 SRC-9308〜9311（仮番号 SRC-9112〜9115 から振り直し）。原典と照合（WHO 原版と WHO ニュース、Eloranta の PMC 全文、IPEC 第3版、Wu の PubMed 抄録）。新ルールで ME-140・142 を verified_sources に昇格（reports/03_promotions_20261218_2.md）。ME-139・141 は識別子なしのため draft（三原の判断待ちの1,193枚と同じ扱い）。promote_verified.py を、同じ日のレポートを上書きしないよう修正。
 - 2026-12-19：ME 第7弾・EB 第3弾の依頼文を作成（docs/tasks/round_ME7_EB3_request.md）。ME-143〜162・SRC-9320〜9379、EB-037〜056・SRC-9380〜9439 を予約。
 - 2026-12-19：ME 第7弾・EB 第3弾を登録（ME-143〜162 のうち ME-147 を除く19枚、EB-037〜056 の20枚）。出典 SRC-9320〜9427 のうち50件。照合済みの33枚を verified_sources に昇格。ME-147 は保留（proposals/ME7_EB3_holds_20261219.md）。ME-153 の区分を CC BY-NC のため RESTRICTED に直した。
+- 2026-12-19：ME7・EB3 の独立検証を反映（巻号・頁、PMCID、薬剤の注記）。EB-057（AGREE III、EB_020 補強、SRC-9008）を登録し、verified_sources に昇格。
