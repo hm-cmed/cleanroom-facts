@@ -1,8 +1,8 @@
 # EB 根拠に基づく医療・研究方法（EBM、レビュー論文の作成、診療ガイドラインの作成、患者・市民参画） の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-18
+[← 一覧に戻る](README.md)　更新：2026-12-19
 
-全 36 件のうち、監修済み 0 件。
+全 56 件のうち、監修済み 0 件。
 
 ## EBMの基礎
 
@@ -154,7 +154,128 @@
 - 出典：Keene ON, Lynggaard H, Englert S, Lanius V, Wright D. Why estimands are needed to define treatment effects in clinical trials. BMC Medicine. 2023;21:276　[DOI 10.1186/s12916-023-02969-6](https://doi.org/10.1186/s12916-023-02969-6)　[PMID 37501156](https://pubmed.ncbi.nlm.nih.gov/37501156/)（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-036&card_id=EB-036&version=c58245ea7a)　（版 `c58245ea7a`）
 
-**[ここまでの 6 件（EB-031〜EB-036）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20EB-031%E3%80%9CEB-036&cards=EB-031%20cc3784b043%0AEB-032%2025606ac26d%0AEB-033%20427191ac85%0AEB-034%20d3756ec448%0AEB-035%2034075e3d5e%0AEB-036%20c58245ea7a)**
+### EB-037　出典照合済み・監修待ち
+
+> 相対リスク減少（RRR）と絶対リスク減少（ARR）は、同じ治療効果を表す2つの指標である。RRRは対照群のリスクに対する減少の割合、ARRは群間のリスクの差そのもので、もとのリスクが低いほど、同じRRRでもARRは小さくなる。介入研究35件（比較83件）を集めたCochraneレビューでは、ARRと比べてRRRは、理解の程度にはほとんど差がなかった（標準化平均差0.02）一方で、効果が大きく見える（同0.41）と受け止められ、説得力が高い（同0.66）と評価された。つまり、相対値だけの提示は、絶対的な差が小さい場合でも効果を実際より大きく感じさせることがある。
+
+- 条件：region: 国際／対象: 医療者・研究者
+- 不確実性：数値（研究35件・比較83件、標準化平均差0.02・0.41・0.66）は PubMed 収載の抄録で確認した（本文未確認のため、主張は抄録で確認できる範囲に限った）。エビデンスの質は著者らにより中等度とされ、対象に政策決定者は含まれていない。本カードはリスク減少の2つの表し方と受け止め方の差に限定し、NNTそのものの定義・限界・使用中止提案は既存カード EB-016・EB-030・EB-031 で担われている内容なので扱っていない。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。数値を PubMed の抄録で照合した。
+- 出典：Akl EA, Oxman AD, Herrin J, Vist GE, Terrenato I, Sperati F, Costiniuk C, Blank D, Schünemann H. Using alternative statistical formats for presenting risks and risk reductions. Cochrane Database of Systematic Reviews. 2011;(3):CD006776　[DOI 10.1002/14651858.CD006776.pub2](https://doi.org/10.1002/14651858.CD006776.pub2)　[PMID 21412897](https://pubmed.ncbi.nlm.nih.gov/21412897/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-037&card_id=EB-037&version=4201efcaea)　（版 `4201efcaea`）
+
+### EB-038　出典照合済み・監修待ち
+
+> 確率の情報は、パーセントや確率の形で示すより、自然頻度（たとえば「1000人中10人」のように、もとの集団の人数を保った人数の形）で示した方が、正確に理解しやすくなる。専門家を含む多くの人は、条件付き確率を組み合わせる判断（検査で陽性だった人が実際に病気である確率の見積もりなど）を苦手とするが、情報を自然頻度で表すと、その難しさはかなり小さくなることが示されている。もとの集団の大きさ（基準率）が人数の形で見えることが、判断を助けている。
+
+- 条件：region: 国際／対象: 医療者・研究者
+- 不確実性：主出典は Science の短い論説（2頁）で、主張は PubMed 収載の抄録で確認できる範囲（自然頻度で示すと難しさがかなり減ること、医療・法判断・教育への応用が論じられていること）に限った。具体的な実験の正答率などの数値は、もとの実験研究（1990年代の別論文）のもので主出典の抄録には含まれないため、本カードには入れていない。裏づけの標準化平均差0.69は SRC-9380 の抄録で確認した。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。
+- 出典：Hoffrage U, Lindsey S, Hertwig R, Gigerenzer G. Medicine: Communicating statistical information. Science. 2000;290(5500):2261-2262　[DOI 10.1126/science.290.5500.2261](https://doi.org/10.1126/science.290.5500.2261)　[PMID 11188724](https://pubmed.ncbi.nlm.nih.gov/11188724/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-038&card_id=EB-038&version=4eff71b0c7)　（版 `4eff71b0c7`）
+
+### EB-039　出典照合済み・監修待ち
+
+> オッズ比は、イベントの有無のオッズ（起きる割合を起きない割合で割ったもの）どうしの比であり、リスク比（割合どうしの比）とは別の指標である。イベントがまれなときは両者は近い値になるが、イベントがよくあるときはオッズ比の方が1から遠く離れ、リスク比より効果が大きく見える。たとえば割合が94%と13%の比較では、リスク比は約7なのにオッズ比は約88になった例が報告されている。オッズ比をリスク比のように読むのは、イベントが両群ともまれ（目安として20〜30%未満）な場合に限るべきである。
+
+- 条件：region: 国際／対象: 医療者・研究者
+- 不確実性：数値例（29/31＝94%と10/75＝13%、リスク比約7、オッズ比約88、まれの目安20〜30%未満）は主出典の全文（PMC1114216）で確認した。この例は治療効果ではなく、レビュー論文の結論の向きを比べた観察的な比較である。主出典は編集者への手紙形式の短い記事であり、症例対照研究ではオッズ比が有用であること、ロジスティック回帰による調整にはオッズ比が使われることも同じ記事に書かれている。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。
+- 出典：Altman DG, Deeks JJ, Sackett DL. Odds ratios should be avoided when events are common. BMJ. 1998;317(7168):1318　[DOI 10.1136/bmj.317.7168.1318](https://doi.org/10.1136/bmj.317.7168.1318)　[PMID 9804732](https://pubmed.ncbi.nlm.nih.gov/9804732/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-039&card_id=EB-039&version=99a67588a7)　（版 `99a67588a7`）
+
+### EB-040　出典照合済み・監修待ち
+
+> ハザード比は、追跡期間の各時点におけるイベントの起こりやすさ（ハザード）の、群と群の比である。たとえばハザード比1.2は、比例ハザードの前提のもとで、追跡中のどの時点でも介入群のハザードが対照群より20%高いと読むものであり、期間全体を通じた累積の発生割合が20%高いという意味ではない。そのためハザード比だけでは、絶対的な差（何人中何人に差が出るか）は分からない。信頼区間が1を含む場合は、差がない可能性と両立する。絶対効果を知るには、生存曲線や時点ごとの発生割合を併せて見る必要がある。
+
+- 条件：region: 国際／対象: 医療者・研究者
+- 不確実性：主出典の BMJ ページで確認できたのは冒頭部分（小児死亡の試験でハザード比1.2、95%信頼区間0.77〜1.89という設例）までで、全文は購読制のため、主張は設例とハザード比の標準的な定義の範囲に限った。この論文は PubMed 未収載で PMID がなく、DOI で特定した。OPEN を優先して探したが、ハザード比の読み方を単独で扱う OPEN の総説を確認できなかったため BMJ の記事を用い RESTRICTED とした。比例ハザードの前提が崩れる場合の代替（RMST）は既存カード EB-035 で扱われている。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。
+- 出典：Sedgwick P. Hazard ratios. BMJ. 2011;343:d5918　[DOI 10.1136/bmj.d5918](https://doi.org/10.1136/bmj.d5918)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-040&card_id=EB-040&version=0e8f0b73ca)　（版 `0e8f0b73ca`）
+
+**[ここまでの 10 件（EB-031〜EB-040）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20EB-031%E3%80%9CEB-040&cards=EB-031%20cc3784b043%0AEB-032%2025606ac26d%0AEB-033%20427191ac85%0AEB-034%20d3756ec448%0AEB-035%2034075e3d5e%0AEB-036%20c58245ea7a%0AEB-037%204201efcaea%0AEB-038%204eff71b0c7%0AEB-039%2099a67588a7%0AEB-040%200e8f0b73ca)**
+
+---
+
+### EB-041　出典照合済み・監修待ち
+
+> 二分された検査結果については、陽性尤度比と陰性尤度比を感度・特異度から直接計算できる。陽性尤度比は感度を（1−特異度）で割ったもの、陰性尤度比は（1−感度）を特異度で割ったものである。目安として、尤度比が10を超える結果は病気がある方向へ、0.1未満の結果は病気がない方向へ、それぞれ強い根拠になるとされる。感度・特異度が「病気の有無から結果を見る」向きの指標であるのに対し、尤度比は結果から検査後確率を更新するために使える点が実用上の違いである。
+
+- 条件：region: 国際／対象: 医療者・研究者
+- 不確実性：主張は主出典の全文（PMC478236）で確認した。算出例として出典が挙げる喫煙歴と気道閉塞性疾患の数値（40 pack-years 以上で尤度比約20）は、検査ではなく病歴の例であり、本カードの主張文には含めていない。尤度比10超・0.1未満の目安は出典が「ほとんどの状況で」と条件を付けた目安であり、疾患や場面によって当てはまらない場合がある。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。
+- 出典：Deeks JJ, Altman DG. Diagnostic tests 4: likelihood ratios. BMJ. 2004;329(7458):168-169　[DOI 10.1136/bmj.329.7458.168](https://doi.org/10.1136/bmj.329.7458.168)　[PMID 15258077](https://pubmed.ncbi.nlm.nih.gov/15258077/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-041&card_id=EB-041&version=7a96c65158)　（版 `7a96c65158`）
+
+### EB-042　出典照合済み・監修待ち
+
+> 閉経後ホルモン療法では、観察研究とランダム化試験で冠動脈疾患への効果の向きが逆になった。看護師の大規模観察研究（Nurses Health Study、48,470人）では、エストロゲン使用中の人の主要冠動脈疾患の相対リスクは0.56と低かった。一方、子宮のある閉経後女性16,608人を対象としたランダム化試験（WHI）では、結合型エストロゲンと酢酸メドロキシプロゲステロンの併用で冠動脈疾患のハザード比は1.29と高くなり、絶対数では1万人・年あたり7件の増加に相当し、試験は平均5.2年で中止された。観察研究では、治療を受ける人の背景の違い（交絡）を割り付けで均せないことが、この食い違いの説明の一つとされる。
+
+- 条件：region: 国際／対象: 医療者・研究者
+- 不確実性：数値は主出典と裏づけ出典の各抄録（PubMed収載）で確認した範囲に限った。WHI の対象は子宮のある女性への併用療法であり、エストロゲン単独療法の試験結果とは異なる。観察研究と試験の食い違いの理由には、交絡のほか、治療開始時期（閉経からの年数）の違いなども議論されており、本カードでは交絡を「説明の一つ」とした。薬剤（結合型エストロゲン、酢酸メドロキシプロゲステロン）の国内承認・保険適用の状況は、本バッチでは PMDA 等で個別に確認できなかったため未確認である。WHI は既存出典 SRC-848（既存カード RP-050 の主出典）を再利用した。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。数値を PubMed の抄録で照合した。
+- 出典：Rossouw JE, Anderson GL, Prentice RL, et al. Risks and Benefits of Estrogen Plus Progestin in Healthy Postmenopausal Women: Principal Results From the Women's Health Initiative Randomized Controlled Trial. JAMA. 2002;288(3):321-333　[DOI 10.1001/jama.288.3.321](https://doi.org/10.1001/jama.288.3.321)　[PMID 12117397](https://pubmed.ncbi.nlm.nih.gov/12117397/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-042&card_id=EB-042&version=e9a833f7ca)　（版 `e9a833f7ca`）
+
+### EB-043　出典照合済み・監修待ち
+
+> 心筋梗塞後の心室性不整脈を抑える薬（エンカイニド、フレカイニド）は、不整脈という代替エンドポイントは抑えたが、患者にとっての真のアウトカムである死亡は増えた（CAST試験）。不整脈を抑えられた患者を無作為に割り付けた試験で、不整脈による死亡は実薬群43人に対しプラセボ群16人だった。1989年の予備報告では、総死亡も実薬群7.7%（56/730）に対しプラセボ群3.0%（22/725）で、相対リスク2.5とされ、エンカイニドとフレカイニドの投与部分は中止された。代替エンドポイントの改善が、そのまま患者の利益になるとは限らない。
+
+- 条件：region: 国際／対象: 医療者・研究者
+- 不確実性：数値（不整脈死43人対16人は主出典の抄録、総死亡56/730対22/725と相対リスク2.5は裏づけ出典の抄録）はいずれも PubMed 収載の抄録で確認した。対象は心筋梗塞後で不整脈が薬で抑えられた患者に限られ、他の不整脈治療一般にそのまま当てはまるものではない。薬剤（エンカイニド、フレカイニド、モリシジン）の国内承認・保険適用の状況は、本バッチでは PMDA 等で個別に確認できなかったため未確認である。主出典は既存出典 SRC-182（既存カード AR-025 の主出典）を再利用した。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。数値を PubMed の抄録で照合した。
+- 出典：Echt DS, Liebson PR, Mitchell LB, et al. Mortality and morbidity in patients receiving encainide, flecainide, or placebo: the Cardiac Arrhythmia Suppression Trial. N Engl J Med. 1991;324(12):781-788　[DOI 10.1056/NEJM199103213241201](https://doi.org/10.1056/NEJM199103213241201)　[PMID 1900101](https://pubmed.ncbi.nlm.nih.gov/1900101/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-043&card_id=EB-043&version=497018efd1)　（版 `497018efd1`）
+
+### EB-044　出典照合済み・監修待ち
+
+> 大規模で全体の結果がはっきりした試験でも、患者を細かく分けたサブグループ解析では偶然による見かけの差が出る。心筋梗塞が疑われる17,187人を対象とした ISIS-2 では、アスピリンは全体で血管死を減らした（804/8,587＝9.4% 対 1,016/8,600＝11.8%）。ところが患者を12の星座（出生の星占い）で分けると、天秤座と双子座の人ではアスピリンの利益が見られず（死亡150人 対 147人）、他の星座では大きな利益が見られるという結果になった。生物学的な根拠のない分け方でもこのような差が出ることから、事前に決めていないサブグループで見つけた差は、まず偶然を疑う必要がある。
+
+- 条件：region: 国際／対象: 医療者・研究者
+- 不確実性：全体の数値（17,187人、アスピリン群の血管死804/8,587、対照群1,016/8,600）は PubMed 収載の抄録で確認した。星座別の内訳（天秤座・双子座で150対147）は ISIS-2 論文自体が示したもので、後の総説（British Journal of Cancer 2011、PMC3068511）でも同じ数値で再掲されていることを確認した。星座は治療効果と無関係な分け方として意図的に選ばれた例示であり、実際のサブグループ解析では事前の仮説、相互作用の検定、他の研究での再現性を合わせて判断する必要がある。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。全体の数値を PubMed の抄録で、星座別の死亡150対147を総説（PMC3068511）の表で照合した。
+- 出典：ISIS-2 (Second International Study of Infarct Survival) Collaborative Group. Randomised trial of intravenous streptokinase, oral aspirin, both, or neither among 17,187 cases of suspected acute myocardial infarction: ISIS-2. Lancet. 1988;2(8607):349-360　[DOI 10.1016/S0140-6736(88)92833-4](https://doi.org/10.1016/S0140-6736(88)92833-4)　[PMID 2899772](https://pubmed.ncbi.nlm.nih.gov/2899772/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-044&card_id=EB-044&version=7ac4e662a7)　（版 `7ac4e662a7`）
+
+### EB-045　出典照合済み・監修待ち
+
+> 平均への回帰とは、1回目の測定で極端な値だった人は、2回目の測定では平均に近い値になりやすいという現象である。測定にはばらつきが伴うため、たまたま高い値が出た人が選ばれやすく、次回は偶然の上振れが消えて値が下がる。このため、血圧や痛みなどの値が高い人を集めて治療し、次回の値が下がったことだけを見ると、治療の効果がなくても改善したように見える。効果を確かめるには、治療しない対照群との比較や、複数回の測定による基準値の安定化が必要になる。
+
+- 条件：region: 国際／対象: 医療者・研究者
+- 不確実性：主出典の全文（PMC2540330）はスキャン画像形式で本文テキストを抽出できなかったため、本カードは数値を使わず、平均への回帰という概念の標準的な整理の範囲に限った。書誌・DOI・PMID・PMCID は PubMed と Crossref で確認した。自然経過やプラセボ効果など、値が下がる他の理由とは別の現象であり、実際の場面ではこれらが重なって起きる。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。
+- 出典：Bland JM, Altman DG. Regression towards the mean. BMJ. 1994;308(6942):1499　[DOI 10.1136/bmj.308.6942.1499](https://doi.org/10.1136/bmj.308.6942.1499)　[PMID 8019287](https://pubmed.ncbi.nlm.nih.gov/8019287/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-045&card_id=EB-045&version=9ea81fe28c)　（版 `9ea81fe28c`）
+
+### EB-046　出典照合済み・監修待ち
+
+> ITT（intention-to-treat）解析は、無作為に割り付けられた全員を、実際に治療を受けたかどうかやプロトコルを守ったかどうかによらず、割り付けられた群のまま解析する方法で、推奨される主要な解析方針とされる。これに対し per-protocol 解析は、プロトコルを守った人だけに限る解析で、守らなかった人を除くことで割付による群間の均衡が崩れ、結果が偏るおそれがある。CONSORT 2025 の説明文書は、「modified ITT」や「per protocol」といった呼び名だけで済ませず、どの参加者をどの群に含めたかを明確に定義して報告するよう求めている。
+
+- 条件：region: 国際／対象: 医療者・研究者
+- 不確実性：主張は主出典の全文（PMC11995452）で確認した。説明文書は ITT を「全ての無作為化参加者を含め、割り付けられた群に留める」ことと定義し、欠測や非遵守のために厳密な ITT が難しいことも述べている。per-protocol 解析が常に誤りというわけではなく、非劣性試験などでは役割があるが、本カードは CONSORT 2025 説明文書が求める報告の定義の明確化に範囲を限った。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。
+- 出典：Hopewell S, Chan AW, Collins GS, et al. CONSORT 2025 explanation and elaboration: updated guideline for reporting randomised trials. BMJ. 2025;389:e081124　[DOI 10.1136/bmj-2024-081124](https://doi.org/10.1136/bmj-2024-081124)　[PMID 40228832](https://pubmed.ncbi.nlm.nih.gov/40228832/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-046&card_id=EB-046&version=e7d12bac69)　（版 `e7d12bac69`）
+
+### EB-047　出典照合済み・監修待ち
+
+> 非劣性試験は、新しい治療が標準治療より効果で劣るとしても、あらかじめ定めた許容できる劣りの幅（非劣性マージン）の範囲内にあることを示すために行われる。マージンは試験開始前に、標準治療の効果の大きさと臨床的に許容できる差をもとに決めておく必要があり、結果を見てから決めてはならない。判定は、新治療と標準治療の効果の差の信頼区間がマージンを超えて劣る側に入らないかどうかで見る。非劣性試験では、解析の仕方によって結論が動きやすく、治療を受けた集団だけの解析（per-protocol）と割付集団全体の解析（ITT）の両方で非劣性が保たれるかを確認することが求められる。
+
+- 条件：region: 国際／対象: 医療者・研究者
+- 不確実性：主出典は CONSORT 2010 の非劣性・同等性試験への拡張版（2012年）で、書誌と DOI・PMID は PubMed と Crossref で確認した。チェックリストの項目文そのものは転記していない。非劣性が示されても優越性が示されたことにはならず、標準治療自体が有効でなかった状況（assay sensitivity が保たれない状況）では非劣性の結論が成り立たない点は、解釈上の限界として残る。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。
+- 出典：Piaggio G, Elbourne DR, Pocock SJ, Evans SJW, Altman DG. Reporting of noninferiority and equivalence randomized trials: extension of the CONSORT 2010 statement. JAMA. 2012;308(24):2594-2604　[DOI 10.1001/jama.2012.87802](https://doi.org/10.1001/jama.2012.87802)　[PMID 23268518](https://pubmed.ncbi.nlm.nih.gov/23268518/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-047&card_id=EB-047&version=d69222d75f)　（版 `d69222d75f`）
+
+### EB-048　出典照合済み・監修待ち
+
+> 臨床的に意味のある最小の差（MCID、患者報告アウトカムの分野では最小重要差 MID とも呼ばれる）は、患者が意味のある変化として受け止める、スコアの最も小さい変化の大きさである。求め方には、患者自身の全体的な変化の評価など外的な物差しと結びつける方法（アンカー法）と、標準偏差や測定誤差など分布の性質から見積もる方法（分布法）があり、方法によって値が変わる。そのため MCID は尺度に固有の固定値ではなく、対象集団、変化の向き（改善か悪化か）、測定の文脈によって変わりうる値として扱う必要がある。統計的に有意な差があっても MCID に届かなければ、患者にとって意味のある差とは言えない。
+
+- 条件：region: 国際／対象: 医療者・研究者
+- 不確実性：主出典は患者報告アウトカム（PRO）を対象とした推奨方法の総説で、書誌と DOI・PMID は PubMed と Crossref で確認した。主張は抄録と総説の枠組みで確認できる範囲に限った。痛みや身体機能など PRO 以外のアウトカムへの MCID の当てはめは分野ごとに別途検討が要り、本カードの範囲外とした。用語は分野により MCID と MID が使い分けられており、両者が同じものを指すとは限らない点に注意が要る。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。
+- 出典：Revicki D, Hays RD, Cella D, Sloan J. Recommended methods for determining responsiveness and minimally important differences for patient-reported outcomes. Journal of Clinical Epidemiology. 2008;61(2):102-109　[DOI 10.1016/j.jclinepi.2007.03.012](https://doi.org/10.1016/j.jclinepi.2007.03.012)　[PMID 18177782](https://pubmed.ncbi.nlm.nih.gov/18177782/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-048&card_id=EB-048&version=96b4ee65cc)　（版 `96b4ee65cc`）
+
+### EB-049　出典照合済み・監修待ち
+
+> 検診には、病気の発症や死亡が早まったわけではないのに、見つかる時期が早まった分だけ診断後の生存期間が長く見えるリードタイム・バイアスと、放っておいても症状や死亡につながらなかった病気まで見つけてしまう過剰診断がある。韓国では超音波による甲状腺がん検診が広がった時期に、甲状腺がんの診断率は1993年から2011年にかけて約15倍に増えたのに、甲状腺がんによる死亡率はほぼ変わらなかった。増加分はほぼ乳頭がんの検出によるもので、この組み合わせは、治療を要しないがんまで診断していた過剰診断の姿とされる。
+
+- 条件：region: 韓国／対象: 医療者
+- 不確実性：RESTRICTED 出典のため、数値（診断率が1993年から2011年に約15倍、死亡率はほぼ不変、増加は乳頭がんの検出による）と方向性だけを自作の文で書いた。本文は Perspective（論説）で、韓国の登録データに基づく記述であり、検診と過剰診断の因果を個人レベルで検証した研究ではない。診断率の絶対値（人口10万人あたりの率）の細部は本カードでは扱っていない。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。
+- 出典：Ahn HS, Kim HJ, Welch HG. Korea's thyroid-cancer "epidemic": screening and overdiagnosis. New England Journal of Medicine. 2014;371(19):1765-1767　[DOI 10.1056/NEJMp1409841](https://doi.org/10.1056/NEJMp1409841)　[PMID 25372084](https://pubmed.ncbi.nlm.nih.gov/25372084/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-049&card_id=EB-049&version=15b7835cf3)　（版 `15b7835cf3`）
+
+**[ここまでの 9 件（EB-041〜EB-049）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20EB-041%E3%80%9CEB-049&cards=EB-041%207a96c65158%0AEB-042%20e9a833f7ca%0AEB-043%20497018efd1%0AEB-044%207ac4e662a7%0AEB-045%209ea81fe28c%0AEB-046%20e7d12bac69%0AEB-047%20d69222d75f%0AEB-048%2096b4ee65cc%0AEB-049%2015b7835cf3)**
 
 ---
 
@@ -232,7 +353,38 @@
 - 出典：Moher D, Shamseer L, Clarke M, Ghersi D, Liberati A, Petticrew M, Shekelle P, Stewart LA; PRISMA-P Group. Preferred reporting items for systematic review and meta-analysis protocols (PRISMA-P) 2015 statement. Systematic Reviews. 2015;4:1　[DOI 10.1186/2046-4053-4-1](https://doi.org/10.1186/2046-4053-4-1)　[PMID 25554246](https://pubmed.ncbi.nlm.nih.gov/25554246/)（区分 OPEN）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-022&card_id=EB-022&version=5dbbeb7092)　（版 `5dbbeb7092`）
 
-**[ここまでの 8 件（EB-004〜EB-022）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20EB-004%E3%80%9CEB-022&cards=EB-004%20f70b9b7db7%0AEB-005%201c844a950d%0AEB-006%2091e810f19b%0AEB-007%20f248f607a0%0AEB-013%20d73ae666c6%0AEB-020%207de7043271%0AEB-021%20d582c66948%0AEB-022%205dbbeb7092)**
+### EB-050　出典照合済み・監修待ち
+
+> 出版バイアスは、公表された論文だけを見ると効果が実際より大きく見える形で現れることがある。抗うつ薬12剤の試験について、米国食品医薬品局（FDA）に登録された74件の試験と公表論文を突き合わせた研究では、FDAが肯定的と判断した試験はほぼ全て公表された一方、FDAが否定的または疑問ありと判断した試験の多くは未公表か、肯定的に見える形で公表されていた。その結果、公表文献だけでは試験の94%が肯定的に見えたが、FDAの記録では肯定的な試験は51%で、効果の大きさも公表文献に基づく推定の方が全体で32%大きく出ていた。
+
+- 条件：region: 米国／対象: 研究者・医療者
+- 不確実性：RESTRICTED 出典のため、数値（対象12剤・参加者12,564人、FDA登録74件のうち31%が未公表、公表文献では94%が肯定的に見えたのに対しFDA記録では51%、効果量の増分は全体で32%）は抄録で確認した範囲を自作の文で書いた。対象は1981〜2004年にFDAへ承認申請された抗うつ薬の試験で、他の薬剤領域や現在の公表慣行にそのまま当てはまるとは限らない。対象12剤には日本で未承認の薬剤も含まれ、国内の承認・保険適用の状況は薬剤ごとに異なるため、個別の薬剤の国内使用可否は本カードでは扱わない。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。数値を PubMed の抄録で照合した。
+- 出典：Turner EH, Matthews AM, Linardatos E, Tell RA, Rosenthal R. Selective publication of antidepressant trials and its influence on apparent efficacy. New England Journal of Medicine. 2008;358(3):252-260　[DOI 10.1056/NEJMsa065779](https://doi.org/10.1056/NEJMsa065779)　[PMID 18199864](https://pubmed.ncbi.nlm.nih.gov/18199864/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-050&card_id=EB-050&version=fbfa7e29c1)　（版 `fbfa7e29c1`）
+
+### EB-051　出典照合済み・監修待ち
+
+> メタ解析で研究間の結果のばらつき（異質性）を読む指標に I² がある。I² は、研究間のばらつき全体のうち、偶然の誤差ではなく研究間の本当の違いによる部分が占める割合を百分率で表したもので、0%から100%の値をとる。目安として25%が低い、50%が中くらい、75%が高い異質性とされるが、これは大まかな目安であり、線引きで結論を固定するものではない。I² が大きくても、それだけで統合してはいけないことにはならず、効果の向きや大きさのばらつき方と、対象や方法の違いを合わせて読む必要がある。
+
+- 条件：region: 国際／対象: 研究者
+- 不確実性：数値の目安（25%・50%・75%）は主出典の本文（PMC192859 の全文）で確認した。I² は研究の数や各研究の精確さの影響を受けるため、同じ程度の研究間の違いでも I² の値は変わりうる。異質性の絶対的な大きさ（効果そのもののばらつき、τ² など）は I² だけでは分からない。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。
+- 出典：Higgins JPT, Thompson SG, Deeks JJ, Altman DG. Measuring inconsistency in meta-analyses. BMJ. 2003;327(7414):557-560　[DOI 10.1136/bmj.327.7414.557](https://doi.org/10.1136/bmj.327.7414.557)　[PMID 12958120](https://pubmed.ncbi.nlm.nih.gov/12958120/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-051&card_id=EB-051&version=245cc40b42)　（版 `245cc40b42`）
+
+**[ここまでの 10 件（EB-004〜EB-051）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20EB-004%E3%80%9CEB-051&cards=EB-004%20f70b9b7db7%0AEB-005%201c844a950d%0AEB-006%2091e810f19b%0AEB-007%20f248f607a0%0AEB-013%20d73ae666c6%0AEB-020%207de7043271%0AEB-021%20d582c66948%0AEB-022%205dbbeb7092%0AEB-050%20fbfa7e29c1%0AEB-051%20245cc40b42)**
+
+---
+
+### EB-052　出典照合済み・監修待ち
+
+> スコーピングレビューは、ある領域にどのような研究や知見があるかを幅広く地図のように整理し、概念の範囲や研究の空白を示すためのレビューで、特定の疑問への効果の大きさを統合して答えることを目的としない。そのため、採用した研究のバイアスリスク評価やメタ解析は必須ではなく、疑問は対象・概念・文脈の枠で広く立てる。報告には PRISMA のスコーピングレビュー拡張版（PRISMA-ScR）があり、必須20項目と任意2項目からなるチェックリストで、題名でスコーピングレビューと明示することなどが求められる。効果の推定を目的とするシステマティックレビューとは、目的も方法も報告の型も異なる。
+
+- 条件：region: 国際／対象: 研究者
+- 不確実性：チェックリストの項目数（必須20項目・任意2項目）は主出典の公表値で、項目文そのものは転記していない。書誌と DOI・PMID は PubMed と Crossref で確認した。スコーピングレビューでも、目的によってはバイアスリスク評価を行う場合があり、「必須ではない」は一律に評価をしないという意味ではない。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。裏づけの Munn ら 2018 の PMID は、作り手の 30445966 ではなく 30453902 であることを PubMed で確認し、差し替えた。ライセンスは CC BY 4.0（Crossref）。
+- 出典：Tricco AC, Lillie E, Zarin W, et al. PRISMA Extension for Scoping Reviews (PRISMA-ScR): checklist and explanation. Annals of Internal Medicine. 2018;169(7):467-473　[DOI 10.7326/M18-0850](https://doi.org/10.7326/M18-0850)　[PMID 30178033](https://pubmed.ncbi.nlm.nih.gov/30178033/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-052&card_id=EB-052&version=2695779df4)　（版 `2695779df4`）
+
+**[ここまでの 1 件（EB-052）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20EB-052&cards=EB-052%202695779df4)**
 
 ---
 
@@ -359,6 +511,48 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-014&card_id=EB-014&version=560c02718d)　（版 `560c02718d`）
 
 **[ここまでの 1 件（EB-014）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20EB-014&cards=EB-014%20560c02718d)**
+
+---
+
+## 研究の報告と公正
+
+### EB-053　出典照合済み・監修待ち
+
+> 研究の種類ごとに、何を報告すべきかを定めた報告ガイドラインがあり、代表的なものに、ランダム化試験の結果報告の CONSORT（2025年版は30項目のチェックリストと参加者の流れ図）、試験計画書の SPIRIT（2025年版は34項目）、観察研究の STROBE（22項目）、診断精度研究の STARD（30項目）がある。これらは研究の実施方法を決めるものではなく、行ったことを第三者が評価できるように報告するための最低限の項目である。報告ガイドラインは EQUATOR Network のライブラリで研究の種類ごとに検索でき、使う場面では最新の版とその拡張版を確認する。
+
+- 条件：region: 国際／対象: 研究者
+- 不確実性：項目数は各声明の公表値で、チェックリストの項目文そのものは転記していない。各声明のライセンスは版と掲載誌によって異なり、本カードで CC BY 4.0 と確認したのは CONSORT 2025 と SPIRIT 2025 の BMJ 版である。STROBE（2007年）と STARD 2015 のライセンス表示は版ごとに個別確認が要るため、本カードでは OPEN とはしていない（主出典の CONSORT 2025 に基づき source_class は OPEN とした）。SPIRIT 2025 の BMJ 版の PMID・PMCID は確認できなかったため corroboration 内では DOI のみで示した。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。項目数（CONSORT 2025 の30、SPIRIT 2025 の34）を各抄録で照合した。SPIRIT 2025 の PMID 40294953・PMCID PMC12035670 は PubMed で確認した。STARD 2015 は既存の出典 SRC-5522 と同じ文献のため、仮番号 SRC-9421 を SRC-5522 に寄せた（SRC-9421 は欠番）。
+- 出典：Hopewell S, Chan AW, Collins GS, et al. CONSORT 2025 statement: updated guideline for reporting randomised trials. BMJ. 2025;389:e081123　[DOI 10.1136/bmj-2024-081123](https://doi.org/10.1136/bmj-2024-081123)　[PMID 40228833](https://pubmed.ncbi.nlm.nih.gov/40228833/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-053&card_id=EB-053&version=a9e0c7c9e5)　（版 `a9e0c7c9e5`）
+
+### EB-054　下書き（出典の照合前）
+
+> 臨床試験の事前登録は、試験を始める前に、公開された登録簿へ試験の計画を記録しておく仕組みである。医学誌編集者国際委員会（ICMJE）は、最初の参加者を組み入れる前に、世界保健機関の一次登録簿または ClinicalTrials.gov へ登録することを、掲載を検討する条件としている。日本では、臨床研究法に基づく特定臨床研究は実施計画を厚生労働大臣へ提出する仕組み（臨床研究法第5条）になっており、その提出と公表は、厚生労働省が整備する臨床研究実施計画・研究概要公開システム（jRCT）を通じて行われる。登録は結果の良し悪しにかかわらず計画を公開記録として残し、後から計画と報告を比べられるようにするためのものである。
+
+- 条件：region: 日本・国際／対象: 研究者
+- 不確実性：ICMJE の要件は掲載条件としての編集方針であり、法的な登録義務そのものではない。日本の臨床研究法で実施計画の提出が義務となるのは特定臨床研究で、法の対象外の研究や観察研究には、人を対象とする生命科学・医学系研究に関する倫理指針側の登録の求めが別にある（EB-056 参照）。条番号（第2条・第5条）は e-Gov 法令検索の現行条文で確認した。ICMJE 文書は更新されるオンライン文書のため、版は参照時点（2026-12-19）のものとした。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。
+- 出典：International Committee of Medical Journal Editors (ICMJE). Recommendations for the Conduct, Reporting, Editing, and Publication of Scholarly Work in Medical Journals: Clinical Trial Registration（ICMJE 公式文書、オンライン版）　[リンク](https://www.icmje.org/recommendations/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-054&card_id=EB-054&version=821ba830d7)　（版 `821ba830d7`）
+
+### EB-055　出典照合済み・監修待ち
+
+> 撤回された論文の理由で最も多いのは、単なる間違いではなく研究不正である。2012年5月までに PubMed に撤回として収載された生命科学・医学の論文2,047件を調べた研究では、撤回の理由のうち誤りによるものは21.3%にとどまり、不正によるものが67.4%を占めた。不正の内訳は、捏造・改ざんなどの詐欺またはその疑いが43.4%、重複公表が14.2%、剽窃が9.8%だった。撤回通知に書かれた理由だけでは実態が分からない場合があることも、この研究で示されている。
+
+- 条件：region: 国際／対象: 研究者・医療者
+- 不確実性：数値（対象2,047件、不正67.4%、誤り21.3%、詐欺またはその疑い43.4%、重複公表14.2%、剽窃9.8%）は抄録で確認した。対象は2012年5月3日時点で PubMed に撤回として収載された論文で、その後の撤回件数の増加や近年の傾向は本カードの範囲外である。理由の分類は、撤回通知以外の資料（研究公正関係機関の報告など）も参照して著者らが行ったもので、分類の仕方によって割合は変わりうる。本論文には2013年に表の訂正（Correction）が出ている。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。数値を PubMed の抄録で照合した。
+- 出典：Fang FC, Steen RG, Casadevall A. Misconduct accounts for the majority of retracted scientific publications. Proceedings of the National Academy of Sciences of the United States of America. 2012;109(42):17028-17033　[DOI 10.1073/pnas.1212247109](https://doi.org/10.1073/pnas.1212247109)　[PMID 23027971](https://pubmed.ncbi.nlm.nih.gov/23027971/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-055&card_id=EB-055&version=c1429b1c4e)　（版 `c1429b1c4e`）
+
+### EB-056　下書き（出典の照合前）
+
+> 日本で人を対象とする医学系の研究を行うときの枠組みは、研究の種類によって、法律である臨床研究法と、三省（文部科学省・厚生労働省・経済産業省）の倫理指針のどちらか、または両方が関わる。倫理指針（人を対象とする生命科学・医学系研究に関する倫理指針、令和3年三省告示第1号、令和3年6月30日施行）は、人を対象とする生命科学・医学系研究全般について、インフォームド・コンセント、倫理審査委員会の審査、個人情報の扱いなど、関係者が守るべき事項を定める。一方、医薬品等の有効性・安全性を明らかにする臨床研究のうち、企業から資金提供を受けてその企業の医薬品等を使うものや、未承認・適応外の医薬品等を使うものは、臨床研究法の特定臨床研究（第2条）に当たり、認定臨床研究審査委員会の意見を聴いて実施計画を厚生労働大臣へ提出する（第5条）など、より重い手続が法律で定められている。
+
+- 条件：region: 日本／対象: 研究者・医療者
+- 不確実性：指針は令和3年の制定後も一部改正が重ねられているため、実際に使うときは最新の告示とガイダンスで確認する必要がある。本カードは枠組みの全体像に限り、個別の研究が指針と臨床研究法のどちらに当たるかの判定（特定臨床研究の該当性）は扱っていない。臨床研究法は治験など医薬品医療機器等法の対象となるものは適用範囲から除いている。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。同じ倫理指針の令和5年一部改正版は既存の出典 SRC-8542 として登録されている。
+- 出典：文部科学省・厚生労働省・経済産業省. 人を対象とする生命科学・医学系研究に関する倫理指針（令和3年文部科学省・厚生労働省・経済産業省告示第1号、令和3年3月23日告示、同年6月30日施行）　[リンク](https://www.mhlw.go.jp/web/t_doc?dataId=00012250&dataType=0&pageNo=1)（区分 GOV_JP）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-056&card_id=EB-056&version=829c9a0af7)　（版 `829c9a0af7`）
+
+**[ここまでの 4 件（EB-053〜EB-056）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20EB-053%E3%80%9CEB-056&cards=EB-053%20a9e0c7c9e5%0AEB-054%20821ba830d7%0AEB-055%20c1429b1c4e%0AEB-056%20829c9a0af7)**
 
 ---
 

@@ -58028,3 +58028,753 @@
   - date: '2026-12-18'
     by: claude-code
     change: 取り込み：raw/ME139_142_supplement_ingest.md の出典マスター表から
+- id: SRC-9320
+  legacy_id: null
+  title: 厚生労働省. 建設業・ドライバー・医師等の時間外労働の上限規制（解説ページ）
+  citation: 厚生労働省. 建設業・ドライバー・医師等の時間外労働の上限規制（解説ページ）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 政府標準利用規約（府省のホームページ）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-19'
+    by: claude-code
+    change: 取り込み：raw/ME7_EB3_ingest.md の出典マスター表から
+- id: SRC-9321
+  legacy_id: null
+  title: 厚生労働省 医学生が臨床実習で行う医業の範囲に関する検討会. 報告書. 令和4年3月15日
+  citation: 厚生労働省 医学生が臨床実習で行う医業の範囲に関する検討会. 報告書. 令和4年3月15日
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 政府標準利用規約（府省のホームページ）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-19'
+    by: claude-code
+    change: 取り込み：raw/ME7_EB3_ingest.md の出典マスター表から
+- id: SRC-9322
+  legacy_id: null
+  title: 厚生労働省 医師養成過程を通じた医師の偏在対策等に関する検討会. 医学部臨時定員について（資料1）. 令和7年1月21日
+  citation: 厚生労働省 医師養成過程を通じた医師の偏在対策等に関する検討会. 医学部臨時定員について（資料1）. 令和7年1月21日
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 政府標準利用規約（府省のホームページ）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-19'
+    by: claude-code
+    change: 取り込み：raw/ME7_EB3_ingest.md の出典マスター表から
+- id: SRC-9323
+  legacy_id: null
+  title: 厚生労働省. 令和4年医師・歯科医師・薬剤師統計の概況. 令和6年3月19日公表
+  citation: 厚生労働省. 令和4年医師・歯科医師・薬剤師統計の概況. 令和6年3月19日公表
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 政府標準利用規約（府省のホームページ）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-19'
+    by: claude-code
+    change: 取り込み：raw/ME7_EB3_ingest.md の出典マスター表から
+- id: SRC-9325
+  legacy_id: null
+  title: Cruess RL, et al. Reframing medical education to support professional identity formation. Acad Med. 2014;89(11):1446-1451
+  citation: Cruess RL, et al. Reframing medical education to support professional identity formation. Acad Med. 2014;89(11):1446-1451
+  doi: 10.1097/ACM.0000000000000427
+  pmid: '25054423'
+  pmcid: null
+  license_note: CC 表示なし（Crossref に CC の license 登録なし、2026-12-19 登録時）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-19'
+    by: claude-code
+    change: 取り込み：raw/ME7_EB3_ingest.md の出典マスター表から
+- id: SRC-9326
+  legacy_id: null
+  title: Papadakis MA, et al. Disciplinary action by medical boards and prior behavior in medical school. N Engl J Med. 2005;353(25):2673-2682
+  citation: Papadakis MA, et al. Disciplinary action by medical boards and prior behavior in medical school. N Engl J Med. 2005;353(25):2673-2682
+  doi: 10.1056/NEJMsa052596
+  pmid: '16371633'
+  pmcid: null
+  license_note: CC 表示なし（Crossref に CC の license 登録なし、2026-12-19 登録時）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-19'
+    by: claude-code
+    change: 取り込み：raw/ME7_EB3_ingest.md の出典マスター表から
+- id: SRC-9327
+  legacy_id: null
+  title: 'Fnais N, et al. Harassment and discrimination in medical training: a systematic review and meta-analysis. Acad Med. 2014;89(5):817-827'
+  citation: 'Fnais N, et al. Harassment and discrimination in medical training: a systematic review and meta-analysis. Acad Med. 2014;89(5):817-827'
+  doi: 10.1097/ACM.0000000000000200
+  pmid: '24667512'
+  pmcid: null
+  license_note: CC 表示なし（Crossref に CC の license 登録なし、2026-12-19 登録時）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-19'
+    by: claude-code
+    change: 取り込み：raw/ME7_EB3_ingest.md の出典マスター表から
+- id: SRC-9328
+  legacy_id: null
+  title: 'Frajerman A, et al. Burnout in medical students before residency: a systematic review and meta-analysis. Eur Psychiatry. 2019;55:36-42'
+  citation: 'Frajerman A, et al. Burnout in medical students before residency: a systematic review and meta-analysis. Eur Psychiatry. 2019;55:36-42'
+  doi: 10.1016/j.eurpsy.2018.08.006
+  pmid: '30384110'
+  pmcid: null
+  license_note: CC 表示なし（Crossref に CC の license 登録なし、2026-12-19 登録時）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-19'
+    by: claude-code
+    change: 取り込み：raw/ME7_EB3_ingest.md の出典マスター表から
+- id: SRC-9329
+  legacy_id: null
+  title: Landrigan CP, et al. Effect of reducing interns' work hours on serious medical errors in intensive care units. N Engl J Med. 2004;351(18):1838-1848
+  citation: Landrigan CP, et al. Effect of reducing interns' work hours on serious medical errors in intensive care units. N Engl J Med. 2004;351(18):1838-1848
+  doi: 10.1056/NEJMoa041406
+  pmid: '15509817'
+  pmcid: null
+  license_note: CC 表示なし（Crossref に CC の license 登録なし、2026-12-19 登録時）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-19'
+    by: claude-code
+    change: 取り込み：raw/ME7_EB3_ingest.md の出典マスター表から
+- id: SRC-9350
+  legacy_id: null
+  title: 'Pelaccia T, Tardif J, Triby E, Charlin B. An analysis of clinical reasoning through a recent and comprehensive approach: the dual process theory. Med Educ Online. 2011;16:5890'
+  citation: 'Pelaccia T, Tardif J, Triby E, Charlin B. An analysis of clinical reasoning through a recent and comprehensive approach: the dual process theory. Med Educ Online. 2011;16:5890'
+  doi: 10.3402/meo.v16i0.5890
+  pmid: '21430797'
+  pmcid: null
+  license_note: CC BY-NC 3.0（記事ページの表示。規則上 RESTRICTED）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-19'
+    by: claude-code
+    change: 取り込み：raw/ME7_EB3_ingest.md の出典マスター表から
+- id: SRC-9351
+  legacy_id: null
+  title: National Academies of Sciences, Engineering, and Medicine; Institute of Medicine; Committee on Diagnostic Error in Health Care; Balogh EP, Miller BT, Ball JR, eds. Improving Diagnosis in Health Care. The National Academies Press; 2015
+  citation: National Academies of Sciences, Engineering, and Medicine; Institute of Medicine; Committee on Diagnostic Error in Health Care; Balogh EP, Miller BT, Ball JR, eds. Improving Diagnosis in Health Care. The National Academies Press; 2015
+  doi: 10.17226/21794
+  pmid: '26803862'
+  pmcid: null
+  license_note: CC 表示なし（Crossref に CC の license 登録なし、2026-12-19 登録時）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-19'
+    by: claude-code
+    change: 取り込み：raw/ME7_EB3_ingest.md の出典マスター表から
+- id: SRC-9352
+  legacy_id: null
+  title: 'Cheng A, Eppich W, Grant V, Sherbino J, Zendejas B, Cook DA. Debriefing for technology-enhanced simulation: a systematic review and meta-analysis. Med Educ. 2014;48(7):657-666'
+  citation: 'Cheng A, Eppich W, Grant V, Sherbino J, Zendejas B, Cook DA. Debriefing for technology-enhanced simulation: a systematic review and meta-analysis. Med Educ. 2014;48(7):657-666'
+  doi: 10.1111/medu.12432
+  pmid: '24909527'
+  pmcid: null
+  license_note: CC 表示なし（Crossref に CC の license 登録なし、2026-12-19 登録時）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-19'
+    by: claude-code
+    change: 取り込み：raw/ME7_EB3_ingest.md の出典マスター表から
+- id: SRC-9353
+  legacy_id: null
+  title: 'Taylor DCM, Hamdy H. Adult learning theories: implications for learning and teaching in medical education: AMEE Guide No. 83. Med Teach. 2013'
+  citation: 'Taylor DCM, Hamdy H. Adult learning theories: implications for learning and teaching in medical education: AMEE Guide No. 83. Med Teach. 2013'
+  doi: 10.3109/0142159X.2013.828153
+  pmid: '24004029'
+  pmcid: null
+  license_note: CC 表示なし（Crossref に CC の license 登録なし、2026-12-19 登録時）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-19'
+    by: claude-code
+    change: 取り込み：raw/ME7_EB3_ingest.md の出典マスター表から
+- id: SRC-9354
+  legacy_id: null
+  title: 'Mukhalalati BA, Taylor A. Adult Learning Theories in Context: A Quick Guide for Healthcare Professional Educators. J Med Educ Curric Dev. 2019;6'
+  citation: 'Mukhalalati BA, Taylor A. Adult Learning Theories in Context: A Quick Guide for Healthcare Professional Educators. J Med Educ Curric Dev. 2019;6'
+  doi: 10.1177/2382120519840332
+  pmid: '31008257'
+  pmcid: null
+  license_note: CC BY-NC（Europe PMC の表示。規則上 RESTRICTED）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-19'
+    by: claude-code
+    change: 取り込み：raw/ME7_EB3_ingest.md の出典マスター表から
+- id: SRC-9355
+  legacy_id: null
+  title: 'Thistlethwaite JE, Bartle E, Chong AAL, Dick ML, King D, Mahoney S, Papinczak T, Tucker G. A review of longitudinal community and hospital placements in medical education: BEME Guide No. 26. Med Teach. 2013;35(8):e1340-e1364'
+  citation: 'Thistlethwaite JE, Bartle E, Chong AAL, Dick ML, King D, Mahoney S, Papinczak T, Tucker G. A review of longitudinal community and hospital placements in medical education: BEME Guide No. 26. Med Teach. 2013;35(8):e1340-e1364'
+  doi: 10.3109/0142159X.2013.806981
+  pmid: '23848374'
+  pmcid: null
+  license_note: CC 表示なし（Crossref に CC の license 登録なし、2026-12-19 登録時）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-19'
+    by: claude-code
+    change: 取り込み：raw/ME7_EB3_ingest.md の出典マスター表から
+- id: SRC-9356
+  legacy_id: null
+  title: Walters L, Greenhill J, Richards J, Ward H, Campbell N, Ash J, Schuwirth LWT. Outcomes of longitudinal integrated clinical placements for students, clinicians and society. Med Educ. 2012
+  citation: Walters L, Greenhill J, Richards J, Ward H, Campbell N, Ash J, Schuwirth LWT. Outcomes of longitudinal integrated clinical placements for students, clinicians and society. Med Educ. 2012
+  doi: 10.1111/j.1365-2923.2012.04331.x
+  pmid: '23078680'
+  pmcid: null
+  license_note: CC 表示なし（Crossref に CC の license 登録なし、2026-12-19 登録時）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-19'
+    by: claude-code
+    change: 取り込み：raw/ME7_EB3_ingest.md の出典マスター表から
+- id: SRC-9357
+  legacy_id: null
+  title: Towle A, Bainbridge L, Godolphin W, Katz A, Kline C, Lown B, Madularu I, Solomon P, Thistlethwaite J. Active patient involvement in the education of health professionals. Med Educ. 2010
+  citation: Towle A, Bainbridge L, Godolphin W, Katz A, Kline C, Lown B, Madularu I, Solomon P, Thistlethwaite J. Active patient involvement in the education of health professionals. Med Educ. 2010
+  doi: 10.1111/j.1365-2923.2009.03530.x
+  pmid: '20078757'
+  pmcid: null
+  license_note: CC 表示なし（Crossref に CC の license 登録なし、2026-12-19 登録時）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-19'
+    by: claude-code
+    change: 取り込み：raw/ME7_EB3_ingest.md の出典マスター表から
+- id: SRC-9358
+  legacy_id: null
+  title: 'Davis DA, Mazmanian PE, Fordis M, Van Harrison R, Thorpe KE, Perrier L. Accuracy of physician self-assessment compared with observed measures of competence: a systematic review. JAMA. 2006;296(9):1094-1102'
+  citation: 'Davis DA, Mazmanian PE, Fordis M, Van Harrison R, Thorpe KE, Perrier L. Accuracy of physician self-assessment compared with observed measures of competence: a systematic review. JAMA. 2006;296(9):1094-1102'
+  doi: 10.1001/jama.296.9.1094
+  pmid: '16954489'
+  pmcid: null
+  license_note: CC 表示なし（Crossref に CC の license 登録なし、2026-12-19 登録時）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-19'
+    by: claude-code
+    change: 取り込み：raw/ME7_EB3_ingest.md の出典マスター表から
+- id: SRC-9359
+  legacy_id: null
+  title: 'Schuwirth LWT, van der Vleuten CPM. A systemic framework for the progress test: strengths, constraints and issues: AMEE Guide No. 71. Med Teach. 2012'
+  citation: 'Schuwirth LWT, van der Vleuten CPM. A systemic framework for the progress test: strengths, constraints and issues: AMEE Guide No. 71. Med Teach. 2012'
+  doi: 10.3109/0142159X.2012.704437
+  pmid: '22905655'
+  pmcid: null
+  license_note: CC 表示なし（Crossref に CC の license 登録なし、2026-12-19 登録時）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-19'
+    by: claude-code
+    change: 取り込み：raw/ME7_EB3_ingest.md の出典マスター表から
+- id: SRC-9360
+  legacy_id: null
+  title: Freeman A, van der Vleuten C, Nouns Z, Ricketts C. Progress testing internationally. Med Teach. 2010
+  citation: Freeman A, van der Vleuten C, Nouns Z, Ricketts C. Progress testing internationally. Med Teach. 2010
+  doi: 10.3109/0142159X.2010.485231
+  pmid: '20515370'
+  pmcid: null
+  license_note: CC 表示なし（Crossref に CC の license 登録なし、2026-12-19 登録時）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-19'
+    by: claude-code
+    change: 取り込み：raw/ME7_EB3_ingest.md の出典マスター表から
+- id: SRC-9361
+  legacy_id: null
+  title: Brannick MT, Erol-Korkmaz HT, Prewett M. A systematic review of the reliability of objective structured clinical examination scores. Med Educ. 2011
+  citation: Brannick MT, Erol-Korkmaz HT, Prewett M. A systematic review of the reliability of objective structured clinical examination scores. Med Educ. 2011
+  doi: 10.1111/j.1365-2923.2011.04075.x
+  pmid: '21988659'
+  pmcid: null
+  license_note: CC 表示なし（Crossref に CC の license 登録なし、2026-12-19 登録時）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-19'
+    by: claude-code
+    change: 取り込み：raw/ME7_EB3_ingest.md の出典マスター表から
+- id: SRC-9362
+  legacy_id: null
+  title: 'Emirtekin E. Large Language Model-Powered Automated Assessment: A Systematic Review. Appl Sci. 2025;15(10):5683'
+  citation: 'Emirtekin E. Large Language Model-Powered Automated Assessment: A Systematic Review. Appl Sci. 2025;15(10):5683'
+  doi: 10.3390/app15105683
+  pmid: null
+  pmcid: null
+  license_note: CC BY 4.0（Crossref の license 欄で確認）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-19'
+    by: claude-code
+    change: 取り込み：raw/ME7_EB3_ingest.md の出典マスター表から
+- id: SRC-9363
+  legacy_id: null
+  title: Sreedhar R, Chang L, Gangopadhyaya A, Shiels PW, Loza J, Chi E, Gabel E, Park YS. Comparing Scoring Consistency of Large Language Models with Faculty for Formative Assessments in Medical Education. J Gen Intern Med. 2025;40(1):127-134
+  citation: Sreedhar R, Chang L, Gangopadhyaya A, Shiels PW, Loza J, Chi E, Gabel E, Park YS. Comparing Scoring Consistency of Large Language Models with Faculty for Formative Assessments in Medical Education. J Gen Intern Med. 2025;40(1):127-134
+  doi: 10.1007/s11606-024-09050-9
+  pmid: '39402411'
+  pmcid: null
+  license_note: CC 表示なし（Crossref に CC の license 登録なし、2026-12-19 登録時）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-19'
+    by: claude-code
+    change: 取り込み：raw/ME7_EB3_ingest.md の出典マスター表から
+- id: SRC-9380
+  legacy_id: null
+  title: Akl EA, et al. Using alternative statistical formats for presenting risks and risk reductions. Cochrane Database Syst Rev. 2011;(3):CD006776
+  citation: Akl EA, et al. Using alternative statistical formats for presenting risks and risk reductions. Cochrane Database Syst Rev. 2011;(3):CD006776
+  doi: 10.1002/14651858.CD006776.pub2
+  pmid: '21412897'
+  pmcid: null
+  license_note: CC 表示なし（Crossref に CC の license 登録なし、2026-12-19 登録時）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-19'
+    by: claude-code
+    change: 取り込み：raw/ME7_EB3_ingest.md の出典マスター表から
+- id: SRC-9381
+  legacy_id: null
+  title: 'Hoffrage U, et al. Medicine: Communicating statistical information. Science. 2000;290(5500):2261-2262'
+  citation: 'Hoffrage U, et al. Medicine: Communicating statistical information. Science. 2000;290(5500):2261-2262'
+  doi: 10.1126/science.290.5500.2261
+  pmid: '11188724'
+  pmcid: null
+  license_note: CC 表示なし（Crossref に CC の license 登録なし、2026-12-19 登録時）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-19'
+    by: claude-code
+    change: 取り込み：raw/ME7_EB3_ingest.md の出典マスター表から
+- id: SRC-9382
+  legacy_id: null
+  title: Altman DG, Deeks JJ, Sackett DL. Odds ratios should be avoided when events are common. BMJ. 1998;317(7168):1318
+  citation: Altman DG, Deeks JJ, Sackett DL. Odds ratios should be avoided when events are common. BMJ. 1998;317(7168):1318
+  doi: 10.1136/bmj.317.7168.1318
+  pmid: '9804732'
+  pmcid: null
+  license_note: CC 表示なし（Crossref に CC の license 登録なし、2026-12-19 登録時）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-19'
+    by: claude-code
+    change: 取り込み：raw/ME7_EB3_ingest.md の出典マスター表から
+- id: SRC-9383
+  legacy_id: null
+  title: Sedgwick P. Hazard ratios. BMJ. 2011;343:d5918
+  citation: Sedgwick P. Hazard ratios. BMJ. 2011;343:d5918
+  doi: 10.1136/bmj.d5918
+  pmid: null
+  pmcid: null
+  license_note: CC 表示なし（Crossref に CC の license 登録なし、2026-12-19 登録時）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-19'
+    by: claude-code
+    change: 取り込み：raw/ME7_EB3_ingest.md の出典マスター表から
+- id: SRC-9384
+  legacy_id: null
+  title: 'Deeks JJ, Altman DG. Diagnostic tests 4: likelihood ratios. BMJ. 2004;329(7458):168-169'
+  citation: 'Deeks JJ, Altman DG. Diagnostic tests 4: likelihood ratios. BMJ. 2004;329(7458):168-169'
+  doi: 10.1136/bmj.329.7458.168
+  pmid: '15258077'
+  pmcid: null
+  license_note: CC 表示なし（Crossref に CC の license 登録なし、2026-12-19 登録時）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-19'
+    by: claude-code
+    change: 取り込み：raw/ME7_EB3_ingest.md の出典マスター表から
+- id: SRC-9385
+  legacy_id: null
+  title: 'Stampfer MJ, Colditz GA, et al. Postmenopausal estrogen therapy and cardiovascular disease: ten-year follow-up from the Nurses'' Health Study. N Engl J Med. 1991;325(11):756-762'
+  citation: 'Stampfer MJ, Colditz GA, et al. Postmenopausal estrogen therapy and cardiovascular disease: ten-year follow-up from the Nurses'' Health Study. N Engl J Med. 1991;325(11):756-762'
+  doi: 10.1056/NEJM199109123251102
+  pmid: '1870648'
+  pmcid: null
+  license_note: CC 表示なし（Crossref に CC の license 登録なし、2026-12-19 登録時）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-19'
+    by: claude-code
+    change: 取り込み：raw/ME7_EB3_ingest.md の出典マスター表から
+- id: SRC-9386
+  legacy_id: null
+  title: 'Cardiac Arrhythmia Suppression Trial Investigators. Preliminary report: effect of encainide and flecainide on mortality in a randomized trial of arrhythmia suppression after myocardial infarction. N Engl J Med. 1989;321(6):406-412'
+  citation: 'Cardiac Arrhythmia Suppression Trial Investigators. Preliminary report: effect of encainide and flecainide on mortality in a randomized trial of arrhythmia suppression after myocardial infarction. N Engl J Med. 1989;321(6):406-412'
+  doi: 10.1056/NEJM198908103210629
+  pmid: '2473403'
+  pmcid: null
+  license_note: CC 表示なし（Crossref に CC の license 登録なし、2026-12-19 登録時）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-19'
+    by: claude-code
+    change: 取り込み：raw/ME7_EB3_ingest.md の出典マスター表から
+- id: SRC-9387
+  legacy_id: null
+  title: 'ISIS-2 Collaborative Group. Randomised trial of intravenous streptokinase, oral aspirin, both, or neither among 17,187 cases of suspected acute myocardial infarction: ISIS-2. Lancet. 1988;2(8607):349-360'
+  citation: 'ISIS-2 Collaborative Group. Randomised trial of intravenous streptokinase, oral aspirin, both, or neither among 17,187 cases of suspected acute myocardial infarction: ISIS-2. Lancet. 1988;2(8607):349-360'
+  doi: 10.1016/S0140-6736(88)92833-4
+  pmid: '2899772'
+  pmcid: null
+  license_note: CC 表示なし（Crossref に CC の license 登録なし、2026-12-19 登録時）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-19'
+    by: claude-code
+    change: 取り込み：raw/ME7_EB3_ingest.md の出典マスター表から
+- id: SRC-9388
+  legacy_id: null
+  title: Bland JM, Altman DG. Regression towards the mean. BMJ. 1994;308(6942):1499
+  citation: Bland JM, Altman DG. Regression towards the mean. BMJ. 1994;308(6942):1499
+  doi: 10.1136/bmj.308.6942.1499
+  pmid: '8019287'
+  pmcid: null
+  license_note: CC 表示なし（Crossref に CC の license 登録なし、2026-12-19 登録時）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-19'
+    by: claude-code
+    change: 取り込み：raw/ME7_EB3_ingest.md の出典マスター表から
+- id: SRC-9389
+  legacy_id: null
+  title: 'Hopewell S, et al. CONSORT 2025 explanation and elaboration: updated guideline for reporting randomised trials. BMJ. 2025;389:e081124'
+  citation: 'Hopewell S, et al. CONSORT 2025 explanation and elaboration: updated guideline for reporting randomised trials. BMJ. 2025;389:e081124'
+  doi: 10.1136/bmj-2024-081124
+  pmid: '40228832'
+  pmcid: null
+  license_note: CC BY 4.0（Crossref・PMC で確認）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-19'
+    by: claude-code
+    change: 取り込み：raw/ME7_EB3_ingest.md の出典マスター表から
+- id: SRC-9410
+  legacy_id: null
+  title: 'Piaggio G, Elbourne DR, Pocock SJ, Evans SJW, Altman DG. Reporting of noninferiority and equivalence randomized trials: extension of the CONSORT 2010 statement. JAMA. 2012;308(24):2594-2604'
+  citation: 'Piaggio G, Elbourne DR, Pocock SJ, Evans SJW, Altman DG. Reporting of noninferiority and equivalence randomized trials: extension of the CONSORT 2010 statement. JAMA. 2012;308(24):2594-2604'
+  doi: 10.1001/jama.2012.87802
+  pmid: '23268518'
+  pmcid: null
+  license_note: CC 表示なし（Crossref に CC の license 登録なし、2026-12-19 登録時）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-19'
+    by: claude-code
+    change: 取り込み：raw/ME7_EB3_ingest.md の出典マスター表から
+- id: SRC-9411
+  legacy_id: null
+  title: Revicki D, Hays RD, Cella D, Sloan J. Recommended methods for determining responsiveness and minimally important differences for patient-reported outcomes. J Clin Epidemiol. 2008;61(2):102-109
+  citation: Revicki D, Hays RD, Cella D, Sloan J. Recommended methods for determining responsiveness and minimally important differences for patient-reported outcomes. J Clin Epidemiol. 2008;61(2):102-109
+  doi: 10.1016/j.jclinepi.2007.03.012
+  pmid: '18177782'
+  pmcid: null
+  license_note: CC 表示なし（Crossref に CC の license 登録なし、2026-12-19 登録時）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-19'
+    by: claude-code
+    change: 取り込み：raw/ME7_EB3_ingest.md の出典マスター表から
+- id: SRC-9412
+  legacy_id: null
+  title: 'Jaeschke R, Singer J, Guyatt GH. Measurement of health status: ascertaining the minimal clinically important difference. Control Clin Trials. 1989;10(4):407-415'
+  citation: 'Jaeschke R, Singer J, Guyatt GH. Measurement of health status: ascertaining the minimal clinically important difference. Control Clin Trials. 1989;10(4):407-415'
+  doi: 10.1016/0197-2456(89)90005-6
+  pmid: '2691207'
+  pmcid: null
+  license_note: CC 表示なし（Crossref に CC の license 登録なし、2026-12-19 登録時）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-19'
+    by: claude-code
+    change: 取り込み：raw/ME7_EB3_ingest.md の出典マスター表から
+- id: SRC-9413
+  legacy_id: null
+  title: 'Ahn HS, Kim HJ, Welch HG. Korea''s thyroid-cancer "epidemic": screening and overdiagnosis. N Engl J Med. 2014;371(19):1765-1767'
+  citation: 'Ahn HS, Kim HJ, Welch HG. Korea''s thyroid-cancer "epidemic": screening and overdiagnosis. N Engl J Med. 2014;371(19):1765-1767'
+  doi: 10.1056/NEJMp1409841
+  pmid: '25372084'
+  pmcid: null
+  license_note: CC 表示なし（Crossref に CC の license 登録なし、2026-12-19 登録時）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-19'
+    by: claude-code
+    change: 取り込み：raw/ME7_EB3_ingest.md の出典マスター表から
+- id: SRC-9414
+  legacy_id: null
+  title: Turner EH, Matthews AM, Linardatos E, Tell RA, Rosenthal R. Selective publication of antidepressant trials and its influence on apparent efficacy. N Engl J Med. 2008;358(3):252-260
+  citation: Turner EH, Matthews AM, Linardatos E, Tell RA, Rosenthal R. Selective publication of antidepressant trials and its influence on apparent efficacy. N Engl J Med. 2008;358(3):252-260
+  doi: 10.1056/NEJMsa065779
+  pmid: '18199864'
+  pmcid: null
+  license_note: CC 表示なし（Crossref に CC の license 登録なし、2026-12-19 登録時）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-19'
+    by: claude-code
+    change: 取り込み：raw/ME7_EB3_ingest.md の出典マスター表から
+- id: SRC-9415
+  legacy_id: null
+  title: Higgins JPT, Thompson SG, Deeks JJ, Altman DG. Measuring inconsistency in meta-analyses. BMJ. 2003;327(7414):557-560
+  citation: Higgins JPT, Thompson SG, Deeks JJ, Altman DG. Measuring inconsistency in meta-analyses. BMJ. 2003;327(7414):557-560
+  doi: 10.1136/bmj.327.7414.557
+  pmid: '12958120'
+  pmcid: null
+  license_note: CC 表示なし（Crossref に CC の license 登録なし、2026-12-19 登録時）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-19'
+    by: claude-code
+    change: 取り込み：raw/ME7_EB3_ingest.md の出典マスター表から
+- id: SRC-9416
+  legacy_id: null
+  title: Higgins JPT, Thompson SG. Quantifying heterogeneity in a meta-analysis. Stat Med. 2002;21(11):1539-1558
+  citation: Higgins JPT, Thompson SG. Quantifying heterogeneity in a meta-analysis. Stat Med. 2002;21(11):1539-1558
+  doi: 10.1002/sim.1186
+  pmid: '12111919'
+  pmcid: null
+  license_note: CC 表示なし（Crossref に CC の license 登録なし、2026-12-19 登録時）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-19'
+    by: claude-code
+    change: 取り込み：raw/ME7_EB3_ingest.md の出典マスター表から
+- id: SRC-9417
+  legacy_id: null
+  title: 'Tricco AC, Lillie E, Zarin W, et al. PRISMA Extension for Scoping Reviews (PRISMA-ScR): checklist and explanation. Ann Intern Med. 2018;169(7):467-473'
+  citation: 'Tricco AC, Lillie E, Zarin W, et al. PRISMA Extension for Scoping Reviews (PRISMA-ScR): checklist and explanation. Ann Intern Med. 2018;169(7):467-473'
+  doi: 10.7326/M18-0850
+  pmid: '30178033'
+  pmcid: null
+  license_note: CC 表示なし（Crossref に CC の license 登録なし、2026-12-19 登録時）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-19'
+    by: claude-code
+    change: 取り込み：raw/ME7_EB3_ingest.md の出典マスター表から
+- id: SRC-9418
+  legacy_id: null
+  title: Munn Z, Peters MDJ, Stern C, Tufanaru C, McArthur A, Aromataris E. Systematic review or scoping review? BMC Med Res Methodol. 2018;18:143
+  citation: Munn Z, Peters MDJ, Stern C, Tufanaru C, McArthur A, Aromataris E. Systematic review or scoping review? BMC Med Res Methodol. 2018;18:143
+  doi: 10.1186/s12874-018-0611-x
+  pmid: '30453902'
+  pmcid: null
+  license_note: CC BY 4.0（Crossref の license 欄で確認、2026-12-19 登録時）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-19'
+    by: claude-code
+    change: 取り込み：raw/ME7_EB3_ingest.md の出典マスター表から
+- id: SRC-9419
+  legacy_id: null
+  title: 'Hopewell S, Chan AW, Collins GS, et al. CONSORT 2025 statement: updated guideline for reporting randomised trials. BMJ. 2025;389:e081123'
+  citation: 'Hopewell S, Chan AW, Collins GS, et al. CONSORT 2025 statement: updated guideline for reporting randomised trials. BMJ. 2025;389:e081123'
+  doi: 10.1136/bmj-2024-081123
+  pmid: '40228833'
+  pmcid: null
+  license_note: CC BY 4.0（Crossref・PMC で確認）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-19'
+    by: claude-code
+    change: 取り込み：raw/ME7_EB3_ingest.md の出典マスター表から
+- id: SRC-9420
+  legacy_id: null
+  title: von Elm E, Altman DG, Egger M, et al. The Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) statement. BMJ. 2007;335(7624):806-808
+  citation: von Elm E, Altman DG, Egger M, et al. The Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) statement. BMJ. 2007;335(7624):806-808
+  doi: 10.1136/bmj.39335.541782.AD
+  pmid: '17947786'
+  pmcid: null
+  license_note: CC 表示なし（Crossref に CC の license 登録なし、2026-12-19 登録時）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-19'
+    by: claude-code
+    change: 取り込み：raw/ME7_EB3_ingest.md の出典マスター表から
+- id: SRC-9422
+  legacy_id: null
+  title: 'Chan AW, Boutron I, Hopewell S, et al. SPIRIT 2025 statement: updated guideline for protocols of randomised trials. BMJ. 2025;389:e081477'
+  citation: 'Chan AW, Boutron I, Hopewell S, et al. SPIRIT 2025 statement: updated guideline for protocols of randomised trials. BMJ. 2025;389:e081477'
+  doi: 10.1136/bmj-2024-081477
+  pmid: '40294953'
+  pmcid: null
+  license_note: CC BY 4.0（Crossref の license 欄で確認）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-19'
+    by: claude-code
+    change: 取り込み：raw/ME7_EB3_ingest.md の出典マスター表から
+- id: SRC-9423
+  legacy_id: null
+  title: 'International Committee of Medical Journal Editors (ICMJE). Recommendations: Clinical Trial Registration（オンライン版、2026-12-19参照）'
+  citation: 'International Committee of Medical Journal Editors (ICMJE). Recommendations: Clinical Trial Registration（オンライン版、2026-12-19参照）'
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: CC 表示なし（ICMJE 公式ページ）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-19'
+    by: claude-code
+    change: 取り込み：raw/ME7_EB3_ingest.md の出典マスター表から
+- id: SRC-9424
+  legacy_id: null
+  title: 臨床研究法（平成29年法律第16号）
+  citation: 臨床研究法（平成29年法律第16号）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 政府標準利用規約（府省のホームページ）
+  legacy_basis_tag: null
+  legal_basis: C
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-19'
+    by: claude-code
+    change: 取り込み：raw/ME7_EB3_ingest.md の出典マスター表から
+- id: SRC-9425
+  legacy_id: null
+  title: 厚生労働省. 臨床研究実施計画・研究概要公開システム（jRCT）公式サイト
+  citation: 厚生労働省. 臨床研究実施計画・研究概要公開システム（jRCT）公式サイト
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 政府標準利用規約（府省のホームページ）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-19'
+    by: claude-code
+    change: 取り込み：raw/ME7_EB3_ingest.md の出典マスター表から
+- id: SRC-9426
+  legacy_id: null
+  title: Fang FC, Steen RG, Casadevall A. Misconduct accounts for the majority of retracted scientific publications. Proc Natl Acad Sci U S A. 2012;109(42):17028-17033
+  citation: Fang FC, Steen RG, Casadevall A. Misconduct accounts for the majority of retracted scientific publications. Proc Natl Acad Sci U S A. 2012;109(42):17028-17033
+  doi: 10.1073/pnas.1212247109
+  pmid: '23027971'
+  pmcid: null
+  license_note: CC 表示なし（Crossref に CC の license 登録なし、2026-12-19 登録時）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-19'
+    by: claude-code
+    change: 取り込み：raw/ME7_EB3_ingest.md の出典マスター表から
+- id: SRC-9427
+  legacy_id: null
+  title: 文部科学省・厚生労働省・経済産業省. 人を対象とする生命科学・医学系研究に関する倫理指針（令和3年三省告示第1号）
+  citation: 文部科学省・厚生労働省・経済産業省. 人を対象とする生命科学・医学系研究に関する倫理指針（令和3年三省告示第1号）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 政府標準利用規約（府省のホームページ）
+  legacy_basis_tag: null
+  legal_basis: C
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-19'
+    by: claude-code
+    change: 取り込み：raw/ME7_EB3_ingest.md の出典マスター表から

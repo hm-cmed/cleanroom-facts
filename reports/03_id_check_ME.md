@@ -1,11 +1,11 @@
-# Phase 3：識別子とライセンスの照合（2026-12-18、対象 ME）
+# Phase 3：識別子とライセンスの照合（2026-12-19、対象 ME）
 
 生成：`scripts/verify_ids.py`。API 応答は `.cache/`（git 管理外）。
 
 ## 1. 概要
 
-- 照合したカード：129 件（retired を除く）
-- DOI を Crossref で解決：56 件
+- 照合したカード：148 件（retired を除く）
+- DOI を Crossref で解決：71 件
 - 識別子を API で補完：0 件
 - 食い違い：0 件
 - source_class の判定差：1 件
@@ -169,3 +169,22 @@ ES・GD・IN・LV は人間の委任により判定値を反映済み。HP・UG 
 | ME-140 | True | True | https://creativecommons.org/licenses/by/4.0/ |  |
 | ME-141 | False | None | — | 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力 |
 | ME-142 | True | True | https://www.elsevier.com/tdm/userlicense/1.0/ |  |
+| ME-143 | False | None | — | 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外 |
+| ME-144 | False | None | — | 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外 |
+| ME-145 | False | None | — | 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外 |
+| ME-146 | False | None | — | 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外 |
+| ME-148 | True | True | — | Crossrefに license の記載なし（source_class は現状維持） |
+| ME-149 | True | True | — | Crossrefに license の記載なし（source_class は現状維持） |
+| ME-150 | True | True | — | Crossrefに license の記載なし（source_class は現状維持） |
+| ME-151 | True | True | https://www.cambridge.org/core/terms |  |
+| ME-152 | True | True | — | Crossrefに license の記載なし（source_class は現状維持） |
+| ME-153 | True | True | — | Crossrefに license の記載なし（source_class は現状維持） |
+| ME-154 | True | True | — | Crossrefに license の記載なし（source_class は現状維持） |
+| ME-155 | True | True | http://onlinelibrary.wiley.com/termsAndConditions#vor |  |
+| ME-156 | True | True | — | Crossrefに license の記載なし（source_class は現状維持） |
+| ME-157 | True | True | — | Crossrefに license の記載なし（source_class は現状維持） |
+| ME-158 | True | True | http://onlinelibrary.wiley.com/termsAndConditions#vor |  |
+| ME-159 | True | True | — | Crossrefに license の記載なし（source_class は現状維持） |
+| ME-160 | True | True | — | Crossrefに license の記載なし（source_class は現状維持） |
+| ME-161 | True | True | http://onlinelibrary.wiley.com/termsAndConditions#vor |  |
+| ME-162 | True | None | https://creativecommons.org/licenses/by/4.0/ | PubMed に DOI の登録なし（PMID なし） |

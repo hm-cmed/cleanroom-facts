@@ -1,0 +1,13 @@
+# 受け入れ検査の仕様。ME 第7弾・EB 第3弾
+round: ME7EB3
+name: 医療者教育 第7弾・EBM 第3弾
+id_start:
+  "ME": 143
+  "EB": 37
+src_range:
+- 9320
+- 9439
+target_cards:
+- 39
+- 39
+targets: []

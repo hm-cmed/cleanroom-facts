@@ -1,8 +1,8 @@
 # ME 医療者教育（卒前・卒後の養成制度、評価、教育手法、プロフェッショナリズム・安全・連携、教員と学習者） の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-18
+[← 一覧に戻る](README.md)　更新：2026-12-19
 
-全 129 件のうち、監修済み 0 件。
+全 148 件のうち、監修済み 0 件。
 
 ## コースディベロップメント
 
@@ -441,7 +441,47 @@
 - 出典：保健師助産師看護師法（昭和23年法律第203号、現行法）　[リンク](https://laws.e-gov.go.jp/law/323AC0000000203)（区分 GOV_JP）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-109&card_id=ME-109&version=19511600f0)　（版 `19511600f0`）
 
-**[ここまでの 7 件（ME-102〜ME-109）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20ME-102%E3%80%9CME-109&cards=ME-102%2015e0c461ad%0AME-103%207121a76f95%0AME-104%20dd528850c1%0AME-106%20ab27b9c881%0AME-107%2093fa2823da%0AME-108%208626d78714%0AME-109%2019511600f0)**
+### ME-143　下書き（出典の照合前）
+
+> 2024年4月から、医業に従事する医師に時間外労働の上限規制が適用された。原則の水準（A水準）では時間外・休日労働は年960時間以内・月100時間未満であり、地域医療の確保や集中的な技能習得などのために都道府県知事の指定を受けた医療機関で適用される特例水準（B水準・連携B水準・C水準）では、年1,860時間以内・月100時間未満が上限とされる。臨床研修医・専攻医の集中的な技能習得を理由とする水準はC-1水準であり、特例水準の適用には面接指導や勤務間インターバルなどの追加的健康確保措置が求められる。
+
+- 条件：region: 日本／対象: 医師（勤務医、臨床研修医・専攻医を含む）
+- 不確実性：数値（A水準は年960時間、B・連携B・C水準は年1,860時間、いずれも月100時間未満で例外あり）は厚生労働省の上限規制の解説ページで確認した。上限は36協定の特別条項と医療法に基づく追加的健康確保措置と一体の制度であり、本カードの主出典は法令そのものではなく政府の解説資料のため legal_basis は B とした。連携B水準では自院分は年960時間以内で、副業・兼業先と通算した個人の上限が年1,860時間である点など、水準ごとの細部の違いは主張に含めていない。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。
+- 出典：厚生労働省. 建設業・ドライバー・医師等の時間外労働の上限規制（医師の時間外労働の上限規制の特例の解説ページ）　[リンク](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/gyosyu/topics/01.html)（区分 GOV_JP）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-143&card_id=ME-143&version=e157b2aa57)　（版 `e157b2aa57`）
+
+### ME-144　下書き（出典の照合前）
+
+> 臨床実習で医学生が行う医行為については、侵襲性がそれほど高くない一定のものに限ること、指導医による指導・監督の下に行うこと、実習に当たって事前に医学生の評価を行うこと、患者等の同意を得ること、という条件を満たす範囲で許容されるという考え方が、平成3年の臨床実習検討委員会最終報告以来とられてきた。令和4年の厚生労働省の検討会報告書は、共用試験に合格した医学生が医師の指導監督の下に医業を行うことができるよう医師法に位置づけられた後も、この考え方は引き続き妥当であり、各大学の統括部門が定めた範囲を守り、現場の指導監督を行う医師が患者の状況と医学生の習熟度を考えて実施の可否を決めることが適当だとした。
+
+- 条件：region: 日本／対象: 医学生（臨床実習を行う医学部の学生）
+- 不確実性：4条件と水準分類の経緯（平成3年の前川レポート、平成30年の門田レポート）は検討会報告書（令和4年3月）の本文で確認した。政令で除く医業の具体的な範囲や、個別の医行為の水準分類の細目は本カードに含めていない。共用試験合格者の法的位置づけそのものは ME-002（医師法第17条の2）で扱っており、本カードは実習で許容される医行為の考え方に限る。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。
+- 出典：厚生労働省 医学生が臨床実習で行う医業の範囲に関する検討会. 医学生が臨床実習で行う医業の範囲に関する検討会報告書. 令和4年3月15日　[リンク](https://www.mhlw.go.jp/content/10803000/000921521.pdf)（区分 GOV_JP）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-144&card_id=ME-144&version=61f578d9a1)　（版 `61f578d9a1`）
+
+### ME-145　下書き（出典の照合前）
+
+> 医学部の入学定員は、平成19年度の7,625人から増え続け、令和6年度には9,403人と過去最大規模になっている。この増加の中心は地域枠等であり、地域枠等の人数は平成19年度の173人（定員の2.3%）から令和6年度の1,808人（19.5%）へ増えた。地域枠等は、地域医療に従事する医師を養成することを主な目的として学生を選抜する枠である。
+
+- 条件：region: 日本／対象: 医学生（医学部の学生）および医学部志願者
+- 不確実性：数値（平成19年度7,625人・地域枠等173人で2.3%、令和6年度9,403人・地域枠等1,808人で19.5%）は厚生労働省の検討会資料の年次推移の表で確認した。地域枠等および地域枠等を要件とした臨時定員の人数は文部科学省医学教育課調べに基づくもので、自治医科大学は地域枠等から除かれている。令和7年度以降の定員の見直しの議論は本カードに含めていない。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。数値を厚生労働省の資料（年次推移の表）で照合した。
+- 出典：厚生労働省 医師養成過程を通じた医師の偏在対策等に関する検討会. 医学部臨時定員について（資料1、令和7年1月21日）　[リンク](https://www.mhlw.go.jp/content/10803000/001379581.pdf)（区分 GOV_JP）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-145&card_id=ME-145&version=10b38027d4)　（版 `10b38027d4`）
+
+**[ここまでの 10 件（ME-102〜ME-145）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20ME-102%E3%80%9CME-145&cards=ME-102%2015e0c461ad%0AME-103%207121a76f95%0AME-104%20dd528850c1%0AME-106%20ab27b9c881%0AME-107%2093fa2823da%0AME-108%208626d78714%0AME-109%2019511600f0%0AME-143%20e157b2aa57%0AME-144%2061f578d9a1%0AME-145%2010b38027d4)**
+
+---
+
+### ME-146　下書き（出典の照合前）
+
+> 令和4年（2022年）12月31日現在の届出医師数は343,275人で、前回（令和2年）の339,623人から3,652人（1.1%）増え、現在の調査方法をとり始めた昭和57年以降で最も多くなった。このうち女性医師は81,139人で、医師全体の23.6%を占め、前回の22.8%から割合が上昇した。年齢が低い層ほど女性の割合は高く、医療施設に従事する医師では29歳以下で女性が36.2%を占める。
+
+- 条件：region: 日本／対象: 医師
+- 不確実性：数値（医師数343,275人、前回比3,652人・1.1%増、女性81,139人・23.6%、29歳以下の女性割合36.2%）は厚生労働省の統計の概況および報道発表資料で確認した。本統計は2年ごとの届出に基づくもので、届出医師数には医療施設に従事していない医師も含まれる。診療科別・地域別の分布は本カードに含めていない。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。医師数・女性医師数と割合・前回比を統計の概況と報道発表資料で照合した（29歳以下の割合は登録側では未照合）。
+- 出典：厚生労働省. 令和4年医師・歯科医師・薬剤師統計の概況（令和6年3月19日公表）　[リンク](https://www.mhlw.go.jp/toukei/saikin/hw/ishi/22/dl/R04_kekka-1.pdf)（区分 GOV_JP）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-146&card_id=ME-146&version=f8074a7070)　（版 `f8074a7070`）
+
+**[ここまでの 1 件（ME-146）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20ME-146&cards=ME-146%20f8074a7070)**
 
 ---
 
@@ -730,6 +770,37 @@
 
 ---
 
+### ME-159　出典照合済み・監修待ち
+
+> 医師の自己評価が外部からの観察評価とどれほど一致するかを統合した系統的レビュー（Davisら、JAMA、2006年）では、検索で得た725件から基準を満たした17件の研究が対象となった。自己評価と外部評価の比較は20件あり、そのうち13件では関係が乏しいか、ないか、逆の関係であり、正の関係を示したのは7件であった。すなわち、医師が自分でつけた評価は、外部から観察された能力の目安としては当てにならない場合が多いことが示された。
+
+- 条件：region: 国際／対象: 医師（研修医を含む）
+- 不確実性：数値（725件、17件、比較20件のうち13件が乏しい・なし・逆、7件が正の関係）は原著の抄録で確認した。対象は英国・カナダ・米国・オーストラリア・ニュージーランドの研究で、医学生を対象とした研究は除外されている。自己評価の正確さが特に低かった集団についての抄録後段の記述は、今回の取得範囲では全文を確認できなかったため主張に含めていない。RESTRICTED のため数値と方向性だけを自作の文で書いた。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。数値を PubMed の抄録で照合した。
+- 出典：Davis DA, Mazmanian PE, Fordis M, Van Harrison R, Thorpe KE, Perrier L. Accuracy of physician self-assessment compared with observed measures of competence: a systematic review. JAMA. 2006;296(9):1094-1102　[DOI 10.1001/jama.296.9.1094](https://doi.org/10.1001/jama.296.9.1094)　[PMID 16954489](https://pubmed.ncbi.nlm.nih.gov/16954489/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-159&card_id=ME-159&version=f6be59ed69)　（版 `f6be59ed69`）
+
+### ME-160　出典照合済み・監修待ち
+
+> 進級試験（progress test）は、学年の異なる学習者が、教育課程の最終到達水準に合わせて作られた同じ総合試験を、課程の途中で繰り返し受ける評価の仕組みである。学習が進むにつれて得点が伸びていく経過を追うことで、知識の成長を継続的に測り、学習と教育課程の双方へ情報を返すことに使われる。医学教育での利用は広がっており、AMEEガイドは、多肢選択式試験に伴う誤差の変動への敏感さを含め、試験データの質と正当性を高めるための体系的な枠組みを示している。
+
+- 条件：region: 国際／対象: 医学生および教育者
+- 不確実性：進級試験の定義の骨格（全学年が最終水準に合わせた同じ試験を繰り返し受ける形式）は、この形式を扱うAMEEガイド第71号と総説（SRC-9360）の位置づけに基づき自作の文で書いた。AMEEガイドの抄録で確認したのは、利用の広がり、多肢選択式試験の誤差への敏感さ、質と正当性を高める枠組みの提示までであり、ガイド本文の細部（枠組みの構成要素など）は未確認のため主張に含めていない。巻号・ページは未確認のため出典表記に入れていない（未解決事項参照）。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。
+- 出典：Schuwirth LWT, van der Vleuten CPM. A systemic framework for the progress test: strengths, constraints and issues: AMEE Guide No. 71. Med Teach. 2012　[DOI 10.3109/0142159X.2012.704437](https://doi.org/10.3109/0142159X.2012.704437)　[PMID 22905655](https://pubmed.ncbi.nlm.nih.gov/22905655/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-160&card_id=ME-160&version=1e8880034c)　（版 `1e8880034c`）
+
+### ME-161　出典照合済み・監修待ち
+
+> OSCEの得点の信頼性を統合した系統的レビュー（Brannickら、2011年）では、39件の研究から得た188件の信頼性係数が対象となった。ステーションをまたいだ全体得点の信頼性（係数αの要約値）は0.66（95%信頼区間 0.62〜0.70）で、ステーション内の項目間の信頼性0.78（同 0.73〜0.82）より低かった。平均より高い信頼性と結びついていたのは、ステーション数が多いことと、1ステーション当たりの評価者数が多いことであり、コミュニケーション技能は臨床技能よりステーションをまたいで一貫して測ることが難しいとされた。
+
+- 条件：region: 国際／対象: 教育者
+- 不確実性：数値（39件、188件、α 0.66と0.78、各95%信頼区間）は原著の抄録で確認した。信頼性を確保するのに必要な具体的なステーション数そのものは原著の抄録には示されておらず、本カードでは「多いほど高い」という方向性までにとどめた。係数はαと一般化可能性係数を集めたもので、試験の設計や対象によりばらつきが大きい点に注意が要る。既存の ME-003・ME-085 は日本の共用試験OSCEの制度と実施形態のカードであり、本カードはOSCE一般の信頼性の知見に限定する。巻号・ページは未確認のため出典表記に入れていない（未解決事項参照）。RESTRICTED のため数値と方向性だけを自作の文で書いた。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。数値を PubMed の抄録で照合した。
+- 出典：Brannick MT, Erol-Korkmaz HT, Prewett M. A systematic review of the reliability of objective structured clinical examination scores. Med Educ. 2011　[DOI 10.1111/j.1365-2923.2011.04075.x](https://doi.org/10.1111/j.1365-2923.2011.04075.x)　[PMID 21988659](https://pubmed.ncbi.nlm.nih.gov/21988659/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-161&card_id=ME-161&version=3dcbd25592)　（版 `3dcbd25592`）
+
+**[ここまでの 3 件（ME-159〜ME-161）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20ME-159%E3%80%9CME-161&cards=ME-159%20f6be59ed69%0AME-160%201e8880034c%0AME-161%203dcbd25592)**
+
+---
+
 ## ティーチング＆ラーニング
 
 ### ME-008　出典照合済み・監修待ち
@@ -908,7 +979,65 @@
 - 出典：Wu A, Hong Y, Li M, Yang J, Lin G, Ou W, Ruan Y, Chen Z, Lin Q, Lin C, Liang Y. Evaluation of the effectiveness of interprofessional education among health professions students: An umbrella review. Nurse Educ Today. 2026;156:106909　[DOI 10.1016/j.nedt.2025.106909](https://doi.org/10.1016/j.nedt.2025.106909)　[PMID 41192144](https://pubmed.ncbi.nlm.nih.gov/41192144/)（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-142&card_id=ME-142&version=288f832891)　（版 `288f832891`）
 
-**[ここまでの 9 件（ME-029〜ME-142）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20ME-029%E3%80%9CME-142&cards=ME-029%201023d1ce93%0AME-030%207f1474e5fa%0AME-031%20bc0f925b55%0AME-032%20d203b83af2%0AME-033%20c233a6eb9b%0AME-034%2070b5498385%0AME-138%2040291455e8%0AME-141%20f44b80081b%0AME-142%20288f832891)**
+### ME-153　出典照合済み・監修待ち
+
+> 臨床推論の二重過程理論では、医師の診断的な判断は2つの過程が組み合わさって進むと考える。一つは、経験や過去の症例の記憶に基づいて素早く仮説が浮かぶ直感的（非分析的）な過程であり、もう一つは、知識を意識的に当てはめてゆっくり検討する分析的な過程である。両者は対立するものではなく強く相互作用しており、直感の働きをどう位置づけるかが臨床推論の理解と教育の論点になる、と総説は整理している。
+
+- 条件：region: 国際／対象: 医師および医学生
+- 不確実性：概念の骨格（2つの過程の名称と相互作用、直感の重要性）は原著の抄録で確認した。直感的な過程だけが誤りの原因であるかのような単純化は原著の立場ではなく、本カードでも採用していない。数値は含まない概念カードである。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。出典のライセンスは CC BY-NC 3.0 で、規則上 OPEN（CC BY・CC0）に当たらないため、source_class を OPEN から RESTRICTED に直した。
+- 出典：Pelaccia T, Tardif J, Triby E, Charlin B. An analysis of clinical reasoning through a recent and comprehensive approach: the dual process theory. Med Educ Online. 2011;16:5890　[DOI 10.3402/meo.v16i0.5890](https://doi.org/10.3402/meo.v16i0.5890)　[PMID 21430797](https://pubmed.ncbi.nlm.nih.gov/21430797/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-153&card_id=ME-153&version=b5de1a838c)　（版 `b5de1a838c`）
+
+**[ここまでの 10 件（ME-029〜ME-153）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20ME-029%E3%80%9CME-153&cards=ME-029%201023d1ce93%0AME-030%207f1474e5fa%0AME-031%20bc0f925b55%0AME-032%20d203b83af2%0AME-033%20c233a6eb9b%0AME-034%2070b5498385%0AME-138%2040291455e8%0AME-141%20f44b80081b%0AME-142%20288f832891%0AME-153%20b5de1a838c)**
+
+---
+
+### ME-154　出典照合済み・監修待ち
+
+> 米国の全米アカデミーズ（当時の医学研究所）の2015年の報告書は、診断エラーは医療の質と安全の中で長く見過ごされてきた問題であり、ほとんどの人が生涯に少なくとも1回は診断エラーを経験すると結論づけた。規模の目安として、外来を受診する米国の成人の約5%が毎年診断エラーを経験し、診断エラーは患者の死亡の約10%に関与し、病院の有害事象の6〜17%を占めると推計された。報告書は診断の改善に向けた8つの目標を掲げ、その中には診断過程に関する医療専門職の教育・訓練の強化が含まれる。
+
+- 条件：region: 米国／対象: 医療専門職および教育者
+- 不確実性：数値（生涯で少なくとも1回、約5%、約10%、6〜17%）と8つの目標の存在は、報告書の要約（Report in Brief）と報告書を紹介する複数の公表資料で確認した。いずれも米国の推計であり、日本の頻度を直接示すものではない。RESTRICTED のため、報告書の定義文や文章の翻訳は使わず、数値と方向性だけを自作の文で書いた。教育で何ができるかの細部（目標ごとの勧告内容）は本文未確認のため本カードに含めていない。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。報告書は NCBI Bookshelf に収載されており、PMID 26803862 を PubMed で確認して補った。
+- 出典：National Academies of Sciences, Engineering, and Medicine; Institute of Medicine; Board on Health Care Services; Committee on Diagnostic Error in Health Care; Balogh EP, Miller BT, Ball JR, eds. Improving Diagnosis in Health Care. Washington, DC: The National Academies Press; 2015　[DOI 10.17226/21794](https://doi.org/10.17226/21794)　[PMID 26803862](https://pubmed.ncbi.nlm.nih.gov/26803862/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-154&card_id=ME-154&version=a252999b27)　（版 `a252999b27`）
+
+### ME-155　出典照合済み・監修待ち
+
+> 技術を用いたシミュレーション教育にデブリーフィング（実施後の振り返り指導）を組み合わせた研究の系統的レビュー・メタ解析（Chengら、2014年）では、候補10,903件からデブリーフィングを用いた177件の研究（学習者11,511人）が対象となった。介入なしと比べた研究では、シミュレーションとデブリーフィングの組み合わせは全てのアウトカムで有利な効果量を示した（効果量の範囲 0.28〜2.16）。一方、ビデオを用いるかどうかなどデブリーフィングの設計上の特徴の違いについては、効果は小さいか一貫せず、ビデオ支援の有無による時間技能の効果量は0.10で有意ではなかった。
+
+- 条件：region: 国際／対象: 教育者
+- 不確実性：数値（10,903件、177件、11,511人、効果量の範囲0.28〜2.16、ビデオ支援の効果量0.10）は原著の抄録で確認した。既存カードとの違い：ME-009 は意図的練習を組み込んだシミュレーション教育全体の効果量、ME-013 は高忠実度シミュレーションの効果と関連する特徴の整理であり、本カードはデブリーフィングそのものの効果と設計上の特徴に限定する。デブリーフィングの特徴（時間、指導者の関与、内容、進め方など）は原著でも報告が不完全な研究が多いとされており、最適な進め方はこのレビューでは確定していない。RESTRICTED のため数値と方向性だけを自作の文で書いた。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。数値を PubMed の抄録で照合した。
+- 出典：Cheng A, Eppich W, Grant V, Sherbino J, Zendejas B, Cook DA. Debriefing for technology-enhanced simulation: a systematic review and meta-analysis. Med Educ. 2014;48(7):657-666　[DOI 10.1111/medu.12432](https://doi.org/10.1111/medu.12432)　[PMID 24909527](https://pubmed.ncbi.nlm.nih.gov/24909527/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-155&card_id=ME-155&version=e59498993e)　（版 `e59498993e`）
+
+### ME-156　出典照合済み・監修待ち
+
+> Kolbの経験学習サイクルは、学習が、具体的な経験、経験を振り返る省察、そこから概念や原則を組み立てる抽象化、概念を新しい場面で試す能動的な実験、という4つの段階を循環する過程だと捉える考え方である。Knowlesの成人学習（アンドラゴジー）の原則は、成人は自己主導的であり、それまでの経験が学習の資源になり、学ぶ用意は社会的役割や直面する課題と結びつき、学習は問題中心になる、といった成人学習者の特徴を前提に教育を設計する考え方である。医学教育の成人学習理論のガイドは、この2つを含む複数の学習理論を、カリキュラム計画から個別の学習までの設計に使える形で整理している。
+
+- 条件：region: 国際／対象: 教育者
+- 不確実性：4段階の名称と成人学習の前提は概念名と骨格であり、AMEEガイド（SRC-9353）の抄録と、OPENの総説（SRC-9354）の抄録・整理範囲で確認し、自作の文で書いた。原典の書籍（Kolb 1984、Knowles の著作）は今回書誌の同定のみで本文を確認していないため、原典の定義文は使っていない。巻号・ページは未確認のため出典表記に入れていない（未解決事項参照）。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。裏づけの SRC-9354 は CC BY-NC のため、RESTRICTED として登録した。
+- 出典：Taylor DCM, Hamdy H. Adult learning theories: implications for learning and teaching in medical education: AMEE Guide No. 83. Med Teach. 2013　[DOI 10.3109/0142159X.2013.828153](https://doi.org/10.3109/0142159X.2013.828153)　[PMID 24004029](https://pubmed.ncbi.nlm.nih.gov/24004029/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-156&card_id=ME-156&version=ea871ab979)　（版 `ea871ab979`）
+
+### ME-157　出典照合済み・監修待ち
+
+> 長期統合型臨床実習（LIC）は、診療科ごとの短期ローテーションに代えて、学生が同じ場所・患者・指導者のもとで長期間学び、複数の診療領域を統合して経験する臨床実習の形である。縦断的な実習を対象としたBEME系統的レビューでは、候補1,679件から53件の論文が対象となり、効果と結びつく中心的な仕組みは、患者ケア、指導とメンタリング、同僚集団、場所のいずれか、または複数における継続性であった。また、うまくいくかどうかは、学生と臨床指導者の双方への準備と、大学からの支援の程度に左右されるとされた。
+
+- 条件：region: 国際／対象: 医学生および教育者
+- 不確実性：数値（1,679件、53件）は主出典の抄録で確認した。対象となった評価の多くは学生の意見（調査・面接など）と学生の評価結果であり、患者アウトカムや長期のキャリアへの効果はこのレビューの結論の範囲外である。実習の形は週半日を6か月続けるものから12か月を超える没入型まで幅が広く、一つの形式の効果として一般化はできない。RESTRICTED のため数値と方向性だけを自作の文で書いた。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。
+- 出典：Thistlethwaite JE, Bartle E, Chong AAL, Dick ML, King D, Mahoney S, Papinczak T, Tucker G. A review of longitudinal community and hospital placements in medical education: BEME Guide No. 26. Med Teach. 2013;35(8):e1340-e1364　[DOI 10.3109/0142159X.2013.806981](https://doi.org/10.3109/0142159X.2013.806981)　[PMID 23848374](https://pubmed.ncbi.nlm.nih.gov/23848374/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-157&card_id=ME-157&version=3f5da3d846)　（版 `3f5da3d846`）
+
+### ME-158　出典照合済み・監修待ち
+
+> 患者が教育者として医療専門職の教育に能動的に関わる取り組み（patient as educator）は、身体診察を教える患者教育者の実践を始まりとして広がり、患者中心の実践、多職種連携、shared decision making、セルフケア支援などを学ぶ機会になると期待されてきた。文献を統合した総説では、患者の関わり方の多様さは増している一方、取り組みの多くは単発のイベントで記述的な報告にとどまり、厳密な研究、実践の理論、行動面のアウトカムの検証は乏しいと整理された。用語の使い方も混乱しており、分類の枠組みづくりが今後の課題として提案されている。
+
+- 条件：region: 国際／対象: 医療専門職の学生および教育者
+- 不確実性：主張は原著の抄録で確認した範囲（取り組みの広がり、単発・記述的報告が多いこと、厳密な研究と行動アウトカムの検証の不足、用語の混乱）で記載した。2010年までの文献に基づく総説であり、その後の患者参画の広がりは含まれていない。巻号・ページは未確認のため出典表記に入れていない（未解決事項参照）。RESTRICTED のため方向性だけを自作の文で書いた。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。
+- 出典：Towle A, Bainbridge L, Godolphin W, Katz A, Kline C, Lown B, Madularu I, Solomon P, Thistlethwaite J. Active patient involvement in the education of health professionals. Med Educ. 2010　[DOI 10.1111/j.1365-2923.2009.03530.x](https://doi.org/10.1111/j.1365-2923.2009.03530.x)　[PMID 20078757](https://pubmed.ncbi.nlm.nih.gov/20078757/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-158&card_id=ME-158&version=f849ae75aa)　（版 `f849ae75aa`）
+
+**[ここまでの 5 件（ME-154〜ME-158）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20ME-154%E3%80%9CME-158&cards=ME-154%20a252999b27%0AME-155%20e59498993e%0AME-156%20ea871ab979%0AME-157%203f5da3d846%0AME-158%20f849ae75aa)**
 
 ---
 
@@ -978,7 +1107,56 @@
 - 出典：厚生労働省. 保健師助産師看護師国家試験出題基準（令和5年版）. 令和4年3月　[リンク](https://www.mhlw.go.jp/content/10803000/000958440.pdf)（区分 GOV_JP）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-112&card_id=ME-112&version=9dd4c11f60)　（版 `9dd4c11f60`）
 
-**[ここまでの 7 件（ME-010〜ME-112）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20ME-010%E3%80%9CME-112&cards=ME-010%20f12bf1d56d%0AME-018%20d4c03c5388%0AME-019%20487b1792aa%0AME-083%2008095fac7b%0AME-110%20ad62e478fe%0AME-111%20b887cfebde%0AME-112%209dd4c11f60)**
+### ME-148　出典照合済み・監修待ち
+
+> 専門職アイデンティティ形成（professional identity formation）は、医学生や医師が社会化の過程を通じて、医師として考え、行動し、感じるようになっていく過程として捉えられる。Cruessらは2014年の論考で、プロフェッショナリズム教育の表には出ていない目的は専門職としてのアイデンティティを持つ実践者を育てることにあるとし、医学教育の主な目標の一つを専門職アイデンティティの発達に置き、それを支える教育方略を整えるべきだと提案した。その際も、プロフェッショナリズムの明示的な教育と専門職としての行動の重視は引き続き重要であるとされる。
+
+- 条件：region: 国際／対象: 医学生および医師
+- 不確実性：主張は原著の抄録で確認した範囲（社会化を通じて医師らしく考え・行動・感じるようになるという捉え方、専門職アイデンティティの発達を医学教育の目標に置く提案）に限り、自作の文で記載した。原著は論考であり、効果量等の数値は含まない。Millerのピラミッドへの第5層「Is」の追加という形での専門職アイデンティティの扱いは ME-124（Cruessら2016）で扱っており、本カードは2014年の論考によるアイデンティティ形成そのものの考え方に限る。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。
+- 出典：Cruess RL, Cruess SR, Boudreau JD, Snell L, Steinert Y. Reframing medical education to support professional identity formation. Acad Med. 2014;89(11):1446-1451　[DOI 10.1097/ACM.0000000000000427](https://doi.org/10.1097/ACM.0000000000000427)　[PMID 25054423](https://pubmed.ncbi.nlm.nih.gov/25054423/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-148&card_id=ME-148&version=f0334fef08)　（版 `f0334fef08`）
+
+### ME-149　出典照合済み・監修待ち
+
+> 医学生時代に不適切な行動（プロフェッショナリズムに反する行動）が記録されていた医師は、医師になってから州の医事委員会による懲戒処分を受ける割合が高かった。米国の医学部3校の卒業生を対象とした症例対照研究では、懲戒を受けた医師235人と対照469人を比べ、医学生時代の不適切な行動と後の懲戒との関連はオッズ比3.0（95%信頼区間1.9〜4.8）であった。特に関連が強かったのは、強い無責任さ（オッズ比8.5）と、自分の行動を改善する力の著しい不足（オッズ比3.1）であった。
+
+- 条件：region: 米国／対象: 医学生および医師
+- 不確実性：数値（症例235人・対照469人、オッズ比3.0と95%信頼区間1.9〜4.8、強い無責任さ8.5、改善する力の不足3.1）は原著の抄録で確認した。対象は米国の医学部3校の卒業生と40の州医事委員会による1990〜2003年の懲戒であり、日本の制度への直接の当てはめはできない。依頼文の注意に従い、個人・大学は名指ししていない。因果関係を示す研究ではなく、関連を示す症例対照研究である。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。数値を PubMed の抄録で照合した。
+- 出典：Papadakis MA, Teherani A, Banach MA, Knettler TR, Rattner SL, Stern DT, Veloski JJ, Hodgson CS. Disciplinary action by medical boards and prior behavior in medical school. N Engl J Med. 2005;353(25):2673-2682　[DOI 10.1056/NEJMsa052596](https://doi.org/10.1056/NEJMsa052596)　[PMID 16371633](https://pubmed.ncbi.nlm.nih.gov/16371633/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-149&card_id=ME-149&version=6cac8feeb4)　（版 `6cac8feeb4`）
+
+### ME-150　出典照合済み・監修待ち
+
+> 医学生や研修医などの医学研修生が研修中にハラスメントや差別的な扱いを受けることは少なくない。59件の研究を対象とした系統的レビューとメタ解析（Fnaisら、2014年）では、51件の研究の統合で、研修中に少なくとも1種類のハラスメントや差別を経験した研修生の割合は59.4%（95%信頼区間52.0〜66.7%）であった。最も多かったのは言葉によるハラスメントで、割合は63.0%であり、加害者として最も多く挙げられたのはコンサルタント（指導医層）であった。
+
+- 条件：region: 国際／対象: 医学生および研修医
+- 不確実性：数値（対象59件、統合51件、経験割合59.4%と95%信頼区間52.0〜66.7%、言葉によるハラスメント63.0%）は原著の抄録で確認した。ハラスメントの定義や測定方法は研究ごとに異なり、割合は自己報告に基づく。対象は主に英語文献の医学研修生であり、日本の医学生・研修医の割合を直接示すものではない。抑うつ等の精神的健康の問題そのものは ME-018 で扱っており、本カードは受ける側のハラスメント経験の頻度に限る。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。数値を PubMed の抄録で照合した。
+- 出典：Fnais N, Soobiah C, Chen MH, Lillie E, Perrier L, Tashkandi M, Straus SE, Mamdani M, Al-Omran M, Tricco AC. Harassment and discrimination in medical training: a systematic review and meta-analysis. Acad Med. 2014;89(5):817-827　[DOI 10.1097/ACM.0000000000000200](https://doi.org/10.1097/ACM.0000000000000200)　[PMID 24667512](https://pubmed.ncbi.nlm.nih.gov/24667512/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-150&card_id=ME-150&version=1f5998c040)　（版 `1f5998c040`）
+
+**[ここまでの 10 件（ME-010〜ME-150）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20ME-010%E3%80%9CME-150&cards=ME-010%20f12bf1d56d%0AME-018%20d4c03c5388%0AME-019%20487b1792aa%0AME-083%2008095fac7b%0AME-110%20ad62e478fe%0AME-111%20b887cfebde%0AME-112%209dd4c11f60%0AME-148%20f0334fef08%0AME-149%206cac8feeb4%0AME-150%201f5998c040)**
+
+---
+
+### ME-151　出典照合済み・監修待ち
+
+> 研修医になる前の医学生の燃え尽き（バーンアウト）の頻度は高い。2010年から2017年に公表された研究を対象とした系統的レビューとメタ解析（Frajermanら、2019年）では、妥当性が確認された質問票を用いた24件の研究・17,431人の医学生が統合され、燃え尽きの頻度は44.2%（95%信頼区間33.4〜55.0%）と推定された。下位尺度では、情緒的消耗感が40.8%、脱人格化が35.1%、個人的達成感の低下に関わる尺度が27.4%であった。
+
+- 条件：region: 国際／対象: 医学生（研修医になる前）
+- 不確実性：数値（24件・17,431人、頻度44.2%と95%信頼区間33.4〜55.0%、下位尺度40.8%・35.1%・27.4%）は原著の抄録で確認した。信頼区間が広く、研究や国によるばらつきが大きい。本カードは燃え尽きの頻度に限定し、燃え尽きへの介入の効果は ME-019・ME-128 で扱っているため含めていない。抑うつの頻度（Rotensteinら2016）は ME-018 の系統であり、本カードの対象（燃え尽き）とは測定概念が異なる。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。数値を PubMed の抄録で照合した。
+- 出典：Frajerman A, Morvan Y, Krebs MO, Gorwood P, Chaumette B. Burnout in medical students before residency: a systematic review and meta-analysis. Eur Psychiatry. 2019;55:36-42　[DOI 10.1016/j.eurpsy.2018.08.006](https://doi.org/10.1016/j.eurpsy.2018.08.006)　[PMID 30384110](https://pubmed.ncbi.nlm.nih.gov/30384110/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-151&card_id=ME-151&version=581311dac7)　（版 `581311dac7`）
+
+### ME-152　出典照合済み・監修待ち
+
+> 集中治療室の研修医（インターン）について、24時間以上の長時間連続勤務を含む従来型の勤務スケジュールと、長時間連続勤務をなくし週当たり勤務時間を減らした介入スケジュールを比べた前向き研究（Landriganら、2004年）では、従来型の方が重大な医療ミスが多かった。重大な医療ミスの発生率は、従来型で患者1,000人日当たり136.0件、介入スケジュールで100.1件であり、従来型は35.9%多かった。重大な診断ミスは従来型で5.6倍多かった。
+
+- 条件：region: 米国／対象: 研修医（インターン）
+- 不確実性：数値（重大な医療ミス136.0対100.1件／患者1,000人日、35.9%増、診断ミス5.6倍）は原著の抄録で確認した。対象は米国の集中治療室2施設のインターンであり、日本の臨床研修制度や一般病棟への直接の当てはめはできない。勤務時間の上限という制度そのものは ME-143（日本の医師の働き方改革）で扱っており、本カードは長時間連続勤務とミスの関連を示す実証研究に限る。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。数値を PubMed の抄録で照合した。
+- 出典：Landrigan CP, Rothschild JM, Cronin JW, Kaushal R, Burdick E, Katz JT, Lilly CM, Stone PH, Lockley SW, Bates DW, Czeisler CA. Effect of reducing interns' work hours on serious medical errors in intensive care units. N Engl J Med. 2004;351(18):1838-1848　[DOI 10.1056/NEJMoa041406](https://doi.org/10.1056/NEJMoa041406)　[PMID 15509817](https://pubmed.ncbi.nlm.nih.gov/15509817/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-152&card_id=ME-152&version=1e1348f25e)　（版 `1e1348f25e`）
+
+**[ここまでの 2 件（ME-151〜ME-152）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20ME-151%E3%80%9CME-152&cards=ME-151%20581311dac7%0AME-152%201e1348f25e)**
 
 ---
 
@@ -1087,7 +1265,16 @@
 - 出典：Means B, Toyama Y, Murphy R, Bakia M, Jones K. Evaluation of Evidence-Based Practices in Online Learning: A Meta-Analysis and Review of Online Learning Studies. U.S. Department of Education; 2010　[リンク](https://www.sri.com/publication/education-learning-pubs/digital-learning-pubs/evaluation-of-evidence-based-practices-in-online-learning-a-meta-analysis-and-review-of-online-learning-studies/)（区分 GOV_US）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-071&card_id=ME-071&version=9a6d7b8df6)　（版 `9a6d7b8df6`）
 
-**[ここまでの 1 件（ME-071）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20ME-071&cards=ME-071%209a6d7b8df6)**
+### ME-162　出典照合済み・監修待ち
+
+> 大規模言語モデル（LLM）による自動評価を対象とした系統的レビュー（Emirtekin、2025年）では、2018年から2024年に公表された査読付き研究49件が統合され、主な用途はエッセイと短答式の採点であった。人間の評価者との一致は研究によって幅が広く、重み付きκが0.99や相関が0.95といった高い値の報告がある一方、級内相関が0.45や相関が0.38といった低い値の報告もあった。効率の良さ、規模の拡大しやすさ、個別化されたフィードバックが利点として挙げられる一方、偏り、一貫性の欠如、ハルシネーション、説明可能性の限界、プライバシーが課題として残るとされた。
+
+- 条件：region: 国際／対象: 教育者
+- 不確実性：主出典の数値（49件、一致指標の高い例と低い例）は抄録で確認した。主出典は教育一般（言語教育・コンピュータ科学を含む）を対象としており、医学教育に限った統合ではないため、医学教育での具体例は裏づけ（SRC-9363）で補った。主出典のPMID・PMCIDはPubMedで確認できなかったため null とした。モデルや課題の種類によって一致の程度は大きく異なり、採点の正確さが課題一般に保証されるわけではない。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。主出典の数値（49件、0.99・0.95・0.45・0.38）は Crossref の抄録で照合した。
+- 出典：Emirtekin E. Large Language Model-Powered Automated Assessment: A Systematic Review. Appl Sci. 2025;15(10):5683　[DOI 10.3390/app15105683](https://doi.org/10.3390/app15105683)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-162&card_id=ME-162&version=a657f8d65d)　（版 `a657f8d65d`）
+
+**[ここまでの 2 件（ME-071〜ME-162）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20ME-071%E3%80%9CME-162&cards=ME-071%209a6d7b8df6%0AME-162%20a657f8d65d)**
 
 ---
 

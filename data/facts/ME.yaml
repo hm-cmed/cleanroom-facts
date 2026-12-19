@@ -20,7 +20,7 @@
     source_class: GOV_JP
     corroboration: null
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -67,7 +67,7 @@
     source_class: GOV_JP
     corroboration: 共用試験の公的化とStudent Doctorの法的位置づけは、SRC-5103（厚生労働省 医道審議会医師分科会報告書、令和2年5月、GOV_JP）の提言に基づく改正である。合格者の名称「臨床実習生（医学）」は、SRC-5432（医療系大学間共用試験実施評価機構のお知らせ、令和5年6月20日、RESTRICTED）で確認した
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -117,7 +117,7 @@
     source_class: GOV_JP
     corroboration: 課題数・時間・臨床実習後OSCEの実施形態の細部は、実施機関（医療系大学間共用試験実施評価機構）の現行資料で確認した：SRC-5433（2026年度臨床実習前OSCE学修・受験ガイド、RESTRICTED）、SRC-5432（令和5年度からの臨床実習前共用試験の合格判定について、令和5年6月20日、RESTRICTED）、SRC-5434（2026年度臨床実習後OSCE学修・受験ガイド（機構課題）、RESTRICTED）。臨床実習後OSCEの課題数の基本形と実施実績は、SRC-5435（厚生労働科学研究費補助金 総合研究報告書 21IA2010、GOV_JP）による
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -164,7 +164,7 @@
     source_class: GOV_JP
     corroboration: 必修化の経緯（平成12年改正・平成16年度開始）と、概ね5年ごとの見直しの経過は SRC-5105（厚生労働省 医道審議会医師分科会医師臨床研修部会報告書、令和6年3月、GOV_JP）でも述べられている
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -208,7 +208,7 @@
     source_class: GOV_JP
     corroboration: 到達目標の運用の指針として SRC-5107（厚生労働省「医師臨床研修指導ガイドライン ―2023年度版―」、GOV_JP）が示されている
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -252,7 +252,7 @@
     source_class: RESTRICTED
     corroboration: 令和4年度改訂版の医学教育モデル・コア・カリキュラム（SRC-5101、GOV_JP）第3章でも、学修者評価の重要な概念の一つとしてMillerのピラミッドが紹介されている
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: null
@@ -302,7 +302,7 @@
     source_class: RESTRICTED
     corroboration: EPAとentrustmentの概念は SRC-5110（ten Cate O, et al. 2024年の解説書の章、CC BY 4.0）でも同じ内容で解説されている
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
@@ -349,7 +349,7 @@
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（作り手の調査（未調査の68枚）2026-11-23）：Ng IKS, Goh WGW, Lin NHY, Gan MY, Teo DB, Tan LF, Low YL, Aw MM, Kee ACL. Optimising feedback provision and literacy in medical training: linking theory to practice. Front Med. 2026;13:1883679（DOI 10.3389/fmed.2026.1883679／PMID 42774866／PMCID PMC13594803。OPEN（CC BY 4.0）。PMC 全文冒頭のライセンス表示で確認：https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13594803/）。裏づける部分：Ende 1983 の定義（ある活動での遂行を記述し将来の遂行を導く情報）の引用と「臨床技能修得の鍵となる段階」という位置づけ、フィードバックが不十分になりやすいこと（直接観察の欠如等）、観察された具体的な行動を記述すべきこと・本人そのものへの言及は逆効果であること。数値の照合：数値なし（概念カード）。内容の方向は一致。留保：「フィードバックと評価（判定）の区別」は、この候補では形成的／総括的という枠組みでの記述にとどまり、Ende の区別の直接の再掲ではない。その部分は裏づけ対象外として B とした。なお West J Emerg Med の Bernard 2011（Ende を詳しく再掲）は CC BY-NC のため不採用'
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: false
       pmid_matched: true
       license_from_crossref: null
@@ -399,7 +399,7 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: null
@@ -449,7 +449,7 @@
     source_class: OPEN
     corroboration: '元の主出典：SRC-5113（ABIM Foundation, ACP-ASIM Foundation, European Federation of Internal Medicine. Medical professionalism in the new millennium: a physician charter. Ann Intern Med. 2002;136(3):243-246）'
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: true
       pmid_matched: null
       license_from_crossref: null
@@ -499,7 +499,7 @@
     source_class: GOV_JP
     corroboration: 実施形態の細部（320問・6時間・設問形式の内訳・IRT・到達基準）は SRC-5115（医療系大学間共用試験実施評価機構の関係者による2024年の解説、RESTRICTED）で確認した。共用試験の開始の経緯（2002年のトライアル、2005年12月の正式実施）は SRC-5114（医学教育白書2006年版、RESTRICTED）による。SRC-5104（日本医師会「日医 on-line」特別寄稿、RESTRICTED）を補助として再利用し、出題の基盤となるカリキュラムは SRC-5101（医学教育モデル・コア・カリキュラム、GOV_JP）である
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -546,7 +546,7 @@
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（作り手の調査（未調査の68枚）2026-11-23）：Bate F, Fyfe S, Griffiths D, Russell K, Skinner C, Tor E. Does an incremental approach to implementing programmatic assessment work? Reflections on the change process. MedEdPublish. 2020;9:55（DOI 10.15694/mep.2020.000055.1。OPEN（CC BY）。本文のライセンス表示で確認：https://doi.org/10.15694/mep.2020.000055.1）。裏づける部分：プログラム的評価の定義（学習・判定・質保証の機能を最適化する統合的設計）、個々の評価はデータポイントであること、フィードバックで情報価値を最大化すること、重大な判定ほど多くのデータポイントの集約を要すること、評価のステークスの連続体という考え方。数値の照合：数値なし（概念カード）。上記の範囲で一致。留保：専門家の判断の主観性への対処（サンプリング拡大・質的研究の基準による偏りの低減）と、訓練・評価・支援の反復に中間・最終評価を組み込むモデル図の細部は、この候補では再掲されていないため B
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: null
@@ -596,7 +596,7 @@
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（作り手の調査（未調査の68枚）2026-11-23）：Kim S. The future of e-learning in medical education: current trend and future opportunity. J Educ Eval Health Prof. 2006;3（PMID 19223995／PMCID PMC2631188。OPEN（CC BY、当時の Attribution License 表示）。PMC 全文のライセンス表示で確認：https://pmc.ncbi.nlm.nih.gov/articles/PMC2631188/）。裏づける部分：付表で Issenberg 2005 を要約し、対象109件と、上位4特徴の割合（フィードバック47%・反復練習39%・カリキュラム統合25%・難易度の幅14%）を再掲。数値の照合：一致：47%・39%・25%・14% はカードの値（51件・43件・27件・15件に対応する割合）と一致。不一致：同表の対象期間は「1966–2003」とあり、カード・原著の「1969–2003」と異なる（候補側の表の表記）。670件→109件の絞り込み過程と、下位6特徴の個別の件数・割合は再掲なし（「10%未満」と一括）。留保：件数（51件等）ではなく割合のみの再掲のため、主張文の全数値の裏づけにはならない。B'
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: null
@@ -646,7 +646,7 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://academic.oup.com/pages/standard-publication-reuse-rights
@@ -699,7 +699,7 @@
     source_class: OPEN
     corroboration: null
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: http://creativecommons.org/licenses/by/4.0/
@@ -746,7 +746,7 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: null
@@ -793,7 +793,7 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: null
@@ -840,7 +840,7 @@
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（作り手の調査（未調査の68枚）2026-11-23）：Gramaglia C, Zeppegno P. Medical students and suicide prevention: training, education, and personal risks. Front Psychol. 2018;9:452（DOI 10.3389/fpsyg.2018.00452。OPEN（CC BY）。Frontiers 全文 XML のライセンス表示で確認：https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2018.00452/xml）。裏づける部分：Rotenstein 2016 の再掲として、抑うつ症状の有病率27.2%、自殺念慮11.1%、スクリーニング陽性者のうち精神科治療を求めた割合15.7%。数値の照合：一致：27.2%・11.1%・15.7% の3点推定値はカードと一致。再掲なし：各信頼区間（24.7〜29.9% 等）、研究数・対象者数（167件・116,628人 等）、43か国、測定法による幅（9.3〜55.9%）。留保：Eur Psychiatry の Frajerman ら（Cambridge）は 27.2%［24.7〜29.9%］・11.1%［9.0〜13.7%］と件数まで再掲するが、CC ライセンスの表示を確認できず不採用。Braz J Psychiatry の Selvaraj 2021 は CC BY-NC のため不採用'
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: null
@@ -887,7 +887,7 @@
     source_class: RESTRICTED
     corroboration: '自由に使える資料による裏づけ（作り手の調査（未調査の68枚）2026-11-23）：Mullin RA, Hota SS, Bearman G. Leading teams while exhausted: perspectives from healthcare epidemiology and beyond. Antimicrob Steward Healthc Epidemiol. 2023;3(1):e50（DOI 10.1017/ash.2022.25／PMID 36970433／PMCID PMC10031576。OPEN（CC BY 4.0）。PMC 全文のライセンス表示で確認：https://pmc.ncbi.nlm.nih.gov/articles/PMC10031576/）。裏づける部分：West 2016 系のメタ解析（RCT 15件・コホート37件）の再掲として、燃え尽き全体の割合が54%から44%へ下がったこと（差10ポイント）、介入の種類（マインドフルネス、ストレス対処、小グループ、勤務時間・業務量の削減など個人・組織双方）。数値の照合：一致：54%→44%（差10ポイント）、RCT 15件・コホート37件はカードと一致。再掲なし：情緒的消耗スコア −2.65、脱人格化スコア −0.64、情緒的消耗が高い割合 38%→24%。留保：この候補が引用する直接の出典は West ら 2018 の総説（J Intern Med）経由で、数値は West 2016 の値と同一であることを原著抄録と照合済み'
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
@@ -934,7 +934,7 @@
     source_class: GOV_JP
     corroboration: 新制度の開始時期と基本領域数（2018年4月1日に19基本領域の専門研修を一斉に開始）は SRC-5125（厚生労働省 医道審議会医師分科会医師専門研修部会の資料、GOV_JP）で確認した。認定期間（原則5年）と更新の要件、認定審査の分担（領域学会が一次審査、機構が二次審査と認定）は SRC-5126（日本専門医機構の補足説明、RESTRICTED）による
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -975,7 +975,7 @@
     source_class: GOV_JP
     corroboration: 制度の設計（希望順位表に基づくコンピュータによる組合せ決定、実施主体の中立性、参加契約と決定への従属）は SRC-5128（厚生労働省が2003年に公表した組み合わせ決定の仕組みの案、GOV_JP）による。アルゴリズムがゲール・シャープレーのアルゴリズムであることと、マッチ結果が内定として扱われることは SRC-5129（医師臨床研修マッチング協議会「研修医マッチングの手引き」2026年度版、ライセンス区分 UNKNOWN）で確認した
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -1016,7 +1016,7 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
@@ -1063,7 +1063,7 @@
     source_class: RESTRICTED
     corroboration: 自由に使える資料による裏づけ（作り手の調査（未調査の68枚）2026-11-23）：Behling KC, et al. Does team-based learning improve performance in an infectious diseases course in a preclinical curriculum? Int J Med Educ. 2017;8:39-44（（DOI・PMID は未確認のため空欄）／PMCID なし。OPEN（CC BY 3.0）。本文のライセンス表示で確認：http://pdfs.semanticscholar.org/7f7d/d411fe30e9ab0898136e36afd38af68c785c.pdf）。裏づける部分：TBL の進め方（事前学習のうえで個人・チームの準備確認テストと応用演習を行う Michaelsen 方式）という、主張文の方法部分。数値の照合：数値の照合対象外（方法部分のみ）。**注意：同論文の Fatmi 2013 への引用は「7 of ten studies」とあり、原著・カードの「14件中7件」と不一致（候補側の誤記）。知識スコアの内訳（7件有意・4件差なし・3件有意性言及なし）の裏づけには使えない**。留保：知識スコアの内訳と学習者の反応の内訳を再掲する CC BY 全文は見つからなかったため、方法部分のみの B
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: null
@@ -1113,7 +1113,7 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -1160,7 +1160,7 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -1207,7 +1207,7 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: null
@@ -1251,7 +1251,7 @@
     source_class: RESTRICTED
     corroboration: 学部医学教育での間隔反復・検索練習については SRC-5302（Luu NK, Severance S. Cureus. 2026、CC BY 4.0）の系統的レビューでも、管理された研究で成績・保持の改善が支持されている
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
@@ -1295,7 +1295,7 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: false
       pmid_matched: true
       license_from_crossref: null
@@ -1339,7 +1339,7 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: null
@@ -1383,7 +1383,7 @@
     source_class: OPEN
     corroboration: null
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by/4.0
@@ -1427,7 +1427,7 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: http://www.springer.com/tdm
@@ -1471,7 +1471,7 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
@@ -1515,7 +1515,7 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: null
@@ -1559,7 +1559,7 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
@@ -1603,7 +1603,7 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
@@ -1647,7 +1647,7 @@
     source_class: RESTRICTED
     corroboration: 有用性の考え方は、プログラム的評価のモデル論文（SRC-5116、van der Vleuten ら 2012、ME-012 の出典）でも評価設計の前提として用いられている
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: http://www.springer.com/tdm
@@ -1691,7 +1691,7 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
@@ -1735,7 +1735,7 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
@@ -1779,7 +1779,7 @@
     source_class: OPEN
     corroboration: null
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: http://creativecommons.org/licenses/by/4.0/
@@ -1823,7 +1823,7 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: null
@@ -1867,7 +1867,7 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: null
@@ -1911,7 +1911,7 @@
     source_class: RESTRICTED
     corroboration: 医学部の試験でも同様の影響が SRC-5329（Downing SM. Adv Health Sci Educ. 2005）で示されている（欠陥問題36〜65%、難易度の上昇0〜15ポイント、合格率の差の中央値3.5ポイント）
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
@@ -1955,7 +1955,7 @@
     source_class: RESTRICTED
     corroboration: 評価の目的と設計の考え方は、オタワ2018の合意枠組み（SRC-5316）やプログラム的評価（ME-012）でも、個々の評価の位置づけを決める前提として扱われている
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: null
@@ -1999,7 +1999,7 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: null
@@ -2043,7 +2043,7 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -2084,7 +2084,7 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: true
       pmid_matched: null
       license_from_crossref: null
@@ -2128,7 +2128,7 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: null
@@ -2172,7 +2172,7 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: true
       pmid_matched: null
       license_from_crossref: http://www.springer.com/tdm
@@ -2216,7 +2216,7 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -2257,7 +2257,7 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
@@ -2301,7 +2301,7 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: null
@@ -2345,7 +2345,7 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: null
@@ -2389,7 +2389,7 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
@@ -2433,7 +2433,7 @@
     source_class: RESTRICTED
     corroboration: 医学教育での適用の批判的検討は SRC-5331（Yardley S, Dornan T. Med Educ. 2012）で示されている（段階の前提、適用できる条件、該当するレビューは約5分の1）
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -2474,7 +2474,7 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -2515,7 +2515,7 @@
     source_class: RESTRICTED
     corroboration: 国際基準の側は SRC-5332（WFME 世界基準 2020年改訂版）が前提となる。機関別認証評価の法的な枠組みは ME-060（学校教育法第109条）で扱う
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -2556,7 +2556,7 @@
     source_class: GOV_JP
     corroboration: null
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -2597,7 +2597,7 @@
     source_class: GOV_JP
     corroboration: null
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -2638,7 +2638,7 @@
     source_class: GOV_JP
     corroboration: null
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -2679,7 +2679,7 @@
     source_class: GOV_JP
     corroboration: null
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -2720,7 +2720,7 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: null
@@ -2764,7 +2764,7 @@
     source_class: GOV_JP
     corroboration: null
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -2805,7 +2805,7 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: true
       pmid_matched: null
       license_from_crossref: null
@@ -2849,7 +2849,7 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -2890,7 +2890,7 @@
     source_class: OPEN
     corroboration: null
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: http://creativecommons.org/licenses/by/4.0/
@@ -2934,7 +2934,7 @@
     source_class: OPEN
     corroboration: null
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: null
@@ -2978,7 +2978,7 @@
     source_class: OPEN
     corroboration: null
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: null
@@ -3022,7 +3022,7 @@
     source_class: GOV_JP
     corroboration: 国際的な指針として SRC-5341（UNESCO. Guidance for generative AI in education and research. 2023、RESTRICTED）も、教育機関による適切さの検証とルールづくりを求めている
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -3063,7 +3063,7 @@
     source_class: OPEN
     corroboration: null
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: null
@@ -3107,7 +3107,7 @@
     source_class: OPEN
     corroboration: null
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: null
@@ -3151,7 +3151,7 @@
     source_class: GOV_US
     corroboration: null
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -3192,7 +3192,7 @@
     source_class: GOV_JP
     corroboration: null
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -3233,7 +3233,7 @@
     source_class: GOV_JP
     corroboration: 共用試験の公的化とStudent Dentistの法的位置づけは、SRC-5401（厚生労働省 医道審議会歯科医師分科会報告書、令和2年5月、GOV_JP）の提言に基づく改正である
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -3274,7 +3274,7 @@
     source_class: GOV_JP
     corroboration: null
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -3315,7 +3315,7 @@
     source_class: GOV_JP
     corroboration: null
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -3356,7 +3356,7 @@
     source_class: GOV_JP
     corroboration: null
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -3397,7 +3397,7 @@
     source_class: GOV_JP
     corroboration: 問題数と日数は、SRC-5415（厚生労働省 医道審議会薬剤師分科会「新薬剤師国家試験について」、平成22年1月、GOV_JP）で定められた形式による。試験の法的根拠はSRC-5405（薬剤師法、GOV_JP）第11条・第12条
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -3438,7 +3438,7 @@
     source_class: GOV_JP
     corroboration: null
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -3479,7 +3479,7 @@
     source_class: GOV_JP
     corroboration: null
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -3520,7 +3520,7 @@
     source_class: GOV_JP
     corroboration: 試験の法的根拠は、SRC-5409（保健師助産師看護師法、GOV_JP）第17条
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -3561,7 +3561,7 @@
     source_class: GOV_JP
     corroboration: 特定行為の数（38行為）・特定行為区分の数（21区分）・共通科目の時間数は、SRC-5412（特定行為研修に関する省令、GOV_JP）の別表第一〜第三による
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -3602,7 +3602,7 @@
     source_class: GOV_JP
     corroboration: null
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -3643,7 +3643,7 @@
     source_class: GOV_JP
     corroboration: 医学の規定はSRC-5102（医師法、GOV_JP）第11条第1号・第17条の2、薬学についてはSRC-5405（薬剤師法、GOV_JP）およびSRC-5404（文部科学省 薬学教育モデル・コア・カリキュラム（令和4年度改訂版）、GOV_JP）による
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -3684,7 +3684,7 @@
     source_class: GOV_JP
     corroboration: SRC-5421（医療系大学間共用試験実施評価機構・歯学生共用試験要綱、RESTRICTED）による
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -3725,7 +3725,7 @@
     source_class: GOV_JP
     corroboration: SRC-5421（医療系大学間共用試験実施評価機構・歯学生共用試験要綱、RESTRICTED）による
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -3766,7 +3766,7 @@
     source_class: GOV_JP
     corroboration: SRC-5400（歯科医師法、法令）による
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -3807,7 +3807,7 @@
     source_class: GOV_JP
     corroboration: SRC-5400（歯科医師法、法令）による
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -3848,7 +3848,7 @@
     source_class: GOV_JP
     corroboration: SRC-5429（日本歯科専門医機構・日本歯科専門医制度概報（令和6年度版）、RESTRICTED）による
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -3889,7 +3889,7 @@
     source_class: GOV_JP
     corroboration: SRC-5420（特定非営利活動法人薬学共用試験センター・薬学共用試験について、RESTRICTED）とSRC-5405（薬剤師法、GOV_JP）による
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -3930,7 +3930,7 @@
     source_class: GOV_JP
     corroboration: SRC-5420（特定非営利活動法人薬学共用試験センター・薬学共用試験について、RESTRICTED）とSRC-5405（薬剤師法、GOV_JP）による
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -3971,7 +3971,7 @@
     source_class: GOV_JP
     corroboration: SRC-5431（薬学教育協議会・臨床における実務実習に関するガイドライン、RESTRICTED）による
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -4015,7 +4015,7 @@
     source_class: GOV_JP
     corroboration: SRC-5409（保健師助産師看護師法、GOV_JP）第19条・第20条による
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -4056,7 +4056,7 @@
     source_class: GOV_JP
     corroboration: SRC-5409（保健師助産師看護師法、GOV_JP）第17条による
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -4097,7 +4097,7 @@
     source_class: GOV_JP
     corroboration: SRC-5409（保健師助産師看護師法、GOV_JP）第28条の2およびSRC-5427（看護師等の人材確保の促進に関する法律、GOV_JP）第5条による
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -4138,7 +4138,7 @@
     source_class: GOV_JP
     corroboration: SRC-5417（臨床検査技師学校養成所指定規則、法令）による
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -4179,7 +4179,7 @@
     source_class: GOV_JP
     corroboration: SRC-5419（診療放射線技師学校養成所指定規則、法令）による
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -4220,7 +4220,7 @@
     source_class: GOV_JP
     corroboration: null
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -4261,7 +4261,7 @@
     source_class: GOV_JP
     corroboration: SRC-5425（歯科衛生士学校養成所指定規則、法令）による
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -4302,7 +4302,7 @@
     source_class: GOV_JP
     corroboration: null
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -4343,7 +4343,7 @@
     source_class: GOV_JP
     corroboration: null
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -4384,7 +4384,7 @@
     source_class: GOV_JP
     corroboration: SRC-5451（厚生労働省・臨床工学技士学校養成所カリキュラム等改善検討会報告書、GOV_JP）による
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -4425,7 +4425,7 @@
     source_class: GOV_JP
     corroboration: null
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -4466,7 +4466,7 @@
     source_class: GOV_JP
     corroboration: null
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -4507,7 +4507,7 @@
     source_class: GOV_JP
     corroboration: SRC-5458（歯科技工士学校養成所指定規則、GOV_JP）による
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -4548,7 +4548,7 @@
     source_class: GOV_JP
     corroboration: SRC-5461（厚生労働省・第2回歯科技工士の養成・確保に関する検討会資料、GOV_JP）による
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -4589,7 +4589,7 @@
     source_class: GOV_JP
     corroboration: null
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -4630,7 +4630,7 @@
     source_class: GOV_JP
     corroboration: SRC-5459（柔道整復師学校養成施設指定規則、法令）による
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -4671,7 +4671,7 @@
     source_class: GOV_JP
     corroboration: SRC-5460（あん摩マツサージ指圧師、はり師及びきゆう師に係る学校養成施設認定規則、法令）による
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -4712,7 +4712,7 @@
     source_class: GOV_JP
     corroboration: SRC-5408（保健師助産師看護師学校養成所指定規則、法令）による
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -4753,7 +4753,7 @@
     source_class: GOV_JP
     corroboration: SRC-5404（文部科学省 薬学教育モデル・コア・カリキュラム（令和4年度改訂版）、GOV_JP）および SRC-5407（文部科学省 大学における看護系人材養成の在り方に関する検討会 看護学教育モデル・コア・カリキュラム、GOV_JP）による
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -4794,7 +4794,7 @@
     source_class: GOV_JP
     corroboration: null
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -4835,7 +4835,7 @@
     source_class: GOV_JP
     corroboration: SRC-5403（歯科医師国家試験出題基準、GOV_JP）および SRC-5406（薬剤師国家試験出題基準、GOV_JP）による
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -4876,7 +4876,7 @@
     source_class: RESTRICTED
     corroboration: Al-Eraky M, Marei H. Med Educ. 2016（SRC-5711、RESTRICTED）が、Cruess らによる第5層「Is」の追加に言及している
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: null
@@ -4920,7 +4920,7 @@
     source_class: GOV_JP
     corroboration: SRC-8700（第120回医師国家試験）による
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -4961,7 +4961,7 @@
     source_class: GOV_JP
     corroboration: SRC-8700（第120回医師国家試験）による
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -5002,7 +5002,7 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: null
@@ -5049,7 +5049,7 @@
     source_class: RESTRICTED
     corroboration: 介入で燃え尽きが下がる方向自体は既存カード ME-019（West et al. Lancet 2016）で担われており、本カードは無作為化試験のみの統合では効果量が小さいという更新を補う
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
@@ -5093,7 +5093,7 @@
     source_class: RESTRICTED
     corroboration: 組織向け介入の存在と効果は既存カード ME-019（West et al. Lancet 2016）で担われており、本カードは対策の重心がシステム全体の集団行動へ移ったという政策水準の更新を補う
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -5134,7 +5134,7 @@
     source_class: RESTRICTED
     corroboration: 新専門医制度の枠組み自体は既存カード ME-020（厚労省検討会報告書2013）で担われており、本カードは制度開始後の専攻医採用規模の現在値を補う
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -5175,7 +5175,7 @@
     source_class: RESTRICTED
     corroboration: 日本専門医機構「令和6年度（2024年度）事業報告書」（2025年6月30日定時社員総会承認、https://jmsb.or.jp/wp-content/uploads/2025/10/report_r6.pdf）でも、2026年度シーリング見直し案が2024年12月と2025年1月の専門研修部会で提示され、19基本領域との協議を経てパイロット的に実施することになったと記録されている
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -5216,7 +5216,7 @@
     source_class: RESTRICTED
     corroboration: 既存カード ME-022（Driessen 2007）の卒前中心の知見を、卒後教育の2023年レビューで補う
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by/4.0/
@@ -5260,7 +5260,7 @@
     source_class: RESTRICTED
     corroboration: 既存カード ME-022 のメンター支援という成功要因を、2025年の統合実践で補う
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by-nc-nd/4.0
@@ -5304,7 +5304,7 @@
     source_class: RESTRICTED
     corroboration: 電子ポートフォリオの国内での大規模運用の現在値を補う
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: http://creativecommons.org/licenses/by-nc/4.0/
@@ -5348,7 +5348,7 @@
     source_class: RESTRICTED
     corroboration: ポートフォリオの省察要素に対する生成AI時代の妥当性の論点を補う
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
@@ -5392,7 +5392,7 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by-nc-nd/4.0
@@ -5436,7 +5436,7 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -5477,7 +5477,7 @@
     source_class: OPEN
     corroboration: null
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by/4.0/
@@ -5521,7 +5521,7 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -5562,7 +5562,7 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-12-18'
+      checked_at: '2026-12-19'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
@@ -5582,5 +5582,829 @@
     by: claude-code
     change: 取り込み：raw/ME139_142_supplement_ingest.md から（新形式。legal_basis・source_class は原本の値）
   - date: '2026-12-18'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
+- id: ME-143
+  domain: ME
+  subdomain: 制度
+  assertion:
+    plain_statement_ja: 2024年4月から、医業に従事する医師に時間外労働の上限規制が適用された。原則の水準（A水準）では時間外・休日労働は年960時間以内・月100時間未満であり、地域医療の確保や集中的な技能習得などのために都道府県知事の指定を受けた医療機関で適用される特例水準（B水準・連携B水準・C水準）では、年1,860時間以内・月100時間未満が上限とされる。臨床研修医・専攻医の集中的な技能習得を理由とする水準はC-1水準であり、特例水準の適用には面接指導や勤務間インターバルなどの追加的健康確保措置が求められる。
+    condition:
+      region: 日本
+      対象: 医師（勤務医、臨床研修医・専攻医を含む）
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9320
+    source: 厚生労働省. 建設業・ドライバー・医師等の時間外労働の上限規制（医師の時間外労働の上限規制の特例の解説ページ）
+    doi: null
+    pmid: null
+    pmcid: null
+    url: https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/gyosyu/topics/01.html
+    source_license: 政府標準利用規約（厚生労働省ホームページ）
+    legal_basis: B
+    source_class: GOV_JP
+    corroboration: null
+    id_check:
+      checked_at: '2026-12-19'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
+  uncertainty: 数値（A水準は年960時間、B・連携B・C水準は年1,860時間、いずれも月100時間未満で例外あり）は厚生労働省の上限規制の解説ページで確認した。上限は36協定の特別条項と医療法に基づく追加的健康確保措置と一体の制度であり、本カードの主出典は法令そのものではなく政府の解説資料のため legal_basis は B とした。連携B水準では自院分は年960時間以内で、副業・兼業先と通算した個人の上限が年1,860時間である点など、水準ごとの細部の違いは主張に含めていない。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-19'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-19'
+    by: claude-code
+    change: 取り込み：raw/ME7_EB3_ingest.md から（新形式。legal_basis・source_class は原本の値）
+- id: ME-144
+  domain: ME
+  subdomain: 制度
+  assertion:
+    plain_statement_ja: 臨床実習で医学生が行う医行為については、侵襲性がそれほど高くない一定のものに限ること、指導医による指導・監督の下に行うこと、実習に当たって事前に医学生の評価を行うこと、患者等の同意を得ること、という条件を満たす範囲で許容されるという考え方が、平成3年の臨床実習検討委員会最終報告以来とられてきた。令和4年の厚生労働省の検討会報告書は、共用試験に合格した医学生が医師の指導監督の下に医業を行うことができるよう医師法に位置づけられた後も、この考え方は引き続き妥当であり、各大学の統括部門が定めた範囲を守り、現場の指導監督を行う医師が患者の状況と医学生の習熟度を考えて実施の可否を決めることが適当だとした。
+    condition:
+      region: 日本
+      対象: 医学生（臨床実習を行う医学部の学生）
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9321
+    source: 厚生労働省 医学生が臨床実習で行う医業の範囲に関する検討会. 医学生が臨床実習で行う医業の範囲に関する検討会報告書. 令和4年3月15日
+    doi: null
+    pmid: null
+    pmcid: null
+    url: https://www.mhlw.go.jp/content/10803000/000921521.pdf
+    source_license: 政府標準利用規約（厚生労働省ホームページ）
+    legal_basis: B
+    source_class: GOV_JP
+    corroboration: null
+    id_check:
+      checked_at: '2026-12-19'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
+  uncertainty: 4条件と水準分類の経緯（平成3年の前川レポート、平成30年の門田レポート）は検討会報告書（令和4年3月）の本文で確認した。政令で除く医業の具体的な範囲や、個別の医行為の水準分類の細目は本カードに含めていない。共用試験合格者の法的位置づけそのものは ME-002（医師法第17条の2）で扱っており、本カードは実習で許容される医行為の考え方に限る。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-19'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-19'
+    by: claude-code
+    change: 取り込み：raw/ME7_EB3_ingest.md から（新形式。legal_basis・source_class は原本の値）
+- id: ME-145
+  domain: ME
+  subdomain: 制度
+  assertion:
+    plain_statement_ja: 医学部の入学定員は、平成19年度の7,625人から増え続け、令和6年度には9,403人と過去最大規模になっている。この増加の中心は地域枠等であり、地域枠等の人数は平成19年度の173人（定員の2.3%）から令和6年度の1,808人（19.5%）へ増えた。地域枠等は、地域医療に従事する医師を養成することを主な目的として学生を選抜する枠である。
+    condition:
+      region: 日本
+      対象: 医学生（医学部の学生）および医学部志願者
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9322
+    source: 厚生労働省 医師養成過程を通じた医師の偏在対策等に関する検討会. 医学部臨時定員について（資料1、令和7年1月21日）
+    doi: null
+    pmid: null
+    pmcid: null
+    url: https://www.mhlw.go.jp/content/10803000/001379581.pdf
+    source_license: 政府標準利用規約（厚生労働省ホームページ）
+    legal_basis: B
+    source_class: GOV_JP
+    corroboration: null
+    id_check:
+      checked_at: '2026-12-19'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
+  uncertainty: 数値（平成19年度7,625人・地域枠等173人で2.3%、令和6年度9,403人・地域枠等1,808人で19.5%）は厚生労働省の検討会資料の年次推移の表で確認した。地域枠等および地域枠等を要件とした臨時定員の人数は文部科学省医学教育課調べに基づくもので、自治医科大学は地域枠等から除かれている。令和7年度以降の定員の見直しの議論は本カードに含めていない。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。数値を厚生労働省の資料（年次推移の表）で照合した。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-19'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-19'
+    by: claude-code
+    change: 取り込み：raw/ME7_EB3_ingest.md から（新形式。legal_basis・source_class は原本の値）
+- id: ME-146
+  domain: ME
+  subdomain: 制度
+  assertion:
+    plain_statement_ja: 令和4年（2022年）12月31日現在の届出医師数は343,275人で、前回（令和2年）の339,623人から3,652人（1.1%）増え、現在の調査方法をとり始めた昭和57年以降で最も多くなった。このうち女性医師は81,139人で、医師全体の23.6%を占め、前回の22.8%から割合が上昇した。年齢が低い層ほど女性の割合は高く、医療施設に従事する医師では29歳以下で女性が36.2%を占める。
+    condition:
+      region: 日本
+      対象: 医師
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9323
+    source: 厚生労働省. 令和4年医師・歯科医師・薬剤師統計の概況（令和6年3月19日公表）
+    doi: null
+    pmid: null
+    pmcid: null
+    url: https://www.mhlw.go.jp/toukei/saikin/hw/ishi/22/dl/R04_kekka-1.pdf
+    source_license: 政府標準利用規約（厚生労働省ホームページ）
+    legal_basis: B
+    source_class: GOV_JP
+    corroboration: null
+    id_check:
+      checked_at: '2026-12-19'
+      doi_resolved: false
+      pmid_matched: null
+      license_from_crossref: null
+      notes: 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外
+  uncertainty: 数値（医師数343,275人、前回比3,652人・1.1%増、女性81,139人・23.6%、29歳以下の女性割合36.2%）は厚生労働省の統計の概況および報道発表資料で確認した。本統計は2年ごとの届出に基づくもので、届出医師数には医療施設に従事していない医師も含まれる。診療科別・地域別の分布は本カードに含めていない。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。医師数・女性医師数と割合・前回比を統計の概況と報道発表資料で照合した（29歳以下の割合は登録側では未照合）。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-19'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-19'
+    by: claude-code
+    change: 取り込み：raw/ME7_EB3_ingest.md から（新形式。legal_basis・source_class は原本の値）
+- id: ME-148
+  domain: ME
+  subdomain: 横断
+  assertion:
+    plain_statement_ja: 専門職アイデンティティ形成（professional identity formation）は、医学生や医師が社会化の過程を通じて、医師として考え、行動し、感じるようになっていく過程として捉えられる。Cruessらは2014年の論考で、プロフェッショナリズム教育の表には出ていない目的は専門職としてのアイデンティティを持つ実践者を育てることにあるとし、医学教育の主な目標の一つを専門職アイデンティティの発達に置き、それを支える教育方略を整えるべきだと提案した。その際も、プロフェッショナリズムの明示的な教育と専門職としての行動の重視は引き続き重要であるとされる。
+    condition:
+      region: 国際
+      対象: 医学生および医師
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9325
+    source: Cruess RL, Cruess SR, Boudreau JD, Snell L, Steinert Y. Reframing medical education to support professional identity formation. Acad Med. 2014;89(11):1446-1451
+    doi: 10.1097/ACM.0000000000000427
+    pmid: '25054423'
+    pmcid: null
+    url: https://doi.org/10.1097/ACM.0000000000000427
+    source_license: © Association of American Medical Colleges（Academic Medicine、CC表示なし）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: null
+    id_check:
+      checked_at: '2026-12-19'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
+  uncertainty: 主張は原著の抄録で確認した範囲（社会化を通じて医師らしく考え・行動・感じるようになるという捉え方、専門職アイデンティティの発達を医学教育の目標に置く提案）に限り、自作の文で記載した。原著は論考であり、効果量等の数値は含まない。Millerのピラミッドへの第5層「Is」の追加という形での専門職アイデンティティの扱いは ME-124（Cruessら2016）で扱っており、本カードは2014年の論考によるアイデンティティ形成そのものの考え方に限る。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-19'
+    verifier: null
+    verified_at: null
+    status: verified_sources
+    superseded_by: null
+  history:
+  - date: '2026-12-19'
+    by: claude-code
+    change: 取り込み：raw/ME7_EB3_ingest.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-19'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
+- id: ME-149
+  domain: ME
+  subdomain: 横断
+  assertion:
+    plain_statement_ja: 医学生時代に不適切な行動（プロフェッショナリズムに反する行動）が記録されていた医師は、医師になってから州の医事委員会による懲戒処分を受ける割合が高かった。米国の医学部3校の卒業生を対象とした症例対照研究では、懲戒を受けた医師235人と対照469人を比べ、医学生時代の不適切な行動と後の懲戒との関連はオッズ比3.0（95%信頼区間1.9〜4.8）であった。特に関連が強かったのは、強い無責任さ（オッズ比8.5）と、自分の行動を改善する力の著しい不足（オッズ比3.1）であった。
+    condition:
+      region: 米国
+      対象: 医学生および医師
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9326
+    source: Papadakis MA, Teherani A, Banach MA, Knettler TR, Rattner SL, Stern DT, Veloski JJ, Hodgson CS. Disciplinary action by medical boards and prior behavior in medical school. N Engl J Med. 2005;353(25):2673-2682
+    doi: 10.1056/NEJMsa052596
+    pmid: '16371633'
+    pmcid: null
+    url: https://doi.org/10.1056/NEJMsa052596
+    source_license: © Massachusetts Medical Society（New England Journal of Medicine、CC表示なし）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: null
+    id_check:
+      checked_at: '2026-12-19'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
+  uncertainty: 数値（症例235人・対照469人、オッズ比3.0と95%信頼区間1.9〜4.8、強い無責任さ8.5、改善する力の不足3.1）は原著の抄録で確認した。対象は米国の医学部3校の卒業生と40の州医事委員会による1990〜2003年の懲戒であり、日本の制度への直接の当てはめはできない。依頼文の注意に従い、個人・大学は名指ししていない。因果関係を示す研究ではなく、関連を示す症例対照研究である。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。数値を PubMed の抄録で照合した。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-19'
+    verifier: null
+    verified_at: null
+    status: verified_sources
+    superseded_by: null
+  history:
+  - date: '2026-12-19'
+    by: claude-code
+    change: 取り込み：raw/ME7_EB3_ingest.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-19'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
+- id: ME-150
+  domain: ME
+  subdomain: 横断
+  assertion:
+    plain_statement_ja: 医学生や研修医などの医学研修生が研修中にハラスメントや差別的な扱いを受けることは少なくない。59件の研究を対象とした系統的レビューとメタ解析（Fnaisら、2014年）では、51件の研究の統合で、研修中に少なくとも1種類のハラスメントや差別を経験した研修生の割合は59.4%（95%信頼区間52.0〜66.7%）であった。最も多かったのは言葉によるハラスメントで、割合は63.0%であり、加害者として最も多く挙げられたのはコンサルタント（指導医層）であった。
+    condition:
+      region: 国際
+      対象: 医学生および研修医
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9327
+    source: 'Fnais N, Soobiah C, Chen MH, Lillie E, Perrier L, Tashkandi M, Straus SE, Mamdani M, Al-Omran M, Tricco AC. Harassment and discrimination in medical training: a systematic review and meta-analysis. Acad Med. 2014;89(5):817-827'
+    doi: 10.1097/ACM.0000000000000200
+    pmid: '24667512'
+    pmcid: null
+    url: https://doi.org/10.1097/ACM.0000000000000200
+    source_license: © Association of American Medical Colleges（Academic Medicine、CC表示なし）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: null
+    id_check:
+      checked_at: '2026-12-19'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
+  uncertainty: 数値（対象59件、統合51件、経験割合59.4%と95%信頼区間52.0〜66.7%、言葉によるハラスメント63.0%）は原著の抄録で確認した。ハラスメントの定義や測定方法は研究ごとに異なり、割合は自己報告に基づく。対象は主に英語文献の医学研修生であり、日本の医学生・研修医の割合を直接示すものではない。抑うつ等の精神的健康の問題そのものは ME-018 で扱っており、本カードは受ける側のハラスメント経験の頻度に限る。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。数値を PubMed の抄録で照合した。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-19'
+    verifier: null
+    verified_at: null
+    status: verified_sources
+    superseded_by: null
+  history:
+  - date: '2026-12-19'
+    by: claude-code
+    change: 取り込み：raw/ME7_EB3_ingest.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-19'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
+- id: ME-151
+  domain: ME
+  subdomain: 横断
+  assertion:
+    plain_statement_ja: 研修医になる前の医学生の燃え尽き（バーンアウト）の頻度は高い。2010年から2017年に公表された研究を対象とした系統的レビューとメタ解析（Frajermanら、2019年）では、妥当性が確認された質問票を用いた24件の研究・17,431人の医学生が統合され、燃え尽きの頻度は44.2%（95%信頼区間33.4〜55.0%）と推定された。下位尺度では、情緒的消耗感が40.8%、脱人格化が35.1%、個人的達成感の低下に関わる尺度が27.4%であった。
+    condition:
+      region: 国際
+      対象: 医学生（研修医になる前）
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9328
+    source: 'Frajerman A, Morvan Y, Krebs MO, Gorwood P, Chaumette B. Burnout in medical students before residency: a systematic review and meta-analysis. Eur Psychiatry. 2019;55:36-42'
+    doi: 10.1016/j.eurpsy.2018.08.006
+    pmid: '30384110'
+    pmcid: null
+    url: https://doi.org/10.1016/j.eurpsy.2018.08.006
+    source_license: © 2018 Elsevier Masson SAS（European Psychiatry、CC表示なし）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: null
+    id_check:
+      checked_at: '2026-12-19'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://www.cambridge.org/core/terms
+      notes: null
+  uncertainty: 数値（24件・17,431人、頻度44.2%と95%信頼区間33.4〜55.0%、下位尺度40.8%・35.1%・27.4%）は原著の抄録で確認した。信頼区間が広く、研究や国によるばらつきが大きい。本カードは燃え尽きの頻度に限定し、燃え尽きへの介入の効果は ME-019・ME-128 で扱っているため含めていない。抑うつの頻度（Rotensteinら2016）は ME-018 の系統であり、本カードの対象（燃え尽き）とは測定概念が異なる。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。数値を PubMed の抄録で照合した。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-19'
+    verifier: null
+    verified_at: null
+    status: verified_sources
+    superseded_by: null
+  history:
+  - date: '2026-12-19'
+    by: claude-code
+    change: 取り込み：raw/ME7_EB3_ingest.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-19'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
+- id: ME-152
+  domain: ME
+  subdomain: 横断
+  assertion:
+    plain_statement_ja: 集中治療室の研修医（インターン）について、24時間以上の長時間連続勤務を含む従来型の勤務スケジュールと、長時間連続勤務をなくし週当たり勤務時間を減らした介入スケジュールを比べた前向き研究（Landriganら、2004年）では、従来型の方が重大な医療ミスが多かった。重大な医療ミスの発生率は、従来型で患者1,000人日当たり136.0件、介入スケジュールで100.1件であり、従来型は35.9%多かった。重大な診断ミスは従来型で5.6倍多かった。
+    condition:
+      region: 米国
+      対象: 研修医（インターン）
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9329
+    source: Landrigan CP, Rothschild JM, Cronin JW, Kaushal R, Burdick E, Katz JT, Lilly CM, Stone PH, Lockley SW, Bates DW, Czeisler CA. Effect of reducing interns' work hours on serious medical errors in intensive care units. N Engl J Med. 2004;351(18):1838-1848
+    doi: 10.1056/NEJMoa041406
+    pmid: '15509817'
+    pmcid: null
+    url: https://doi.org/10.1056/NEJMoa041406
+    source_license: © Massachusetts Medical Society（New England Journal of Medicine、CC表示なし）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: null
+    id_check:
+      checked_at: '2026-12-19'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
+  uncertainty: 数値（重大な医療ミス136.0対100.1件／患者1,000人日、35.9%増、診断ミス5.6倍）は原著の抄録で確認した。対象は米国の集中治療室2施設のインターンであり、日本の臨床研修制度や一般病棟への直接の当てはめはできない。勤務時間の上限という制度そのものは ME-143（日本の医師の働き方改革）で扱っており、本カードは長時間連続勤務とミスの関連を示す実証研究に限る。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。数値を PubMed の抄録で照合した。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-19'
+    verifier: null
+    verified_at: null
+    status: verified_sources
+    superseded_by: null
+  history:
+  - date: '2026-12-19'
+    by: claude-code
+    change: 取り込み：raw/ME7_EB3_ingest.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-19'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
+- id: ME-153
+  domain: ME
+  subdomain: ティーチング＆ラーニング
+  assertion:
+    plain_statement_ja: 臨床推論の二重過程理論では、医師の診断的な判断は2つの過程が組み合わさって進むと考える。一つは、経験や過去の症例の記憶に基づいて素早く仮説が浮かぶ直感的（非分析的）な過程であり、もう一つは、知識を意識的に当てはめてゆっくり検討する分析的な過程である。両者は対立するものではなく強く相互作用しており、直感の働きをどう位置づけるかが臨床推論の理解と教育の論点になる、と総説は整理している。
+    condition:
+      region: 国際
+      対象: 医師および医学生
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9350
+    source: 'Pelaccia T, Tardif J, Triby E, Charlin B. An analysis of clinical reasoning through a recent and comprehensive approach: the dual process theory. Med Educ Online. 2011;16:5890'
+    doi: 10.3402/meo.v16i0.5890
+    pmid: '21430797'
+    pmcid: PMC3060310
+    url: https://doi.org/10.3402/meo.v16i0.5890
+    source_license: CC BY-NC 3.0（記事ページの表示で確認。Europe PMC のライセンス表示は cc by-nc）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: null
+    id_check:
+      checked_at: '2026-12-19'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
+  uncertainty: 概念の骨格（2つの過程の名称と相互作用、直感の重要性）は原著の抄録で確認した。直感的な過程だけが誤りの原因であるかのような単純化は原著の立場ではなく、本カードでも採用していない。数値は含まない概念カードである。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。出典のライセンスは CC BY-NC 3.0 で、規則上 OPEN（CC BY・CC0）に当たらないため、source_class を OPEN から RESTRICTED に直した。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-19'
+    verifier: null
+    verified_at: null
+    status: verified_sources
+    superseded_by: null
+  history:
+  - date: '2026-12-19'
+    by: claude-code
+    change: 取り込み：raw/ME7_EB3_ingest.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-19'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
+- id: ME-154
+  domain: ME
+  subdomain: ティーチング＆ラーニング
+  assertion:
+    plain_statement_ja: 米国の全米アカデミーズ（当時の医学研究所）の2015年の報告書は、診断エラーは医療の質と安全の中で長く見過ごされてきた問題であり、ほとんどの人が生涯に少なくとも1回は診断エラーを経験すると結論づけた。規模の目安として、外来を受診する米国の成人の約5%が毎年診断エラーを経験し、診断エラーは患者の死亡の約10%に関与し、病院の有害事象の6〜17%を占めると推計された。報告書は診断の改善に向けた8つの目標を掲げ、その中には診断過程に関する医療専門職の教育・訓練の強化が含まれる。
+    condition:
+      region: 米国
+      対象: 医療専門職および教育者
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9351
+    source: 'National Academies of Sciences, Engineering, and Medicine; Institute of Medicine; Board on Health Care Services; Committee on Diagnostic Error in Health Care; Balogh EP, Miller BT, Ball JR, eds. Improving Diagnosis in Health Care. Washington, DC: The National Academies Press; 2015'
+    doi: 10.17226/21794
+    pmid: '26803862'
+    pmcid: null
+    url: https://doi.org/10.17226/21794
+    source_license: © National Academies Press（CC表示なし。Crossref にライセンス情報なし）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: null
+    id_check:
+      checked_at: '2026-12-19'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
+  uncertainty: 数値（生涯で少なくとも1回、約5%、約10%、6〜17%）と8つの目標の存在は、報告書の要約（Report in Brief）と報告書を紹介する複数の公表資料で確認した。いずれも米国の推計であり、日本の頻度を直接示すものではない。RESTRICTED のため、報告書の定義文や文章の翻訳は使わず、数値と方向性だけを自作の文で書いた。教育で何ができるかの細部（目標ごとの勧告内容）は本文未確認のため本カードに含めていない。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。報告書は NCBI Bookshelf に収載されており、PMID 26803862 を PubMed で確認して補った。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-19'
+    verifier: null
+    verified_at: null
+    status: verified_sources
+    superseded_by: null
+  history:
+  - date: '2026-12-19'
+    by: claude-code
+    change: 取り込み：raw/ME7_EB3_ingest.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-19'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
+- id: ME-155
+  domain: ME
+  subdomain: ティーチング＆ラーニング
+  assertion:
+    plain_statement_ja: 技術を用いたシミュレーション教育にデブリーフィング（実施後の振り返り指導）を組み合わせた研究の系統的レビュー・メタ解析（Chengら、2014年）では、候補10,903件からデブリーフィングを用いた177件の研究（学習者11,511人）が対象となった。介入なしと比べた研究では、シミュレーションとデブリーフィングの組み合わせは全てのアウトカムで有利な効果量を示した（効果量の範囲 0.28〜2.16）。一方、ビデオを用いるかどうかなどデブリーフィングの設計上の特徴の違いについては、効果は小さいか一貫せず、ビデオ支援の有無による時間技能の効果量は0.10で有意ではなかった。
+    condition:
+      region: 国際
+      対象: 教育者
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9352
+    source: 'Cheng A, Eppich W, Grant V, Sherbino J, Zendejas B, Cook DA. Debriefing for technology-enhanced simulation: a systematic review and meta-analysis. Med Educ. 2014;48(7):657-666'
+    doi: 10.1111/medu.12432
+    pmid: '24909527'
+    pmcid: null
+    url: https://doi.org/10.1111/medu.12432
+    source_license: © John Wiley & Sons Ltd（Medical Education、CC表示なし。Crossref のライセンスは出版社条件へのリンクのみ）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: null
+    id_check:
+      checked_at: '2026-12-19'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
+  uncertainty: 数値（10,903件、177件、11,511人、効果量の範囲0.28〜2.16、ビデオ支援の効果量0.10）は原著の抄録で確認した。既存カードとの違い：ME-009 は意図的練習を組み込んだシミュレーション教育全体の効果量、ME-013 は高忠実度シミュレーションの効果と関連する特徴の整理であり、本カードはデブリーフィングそのものの効果と設計上の特徴に限定する。デブリーフィングの特徴（時間、指導者の関与、内容、進め方など）は原著でも報告が不完全な研究が多いとされており、最適な進め方はこのレビューでは確定していない。RESTRICTED のため数値と方向性だけを自作の文で書いた。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。数値を PubMed の抄録で照合した。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-19'
+    verifier: null
+    verified_at: null
+    status: verified_sources
+    superseded_by: null
+  history:
+  - date: '2026-12-19'
+    by: claude-code
+    change: 取り込み：raw/ME7_EB3_ingest.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-19'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
+- id: ME-156
+  domain: ME
+  subdomain: ティーチング＆ラーニング
+  assertion:
+    plain_statement_ja: Kolbの経験学習サイクルは、学習が、具体的な経験、経験を振り返る省察、そこから概念や原則を組み立てる抽象化、概念を新しい場面で試す能動的な実験、という4つの段階を循環する過程だと捉える考え方である。Knowlesの成人学習（アンドラゴジー）の原則は、成人は自己主導的であり、それまでの経験が学習の資源になり、学ぶ用意は社会的役割や直面する課題と結びつき、学習は問題中心になる、といった成人学習者の特徴を前提に教育を設計する考え方である。医学教育の成人学習理論のガイドは、この2つを含む複数の学習理論を、カリキュラム計画から個別の学習までの設計に使える形で整理している。
+    condition:
+      region: 国際
+      対象: 教育者
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9353
+    source: 'Taylor DCM, Hamdy H. Adult learning theories: implications for learning and teaching in medical education: AMEE Guide No. 83. Med Teach. 2013'
+    doi: 10.3109/0142159X.2013.828153
+    pmid: '24004029'
+    pmcid: null
+    url: https://doi.org/10.3109/0142159X.2013.828153
+    source_license: © Taylor & Francis（Medical Teacher、CC表示なし）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: 'SRC-9354（Mukhalalati BA, Taylor A. Adult Learning Theories in Context: A Quick Guide for Healthcare Professional Educators. J Med Educ Curric Dev. 2019;6. DOI 10.1177/2382120519840332／PMID 31008257／PMCID PMC6458658、CC BY-NC のため RESTRICTED）でも、Kolbの経験学習とKnowlesの成人学習を含む主要な学習理論が、医療専門職教育での使い方とともに表形式で整理されている'
+    id_check:
+      checked_at: '2026-12-19'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
+  uncertainty: 4段階の名称と成人学習の前提は概念名と骨格であり、AMEEガイド（SRC-9353）の抄録と、OPENの総説（SRC-9354）の抄録・整理範囲で確認し、自作の文で書いた。原典の書籍（Kolb 1984、Knowles の著作）は今回書誌の同定のみで本文を確認していないため、原典の定義文は使っていない。巻号・ページは未確認のため出典表記に入れていない（未解決事項参照）。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。裏づけの SRC-9354 は CC BY-NC のため、RESTRICTED として登録した。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-19'
+    verifier: null
+    verified_at: null
+    status: verified_sources
+    superseded_by: null
+  history:
+  - date: '2026-12-19'
+    by: claude-code
+    change: 取り込み：raw/ME7_EB3_ingest.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-19'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
+- id: ME-157
+  domain: ME
+  subdomain: ティーチング＆ラーニング
+  assertion:
+    plain_statement_ja: 長期統合型臨床実習（LIC）は、診療科ごとの短期ローテーションに代えて、学生が同じ場所・患者・指導者のもとで長期間学び、複数の診療領域を統合して経験する臨床実習の形である。縦断的な実習を対象としたBEME系統的レビューでは、候補1,679件から53件の論文が対象となり、効果と結びつく中心的な仕組みは、患者ケア、指導とメンタリング、同僚集団、場所のいずれか、または複数における継続性であった。また、うまくいくかどうかは、学生と臨床指導者の双方への準備と、大学からの支援の程度に左右されるとされた。
+    condition:
+      region: 国際
+      対象: 医学生および教育者
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9355
+    source: 'Thistlethwaite JE, Bartle E, Chong AAL, Dick ML, King D, Mahoney S, Papinczak T, Tucker G. A review of longitudinal community and hospital placements in medical education: BEME Guide No. 26. Med Teach. 2013;35(8):e1340-e1364'
+    doi: 10.3109/0142159X.2013.806981
+    pmid: '23848374'
+    pmcid: null
+    url: https://doi.org/10.3109/0142159X.2013.806981
+    source_license: © Taylor & Francis（Medical Teacher、CC表示なし）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: SRC-9356（Walters L, Greenhill J, Richards J, Ward H, Campbell N, Ash J, Schuwirth LWT. Outcomes of longitudinal integrated clinical placements for students, clinicians and society. Med Educ. 2012. DOI 10.1111/j.1365-2923.2012.04331.x／PMID 23078680、RESTRICTED）の叙述的レビューでは、LICの学生の学業成績は短期ローテーションの学生と同等か一部で上回り、患者中心のコミュニケーションや高次の臨床・認知技能への準備が報告されている
+    id_check:
+      checked_at: '2026-12-19'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
+  uncertainty: 数値（1,679件、53件）は主出典の抄録で確認した。対象となった評価の多くは学生の意見（調査・面接など）と学生の評価結果であり、患者アウトカムや長期のキャリアへの効果はこのレビューの結論の範囲外である。実習の形は週半日を6か月続けるものから12か月を超える没入型まで幅が広く、一つの形式の効果として一般化はできない。RESTRICTED のため数値と方向性だけを自作の文で書いた。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-19'
+    verifier: null
+    verified_at: null
+    status: verified_sources
+    superseded_by: null
+  history:
+  - date: '2026-12-19'
+    by: claude-code
+    change: 取り込み：raw/ME7_EB3_ingest.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-19'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
+- id: ME-158
+  domain: ME
+  subdomain: ティーチング＆ラーニング
+  assertion:
+    plain_statement_ja: 患者が教育者として医療専門職の教育に能動的に関わる取り組み（patient as educator）は、身体診察を教える患者教育者の実践を始まりとして広がり、患者中心の実践、多職種連携、shared decision making、セルフケア支援などを学ぶ機会になると期待されてきた。文献を統合した総説では、患者の関わり方の多様さは増している一方、取り組みの多くは単発のイベントで記述的な報告にとどまり、厳密な研究、実践の理論、行動面のアウトカムの検証は乏しいと整理された。用語の使い方も混乱しており、分類の枠組みづくりが今後の課題として提案されている。
+    condition:
+      region: 国際
+      対象: 医療専門職の学生および教育者
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9357
+    source: Towle A, Bainbridge L, Godolphin W, Katz A, Kline C, Lown B, Madularu I, Solomon P, Thistlethwaite J. Active patient involvement in the education of health professionals. Med Educ. 2010
+    doi: 10.1111/j.1365-2923.2009.03530.x
+    pmid: '20078757'
+    pmcid: null
+    url: https://doi.org/10.1111/j.1365-2923.2009.03530.x
+    source_license: © Wiley（Medical Education、CC表示なし）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: null
+    id_check:
+      checked_at: '2026-12-19'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
+  uncertainty: 主張は原著の抄録で確認した範囲（取り組みの広がり、単発・記述的報告が多いこと、厳密な研究と行動アウトカムの検証の不足、用語の混乱）で記載した。2010年までの文献に基づく総説であり、その後の患者参画の広がりは含まれていない。巻号・ページは未確認のため出典表記に入れていない（未解決事項参照）。RESTRICTED のため方向性だけを自作の文で書いた。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-19'
+    verifier: null
+    verified_at: null
+    status: verified_sources
+    superseded_by: null
+  history:
+  - date: '2026-12-19'
+    by: claude-code
+    change: 取り込み：raw/ME7_EB3_ingest.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-19'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
+- id: ME-159
+  domain: ME
+  subdomain: アセスメント
+  assertion:
+    plain_statement_ja: 医師の自己評価が外部からの観察評価とどれほど一致するかを統合した系統的レビュー（Davisら、JAMA、2006年）では、検索で得た725件から基準を満たした17件の研究が対象となった。自己評価と外部評価の比較は20件あり、そのうち13件では関係が乏しいか、ないか、逆の関係であり、正の関係を示したのは7件であった。すなわち、医師が自分でつけた評価は、外部から観察された能力の目安としては当てにならない場合が多いことが示された。
+    condition:
+      region: 国際
+      対象: 医師（研修医を含む）
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9358
+    source: 'Davis DA, Mazmanian PE, Fordis M, Van Harrison R, Thorpe KE, Perrier L. Accuracy of physician self-assessment compared with observed measures of competence: a systematic review. JAMA. 2006;296(9):1094-1102'
+    doi: 10.1001/jama.296.9.1094
+    pmid: '16954489'
+    pmcid: null
+    url: https://doi.org/10.1001/jama.296.9.1094
+    source_license: © American Medical Association（JAMA、CC表示なし）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: null
+    id_check:
+      checked_at: '2026-12-19'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
+  uncertainty: 数値（725件、17件、比較20件のうち13件が乏しい・なし・逆、7件が正の関係）は原著の抄録で確認した。対象は英国・カナダ・米国・オーストラリア・ニュージーランドの研究で、医学生を対象とした研究は除外されている。自己評価の正確さが特に低かった集団についての抄録後段の記述は、今回の取得範囲では全文を確認できなかったため主張に含めていない。RESTRICTED のため数値と方向性だけを自作の文で書いた。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。数値を PubMed の抄録で照合した。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-19'
+    verifier: null
+    verified_at: null
+    status: verified_sources
+    superseded_by: null
+  history:
+  - date: '2026-12-19'
+    by: claude-code
+    change: 取り込み：raw/ME7_EB3_ingest.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-19'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
+- id: ME-160
+  domain: ME
+  subdomain: アセスメント
+  assertion:
+    plain_statement_ja: 進級試験（progress test）は、学年の異なる学習者が、教育課程の最終到達水準に合わせて作られた同じ総合試験を、課程の途中で繰り返し受ける評価の仕組みである。学習が進むにつれて得点が伸びていく経過を追うことで、知識の成長を継続的に測り、学習と教育課程の双方へ情報を返すことに使われる。医学教育での利用は広がっており、AMEEガイドは、多肢選択式試験に伴う誤差の変動への敏感さを含め、試験データの質と正当性を高めるための体系的な枠組みを示している。
+    condition:
+      region: 国際
+      対象: 医学生および教育者
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9359
+    source: 'Schuwirth LWT, van der Vleuten CPM. A systemic framework for the progress test: strengths, constraints and issues: AMEE Guide No. 71. Med Teach. 2012'
+    doi: 10.3109/0142159X.2012.704437
+    pmid: '22905655'
+    pmcid: null
+    url: https://doi.org/10.3109/0142159X.2012.704437
+    source_license: © Taylor & Francis（Medical Teacher、CC表示なし）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: SRC-9360（Freeman A, van der Vleuten C, Nouns Z, Ricketts C. Progress testing internationally. Med Teach. 2010. DOI 10.3109/0142159X.2010.485231／PMID 20515370、RESTRICTED）は、各国の進級試験の実施状況を総説したものである
+    id_check:
+      checked_at: '2026-12-19'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: null
+      notes: Crossrefに license の記載なし（source_class は現状維持）
+  uncertainty: 進級試験の定義の骨格（全学年が最終水準に合わせた同じ試験を繰り返し受ける形式）は、この形式を扱うAMEEガイド第71号と総説（SRC-9360）の位置づけに基づき自作の文で書いた。AMEEガイドの抄録で確認したのは、利用の広がり、多肢選択式試験の誤差への敏感さ、質と正当性を高める枠組みの提示までであり、ガイド本文の細部（枠組みの構成要素など）は未確認のため主張に含めていない。巻号・ページは未確認のため出典表記に入れていない（未解決事項参照）。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-19'
+    verifier: null
+    verified_at: null
+    status: verified_sources
+    superseded_by: null
+  history:
+  - date: '2026-12-19'
+    by: claude-code
+    change: 取り込み：raw/ME7_EB3_ingest.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-19'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
+- id: ME-161
+  domain: ME
+  subdomain: アセスメント
+  assertion:
+    plain_statement_ja: OSCEの得点の信頼性を統合した系統的レビュー（Brannickら、2011年）では、39件の研究から得た188件の信頼性係数が対象となった。ステーションをまたいだ全体得点の信頼性（係数αの要約値）は0.66（95%信頼区間 0.62〜0.70）で、ステーション内の項目間の信頼性0.78（同 0.73〜0.82）より低かった。平均より高い信頼性と結びついていたのは、ステーション数が多いことと、1ステーション当たりの評価者数が多いことであり、コミュニケーション技能は臨床技能よりステーションをまたいで一貫して測ることが難しいとされた。
+    condition:
+      region: 国際
+      対象: 教育者
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9361
+    source: Brannick MT, Erol-Korkmaz HT, Prewett M. A systematic review of the reliability of objective structured clinical examination scores. Med Educ. 2011
+    doi: 10.1111/j.1365-2923.2011.04075.x
+    pmid: '21988659'
+    pmcid: null
+    url: https://doi.org/10.1111/j.1365-2923.2011.04075.x
+    source_license: © Wiley（Medical Education、CC表示なし。Crossref のライセンスは出版社条件へのリンクのみ）
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: null
+    id_check:
+      checked_at: '2026-12-19'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
+      notes: null
+  uncertainty: 数値（39件、188件、α 0.66と0.78、各95%信頼区間）は原著の抄録で確認した。信頼性を確保するのに必要な具体的なステーション数そのものは原著の抄録には示されておらず、本カードでは「多いほど高い」という方向性までにとどめた。係数はαと一般化可能性係数を集めたもので、試験の設計や対象によりばらつきが大きい点に注意が要る。既存の ME-003・ME-085 は日本の共用試験OSCEの制度と実施形態のカードであり、本カードはOSCE一般の信頼性の知見に限定する。巻号・ページは未確認のため出典表記に入れていない（未解決事項参照）。RESTRICTED のため数値と方向性だけを自作の文で書いた。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。数値を PubMed の抄録で照合した。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-19'
+    verifier: null
+    verified_at: null
+    status: verified_sources
+    superseded_by: null
+  history:
+  - date: '2026-12-19'
+    by: claude-code
+    change: 取り込み：raw/ME7_EB3_ingest.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-19'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
+- id: ME-162
+  domain: ME
+  subdomain: ICTを用いた教育
+  assertion:
+    plain_statement_ja: 大規模言語モデル（LLM）による自動評価を対象とした系統的レビュー（Emirtekin、2025年）では、2018年から2024年に公表された査読付き研究49件が統合され、主な用途はエッセイと短答式の採点であった。人間の評価者との一致は研究によって幅が広く、重み付きκが0.99や相関が0.95といった高い値の報告がある一方、級内相関が0.45や相関が0.38といった低い値の報告もあった。効率の良さ、規模の拡大しやすさ、個別化されたフィードバックが利点として挙げられる一方、偏り、一貫性の欠如、ハルシネーション、説明可能性の限界、プライバシーが課題として残るとされた。
+    condition:
+      region: 国際
+      対象: 教育者
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9362
+    source: 'Emirtekin E. Large Language Model-Powered Automated Assessment: A Systematic Review. Appl Sci. 2025;15(10):5683'
+    doi: 10.3390/app15105683
+    pmid: null
+    pmcid: null
+    url: https://doi.org/10.3390/app15105683
+    source_license: CC BY 4.0（Crossref の license 欄で確認）
+    legal_basis: B
+    source_class: OPEN
+    corroboration: 医学教育での一次研究として、SRC-9363（Sreedhar R, Chang L, Gangopadhyaya A, Shiels PW, Loza J, Chi E, Gabel E, Park YS. Comparing Scoring Consistency of Large Language Models with Faculty for Formative Assessments in Medical Education. J Gen Intern Med. 2025;40(1):127-134. DOI 10.1007/s11606-024-09050-9／PMID 39402411、RESTRICTED）では、医学生111人の形成的課題でChatGPT 3.5の採点と教員の採点の全体の一致率は67%、使用により教員の時間が5分の1になり150時間の削減が見込まれた
+    id_check:
+      checked_at: '2026-12-19'
+      doi_resolved: true
+      pmid_matched: null
+      license_from_crossref: https://creativecommons.org/licenses/by/4.0/
+      notes: PubMed に DOI の登録なし（PMID なし）
+  uncertainty: 主出典の数値（49件、一致指標の高い例と低い例）は抄録で確認した。主出典は教育一般（言語教育・コンピュータ科学を含む）を対象としており、医学教育に限った統合ではないため、医学教育での具体例は裏づけ（SRC-9363）で補った。主出典のPMID・PMCIDはPubMedで確認できなかったため null とした。モデルや課題の種類によって一致の程度は大きく異なり、採点の正確さが課題一般に保証されるわけではない。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。主出典の数値（49件、0.99・0.95・0.45・0.38）は Crossref の抄録で照合した。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-19'
+    verifier: null
+    verified_at: null
+    status: verified_sources
+    superseded_by: null
+  history:
+  - date: '2026-12-19'
+    by: claude-code
+    change: 取り込み：raw/ME7_EB3_ingest.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-19'
     by: claude-code
     change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
