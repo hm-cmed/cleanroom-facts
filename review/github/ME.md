@@ -2,7 +2,7 @@
 
 [← 一覧に戻る](README.md)　更新：2026-12-20
 
-全 149 件のうち、監修済み 0 件。
+全 155 件のうち、監修済み 0 件。
 
 ## コースディベロップメント
 
@@ -1165,7 +1165,52 @@
 - 出典：Landrigan CP, Rothschild JM, Cronin JW, Kaushal R, Burdick E, Katz JT, Lilly CM, Stone PH, Lockley SW, Bates DW, Czeisler CA. Effect of reducing interns' work hours on serious medical errors in intensive care units. N Engl J Med. 2004;351(18):1838-1848　[DOI 10.1056/NEJMoa041406](https://doi.org/10.1056/NEJMoa041406)　[PMID 15509817](https://pubmed.ncbi.nlm.nih.gov/15509817/)（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-152&card_id=ME-152&version=1e1348f25e)　（版 `1e1348f25e`）
 
-**[ここまでの 3 件（ME-150〜ME-152）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20ME-150%E3%80%9CME-152&cards=ME-150%201f5998c040%0AME-151%20581311dac7%0AME-152%201e1348f25e)**
+### ME-163　出典照合済み・監修待ち
+
+> 医学生のアンプロフェッショナル行動について、Mak-van der Vossenらの系統的レビュー（BMC Medical Education、2017年）では、46件の実証研究から、実際に目撃された、または学生が自認した行動の記述205件を抽出し、30の記述子（descriptors）にまとめ、4つのテーマに分類した。テーマは、関与の欠如（failure to engage：割り当てられた活動への欠席・遅刻、締切を守らない、手抜き、チームワークの不足など）、誠実さの欠如（dishonest behaviour：試験での不正、嘘、盗用、データの捏造・改ざん、規則・規程の不遵守など）、対人関係の欠如（disrespectful behaviour：不適切な言葉・非言語コミュニケーション、SNSの不適切な使用、プライバシー・守秘の違反、いじめ、差別、セクシャルハラスメントなど）、内省の欠如（poor self-awareness：フィードバックの回避・拒否、自分の不備でなく外的要因のせいにすること、自分の限界への無自覚など）である。後のAMEEガイド（2020年）では、この4テーマは「4つのIの欠如」（Involvement、Integrity、Interaction、Introspection）として提示された。
+
+- 条件：region: 国際／対象: 医学生（医学部の学生）
+- 不確実性：出典内の位置：件数（検索11,963件から46件、記述205件、30記述子、4テーマ）は抄録と本文で確認し、各テーマの記述子の内容は本文の各テーマの節で確認した。「4つのI」の呼称は原典のテーマ名そのものではなく、AMEEガイド（ME-166の出典）での再提示による。日本語のテーマ名は企画書（video_studio/unprofessional_special_plan.md）の訳に従った。ライセンスは PMC 全文のライセンス表示で CC BY 4.0 を確認した。 登録時（2026-12-20）に、識別子とライセンスを Crossref・PubMed で照合した。件数（11,963件、46件、205件、30記述子、4テーマ）を PubMed の抄録で照合した。
+- 出典：Mak-van der Vossen M, van Mook W, van der Burgt S, Kors J, Ket JCF, Croiset G, Kusurkar R. Descriptors for unprofessional behaviours of medical students: a systematic review and categorisation. BMC Med Educ. 2017;17:164　[DOI 10.1186/s12909-017-0997-x](https://doi.org/10.1186/s12909-017-0997-x)　[PMID 28915870](https://pubmed.ncbi.nlm.nih.gov/28915870/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-163&card_id=ME-163&version=f4e14eb11b)　（版 `f4e14eb11b`）
+
+### ME-165　出典照合済み・監修待ち
+
+> 米国・カナダの医学部を対象とした調査（Ziringら、Academic Medicine、2015年）では、LCME認定校153校のうち93校（60.8%）が回答し、79.6%の学校がプロフェッショナリズムのラプス（逸脱）に関する具体的な方針と手続きを持っていた。各校が挙げた最も多いラプスをPapadakisの行動領域で集計すると、頻度順に、責任（遅刻・欠席、締切の遅れ）、医療環境との関係（試験の不正、データの偽造、チームとのコミュニケーション不良）、自己改善能力の低下（傲慢・敵対的・防御的な態度）、患者との関係であった。一部の学校では、重罪、患者情報の偽造、入学・研修の出願書類の虚偽、処方箋の偽造が退学事由になりうるとされた。是正の方法として多かったのは、メンタルヘルス評価の義務づけ（82.2%）、是正課題（73.3%）、プロフェッショナリズムのメンター付け（73.3%）であり、制度の強みとして、小さな違反を早期に捉えることが挙げられた。
+
+- 条件：region: 米国・カナダ／対象: 医学部（LCME認定校）と医学生
+- 不確実性：出典内の位置：調査規模（93校・60.8%、79.6%）と是正方法の割合は抄録で確認した。ラプスの頻度順と退学事由の例は、原典全文に基づく Academy for Professionalism in Health Care の要約および原典を引用した総説で照合した（原典全文は有料で、本検証では直接読めていない）。「責任に関するラプスが56%」とする二次資料もあるが、原典での確認が取れていないため本カードには含めていない。是正方法の割合の分母は、是正の実績を報告した90校である。ライセンスの実際の表示文は未確認のため仮表記とした。 登録時（2026-12-20）に、識別子とライセンスを Crossref・PubMed で照合した。調査規模（93校・60.8%、74/93・79.6%）と是正方法の割合（分母90校）を PubMed の抄録で照合した。ラプスの頻度順と退学事由の例は、登録側でも原典の本文では確かめていない。
+- 出典：Ziring D, Danoff D, Grosseman S, Langer D, Esposito A, Jan MK, Rosenzweig S, Novack D. How do medical schools identify and remediate professionalism lapses in medical students? A study of U.S. and Canadian medical schools. Acad Med. 2015;90(7):913-920　[DOI 10.1097/ACM.0000000000000737](https://doi.org/10.1097/ACM.0000000000000737)　[PMID 25922920](https://pubmed.ncbi.nlm.nih.gov/25922920/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-165&card_id=ME-165&version=d15f94aeaf)　（版 `d15f94aeaf`）
+
+### ME-166　出典照合済み・監修待ち
+
+> AMEEガイド（Mak-van der Vossenら、Medical Teacher、2020年）は、医学生のアンプロフェッショナル行動の同定に「4つのIの欠如」（関与・誠実さ・対人関係・内省）の枠組みを用いることを示し、あわせて学生の行動プロファイルを、省察（reflectiveness）と適応（adaptability）の2つの次元で分けた4類型で捉えることを示した。4類型は、偶発的（accidental）、困難を抱えた（struggling）、制度を逆手に取る（gaming-the-system：省察を伴わず、合格のために行動だけを合わせる）、否認する（disavowing：省察も適応も示さない）である。プロファイルによって必要な指導が異なるため、行動そのものの分類に加えて、学生がどのプロファイルかを見立てることが、報告と是正の出発点になる。
+
+- 条件：region: 国際／対象: 医学生（医学部の学生）と医学教育者
+- 不確実性：出典内の位置：4プロファイルと2次元は、AMEEガイド全文（フローニンゲン大学のリポジトリ掲載版）で確認した。プロファイルのモデル自体は、同じ著者らの先行研究（Advances in Health Sciences Education、2019年、DOI 10.1007/s10459-018-9861-y）で提示され、AMEEガイドに取り込まれたものである。各プロファイルの指導上の含意の細部は本カードに含めていない。ライセンスの実際の表示文は未確認のため仮表記とした。 登録時（2026-12-20）に、識別子とライセンスを Crossref・PubMed で照合した。4プロファイルと2つの次元は抄録には現れず、作り手が全文（リポジトリ掲載版）で確かめた範囲である。Crossref の license は CC BY-NC-ND 4.0 のため、RESTRICTED のままとした。
+- 出典：Mak-van der Vossen M, Teherani A, van Mook W, Croiset G, Kusurkar RA. How to identify, address and report students' unprofessional behaviour in medical school. Med Teach. 2020;42(4):372-379　[DOI 10.1080/0142159X.2019.1692130](https://doi.org/10.1080/0142159X.2019.1692130)　[PMID 31880194](https://pubmed.ncbi.nlm.nih.gov/31880194/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-166&card_id=ME-166&version=ecd69022e0)　（版 `ecd69022e0`）
+
+### ME-167　出典照合済み・監修待ち
+
+> 医学生のSNSの不適切な使用は、アンプロフェッショナル行動の分類（Mak-van der Vossenら、BMC Medical Education、2017年）では「対人関係の欠如」に含まれる記述子である。同レビューでは、近年の研究で報告が増えた例として、患者との臨床経験について投稿すること、実習先や大学を否定的に書くこと、同級生の不名誉な写真を投稿することが挙げられている。投稿の内容によっては、患者が特定されることで守秘・プライバシーの違反にもつながる行動である。
+
+- 条件：region: 国際／対象: 医学生（医学部の学生）
+- 不確実性：主出典は ME-163 と同じ文献のため、既存の出典 SRC-9440 を再利用した。出典内の位置：SNSの3つの例は本文の disrespectful behaviour の節で確認した。国内の大学・医学部が定めるSNS利用の指針の内容は本カードには含めていない（追加確認が必要）。 登録時（2026-12-20）に、識別子とライセンスを Crossref・PubMed で照合した。SNS の3つの例を PMC 全文（PMC5603020）の disrespectful behaviour の節で照合した。最後の文（患者が特定されると守秘・プライバシーの違反にもつながる）は出典の記述ではなく、同じ節の守秘の記述子からの説明である。
+- 出典：Mak-van der Vossen M, van Mook W, van der Burgt S, Kors J, Ket JCF, Croiset G, Kusurkar R. Descriptors for unprofessional behaviours of medical students: a systematic review and categorisation. BMC Med Educ. 2017;17:164　[DOI 10.1186/s12909-017-0997-x](https://doi.org/10.1186/s12909-017-0997-x)　[PMID 28915870](https://pubmed.ncbi.nlm.nih.gov/28915870/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-167&card_id=ME-167&version=1ffc0dc091)　（版 `1ffc0dc091`）
+
+### ME-169　出典照合済み・監修待ち
+
+> 医学生によるハラスメントに当たる行動は、アンプロフェッショナル行動の分類（Mak-van der Vossenら、BMC Medical Education、2017年）では「対人関係の欠如」に位置づけられ、いじめ、差別、セクシャルハラスメントが記述子として挙げられている。これらの行動の対象は、教員やスタッフ、患者とその家族、同級生に及ぶ。文化・宗教への無配慮も、同じテーマの中で報告されている。
+
+- 条件：region: 国際／対象: 医学生（医学部の学生）
+- 不確実性：主出典は ME-163 と同じ文献のため、既存の出典 SRC-9440 を再利用した。出典内の位置：いじめ・差別・セクシャルハラスメントの記述子と、対象が教員・スタッフ・患者と家族・同級生に及ぶことは本文の disrespectful behaviour の節で確認した。学生が被害を受ける側の実態（指導する側からのハラスメント等）は本分類の対象ではなく、国内の医学部における実態調査の数値は本カードには含めていない（追加調査が必要）。 登録時（2026-12-20）に、識別子とライセンスを Crossref・PubMed で照合した。いじめ・差別・セクシャルハラスメント、文化・宗教への無配慮、対象が教員・スタッフ・患者と家族・同級生に及ぶことを PMC 全文（PMC5603020）で照合した。
+- 出典：Mak-van der Vossen M, van Mook W, van der Burgt S, Kors J, Ket JCF, Croiset G, Kusurkar R. Descriptors for unprofessional behaviours of medical students: a systematic review and categorisation. BMC Med Educ. 2017;17:164　[DOI 10.1186/s12909-017-0997-x](https://doi.org/10.1186/s12909-017-0997-x)　[PMID 28915870](https://pubmed.ncbi.nlm.nih.gov/28915870/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-169&card_id=ME-169&version=642ba99f62)　（版 `642ba99f62`）
+
+**[ここまでの 8 件（ME-150〜ME-169）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20ME-150%E3%80%9CME-169&cards=ME-150%201f5998c040%0AME-151%20581311dac7%0AME-152%201e1348f25e%0AME-163%20f4e14eb11b%0AME-165%20d15f94aeaf%0AME-166%20ecd69022e0%0AME-167%201ffc0dc091%0AME-169%20642ba99f62)**
 
 ---
 
@@ -1283,7 +1328,16 @@
 - 出典：Emirtekin E. Large Language Model-Powered Automated Assessment: A Systematic Review. Appl Sci. 2025;15(10):5683　[DOI 10.3390/app15105683](https://doi.org/10.3390/app15105683)（区分 OPEN）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-162&card_id=ME-162&version=a657f8d65d)　（版 `a657f8d65d`）
 
-**[ここまでの 2 件（ME-071〜ME-162）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20ME-071%E3%80%9CME-162&cards=ME-071%209a6d7b8df6%0AME-162%20a657f8d65d)**
+### ME-168　出典照合済み・監修待ち
+
+> 生成AIの利用が不正に当たるかどうかについて、医療系学生の認識は割れている。医療専門職の大学院プログラムの学生ら約400人を対象とした調査（Kazleyら、Medical Teacher、2025年）では、多くの学生が、テストや論文など成績評価される課題での生成AIの使用には学問的誠実さへの懸念があると認める一方、評価の対象でない学習での使用は許容できると考える学生も多かった。ウクライナの単一大学の医学生・研修医・博士課程学生244人を対象とした調査（Lymarら、BMC Medical Education、2025年）では、84%が学業目的でAIを使っており、エッセイの作成に使ったと認めた者が14%、既製の課題をそのまま提出したと認めた者が9%いた。AIの使用を不正と考える者は36%、許容できると考える者は26%、判断がつかない者は38%であった。
+
+- 条件：region: 米国・ウクライナ／対象: 医療系の学生（医学生を含む）
+- 不確実性：出典内の位置：数値は両論文とも抄録で確認した。対象は、Kazleyらが米国の医療専門職の大学院プログラム（学部医学生に限らない）、Lymarらがウクライナの単一大学であり、日本の医学生の実態を直接示すものではない。生成AIに関する国内の制度と大学の対応は ME-062・ME-068 が扱う。ライセンスの実際の表示文は主出典について未確認のため仮表記とした（裏づけ出典は BMC のオープンアクセス誌）。 登録時（2026-12-20）に、識別子とライセンスを Crossref・PubMed で照合した。Kazley らの対象数（約400人）と、成績評価される課題への脅威を多数が認めたことを PubMed の抄録で、Lymar らの数値（244人、84%、14%、9%、36%・26%・38%）を PubMed の抄録で照合した。Lymar ら（SRC-9446）の Crossref の license は CC BY-NC-ND 4.0 で、規則上 OPEN（CC BY・CC0）に当たらないため RESTRICTED として登録した。
+- 出典：Kazley AS, Andresen C, Mund A, Blankenship C, Segal R. Is use of ChatGPT cheating? Students of health professions perceptions. Med Teach. 2025;47(5):894-898　[DOI 10.1080/0142159X.2024.2385667](https://doi.org/10.1080/0142159X.2024.2385667)　[PMID 39099009](https://pubmed.ncbi.nlm.nih.gov/39099009/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-168&card_id=ME-168&version=364e5bcb65)　（版 `364e5bcb65`）
+
+**[ここまでの 3 件（ME-071〜ME-168）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20ME-071%E3%80%9CME-168&cards=ME-071%209a6d7b8df6%0AME-162%20a657f8d65d%0AME-168%20364e5bcb65)**
 
 ---
 

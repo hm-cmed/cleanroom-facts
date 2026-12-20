@@ -1,11 +1,11 @@
-# Phase 3：識別子とライセンスの照合（2026-12-19、対象 ME）
+# Phase 3：識別子とライセンスの照合（2026-12-20、対象 ME）
 
 生成：`scripts/verify_ids.py`。API 応答は `.cache/`（git 管理外）。
 
 ## 1. 概要
 
-- 照合したカード：148 件（retired を除く）
-- DOI を Crossref で解決：71 件
+- 照合したカード：155 件（retired を除く）
+- DOI を Crossref で解決：77 件
 - 識別子を API で補完：0 件
 - 食い違い：0 件
 - source_class の判定差：1 件
@@ -173,6 +173,7 @@ ES・GD・IN・LV は人間の委任により判定値を反映済み。HP・UG 
 | ME-144 | False | None | — | 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外 |
 | ME-145 | False | None | — | 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外 |
 | ME-146 | False | None | — | 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外 |
+| ME-147 | False | None | — | 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外 |
 | ME-148 | True | True | — | Crossrefに license の記載なし（source_class は現状維持） |
 | ME-149 | True | True | — | Crossrefに license の記載なし（source_class は現状維持） |
 | ME-150 | True | True | — | Crossrefに license の記載なし（source_class は現状維持） |
@@ -188,3 +189,9 @@ ES・GD・IN・LV は人間の委任により判定値を反映済み。HP・UG 
 | ME-160 | True | True | — | Crossrefに license の記載なし（source_class は現状維持） |
 | ME-161 | True | True | http://onlinelibrary.wiley.com/termsAndConditions#vor |  |
 | ME-162 | True | None | https://creativecommons.org/licenses/by/4.0/ | PubMed に DOI の登録なし（PMID なし） |
+| ME-163 | True | True | — | Crossrefに license の記載なし（source_class は現状維持） |
+| ME-165 | True | True | — | Crossrefに license の記載なし（source_class は現状維持） |
+| ME-166 | True | True | http://creativecommons.org/licenses/by-nc-nd/4.0/ |  |
+| ME-167 | True | True | — | Crossrefに license の記載なし（source_class は現状維持） |
+| ME-168 | True | True | — | Crossrefに license の記載なし（source_class は現状維持） |
+| ME-169 | True | True | — | Crossrefに license の記載なし（source_class は現状維持） |

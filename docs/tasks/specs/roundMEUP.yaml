@@ -1,0 +1,12 @@
+# アンプロ特集
+round: MEUP
+name: アンプロフェッショナル特集
+id_start:
+  "ME": 163
+src_range:
+- 9440
+- 9446
+target_cards:
+- 6
+- 6
+targets: []

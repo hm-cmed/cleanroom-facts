@@ -58865,3 +58865,78 @@
   - date: '2026-12-20'
     by: claude-code
     change: 取り込み：raw/ME147_ingest.md の出典マスター表から
+- id: SRC-9440
+  legacy_id: null
+  title: 'Mak-van der Vossen M, van Mook W, van der Burgt S, Kors J, Ket JCF, Croiset G, Kusurkar R. Descriptors for unprofessional behaviours of medical students: a systematic review and categorisation. BMC Med Educ. 2017;17:164'
+  citation: 'Mak-van der Vossen M, van Mook W, van der Burgt S, Kors J, Ket JCF, Croiset G, Kusurkar R. Descriptors for unprofessional behaviours of medical students: a systematic review and categorisation. BMC Med Educ. 2017;17:164'
+  doi: 10.1186/s12909-017-0997-x
+  pmid: '28915870'
+  pmcid: null
+  license_note: CC BY 4.0（PMC の表示で確認）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-20'
+    by: claude-code
+    change: 取り込み：raw/ME_unpro_ingest.md の出典マスター表から
+- id: SRC-9443
+  legacy_id: null
+  title: Ziring D, Danoff D, Grosseman S, Langer D, Esposito A, Jan MK, Rosenzweig S, Novack D. How do medical schools identify and remediate professionalism lapses in medical students? A study of U.S. and Canadian medical schools. Acad Med. 2015;90(7):913-920
+  citation: Ziring D, Danoff D, Grosseman S, Langer D, Esposito A, Jan MK, Rosenzweig S, Novack D. How do medical schools identify and remediate professionalism lapses in medical students? A study of U.S. and Canadian medical schools. Acad Med. 2015;90(7):913-920
+  doi: 10.1097/ACM.0000000000000737
+  pmid: '25922920'
+  pmcid: null
+  license_note: CC 表示なし（Crossref に CC の license 登録なし、2026-12-20 登録時）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-20'
+    by: claude-code
+    change: 取り込み：raw/ME_unpro_ingest.md の出典マスター表から
+- id: SRC-9444
+  legacy_id: null
+  title: Mak-van der Vossen M, Teherani A, van Mook W, Croiset G, Kusurkar RA. How to identify, address and report students' unprofessional behaviour in medical school. Med Teach. 2020;42(4):372-379
+  citation: Mak-van der Vossen M, Teherani A, van Mook W, Croiset G, Kusurkar RA. How to identify, address and report students' unprofessional behaviour in medical school. Med Teach. 2020;42(4):372-379
+  doi: 10.1080/0142159X.2019.1692130
+  pmid: '31880194'
+  pmcid: null
+  license_note: CC BY-NC-ND 4.0（Crossref の license 欄で確認。規則上 RESTRICTED）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-20'
+    by: claude-code
+    change: 取り込み：raw/ME_unpro_ingest.md の出典マスター表から
+- id: SRC-9445
+  legacy_id: null
+  title: Kazley AS, Andresen C, Mund A, Blankenship C, Segal R. Is use of ChatGPT cheating? Students of health professions perceptions. Med Teach. 2025;47(5):894-898
+  citation: Kazley AS, Andresen C, Mund A, Blankenship C, Segal R. Is use of ChatGPT cheating? Students of health professions perceptions. Med Teach. 2025;47(5):894-898
+  doi: 10.1080/0142159X.2024.2385667
+  pmid: '39099009'
+  pmcid: null
+  license_note: CC 表示なし（Crossref に CC の license 登録なし、2026-12-20 登録時）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-20'
+    by: claude-code
+    change: 取り込み：raw/ME_unpro_ingest.md の出典マスター表から
+- id: SRC-9446
+  legacy_id: null
+  title: 'Lymar L, et al. Academic misconduct and artificial intelligence use by medical students, interns and PhD students in Ukraine: a cross-sectional study. BMC Med Educ. 2025;25:1496'
+  citation: 'Lymar L, et al. Academic misconduct and artificial intelligence use by medical students, interns and PhD students in Ukraine: a cross-sectional study. BMC Med Educ. 2025;25:1496'
+  doi: 10.1186/s12909-025-08100-y
+  pmid: '41146155'
+  pmcid: null
+  license_note: CC BY-NC-ND 4.0（Crossref の license 欄で確認。規則上 RESTRICTED）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-20'
+    by: claude-code
+    change: 取り込み：raw/ME_unpro_ingest.md の出典マスター表から
