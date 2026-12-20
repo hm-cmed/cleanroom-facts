@@ -207,3 +207,4 @@
 - 2026-12-19：ME 第7弾・EB 第3弾の依頼文を作成（docs/tasks/round_ME7_EB3_request.md）。ME-143〜162・SRC-9320〜9379、EB-037〜056・SRC-9380〜9439 を予約。
 - 2026-12-19：ME 第7弾・EB 第3弾を登録（ME-143〜162 のうち ME-147 を除く19枚、EB-037〜056 の20枚）。出典 SRC-9320〜9427 のうち50件。照合済みの33枚を verified_sources に昇格。ME-147 は保留（proposals/ME7_EB3_holds_20261219.md）。ME-153 の区分を CC BY-NC のため RESTRICTED に直した。
 - 2026-12-19：ME7・EB3 の独立検証を反映（巻号・頁、PMCID、薬剤の注記）。EB-057（AGREE III、EB_020 補強、SRC-9008）を登録し、verified_sources に昇格。
+- 2026-12-20：ME-147 の修正版（9大学＋1大学に分割、最終まとめ本文の URL）を登録（SRC-9324、GOV_JP、識別子なしのため draft）。ME 第7弾の保留は解消。

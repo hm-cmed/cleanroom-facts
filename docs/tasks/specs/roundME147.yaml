@@ -1,0 +1,12 @@
+# ME-147 送り直し
+round: ME147
+name: ME-147 送り直し
+id_start:
+  "ME": 147
+src_range:
+- 9324
+- 9324
+target_cards:
+- 1
+- 1
+targets: []

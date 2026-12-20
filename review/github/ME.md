@@ -1,8 +1,8 @@
 # ME 医療者教育（卒前・卒後の養成制度、評価、教育手法、プロフェッショナリズム・安全・連携、教員と学習者） の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-19
+[← 一覧に戻る](README.md)　更新：2026-12-20
 
-全 148 件のうち、監修済み 0 件。
+全 149 件のうち、監修済み 0 件。
 
 ## コースディベロップメント
 
@@ -1107,6 +1107,15 @@
 - 出典：厚生労働省. 保健師助産師看護師国家試験出題基準（令和5年版）. 令和4年3月　[リンク](https://www.mhlw.go.jp/content/10803000/000958440.pdf)（区分 GOV_JP）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-112&card_id=ME-112&version=9dd4c11f60)　（版 `9dd4c11f60`）
 
+### ME-147　下書き（出典の照合前）
+
+> 2018年に文部科学省が医学部医学科を置く全81大学を対象に行った入学者選抜の緊急調査では、9大学の入学者選抜が不適切な事案とされ、1大学の入学者選抜が不適切である可能性の高い事案とされた。不適切とされた扱いには、合理的な理由なく性別や年齢、現役・浪人の別などの属性によって一律に取扱いの差を設けることや、特定の受験者を優遇することが含まれていた。文部科学省は最終まとめで、募集要項にあらかじめ説明があるかどうかを問わず、合理的な理由なく特定の受験者を合格・不合格とすることや、属性を理由に一律の差を設けることは不適切だとする考え方を示した。
+
+- 条件：region: 日本／対象: 医学部志願者および医学生
+- 不確実性：調査対象81大学と、不適切な事案9大学・不適切である可能性の高い事案1大学の内訳は、文部科学省の最終まとめ（平成30年12月14日）本文で確認した（本文第6章が「不適切な事案」と「不適切である可能性の高い事案」を分けて記載している）。provenance の URL は、2026-12-20 に文部科学省の調査ページ（https://www.mext.go.jp/a_menu/koutou/senbatsu/1409128.htm）から最終まとめ本文 PDF の URL を確かめて差し替えた（修正前は有識者会議最終報告の PDF を指していた）。依頼文の注意に従い、特定の大学は名指ししていない。 登録時（2026-12-20）に、文部科学省の調査ページで最終まとめ本文の PDF の URL を確かめ、9大学が「不適切な事案」、1大学が「不適切である可能性の高い事案」と分けて記載されたことを報道資料（日本医事新報）で照合した。
+- 出典：文部科学省. 医学部医学科の入学者選抜における公正確保等に係る緊急調査 最終まとめ. 平成30年12月14日　[リンク](https://www.mext.go.jp/component/a_menu/education/detail/__icsFiles/afieldfile/2018/12/14/1409128_005_1.pdf)（区分 GOV_JP）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-147&card_id=ME-147&version=0e34c41b6c)　（版 `0e34c41b6c`）
+
 ### ME-148　出典照合済み・監修待ち
 
 > 専門職アイデンティティ形成（professional identity formation）は、医学生や医師が社会化の過程を通じて、医師として考え、行動し、感じるようになっていく過程として捉えられる。Cruessらは2014年の論考で、プロフェッショナリズム教育の表には出ていない目的は専門職としてのアイデンティティを持つ実践者を育てることにあるとし、医学教育の主な目標の一つを専門職アイデンティティの発達に置き、それを支える教育方略を整えるべきだと提案した。その際も、プロフェッショナリズムの明示的な教育と専門職としての行動の重視は引き続き重要であるとされる。
@@ -1125,6 +1134,10 @@
 - 出典：Papadakis MA, Teherani A, Banach MA, Knettler TR, Rattner SL, Stern DT, Veloski JJ, Hodgson CS. Disciplinary action by medical boards and prior behavior in medical school. N Engl J Med. 2005;353(25):2673-2682　[DOI 10.1056/NEJMsa052596](https://doi.org/10.1056/NEJMsa052596)　[PMID 16371633](https://pubmed.ncbi.nlm.nih.gov/16371633/)（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-149&card_id=ME-149&version=6cac8feeb4)　（版 `6cac8feeb4`）
 
+**[ここまでの 10 件（ME-010〜ME-149）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20ME-010%E3%80%9CME-149&cards=ME-010%20f12bf1d56d%0AME-018%20d4c03c5388%0AME-019%20487b1792aa%0AME-083%2008095fac7b%0AME-110%20ad62e478fe%0AME-111%20b887cfebde%0AME-112%209dd4c11f60%0AME-147%200e34c41b6c%0AME-148%20f0334fef08%0AME-149%206cac8feeb4)**
+
+---
+
 ### ME-150　出典照合済み・監修待ち
 
 > 医学生や研修医などの医学研修生が研修中にハラスメントや差別的な扱いを受けることは少なくない。59件の研究を対象とした系統的レビューとメタ解析（Fnaisら、2014年）では、51件の研究の統合で、研修中に少なくとも1種類のハラスメントや差別を経験した研修生の割合は59.4%（95%信頼区間52.0〜66.7%）であった。最も多かったのは言葉によるハラスメントで、割合は63.0%であり、加害者として最も多く挙げられたのはコンサルタント（指導医層）であった。
@@ -1133,10 +1146,6 @@
 - 不確実性：数値（対象59件、統合51件、経験割合59.4%と95%信頼区間52.0〜66.7%、言葉によるハラスメント63.0%）は原著の抄録で確認した。ハラスメントの定義や測定方法は研究ごとに異なり、割合は自己報告に基づく。対象は主に英語文献の医学研修生であり、日本の医学生・研修医の割合を直接示すものではない。抑うつ等の精神的健康の問題そのものは ME-018 で扱っており、本カードは受ける側のハラスメント経験の頻度に限る。 登録時（2026-12-19）に、識別子とライセンスを Crossref・PubMed で照合した。数値を PubMed の抄録で照合した。
 - 出典：Fnais N, Soobiah C, Chen MH, Lillie E, Perrier L, Tashkandi M, Straus SE, Mamdani M, Al-Omran M, Tricco AC. Harassment and discrimination in medical training: a systematic review and meta-analysis. Acad Med. 2014;89(5):817-827　[DOI 10.1097/ACM.0000000000000200](https://doi.org/10.1097/ACM.0000000000000200)　[PMID 24667512](https://pubmed.ncbi.nlm.nih.gov/24667512/)（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-150&card_id=ME-150&version=1f5998c040)　（版 `1f5998c040`）
-
-**[ここまでの 10 件（ME-010〜ME-150）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20ME-010%E3%80%9CME-150&cards=ME-010%20f12bf1d56d%0AME-018%20d4c03c5388%0AME-019%20487b1792aa%0AME-083%2008095fac7b%0AME-110%20ad62e478fe%0AME-111%20b887cfebde%0AME-112%209dd4c11f60%0AME-148%20f0334fef08%0AME-149%206cac8feeb4%0AME-150%201f5998c040)**
-
----
 
 ### ME-151　出典照合済み・監修待ち
 
@@ -1156,7 +1165,7 @@
 - 出典：Landrigan CP, Rothschild JM, Cronin JW, Kaushal R, Burdick E, Katz JT, Lilly CM, Stone PH, Lockley SW, Bates DW, Czeisler CA. Effect of reducing interns' work hours on serious medical errors in intensive care units. N Engl J Med. 2004;351(18):1838-1848　[DOI 10.1056/NEJMoa041406](https://doi.org/10.1056/NEJMoa041406)　[PMID 15509817](https://pubmed.ncbi.nlm.nih.gov/15509817/)（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-152&card_id=ME-152&version=1e1348f25e)　（版 `1e1348f25e`）
 
-**[ここまでの 2 件（ME-151〜ME-152）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20ME-151%E3%80%9CME-152&cards=ME-151%20581311dac7%0AME-152%201e1348f25e)**
+**[ここまでの 3 件（ME-150〜ME-152）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20ME-150%E3%80%9CME-152&cards=ME-150%201f5998c040%0AME-151%20581311dac7%0AME-152%201e1348f25e)**
 
 ---
 

@@ -58850,3 +58850,18 @@
   - date: '2026-12-19'
     by: claude-code
     change: 取り込み：raw/EB057_ingest.md の出典マスター表から
+- id: SRC-9324
+  legacy_id: null
+  title: 文部科学省. 医学部医学科の入学者選抜における公正確保等に係る緊急調査 最終まとめ. 平成30年12月14日
+  citation: 文部科学省. 医学部医学科の入学者選抜における公正確保等に係る緊急調査 最終まとめ. 平成30年12月14日
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 政府標準利用規約（文部科学省ホームページ）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: GOV_JP
+  history:
+  - date: '2026-12-20'
+    by: claude-code
+    change: 取り込み：raw/ME147_ingest.md の出典マスター表から
