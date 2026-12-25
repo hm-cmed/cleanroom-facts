@@ -1,8 +1,8 @@
 # EB 根拠に基づく医療・研究方法（EBM、レビュー論文の作成、診療ガイドラインの作成、患者・市民参画） の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-20
+[← 一覧に戻る](README.md)　更新：2026-12-25
 
-全 57 件のうち、監修済み 0 件。
+全 59 件のうち、監修済み 0 件。
 
 ## EBMの基礎
 
@@ -275,7 +275,29 @@
 - 出典：Ahn HS, Kim HJ, Welch HG. Korea's thyroid-cancer "epidemic": screening and overdiagnosis. New England Journal of Medicine. 2014;371(19):1765-1767　[DOI 10.1056/NEJMp1409841](https://doi.org/10.1056/NEJMp1409841)　[PMID 25372084](https://pubmed.ncbi.nlm.nih.gov/25372084/)（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-049&card_id=EB-049&version=15b7835cf3)　（版 `15b7835cf3`）
 
-**[ここまでの 9 件（EB-041〜EB-049）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20EB-041%E3%80%9CEB-049&cards=EB-041%207a96c65158%0AEB-042%2078143897d4%0AEB-043%20f73fac62a6%0AEB-044%20a45d6d99cb%0AEB-045%209ea81fe28c%0AEB-046%20e7d12bac69%0AEB-047%20d69222d75f%0AEB-048%2096b4ee65cc%0AEB-049%2015b7835cf3)**
+### EB-058　出典照合済み・監修待ち
+
+> 確率の「差」の示し方が受け止め方に及ぼす影響を統合した2025年の系統的レビュー（Making Numbers Meaningful、差の課題の知覚・意図編）では、101件の研究から205件の知見が集められ、相対的な差は絶対的な差よりも効果の感じ方（知覚・実感）を強く動かすという強い証拠と、行動意図も相対的な差によってより強く動くという中等度から強度の証拠が示された。
+
+- 条件：region: 国際／対象: 医療者・研究者
+- 不確実性：数値（研究101件・知見205件）と証拠の強さは PubMed 収載の抄録で確認した範囲に限る。信頼（trust）に関する知見はいずれも証拠不十分とされており、本カードには含めていない。ライセンスは PMC11907595 の表示（CC BY-NC 4.0）で確認した。 登録時（2026-12-25）に、識別子とライセンスを Crossref・PubMed で、主張の内容と数値を PubMed の抄録で照合した。Crossref の license でも CC BY-NC 4.0 を確認した。
+- 出典：Benda NC, Zikmund-Fisher BJ, Sharma MM, Johnson SB, Demetres M, Delgado D, Ancker JS. How Difference Tasks Are Affected by Probability Format, Part 2: A Making Numbers Meaningful Systematic Review. MDM Policy Pract. 2025;10(1)　[DOI 10.1177/23814683241310242](https://doi.org/10.1177/23814683241310242)　[PMID 40094048](https://pubmed.ncbi.nlm.nih.gov/40094048/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-058&card_id=EB-058&version=e40d337238)　（版 `e40d337238`）
+
+**[ここまでの 10 件（EB-041〜EB-058）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20EB-041%E3%80%9CEB-058&cards=EB-041%207a96c65158%0AEB-042%2078143897d4%0AEB-043%20f73fac62a6%0AEB-044%20a45d6d99cb%0AEB-045%209ea81fe28c%0AEB-046%20e7d12bac69%0AEB-047%20d69222d75f%0AEB-048%2096b4ee65cc%0AEB-049%2015b7835cf3%0AEB-058%20e40d337238)**
+
+---
+
+### EB-059　出典照合済み・監修待ち
+
+> 同じ系統的レビュー（Making Numbers Meaningful、差の課題の認知編、2025年）では、35件の研究から53件の知見が集められ、差の計算は、パーセントや「○人に1人」の表し方よりも、「○○人あたり○人」のような10の累乗あたりの割合の方がしやすいという強い証拠と、数字に図を添えると差の計算がしやすくなるという証拠が示された。一方で、差の識別・想起・分類など他の多くの比較については、証拠は弱いか不十分だった。
+
+- 条件：region: 国際／対象: 医療者・研究者
+- 不確実性：数値（研究35件・知見53件）と証拠の強さは PubMed 収載の抄録で確認した範囲に限る。ライセンスは PMC11848882 の表示（CC BY-NC 4.0）で確認した。 登録時（2026-12-25）に、識別子とライセンスを Crossref・PubMed で、主張の内容と数値を PubMed の抄録で照合した。Crossref の license でも CC BY-NC 4.0 を確認した。
+- 出典：Benda NC, Zikmund-Fisher BJ, Sharma MM, Johnson SB, Demetres M, Delgado D, Ancker JS. How Difference Tasks Are Affected by Probability Format, Part 1: A Making Numbers Meaningful Systematic Review. MDM Policy Pract. 2025;10(1)　[DOI 10.1177/23814683241294077](https://doi.org/10.1177/23814683241294077)　[PMID 39995776](https://pubmed.ncbi.nlm.nih.gov/39995776/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-059&card_id=EB-059&version=101eeef25a)　（版 `101eeef25a`）
+
+**[ここまでの 1 件（EB-059）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20EB-059&cards=EB-059%20101eeef25a)**
 
 ---
 

@@ -1,8 +1,8 @@
 # ME 医療者教育（卒前・卒後の養成制度、評価、教育手法、プロフェッショナリズム・安全・連携、教員と学習者） の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-20
+[← 一覧に戻る](README.md)　更新：2026-12-25
 
-全 155 件のうち、監修済み 0 件。
+全 158 件のうち、監修済み 0 件。
 
 ## コースディベロップメント
 
@@ -1210,7 +1210,38 @@
 - 出典：Mak-van der Vossen M, van Mook W, van der Burgt S, Kors J, Ket JCF, Croiset G, Kusurkar R. Descriptors for unprofessional behaviours of medical students: a systematic review and categorisation. BMC Med Educ. 2017;17:164　[DOI 10.1186/s12909-017-0997-x](https://doi.org/10.1186/s12909-017-0997-x)　[PMID 28915870](https://pubmed.ncbi.nlm.nih.gov/28915870/)（区分 OPEN）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-169&card_id=ME-169&version=642ba99f62)　（版 `642ba99f62`）
 
-**[ここまでの 8 件（ME-150〜ME-169）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20ME-150%E3%80%9CME-169&cards=ME-150%201f5998c040%0AME-151%20581311dac7%0AME-152%201e1348f25e%0AME-163%20f4e14eb11b%0AME-165%20d15f94aeaf%0AME-166%20ecd69022e0%0AME-167%201ffc0dc091%0AME-169%20642ba99f62)**
+### ME-171　出典照合済み・監修待ち
+
+> 専門職アイデンティティ形成の捉え方は、Cruessらを含む著者グループによる2024年の再概念化で更新された。社会化は、専門職の規範を批判的に吟味しながら関わる能動的な過程と捉え直され、学習者本人の主体性と、実践共同体への所属や排除が専門職としての自己の感覚に及ぼす影響の重要性が強調された。著者らはこの再概念化を、多様な「あり方・なり方・所属の仕方」を受け入れるアイデンティティの発達を支えるための、根拠に基づく教育ガイドとして提示した。
+
+- 条件：region: 国際／対象: 医学生および医師
+- 不確実性：主張は原著の抄録で確認した範囲に限る。原著はPerspective（論考）であり、効果量等の数値は含まない。ライセンスは Frontiers in Medicine の原著ページの表示（CC BY）で確認した。 登録時（2026-12-25）に、識別子とライセンスを Crossref・PubMed で、主張の内容と数値を PubMed の抄録で照合した。Crossref の license でも CC BY 4.0 を確認した。
+- 出典：Sternszus R, Steinert Y, Razack S, Boudreau JD, Snell L, Cruess RL. Being, becoming, and belonging: reconceptualizing professional identity formation in medicine. Front Med (Lausanne). 2024;11:1438082　[DOI 10.3389/fmed.2024.1438082](https://doi.org/10.3389/fmed.2024.1438082)　[PMID 39257893](https://pubmed.ncbi.nlm.nih.gov/39257893/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-171&card_id=ME-171&version=c3a28ea483)　（版 `c3a28ea483`）
+
+### ME-172　出典照合済み・監修待ち
+
+> 専門職アイデンティティ形成に関する初の傘レビュー（アンブレラレビュー、2026年）では、13件のレビューに含まれる1,442件の一次研究が統合され、メンターシップ、指導を伴う省察的実践、長期の臨床実習、ロールモデリングが、形成を促す方略として示された。一方で、ポートフォリオや省察尺度といった評価法は用いられているものの、確かな心理測定的な裏づけは限られるとされた。
+
+- 条件：region: 国際／対象: 医学生および医師
+- 不確実性：数値（レビュー13件・一次研究1,442件）は PubMed 収載の抄録で確認した範囲に限る。ライセンスは原著誌の実表示での確認が未了のため暫定とし、登録時に確認する。 登録時（2026-12-25）に、識別子とライセンスを Crossref・PubMed で、主張の内容と数値を PubMed の抄録で照合した。Crossref の license は Taylor & Francis のテキスト・データマイニング用のみで CC 表示がなく、RESTRICTED とした。オンライン先行公表（2026年7月）で、巻号は未確定。
+- 出典：de Melo Cunha S, Chiesa D, Viana Barroso Ribeiro L, Esmeraldo AG, Landim MA, Sa HLDC. The professional identity formation of undergraduate and postgraduate medical students: An umbrella review. Med Teach. 2026　[DOI 10.1080/0142159X.2026.2688552](https://doi.org/10.1080/0142159X.2026.2688552)　[PMID 42381556](https://pubmed.ncbi.nlm.nih.gov/42381556/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-172&card_id=ME-172&version=6eca865823)　（版 `6eca865823`）
+
+**[ここまでの 10 件（ME-150〜ME-172）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20ME-150%E3%80%9CME-172&cards=ME-150%201f5998c040%0AME-151%20581311dac7%0AME-152%201e1348f25e%0AME-163%20f4e14eb11b%0AME-165%20d15f94aeaf%0AME-166%20ecd69022e0%0AME-167%201ffc0dc091%0AME-169%20642ba99f62%0AME-171%20c3a28ea483%0AME-172%206eca865823)**
+
+---
+
+### ME-173　出典照合済み・監修待ち
+
+> AIが医師の専門職アイデンティティをどう変えるかを論じた2026年のナラティブレビューでは、医師は専門知識の独占的な担い手から、広くアクセス可能だが信頼度にばらつきのある情報の検証者へ移りつつあるとされた。臨床責任は形式上医師に残る一方、判断への実質的な影響はAIと分かち合われるというずれは「formal–functional gap」と概念化され、研修医ではスキルの未習熟（never-skilling）、経験のある医師ではデスキリングのリスクが指摘された。ただし、この枠組みは概念的な提案であり、関係性の実証的な検証は今後の課題とされる。
+
+- 条件：region: 国際／対象: 医学生および医師
+- 不確実性：主張は原著の抄録で確認した範囲に限る。原著はナラティブレビューで、枠組みは著者らの概念的提案であり実証済みの知見ではない。ライセンスは PMC13770766 の表示（CC BY-NC 4.0）で確認した。 登録時（2026-12-25）に、識別子とライセンスを Crossref・PubMed で、主張の内容と数値を PubMed の抄録で照合した。ライセンスは CC BY-NC で、RESTRICTED（Crossref の登録は CC BY-NC 3.0、作り手は PMC の表示で 4.0 と確認）。
+- 出典：Hejazi F, Tavangar N, Saber A, Moeinfar MS. The Formal–Functional Gap: How Artificial Intelligence Reshapes Medical Professional Identity. Adv Med Educ Pract. 2026　[DOI 10.2147/AMEP.S657560](https://doi.org/10.2147/AMEP.S657560)　[PMID 43041233](https://pubmed.ncbi.nlm.nih.gov/43041233/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-173&card_id=ME-173&version=cc137cc1d5)　（版 `cc137cc1d5`）
+
+**[ここまでの 1 件（ME-173）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20ME-173&cards=ME-173%20cc137cc1d5)**
 
 ---
 

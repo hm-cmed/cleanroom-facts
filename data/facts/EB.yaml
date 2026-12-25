@@ -20,7 +20,7 @@
     source_class: RESTRICTED
     corroboration: 'PICOの起源は Richardson WS et al. The well-built clinical question: a key to evidence-based decisions. ACP J Club. 1995（SRC-5501）で、構造化された疑問の立て方を提示した論文として位置づけられる'
     id_check:
-      checked_at: '2026-12-19'
+      checked_at: '2026-12-25'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -64,7 +64,7 @@
     source_class: RESTRICTED
     corroboration: 同じ内容は CONSORT 2010 の解説論文（Moher D et al. BMJ. 2010、SRC-5502、CC BY-NC 2.0）でも、適切に行われた無作為割付が選択バイアスを取り除き既知・未知の予後因子を均衡させる、と裏づけられる
     id_check:
-      checked_at: '2026-12-19'
+      checked_at: '2026-12-25'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -105,7 +105,7 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-12-19'
+      checked_at: '2026-12-25'
       doi_resolved: true
       pmid_matched: null
       license_from_crossref: null
@@ -149,7 +149,7 @@
     source_class: OPEN
     corroboration: null
     id_check:
-      checked_at: '2026-12-19'
+      checked_at: '2026-12-25'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: http://creativecommons.org/licenses/by/4.0/
@@ -193,7 +193,7 @@
     source_class: OPEN
     corroboration: 'PRESSの6つの点検面は McGowan J et al. PRESS Peer Review of Electronic Search Strategies: 2015 Guideline Statement. J Clin Epidemiol. 2016（SRC-5506）で裏づけられる'
     id_check:
-      checked_at: '2026-12-19'
+      checked_at: '2026-12-25'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by/4.0
@@ -237,7 +237,7 @@
     source_class: OPEN
     corroboration: Cochrane Handbook（SRC-5500、研究の選択に関する章）は、2人が独立して選択を行うことを標準的な手順として示している
     id_check:
-      checked_at: '2026-12-19'
+      checked_at: '2026-12-25'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: http://creativecommons.org/licenses/by/4.0/
@@ -281,7 +281,7 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-12-19'
+      checked_at: '2026-12-25'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: http://www.bmj.com/company/legal-information/terms-conditions/legal-information/tdm-licencepolicy
@@ -325,7 +325,7 @@
     source_class: RESTRICTED
     corroboration: 現在の用語と運用（確実性の評価手順）は GRADE Handbook（SRC-5510、オンライン版）でも裏づけられる。主出典は版の固定された論文とし、Handbook は裏づけにとどめた（依頼文 §2-5 への対応）
     id_check:
-      checked_at: '2026-12-19'
+      checked_at: '2026-12-25'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: http://www.bmj.org/licenses/tdm/1.0/terms-and-conditions.html
@@ -369,7 +369,7 @@
     source_class: RESTRICTED
     corroboration: GRADE Handbook（SRC-5510、オンライン版）でも、推奨の強さの判断要素として同じ領域が示されている
     id_check:
-      checked_at: '2026-12-19'
+      checked_at: '2026-12-25'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
@@ -413,7 +413,7 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-12-19'
+      checked_at: '2026-12-25'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: http://www.bmj.org/licenses/tdm/1.0/terms-and-conditions.html
@@ -457,7 +457,7 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-12-19'
+      checked_at: '2026-12-25'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: http://www.bmj.org/licenses/tdm/1.0/terms-and-conditions.html
@@ -501,7 +501,7 @@
     source_class: UNKNOWN
     corroboration: 日本の文脈では AMED『患者・市民参画（PPI）ガイドブック』（2019年4月、SRC-5515）が、研究対象者としての参加と情報発信を参画から区別し、患者・市民の知見を研究計画に反映する参画の形を示している
     id_check:
-      checked_at: '2026-12-19'
+      checked_at: '2026-12-25'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -542,7 +542,7 @@
     source_class: OPEN
     corroboration: 作業量の削減幅（レビューごとに平均40〜92%、全体で33〜93%）は、既存レビュー3件（文献4,662件・1,741件・66件）で18のLLMを評価した一次研究 Delgado-Chaves FM et al. Proc Natl Acad Sci U S A. 2025（SRC-5517、CC BY 4.0）で裏づけられる。同研究では、採用・除外基準の文言を事前に整えることで性能が上がることも示されている
     id_check:
-      checked_at: '2026-12-19'
+      checked_at: '2026-12-25'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: http://creativecommons.org/licenses/by/4.0/
@@ -586,7 +586,7 @@
     source_class: GOV_US
     corroboration: SRC-8700（第120回医師国家試験）による
     id_check:
-      checked_at: '2026-12-19'
+      checked_at: '2026-12-25'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -627,7 +627,7 @@
     source_class: RESTRICTED
     corroboration: Cochrane Handbook（SRC-5500、結果の解釈に関する章）も、結果の解釈では信頼区間を用いることを標準的な扱いとしている
     id_check:
-      checked_at: '2026-12-19'
+      checked_at: '2026-12-25'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: http://www.bmj.com/company/legal-information/terms-conditions/legal-information/tdm-licencepolicy
@@ -671,7 +671,7 @@
     source_class: RESTRICTED
     corroboration: NNTの定義（絶対リスク差の逆数であること、追加で1人が利益を得るために必要な治療人数の推定値であること）と、信頼区間が無限大を挟む形になることは Altman DG. Confidence intervals for the number needed to treat. BMJ. 1998（SRC-5520、全文）で裏づけられる
     id_check:
-      checked_at: '2026-12-19'
+      checked_at: '2026-12-25'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: http://www.bmj.com/company/legal-information/terms-conditions/legal-information/tdm-licencepolicy
@@ -715,7 +715,7 @@
     source_class: RESTRICTED
     corroboration: 診断精度研究の報告指針 STARD 2015（Bossuyt PM et al. BMJ. 2015、SRC-5522、CC BY 4.0）は30項目からなり、精度の推定値とその精確さ（95%信頼区間など）を報告対象に含めている
     id_check:
-      checked_at: '2026-12-19'
+      checked_at: '2026-12-25'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: null
@@ -759,7 +759,7 @@
     source_class: RESTRICTED
     corroboration: '生存曲線の表示と解釈の注意点（at risk 数の併記、曲線を延ばす範囲、不確かさの表示、曲線の形の解釈への慎重さ）は Pocock SJ, Clayton TC, Altman DG. Survival plots of time-to-event outcomes in clinical trials: good practice and pitfalls. The Lancet. 2002（SRC-5524）でも裏づけられる'
     id_check:
-      checked_at: '2026-12-19'
+      checked_at: '2026-12-25'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: http://onlinelibrary.wiley.com/termsAndConditions#vor
@@ -803,7 +803,7 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-12-19'
+      checked_at: '2026-12-25'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
@@ -847,7 +847,7 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-12-19'
+      checked_at: '2026-12-25'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -888,7 +888,7 @@
     source_class: RESTRICTED
     corroboration: Cochrane Handbook Chapter 13（Page MJ, Higgins JPT, Sterne JAC. Assessing risk of bias due to missing evidence in a meta-analysis、SRC-5500）も同じ枠組みを示している。非対称は非報告バイアスの診断にはならず、検定は10件以上の場合に限る目安と、等高線付きプロットによる解釈の補助が再掲されている
     id_check:
-      checked_at: '2026-12-19'
+      checked_at: '2026-12-25'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: null
@@ -932,7 +932,7 @@
     source_class: OPEN
     corroboration: PROSPERO の設立経緯と目的（2011年2月開始、CRD が運営、計画と実施の比較によって変更の影響を判断できるようにすること、重複の回避）は、主出典の Table 1 と本文にも記載されており、登録簿そのものは PROSPERO 公式サイト（SRC-5528）で受け付けられている
     id_check:
-      checked_at: '2026-12-19'
+      checked_at: '2026-12-25'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: http://www.springer.com/tdm
@@ -973,7 +973,7 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-12-19'
+      checked_at: '2026-12-25'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -1014,7 +1014,7 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-12-19'
+      checked_at: '2026-12-25'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: null
@@ -1058,7 +1058,7 @@
     source_class: RESTRICTED
     corroboration: '土台となる living systematic review の定義（継続的な文献監視により新しいエビデンスを取り込み続けるレビュー）と優先づけの考え方は、同シリーズ第1論文 Elliott JH et al. Living systematic review: 1. Introduction—the why, what, when, and how. J Clin Epidemiol. 2017（SRC-5532）で裏づけられる。主出典の優先づけの目安は、この第1論文の living systematic review の優先づけに倣ったものと主出典の本文に明記されている'
     id_check:
-      checked_at: '2026-12-19'
+      checked_at: '2026-12-25'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
@@ -1102,7 +1102,7 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-12-19'
+      checked_at: '2026-12-25'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: http://creativecommons.org/licenses/by-nc-nd/4.0/
@@ -1146,7 +1146,7 @@
     source_class: OPEN
     corroboration: GRADE Handbook（SRC-5510、オンライン版）でも価値観と選好は推奨の判断要素として示され、EtD の判断項目にも「価値観」が含まれる（EB-010、SRC-5512）。また G-I-N PUBLIC Toolkit（SRC-5535）では、患者・市民から情報を集める「相談」、ガイドライン作成グループの構成員として意思決定に加わる「参加」、患者・市民へ情報を伝える「情報提供」の3つが参画の戦略として示されている
     id_check:
-      checked_at: '2026-12-19'
+      checked_at: '2026-12-25'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: null
@@ -1190,7 +1190,7 @@
     source_class: UNKNOWN
     corroboration: null
     id_check:
-      checked_at: '2026-12-19'
+      checked_at: '2026-12-25'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -1231,7 +1231,7 @@
     source_class: OPEN
     corroboration: Gardner & Altman 1986（SRC-5518、根拠カード EB-015 の主出典）は、信頼区間を標本データと両立する値の範囲として提示し、区間の幅が精確さを表すことを示している。本カードは、その EB-015 が解釈の細部として範囲外に置いていた誤読の整理を担う。
     id_check:
-      checked_at: '2026-12-19'
+      checked_at: '2026-12-25'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: http://creativecommons.org/licenses/by/4.0
@@ -1275,7 +1275,7 @@
     source_class: RESTRICTED
     corroboration: NNTの定義と信頼区間の扱いは既存カード EB-016（Cook & Sackett 1995、裏づけ Altman 1998）で担われており、本カードは期間依存の具体例と「発症を遅らせる利益を数え落とす」限界を補う
     id_check:
-      checked_at: '2026-12-19'
+      checked_at: '2026-12-25'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://academic.oup.com/journals/pages/open_access/funder_policies/chorus/standard_publication_model
@@ -1319,7 +1319,7 @@
     source_class: RESTRICTED
     corroboration: 信頼区間が無限大を挟む形になることは既存カード EB-016（Altman 1998 の裏づけ）でも扱われており、本カードはそれを意思決定の場面での使用中止提案として位置づけ直す2025年の議論を補う
     id_check:
-      checked_at: '2026-12-19'
+      checked_at: '2026-12-25'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
@@ -1363,7 +1363,7 @@
     source_class: OPEN
     corroboration: 事前確率と尤度比の枠組みそのものは既存カード EB-017（McGee 2002）で担われており、本カードはその確率見積もりが実地では系統的に過大評価されるという2021年の実証を補う
     id_check:
-      checked_at: '2026-12-19'
+      checked_at: '2026-12-25'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: null
@@ -1407,7 +1407,7 @@
     source_class: RESTRICTED
     corroboration: 尤度比の定義と事前確率への掛け算は既存カード EB-017（McGee 2002）で担われており、本カードは連続量の結果を二分せず区間ごとの尤度比で扱うという2022年の方法論の整理を補う
     id_check:
-      checked_at: '2026-12-19'
+      checked_at: '2026-12-25'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
@@ -1451,7 +1451,7 @@
     source_class: OPEN
     corroboration: at risk数併記と不確かさ表示の要点自体は既存カード EB-018（Rich et al. 2010）で担われており、本カードは2019年の具体的な表示形式（拡張表＋信頼区間）の提案を補う
     id_check:
-      checked_at: '2026-12-19'
+      checked_at: '2026-12-25'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: null
@@ -1495,7 +1495,7 @@
     source_class: RESTRICTED
     corroboration: Liao JJZ, Liu GF, Wu W-C. Dynamic RMST curves for survival analysis in clinical trials. BMC Medical Research Methodology. 2020;20:218（DOI 10.1186/s12874-020-01098-5、PMID 32854619）でも、免疫療法試験では効果の遅れや曲線の交差で比例ハザード仮定が破れやすく、RMSTが推奨されてきたと述べられている
     id_check:
-      checked_at: '2026-12-19'
+      checked_at: '2026-12-25'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by-nc/4.0
@@ -1539,7 +1539,7 @@
     source_class: RESTRICTED
     corroboration: 背景の指針は ICH E9(R1) estimand に関する補遺（2019年最終版）で、本論文内で引用・解説されている。打ち切りの基本説明は既存カード EB-018 で担われており、本カードは中止の扱いが問いの定義の問題であるという観点を補う
     id_check:
-      checked_at: '2026-12-19'
+      checked_at: '2026-12-25'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://creativecommons.org/licenses/by/4.0
@@ -1583,7 +1583,7 @@
     source_class: RESTRICTED
     corroboration: 自然頻度と確率の比較も同じレビューで扱われており、その点は EB-038 で担う
     id_check:
-      checked_at: '2026-12-19'
+      checked_at: '2026-12-25'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: null
@@ -1627,7 +1627,7 @@
     source_class: RESTRICTED
     corroboration: Akl ら Cochrane レビュー 2011（SRC-9380）でも、自然頻度は確率より理解されやすい（標準化平均差0.69、95%信頼区間0.45〜0.93）とされ、方向性が裏づけられる
     id_check:
-      checked_at: '2026-12-19'
+      checked_at: '2026-12-25'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: null
@@ -1671,7 +1671,7 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-12-19'
+      checked_at: '2026-12-25'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: http://www.bmj.com/company/legal-information/terms-conditions/legal-information/tdm-licencepolicy
@@ -1715,7 +1715,7 @@
     source_class: RESTRICTED
     corroboration: 生存曲線そのものの読み方（at risk 数の併記、打ち切りの扱い）は既存カード EB-018 で担われており、本カードはハザード比という要約指標の読み方に限定する
     id_check:
-      checked_at: '2026-12-19'
+      checked_at: '2026-12-25'
       doi_resolved: true
       pmid_matched: null
       license_from_crossref: null
@@ -1759,7 +1759,7 @@
     source_class: RESTRICTED
     corroboration: 尤度比の定義、事前オッズへの掛け算による検査後確率の求め方、尤度比2・5・10での確率変化の近似は既存カード EB-017（McGee 2002）で担われており、本カードは感度・特異度からの陽性・陰性尤度比の算出式と、10超・0.1未満という強さの目安に限定して補う。確率見積もりの過大評価は EB-032、連続量の区間尤度比は EB-033 の範囲である
     id_check:
-      checked_at: '2026-12-19'
+      checked_at: '2026-12-25'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: http://www.bmj.com/company/legal-information/terms-conditions/legal-information/tdm-licencepolicy
@@ -1803,7 +1803,7 @@
     source_class: RESTRICTED
     corroboration: '観察研究側は Stampfer MJ, Colditz GA, et al. Postmenopausal estrogen therapy and cardiovascular disease: ten-year follow-up from the Nurses'' Health Study. N Engl J Med. 1991;325(11):756-762（SRC-9385、相対リスク0.56、95%信頼区間0.40〜0.80）で裏づけられる'
     id_check:
-      checked_at: '2026-12-19'
+      checked_at: '2026-12-25'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: null
@@ -1850,7 +1850,7 @@
     source_class: RESTRICTED
     corroboration: '1989年の予備報告 Cardiac Arrhythmia Suppression Trial Investigators. Preliminary report: effect of encainide and flecainide on mortality in a randomized trial of arrhythmia suppression after myocardial infarction. N Engl J Med. 1989;321(6):406-412（SRC-9386、総死亡の相対リスク2.5、95%信頼区間1.6〜4.5）でも同じ方向が裏づけられる'
     id_check:
-      checked_at: '2026-12-19'
+      checked_at: '2026-12-25'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: null
@@ -1897,7 +1897,7 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-12-19'
+      checked_at: '2026-12-25'
       doi_resolved: true
       pmid_matched: null
       license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
@@ -1944,7 +1944,7 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-12-19'
+      checked_at: '2026-12-25'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: http://www.bmj.com/company/legal-information/terms-conditions/legal-information/tdm-licencepolicy
@@ -1988,7 +1988,7 @@
     source_class: OPEN
     corroboration: CONSORT 2025 声明本体は Hopewell S et al. BMJ. 2025;389:e081123（DOI 10.1136/bmj-2024-081123、PMID 40228833、PMC11995449、CC BY 4.0）で、本カードは説明文書（e081124）を主出典とした
     id_check:
-      checked_at: '2026-12-19'
+      checked_at: '2026-12-25'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: http://creativecommons.org/licenses/by/4.0/
@@ -2032,7 +2032,7 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-12-19'
+      checked_at: '2026-12-25'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: null
@@ -2076,7 +2076,7 @@
     source_class: RESTRICTED
     corroboration: 'MCID という概念そのものは Jaeschke R, Singer J, Guyatt GH. Measurement of health status: ascertaining the minimal clinically important difference. Controlled Clinical Trials. 1989;10(4):407-415（SRC-9412、DOI: 10.1016/0197-2456(89)90005-6、PMID: 2691207）で提示された'
     id_check:
-      checked_at: '2026-12-19'
+      checked_at: '2026-12-25'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
@@ -2120,7 +2120,7 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-12-19'
+      checked_at: '2026-12-25'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: null
@@ -2164,7 +2164,7 @@
     source_class: RESTRICTED
     corroboration: ファンネルプロットによる非対称の見方そのものは既存カード EB-021（Sterne ら BMJ 2011）で担われており、本カードは、登録記録と公表論文の突き合わせで選択的な公表を実測した実例に限定する点で EB-021 と異なる
     id_check:
-      checked_at: '2026-12-19'
+      checked_at: '2026-12-25'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: null
@@ -2208,7 +2208,7 @@
     source_class: RESTRICTED
     corroboration: 'I² のもとになる統計量の考え方は Higgins JPT, Thompson SG. Quantifying heterogeneity in a meta-analysis. Statistics in Medicine. 2002;21(11):1539-1558（SRC-9416、DOI: 10.1002/sim.1186、PMID: 12111919）でも裏づけられる'
     id_check:
-      checked_at: '2026-12-19'
+      checked_at: '2026-12-25'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: http://www.bmj.com/company/legal-information/terms-conditions/legal-information/tdm-licencepolicy
@@ -2252,7 +2252,7 @@
     source_class: RESTRICTED
     corroboration: 'スコーピングレビューとシステマティックレビューの使い分け（疑問の立て方、バイアスリスク評価と結果の統合を行うかどうか）は Munn Z, Peters MDJ, Stern C, Tufanaru C, McArthur A, Aromataris E. Systematic review or scoping review? Guidance for authors when choosing between a systematic or scoping review approach. BMC Medical Research Methodology. 2018;18:143（SRC-9418、DOI: 10.1186/s12874-018-0611-x、PMID: 30453902、PMCID: PMC6245623）でも裏づけられる。システマティックレビューの報告そのものは既存カード EB-004・EB-005（PRISMA 2020 と PRISMA-S）で担われており、本カードはスコーピングレビューとの違いに限定する'
     id_check:
-      checked_at: '2026-12-19'
+      checked_at: '2026-12-25'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: null
@@ -2299,7 +2299,7 @@
     source_class: OPEN
     corroboration: 'SPIRIT 2025 は Chan AW, Boutron I, Hopewell S, et al. SPIRIT 2025 statement: updated guideline for protocols of randomised trials. BMJ. 2025;389:e081477（SRC-9422、DOI: 10.1136/bmj-2024-081477、CC BY 4.0）で34項目、STROBE は von Elm E, Altman DG, Egger M, et al. The Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) statement. BMJ. 2007;335(7624):806-808（SRC-9420、DOI: 10.1136/bmj.39335.541782.AD、PMID: 17947786、PMCID: PMC2034723）で22項目、STARD 2015 は Bossuyt PM, Reitsma JB, Bruns DE, et al. STARD 2015: an updated list of essential items for reporting diagnostic accuracy studies. BMJ. 2015;351:h5527（SRC-5522、DOI: 10.1136/bmj.h5527、PMID: 26511519、PMCID: PMC4623764）で30項目と裏づけられる。報告ガイドラインの集約先は EQUATOR Network（https://www.equator-network.org/）である'
     id_check:
-      checked_at: '2026-12-19'
+      checked_at: '2026-12-25'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: http://creativecommons.org/licenses/by/4.0/
@@ -2343,7 +2343,7 @@
     source_class: RESTRICTED
     corroboration: 日本の仕組みは臨床研究法（平成29年法律第16号、SRC-9424、GOV_JP、legal_basis C）で裏づけられる。同法第2条が臨床研究と特定臨床研究を定義し、第5条が特定臨床研究の実施計画の厚生労働大臣への提出を定める。jRCT は厚生労働省が整備する公開システムで、公式サイト（https://jrct.niph.go.jp/、SRC-9425、GOV_JP）から登録と検索が行われる
     id_check:
-      checked_at: '2026-12-19'
+      checked_at: '2026-12-25'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -2384,7 +2384,7 @@
     source_class: RESTRICTED
     corroboration: null
     id_check:
-      checked_at: '2026-12-19'
+      checked_at: '2026-12-25'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: null
@@ -2428,7 +2428,7 @@
     source_class: GOV_JP
     corroboration: 臨床研究法（平成29年法律第16号、SRC-9424、GOV_JP、legal_basis C）の第2条（臨床研究・特定臨床研究の定義）と第5条（実施計画の提出）が、法律側の枠組みを裏づける。条番号は e-Gov 法令検索の現行条文で確認した
     id_check:
-      checked_at: '2026-12-19'
+      checked_at: '2026-12-25'
       doi_resolved: false
       pmid_matched: null
       license_from_crossref: null
@@ -2469,7 +2469,7 @@
     source_class: RESTRICTED
     corroboration: '開発開始の公式発表は AGREE Enterprise 公式サイト「AGREE III: A New Era for Guideline Appraisal」（2025-09-08、https://www.agreetrust.org/2025/09/agree-iii-a-new-era-for-guideline-appraisal/ ）でも確認できる。AGREE II自体の構成と使い方は既存カード EB-023（AGREE II手引き2017年12月更新版）で担われており、本カードは後継道具の開発開始という2025年の動向を補う'
     id_check:
-      checked_at: '2026-12-19'
+      checked_at: '2026-12-25'
       doi_resolved: true
       pmid_matched: true
       license_from_crossref: https://www.elsevier.com/tdm/userlicense/1.0/
@@ -2489,5 +2489,93 @@
     by: claude-code
     change: 取り込み：raw/EB057_ingest.md から（新形式。legal_basis・source_class は原本の値）
   - date: '2026-12-19'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
+- id: EB-058
+  domain: EB
+  subdomain: EBMの基礎
+  assertion:
+    plain_statement_ja: 確率の「差」の示し方が受け止め方に及ぼす影響を統合した2025年の系統的レビュー（Making Numbers Meaningful、差の課題の知覚・意図編）では、101件の研究から205件の知見が集められ、相対的な差は絶対的な差よりも効果の感じ方（知覚・実感）を強く動かすという強い証拠と、行動意図も相対的な差によってより強く動くという中等度から強度の証拠が示された。
+    condition:
+      region: 国際
+      対象: 医療者・研究者
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9452
+    source: 'Benda NC, Zikmund-Fisher BJ, Sharma MM, Johnson SB, Demetres M, Delgado D, Ancker JS. How Difference Tasks Are Affected by Probability Format, Part 2: A Making Numbers Meaningful Systematic Review. MDM Policy Pract. 2025;10(1)'
+    doi: 10.1177/23814683241310242
+    pmid: '40094048'
+    pmcid: PMC11907595
+    url: https://doi.org/10.1177/23814683241310242
+    source_license: CC BY-NC 4.0
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: null
+    id_check:
+      checked_at: '2026-12-25'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by-nc/4.0/
+      notes: null
+  uncertainty: 数値（研究101件・知見205件）と証拠の強さは PubMed 収載の抄録で確認した範囲に限る。信頼（trust）に関する知見はいずれも証拠不十分とされており、本カードには含めていない。ライセンスは PMC11907595 の表示（CC BY-NC 4.0）で確認した。 登録時（2026-12-25）に、識別子とライセンスを Crossref・PubMed で、主張の内容と数値を PubMed の抄録で照合した。Crossref の license でも CC BY-NC 4.0 を確認した。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-25'
+    verifier: null
+    verified_at: null
+    status: verified_sources
+    superseded_by: null
+  history:
+  - date: '2026-12-25'
+    by: claude-code
+    change: 取り込み：raw/ME031_EB029_ingest.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-25'
+    by: claude-code
+    change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
+- id: EB-059
+  domain: EB
+  subdomain: EBMの基礎
+  assertion:
+    plain_statement_ja: 同じ系統的レビュー（Making Numbers Meaningful、差の課題の認知編、2025年）では、35件の研究から53件の知見が集められ、差の計算は、パーセントや「○人に1人」の表し方よりも、「○○人あたり○人」のような10の累乗あたりの割合の方がしやすいという強い証拠と、数字に図を添えると差の計算がしやすくなるという証拠が示された。一方で、差の識別・想起・分類など他の多くの比較については、証拠は弱いか不十分だった。
+    condition:
+      region: 国際
+      対象: 医療者・研究者
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9453
+    source: 'Benda NC, Zikmund-Fisher BJ, Sharma MM, Johnson SB, Demetres M, Delgado D, Ancker JS. How Difference Tasks Are Affected by Probability Format, Part 1: A Making Numbers Meaningful Systematic Review. MDM Policy Pract. 2025;10(1)'
+    doi: 10.1177/23814683241294077
+    pmid: '39995776'
+    pmcid: PMC11848882
+    url: https://doi.org/10.1177/23814683241294077
+    source_license: CC BY-NC 4.0
+    legal_basis: B
+    source_class: RESTRICTED
+    corroboration: null
+    id_check:
+      checked_at: '2026-12-25'
+      doi_resolved: true
+      pmid_matched: true
+      license_from_crossref: https://creativecommons.org/licenses/by-nc/4.0/
+      notes: null
+  uncertainty: 数値（研究35件・知見53件）と証拠の強さは PubMed 収載の抄録で確認した範囲に限る。ライセンスは PMC11848882 の表示（CC BY-NC 4.0）で確認した。 登録時（2026-12-25）に、識別子とライセンスを Crossref・PubMed で、主張の内容と数値を PubMed の抄録で照合した。Crossref の license でも CC BY-NC 4.0 を確認した。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-25'
+    verifier: null
+    verified_at: null
+    status: verified_sources
+    superseded_by: null
+  history:
+  - date: '2026-12-25'
+    by: claude-code
+    change: 取り込み：raw/ME031_EB029_ingest.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-25'
     by: claude-code
     change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）

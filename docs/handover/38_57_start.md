@@ -209,3 +209,4 @@
 - 2026-12-19：ME7・EB3 の独立検証を反映（巻号・頁、PMCID、薬剤の注記）。EB-057（AGREE III、EB_020 補強、SRC-9008）を登録し、verified_sources に昇格。
 - 2026-12-20：ME-147 の修正版（9大学＋1大学に分割、最終まとめ本文の URL）を登録（SRC-9324、GOV_JP、識別子なしのため draft）。ME 第7弾の保留は解消。
 - 2026-12-20：アンプロ特集の ME-163・165〜169 を登録し、6枚とも verified_sources に昇格（SRC-9440・9443〜9446）。ME-164 は ME-149 と重複するため保留（proposals/ME_unpro_holds_20261220.md）。SRC-9442 は欠番（既存 SRC-9326）。SRC-9446 は CC BY-NC-ND のため RESTRICTED。
+- 2026-12-25：ME_031・EB_029 の補強カード ME-171〜173・EB-058〜059 を登録し、5枚とも verified_sources に昇格（SRC-9449〜9453）。ME-170・SRC-9447〜9448 は欠番。
