@@ -1,6 +1,6 @@
 # FG 真菌、寄生虫、その他の病原体による感染症 の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-25
+[← 一覧に戻る](README.md)　更新：2026-12-26
 
 全 22 件のうち、監修済み 0 件。
 
@@ -142,7 +142,7 @@
 
 - 条件：region: 日本／対象: 一般
 - 不確実性：治療薬の国内状況（IASR 特集で確認）：国内で承認されている経口抗マラリア薬は、リアメット（アルテメテル／ルメファントリン配合錠、2016年12月承認）、マラロン（アトバコン／プログアニル配合錠）、メファキン（メフロキン）、プリマキン（2016年3月承認）の4剤である。クロロキン、注射用キニーネ、アルテスネートは国内未承認で、熱帯病治療薬研究班が輸入・保管し、研究班の参加施設を通じて供給される体制にある。経口キニーネは古くから承認薬として存在した。
-- 出典：国立健康危機管理研究機構（JIHS）. わが国における輸入感染症としてのマラリア：2007～2025年. 病原微生物検出情報（IASR） Vol.47（2026）.　[リンク](https://id-info.jihs.go.jp/surveillance/iasr/pathogens/vol47/558/558r02.html)（区分 GOV_JP）
+- 出典：国立健康危機管理研究機構（JIHS）. わが国における輸入感染症としてのマラリア：2007～2025年. 病原微生物検出情報（IASR） Vol.47（2026）.　[リンク](https://id-info.jihs.go.jp/surveillance/iasr/pathogens/vol47/558/558r02.html)（区分 RESTRICTED）
 - 出題基準：医学各論 Ⅻ-4-A-⑤（マラリア、a）　コアカリ：PS-01-03-13 (id: JkxnuLw)；PS-01-03-17 (id: JkxnuMA)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20FG-011&card_id=FG-011&version=2ce093453f)　（版 `2ce093453f`）
 
@@ -200,7 +200,7 @@
 
 - 条件：region: 日本／対象: 一般
 - 不確実性：出典ページは2014年改訂で「更新作業中」の注記があり、ページの URL を特定できなかったため url は null とした。発生件数の新しい推計は既存カード（GD-084）の範囲である。幼虫に有効な駆虫薬は開発されておらず、アニサキス症への駆虫薬の国内承認・保険適用はない。
-- 出典：国立健康危機管理研究機構（JIHS）感染症情報提供サイト「アニサキス症（詳細版）」（2014年5月改訂）（区分 GOV_JP）
+- 出典：国立健康危機管理研究機構（JIHS）感染症情報提供サイト「アニサキス症（詳細版）」（2014年5月改訂）（区分 RESTRICTED）
 - 出題基準：医学各論 Ⅻ-4-A-⑥（アニサキス症、a）　コアカリ：PS-01-03-13 (id: JkxnuLw)；PS-03-03-01 (id: JkxnuUg)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20FG-015&card_id=FG-015&version=8dd9986fc8)　（版 `8dd9986fc8`）
 
@@ -280,7 +280,7 @@
 
 - 条件：region: 日本／対象: 一般
 - 不確実性：特集ページの URL を特定できなかったため url は null とした。肝病変の基本像は既存カード（LV-072・073）の範囲に寄せ、本カードは生活史・届出・治療原則に限った。アルベンダゾールは包虫症への適応で国内承認・保険適用がある。
-- 出典：国立感染症研究所. IASR 2019年特集：エキノコックス症.（区分 GOV_JP）
+- 出典：国立感染症研究所. IASR 2019年特集：エキノコックス症.（区分 RESTRICTED）
 - 出題基準：医学各論 Ⅻ-4-A-⑮（エキノコックス症、c）　コアカリ：PS-01-03-13 (id: JkxnuLw)；PS-01-03-16 (id: JkxnuL8)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20FG-020&card_id=FG-020&version=70f258a72b)　（版 `70f258a72b`）
 
@@ -296,7 +296,7 @@
 
 - 条件：region: 日本／対象: 一般
 - 不確実性：集団発生の数値は IASR 特集に基づく。オーシストの塩素耐性への対策（ろ過・紫外線・オゾン処理など浄水技術の詳細）は水道行政の資料の範囲であり、本カードでは水系集団感染の側面に限った。特効薬はなく、薬剤名は本カードでは扱わない。
-- 出典：国立感染症研究所. IASR Vol.22, 2001（クリプトスポリジウム症・ジアルジア症の特集記事）.　[リンク](https://idsc.niid.go.jp/iasr/22/257/tpc257.html)（区分 GOV_JP）
+- 出典：国立感染症研究所. IASR Vol.22, 2001（クリプトスポリジウム症・ジアルジア症の特集記事）.　[リンク](https://idsc.niid.go.jp/iasr/22/257/tpc257.html)（区分 RESTRICTED）
 - 出題基準：医学各論 Ⅻ-4-A-⑯（クリプトスポリジウム症、c）　コアカリ：PS-01-03-13 (id: JkxnuLw)；PS-03-03-01 (id: JkxnuUg)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20FG-021&card_id=FG-021&version=2b226c0775)　（版 `2b226c0775`）
 

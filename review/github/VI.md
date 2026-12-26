@@ -1,8 +1,8 @@
 # VI ウイルス感染症（急性・小児・全身性） の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-25
+[← 一覧に戻る](README.md)　更新：2026-12-26
 
-全 33 件のうち、監修済み 0 件。
+全 34 件のうち、監修済み 0 件。
 
 ## インフルエンザ
 
@@ -130,11 +130,21 @@
 
 - 条件：region: 日本／対象: 小児・成人
 - 不確実性：2025年の265例は暫定値であり、確定値では変わりうる。数値は原資料（2026年第一版、2026年3月19日時点の記載）を実際に開いて再確認した。2026年に入ってからも報告は増えており、最新の届出数は本カードの範囲外である。
-- 出典：国立感染症研究所（国立健康危機管理研究機構）. 麻しんの発生に関するリスクアセスメント（2026年第一版）. 2026.　[リンク](https://id-info.jihs.go.jp/risk-assessment/measles/measles_ra_2026_1.pdf)（区分 GOV_JP）
+- 出典：国立感染症研究所（国立健康危機管理研究機構）. 麻しんの発生に関するリスクアセスメント（2026年第一版）. 2026.　[リンク](https://id-info.jihs.go.jp/risk-assessment/measles/measles_ra_2026_1.pdf)（区分 RESTRICTED）
 - 出題基準：医学各論 Ⅻ-1-A-④（麻疹、a）　コアカリ：PS-03-03-16 (id: JkxnuVc)；TBL-01-00-610 (id: JlvnmZI)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VI-011&card_id=VI-011&version=b25d083cca)　（版 `b25d083cca`）
 
-**[ここまでの 3 件（VI-009〜VI-011）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20VI-009%E3%80%9CVI-011&cards=VI-009%2034c53d166e%0AVI-010%20bf1d84cedd%0AVI-011%20b25d083cca)**
+### VI-034　下書き（出典の照合前）
+
+> 麻疹では、皮膚の発疹に先だって、口の中に特徴的な所見が現れる。頬の内側の粘膜のうち奥歯に面した部分に、直径1mmほどの白い小さな点ができ、周囲の粘膜は赤みを帯びる。この所見がコプリック斑である。現れるのは発疹の1～2日前で、発疹が出てから2日を過ぎる頃までには消えてしまう。麻疹に特有の所見として診断の手がかりになるが、感染症法の届出に必要な臨床症状（麻しんに特徴的な発疹、発熱、咳嗽・鼻汁・結膜充血などのカタル症状）には含まれていない。
+
+- 条件：region: 日本／対象: 小児・成人
+- 不確実性：初版の主張文は原典の文章をほぼそのまま写している疑いを登録側から指摘され、登録が見送られたため、2026-12-26に事実表（項目ごとの複数出典照合）から主張文を書き直した。主出典（国立健康危機管理研究機構）の source_class は、本人の決定（2026-12-26、選択肢B）により、利用規約を確かめるまで RESTRICTED とした。数値と方向性だけを自作の文で使う扱いであり、利用規約の確認結果によっては登録時に区分の見直しが要る。事実表のうち「大きさ（約1mm）」と「消失時期（発疹後2日を過ぎる頃まで）」は、数値・時期を明記する出典が国内公的資料に限られ、その一部は主出典と同系統の記述である（CDC・WHOは大きさを tiny／punctate と定性的に述べるにとどまる）。コプリック斑がみられる頻度（割合）は照合した出典に一定の記載がなく、主張に入れていない。 登録時（2026-12-26）に、主張文と元の解説文の一致が短い語句（最長8字）にとどまることを確かめた。届出に必要な臨床症状の3項目は、自治体が掲載する厚生労働省の届出基準で照合した。厚生労働省の届出基準（SRC-9455）は裏づけとして登録した。
+- 出典：国立健康危機管理研究機構 感染症情報提供サイト. 麻しん（詳細版）. 2024年8月23日改訂.　[リンク](https://id-info.jihs.go.jp/infectious-diseases/measles/detail/index.html)（区分 RESTRICTED）
+- 出題基準：医学各論 Ⅻ-1-A-④（麻疹、a）　コアカリ：PS-03-03-16 (id: JkxnuVc)；TBL-01-00-610 (id: JlvnmZI)
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VI-034&card_id=VI-034&version=1d666a78ec)　（版 `1d666a78ec`）
+
+**[ここまでの 4 件（VI-009〜VI-034）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20VI-009%E3%80%9CVI-034&cards=VI-009%2034c53d166e%0AVI-010%20bf1d84cedd%0AVI-011%20b25d083cca%0AVI-034%201d666a78ec)**
 
 ---
 
@@ -156,7 +166,7 @@
 
 - 条件：region: 日本／対象: 成人
 - 不確実性：数値は原資料を実際に開いて再確認した。成人男性を対象とした追加的対策（第5期定期接種、2019〜2025年度）の実施結果と接種率は未確認で、主張に入れていない。
-- 出典：国立感染症研究所. 風疹・先天性風疹症候群 2025年2月現在. 病原微生物検出情報（IASR）. 2025;46:73-75.　[リンク](https://idsc.nih.go.jp/surveillance/iasr/IASR/Vol46/542/542t.html)（区分 GOV_JP）
+- 出典：国立感染症研究所. 風疹・先天性風疹症候群 2025年2月現在. 病原微生物検出情報（IASR）. 2025;46:73-75.　[リンク](https://idsc.nih.go.jp/surveillance/iasr/IASR/Vol46/542/542t.html)（区分 RESTRICTED）
 - 出題基準：医学各論 Ⅻ-1-A-⑤（風疹、a）　コアカリ：PS-03-03-16 (id: JkxnuVc)；TBL-01-00-611 (id: JlvnmZM)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VI-013&card_id=VI-013&version=cc31a447a9)　（版 `cc31a447a9`）
 

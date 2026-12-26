@@ -59,9 +59,9 @@
     pmid: null
     pmcid: null
     url: https://id-info.jihs.go.jp/surveillance/iasr/pathogens/vol46/547/547t.html
-    source_license: 政府機関の公開情報
+    source_license: JIHS（旧・国立感染症研究所を含む）の資料。感染症情報提供サイトの全ページに「Copyright © Japan Institute for Health Security All Rights Reserved.」の表示があり、2026-12-26 三原の決定により RESTRICTED（同日 登録側が表示を確認）
     legal_basis: B
-    source_class: GOV_JP
+    source_class: RESTRICTED
     corroboration: null
     id_check:
       checked_at: '2026-12-18'
@@ -83,6 +83,9 @@
   - date: '2026-10-29'
     by: claude-code
     change: 取り込み：raw/35_if_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-26'
+    by: claude-code
+    change: 主出典の区分を GOV_JP から RESTRICTED に変更（JIHS 資料の著作権表示、2026-12-26 三原の決定）。主張文は変更なし
 - id: BA-003
   domain: BA
   subdomain: 連鎖球菌感染症
@@ -493,9 +496,9 @@
     pmid: null
     pmcid: null
     url: https://id-info.jihs.go.jp/surveillance/iasr/pathogens/vol47/559/559t.html
-    source_license: 政府機関の公開ページ
+    source_license: JIHS（旧・国立感染症研究所を含む）の資料。感染症情報提供サイトの全ページに「Copyright © Japan Institute for Health Security All Rights Reserved.」の表示があり、2026-12-26 三原の決定により RESTRICTED（同日 登録側が表示を確認）
     legal_basis: B
-    source_class: GOV_JP
+    source_class: RESTRICTED
     corroboration: null
     id_check:
       checked_at: '2026-12-18'
@@ -517,6 +520,9 @@
   - date: '2026-10-29'
     by: claude-code
     change: 取り込み：raw/35_if_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-26'
+    by: claude-code
+    change: 主出典の区分を GOV_JP から RESTRICTED に変更（JIHS 資料の著作権表示、2026-12-26 三原の決定）。主張文は変更なし
 - id: BA-013
   domain: BA
   subdomain: リステリア感染症
@@ -578,9 +584,9 @@
     pmid: null
     pmcid: null
     url: https://id-info.jihs.go.jp/infectious-diseases/listeriosis/index.html
-    source_license: 政府機関の公開ページ
+    source_license: JIHS（旧・国立感染症研究所を含む）の資料。感染症情報提供サイトの全ページに「Copyright © Japan Institute for Health Security All Rights Reserved.」の表示があり、2026-12-26 三原の決定により RESTRICTED（同日 登録側が表示を確認）
     legal_basis: B
-    source_class: GOV_JP
+    source_class: RESTRICTED
     corroboration: null
     id_check:
       checked_at: '2026-12-18'
@@ -602,6 +608,9 @@
   - date: '2026-10-29'
     by: claude-code
     change: 取り込み：raw/35_if_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-26'
+    by: claude-code
+    change: 主出典の区分を GOV_JP から RESTRICTED に変更（JIHS 資料の著作権表示、2026-12-26 三原の決定）。主張文は変更なし
 - id: BA-015
   domain: BA
   subdomain: モラクセラ・カタラリス感染症
@@ -798,9 +807,9 @@
     pmid: null
     pmcid: null
     url: https://id-info.jihs.go.jp/surveillance/idwr/featured/2025/22/index.html
-    source_license: 政府機関の公開ページ
+    source_license: JIHS（旧・国立感染症研究所を含む）の資料。感染症情報提供サイトの全ページに「Copyright © Japan Institute for Health Security All Rights Reserved.」の表示があり、2026-12-26 三原の決定により RESTRICTED（同日 登録側が表示を確認）
     legal_basis: B
-    source_class: GOV_JP
+    source_class: RESTRICTED
     corroboration: null
     id_check:
       checked_at: '2026-12-18'
@@ -822,6 +831,9 @@
   - date: '2026-10-29'
     by: claude-code
     change: 取り込み：raw/35_if_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-26'
+    by: claude-code
+    change: 主出典の区分を GOV_JP から RESTRICTED に変更（JIHS 資料の著作権表示、2026-12-26 三原の決定）。主張文は変更なし
 - id: BA-020
   domain: BA
   subdomain: 大腸菌感染症
@@ -1103,9 +1115,9 @@
     pmid: null
     pmcid: null
     url: https://id-info.jihs.go.jp/infectious-diseases/vibrio-parahaemolyticus-enteritis/index.html
-    source_license: 政府機関の公開ページ
+    source_license: JIHS（旧・国立感染症研究所を含む）の資料。感染症情報提供サイトの全ページに「Copyright © Japan Institute for Health Security All Rights Reserved.」の表示があり、2026-12-26 三原の決定により RESTRICTED（同日 登録側が表示を確認）
     legal_basis: B
-    source_class: GOV_JP
+    source_class: RESTRICTED
     corroboration: null
     id_check:
       checked_at: '2026-12-18'
@@ -1127,6 +1139,9 @@
   - date: '2026-10-29'
     by: claude-code
     change: 取り込み：raw/35_if_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-26'
+    by: claude-code
+    change: 主出典の区分を GOV_JP から RESTRICTED に変更（JIHS 資料の著作権表示、2026-12-26 三原の決定）。主張文は変更なし
 - id: BA-027
   domain: BA
   subdomain: レジオネラ症
@@ -1188,9 +1203,9 @@
     pmid: null
     pmcid: null
     url: https://id-info.jihs.go.jp/surveillance/iasr/pathogens/vol45/533/533t.html
-    source_license: 政府標準利用規約
+    source_license: JIHS（旧・国立感染症研究所を含む）の資料。感染症情報提供サイトの全ページに「Copyright © Japan Institute for Health Security All Rights Reserved.」の表示があり、2026-12-26 三原の決定により RESTRICTED（同日 登録側が表示を確認）
     legal_basis: B
-    source_class: GOV_JP
+    source_class: RESTRICTED
     corroboration: null
     id_check:
       checked_at: '2026-12-18'
@@ -1212,6 +1227,9 @@
   - date: '2026-10-29'
     by: claude-code
     change: 取り込み：raw/35_if_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-26'
+    by: claude-code
+    change: 主出典の区分を GOV_JP から RESTRICTED に変更（JIHS 資料の著作権表示、2026-12-26 三原の決定）。主張文は変更なし
 - id: BA-029
   domain: BA
   subdomain: 緑膿菌感染症
@@ -1455,9 +1473,9 @@
     pmid: null
     pmcid: null
     url: https://id-info.jihs.go.jp/surveillance/idss/target-diseases/syphilis/index.html
-    source_license: 政府標準利用規約
+    source_license: JIHS（旧・国立感染症研究所を含む）の資料。感染症情報提供サイトの全ページに「Copyright © Japan Institute for Health Security All Rights Reserved.」の表示があり、2026-12-26 三原の決定により RESTRICTED（同日 登録側が表示を確認）
     legal_basis: B
-    source_class: GOV_JP
+    source_class: RESTRICTED
     corroboration: null
     id_check:
       checked_at: '2026-12-18'
@@ -1479,6 +1497,9 @@
   - date: '2026-10-29'
     by: claude-code
     change: 取り込み：raw/35_if_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-26'
+    by: claude-code
+    change: 主出典の区分を GOV_JP から RESTRICTED に変更（JIHS 資料の著作権表示、2026-12-26 三原の決定）。主張文は変更なし
 - id: BA-035
   domain: BA
   subdomain: ヘモフィルス感染症
@@ -1710,9 +1731,9 @@
     pmid: null
     pmcid: null
     url: https://id-info.jihs.go.jp/infectious-diseases/tetanus/detail/index.html
-    source_license: 政府標準利用規約
+    source_license: JIHS（旧・国立感染症研究所を含む）の資料。感染症情報提供サイトの全ページに「Copyright © Japan Institute for Health Security All Rights Reserved.」の表示があり、2026-12-26 三原の決定により RESTRICTED（同日 登録側が表示を確認）
     legal_basis: B
-    source_class: GOV_JP
+    source_class: RESTRICTED
     corroboration: null
     id_check:
       checked_at: '2026-12-18'
@@ -1734,6 +1755,9 @@
   - date: '2026-10-29'
     by: claude-code
     change: 取り込み：raw/35_if_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-26'
+    by: claude-code
+    change: 主出典の区分を GOV_JP から RESTRICTED に変更（JIHS 資料の著作権表示、2026-12-26 三原の決定）。主張文は変更なし
 - id: BA-041
   domain: BA
   subdomain: ボツリヌス症
@@ -1798,9 +1822,9 @@
     pmid: null
     pmcid: null
     url: https://id-info.jihs.go.jp/infectious-diseases/botulism/detail/index.html
-    source_license: 政府標準利用規約
+    source_license: JIHS（旧・国立感染症研究所を含む）の資料。感染症情報提供サイトの全ページに「Copyright © Japan Institute for Health Security All Rights Reserved.」の表示があり、2026-12-26 三原の決定により RESTRICTED（同日 登録側が表示を確認）
     legal_basis: B
-    source_class: GOV_JP
+    source_class: RESTRICTED
     corroboration: null
     id_check:
       checked_at: '2026-12-18'
@@ -1822,6 +1846,9 @@
   - date: '2026-10-29'
     by: claude-code
     change: 取り込み：raw/35_if_c.md から（新形式。legal_basis・source_class は原本の値）
+  - date: '2026-12-26'
+    by: claude-code
+    change: 主出典の区分を GOV_JP から RESTRICTED に変更（JIHS 資料の著作権表示、2026-12-26 三原の決定）。主張文は変更なし
 - id: BA-043
   domain: BA
   subdomain: 放線菌症

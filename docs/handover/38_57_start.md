@@ -211,3 +211,4 @@
 - 2026-12-20：アンプロ特集の ME-163・165〜169 を登録し、6枚とも verified_sources に昇格（SRC-9440・9443〜9446）。ME-164 は ME-149 と重複するため保留（proposals/ME_unpro_holds_20261220.md）。SRC-9442 は欠番（既存 SRC-9326）。SRC-9446 は CC BY-NC-ND のため RESTRICTED。
 - 2026-12-25：ME_031・EB_029 の補強カード ME-171〜173・EB-058〜059 を登録し、5枚とも verified_sources に昇格（SRC-9449〜9453）。ME-170・SRC-9447〜9448 は欠番。
 - 2026-12-26：VI-034（コプリック斑、MEAS_001 v3 補強）は主張文に原典の文言の写しの疑いがあり、§1-6 により受け入れを止めた（proposals/VI034_copy_suspect_20261226.md）。JIHS 資料の区分（GOV_JP か RESTRICTED か）を三原に確認。
+- 2026-12-26：VI-034（rev2）を登録（SRC-9454 JIHS RESTRICTED、SRC-9455 厚労省届出基準 GOV_JP）。JIHS 資料の区分を CLAUDE.md §2-2 に追記（三原の決定 B と著作権表示の規則）。既存の JIHS 出典19件と主出典カード19枚を RESTRICTED に変更。主張文の写し点検で OR-036・MY-006・FG-015・BA-042 に書き直しを提案（proposals/JIHS_reclassify_20261226.md）。

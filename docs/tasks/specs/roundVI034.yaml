@@ -1,0 +1,12 @@
+# VI-034 rev2
+round: VI034
+name: コプリック斑 補強カード
+id_start:
+  "VI": 34
+src_range:
+- 9454
+- 9455
+target_cards:
+- 1
+- 1
+targets: []

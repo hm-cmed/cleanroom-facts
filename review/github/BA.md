@@ -1,6 +1,6 @@
 # BA 細菌による感染症（抗酸菌を除く） の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-25
+[← 一覧に戻る](README.md)　更新：2026-12-26
 
 全 52 件のうち、監修済み 0 件。
 
@@ -22,7 +22,7 @@
 
 - 条件：region: 日本／対象: 一般
 - 不確実性：2024年の届出総数には厚生労働省ページの速報値（1,888件）もあり、集計時点の違いで本出典の集計と一致しない。本カードの数値はすべて本出典（IASR特集）の集計に基づく。
-- 出典：国立健康危機管理研究機構（JIHS）. IASR Vol.46（2025）特集 劇症型溶血性レンサ球菌感染症 2015年〜2025年6月.　[リンク](https://id-info.jihs.go.jp/surveillance/iasr/pathogens/vol46/547/547t.html)（区分 GOV_JP）
+- 出典：国立健康危機管理研究機構（JIHS）. IASR Vol.46（2025）特集 劇症型溶血性レンサ球菌感染症 2015年〜2025年6月.　[リンク](https://id-info.jihs.go.jp/surveillance/iasr/pathogens/vol46/547/547t.html)（区分 RESTRICTED）
 - 出題基準：医学各論 Ⅻ-2-B-①（連鎖球菌感染症、a）　コアカリ：PS-01-03-04 (id: JkxnuLI)；PS-03-03-01 (id: JkxnuUg)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BA-002&card_id=BA-002&version=53f8fce3fe)　（版 `53f8fce3fe`）
 
@@ -162,7 +162,7 @@
 
 - 条件：region: 日本／対象: 一般
 - 不確実性：曝露後予防に用いる抗菌薬（リファンピシン、シプロフロキサシン、セフトリアキソン等）は国内承認薬であるが、曝露後予防を目的とした場合の保険適用の範囲は未確認である。4価ワクチンの保険給付は補体阻害薬投与患者に限定される旨は検索結果で確認した範囲であり、最新の適用範囲は未確認である。起因血清群の主因の記載は資料により異なり、感染症情報提供サイトでは X 群を含めていない。
-- 出典：国立健康危機管理研究機構. IASR Vol.47（2026年9月号）特集「侵襲性髄膜炎菌感染症 2013年4月～2026年4月」；感染症情報提供サイト「侵襲性髄膜炎菌感染症」　[リンク](https://id-info.jihs.go.jp/surveillance/iasr/pathogens/vol47/559/559t.html)（区分 GOV_JP）
+- 出典：国立健康危機管理研究機構. IASR Vol.47（2026年9月号）特集「侵襲性髄膜炎菌感染症 2013年4月～2026年4月」；感染症情報提供サイト「侵襲性髄膜炎菌感染症」　[リンク](https://id-info.jihs.go.jp/surveillance/iasr/pathogens/vol47/559/559t.html)（区分 RESTRICTED）
 - 出題基準：医学各論 Ⅻ-2-B-⑦（髄膜炎菌感染症、a）　コアカリ：PS-01-03-02 (id: JkxnuLA)；PS-03-03-16 (id: JkxnuVc)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BA-012&card_id=BA-012&version=c8e12d3f65)　（版 `c8e12d3f65`）
 
@@ -188,7 +188,7 @@
 
 - 条件：region: 日本／対象: 一般
 - 不確実性：推定患者数（年間200人）は平成23年の食品安全委員会の評価書に基づく概数である。国内患者の年齢構成などの詳細は公的資料の本文では確認していない。
-- 出典：国立健康危機管理研究機構（JIHS）感染症情報提供サイト「リステリア症」；厚生労働省「リステリアによる食中毒」　[リンク](https://id-info.jihs.go.jp/infectious-diseases/listeriosis/index.html)（区分 GOV_JP）
+- 出典：国立健康危機管理研究機構（JIHS）感染症情報提供サイト「リステリア症」；厚生労働省「リステリアによる食中毒」　[リンク](https://id-info.jihs.go.jp/infectious-diseases/listeriosis/index.html)（区分 RESTRICTED）
 - 出題基準：医学各論 Ⅻ-2-B-⑨（リステリア感染症、a）　コアカリ：PS-01-03-02 (id: JkxnuLA)；PS-03-03-06 (id: JkxnuU0)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BA-014&card_id=BA-014&version=a1a20a243c)　（版 `a1a20a243c`）
 
@@ -256,7 +256,7 @@
 
 - 条件：region: 日本／対象: 小児
 - 不確実性：2025年の届出数は集計方式により値が併存する（届出概要では89,387例、IASR 特集では第1〜44週で84,911例、届出ガイドライン準拠の確認済み症例の集計では同期間で83,793例）ため、本文では2025年の具体的な届出数を挙げていない。五種混合ワクチンは国内で承認され、定期接種として実施されている。
-- 出典：国立健康危機管理研究機構（JIHS）. IDWR 2025年第22号＜注目すべき感染症＞百日咳；「感染症発生動向調査により届出された百日咳の概要，2018～2025年」　[リンク](https://id-info.jihs.go.jp/surveillance/idwr/featured/2025/22/index.html)（区分 GOV_JP）
+- 出典：国立健康危機管理研究機構（JIHS）. IDWR 2025年第22号＜注目すべき感染症＞百日咳；「感染症発生動向調査により届出された百日咳の概要，2018～2025年」　[リンク](https://id-info.jihs.go.jp/surveillance/idwr/featured/2025/22/index.html)（区分 RESTRICTED）
 - 出題基準：医学各論 Ⅻ-2-B-⑫（百日咳、a）　コアカリ：PS-01-03-15 (id: JkxnuL4)；PS-03-03-16 (id: JkxnuVc)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BA-019&card_id=BA-019&version=e32e2b4b13)　（版 `e32e2b4b13`）
 
@@ -370,7 +370,7 @@
 
 - 条件：region: 日本／対象: 一般
 - 不確実性：件数の推移は出典ページに記載された食中毒統計の範囲に限る。
-- 出典：国立健康危機管理研究機構（JIHS）感染症情報提供サイト「腸炎ビブリオ感染症」　[リンク](https://id-info.jihs.go.jp/infectious-diseases/vibrio-parahaemolyticus-enteritis/index.html)（区分 GOV_JP）
+- 出典：国立健康危機管理研究機構（JIHS）感染症情報提供サイト「腸炎ビブリオ感染症」　[リンク](https://id-info.jihs.go.jp/infectious-diseases/vibrio-parahaemolyticus-enteritis/index.html)（区分 RESTRICTED）
 - 出題基準：医学各論 Ⅻ-2-B-⑯（腸炎ビブリオ感染症、a）　コアカリ：PS-01-03-02 (id: JkxnuLA)；PS-03-03-01 (id: JkxnuUg)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BA-026&card_id=BA-026&version=260b2da297)　（版 `260b2da297`）
 
@@ -396,7 +396,7 @@
 
 - 条件：region: 日本／対象: 成人
 - 不確実性：キノロン系・マクロライド系抗菌薬は国内承認・保険適用のある抗菌薬だが、個別薬剤の添付文書レベルの確認は行っていない。2024年の届出数（2,419例）は集計時点の異なる別資料の値のため、本カードでは IASR 特集の年別集計（2023年まで）を主に使った。
-- 出典：病原微生物検出情報（IASR）45(7), 2024. 特集「レジオネラ症 2013〜2023年」. 国立健康危機管理研究機構.　[リンク](https://id-info.jihs.go.jp/surveillance/iasr/pathogens/vol45/533/533t.html)（区分 GOV_JP）
+- 出典：病原微生物検出情報（IASR）45(7), 2024. 特集「レジオネラ症 2013〜2023年」. 国立健康危機管理研究機構.　[リンク](https://id-info.jihs.go.jp/surveillance/iasr/pathogens/vol45/533/533t.html)（区分 RESTRICTED）
 - 出題基準：医学各論 Ⅻ-2-B-⑰（レジオネラ症、a）　コアカリ：PS-03-03-01 (id: JkxnuUg)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BA-028&card_id=BA-028&version=6d57042827)　（版 `6d57042827`）
 
@@ -516,7 +516,7 @@
 
 - 条件：region: 日本／対象: 全年齢
 - 不確実性：2024年の先天梅毒の届出数は暫定値である。
-- 出典：国立健康危機管理研究機構. 梅毒のサーベイランス情報（感染症発生動向調査に基づく梅毒の動向）；病原微生物検出情報（IASR）44(12), 2024 特集「梅毒 2023年現在」.　[リンク](https://id-info.jihs.go.jp/surveillance/idss/target-diseases/syphilis/index.html)（区分 GOV_JP）
+- 出典：国立健康危機管理研究機構. 梅毒のサーベイランス情報（感染症発生動向調査に基づく梅毒の動向）；病原微生物検出情報（IASR）44(12), 2024 特集「梅毒 2023年現在」.　[リンク](https://id-info.jihs.go.jp/surveillance/idss/target-diseases/syphilis/index.html)（区分 RESTRICTED）
 - 出題基準：医学各論 Ⅻ-2-B-㉓（梅毒、a）　コアカリ：PS-01-03-06 (id: JkxnuLQ)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BA-034&card_id=BA-034&version=7d81395a26)　（版 `7d81395a26`）
 
@@ -600,7 +600,7 @@
 
 - 条件：region: 日本／対象: 成人
 - 不確実性：年別届出数（2012〜2018年は118〜134例）は出典本文で確認した範囲であり、直近年の確定値は本カードでは扱わない。
-- 出典：国立健康危機管理研究機構. 破傷風（詳細版）.　[リンク](https://id-info.jihs.go.jp/infectious-diseases/tetanus/detail/index.html)（区分 GOV_JP）
+- 出典：国立健康危機管理研究機構. 破傷風（詳細版）.　[リンク](https://id-info.jihs.go.jp/infectious-diseases/tetanus/detail/index.html)（区分 RESTRICTED）
 - 出題基準：医学各論 Ⅻ-2-B-㉗（破傷風、b）　コアカリ：PS-03-03-16 (id: JkxnuVc)；TBL-01-00-618 (id: JlvnmZ0)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BA-040&card_id=BA-040&version=bd4770539e)　（版 `bd4770539e`）
 
@@ -626,7 +626,7 @@
 
 - 条件：region: 日本／対象: 乳児
 - 不確実性：ボツリヌス症は国内では4類感染症である。2017年にはハチミツを摂取した5か月乳児の死亡例があったことも出典に記載がある。
-- 出典：国立健康危機管理研究機構. ボツリヌス症（詳細版）.　[リンク](https://id-info.jihs.go.jp/infectious-diseases/botulism/detail/index.html)（区分 GOV_JP）
+- 出典：国立健康危機管理研究機構. ボツリヌス症（詳細版）.　[リンク](https://id-info.jihs.go.jp/infectious-diseases/botulism/detail/index.html)（区分 RESTRICTED）
 - 出題基準：医学各論 Ⅻ-2-B-㉘（ボツリヌス症、b）　コアカリ：PS-01-03-03 (id: JkxnuLE)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BA-042&card_id=BA-042&version=51417a1d8a)　（版 `51417a1d8a`）
 

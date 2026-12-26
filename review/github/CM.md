@@ -1,6 +1,6 @@
 # CM クラミジア・マイコプラズマ・リケッチアによる感染症 の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-25
+[← 一覧に戻る](README.md)　更新：2026-12-26
 
 全 9 件のうち、監修済み 0 件。
 
@@ -128,7 +128,7 @@
 
 - 条件：region: 日本／対象: 性器クラミジア感染症の患者
 - 不確実性：出典ページの基になる資料は2004年時点の感染症発生動向調査週報（IDWR）で、ページには更新作業中の表示がある。具体的な用法・用量は同ページでは薬剤の系統名のみが示されており、現行の日本性感染症学会『性感染症 診断・治療ガイドライン2026』で確認する必要がある（同書の本文は本パートでは照合できていない）。薬剤について、テトラサイクリン系のドキシサイクリンは国内で承認され保険適用があり、JAID/JSC感染症治療ガイドラインの尿道炎の部ではクラミジア性尿道炎に対しドキシサイクリン100mgを1日2回7日間投与することが挙げられ、治癒判定として治療後2〜3週に核酸増幅法で陰転化を確認することが望ましいとされている。
-- 出典：国立健康危機管理研究機構（JIHS）感染症情報提供サイト「性器クラミジア感染症（詳細版）」　[リンク](https://id-info.jihs.go.jp/infectious-diseases/chlamydia-std/detail/index.html)（区分 GOV_JP）
+- 出典：国立健康危機管理研究機構（JIHS）感染症情報提供サイト「性器クラミジア感染症（詳細版）」　[リンク](https://id-info.jihs.go.jp/infectious-diseases/chlamydia-std/detail/index.html)（区分 RESTRICTED）
 - 出題基準：医学各論 Ⅻ-2-A-②（性器クラミジア感染症、a）　コアカリ：PS-02-09-05 (id: JkxnuRs)；TBL-01-00-345 (id: Jlvnl_c)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20CM-007&card_id=CM-007&version=effade305c)　（版 `effade305c`）
 
