@@ -42,6 +42,7 @@
 | 場所 | 中身 |
 |---|---|
 | `data/facts/<接頭辞>.yaml` | 事実票の正本（領域ごとに1ファイル） |
+| `data/collections/` | 目的別のカードの一覧（番号だけ。例：学び方・試験対策） |
 | `data/sources/sources.yaml` | 出典マスター（書誌メタデータだけ） |
 | `schema/fact.schema.json` | 事実票の JSON Schema |
 | `raw/` | 調査ラウンドの成果物（手を加えない原本） |
