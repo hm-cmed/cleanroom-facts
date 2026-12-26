@@ -214,3 +214,4 @@
 - 2026-12-26：VI-034（rev2）を登録（SRC-9454 JIHS RESTRICTED、SRC-9455 厚労省届出基準 GOV_JP）。JIHS 資料の区分を CLAUDE.md §2-2 に追記（三原の決定 B と著作権表示の規則）。既存の JIHS 出典19件と主出典カード19枚を RESTRICTED に変更。主張文の写し点検で OR-036・MY-006・FG-015・BA-042 に書き直しを提案（proposals/JIHS_reclassify_20261226.md）。
 - 2026-12-26：三原の決定で JIHS 資料を GOV_JP に戻した（利用規約が政府標準利用規約に準拠）。出典20件・カード20枚（VI-034 含む）を変更。CLAUDE.md §2-2 を更新。写しの4枚は書き直し推奨のまま。
 - 2026-12-26：政府標準利用規約・PDL1.0 の手引きを作成（docs/licenses/government_standard_terms_guide.md、作り手と共有）。CLAUDE.md §2-2 に「準拠の記載を重く見る」方針を追記。
+- 2026-12-26：ME 第8弾（学び方・試験対策）の ME-174〜207 を登録（SRC-9456〜9489）。31枚を verified_sources に昇格、draft は ME-201・206・207。数値は抄録での照合にとどまり、本文での確認が宿題（動画に使う ME-174・176・180・027・177・185 から）。一覧は data/collections/study_exam.md。次の番号は ME-208、SRC-9490。
