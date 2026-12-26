@@ -59162,3 +59162,513 @@
   - date: '2026-12-26'
     by: claude-code
     change: 取り込み：raw/VI034_ingest.md の出典マスター表から
+- id: SRC-9456
+  legacy_id: null
+  title: 'Dunlosky J, Rawson KA, Marsh EJ, Nathan MJ, Willingham DT. Improving Students'' Learning With Effective Learning Techniques: Promising Directions From Cognitive and Educational Psychology. Psychol Sci Public Interest. 2013;14(1):4-58'
+  citation: 'Dunlosky J, Rawson KA, Marsh EJ, Nathan MJ, Willingham DT. Improving Students'' Learning With Effective Learning Techniques: Promising Directions From Cognitive and Educational Psychology. Psychol Sci Public Interest. 2013;14(1):4-58'
+  doi: 10.1177/1529100612453266
+  pmid: '26173288'
+  pmcid: null
+  license_note: 出版社規約（SAGE、CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-26'
+    by: claude-code
+    change: 取り込み：raw/ME8_learning_strategies_ingest.md の出典マスター表から
+- id: SRC-9457
+  legacy_id: null
+  title: 'Pan SC, Rickard TC. Transfer of test-enhanced learning: Meta-analytic review and synthesis. Psychol Bull. 2018;144(7):710-756'
+  citation: 'Pan SC, Rickard TC. Transfer of test-enhanced learning: Meta-analytic review and synthesis. Psychol Bull. 2018;144(7):710-756'
+  doi: 10.1037/bul0000151
+  pmid: '29733621'
+  pmcid: null
+  license_note: 出版社規約（APA、CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-26'
+    by: claude-code
+    change: 取り込み：raw/ME8_learning_strategies_ingest.md の出典マスター表から
+- id: SRC-9458
+  legacy_id: null
+  title: 'Larsen DP, Butler AC, Roediger HL 3rd. Repeated testing improves long-term retention relative to repeated study: a randomised controlled trial. Med Educ. 2009;43(12):1174-1181'
+  citation: 'Larsen DP, Butler AC, Roediger HL 3rd. Repeated testing improves long-term retention relative to repeated study: a randomised controlled trial. Med Educ. 2009;43(12):1174-1181'
+  doi: 10.1111/j.1365-2923.2009.03518.x
+  pmid: '19930508'
+  pmcid: null
+  license_note: 出版社規約（Wiley、CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-26'
+    by: claude-code
+    change: 取り込み：raw/ME8_learning_strategies_ingest.md の出典マスター表から
+- id: SRC-9459
+  legacy_id: null
+  title: 'Kerfoot BP, DeWolf WC, Masser BA, Church PA, Federman DD. Spaced education improves the retention of clinical knowledge by medical students: a randomised controlled trial. Med Educ. 2007;41(1):23-31'
+  citation: 'Kerfoot BP, DeWolf WC, Masser BA, Church PA, Federman DD. Spaced education improves the retention of clinical knowledge by medical students: a randomised controlled trial. Med Educ. 2007;41(1):23-31'
+  doi: 10.1111/j.1365-2929.2006.02644.x
+  pmid: '17209889'
+  pmcid: null
+  license_note: 出版社規約（Wiley、CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-26'
+    by: claude-code
+    change: 取り込み：raw/ME8_learning_strategies_ingest.md の出典マスター表から
+- id: SRC-9460
+  legacy_id: null
+  title: 'Frappa N, Chernov D, Dillon M, Alben MG. Anki Use and Academic Performance in Medical Education: A Systematic Review of Evidence and Learning Theory. Med Sci Educ. 2026;36(2):1015-1025'
+  citation: 'Frappa N, Chernov D, Dillon M, Alben MG. Anki Use and Academic Performance in Medical Education: A Systematic Review of Evidence and Learning Theory. Med Sci Educ. 2026;36(2):1015-1025'
+  doi: 10.1007/s40670-026-02643-5
+  pmid: '42183420'
+  pmcid: null
+  license_note: CC BY 4.0
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-26'
+    by: claude-code
+    change: 取り込み：raw/ME8_learning_strategies_ingest.md の出典マスター表から
+- id: SRC-9461
+  legacy_id: null
+  title: Deng F, Gluckstein JA, Larsen DP. Student-directed retrieval practice is a predictor of medical licensing examination performance. Perspect Med Educ. 2015;4(6):308-313
+  citation: Deng F, Gluckstein JA, Larsen DP. Student-directed retrieval practice is a predictor of medical licensing examination performance. Perspect Med Educ. 2015;4(6):308-313
+  doi: 10.1007/s40037-015-0220-x
+  pmid: '26498443'
+  pmcid: null
+  license_note: CC BY 4.0
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-26'
+    by: claude-code
+    change: 取り込み：raw/ME8_learning_strategies_ingest.md の出典マスター表から
+- id: SRC-9462
+  legacy_id: null
+  title: 'Parry S, Pachunka J, Beck Dallaghan GL. Factors Predictive of Performance on USMLE Step 1: Do Commercial Study Aids Improve Scores? Med Sci Educ. 2019;29(3):667-672'
+  citation: 'Parry S, Pachunka J, Beck Dallaghan GL. Factors Predictive of Performance on USMLE Step 1: Do Commercial Study Aids Improve Scores? Med Sci Educ. 2019;29(3):667-672'
+  doi: 10.1007/s40670-019-00722-4
+  pmid: '34457530'
+  pmcid: null
+  license_note: 出版社規約（Springer、CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-26'
+    by: claude-code
+    change: 取り込み：raw/ME8_learning_strategies_ingest.md の出典マスター表から
+- id: SRC-9463
+  legacy_id: null
+  title: Monteiro S, Melvin L, Manolakos J, Patel A, Norman G. Evaluating the effect of instruction and practice schedule on the acquisition of ECG interpretation skills. Perspect Med Educ. 2017;6(4):237-245
+  citation: Monteiro S, Melvin L, Manolakos J, Patel A, Norman G. Evaluating the effect of instruction and practice schedule on the acquisition of ECG interpretation skills. Perspect Med Educ. 2017;6(4):237-245
+  doi: 10.1007/s40037-017-0365-x
+  pmid: '28744821'
+  pmcid: null
+  license_note: CC BY 4.0
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-26'
+    by: claude-code
+    change: 取り込み：raw/ME8_learning_strategies_ingest.md の出典マスター表から
+- id: SRC-9464
+  legacy_id: null
+  title: 'Brierley C, Ellis L, Reid ER. Peer-assisted learning in medical education: A systematic review and meta-analysis. Med Educ. 2022;56(4):365-373'
+  citation: 'Brierley C, Ellis L, Reid ER. Peer-assisted learning in medical education: A systematic review and meta-analysis. Med Educ. 2022;56(4):365-373'
+  doi: 10.1111/medu.14672
+  pmid: '34595769'
+  pmcid: null
+  license_note: 出版社規約（Wiley、CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-26'
+    by: claude-code
+    change: 取り込み：raw/ME8_learning_strategies_ingest.md の出典マスター表から
+- id: SRC-9465
+  legacy_id: null
+  title: Zhang Y, Maconochie M. A meta-analysis of peer-assisted learning on examination performance in clinical knowledge and skills education. BMC Med Educ. 2022;22(1):147
+  citation: Zhang Y, Maconochie M. A meta-analysis of peer-assisted learning on examination performance in clinical knowledge and skills education. BMC Med Educ. 2022;22(1):147
+  doi: 10.1186/s12909-022-03183-3
+  pmid: '35248051'
+  pmcid: null
+  license_note: CC BY 4.0
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-26'
+    by: claude-code
+    change: 取り込み：raw/ME8_learning_strategies_ingest.md の出典マスター表から
+- id: SRC-9466
+  legacy_id: null
+  title: 'Zheng B, Sun T. Self-Regulated Learning and Learning Outcomes in Undergraduate and Graduate Medical Education: A Meta-Analysis. Eval Health Prof. 2025;48(4):430-450'
+  citation: 'Zheng B, Sun T. Self-Regulated Learning and Learning Outcomes in Undergraduate and Graduate Medical Education: A Meta-Analysis. Eval Health Prof. 2025;48(4):430-450'
+  doi: 10.1177/01632787241288849
+  pmid: '39361881'
+  pmcid: null
+  license_note: 出版社規約（SAGE、CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-26'
+    by: claude-code
+    change: 取り込み：raw/ME8_learning_strategies_ingest.md の出典マスター表から
+- id: SRC-9467
+  legacy_id: null
+  title: 'Seoane HA, Moschetto L, Orliacq F, et al. Sleep disruption in medicine students and its relationship with impaired academic performance: A systematic review and meta-analysis. Sleep Med Rev. 2020;53:101333'
+  citation: 'Seoane HA, Moschetto L, Orliacq F, et al. Sleep disruption in medicine students and its relationship with impaired academic performance: A systematic review and meta-analysis. Sleep Med Rev. 2020;53:101333'
+  doi: 10.1016/j.smrv.2020.101333
+  pmid: '32485517'
+  pmcid: null
+  license_note: 出版社規約（Elsevier、CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-26'
+    by: claude-code
+    change: 取り込み：raw/ME8_learning_strategies_ingest.md の出典マスター表から
+- id: SRC-9468
+  legacy_id: null
+  title: 'Spaic D, Bukumiric Z, Rajovic N, et al. The Flipped Classroom in Medical Education: Systematic Review and Meta-Analysis. J Med Internet Res. 2025;27:e60757'
+  citation: 'Spaic D, Bukumiric Z, Rajovic N, et al. The Flipped Classroom in Medical Education: Systematic Review and Meta-Analysis. J Med Internet Res. 2025;27:e60757'
+  doi: 10.2196/60757
+  pmid: '40803672'
+  pmcid: null
+  license_note: CC BY 4.0（PMC の表示。Crossref に license の記載なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-26'
+    by: claude-code
+    change: 取り込み：raw/ME8_learning_strategies_ingest.md の出典マスター表から
+- id: SRC-9469
+  legacy_id: null
+  title: 'Zhang W, Wei J, Guo W, Wang Z, Chen S. Comparing the effects of team-based and problem-based learning strategies in medical education: a systematic review. BMC Med Educ. 2024;24(1):172'
+  citation: 'Zhang W, Wei J, Guo W, Wang Z, Chen S. Comparing the effects of team-based and problem-based learning strategies in medical education: a systematic review. BMC Med Educ. 2024;24(1):172'
+  doi: 10.1186/s12909-024-05107-9
+  pmid: '38388937'
+  pmcid: null
+  license_note: CC BY 4.0
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-26'
+    by: claude-code
+    change: 取り込み：raw/ME8_learning_strategies_ingest.md の出典マスター表から
+- id: SRC-9470
+  legacy_id: null
+  title: 'Cook DA, Hatala R, Brydges R, et al. Technology-enhanced simulation for health professions education: a systematic review and meta-analysis. JAMA. 2011;306(9):978-988'
+  citation: 'Cook DA, Hatala R, Brydges R, et al. Technology-enhanced simulation for health professions education: a systematic review and meta-analysis. JAMA. 2011;306(9):978-988'
+  doi: 10.1001/jama.2011.1234
+  pmid: '21900138'
+  pmcid: null
+  license_note: CC 表示なし（Crossref に license の記載なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-26'
+    by: claude-code
+    change: 取り込み：raw/ME8_learning_strategies_ingest.md の出典マスター表から
+- id: SRC-9471
+  legacy_id: null
+  title: 'Norman G, Neville A, Blake JM, Mueller B. Assessment steers learning down the right road: impact of progress testing on licensing examination performance. Med Teach. 2010;32(6):496-499'
+  citation: 'Norman G, Neville A, Blake JM, Mueller B. Assessment steers learning down the right road: impact of progress testing on licensing examination performance. Med Teach. 2010;32(6):496-499'
+  doi: 10.3109/0142159X.2010.486063
+  pmid: '20515380'
+  pmcid: null
+  license_note: CC 表示なし（Crossref に license の記載なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-26'
+    by: claude-code
+    change: 取り込み：raw/ME8_learning_strategies_ingest.md の出典マスター表から
+- id: SRC-9472
+  legacy_id: null
+  title: 'Blake JM, Norman GR, Keane DR, Mueller CB, Cunnington J, Didyk N. Introducing progress testing in McMaster University''s problem-based medical curriculum: psychometric properties and effect on learning. Acad Med. 1996;71(9):1002-1007'
+  citation: 'Blake JM, Norman GR, Keane DR, Mueller CB, Cunnington J, Didyk N. Introducing progress testing in McMaster University''s problem-based medical curriculum: psychometric properties and effect on learning. Acad Med. 1996;71(9):1002-1007'
+  doi: 10.1097/00001888-199609000-00016
+  pmid: '9125989'
+  pmcid: null
+  license_note: CC 表示なし（Crossref に license の記載なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-26'
+    by: claude-code
+    change: 取り込み：raw/ME8_learning_strategies_ingest.md の出典マスター表から
+- id: SRC-9473
+  legacy_id: null
+  title: Bloodgood RA, Short JG, Jackson JM, Martindale JR. A change to pass/fail grading in the first two years at one medical school results in improved psychological well-being. Acad Med. 2009;84(5):655-662
+  citation: Bloodgood RA, Short JG, Jackson JM, Martindale JR. A change to pass/fail grading in the first two years at one medical school results in improved psychological well-being. Acad Med. 2009;84(5):655-662
+  doi: 10.1097/ACM.0b013e31819f6d78
+  pmid: '19704204'
+  pmcid: null
+  license_note: CC 表示なし（Crossref に license の記載なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-26'
+    by: claude-code
+    change: 取り込み：raw/ME8_learning_strategies_ingest.md の出典マスター表から
+- id: SRC-9474
+  legacy_id: null
+  title: 'Al Hashmi RAM, Ozturk I, Elmehdi HM. Early detection of at-risk health sciences students: a machine learning-based predictive study using midterm grades. BMC Med Educ. 2025;25(1):1651'
+  citation: 'Al Hashmi RAM, Ozturk I, Elmehdi HM. Early detection of at-risk health sciences students: a machine learning-based predictive study using midterm grades. BMC Med Educ. 2025;25(1):1651'
+  doi: 10.1186/s12909-025-08192-6
+  pmid: '41299422'
+  pmcid: null
+  license_note: CC BY-NC-ND 4.0
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-26'
+    by: claude-code
+    change: 取り込み：raw/ME8_learning_strategies_ingest.md の出典マスター表から
+- id: SRC-9475
+  legacy_id: null
+  title: Fairchild FA. Increasing Nursing Student Success With Early Individual Remediation. Nurs Educ Perspect. 2022;43(2):115-117
+  citation: Fairchild FA. Increasing Nursing Student Success With Early Individual Remediation. Nurs Educ Perspect. 2022;43(2):115-117
+  doi: 10.1097/01.NEP.0000000000000794
+  pmid: '33896924'
+  pmcid: null
+  license_note: CC 表示なし（Crossref に license の記載なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-26'
+    by: claude-code
+    change: 取り込み：raw/ME8_learning_strategies_ingest.md の出典マスター表から
+- id: SRC-9476
+  legacy_id: null
+  title: 'Lima LM, Favarato MH, Tibério IFLC. Empowering medical students: Peer-Led OSCE reduces anxiety and may enhance test performance. PLoS One. 2026;21(2):e0340407'
+  citation: 'Lima LM, Favarato MH, Tibério IFLC. Empowering medical students: Peer-Led OSCE reduces anxiety and may enhance test performance. PLoS One. 2026;21(2):e0340407'
+  doi: 10.1371/journal.pone.0340407
+  pmid: '41678456'
+  pmcid: null
+  license_note: CC BY 4.0
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-26'
+    by: claude-code
+    change: 取り込み：raw/ME8_learning_strategies_ingest.md の出典マスター表から
+- id: SRC-9477
+  legacy_id: null
+  title: 'Roesch A, Quattrini V. Structured objective structured clinical examination workshop to improve preparation and reduce anxiety in Doctor of nursing practice students: A quality improvement project. J Am Assoc Nurse Pract. 2026;38(1):13-19'
+  citation: 'Roesch A, Quattrini V. Structured objective structured clinical examination workshop to improve preparation and reduce anxiety in Doctor of nursing practice students: A quality improvement project. J Am Assoc Nurse Pract. 2026;38(1):13-19'
+  doi: 10.1097/JXX.0000000000001211
+  pmid: '41117698'
+  pmcid: null
+  license_note: CC 表示なし（Crossref に license の記載なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-26'
+    by: claude-code
+    change: 取り込み：raw/ME8_learning_strategies_ingest.md の出典マスター表から
+- id: SRC-9478
+  legacy_id: null
+  title: Saragih ID, Arna Uly Tarihoran DET, Sharma S, Chou FH. A systematic review and meta-analysis of outcomes of interprofessional education for healthcare students from seven countries. Nurse Educ Pract. 2023;71:103683
+  citation: Saragih ID, Arna Uly Tarihoran DET, Sharma S, Chou FH. A systematic review and meta-analysis of outcomes of interprofessional education for healthcare students from seven countries. Nurse Educ Pract. 2023;71:103683
+  doi: 10.1016/j.nepr.2023.103683
+  pmid: '37433234'
+  pmcid: null
+  license_note: 出版社規約（Elsevier、CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-26'
+    by: claude-code
+    change: 取り込み：raw/ME8_learning_strategies_ingest.md の出典マスター表から
+- id: SRC-9479
+  legacy_id: null
+  title: 'Li J, Yin K, Wang Y, Jiang X, Chen D. Effectiveness of generative artificial intelligence-based teaching versus traditional teaching methods in medical education: a meta-analysis of randomized controlled trials. BMC Med Educ. 2025;25(1):1175'
+  citation: 'Li J, Yin K, Wang Y, Jiang X, Chen D. Effectiveness of generative artificial intelligence-based teaching versus traditional teaching methods in medical education: a meta-analysis of randomized controlled trials. BMC Med Educ. 2025;25(1):1175'
+  doi: 10.1186/s12909-025-07750-2
+  pmid: '40830476'
+  pmcid: null
+  license_note: CC BY-NC-ND 4.0
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-26'
+    by: claude-code
+    change: 取り込み：raw/ME8_learning_strategies_ingest.md の出典マスター表から
+- id: SRC-9480
+  legacy_id: null
+  title: 'Wang C, Sun N, Pan X, et al. The impact of integrating generative artificial intelligence into medical education on short-term learning outcomes: a systematic review and meta-analysis of randomized controlled trials. BMC Med Educ. 2026;26(1)'
+  citation: 'Wang C, Sun N, Pan X, et al. The impact of integrating generative artificial intelligence into medical education on short-term learning outcomes: a systematic review and meta-analysis of randomized controlled trials. BMC Med Educ. 2026;26(1)'
+  doi: 10.1186/s12909-026-09320-6
+  pmid: '42063033'
+  pmcid: null
+  license_note: CC BY-NC-ND 4.0
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-26'
+    by: claude-code
+    change: 取り込み：raw/ME8_learning_strategies_ingest.md の出典マスター表から
+- id: SRC-9481
+  legacy_id: null
+  title: 'Xie G, Liao J, Tang X, et al. The impact of generative artificial intelligence on clinical skills and knowledge acquisition in medical undergraduates: a systematic review and meta-analysis. BMC Med Educ. 2026;26(1)'
+  citation: 'Xie G, Liao J, Tang X, et al. The impact of generative artificial intelligence on clinical skills and knowledge acquisition in medical undergraduates: a systematic review and meta-analysis. BMC Med Educ. 2026;26(1)'
+  doi: 10.1186/s12909-026-09458-3
+  pmid: '42163202'
+  pmcid: null
+  license_note: CC BY-NC-ND 4.0
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-26'
+    by: claude-code
+    change: 取り込み：raw/ME8_learning_strategies_ingest.md の出典マスター表から
+- id: SRC-9482
+  legacy_id: null
+  title: 'Wan Q, Long X, Lin T, Zhang Z, Meng Y. Applications of Generative Artificial Intelligence Teaching in Nursing Education: A Systematic Review and Meta-Analysis of Randomized Controlled Trials. Nurse Educ. 2026'
+  citation: 'Wan Q, Long X, Lin T, Zhang Z, Meng Y. Applications of Generative Artificial Intelligence Teaching in Nursing Education: A Systematic Review and Meta-Analysis of Randomized Controlled Trials. Nurse Educ. 2026'
+  doi: 10.1097/NNE.0000000000002355
+  pmid: '42924599'
+  pmcid: null
+  license_note: CC 表示なし（Crossref に license の記載なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-26'
+    by: claude-code
+    change: 取り込み：raw/ME8_learning_strategies_ingest.md の出典マスター表から
+- id: SRC-9483
+  legacy_id: null
+  title: 'Yanagita Y, Yokokawa D, Fukuzawa F, et al. Medical Interview Performance Using an AI-Based Standardized Patient vs a Human Standardized Patient: Randomized Crossover Trial. JMIR Med Educ. 2026;12:e111030'
+  citation: 'Yanagita Y, Yokokawa D, Fukuzawa F, et al. Medical Interview Performance Using an AI-Based Standardized Patient vs a Human Standardized Patient: Randomized Crossover Trial. JMIR Med Educ. 2026;12:e111030'
+  doi: 10.2196/111030
+  pmid: '43038524'
+  pmcid: null
+  license_note: ライセンスを API で確認できず（Crossref に license の記載なし、PubMed の著作権表示に CC の記載なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: UNKNOWN
+  history:
+  - date: '2026-12-26'
+    by: claude-code
+    change: 取り込み：raw/ME8_learning_strategies_ingest.md の出典マスター表から
+- id: SRC-9484
+  legacy_id: null
+  title: 'Jeong YH, Her J. Effects of virtual reality-based simulation education for nursing students: a systematic review and meta-analysis. J Korean Biol Nurs Sci. 2026;28(1):43-65'
+  citation: 'Jeong YH, Her J. Effects of virtual reality-based simulation education for nursing students: a systematic review and meta-analysis. J Korean Biol Nurs Sci. 2026;28(1):43-65'
+  doi: 10.7586/jkbns.25.088
+  pmid: '42563767'
+  pmcid: null
+  license_note: CC BY-NC 4.0
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-26'
+    by: claude-code
+    change: 取り込み：raw/ME8_learning_strategies_ingest.md の出典マスター表から
+- id: SRC-9485
+  legacy_id: null
+  title: 'Pashler H, McDaniel M, Rohrer D, Bjork R. Learning Styles: Concepts and Evidence. Psychol Sci Public Interest. 2008;9(3):105-119'
+  citation: 'Pashler H, McDaniel M, Rohrer D, Bjork R. Learning Styles: Concepts and Evidence. Psychol Sci Public Interest. 2008;9(3):105-119'
+  doi: 10.1111/j.1539-6053.2009.01038.x
+  pmid: '26162104'
+  pmcid: null
+  license_note: 出版社規約（SAGE、CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-26'
+    by: claude-code
+    change: 取り込み：raw/ME8_learning_strategies_ingest.md の出典マスター表から
+- id: SRC-9486
+  legacy_id: null
+  title: Clinton-Lisell V, Litzinger C. Is it really a neuromyth? A meta-analysis of the learning styles matching hypothesis. Front Psychol. 2024;15:1428732
+  citation: Clinton-Lisell V, Litzinger C. Is it really a neuromyth? A meta-analysis of the learning styles matching hypothesis. Front Psychol. 2024;15:1428732
+  doi: 10.3389/fpsyg.2024.1428732
+  pmid: '39055994'
+  pmcid: null
+  license_note: CC BY 4.0
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-26'
+    by: claude-code
+    change: 取り込み：raw/ME8_learning_strategies_ingest.md の出典マスター表から
+- id: SRC-9487
+  legacy_id: null
+  title: 'Kong LN, Yao Y, Chen SZ, Zhu JL. Prevalence and associated factors of burnout among nursing students: A systematic review and meta-analysis. Nurse Educ Today. 2023;121:105706'
+  citation: 'Kong LN, Yao Y, Chen SZ, Zhu JL. Prevalence and associated factors of burnout among nursing students: A systematic review and meta-analysis. Nurse Educ Today. 2023;121:105706'
+  doi: 10.1016/j.nedt.2022.105706
+  pmid: '36577286'
+  pmcid: null
+  license_note: 出版社規約（Elsevier、CC 表示なし）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-26'
+    by: claude-code
+    change: 取り込み：raw/ME8_learning_strategies_ingest.md の出典マスター表から
+- id: SRC-9488
+  legacy_id: null
+  title: 守下昌輝, 村岡宏祐, 竹内弘, 粟野秀慈. 歯科医師国家試験の合否と4年次CBTとの関係―IRT標準スコアについて―. 日本歯科医学教育学会雑誌. 2023;39(1):3-9
+  citation: 守下昌輝, 村岡宏祐, 竹内弘, 粟野秀慈. 歯科医師国家試験の合否と4年次CBTとの関係―IRT標準スコアについて―. 日本歯科医学教育学会雑誌. 2023;39(1):3-9
+  doi: 10.24744/jdea.39.1_3
+  pmid: null
+  pmcid: null
+  license_note: © 2023 日本歯科医学教育学会（CC 表示なし、J-STAGE で無料公開）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-26'
+    by: claude-code
+    change: 取り込み：raw/ME8_learning_strategies_ingest.md の出典マスター表から
+- id: SRC-9489
+  legacy_id: null
+  title: 中谷晴昭. 日本の医学教育の現状と医師国家試験. 医師国家試験に関する公開シンポジウム（日本医学教育学会）講演資料. 2014年
+  citation: 中谷晴昭. 日本の医学教育の現状と医師国家試験. 医師国家試験に関する公開シンポジウム（日本医学教育学会）講演資料. 2014年
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: 著作権の表示なし（ライセンス未確認）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: UNKNOWN
+  history:
+  - date: '2026-12-26'
+    by: claude-code
+    change: 取り込み：raw/ME8_learning_strategies_ingest.md の出典マスター表から
