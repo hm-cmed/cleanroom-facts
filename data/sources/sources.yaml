@@ -24840,10 +24840,10 @@
   doi: null
   pmid: null
   pmcid: null
-  license_note: JIHS（旧・国立感染症研究所を含む）の資料。感染症情報提供サイトの全ページに「Copyright © Japan Institute for Health Security All Rights Reserved.」の表示があり、2026-12-26 三原の決定により RESTRICTED（同日 登録側が表示を確認）
+  license_note: JIHS（旧・国立感染症研究所を含む）の資料。感染症情報提供サイトの利用規約（https://id-info.jihs.go.jp/usage-contract.html）は政府標準利用規約（第1.0版）に準拠し、出典を記載すれば複製・翻案・商用利用ができるとするため GOV_JP（2026-12-26 三原の決定）。出典を明記し、加工した旨を示す
   legacy_basis_tag: null
   legal_basis: B
-  source_class: RESTRICTED
+  source_class: GOV_JP
   history:
   - date: '2026-10-29'
     by: claude-code
@@ -24851,6 +24851,9 @@
   - date: '2026-12-26'
     by: claude-code
     change: source_class を GOV_JP から RESTRICTED に変更（JIHS 資料の著作権表示、2026-12-26 三原の決定）。旧 license_note：日本の公的資料
+  - date: '2026-12-26'
+    by: claude-code
+    change: source_class を RESTRICTED から GOV_JP に戻した（利用規約が政府標準利用規約に準拠するため再利用可とする、2026-12-26 三原の決定）
 - id: SRC-2021
   legacy_id: null
   title: Lambert N, Strebel P, Orenstein W, Icenogle J, Poland GA. Rubella. Lancet. 2015;385(9984):2297-2307
@@ -24873,10 +24876,10 @@
   doi: null
   pmid: null
   pmcid: null
-  license_note: JIHS（旧・国立感染症研究所を含む）の資料。感染症情報提供サイトの全ページに「Copyright © Japan Institute for Health Security All Rights Reserved.」の表示があり、2026-12-26 三原の決定により RESTRICTED（同日 登録側が表示を確認）
+  license_note: JIHS（旧・国立感染症研究所を含む）の資料。感染症情報提供サイトの利用規約（https://id-info.jihs.go.jp/usage-contract.html）は政府標準利用規約（第1.0版）に準拠し、出典を記載すれば複製・翻案・商用利用ができるとするため GOV_JP（2026-12-26 三原の決定）。出典を明記し、加工した旨を示す
   legacy_basis_tag: null
   legal_basis: B
-  source_class: RESTRICTED
+  source_class: GOV_JP
   history:
   - date: '2026-10-29'
     by: claude-code
@@ -24884,6 +24887,9 @@
   - date: '2026-12-26'
     by: claude-code
     change: source_class を GOV_JP から RESTRICTED に変更（JIHS 資料の著作権表示、2026-12-26 三原の決定）。旧 license_note：日本の公的資料
+  - date: '2026-12-26'
+    by: claude-code
+    change: source_class を RESTRICTED から GOV_JP に戻した（利用規約が政府標準利用規約に準拠するため再利用可とする、2026-12-26 三原の決定）
 - id: SRC-2023
   legacy_id: null
   title: Yamanishi K, Okuno T, Shiraki K, Takahashi M, Kondo T, Asano Y, et al. Identification of human herpesvirus-6 as a causal agent for exanthem subitum. Lancet. 1988;1(8594):1065-1067
@@ -25359,10 +25365,10 @@
   doi: null
   pmid: null
   pmcid: null
-  license_note: JIHS（旧・国立感染症研究所を含む）の資料。感染症情報提供サイトの全ページに「Copyright © Japan Institute for Health Security All Rights Reserved.」の表示があり、2026-12-26 三原の決定により RESTRICTED（同日 登録側が表示を確認）
+  license_note: JIHS（旧・国立感染症研究所を含む）の資料。感染症情報提供サイトの利用規約（https://id-info.jihs.go.jp/usage-contract.html）は政府標準利用規約（第1.0版）に準拠し、出典を記載すれば複製・翻案・商用利用ができるとするため GOV_JP（2026-12-26 三原の決定）。出典を明記し、加工した旨を示す
   legacy_basis_tag: null
   legal_basis: B
-  source_class: RESTRICTED
+  source_class: GOV_JP
   history:
   - date: '2026-10-29'
     by: claude-code
@@ -25370,6 +25376,9 @@
   - date: '2026-12-26'
     by: claude-code
     change: source_class を GOV_JP から RESTRICTED に変更（JIHS 資料の著作権表示、2026-12-26 三原の決定）。旧 license_note：政府標準利用規約
+  - date: '2026-12-26'
+    by: claude-code
+    change: source_class を RESTRICTED から GOV_JP に戻した（利用規約が政府標準利用規約に準拠するため再利用可とする、2026-12-26 三原の決定）
 - id: SRC-2062
   legacy_id: null
   title: Gessain A, Cassar O. Epidemiological Aspects and World Distribution of HTLV-1 Infection. Front Microbiol. 2012;3:388
@@ -25662,10 +25671,10 @@
   doi: null
   pmid: null
   pmcid: null
-  license_note: JIHS（旧・国立感染症研究所を含む）の資料。感染症情報提供サイトの全ページに「Copyright © Japan Institute for Health Security All Rights Reserved.」の表示があり、2026-12-26 三原の決定により RESTRICTED（同日 登録側が表示を確認）
+  license_note: JIHS（旧・国立感染症研究所を含む）の資料。感染症情報提供サイトの利用規約（https://id-info.jihs.go.jp/usage-contract.html）は政府標準利用規約（第1.0版）に準拠し、出典を記載すれば複製・翻案・商用利用ができるとするため GOV_JP（2026-12-26 三原の決定）。出典を明記し、加工した旨を示す
   legacy_basis_tag: null
   legal_basis: B
-  source_class: RESTRICTED
+  source_class: GOV_JP
   history:
   - date: '2026-10-29'
     by: claude-code
@@ -25673,6 +25682,9 @@
   - date: '2026-12-26'
     by: claude-code
     change: source_class を GOV_JP から RESTRICTED に変更（JIHS 資料の著作権表示、2026-12-26 三原の決定）。旧 license_note：政府機関の公開情報
+  - date: '2026-12-26'
+    by: claude-code
+    change: source_class を RESTRICTED から GOV_JP に戻した（利用規約が政府標準利用規約に準拠するため再利用可とする、2026-12-26 三原の決定）
 - id: SRC-2089
   legacy_id: null
   title: 'Arias CA, Murray BE. The rise of the Enterococcus: beyond vancomycin resistance. Nat Rev Microbiol. 2012.'
@@ -25800,10 +25812,10 @@
   doi: null
   pmid: null
   pmcid: null
-  license_note: JIHS（旧・国立感染症研究所を含む）の資料。感染症情報提供サイトの全ページに「Copyright © Japan Institute for Health Security All Rights Reserved.」の表示があり、2026-12-26 三原の決定により RESTRICTED（同日 登録側が表示を確認）
+  license_note: JIHS（旧・国立感染症研究所を含む）の資料。感染症情報提供サイトの利用規約（https://id-info.jihs.go.jp/usage-contract.html）は政府標準利用規約（第1.0版）に準拠し、出典を記載すれば複製・翻案・商用利用ができるとするため GOV_JP（2026-12-26 三原の決定）。出典を明記し、加工した旨を示す
   legacy_basis_tag: null
   legal_basis: B
-  source_class: RESTRICTED
+  source_class: GOV_JP
   history:
   - date: '2026-10-29'
     by: claude-code
@@ -25811,6 +25823,9 @@
   - date: '2026-12-26'
     by: claude-code
     change: source_class を GOV_JP から RESTRICTED に変更（JIHS 資料の著作権表示、2026-12-26 三原の決定）。旧 license_note：政府機関の公開ページ
+  - date: '2026-12-26'
+    by: claude-code
+    change: source_class を RESTRICTED から GOV_JP に戻した（利用規約が政府標準利用規約に準拠するため再利用可とする、2026-12-26 三原の決定）
 - id: SRC-2098
   legacy_id: null
   title: 'de Noordhout CM, Devleesschauwer B, Angulo FJ, Verbeke G, Haagsma J, Kirk M, Havelaar A, Speybroeck N. The global burden of listeriosis: a systematic review and meta-analysis. Lancet Infect Dis. 2014;14(11):1073-1082'
@@ -25833,10 +25848,10 @@
   doi: null
   pmid: null
   pmcid: null
-  license_note: JIHS（旧・国立感染症研究所を含む）の資料。感染症情報提供サイトの全ページに「Copyright © Japan Institute for Health Security All Rights Reserved.」の表示があり、2026-12-26 三原の決定により RESTRICTED（同日 登録側が表示を確認）
+  license_note: JIHS（旧・国立感染症研究所を含む）の資料。感染症情報提供サイトの利用規約（https://id-info.jihs.go.jp/usage-contract.html）は政府標準利用規約（第1.0版）に準拠し、出典を記載すれば複製・翻案・商用利用ができるとするため GOV_JP（2026-12-26 三原の決定）。出典を明記し、加工した旨を示す
   legacy_basis_tag: null
   legal_basis: B
-  source_class: RESTRICTED
+  source_class: GOV_JP
   history:
   - date: '2026-10-29'
     by: claude-code
@@ -25844,6 +25859,9 @@
   - date: '2026-12-26'
     by: claude-code
     change: source_class を GOV_JP から RESTRICTED に変更（JIHS 資料の著作権表示、2026-12-26 三原の決定）。旧 license_note：政府機関の公開ページ
+  - date: '2026-12-26'
+    by: claude-code
+    change: source_class を RESTRICTED から GOV_JP に戻した（利用規約が政府標準利用規約に準拠するため再利用可とする、2026-12-26 三原の決定）
 - id: SRC-2100
   legacy_id: null
   title: Murphy TF, Parameswaran GI. Moraxella catarrhalis, a human respiratory tract pathogen. Clin Infect Dis. 2009;49(1):124-131
@@ -25911,10 +25929,10 @@
   doi: null
   pmid: null
   pmcid: null
-  license_note: JIHS（旧・国立感染症研究所を含む）の資料。感染症情報提供サイトの全ページに「Copyright © Japan Institute for Health Security All Rights Reserved.」の表示があり、2026-12-26 三原の決定により RESTRICTED（同日 登録側が表示を確認）
+  license_note: JIHS（旧・国立感染症研究所を含む）の資料。感染症情報提供サイトの利用規約（https://id-info.jihs.go.jp/usage-contract.html）は政府標準利用規約（第1.0版）に準拠し、出典を記載すれば複製・翻案・商用利用ができるとするため GOV_JP（2026-12-26 三原の決定）。出典を明記し、加工した旨を示す
   legacy_basis_tag: null
   legal_basis: B
-  source_class: RESTRICTED
+  source_class: GOV_JP
   history:
   - date: '2026-10-29'
     by: claude-code
@@ -25922,6 +25940,9 @@
   - date: '2026-12-26'
     by: claude-code
     change: source_class を GOV_JP から RESTRICTED に変更（JIHS 資料の著作権表示、2026-12-26 三原の決定）。旧 license_note：政府機関の公開ページ
+  - date: '2026-12-26'
+    by: claude-code
+    change: source_class を RESTRICTED から GOV_JP に戻した（利用規約が政府標準利用規約に準拠するため再利用可とする、2026-12-26 三原の決定）
 - id: SRC-2105
   legacy_id: null
   title: Poirel L, Madec JY, Lupo A, Schink AK, Kieffer N, Nordmann P, Schwarz S. Antimicrobial Resistance in Escherichia coli. Microbiol Spectr. 2018;6(4)
@@ -26019,10 +26040,10 @@
   doi: null
   pmid: null
   pmcid: null
-  license_note: JIHS（旧・国立感染症研究所を含む）の資料。感染症情報提供サイトの全ページに「Copyright © Japan Institute for Health Security All Rights Reserved.」の表示があり、2026-12-26 三原の決定により RESTRICTED（同日 登録側が表示を確認）
+  license_note: JIHS（旧・国立感染症研究所を含む）の資料。感染症情報提供サイトの利用規約（https://id-info.jihs.go.jp/usage-contract.html）は政府標準利用規約（第1.0版）に準拠し、出典を記載すれば複製・翻案・商用利用ができるとするため GOV_JP（2026-12-26 三原の決定）。出典を明記し、加工した旨を示す
   legacy_basis_tag: null
   legal_basis: B
-  source_class: RESTRICTED
+  source_class: GOV_JP
   history:
   - date: '2026-10-29'
     by: claude-code
@@ -26030,6 +26051,9 @@
   - date: '2026-12-26'
     by: claude-code
     change: source_class を GOV_JP から RESTRICTED に変更（JIHS 資料の著作権表示、2026-12-26 三原の決定）。旧 license_note：政府機関の公開ページ
+  - date: '2026-12-26'
+    by: claude-code
+    change: source_class を RESTRICTED から GOV_JP に戻した（利用規約が政府標準利用規約に準拠するため再利用可とする、2026-12-26 三原の決定）
 - id: SRC-2112
   legacy_id: null
   title: Phin N, Parry-Ford F, Harrison T, et al. Epidemiology and clinical management of Legionnaires' disease. Lancet Infect Dis. 2014;14(10):1011-1021
@@ -26052,10 +26076,10 @@
   doi: null
   pmid: null
   pmcid: null
-  license_note: JIHS（旧・国立感染症研究所を含む）の資料。感染症情報提供サイトの全ページに「Copyright © Japan Institute for Health Security All Rights Reserved.」の表示があり、2026-12-26 三原の決定により RESTRICTED（同日 登録側が表示を確認）
+  license_note: JIHS（旧・国立感染症研究所を含む）の資料。感染症情報提供サイトの利用規約（https://id-info.jihs.go.jp/usage-contract.html）は政府標準利用規約（第1.0版）に準拠し、出典を記載すれば複製・翻案・商用利用ができるとするため GOV_JP（2026-12-26 三原の決定）。出典を明記し、加工した旨を示す
   legacy_basis_tag: null
   legal_basis: B
-  source_class: RESTRICTED
+  source_class: GOV_JP
   history:
   - date: '2026-10-29'
     by: claude-code
@@ -26063,6 +26087,9 @@
   - date: '2026-12-26'
     by: claude-code
     change: source_class を GOV_JP から RESTRICTED に変更（JIHS 資料の著作権表示、2026-12-26 三原の決定）。旧 license_note：政府標準利用規約
+  - date: '2026-12-26'
+    by: claude-code
+    change: source_class を RESTRICTED から GOV_JP に戻した（利用規約が政府標準利用規約に準拠するため再利用可とする、2026-12-26 三原の決定）
 - id: SRC-2114
   legacy_id: null
   title: 'Moradali MF, Ghods S, Rehm BHA. Pseudomonas aeruginosa Lifestyle: A Paradigm for Adaptation, Survival, and Persistence. Front Cell Infect Microbiol. 2017;7:39'
@@ -26115,10 +26142,10 @@
   doi: null
   pmid: null
   pmcid: null
-  license_note: JIHS（旧・国立感染症研究所を含む）の資料。感染症情報提供サイトの全ページに「Copyright © Japan Institute for Health Security All Rights Reserved.」の表示があり、2026-12-26 三原の決定により RESTRICTED（同日 登録側が表示を確認）
+  license_note: JIHS（旧・国立感染症研究所を含む）の資料。感染症情報提供サイトの利用規約（https://id-info.jihs.go.jp/usage-contract.html）は政府標準利用規約（第1.0版）に準拠し、出典を記載すれば複製・翻案・商用利用ができるとするため GOV_JP（2026-12-26 三原の決定）。出典を明記し、加工した旨を示す
   legacy_basis_tag: null
   legal_basis: B
-  source_class: RESTRICTED
+  source_class: GOV_JP
   history:
   - date: '2026-10-29'
     by: claude-code
@@ -26126,6 +26153,9 @@
   - date: '2026-12-26'
     by: claude-code
     change: source_class を GOV_JP から RESTRICTED に変更（JIHS 資料の著作権表示、2026-12-26 三原の決定）。旧 license_note：政府標準利用規約
+  - date: '2026-12-26'
+    by: claude-code
+    change: source_class を RESTRICTED から GOV_JP に戻した（利用規約が政府標準利用規約に準拠するため再利用可とする、2026-12-26 三原の決定）
 - id: SRC-2118
   legacy_id: null
   title: Brown NE, Blain AE, Burzlaff K, et al. Racial Disparities in Invasive Haemophilus influenzae Disease—United States, 2008-2017. Clin Infect Dis. 2021;73(9):1617-1624
@@ -26208,10 +26238,10 @@
   doi: null
   pmid: null
   pmcid: null
-  license_note: JIHS（旧・国立感染症研究所を含む）の資料。感染症情報提供サイトの全ページに「Copyright © Japan Institute for Health Security All Rights Reserved.」の表示があり、2026-12-26 三原の決定により RESTRICTED（同日 登録側が表示を確認）
+  license_note: JIHS（旧・国立感染症研究所を含む）の資料。感染症情報提供サイトの利用規約（https://id-info.jihs.go.jp/usage-contract.html）は政府標準利用規約（第1.0版）に準拠し、出典を記載すれば複製・翻案・商用利用ができるとするため GOV_JP（2026-12-26 三原の決定）。出典を明記し、加工した旨を示す
   legacy_basis_tag: null
   legal_basis: B
-  source_class: RESTRICTED
+  source_class: GOV_JP
   history:
   - date: '2026-10-29'
     by: claude-code
@@ -26219,6 +26249,9 @@
   - date: '2026-12-26'
     by: claude-code
     change: source_class を GOV_JP から RESTRICTED に変更（JIHS 資料の著作権表示、2026-12-26 三原の決定）。旧 license_note：政府標準利用規約
+  - date: '2026-12-26'
+    by: claude-code
+    change: source_class を RESTRICTED から GOV_JP に戻した（利用規約が政府標準利用規約に準拠するため再利用可とする、2026-12-26 三原の決定）
 - id: SRC-2124
   legacy_id: null
   title: Rao AK, Sobel J, Chatham-Stephens K, Luquez C. Clinical Guidelines for Diagnosis and Treatment of Botulism, 2021. MMWR Recomm Rep. 2021;70(2):1-30
@@ -26241,10 +26274,10 @@
   doi: null
   pmid: null
   pmcid: null
-  license_note: JIHS（旧・国立感染症研究所を含む）の資料。感染症情報提供サイトの全ページに「Copyright © Japan Institute for Health Security All Rights Reserved.」の表示があり、2026-12-26 三原の決定により RESTRICTED（同日 登録側が表示を確認）
+  license_note: JIHS（旧・国立感染症研究所を含む）の資料。感染症情報提供サイトの利用規約（https://id-info.jihs.go.jp/usage-contract.html）は政府標準利用規約（第1.0版）に準拠し、出典を記載すれば複製・翻案・商用利用ができるとするため GOV_JP（2026-12-26 三原の決定）。出典を明記し、加工した旨を示す
   legacy_basis_tag: null
   legal_basis: B
-  source_class: RESTRICTED
+  source_class: GOV_JP
   history:
   - date: '2026-10-29'
     by: claude-code
@@ -26252,6 +26285,9 @@
   - date: '2026-12-26'
     by: claude-code
     change: source_class を GOV_JP から RESTRICTED に変更（JIHS 資料の著作権表示、2026-12-26 三原の決定）。旧 license_note：政府標準利用規約
+  - date: '2026-12-26'
+    by: claude-code
+    change: source_class を RESTRICTED から GOV_JP に戻した（利用規約が政府標準利用規約に準拠するため再利用可とする、2026-12-26 三原の決定）
 - id: SRC-2126
   legacy_id: null
   title: 'Valour F, Sénéchal A, Dupieux C, et al. Actinomycosis: etiology, clinical features, diagnosis, treatment, and management. Infect Drug Resist. 2014;7:183-197'
@@ -26379,10 +26415,10 @@
   doi: null
   pmid: null
   pmcid: null
-  license_note: JIHS（旧・国立感染症研究所を含む）の資料。感染症情報提供サイトの全ページに「Copyright © Japan Institute for Health Security All Rights Reserved.」の表示があり、2026-12-26 三原の決定により RESTRICTED（同日 登録側が表示を確認）
+  license_note: JIHS（旧・国立感染症研究所を含む）の資料。感染症情報提供サイトの利用規約（https://id-info.jihs.go.jp/usage-contract.html）は政府標準利用規約（第1.0版）に準拠し、出典を記載すれば複製・翻案・商用利用ができるとするため GOV_JP（2026-12-26 三原の決定）。出典を明記し、加工した旨を示す
   legacy_basis_tag: null
   legal_basis: B
-  source_class: RESTRICTED
+  source_class: GOV_JP
   history:
   - date: '2026-10-29'
     by: claude-code
@@ -26390,6 +26426,9 @@
   - date: '2026-12-26'
     by: claude-code
     change: source_class を GOV_JP から RESTRICTED に変更（JIHS 資料の著作権表示、2026-12-26 三原の決定）。旧 license_note：政府標準利用規約
+  - date: '2026-12-26'
+    by: claude-code
+    change: source_class を RESTRICTED から GOV_JP に戻した（利用規約が政府標準利用規約に準拠するため再利用可とする、2026-12-26 三原の決定）
 - id: SRC-2152
   legacy_id: null
   title: Denning DW. Global incidence and mortality of severe fungal disease. Lancet Infect Dis. 2024;24(7)
@@ -26523,10 +26562,10 @@
   doi: null
   pmid: null
   pmcid: null
-  license_note: JIHS（旧・国立感染症研究所を含む）の資料。感染症情報提供サイトの全ページに「Copyright © Japan Institute for Health Security All Rights Reserved.」の表示があり、2026-12-26 三原の決定により RESTRICTED（同日 登録側が表示を確認）
+  license_note: JIHS（旧・国立感染症研究所を含む）の資料。感染症情報提供サイトの利用規約（https://id-info.jihs.go.jp/usage-contract.html）は政府標準利用規約（第1.0版）に準拠し、出典を記載すれば複製・翻案・商用利用ができるとするため GOV_JP（2026-12-26 三原の決定）。出典を明記し、加工した旨を示す
   legacy_basis_tag: null
   legal_basis: B
-  source_class: RESTRICTED
+  source_class: GOV_JP
   history:
   - date: '2026-10-29'
     by: claude-code
@@ -26534,6 +26573,9 @@
   - date: '2026-12-26'
     by: claude-code
     change: source_class を GOV_JP から RESTRICTED に変更（JIHS 資料の著作権表示、2026-12-26 三原の決定）。旧 license_note：政府標準利用規約
+  - date: '2026-12-26'
+    by: claude-code
+    change: source_class を RESTRICTED から GOV_JP に戻した（利用規約が政府標準利用規約に準拠するため再利用可とする、2026-12-26 三原の決定）
 - id: SRC-2161
   legacy_id: null
   title: Gaitanis G, Magiatis P, Hantschke M, Bassukas ID, Velegraki A. The Malassezia genus in skin and systemic diseases. Clin Microbiol Rev. 2012;25(1):106-141.
@@ -26574,10 +26616,10 @@
   doi: null
   pmid: null
   pmcid: null
-  license_note: JIHS（旧・国立感染症研究所を含む）の資料。感染症情報提供サイトの全ページに「Copyright © Japan Institute for Health Security All Rights Reserved.」の表示があり、2026-12-26 三原の決定により RESTRICTED（同日 登録側が表示を確認）
+  license_note: JIHS（旧・国立感染症研究所を含む）の資料。感染症情報提供サイトの利用規約（https://id-info.jihs.go.jp/usage-contract.html）は政府標準利用規約（第1.0版）に準拠し、出典を記載すれば複製・翻案・商用利用ができるとするため GOV_JP（2026-12-26 三原の決定）。出典を明記し、加工した旨を示す
   legacy_basis_tag: null
   legal_basis: B
-  source_class: RESTRICTED
+  source_class: GOV_JP
   history:
   - date: '2026-10-29'
     by: claude-code
@@ -26585,6 +26627,9 @@
   - date: '2026-12-26'
     by: claude-code
     change: source_class を GOV_JP から RESTRICTED に変更（JIHS 資料の著作権表示、2026-12-26 三原の決定）。旧 license_note：政府標準利用規約
+  - date: '2026-12-26'
+    by: claude-code
+    change: source_class を RESTRICTED から GOV_JP に戻した（利用規約が政府標準利用規約に準拠するため再利用可とする、2026-12-26 三原の決定）
 - id: SRC-2164
   legacy_id: null
   title: Shirley DT, Farr L, Watanabe K, Moonah S. A review of the global burden, new diagnostics, and current therapeutics for amebiasis. Open Forum Infect Dis. 2018;5(7):ofy161.
@@ -26652,10 +26697,10 @@
   doi: null
   pmid: null
   pmcid: null
-  license_note: JIHS（旧・国立感染症研究所を含む）の資料。感染症情報提供サイトの全ページに「Copyright © Japan Institute for Health Security All Rights Reserved.」の表示があり、2026-12-26 三原の決定により RESTRICTED（同日 登録側が表示を確認）
+  license_note: JIHS（旧・国立感染症研究所を含む）の資料。感染症情報提供サイトの利用規約（https://id-info.jihs.go.jp/usage-contract.html）は政府標準利用規約（第1.0版）に準拠し、出典を記載すれば複製・翻案・商用利用ができるとするため GOV_JP（2026-12-26 三原の決定）。出典を明記し、加工した旨を示す
   legacy_basis_tag: null
   legal_basis: B
-  source_class: RESTRICTED
+  source_class: GOV_JP
   history:
   - date: '2026-10-29'
     by: claude-code
@@ -26663,6 +26708,9 @@
   - date: '2026-12-26'
     by: claude-code
     change: source_class を GOV_JP から RESTRICTED に変更（JIHS 資料の著作権表示、2026-12-26 三原の決定）。旧 license_note：政府標準利用規約
+  - date: '2026-12-26'
+    by: claude-code
+    change: source_class を RESTRICTED から GOV_JP に戻した（利用規約が政府標準利用規約に準拠するため再利用可とする、2026-12-26 三原の決定）
 - id: SRC-2169
   legacy_id: null
   title: 国立感染症研究所. IASR Vol.22, 2001（クリプトスポリジウム症・ジアルジア症の特集記事）.
@@ -26670,10 +26718,10 @@
   doi: null
   pmid: null
   pmcid: null
-  license_note: JIHS（旧・国立感染症研究所を含む）の資料。感染症情報提供サイトの全ページに「Copyright © Japan Institute for Health Security All Rights Reserved.」の表示があり、2026-12-26 三原の決定により RESTRICTED（同日 登録側が表示を確認）
+  license_note: JIHS（旧・国立感染症研究所を含む）の資料。感染症情報提供サイトの利用規約（https://id-info.jihs.go.jp/usage-contract.html）は政府標準利用規約（第1.0版）に準拠し、出典を記載すれば複製・翻案・商用利用ができるとするため GOV_JP（2026-12-26 三原の決定）。出典を明記し、加工した旨を示す
   legacy_basis_tag: null
   legal_basis: B
-  source_class: RESTRICTED
+  source_class: GOV_JP
   history:
   - date: '2026-10-29'
     by: claude-code
@@ -26681,6 +26729,9 @@
   - date: '2026-12-26'
     by: claude-code
     change: source_class を GOV_JP から RESTRICTED に変更（JIHS 資料の著作権表示、2026-12-26 三原の決定）。旧 license_note：政府標準利用規約
+  - date: '2026-12-26'
+    by: claude-code
+    change: source_class を RESTRICTED から GOV_JP に戻した（利用規約が政府標準利用規約に準拠するため再利用可とする、2026-12-26 三原の決定）
 - id: SRC-2170
   legacy_id: null
   title: 'Adam RD. Giardia duodenalis: Biology and pathogenesis. Clin Microbiol Rev. 2021;34(4):e0002419.'
@@ -37146,10 +37197,10 @@
   doi: null
   pmid: null
   pmcid: null
-  license_note: JIHS（旧・国立感染症研究所を含む）の資料。感染症情報提供サイトの全ページに「Copyright © Japan Institute for Health Security All Rights Reserved.」の表示があり、2026-12-26 三原の決定により RESTRICTED（同日 登録側が表示を確認）
+  license_note: JIHS（旧・国立感染症研究所を含む）の資料。感染症情報提供サイトの利用規約（https://id-info.jihs.go.jp/usage-contract.html）は政府標準利用規約（第1.0版）に準拠し、出典を記載すれば複製・翻案・商用利用ができるとするため GOV_JP（2026-12-26 三原の決定）。出典を明記し、加工した旨を示す
   legacy_basis_tag: null
   legal_basis: B
-  source_class: RESTRICTED
+  source_class: GOV_JP
   history:
   - date: '2026-11-01'
     by: claude-code
@@ -37157,6 +37208,9 @@
   - date: '2026-12-26'
     by: claude-code
     change: source_class を GOV_JP から RESTRICTED に変更（JIHS 資料の著作権表示、2026-12-26 三原の決定）。旧 license_note：政府機関の公開ページ
+  - date: '2026-12-26'
+    by: claude-code
+    change: source_class を RESTRICTED から GOV_JP に戻した（利用規約が政府標準利用規約に準拠するため再利用可とする、2026-12-26 三原の決定）
 - id: SRC-4631
   legacy_id: null
   title: Gauer RL, Semidey MJ. Diagnosis and Treatment of Temporomandibular Disorders. Am Fam Physician. 2015;91(6):378-386.
@@ -37239,10 +37293,10 @@
   doi: null
   pmid: null
   pmcid: null
-  license_note: JIHS（旧・国立感染症研究所を含む）の資料。感染症情報提供サイトの全ページに「Copyright © Japan Institute for Health Security All Rights Reserved.」の表示があり、2026-12-26 三原の決定により RESTRICTED（同日 登録側が表示を確認）
+  license_note: JIHS（旧・国立感染症研究所を含む）の資料。感染症情報提供サイトの利用規約（https://id-info.jihs.go.jp/usage-contract.html）は政府標準利用規約（第1.0版）に準拠し、出典を記載すれば複製・翻案・商用利用ができるとするため GOV_JP（2026-12-26 三原の決定）。出典を明記し、加工した旨を示す
   legacy_basis_tag: null
   legal_basis: B
-  source_class: RESTRICTED
+  source_class: GOV_JP
   history:
   - date: '2026-11-01'
     by: claude-code
@@ -37250,6 +37304,9 @@
   - date: '2026-12-26'
     by: claude-code
     change: source_class を GOV_JP から RESTRICTED に変更（JIHS 資料の著作権表示、2026-12-26 三原の決定）。旧 license_note：政府機関の公開ページ
+  - date: '2026-12-26'
+    by: claude-code
+    change: source_class を RESTRICTED から GOV_JP に戻した（利用規約が政府標準利用規約に準拠するため再利用可とする、2026-12-26 三原の決定）
 - id: SRC-4722
   legacy_id: null
   title: Hamasuna R, Yasuda M, Takahashi S, Uehara S, Kawai Y, Miyairi I, Arakawa S, Kiyota H; JAID/JSC Guide/Guidelines Committee. The JAID/JSC guidelines to Clinical Management of Infectious Disease 2017 concerning male urethritis and related disorders. J Infect Chemother. 2021;27(4):546-554
@@ -59079,14 +59136,17 @@
   doi: null
   pmid: null
   pmcid: null
-  license_note: Copyright © JIHS. All Rights Reserved.（利用規約の確認まで RESTRICTED、2026-12-26 三原の決定）
+  license_note: JIHS（旧・国立感染症研究所を含む）の資料。感染症情報提供サイトの利用規約（https://id-info.jihs.go.jp/usage-contract.html）は政府標準利用規約（第1.0版）に準拠し、出典を記載すれば複製・翻案・商用利用ができるとするため GOV_JP（2026-12-26 三原の決定）。出典を明記し、加工した旨を示す
   legacy_basis_tag: null
   legal_basis: B
-  source_class: RESTRICTED
+  source_class: GOV_JP
   history:
   - date: '2026-12-26'
     by: claude-code
     change: 取り込み：raw/VI034_ingest.md の出典マスター表から
+  - date: '2026-12-26'
+    by: claude-code
+    change: source_class を RESTRICTED から GOV_JP に戻した（利用規約が政府標準利用規約に準拠するため再利用可とする、2026-12-26 三原の決定）
 - id: SRC-9455
   legacy_id: null
   title: 厚生労働省. 感染症法に基づく医師の届出のお願い 24 麻しん（届出基準）

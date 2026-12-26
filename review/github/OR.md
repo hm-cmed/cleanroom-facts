@@ -480,7 +480,7 @@
 
 - 条件：region: 日本／対象: 乳幼児
 - 不確実性：年齢分布については、国内では患者の5歳以下が全体の90%以上を占め、1歳代が最も多いと同出典に記載されている。発熱や頭痛に対してアセトアミノフェンを用いることもあるとされ、アセトアミノフェンは国内で解熱・鎮痛を適応として承認され保険適用されている。中国の単一の集団発生の内訳は OR-004 が担当する。
-- 出典：国立健康危機管理研究機構 感染症情報提供サイト「ヘルパンギーナ」（2014年7月23日改訂）　[リンク](https://www.niid.go.jp/niid/ja/kansennohanashi/515-herpangina.html)（区分 RESTRICTED）
+- 出典：国立健康危機管理研究機構 感染症情報提供サイト「ヘルパンギーナ」（2014年7月23日改訂）　[リンク](https://www.niid.go.jp/niid/ja/kansennohanashi/515-herpangina.html)（区分 GOV_JP）
 - 出題基準：医学各論 Ⅲ-10-A-④（ヘルパンギーナ、a）　コアカリ：PS-02-16-05 (id: JkxnuTo)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20OR-036&card_id=OR-036&version=884836e790)　（版 `884836e790`）
 
