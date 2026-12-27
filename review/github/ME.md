@@ -1,8 +1,8 @@
 # ME 医療者教育（卒前・卒後の養成制度、評価、教育手法、プロフェッショナリズム・安全・連携、教員と学習者） の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-26
+[← 一覧に戻る](README.md)　更新：2026-12-27
 
-全 192 件のうち、監修済み 0 件。
+全 195 件のうち、監修済み 0 件。
 
 ## コースディベロップメント
 
@@ -1497,7 +1497,34 @@
 - 出典：Kong LN, Yao Y, Chen SZ, Zhu JL. Prevalence and associated factors of burnout among nursing students: A systematic review and meta-analysis. Nurse Educ Today. 2023;121:105706　[DOI 10.1016/j.nedt.2022.105706](https://doi.org/10.1016/j.nedt.2022.105706)　[PMID 36577286](https://pubmed.ncbi.nlm.nih.gov/36577286/)（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-205&card_id=ME-205&version=0434284188)　（版 `0434284188`）
 
-**[ここまでの 3 件（ME-173〜ME-205）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20ME-173%E3%80%9CME-205&cards=ME-173%20cc137cc1d5%0AME-185%206deed3609c%0AME-205%200434284188)**
+### ME-209　出典照合済み・監修待ち
+
+> 研修医へのいじめの頻度を統合した2023年の系統的レビューとメタ解析（Álvarez Villalobosら）では、横断研究13件・参加者44,566人の統合で、いじめを受けた割合は51%（95%信頼区間36〜66%）であった。女性の研修医と、マイノリティ集団に属する研修医では、いじめを受けるオッズが高かった。
+
+- 条件：region: 国際／対象: 研修医
+- 不確実性：数値（横断研究13件・参加者44,566人、いじめの割合51%と95%信頼区間36〜66%）は PMC 収載の全文と抄録で確認した。対象は研修医に限られ、いじめの定義は持続的な否定的行為と力関係の不均衡を含むものとして各研究で扱われている。ライセンスは CC BY-NC-ND 4.0 のため改変不可であり、主張文は事実を自分の言葉で書き直した。 登録時（2026-12-27）に、識別子とライセンスを Crossref・PubMed で、数値を PubMed の抄録で照合した。Crossref の license でも CC BY-NC-ND 4.0 を確認した。
+- 出典：Álvarez Villalobos NA, De León Gutiérrez H, Ruiz Hernandez FG, Elizondo Omaña GG, Vaquera Alfaro HA, Carranza Guzmán FJ. Prevalence and associated factors of bullying in medical residents: A systematic review and meta-analysis. J Occup Health. 2023;65(1):e12418　[DOI 10.1002/1348-9585.12418](https://doi.org/10.1002/1348-9585.12418)　[PMID 37443455](https://pubmed.ncbi.nlm.nih.gov/37443455/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-209&card_id=ME-209&version=13b0fbd0b6)　（版 `13b0fbd0b6`）
+
+### ME-210　出典照合済み・監修待ち
+
+> 卒後医学教育における研修生への不当な扱いへの対策を集めた2026年のスコーピングレビュー（Gonzalezら）では、856件の記録から71件の研究（論文41件・抄録30件）が対象となり、内訳は教育・研修が56件、プログラムや方針が15件であった。研修は延べ3,909人の学習者に届いたが、大半は1回限りの実施であった。著者らは、対策が被害を受けた研修生への事後的な対処の教育に偏り、不当な扱いそのものの予防に向けた取り組みが不足していると指摘している。
+
+- 条件：region: 国際／対象: 研修医
+- 不確実性：数値（856件の記録、71件の研究と内訳、学習者3,909人）は PubMed 収載の抄録で確認した範囲に限る。対象は米国の英語文献（2015年1月〜2025年7月）であり、日本の研修制度への直接の当てはめはできない。2026年8月に Correction（10.1007/s11606-026-10723-w）が出ている。ライセンスは原著ページの実表示での確認が未了のため暫定とし、登録時に確認が必要である。 登録時（2026-12-27）に、識別子とライセンスを Crossref・PubMed で、数値を PubMed の抄録で照合した。Crossref の license は Springer Nature のテキスト・データマイニング用のみで CC 表示がなく、RESTRICTED とした。Correction（PMID 42608522）は PubMed に抄録がなく、訂正の中身は登録側では確かめていない。
+- 出典：Gonzalez CM, Alcegueire K, Mayer G, Shorter S, Greene RE. Structures and Interventions to Address Trainee Mistreatment in Graduate Medical Education: A Scoping Review. J Gen Intern Med. 2026　[DOI 10.1007/s11606-026-10632-y](https://doi.org/10.1007/s11606-026-10632-y)　[PMID 42527835](https://pubmed.ncbi.nlm.nih.gov/42527835/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-210&card_id=ME-210&version=08ea90dece)　（版 `08ea90dece`）
+
+### ME-211　出典照合済み・監修待ち
+
+> 学習環境への組織的な介入を評価した2025年の研究（Mollaら）では、教員開発・医師のウェルネス・学習環境委員会の3領域にわたる介入の前後を、卒業時質問票の回答で繰り返し比べた。介入後の時期には、教員のプロフェッショナリズムへの学生の評価は、隠れたカリキュラムに関する項目を除いて有意に改善したが、不当な扱いの出来事の頻度は、個人的な用務を求められる項目を除いて有意な変化がなかった。
+
+- 条件：region: 国際／対象: 医学生
+- 不確実性：内容は PMC 収載の全文と抄録で確認した。単一大学（カリフォルニア大学デービス校）での繰り返し横断研究であり、介入前（2016〜2018年）と介入後（2021〜2023年）の比較で、同じ学生の追跡ではない。ライセンスは CC BY-NC-ND 4.0 のため改変不可であり、主張文は事実を自分の言葉で書き直した。 登録時（2026-12-27）に、識別子とライセンスを Crossref・PubMed で、数値を PubMed の抄録で照合した。Crossref の license でも CC BY-NC-ND 4.0 を確認した。condition.region は「国際」だが、研究は米国の単一大学のものである。
+- 出典：Molla M, Servis M, Hodgens T, Akinjobi Z, Jain S. The Impact of Organisational Interventions on Student Perceptions of the Learning Environment: A Repeated Cross-Sectional Study. Clin Teach. 2025;22(1):e70026　[DOI 10.1111/tct.70026](https://doi.org/10.1111/tct.70026)　[PMID 39788542](https://pubmed.ncbi.nlm.nih.gov/39788542/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-211&card_id=ME-211&version=5f6e23f366)　（版 `5f6e23f366`）
+
+**[ここまでの 6 件（ME-173〜ME-211）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20ME-173%E3%80%9CME-211&cards=ME-173%20cc137cc1d5%0AME-185%206deed3609c%0AME-205%200434284188%0AME-209%2013b0fbd0b6%0AME-210%2008ea90dece%0AME-211%205f6e23f366)**
 
 ---
 

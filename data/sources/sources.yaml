@@ -59672,3 +59672,63 @@
   - date: '2026-12-26'
     by: claude-code
     change: 取り込み：raw/ME8_learning_strategies_ingest.md の出典マスター表から
+- id: SRC-9492
+  legacy_id: null
+  title: 'Álvarez Villalobos NA, De León Gutiérrez H, Ruiz Hernandez FG, Elizondo Omaña GG, Vaquera Alfaro HA, Carranza Guzmán FJ. Prevalence and associated factors of bullying in medical residents: A systematic review and meta-analysis. J Occup Health. 2023;65(1):e12418'
+  citation: 'Álvarez Villalobos NA, De León Gutiérrez H, Ruiz Hernandez FG, Elizondo Omaña GG, Vaquera Alfaro HA, Carranza Guzmán FJ. Prevalence and associated factors of bullying in medical residents: A systematic review and meta-analysis. J Occup Health. 2023;65(1):e12418'
+  doi: 10.1002/1348-9585.12418
+  pmid: '37443455'
+  pmcid: null
+  license_note: CC BY-NC-ND 4.0（PMC10345236 の表示。© 2023 The Authors）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-27'
+    by: claude-code
+    change: 取り込み：raw/ME033_EB031_ingest.md の出典マスター表から
+- id: SRC-9493
+  legacy_id: null
+  title: 'Gonzalez CM, Alcegueire K, Mayer G, Shorter S, Greene RE. Structures and Interventions to Address Trainee Mistreatment in Graduate Medical Education: A Scoping Review. J Gen Intern Med. 2026'
+  citation: 'Gonzalez CM, Alcegueire K, Mayer G, Shorter S, Greene RE. Structures and Interventions to Address Trainee Mistreatment in Graduate Medical Education: A Scoping Review. J Gen Intern Med. 2026'
+  doi: 10.1007/s11606-026-10632-y
+  pmid: '42527835'
+  pmcid: null
+  license_note: CC 表示なし（Crossref の license は Springer Nature の TDM 用のみ、2026-12-27 登録時）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-27'
+    by: claude-code
+    change: 取り込み：raw/ME033_EB031_ingest.md の出典マスター表から
+- id: SRC-9494
+  legacy_id: null
+  title: 'Molla M, Servis M, Hodgens T, Akinjobi Z, Jain S. The Impact of Organisational Interventions on Student Perceptions of the Learning Environment: A Repeated Cross-Sectional Study. Clin Teach. 2025;22(1):e70026'
+  citation: 'Molla M, Servis M, Hodgens T, Akinjobi Z, Jain S. The Impact of Organisational Interventions on Student Perceptions of the Learning Environment: A Repeated Cross-Sectional Study. Clin Teach. 2025;22(1):e70026'
+  doi: 10.1111/tct.70026
+  pmid: '39788542'
+  pmcid: null
+  license_note: CC BY-NC-ND 4.0（PMC11717492 の表示。© 2025 The Author(s)）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-27'
+    by: claude-code
+    change: 取り込み：raw/ME033_EB031_ingest.md の出典マスター表から
+- id: SRC-9496
+  legacy_id: null
+  title: 'Pinheiro-Guedes L, Martinho C, Martins MRO. Logistic Regression: Limitations in the Estimation of Measures of Association with Binary Health Outcomes. Acta Med Port. 2024;37(10):697-705'
+  citation: 'Pinheiro-Guedes L, Martinho C, Martins MRO. Logistic Regression: Limitations in the Estimation of Measures of Association with Binary Health Outcomes. Acta Med Port. 2024;37(10):697-705'
+  doi: 10.20344/amp.21435
+  pmid: '39366365'
+  pmcid: null
+  license_note: CC BY-NC 4.0（Crossref の license 欄で確認、2026-12-27 登録時。規則上 RESTRICTED）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-27'
+    by: claude-code
+    change: 取り込み：raw/ME033_EB031_ingest.md の出典マスター表から

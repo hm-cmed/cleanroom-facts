@@ -1,15 +1,15 @@
-# Phase 3：識別子とライセンスの照合（2026-12-25、対象 ME）
+# Phase 3：識別子とライセンスの照合（2026-12-27、対象 ME）
 
 生成：`scripts/verify_ids.py`。API 応答は `.cache/`（git 管理外）。
 
 ## 1. 概要
 
-- 照合したカード：158 件（retired を除く）
-- DOI を Crossref で解決：80 件
+- 照合したカード：195 件（retired を除く）
+- DOI を Crossref で解決：115 件
 - 識別子を API で補完：0 件
 - 食い違い：0 件
 - source_class の判定差：1 件
-- unresolved（API 失敗）：0 件
+- unresolved（API 失敗）：1 件
 - 識別子なしで候補を出したもの：10 件
 
 ## 2. 食い違い（書き換えていない）
@@ -34,7 +34,7 @@ ES・GD・IN・LV は人間の委任により判定値を反映済み。HP・UG 
 
 ## 5. unresolved
 
-なし
+- ME-206: https://doi.org/ra/10.24744: HTTPSConnectionPool(host='doi.org', port=443): Max retries exceeded with url: /ra/10.24744 (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)')))
 
 ## 6. カードごとの結果
 
@@ -198,3 +198,40 @@ ES・GD・IN・LV は人間の委任により判定値を反映済み。HP・UG 
 | ME-171 | True | True | https://creativecommons.org/licenses/by/4.0/ |  |
 | ME-172 | True | True | https://doi.org/10.1080/policies-text-data-mining |  |
 | ME-173 | True | True | https://creativecommons.org/licenses/by-nc/3.0/ |  |
+| ME-174 | True | True | https://journals.sagepub.com/page/policies/text-and-data-mining-license |  |
+| ME-175 | True | True | http://www.apa.org/pubs/journals/resources/open-access.aspx |  |
+| ME-176 | True | True | http://onlinelibrary.wiley.com/termsAndConditions#vor |  |
+| ME-177 | True | True | http://onlinelibrary.wiley.com/termsAndConditions#vor |  |
+| ME-178 | True | True | https://creativecommons.org/licenses/by/4.0 |  |
+| ME-179 | True | True | https://creativecommons.org/licenses/by/4.0 |  |
+| ME-180 | True | True | http://www.springer.com/tdm |  |
+| ME-181 | True | True | https://creativecommons.org/licenses/by/4.0 |  |
+| ME-182 | True | True | http://onlinelibrary.wiley.com/termsAndConditions#vor |  |
+| ME-183 | True | True | https://creativecommons.org/licenses/by/4.0 |  |
+| ME-184 | True | True | https://journals.sagepub.com/page/policies/text-and-data-mining-license |  |
+| ME-185 | True | True | https://www.elsevier.com/tdm/userlicense/1.0/ |  |
+| ME-186 | True | True | — | Crossrefに license の記載なし（source_class は現状維持） |
+| ME-187 | True | True | https://creativecommons.org/licenses/by/4.0 |  |
+| ME-188 | True | True | — | Crossrefに license の記載なし（source_class は現状維持） |
+| ME-189 | True | True | — | Crossrefに license の記載なし（source_class は現状維持） |
+| ME-190 | True | True | — | Crossrefに license の記載なし（source_class は現状維持） |
+| ME-191 | True | True | — | Crossrefに license の記載なし（source_class は現状維持） |
+| ME-192 | True | True | https://creativecommons.org/licenses/by-nc-nd/4.0 |  |
+| ME-193 | True | True | — | Crossrefに license の記載なし（source_class は現状維持） |
+| ME-194 | True | True | http://creativecommons.org/licenses/by/4.0/ |  |
+| ME-195 | True | True | — | Crossrefに license の記載なし（source_class は現状維持） |
+| ME-196 | True | True | https://www.elsevier.com/tdm/userlicense/1.0/ |  |
+| ME-197 | True | True | https://creativecommons.org/licenses/by-nc-nd/4.0 |  |
+| ME-198 | True | True | https://creativecommons.org/licenses/by-nc-nd/4.0 |  |
+| ME-199 | True | True | https://creativecommons.org/licenses/by-nc-nd/4.0 |  |
+| ME-200 | True | True | — | Crossrefに license の記載なし（source_class は現状維持） |
+| ME-201 | True | True | — | Crossrefに license の記載なし（source_class は現状維持） |
+| ME-202 | True | True | http://creativecommons.org/licenses/by-nc/4.0/ |  |
+| ME-203 | True | True | https://journals.sagepub.com/page/policies/text-and-data-mining-license |  |
+| ME-204 | True | True | https://creativecommons.org/licenses/by/4.0/ |  |
+| ME-205 | True | True | https://www.elsevier.com/tdm/userlicense/1.0/ |  |
+| ME-206 | False | None | — | unresolved：https://doi.org/ra/10.24744: HTTPSConnectionPool(host='doi.org', port=443): Max retries exceeded with url: /ra/10.24744 (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)'))) |
+| ME-207 | False | None | — | 識別子なし（公的資料・企業資料・和文資料、または出典未取得）。Crossref 検索の対象外 |
+| ME-209 | True | True | https://creativecommons.org/licenses/by-nc-nd/4.0/ |  |
+| ME-210 | True | True | https://www.springernature.com/gp/researchers/text-and-data-mining |  |
+| ME-211 | True | True | http://creativecommons.org/licenses/by-nc-nd/4.0/ |  |

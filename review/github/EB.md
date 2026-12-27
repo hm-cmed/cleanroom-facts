@@ -1,8 +1,8 @@
 # EB 根拠に基づく医療・研究方法（EBM、レビュー論文の作成、診療ガイドラインの作成、患者・市民参画） の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-26
+[← 一覧に戻る](README.md)　更新：2026-12-27
 
-全 59 件のうち、監修済み 0 件。
+全 61 件のうち、監修済み 0 件。
 
 ## EBMの基礎
 
@@ -297,7 +297,25 @@
 - 出典：Benda NC, Zikmund-Fisher BJ, Sharma MM, Johnson SB, Demetres M, Delgado D, Ancker JS. How Difference Tasks Are Affected by Probability Format, Part 1: A Making Numbers Meaningful Systematic Review. MDM Policy Pract. 2025;10(1)　[DOI 10.1177/23814683241294077](https://doi.org/10.1177/23814683241294077)　[PMID 39995776](https://pubmed.ncbi.nlm.nih.gov/39995776/)（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-059&card_id=EB-059&version=101eeef25a)　（版 `101eeef25a`）
 
-**[ここまでの 1 件（EB-059）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20EB-059&cards=EB-059%20101eeef25a)**
+### EB-061　出典照合済み・監修待ち
+
+> ランダム化試験の報告指針であるCONSORTの2025年版（Hopewellら）は30項目のチェックリストからなり、二値アウトカムの結果については、相対的な効果の大きさと絶対的な効果の大きさの両方を示すことが求められている（項目26）。
+
+- 条件：region: 国際／対象: 医療者・研究者
+- 不確実性：項目26の文言は CONSORT 2025 チェックリスト（BMJ版とJAMA版の補足資料）で確認した。同声明は JAMA（DOI 10.1001/jama.2025.4347）にも同時掲載されている。本カードは二値アウトカムの効果の示し方に関する項目に限る。 登録時（2026-12-27）に、識別子とライセンスを Crossref・PubMed で、数値を PubMed の抄録で照合した。CONSORT 2025 声明は既存の出典 SRC-9419 と同じ文献のため、仮番号 SRC-9495 を SRC-9419 に寄せた（SRC-9495 は欠番）。項目26の文言は抄録には現れず、作り手がチェックリストで確かめた範囲である。CONSORT 2025 の30項目は EB-053 にもある。
+- 出典：Hopewell S, Chan AW, Collins GS, Hróbjartsson A, Moher D, Schulz KF, Tunn R, Aggarwal R, Berkwits M, Berlin JA, et al. CONSORT 2025 statement: updated guideline for reporting randomized trials. BMJ. 2025;388:e081123　[DOI 10.1136/bmj-2024-081123](https://doi.org/10.1136/bmj-2024-081123)　[PMID 40228833](https://pubmed.ncbi.nlm.nih.gov/40228833/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-061&card_id=EB-061&version=440c95e063)　（版 `440c95e063`）
+
+### EB-062　出典照合済み・監修待ち
+
+> よくある二値アウトカムを扱った2024年の比較研究（Pinheiro-Guedesら）では、2件の横断研究で、ロジスティック回帰によるオッズ比と、割合の比を直接推定するモデルを比べた。移民の救急医療へのアクセスを調べた研究では、オッズ比は1.584（95%信頼区間1.026〜2.446）だったのに対し、割合の比は1.217（対数二項モデル）と1.130（頑健なポアソン回帰）で、オッズ比の方が大きく出た。著者らは、アウトカムがよくあるほどオッズ比による過大評価が大きくなり、頑健なポアソン回帰が代替になるとしている。
+
+- 条件：region: 国際／対象: 医療者・研究者
+- 不確実性：数値（オッズ比1.584と95%信頼区間、割合の比1.217と1.130）は PubMed 収載の抄録と原著ページで確認した。もう1件の研究（大気汚染と精神的健康）ではオッズ比と割合の比はほぼ一致した（1.015と1.012）。ライセンスは原著ページの実表示での確認が未了のため暫定とし、登録時に確認が必要である。 登録時（2026-12-27）に、識別子とライセンスを Crossref・PubMed で、数値を PubMed の抄録で照合した。Crossref の license は CC BY-NC 4.0 で、規則上 RESTRICTED とした。
+- 出典：Pinheiro-Guedes L, Martinho C, Martins MRO. Logistic Regression: Limitations in the Estimation of Measures of Association with Binary Health Outcomes. Acta Med Port. 2024;37(10):697-705　[DOI 10.20344/amp.21435](https://doi.org/10.20344/amp.21435)　[PMID 39366365](https://pubmed.ncbi.nlm.nih.gov/39366365/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-062&card_id=EB-062&version=ef64a327d5)　（版 `ef64a327d5`）
+
+**[ここまでの 3 件（EB-059〜EB-062）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20EB-059%E3%80%9CEB-062&cards=EB-059%20101eeef25a%0AEB-061%20440c95e063%0AEB-062%20ef64a327d5)**
 
 ---
 
