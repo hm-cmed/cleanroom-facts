@@ -1,0 +1,13 @@
+# ME_034・EB_032 補強
+round: VS1228
+name: ME_034・EB_032 補強カード
+id_start:
+  "ME": 212
+  "EB": 63
+src_range:
+- 9497
+- 9498
+target_cards:
+- 2
+- 2
+targets: []

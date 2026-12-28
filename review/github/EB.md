@@ -1,8 +1,8 @@
 # EB 根拠に基づく医療・研究方法（EBM、レビュー論文の作成、診療ガイドラインの作成、患者・市民参画） の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-27
+[← 一覧に戻る](README.md)　更新：2026-12-28
 
-全 61 件のうち、監修済み 0 件。
+全 62 件のうち、監修済み 0 件。
 
 ## EBMの基礎
 
@@ -315,7 +315,16 @@
 - 出典：Pinheiro-Guedes L, Martinho C, Martins MRO. Logistic Regression: Limitations in the Estimation of Measures of Association with Binary Health Outcomes. Acta Med Port. 2024;37(10):697-705　[DOI 10.20344/amp.21435](https://doi.org/10.20344/amp.21435)　[PMID 39366365](https://pubmed.ncbi.nlm.nih.gov/39366365/)（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-062&card_id=EB-062&version=ef64a327d5)　（版 `ef64a327d5`）
 
-**[ここまでの 3 件（EB-059〜EB-062）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20EB-059%E3%80%9CEB-062&cards=EB-059%20101eeef25a%0AEB-061%20440c95e063%0AEB-062%20ef64a327d5)**
+### EB-063　出典照合済み・監修待ち
+
+> ハザード比と他の効果指標を比べた2024年の応用論文（Latourら）では、大腸がんの臨床試験2件のデータを用い、無増悪生存についてハザード比は0.82（95%信頼区間0.71〜0.93）であったのに対し、累積の発生割合の比（リスク比）は0.99（95%信頼区間0.96〜1.02）で、2つの指標は異なる結論を示した。比例ハザードからのずれも大きく、治療でハザードが下がったのは最初の約1.75年で、その後は上がっていた。著者らは、複数の効果指標で効果を示す価値を指摘している。
+
+- 条件：region: 国際／対象: 医療者・研究者
+- 不確実性：数値（ハザード比0.82と95%信頼区間0.71〜0.93、リスク比0.99と95%信頼区間0.96〜1.02、約1.75年）はPMC収載の全文で確認した。対象は転移性大腸がんの試験2件の応用例であり、薬剤の効果そのものを一般化するものではない。主張文は事実を自分の言葉で書き直した。登録側の照合（2026-12-28）：数値（HR 0.82［0.71〜0.93］、リスク比0.99［0.96〜1.02］、約1.75年）をPubMed抄録で確認。PMC12955805の表示は© 2024 John Wiley & Sons Ltd.でCC表示なし、Crossrefのlicense欄はWileyの利用規約のみのためRESTRICTED。
+- 出典：Latour CD, Su IH, Delgado M, Pate V, Poole C, Edwards JK, Stürmer T, Lund JL, Jonsson Funk M. Hazard Ratios and Alternative Effect Measures: An Applied Illustration. Pharmacoepidemiol Drug Saf. 2024;33(9):e5885　[DOI 10.1002/pds.5885](https://doi.org/10.1002/pds.5885)　[PMID 39212064](https://pubmed.ncbi.nlm.nih.gov/39212064/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-063&card_id=EB-063&version=8b2c0b88d5)　（版 `8b2c0b88d5`）
+
+**[ここまでの 4 件（EB-059〜EB-063）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20EB-059%E3%80%9CEB-063&cards=EB-059%20101eeef25a%0AEB-061%20440c95e063%0AEB-062%20ef64a327d5%0AEB-063%208b2c0b88d5)**
 
 ---
 

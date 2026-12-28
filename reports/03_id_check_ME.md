@@ -1,11 +1,11 @@
-# Phase 3：識別子とライセンスの照合（2026-12-27、対象 ME）
+# Phase 3：識別子とライセンスの照合（2026-12-28、対象 ME）
 
 生成：`scripts/verify_ids.py`。API 応答は `.cache/`（git 管理外）。
 
 ## 1. 概要
 
-- 照合したカード：195 件（retired を除く）
-- DOI を Crossref で解決：115 件
+- 照合したカード：196 件（retired を除く）
+- DOI を Crossref で解決：116 件
 - 識別子を API で補完：0 件
 - 食い違い：0 件
 - source_class の判定差：1 件
@@ -235,3 +235,4 @@ ES・GD・IN・LV は人間の委任により判定値を反映済み。HP・UG 
 | ME-209 | True | True | https://creativecommons.org/licenses/by-nc-nd/4.0/ |  |
 | ME-210 | True | True | https://www.springernature.com/gp/researchers/text-and-data-mining |  |
 | ME-211 | True | True | http://creativecommons.org/licenses/by-nc-nd/4.0/ |  |
+| ME-212 | True | True | https://creativecommons.org/licenses/by/4.0/ |  |

@@ -59732,3 +59732,33 @@
   - date: '2026-12-27'
     by: claude-code
     change: 取り込み：raw/ME033_EB031_ingest.md の出典マスター表から
+- id: SRC-9497
+  legacy_id: null
+  title: Di Vincenzo M, Arsenio E, Della Rocca B, Rosa A, Tretola L, Toricco R, Boiano A, Catapano P, Cavaliere S, Volpicelli A, Sampogna G, Fiorillo A. Is There a Burnout Epidemic among Medical Students? Results from a Systematic Review. Medicina (Kaunas). 2024;60(4):575
+  citation: Di Vincenzo M, Arsenio E, Della Rocca B, Rosa A, Tretola L, Toricco R, Boiano A, Catapano P, Cavaliere S, Volpicelli A, Sampogna G, Fiorillo A. Is There a Burnout Epidemic among Medical Students? Results from a Systematic Review. Medicina (Kaunas). 2024;60(4):575
+  doi: 10.3390/medicina60040575
+  pmid: '38674221'
+  pmcid: null
+  license_note: CC BY 4.0（Crossref の license 欄と PMC11052230 の表示で確認）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-28'
+    by: claude-code
+    change: 取り込み：raw/ME034_EB032_ingest.md の出典マスター表から
+- id: SRC-9498
+  legacy_id: null
+  title: 'Latour CD, Su IH, Delgado M, Pate V, Poole C, Edwards JK, Stürmer T, Lund JL, Jonsson Funk M. Hazard Ratios and Alternative Effect Measures: An Applied Illustration. Pharmacoepidemiol Drug Saf. 2024;33(9):e5885'
+  citation: 'Latour CD, Su IH, Delgado M, Pate V, Poole C, Edwards JK, Stürmer T, Lund JL, Jonsson Funk M. Hazard Ratios and Alternative Effect Measures: An Applied Illustration. Pharmacoepidemiol Drug Saf. 2024;33(9):e5885'
+  doi: 10.1002/pds.5885
+  pmid: '39212064'
+  pmcid: null
+  license_note: CC 表示なし（© 2024 John Wiley & Sons Ltd.。PMC は著者原稿）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-28'
+    by: claude-code
+    change: 取り込み：raw/ME034_EB032_ingest.md の出典マスター表から

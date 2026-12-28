@@ -1,8 +1,8 @@
 # ME 医療者教育（卒前・卒後の養成制度、評価、教育手法、プロフェッショナリズム・安全・連携、教員と学習者） の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-27
+[← 一覧に戻る](README.md)　更新：2026-12-28
 
-全 195 件のうち、監修済み 0 件。
+全 196 件のうち、監修済み 0 件。
 
 ## コースディベロップメント
 
@@ -1524,7 +1524,16 @@
 - 出典：Molla M, Servis M, Hodgens T, Akinjobi Z, Jain S. The Impact of Organisational Interventions on Student Perceptions of the Learning Environment: A Repeated Cross-Sectional Study. Clin Teach. 2025;22(1):e70026　[DOI 10.1111/tct.70026](https://doi.org/10.1111/tct.70026)　[PMID 39788542](https://pubmed.ncbi.nlm.nih.gov/39788542/)（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-211&card_id=ME-211&version=5f6e23f366)　（版 `5f6e23f366`）
 
-**[ここまでの 6 件（ME-173〜ME-211）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20ME-173%E3%80%9CME-211&cards=ME-173%20cc137cc1d5%0AME-185%206deed3609c%0AME-205%200434284188%0AME-209%2013b0fbd0b6%0AME-210%2008ea90dece%0AME-211%205f6e23f366)**
+### ME-212　出典照合済み・監修待ち
+
+> 医学生の燃え尽きを扱った2024年の系統的レビュー（Di Vincenzoら）では、妥当性が確認された尺度を用い頻度を示した研究64件が集められた。各研究の対象は51人から2,682人で、報告された燃え尽きの頻度は5.6%から88%まで幅があった。予測に関わる要因として、医学教育をやめたいという考え、つらい出来事、支えの不足、不満、意欲の低さが挙げられた。
+
+- 条件：region: 国際／対象: 医学生
+- 不確実性：数値（研究64件、対象51人から2,682人、頻度5.6%から88%）はPubMed収載の抄録で確認した。このレビューは頻度を1つの値に統合しておらず、研究間の幅の大きさを示すものとして使う。主張文は事実を自分の言葉で書き直した。登録側の照合（2026-12-28）：数値（研究64件、51〜2,682人、5.6〜88%）と予測因子をPubMed抄録で確認。ライセンスはCrossrefのlicense欄とPMC11052230の表示でCC BY 4.0を確認。
+- 出典：Di Vincenzo M, Arsenio E, Della Rocca B, Rosa A, Tretola L, Toricco R, Boiano A, Catapano P, Cavaliere S, Volpicelli A, Sampogna G, Fiorillo A. Is There a Burnout Epidemic among Medical Students? Results from a Systematic Review. Medicina (Kaunas). 2024;60(4):575　[DOI 10.3390/medicina60040575](https://doi.org/10.3390/medicina60040575)　[PMID 38674221](https://pubmed.ncbi.nlm.nih.gov/38674221/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-212&card_id=ME-212&version=2829814f61)　（版 `2829814f61`）
+
+**[ここまでの 7 件（ME-173〜ME-212）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20ME-173%E3%80%9CME-212&cards=ME-173%20cc137cc1d5%0AME-185%206deed3609c%0AME-205%200434284188%0AME-209%2013b0fbd0b6%0AME-210%2008ea90dece%0AME-211%205f6e23f366%0AME-212%202829814f61)**
 
 ---
 
