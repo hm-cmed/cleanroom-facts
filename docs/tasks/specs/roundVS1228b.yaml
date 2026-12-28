@@ -1,0 +1,12 @@
+# ME_034 v2 対策補強
+round: VS1228b
+name: ME_034 v2 対策補強カード
+id_start:
+  "ME": 213
+src_range:
+- 9499
+- 9501
+target_cards:
+- 3
+- 3
+targets: []

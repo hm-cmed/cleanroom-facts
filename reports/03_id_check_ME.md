@@ -4,8 +4,8 @@
 
 ## 1. 概要
 
-- 照合したカード：196 件（retired を除く）
-- DOI を Crossref で解決：116 件
+- 照合したカード：199 件（retired を除く）
+- DOI を Crossref で解決：119 件
 - 識別子を API で補完：0 件
 - 食い違い：0 件
 - source_class の判定差：1 件
@@ -236,3 +236,6 @@ ES・GD・IN・LV は人間の委任により判定値を反映済み。HP・UG 
 | ME-210 | True | True | https://www.springernature.com/gp/researchers/text-and-data-mining |  |
 | ME-211 | True | True | http://creativecommons.org/licenses/by-nc-nd/4.0/ |  |
 | ME-212 | True | True | https://creativecommons.org/licenses/by/4.0/ |  |
+| ME-213 | True | True | — | Crossrefに license の記載なし（source_class は現状維持） |
+| ME-214 | True | True | — | Crossrefに license の記載なし（source_class は現状維持） |
+| ME-215 | True | True | http://creativecommons.org/licenses/by-nc/4.0/ |  |

@@ -59762,3 +59762,48 @@
   - date: '2026-12-28'
     by: claude-code
     change: 取り込み：raw/ME034_EB032_ingest.md の出典マスター表から
+- id: SRC-9499
+  legacy_id: null
+  title: 'Panagioti M, Panagopoulou E, Bower P, Lewith G, Kontopantelis E, Chew-Graham C, Dawson S, van Marwijk H, Geraghty K, Esmail A. Controlled Interventions to Reduce Burnout in Physicians: A Systematic Review and Meta-analysis. JAMA Intern Med. 2017;177(2):195-205'
+  citation: 'Panagioti M, Panagopoulou E, Bower P, Lewith G, Kontopantelis E, Chew-Graham C, Dawson S, van Marwijk H, Geraghty K, Esmail A. Controlled Interventions to Reduce Burnout in Physicians: A Systematic Review and Meta-analysis. JAMA Intern Med. 2017;177(2):195-205'
+  doi: 10.1001/jamainternmed.2016.7674
+  pmid: '27918798'
+  pmcid: null
+  license_note: CC 表示なし（© American Medical Association）。2024年に訂正あり（PMID 39186295）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-28'
+    by: claude-code
+    change: 取り込み：raw/ME034v2_ingest.md の出典マスター表から
+- id: SRC-9500
+  legacy_id: null
+  title: 'Wasson LT, Cusmano A, Meli L, Louh I, Falzon L, Hampsey M, Young G, Shaffer J, Davidson KW. Association Between Learning Environment Interventions and Medical Student Well-being: A Systematic Review. JAMA. 2016;316(21):2237-2252'
+  citation: 'Wasson LT, Cusmano A, Meli L, Louh I, Falzon L, Hampsey M, Young G, Shaffer J, Davidson KW. Association Between Learning Environment Interventions and Medical Student Well-being: A Systematic Review. JAMA. 2016;316(21):2237-2252'
+  doi: 10.1001/jama.2016.17573
+  pmid: '27923091'
+  pmcid: null
+  license_note: CC 表示なし（© American Medical Association、PMC は著者原稿）。2019年に序論の訂正あり（PMID 30778583）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-28'
+    by: claude-code
+    change: 取り込み：raw/ME034v2_ingest.md の出典マスター表から
+- id: SRC-9501
+  legacy_id: null
+  title: 'Bennett-Weston A, Keshtkar L, Jones M, Sanders C, Lewis C, Nockels K, Solomon J, Howick J. Interventions to promote medical student well-being: an overview of systematic reviews. BMJ Open. 2024;14(5):e082910'
+  citation: 'Bennett-Weston A, Keshtkar L, Jones M, Sanders C, Lewis C, Nockels K, Solomon J, Howick J. Interventions to promote medical student well-being: an overview of systematic reviews. BMJ Open. 2024;14(5):e082910'
+  doi: 10.1136/bmjopen-2023-082910
+  pmid: '38724055'
+  pmcid: null
+  license_note: CC BY-NC 4.0（Crossref の license 欄と PMC11086405 の表示）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-28'
+    by: claude-code
+    change: 取り込み：raw/ME034v2_ingest.md の出典マスター表から
