@@ -1,0 +1,12 @@
+# TORS_001 補強
+round: VS1229
+name: TORS_001 補強カード
+id_start:
+  "GU": 44
+src_range:
+- 9502
+- 9508
+target_cards:
+- 5
+- 5
+targets: []

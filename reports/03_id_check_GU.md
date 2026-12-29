@@ -1,16 +1,16 @@
-# Phase 3：識別子とライセンスの照合（2026-12-18、対象 GU）
+# Phase 3：識別子とライセンスの照合（2026-12-29、対象 GU）
 
 生成：`scripts/verify_ids.py`。API 応答は `.cache/`（git 管理外）。
 
 ## 1. 概要
 
-- 照合したカード：43 件（retired を除く）
-- DOI を Crossref で解決：35 件
+- 照合したカード：48 件（retired を除く）
+- DOI を Crossref で解決：38 件
 - 識別子を API で補完：0 件
 - 食い違い：0 件
 - source_class の判定差：0 件
-- unresolved（API 失敗）：0 件
-- 識別子なしで候補を出したもの：1 件
+- unresolved（API 失敗）：1 件
+- 識別子なしで候補を出したもの：2 件
 
 ## 2. 食い違い（書き換えていない）
 
@@ -34,7 +34,7 @@ ES・GD・IN・LV は人間の委任により判定値を反映済み。HP・UG 
 
 ## 5. unresolved
 
-なし
+- GU-046: https://api.crossref.org/works: 再試行の上限
 
 ## 6. カードごとの結果
 
@@ -83,3 +83,8 @@ ES・GD・IN・LV は人間の委任により判定値を反映済み。HP・UG 
 | GU-041 | True | True | https://www.karger.com/Services/SiteLicenses |  |
 | GU-042 | True | True | — | Crossrefに license の記載なし（source_class は現状維持） |
 | GU-043 | False | None | — | 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力 |
+| GU-044 | True | True | — | Crossrefに license の記載なし（source_class は現状維持） |
+| GU-045 | True | True | https://www.elsevier.com/tdm/userlicense/1.0/ |  |
+| GU-046 | False | None | — | unresolved：https://api.crossref.org/works: 再試行の上限 |
+| GU-047 | True | True | https://www.elsevier.com/tdm/userlicense/1.0/ |  |
+| GU-048 | False | None | — | 識別子なし。Crossref の候補 3 件を proposals/id_candidates.csv に出力 |

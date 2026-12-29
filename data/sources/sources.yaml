@@ -59807,3 +59807,78 @@
   - date: '2026-12-28'
     by: claude-code
     change: 取り込み：raw/ME034v2_ingest.md の出典マスター表から
+- id: SRC-9504
+  legacy_id: null
+  title: 'George AO, Olalekan A, Omiko R, et al. Trends in the Management of Testicular Torsion: A Scoping Review of Delays and Outcomes. Cureus. 2025;17(9):e92624'
+  citation: 'George AO, Olalekan A, Omiko R, et al. Trends in the Management of Testicular Torsion: A Scoping Review of Delays and Outcomes. Cureus. 2025;17(9):e92624'
+  doi: 10.7759/cureus.92624
+  pmid: '41111774'
+  pmcid: null
+  license_note: ライセンスを API で確認できず（Cureus は通常 CC BY 4.0、要確認）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: UNKNOWN
+  history:
+  - date: '2026-12-29'
+    by: claude-code
+    change: 取り込み：raw/GU044_048_ingest.md の出典マスター表から
+- id: SRC-9505
+  legacy_id: null
+  title: Pogorelić Z, Mrklić I, Jurić I. Do not forget to include testicular torsion in differential diagnosis of lower acute abdominal pain in young males. J Pediatr Urol. 2013;9(6 Pt B):1161-1165
+  citation: Pogorelić Z, Mrklić I, Jurić I. Do not forget to include testicular torsion in differential diagnosis of lower acute abdominal pain in young males. J Pediatr Urol. 2013;9(6 Pt B):1161-1165
+  doi: 10.1016/j.jpurol.2013.04.018
+  pmid: '23743132'
+  pmcid: null
+  license_note: CC 表示なし（Elsevier）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-29'
+    by: claude-code
+    change: 取り込み：raw/GU044_048_ingest.md の出典マスター表から
+- id: SRC-9506
+  legacy_id: null
+  title: European Association of Urology. EAU Guidelines on Paediatric Urology. EAU Guidelines Office.（第8章 Acute Scrotum、uroweb 掲載版、2026-12-29 確認）
+  citation: European Association of Urology. EAU Guidelines on Paediatric Urology. EAU Guidelines Office.（第8章 Acute Scrotum、uroweb 掲載版、2026-12-29 確認）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: © EAU、CC 表示なし
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-29'
+    by: claude-code
+    change: 取り込み：raw/GU044_048_ingest.md の出典マスター表から
+- id: SRC-9507
+  legacy_id: null
+  title: Barbosa JA, Tiseo BC, Barayan GA, Rosman BM, Torricelli FCM, Passerotti CC, et al. Development and initial validation of a scoring system to diagnose testicular torsion in children. J Urol. 2013;189(5):1859-1864
+  citation: Barbosa JA, Tiseo BC, Barayan GA, Rosman BM, Torricelli FCM, Passerotti CC, et al. Development and initial validation of a scoring system to diagnose testicular torsion in children. J Urol. 2013;189(5):1859-1864
+  doi: 10.1016/j.juro.2012.10.056
+  pmid: '23103800'
+  pmcid: null
+  license_note: CC 表示なし（Elsevier）。2014年に訂正あり
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-29'
+    by: claude-code
+    change: 取り込み：raw/GU044_048_ingest.md の出典マスター表から
+- id: SRC-9508
+  legacy_id: null
+  title: Adelman WP, Joffe A. The adolescent with a painful scrotum. Contemporary Pediatrics. 2000;3:111（電子版、2000-03-01）
+  citation: Adelman WP, Joffe A. The adolescent with a painful scrotum. Contemporary Pediatrics. 2000;3:111（電子版、2000-03-01）
+  doi: null
+  pmid: null
+  pmcid: null
+  license_note: © Contemporary Pediatrics、CC 表示なし
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-29'
+    by: claude-code
+    change: 取り込み：raw/GU044_048_ingest.md の出典マスター表から

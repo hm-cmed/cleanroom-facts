@@ -1,8 +1,8 @@
 # GU 尿路と男性生殖器の腫瘍、男性生殖器の疾患 の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-28
+[← 一覧に戻る](README.md)　更新：2026-12-29
 
-全 43 件のうち、監修済み 0 件。
+全 48 件のうち、監修済み 0 件。
 
 ## 腎細胞癌
 
@@ -556,7 +556,57 @@
 - 出題基準：医学各論 Ⅷ-10-B-⑥（精巣捻転症、a）　コアカリ：PS-02-10-05 (id: JkxnuSA)；TBL-01-00-351 (id: JlvnmAQ)；TBL-01-00-350 (id: JlvnmAI)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20GU-042&card_id=GU-042&version=e637072dab)　（版 `e637072dab`）
 
-**[ここまでの 2 件（GU-037〜GU-042）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20GU-037%E3%80%9CGU-042&cards=GU-037%2032281279fd%0AGU-042%20e637072dab)**
+### GU-044　下書き（出典の照合前）
+
+> 精巣捻転症の遅れと転帰を調べた2025年のスコーピングレビューでは、対象10研究・急性陰嚢痛1,910人（捻転が確定したのは1,529人）で、精巣を残せた割合は研究ごとに12%から82%と幅があり、全体では41.5%にとどまった。残せた割合は発症から6時間以内で最も高く、その後は急に下がり、遅れが転帰を決める最も大きな要因だった。
+
+- 条件：region: 国際／study: スコーピングレビュー（2010〜2025年の研究10件、Cureus 2025年）
+- 不確実性：数値はPubMed収載の抄録で確認し、全体で残せた割合41.5%と6時間以内で最も高い点は複数の紹介ページでも一致した。主張文は事実表から自分の言葉で組み立てた。登録側の照合（2026-12-29）：数値（10研究、1,910人、捻転確定1,529人、12〜82%、全体41.5%、6時間以内で最も高い）と結論をPubMed抄録とPMC全文で確認。Cureus誌は通常CC BY 4.0で公表され、既存のCureusの出典はOPENとしているが、この論文のライセンスはAPIの応答で確認できなかったため、source_classはUNKNOWNとし、PMCの論文ページでライセンス表示を確かめることが要確認。なお本文の方法の節では検索期間を2011年1月〜2025年7月としており、抄録の「2010〜2025年」と食い違う。
+- 出典：George AO, Olalekan A, Omiko R, et al. Trends in the Management of Testicular Torsion: A Scoping Review of Delays and Outcomes. Cureus. 2025;17(9):e92624　[DOI 10.7759/cureus.92624](https://doi.org/10.7759/cureus.92624)　[PMID 41111774](https://pubmed.ncbi.nlm.nih.gov/41111774/)（区分 UNKNOWN）
+- 出題基準：医学各論 Ⅷ-10-B-⑥（精巣捻転症、a）　コアカリ：PS-02-10-05 (id: JkxnuSA)；TBL-01-00-351 (id: JlvnmAQ)
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20GU-044&card_id=GU-044&version=c60cdea907)　（版 `c60cdea907`）
+
+### GU-045　出典照合済み・監修待ち
+
+> 小児の精巣捻転症では、精巣の痛みではなく下腹部の痛みだけを訴えて受診することがある。捻転で手術した小児84例の後ろ向き検討では、初めは腹痛だけで陰嚢の痛みがなかった例が9例（11%）あり、そのうち6例は最初の診察で精巣を診察されておらず、9例のうち5例で精巣が失われた。残せた例で症状の持続は平均4時間、失った例では平均39時間だった。急性の下腹部痛を訴える小児・思春期の男子では、精巣を含む外陰部の診察が欠かせない。
+
+- 条件：region: クロアチア／study: 精巣捻転症で手術した小児の後ろ向き検討（単一施設、1999〜2012年）／population: 精巣捻転症で手術した小児84例
+- 不確実性：単一施設の後ろ向き検討であり、腹痛の有無の記録には情報バイアスの可能性があると著者らも述べている。別の後ろ向き検討（Moran GW ら、Pediatr Emerg Care. 2024）でも非典型的な症状・病歴は41%で、腹痛が26%と最も多く、本カードの方向性と一致する。主張文は事実表から自分の言葉で組み立てた。登録側の照合（2026-12-29）：対象84例のうち腹痛のみ9例（9/84＝約11%）、最初の診察で精巣を診ていない6例、温存4例・喪失5例、症状の持続4時間・39時間をPubMed抄録で確認。Moranら2024の数値は登録側では照合していない。
+- 出典：Pogorelić Z, Mrklić I, Jurić I. Do not forget to include testicular torsion in differential diagnosis of lower acute abdominal pain in young males. J Pediatr Urol. 2013;9(6 Pt B):1161-1165　[DOI 10.1016/j.jpurol.2013.04.018](https://doi.org/10.1016/j.jpurol.2013.04.018)　[PMID 23743132](https://pubmed.ncbi.nlm.nih.gov/23743132/)（区分 RESTRICTED）
+- 出題基準：医学各論 Ⅷ-10-B-⑥（精巣捻転症、a）　コアカリ：PS-02-10-05 (id: JkxnuSA)；TBL-01-00-351 (id: JlvnmAQ)
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20GU-045&card_id=GU-045&version=e3be786a6a)　（版 `e3be786a6a`）
+
+### GU-046　下書き（出典の照合前）
+
+> 小児の急性陰嚢症について、欧州泌尿器科学会の小児泌尿器ガイドラインは、精巣捻転症の診断は病歴と身体所見に基づくと位置づける。捻転では精巣が横向きの異常な位置にあることが精巣上体炎より多く、精巣挙筋反射の消失は感度100%・特異度66%とされる。陰嚢を持ち上げると痛みが和らぐのは精巣上体炎で、捻転では和らがない（Prehn徴候）。所見を点数化するTWISTのようなスコアは判断の助けにはなるが、それだけで捻転を証明も否定もできない。
+
+- 条件：region: 欧州／study: ガイドライン（EAU Guidelines on Paediatric Urology、Acute Scrotum の章）
+- 不確実性：uroweb 掲載版を2026-12-29に確認した。感度・特異度はガイドラインが引用する一次研究の値である。主張文は自分の言葉で組み立てた。登録側の照合（2026-12-29）：uroweb 掲載の急性陰嚢症の章で、診断は症状と身体所見に基づくこと、異常な（水平の）精巣の位置が精巣上体炎より捻転で多いこと、精巣挙筋反射の消失の感度100%・特異度66%、Prehn徴候、TWISTなどのスコアは捻転を証明も否定もできないことを確認した。ページに版の年次の表示はなく、同じガイドラインの別の章は SRC-4723（2026年版）として登録済み。識別子のない資料のため API での照合はできない。
+- 出典：European Association of Urology. EAU Guidelines on Paediatric Urology. EAU Guidelines Office.（第8章 Acute Scrotum、uroweb 掲載版、2026-12-29 確認）　[リンク](https://uroweb.org/guidelines/paediatric-urology/chapter/acute-scrotum)（区分 RESTRICTED）
+- 出題基準：医学各論 Ⅷ-10-B-⑥（精巣捻転症、a）　コアカリ：PS-02-10-05 (id: JkxnuSA)；TBL-01-00-351 (id: JlvnmAQ)
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20GU-046&card_id=GU-046&version=ba1be83e1e)　（版 `ba1be83e1e`）
+
+### GU-047　下書き（出典の照合前）
+
+> TWISTスコアは、急性陰嚢症の小児で精巣捻転症を点数で見分ける道具で、精巣の腫れ2点、触って硬い精巣2点、精巣挙筋反射の消失1点、吐き気・嘔吐1点、高い位置の精巣1点の、合計7点で評価する。急性陰嚢痛の小児338人を前向きに集めた開発研究では、2点以下では捻転がなく（陰性的中率100%）、5点以上は全例が捻転だった（陽性的中率100%）。中間の3〜4点では超音波検査が勧められる。
+
+- 条件：region: 米国／study: スコアの開発と初期検証（前向き338人、うち捻転51人。ボストン小児病院）
+- 不確実性：開発研究の構成要素と的中率は、抄録の二次資料（ACR の根拠一覧、Nat Rev Urol の紹介、総説）で一致を確認した。後の系統的レビューとメタ解析（Qin KR, Qu LG. J Urol. 2022;208(1):62-70）でも Barbosa の3区分が最も正確で AUC は 0.924 とされた。5点のカットオフの感度・特異度の細部は二次資料間で表記が揺れるため主張には入れていない。主張文は事実表から自分の言葉で組み立てた。登録側の照合（2026-12-29）：構成要素と配点、前向き338人（捻転51人）、2点と5点のカットオフでの陰性・陽性的中率100%、中間リスクだけに超音波を勧めることをPubMed抄録で確認。この論文には訂正（J Urol. 2014;192(2):619）が出ているが、訂正の内容は取得できず、要確認。Qin・Qu 2022 の数値は登録側では照合していない。
+- 出典：Barbosa JA, Tiseo BC, Barayan GA, Rosman BM, Torricelli FCM, Passerotti CC, et al. Development and initial validation of a scoring system to diagnose testicular torsion in children. J Urol. 2013;189(5):1859-1864　[DOI 10.1016/j.juro.2012.10.056](https://doi.org/10.1016/j.juro.2012.10.056)　[PMID 23103800](https://pubmed.ncbi.nlm.nih.gov/23103800/)（区分 RESTRICTED）
+- 出題基準：医学各論 Ⅷ-10-B-⑥（精巣捻転症、a）　コアカリ：PS-02-10-05 (id: JkxnuSA)；TBL-01-00-351 (id: JlvnmAQ)
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20GU-047&card_id=GU-047&version=de850c84e6)　（版 `de850c84e6`）
+
+### GU-048　下書き（出典の照合前）
+
+> 陰嚢にペンライトなどの光を当てる透光試験は、水がたまった陰嚢水腫では光を通すため、その見分けに使われる。一方、痛みを伴う陰嚢の診察では当てにできない。精巣捻転症の早期には光を通さず、時間がたって反応性の水腫が生じると一部が光を通すことがあるため、光を通したかどうかで捻転を否定することはできない。
+
+- 条件：region: 米国／study: 思春期の痛みのある陰嚢に関する総説（Contemporary Pediatrics、2000年）
+- 不確実性：水腫が透光性を示す点は既存カード GU-035（Tiemstra 2008）とも一致する。EAU 小児泌尿器ガイドラインの急性陰嚢症の章は透光試験に触れておらず、捻転の評価の中心には置かれていない。主張文は自分の言葉で組み立てた。登録側の照合（2026-12-29）：電子版で、早期の捻転では光を通さないこと、後に反応性の水腫が生じると一部が光を通しうること、痛みのある陰嚢では透光試験はあまり役に立たないことを確認した（2000年3月1日掲載、ページ上の書誌は「Contemporary Pediatrics 2000;3:111」）。識別子のない資料のため API での照合はできない。
+- 出典：Adelman WP, Joffe A. The adolescent with a painful scrotum. Contemporary Pediatrics. 2000;3:111（電子版、2000-03-01）　[リンク](https://www.contemporarypediatrics.com/view/adolescent-painful-scrotum)（区分 RESTRICTED）
+- 出題基準：医学各論 Ⅷ-10-B-⑥（精巣捻転症、a）　コアカリ：PS-02-10-05 (id: JkxnuSA)；TBL-01-00-351 (id: JlvnmAQ)
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20GU-048&card_id=GU-048&version=38ae90ce08)　（版 `38ae90ce08`）
+
+**[ここまでの 7 件（GU-037〜GU-048）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20GU-037%E3%80%9CGU-048&cards=GU-037%2032281279fd%0AGU-042%20e637072dab%0AGU-044%20c60cdea907%0AGU-045%20e3be786a6a%0AGU-046%20ba1be83e1e%0AGU-047%20de850c84e6%0AGU-048%2038ae90ce08)**
 
 ---
 
