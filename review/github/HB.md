@@ -2,7 +2,7 @@
 
 [← 一覧に戻る](README.md)　更新：2026-12-29
 
-全 2 件のうち、監修済み 0 件。
+全 12 件のうち、監修済み 0 件。
 
 ## 呼吸の調節と呼吸音の成り立ち
 
@@ -33,6 +33,156 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20HB-004&card_id=HB-004&version=f3ea031d44)　（版 `f3ea031d44`）
 
 **[ここまでの 1 件（HB-004）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20HB-004&cards=HB-004%20f3ea031d44)**
+
+---
+
+## 肩の筋（三角筋）
+
+### HB-005　下書き（出典の照合前）
+
+> 三角筋（deltoid muscle）は、鎖骨の外側1/3、肩峰、および肩甲棘から起こり、上腕骨の三角筋粗面に停止する。主な作用は肩関節の外転であり、前部線維は肩関節の屈曲に、後部線維は肩関節の伸展に働く。支配神経は腋窩神経（C5・C6）である。
+
+- 条件：解剖学的基準: 成人の標準的な骨格筋構造（付着範囲や神経分枝には個体差がある）
+- 不確実性：登録担当（Claude Code）が2026-12-12に本文を読んで照合した（AI による照合で、人間の監修ではない）。起始（鎖骨外側1/3・肩峰・肩甲棘）、停止（三角筋粗面）、外転、前部線維の屈曲、後部線維の伸展、腋窩神経 C5・C6 は、(1) SRC-9140 Gray 1918 の 7c 肩の筋（Deltoideus の項。前部線維は腕を前方へ、後部線維は後方へ引くと記載）、(2) SRC-9141 https://rad.uw.edu/muscle-atlas/deltoid の Origin・Insertion・Action・Innervation、(3) SRC-9142 UAMS 表の deltoid の行、の3点で一致した。SRC-9143 は本文で外転・屈曲・伸展を裏づけるが、支配神経の記載はなく、図11.24の表の起始の記載は使っていない。前部線維の内旋・後部線維の外旋は SRC-9141・SRC-9142・SRC-9143 に記載があるが SRC-9140 に記載がないため、主張文に入れていない（監修判断へ）。Gray 1918 の本文は Internet Archive の書誌を確認したうえで、公開の翻刻（anatomie.cosminpopa.ro の 7c、パブリックドメインと表示）で読んだ。印刷頁は確認できなかったため書いていない。カリキュラム：看護師国試R5 の出題基準 PDF（https://www.mhlw.go.jp/content/10803000/000919502.pdf）の本文を登録担当の環境で読めず、項目番号を確認できなかったため kokushi は null とした（作成稿の「大項目4 運動器系」は未確認）。看護コアカリR6 も未照合のため core_curriculum は null。
+- 出典：Gray H (Lewis WH, ed.). Anatomy of the Human Body. 20th ed. Lea & Febiger; 1918. Section IV Myology, 7c The Muscles and Fasciae of the Shoulder（Deltoideus）　[リンク](https://archive.org/details/anatomyofhumanbo1918gray)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20HB-005&card_id=HB-005&version=b403c9663c)　（版 `b403c9663c`）
+
+**[ここまでの 1 件（HB-005）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20HB-005&cards=HB-005%20b403c9663c)**
+
+---
+
+## 肩の筋（大胸筋）
+
+### HB-006　下書き（出典の照合前）
+
+> 大胸筋（pectoralis major muscle）は、鎖骨の内側半分、胸骨、および上位の肋軟骨から起こり、上腕骨の大結節稜（結節間溝の外側唇）に停止する。主な作用は肩関節の内転と内旋であり、鎖骨部は肩関節の屈曲にも働く。支配神経は外側胸筋神経および内側胸筋神経である。
+
+- 条件：解剖学的基準: 成人の標準的な骨格筋構造（付着範囲や神経分枝には個体差がある）
+- 不確実性：登録担当（Claude Code）が2026-12-12に本文を読んで照合した（AI による照合で、人間の監修ではない）。起始（鎖骨内側半分・胸骨・上位の肋軟骨）、停止（大結節稜。SRC-9141 は結節間溝の外側唇と表記し、同じ部位）、内転・内旋、外側・内側胸筋神経（Gray 1918 は旧称の anterior thoracic nerves）は、(1) SRC-9140 Gray 1918 の 7b（Pectoralis major の項）、(2) SRC-9141 https://rad.uw.edu/muscle-atlas/pectoralis-major 、(3) SRC-9142 UAMS 表の pectoralis major の行、の3点で一致した。屈曲は、SRC-9141 が鎖骨部の作用に限り（胸肋部は伸展と記載）、SRC-9140 は筋全体で腕を前方へ引くとし、SRC-9142 は屈曲と記載する。3点が共通して支持する範囲として「鎖骨部は屈曲にも働く」とし、作成稿の「主な作用は内転、内旋、および屈曲」から絞った。肋軟骨の番号（SRC-9140 真肋、SRC-9141 上位6、SRC-9142 第2〜6）、腹部からの起始、胸肋部の伸展、髄節（SRC-9140 は番号なし、SRC-9141 は部ごとに C5・C6 と C7〜T1、SRC-9142 は C5〜T1）は資料で異なるため書いていない。SRC-9143 は停止・作用の本文記載が乏しいため点に数えていない。Gray 1918 は公開の翻刻（anatomie.cosminpopa.ro の 7b）で読み、目次の頁は Internet Archive の OCR で確認した。カリキュラム：看護師国試R5 の出題基準 PDF の本文を読めず項目番号を確認できなかったため kokushi は null。core_curriculum も未照合のため null。
+- 出典：Gray H (Lewis WH, ed.). Anatomy of the Human Body. 20th ed. Lea & Febiger; 1918. Section IV Myology, 7b The Muscles Connecting the Upper Extremity to the Anterior and Lateral Thoracic Walls（Pectoralis major、目次で p. 436）　[リンク](https://archive.org/details/anatomyofhumanbo1918gray)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20HB-006&card_id=HB-006&version=dd2ff1e6ae)　（版 `dd2ff1e6ae`）
+
+**[ここまでの 1 件（HB-006）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20HB-006&cards=HB-006%20dd2ff1e6ae)**
+
+---
+
+## 肩の筋（広背筋）
+
+### HB-007　下書き（出典の照合前）
+
+> 広背筋（latissimus dorsi muscle）は、下位6胸椎（第7〜12胸椎）の棘突起、腸骨稜、および下位3〜4肋骨から起こり、上腕骨の結節間溝底に停止する。主な作用は肩関節の伸展および内旋である。支配神経は胸背神経である。
+
+- 条件：解剖学的基準: 成人の標準的な骨格筋構造（付着範囲や神経分枝には個体差がある）
+- 不確実性：登録担当（Claude Code）が2026-12-12に本文を読んで照合した（AI による照合で、人間の監修ではない）。起始（下位6胸椎の棘突起・腸骨稜・下位3〜4肋骨。SRC-9142 は T7 から仙骨までの棘突起と記載し、下位6胸椎を含む）、停止（結節間溝底）、伸展（SRC-9140 は上腕を後方へ引くと記載）、内旋、胸背神経は、(1) SRC-9140 Gray 1918 の 7a（Latissimus dorsi の項）、(2) SRC-9141 https://rad.uw.edu/muscle-atlas/latissimus-dorsi 、(3) SRC-9142 UAMS 表の latissimus dorsi の行、の3点で一致した。肩関節の内転は SRC-9141 に記載があり、SRC-9140 は上腕を引き下げると記載するが、SRC-9142 には記載がないため主張文に入れていない（監修判断へ。主張文は内転を否定しない）。胸腰筋膜・腰仙部の棘突起・肩甲骨下角からの起始、髄節（SRC-9140・SRC-9141 は C6〜C8、SRC-9142 は C7・C8）は資料で異なるため書いていない。SRC-9143 は停止・作用の本文記載が乏しいため点に数えていない。カリキュラム：看護師国試R5 の出題基準 PDF の本文を読めず項目番号を確認できなかったため kokushi は null。core_curriculum も未照合のため null。
+- 出典：Gray H (Lewis WH, ed.). Anatomy of the Human Body. 20th ed. Lea & Febiger; 1918. Section IV Myology, 7a The Muscles Connecting the Upper Extremity to the Vertebral Column（Latissimus dorsi、目次で p. 432）　[リンク](https://archive.org/details/anatomyofhumanbo1918gray)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20HB-007&card_id=HB-007&version=f00441a7a0)　（版 `f00441a7a0`）
+
+**[ここまでの 1 件（HB-007）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20HB-007&cards=HB-007%20f00441a7a0)**
+
+---
+
+## 肩の筋（大円筋）
+
+### HB-008　下書き（出典の照合前）
+
+> 大円筋（teres major muscle）は、肩甲骨下角の後面（背面）から起こり、上腕骨の小結節稜（結節間溝の内側唇）に停止する。主な作用は肩関節の内転および内旋である。支配神経は下肩甲下神経である。
+
+- 条件：解剖学的基準: 成人の標準的な骨格筋構造（付着範囲や神経分枝には個体差がある）
+- 不確実性：登録担当（Claude Code）が2026-12-12に本文を読んで照合した（AI による照合で、人間の監修ではない）。起始（肩甲骨下角の背面）、停止（小結節稜。SRC-9141 は結節間溝の内側唇と表記）、内転（SRC-9140 は挙げた上腕を下方へ引くと記載）・内旋、下肩甲下神経（Gray 1918 は lowest subscapular nerve）は、(1) SRC-9140 Gray 1918 の 7c（Teres major の項）、(2) SRC-9141 https://rad.uw.edu/muscle-atlas/teres-major 、(3) SRC-9142 UAMS 表の teres major の行、の3点で一致した。SRC-9143 の本文も内転・内旋を挙げる。伸展（伸展の補助）は SRC-9140・SRC-9142・SRC-9143 に記載があるが SRC-9141 に記載がないため書いていない（監修判断へ）。髄節は SRC-9140・SRC-9142 が C5・C6、SRC-9141 が C6・C7 で異なるため書いていない。カリキュラム：看護師国試R5 の出題基準 PDF の本文を読めず項目番号を確認できなかったため kokushi は null。core_curriculum も未照合のため null。
+- 出典：Gray H (Lewis WH, ed.). Anatomy of the Human Body. 20th ed. Lea & Febiger; 1918. Section IV Myology, 7c The Muscles and Fasciae of the Shoulder（Teres major）　[リンク](https://archive.org/details/anatomyofhumanbo1918gray)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20HB-008&card_id=HB-008&version=a87969a8b8)　（版 `a87969a8b8`）
+
+**[ここまでの 1 件（HB-008）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20HB-008&cards=HB-008%20a87969a8b8)**
+
+---
+
+## 肩の筋（棘上筋）
+
+### HB-009　下書き（出典の照合前）
+
+> 棘上筋（supraspinatus muscle）は、肩甲骨の棘上窩から起こり、上腕骨の大結節の上部の面に停止する。主な作用は肩関節の外転である。回旋筋腱板を構成する筋の一つである。支配神経は肩甲上神経である。
+
+- 条件：解剖学的基準: 成人の標準的な骨格筋構造（付着範囲や神経分枝には個体差がある）
+- 不確実性：登録担当（Claude Code）が2026-12-12に本文を読んで照合した（AI による照合で、人間の監修ではない）。起始（棘上窩）、停止（大結節の最も上の面）、外転（SRC-9140 は三角筋とともに腕を挙げると記載）、肩甲上神経は、(1) SRC-9140 Gray 1918 の 7c（Supraspinatus の項）、(2) SRC-9141 https://rad.uw.edu/muscle-atlas/supraspinatus 、(3) SRC-9142 UAMS 表の supraspinatus の行、の3点で一致した。回旋筋腱板を構成することは SRC-9142（表の注）、SRC-9143（本文）、SRC-9144（NBK441844 の Structure and Function）の3点で一致した（SRC-9141 は他の回旋筋腱板の筋と協働すると書く）。作成稿の「肩関節の安定化にも関与する」は、SRC-9140（上腕骨頭を関節窩に固定すると記載）と SRC-9144 には記載があるが、SRC-9141・SRC-9142・SRC-9143 には棘上筋の安定化の明記がなく3点に届かないため主張文から外した（保留）。「外転を開始する」は SRC-9141・SRC-9142 のみで書いていない。髄節は SRC-9140・SRC-9142 が C5・C6、SRC-9141 が C4〜C6 で異なるため書いていない。付着部（フットプリント）の詳しい範囲は本カードの対象外で、作成稿の「最上面／上部小面」は「上部の面」と書き、面の排他的な割り付けを示さない。SRC-9144 は二次資料（StatPearls）で、裏づけにだけ使った。カリキュラム：看護師国試R5 の出題基準 PDF の本文を読めず項目番号を確認できなかったため kokushi は null。core_curriculum も未照合のため null。
+- 出典：Gray H (Lewis WH, ed.). Anatomy of the Human Body. 20th ed. Lea & Febiger; 1918. Section IV Myology, 7c The Muscles and Fasciae of the Shoulder（Supraspinatus）　[リンク](https://archive.org/details/anatomyofhumanbo1918gray)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20HB-009&card_id=HB-009&version=85598d5625)　（版 `85598d5625`）
+
+**[ここまでの 1 件（HB-009）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20HB-009&cards=HB-009%2085598d5625)**
+
+---
+
+## 肩の筋（棘下筋）
+
+### HB-010　下書き（出典の照合前）
+
+> 棘下筋（infraspinatus muscle）は、肩甲骨の棘下窩から起こり、上腕骨の大結節の中部の面に停止する。主な作用は肩関節の外旋であり、回旋筋腱板を構成する筋の一つとして肩関節の安定化にも関与する。支配神経は肩甲上神経である。
+
+- 条件：解剖学的基準: 成人の標準的な骨格筋構造（付着範囲や神経分枝には個体差がある）
+- 不確実性：登録担当（Claude Code）が2026-12-12に本文を読んで照合した（AI による照合で、人間の監修ではない）。起始（棘下窩）、停止（大結節の中部の面）、外旋、肩甲上神経は、(1) SRC-9140 Gray 1918 の 7c（Infraspinatus の項）、(2) SRC-9141 https://rad.uw.edu/muscle-atlas/infraspinatus 、(3) SRC-9142 UAMS 表の infraspinatus の行、の3点で一致した（SRC-9143 の本文も外旋）。回旋筋腱板を構成することは SRC-9142（表の注）、SRC-9143（本文）、SRC-9144（NBK441844）の3点で一致した（SRC-9141 のページに回旋筋腱板の語はない）。肩関節の安定化は SRC-9140（4筋が肩関節を保護し、棘下筋は後方から支えると記載）、SRC-9141（上腕骨頭を関節窩に保つと記載）、SRC-9144（回旋筋腱板が肩甲上腕関節を安定させると記載）の3点で一致した。SRC-9144 は二次資料（StatPearls）で、裏づけにだけ使った。髄節は SRC-9142 の行に記載がないため書いていない（SRC-9140・SRC-9141 は C5・C6）。棘下窩の内側2/3・棘下筋膜からの起始、上腕を後方へ引く補助は SRC-9140 のみで書いていない。カリキュラム：看護師国試R5 の出題基準 PDF の本文を読めず項目番号を確認できなかったため kokushi は null。core_curriculum も未照合のため null。
+- 出典：Gray H (Lewis WH, ed.). Anatomy of the Human Body. 20th ed. Lea & Febiger; 1918. Section IV Myology, 7c The Muscles and Fasciae of the Shoulder（Infraspinatus）　[リンク](https://archive.org/details/anatomyofhumanbo1918gray)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20HB-010&card_id=HB-010&version=2f537ff4bf)　（版 `2f537ff4bf`）
+
+**[ここまでの 1 件（HB-010）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20HB-010&cards=HB-010%202f537ff4bf)**
+
+---
+
+## 肩の筋（小円筋）
+
+### HB-011　下書き（出典の照合前）
+
+> 小円筋（teres minor muscle）は、肩甲骨の外側縁の上部から起こり、上腕骨の大結節の下部の面に停止する。主な作用は肩関節の外旋であり、回旋筋腱板を構成する筋の一つとして肩関節の安定化にも関与する。支配神経は腋窩神経である。
+
+- 条件：解剖学的基準: 成人の標準的な骨格筋構造（付着範囲や神経分枝には個体差がある）
+- 不確実性：登録担当（Claude Code）が2026-12-12に本文を読んで照合した（AI による照合で、人間の監修ではない）。起始（肩甲骨外側縁の上部。SRC-9140・SRC-9142 は上2/3、SRC-9141 は上部とだけ記載）、停止（大結節の最も下の面。SRC-9140 はその下方の上腕骨にも付くと記載）、外旋、腋窩神経は、(1) SRC-9140 Gray 1918 の 7c（Teres minor の項）、(2) SRC-9141 https://rad.uw.edu/muscle-atlas/teres-minor 、(3) SRC-9142 UAMS 表の teres minor の行、の3点で一致した（SRC-9143 の本文も外旋）。回旋筋腱板を構成することは SRC-9142・SRC-9143・SRC-9144 の3点、肩関節の安定化は SRC-9140（4筋による肩関節の保護）、SRC-9141（上腕骨頭を関節窩に保つ）、SRC-9142（外転・屈曲のとき上腕骨頭を関節窩に固定すると注記）、SRC-9144 で一致した。SRC-9144 は二次資料（StatPearls）で、裏づけにだけ使った。伸展・後方へ引く補助（SRC-9140・SRC-9143 のみ）、髄節（SRC-9140 は C5、SRC-9141・SRC-9142 は C5・C6）は資料で異なるため書いていない。カリキュラム：看護師国試R5 の出題基準 PDF の本文を読めず項目番号を確認できなかったため kokushi は null。core_curriculum も未照合のため null。
+- 出典：Gray H (Lewis WH, ed.). Anatomy of the Human Body. 20th ed. Lea & Febiger; 1918. Section IV Myology, 7c The Muscles and Fasciae of the Shoulder（Teres minor）　[リンク](https://archive.org/details/anatomyofhumanbo1918gray)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20HB-011&card_id=HB-011&version=fcae9205a6)　（版 `fcae9205a6`）
+
+**[ここまでの 1 件（HB-011）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20HB-011&cards=HB-011%20fcae9205a6)**
+
+---
+
+## 肩の筋（肩甲下筋）
+
+### HB-012　下書き（出典の照合前）
+
+> 肩甲下筋（subscapularis muscle）は、肩甲骨の肩甲下窩から起こり、上腕骨の小結節に停止する。主な作用は肩関節の内旋であり、回旋筋腱板を構成する筋の一つとして肩関節の安定化にも関与する。支配神経は上肩甲下神経および下肩甲下神経である。
+
+- 条件：解剖学的基準: 成人の標準的な骨格筋構造（付着範囲や神経分枝には個体差がある）
+- 不確実性：登録担当（Claude Code）が2026-12-12に本文を読んで照合した（AI による照合で、人間の監修ではない）。起始（肩甲下窩）、停止（小結節）、内旋、上・下肩甲下神経は、(1) SRC-9140 Gray 1918 の 7c（Subscapularis の項）、(2) SRC-9141 https://rad.uw.edu/muscle-atlas/subscapularis 、(3) SRC-9142 UAMS 表の subscapularis の行、の3点で一致した（SRC-9143 の本文も内旋）。回旋筋腱板を構成することは SRC-9142・SRC-9143・SRC-9144 の3点、肩関節の安定化は SRC-9140（4筋による肩関節の保護。肩甲下筋は前方）、SRC-9141（上腕骨頭を関節窩に保つ）、SRC-9144 の3点で一致した（SRC-9142 の行は回旋筋腱板の一員とするだけで安定化の明記はない）。SRC-9144 は二次資料（StatPearls）で、裏づけにだけ使った。補助的な作用（SRC-9141 の内転、SRC-9142 の伸展の補助、SRC-9140 の挙上時に前下方へ引く作用）、起始・停止の細部（内側2/3、関節包前面）、髄節（SRC-9140・SRC-9142 は C5・C6、SRC-9141 は C5〜C7）は資料で異なるため書いていない。カリキュラム：看護師国試R5 の出題基準 PDF の本文を読めず項目番号を確認できなかったため kokushi は null。core_curriculum も未照合のため null。
+- 出典：Gray H (Lewis WH, ed.). Anatomy of the Human Body. 20th ed. Lea & Febiger; 1918. Section IV Myology, 7c The Muscles and Fasciae of the Shoulder（Subscapularis）　[リンク](https://archive.org/details/anatomyofhumanbo1918gray)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20HB-012&card_id=HB-012&version=ae81dbb9c9)　（版 `ae81dbb9c9`）
+
+**[ここまでの 1 件（HB-012）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20HB-012&cards=HB-012%20ae81dbb9c9)**
+
+---
+
+## 肩の筋（僧帽筋）
+
+### HB-013　下書き（出典の照合前）
+
+> 僧帽筋（trapezius muscle）は、後頭骨の外後頭隆起および上項線の内側1/3、項靱帯、ならびに第7頸椎から第12胸椎（C7〜T12）の棘突起から起こり、鎖骨の外側1/3、肩峰、および肩甲棘に停止する。主な作用は肩甲骨（肩甲帯）の挙上、内転（後退）、下制、および上方回旋であり、上部線維は挙上、下部線維は下制に働く。支配神経は副神経（第11脳神経）であり、第3・第4頸神経（C3・C4）の枝も分布する。
+
+- 条件：解剖学的基準: 成人の標準的な骨格筋構造（付着範囲や神経分枝には個体差がある）
+- 不確実性：登録担当（Claude Code）が2026-12-12に本文を読んで照合した（AI による照合で、人間の監修ではない）。起始（外後頭隆起・上項線内側1/3・項靱帯・C7〜T12 の棘突起。SRC-9140 は第7頸椎とすべての胸椎の棘突起と記載）、停止（鎖骨外側1/3・肩峰・肩甲棘）、挙上（上部線維）・内転（後退）・下制（下部線維）・上方回旋（SRC-9140 は肩峰を挙げる向きの回旋と記載）、副神経と C3・C4 の枝は、(1) SRC-9140 Gray 1918 の 7a（Trapezius の項）、(2) SRC-9141 https://rad.uw.edu/muscle-atlas/trapezius 、(3) SRC-9142 UAMS 表の trapezius の行、の3点で一致した。支配神経の文は、作成稿の「副神経および C3・C4 の枝」が両者を同列の運動支配と読めるため、「支配神経は副神経であり、C3・C4 の枝も分布する」と書き分けた。SRC-9141・SRC-9142 は副神経を運動、C3・C4 を感覚（痛覚・固有感覚）とするが、SRC-9140 は区別していないため、機能の分担は主張文に書いていない。上方回旋を担う線維（SRC-9140 は中部・下部、SRC-9141 は上部・下部）、頭頸部の伸展（SRC-9140・SRC-9143 のみ）は書いていない。SRC-9143 表11.8 は回旋を下方と記載し、他の3点と食い違うため回旋の根拠に使っていない。Gray 1918 は公開の翻刻（anatomie.cosminpopa.ro の 7a）で読み、目次の頁は Internet Archive の OCR で確認した。カリキュラム：看護師国試R5 の出題基準 PDF の本文を読めず項目番号を確認できなかったため kokushi は null。core_curriculum も未照合のため null。
+- 出典：Gray H (Lewis WH, ed.). Anatomy of the Human Body. 20th ed. Lea & Febiger; 1918. Section IV Myology, 7a The Muscles Connecting the Upper Extremity to the Vertebral Column（Trapezius、目次で p. 432）　[リンク](https://archive.org/details/anatomyofhumanbo1918gray)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20HB-013&card_id=HB-013&version=503bbb2f5a)　（版 `503bbb2f5a`）
+
+**[ここまでの 1 件（HB-013）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20HB-013&cards=HB-013%20503bbb2f5a)**
+
+---
+
+## 肩の筋（前鋸筋）
+
+### HB-014　下書き（出典の照合前）
+
+> 前鋸筋（serratus anterior muscle）は、第1肋骨から第8または第9肋骨にかけて起こり、肩甲骨内側縁（椎骨縁）の前面（肋骨面）に停止する。主な作用は肩甲骨（肩甲帯）の前方突出（外転）と上方回旋であり、肩甲骨を胸壁に保持する。支配神経は長胸神経（C5・C6・C7）である。
+
+- 条件：解剖学的基準: 成人の標準的な骨格筋構造（付着範囲や神経分枝には個体差がある）
+- 不確実性：登録担当（Claude Code）が2026-12-12に本文を読んで照合した（AI による照合で、人間の監修ではない）。項目ごとの3点は次のとおり。起始（上位8または9肋骨）：SRC-9140 Gray 1918 の 7b（Serratus anterior の項）、SRC-9141 https://rad.uw.edu/muscle-atlas/serratus-anterior 、SRC-9142 UAMS 表の serratus anterior の行、SRC-9143 表11.8。停止の面（内側縁の前面・肋骨面）：SRC-9140（腹側面）、SRC-9142（肋骨面）、SRC-9143（前面）。SRC-9141 は内側縁とだけ記載。前方突出：SRC-9140・SRC-9141・SRC-9142・SRC-9143。上方回旋：SRC-9140（下部線維が僧帽筋を助け肩峰を挙げる向きに回旋）、SRC-9142（下部線維が上方回旋）、SRC-9145（NBK531457）。SRC-9141 は回旋の向きを書かず、SRC-9143 には記載がないため、この2点は上方回旋の根拠にしていない。胸壁への保持：SRC-9141（内側縁を安定させる）、SRC-9142（麻痺で内側縁が胸壁から離れ翼状肩甲になるとの注記）、SRC-9145（菱形筋とともに肩甲骨を胸郭に押し付け、障害で翼状肩甲になる）。SRC-9140 には胸壁への保持の明記がない。長胸神経 C5〜C7：SRC-9140・SRC-9141・SRC-9142（SRC-9145 も同じ。上部に C4〜C6 からの別枝がありうるとの注記あり）。SRC-9145 は二次資料（StatPearls）で、裏づけにだけ使った。作成稿の「固定・安定化」は「胸壁に保持する」に言い換えた。SRC-9143 は肋骨の挙上（吸気の補助）を挙げるが、SRC-9140 は重要な吸気筋ではないと記載するため書いていない。カリキュラム：看護師国試R5 の出題基準 PDF の本文を読めず項目番号を確認できなかったため kokushi は null。core_curriculum も未照合のため null。
+- 出典：Gray H (Lewis WH, ed.). Anatomy of the Human Body. 20th ed. Lea & Febiger; 1918. Section IV Myology, 7b The Muscles Connecting the Upper Extremity to the Anterior and Lateral Thoracic Walls（Serratus anterior）　[リンク](https://archive.org/details/anatomyofhumanbo1918gray)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20HB-014&card_id=HB-014&version=ed50797979)　（版 `ed50797979`）
+
+**[ここまでの 1 件（HB-014）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20HB-014&cards=HB-014%20ed50797979)**
 
 ---
 
