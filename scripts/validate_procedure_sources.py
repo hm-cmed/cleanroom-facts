@@ -55,6 +55,12 @@ def validate(records, sources):
                 errors.append(f"{cid}: excluded third-party material scope not recorded")
             if lic["license"].startswith(("CC BY", "CC0")) and not lic.get("license_url"):
                 errors.append(f"{cid}: missing license URL")
+            if re.fullmatch(r"CC BY [0-9.]+", lic["license"]):
+                expected = "https://creativecommons.org/licenses/by/" + lic["license"].split()[-1] + "/"
+                if lic.get("license_url", "").rstrip("/") + "/" != expected:
+                    errors.append(f"{cid}: license URL does not match CC BY version (check NC/ND/SA link conflict)")
+            if lic["license"] == "CC0 1.0" and lic.get("license_url", "").rstrip("/") + "/" != "https://creativecommons.org/publicdomain/zero/1.0/":
+                errors.append(f"{cid}: CC0 URL mismatch")
         if state in {"step_checked", "registered"}:
             if not card["step_coverage"]["main_steps"] or card["step_completeness"] == "partial":
                 errors.append(f"{cid}: incomplete main-step coverage")

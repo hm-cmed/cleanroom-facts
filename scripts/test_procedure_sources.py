@@ -21,6 +21,10 @@ class ProcedureSourceTests(unittest.TestCase):
         rec = copy.deepcopy(self.registered); rec["license"]["license"] = "CC BY-NC 4.0"
         self.assertTrue(validate([rec], self.sources))
 
+    def test_block_mismatched_license_link(self):
+        rec = copy.deepcopy(self.registered); rec["license"]["license_url"] = "https://creativecommons.org/licenses/by-nc/4.0/"
+        self.assertTrue(validate([rec], self.sources))
+
     def test_block_unverified_third_party(self):
         rec = copy.deepcopy(self.registered); rec["license"]["third_party_material"] = "not_checked"
         self.assertTrue(validate([rec], self.sources))
