@@ -62034,3 +62034,1279 @@
   - date: '2026-12-31'
     by: dot
     change: 第7陣の独立照合で追加確認した比較資料。
+- id: SRC-9900
+  legacy_id: null
+  title: Gerritsen JKW et al. Acta Neurochir (Wien). 2019;161:99–107.
+  citation: Gerritsen JKW et al. Acta Neurochir (Wien). 2019;161:99–107.
+  doi: 10.1007/s00701-018-3732-4
+  pmid: '30465276'
+  pmcid: PMC6331492
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-701の原典書誌。
+- id: SRC-9901
+  legacy_id: null
+  title: Lin X, Cai J, Qin C, Yang Q, Xiao Z. Medicine (Baltimore). 2019;98:e14651.
+  citation: Lin X, Cai J, Qin C, Yang Q, Xiao Z. Medicine (Baltimore). 2019;98:e14651.
+  doi: 10.1097/MD.0000000000014651
+  pmid: '30813208'
+  pmcid: PMC6408072
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-703の原典書誌。
+- id: SRC-9902
+  legacy_id: null
+  title: Zhao XM et al. J Clin Med. 2022;11:6604.
+  citation: Zhao XM et al. J Clin Med. 2022;11:6604.
+  doi: 10.3390/jcm11226604
+  pmid: '36431083'
+  pmcid: PMC9696245
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-704の原典書誌。
+- id: SRC-9903
+  legacy_id: null
+  title: Zhang Q et al. BMC Musculoskelet Disord. 2014;15:367.
+  citation: Zhang Q et al. BMC Musculoskelet Disord. 2014;15:367.
+  doi: 10.1186/1471-2474-15-367
+  pmid: '25373605'
+  pmcid: PMC4232693
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-705の原典書誌。
+- id: SRC-9904
+  legacy_id: null
+  title: Zhao Z et al. Front Neurol. 2026;17:1763131.
+  citation: Zhao Z et al. Front Neurol. 2026;17:1763131.
+  doi: 10.3389/fneur.2026.1763131
+  pmid: '41821633'
+  pmcid: PMC12977094
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-706の原典書誌。
+- id: SRC-9905
+  legacy_id: null
+  title: Algahtani S et al. Cureus. 2024;16:e53952.
+  citation: Algahtani S et al. Cureus. 2024;16:e53952.
+  doi: 10.7759/cureus.53952
+  pmid: '38468978'
+  pmcid: PMC10925974
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-708の原典書誌。
+- id: SRC-9906
+  legacy_id: null
+  title: Alshahrani NA et al. Cureus. 2026;18:e115038.
+  citation: Alshahrani NA et al. Cureus. 2026;18:e115038.
+  doi: 10.7759/cureus.115038
+  pmid: '42775382'
+  pmcid: PMC13597135
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-709の原典書誌。
+- id: SRC-9907
+  legacy_id: null
+  title: Elnahal KB, Hassan MA, Maarouf AM. Eur Arch Otorhinolaryngol. 2024;281:2243–2252.
+  citation: Elnahal KB, Hassan MA, Maarouf AM. Eur Arch Otorhinolaryngol. 2024;281:2243–2252.
+  doi: 10.1007/s00405-023-08305-1
+  pmid: '37966540'
+  pmcid: PMC11023963
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-710の原典書誌。
+- id: SRC-9908
+  legacy_id: null
+  title: Ma J, Wang Q, Niu H. J Ophthalmol. 2020;2020:6149692.
+  citation: Ma J, Wang Q, Niu H. J Ophthalmol. 2020;2020:6149692.
+  doi: 10.1155/2020/6149692
+  pmid: '32908682'
+  pmcid: PMC7450297
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-711の原典書誌。
+- id: SRC-9909
+  legacy_id: null
+  title: Fu X et al. PeerJ. 2026;14:e21133.
+  citation: Fu X et al. PeerJ. 2026;14:e21133.
+  doi: 10.7717/peerj.21133
+  pmid: '42291441'
+  pmcid: PMC13262562
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-713の原典書誌。
+- id: SRC-9910
+  legacy_id: null
+  title: D'Ambrosi R et al. Knee Surg Relat Res. 2026;38:19.
+  citation: D'Ambrosi R et al. Knee Surg Relat Res. 2026;38:19.
+  doi: 10.1186/s43019-026-00320-w
+  pmid: '42098886'
+  pmcid: PMC13154517
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-801の原典書誌。
+- id: SRC-9911
+  legacy_id: null
+  title: Haybäck G et al. Arch Orthop Trauma Surg. 2022;142:3293–3299.
+  citation: Haybäck G et al. Arch Orthop Trauma Surg. 2022;142:3293–3299.
+  doi: 10.1007/s00402-021-04147-w
+  pmid: '34536121'
+  pmcid: PMC9522752
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-802の原典書誌。
+- id: SRC-9912
+  legacy_id: null
+  title: Jia Z et al. J Orthop. 2024;57:8–16.
+  citation: Jia Z et al. J Orthop. 2024;57:8–16.
+  doi: 10.1016/j.jor.2024.05.026
+  pmid: '38948499'
+  pmcid: PMC11208802
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-803の原典書誌。
+- id: SRC-9913
+  legacy_id: null
+  title: Migliorini F et al. Knee Surg Sports Traumatol Arthrosc. 2023;31:5485–5495.
+  citation: Migliorini F et al. Knee Surg Sports Traumatol Arthrosc. 2023;31:5485–5495.
+  doi: 10.1007/s00167-023-07600-y
+  pmid: '37812251'
+  pmcid: PMC10719156
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-804の原典書誌。
+- id: SRC-9914
+  legacy_id: null
+  title: Noorduyn JCA et al. JAMA Netw Open. 2022;5:e2220394.
+  citation: Noorduyn JCA et al. JAMA Netw Open. 2022;5:e2220394.
+  doi: 10.1001/jamanetworkopen.2022.20394
+  pmid: '35802374'
+  pmcid: PMC9270699
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-805の原典書誌。
+- id: SRC-9915
+  legacy_id: null
+  title: Schweizer C et al. Knee Surg Sports Traumatol Arthrosc. 2022;30:2267–2276.
+  citation: Schweizer C et al. Knee Surg Sports Traumatol Arthrosc. 2022;30:2267–2276.
+  doi: 10.1007/s00167-021-06770-x
+  pmid: '34671817'
+  pmcid: PMC9206598
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-806の原典書誌。
+- id: SRC-9916
+  legacy_id: null
+  title: Nazari G et al. PLoS One. 2019;14:e0222953.
+  citation: Nazari G et al. PLoS One. 2019;14:e0222953.
+  doi: 10.1371/journal.pone.0222953
+  pmid: '31671101'
+  pmcid: PMC6822715
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-807の原典書誌。
+- id: SRC-9917
+  legacy_id: null
+  title: Mazuquin B et al. PLoS One. 2021;16:e0252137.
+  citation: Mazuquin B et al. PLoS One. 2021;16:e0252137.
+  doi: 10.1371/journal.pone.0252137
+  pmid: '34048450'
+  pmcid: PMC8162656
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-809の原典書誌。
+- id: SRC-9918
+  legacy_id: null
+  title: Ramadanov N et al. J Orthop Surg Res. 2023;18:625.
+  citation: Ramadanov N et al. J Orthop Surg Res. 2023;18:625.
+  doi: 10.1186/s13018-023-04114-8
+  pmid: '37626370'
+  pmcid: PMC10464356
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-810の原典書誌。
+- id: SRC-9919
+  legacy_id: null
+  title: Zhang Y et al. BMC Musculoskelet Disord. 2026;27:555.
+  citation: Zhang Y et al. BMC Musculoskelet Disord. 2026;27:555.
+  doi: 10.1186/s12891-026-10102-w
+  pmid: '42343289'
+  pmcid: PMC13321551
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-811の原典書誌。
+- id: SRC-9920
+  legacy_id: null
+  title: Mazarello Paes V et al. Bone Jt Open. 2025;6:741–747.
+  citation: Mazarello Paes V et al. Bone Jt Open. 2025;6:741–747.
+  doi: 10.1302/2633-1462.67.BJO-2024-0243.R1
+  pmid: '40602785'
+  pmcid: PMC12221528
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-812の原典書誌。
+- id: SRC-9921
+  legacy_id: null
+  title: Pajalic KF et al. BMC Musculoskelet Disord. 2018;19:179.
+  citation: Pajalic KF et al. BMC Musculoskelet Disord. 2018;19:179.
+  doi: 10.1186/s12891-018-2102-y
+  pmid: '29859074'
+  pmcid: PMC5984803
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-813の原典書誌。
+- id: SRC-9922
+  legacy_id: null
+  title: Liu H et al. World J Surg Oncol. 2023;21:240.
+  citation: Liu H et al. World J Surg Oncol. 2023;21:240.
+  doi: 10.1186/s12957-023-03132-4
+  pmid: '37542288'
+  pmcid: PMC10403906
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-901の原典書誌。
+- id: SRC-9923
+  legacy_id: null
+  title: Xing W et al. Front Oncol. 2022;12:862884.
+  citation: Xing W et al. Front Oncol. 2022;12:862884.
+  doi: 10.3389/fonc.2022.862884
+  pmid: '35419290'
+  pmcid: PMC8996170
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-902の原典書誌。
+- id: SRC-9924
+  legacy_id: null
+  title: Wang L et al. World J Surg Oncol. 2023;21:35.
+  citation: Wang L et al. World J Surg Oncol. 2023;21:35.
+  doi: 10.1186/s12957-023-02916-y
+  pmid: '36747217'
+  pmcid: PMC9901136
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-903の原典書誌。
+- id: SRC-9925
+  legacy_id: null
+  title: Uhlig A et al. BMC Urol. 2019;19:112.
+  citation: Uhlig A et al. BMC Urol. 2019;19:112.
+  doi: 10.1186/s12894-019-0544-7
+  pmid: '31711468'
+  pmcid: PMC6849262
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-904の原典書誌。
+- id: SRC-9926
+  legacy_id: null
+  title: Wang M, Xi Y, Huang N, Wang P, Zhang L, Zhao M, Pu S. PeerJ. 2023;11:e16468.
+  citation: Wang M, Xi Y, Huang N, Wang P, Zhang L, Zhao M, Pu S. PeerJ. 2023;11:e16468.
+  doi: 10.7717/peerj.16468
+  pmid: '38025670'
+  pmcid: PMC10666611
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-905の原典書誌。
+- id: SRC-9927
+  legacy_id: null
+  title: Ibrahim S, Patel B, Karim MR. Cureus. 2025;17:e97211.
+  citation: Ibrahim S, Patel B, Karim MR. Cureus. 2025;17:e97211.
+  doi: 10.7759/cureus.97211
+  pmid: '41268029'
+  pmcid: PMC12628120
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-906の原典書誌。
+- id: SRC-9928
+  legacy_id: null
+  title: Sheng Y et al. World J Surg Oncol. 2023;21:230.
+  citation: Sheng Y et al. World J Surg Oncol. 2023;21:230.
+  doi: 10.1186/s12957-023-03104-8
+  pmid: '37507735'
+  pmcid: PMC10375654
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-907の原典書誌。
+- id: SRC-9929
+  legacy_id: null
+  title: Zhu Y et al. Front Oncol. 2026;16:1704981.
+  citation: Zhu Y et al. Front Oncol. 2026;16:1704981.
+  doi: 10.3389/fonc.2026.1704981
+  pmid: '42344693'
+  pmcid: PMC13287016
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-908の原典書誌。
+- id: SRC-9930
+  legacy_id: null
+  title: Nirgianakis K et al. Hum Reprod Open. 2026;2026(3):hoag019.
+  citation: Nirgianakis K et al. Hum Reprod Open. 2026;2026(3):hoag019.
+  doi: 10.1093/hropen/hoag019
+  pmid: '42164538'
+  pmcid: PMC13186601
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-909の原典書誌。
+- id: SRC-9931
+  legacy_id: null
+  title: Cheng X et al. PLoS One. 2016;11:e0152343.
+  citation: Cheng X et al. PLoS One. 2016;11:e0152343.
+  doi: 10.1371/journal.pone.0152343
+  pmid: '27015601'
+  pmcid: PMC4807767
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-910の原典書誌。
+- id: SRC-9932
+  legacy_id: null
+  title: Abdul Halim N, Sadot E, Negoi I. Cancers. 2025;17:3243.
+  citation: Abdul Halim N, Sadot E, Negoi I. Cancers. 2025;17:3243.
+  doi: 10.3390/cancers17193243
+  pmid: '41097769'
+  pmcid: PMC12523380
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-1101の原典書誌。
+- id: SRC-9933
+  legacy_id: null
+  title: Rompianesi et al. J Pers Med. 2021;11:552.
+  citation: Rompianesi et al. J Pers Med. 2021;11:552.
+  doi: 10.3390/jpm11060552
+  pmid: '34199314'
+  pmcid: null
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-1102の原典書誌。
+- id: SRC-9934
+  legacy_id: null
+  title: He C et al. BMC Surg. 2023;23:5.
+  citation: He C et al. BMC Surg. 2023;23:5.
+  doi: 10.1186/s12893-023-01907-w
+  pmid: '36631791'
+  pmcid: PMC9835372
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-1103の原典書誌。
+- id: SRC-9935
+  legacy_id: null
+  title: Yang M et al. Medicine (Baltimore). 2021;100:e24727.
+  citation: Yang M et al. Medicine (Baltimore). 2021;100:e24727.
+  doi: 10.1097/MD.0000000000024727
+  pmid: '33607815'
+  pmcid: PMC7899860
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-1104の原典書誌。
+- id: SRC-9936
+  legacy_id: null
+  title: Chaouch MA et al. Medicine (Baltimore). 2025;104:e41902.
+  citation: Chaouch MA et al. Medicine (Baltimore). 2025;104:e41902.
+  doi: 10.1097/MD.0000000000041902
+  pmid: '40101031'
+  pmcid: PMC11922451
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-1105の原典書誌。
+- id: SRC-9937
+  legacy_id: null
+  title: Moll CF et al. Clinics (Sao Paulo). 2023;78:100163.
+  citation: Moll CF et al. Clinics (Sao Paulo). 2023;78:100163.
+  doi: 10.1016/j.clinsp.2022.100163
+  pmid: '36681067'
+  pmcid: PMC10757298
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-1106の原典書誌。
+- id: SRC-9938
+  legacy_id: null
+  title: Coccolini F et al. World J Emerg Surg. 2018;13:7.
+  citation: Coccolini F et al. World J Emerg Surg. 2018;13:7.
+  doi: 10.1186/s13017-018-0167-4
+  pmid: '29434652'
+  pmcid: PMC5797335
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-1107の原典書誌。
+- id: SRC-9939
+  legacy_id: null
+  title: Park B et al. BJS Open. 2024;8:zrae078.
+  citation: Park B et al. BJS Open. 2024;8:zrae078.
+  doi: 10.1093/bjsopen/zrae078
+  pmid: '39166472'
+  pmcid: PMC11336663
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-1108の原典書誌。
+- id: SRC-9940
+  legacy_id: null
+  title: Rong JJ et al. Mil Med Res. 2017;4:17.
+  citation: Rong JJ et al. Mil Med Res. 2017;4:17.
+  doi: 10.1186/s40779-017-0125-6
+  pmid: '28573044'
+  pmcid: PMC5450228
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-1109の原典書誌。
+- id: SRC-9941
+  legacy_id: null
+  title: Narvestad JK et al. Eur J Trauma Emerg Surg. 2016;42:677–685.
+  citation: Narvestad JK et al. Eur J Trauma Emerg Surg. 2016;42:677–685.
+  doi: 10.1007/s00068-015-0559-z
+  pmid: '26280486'
+  pmcid: PMC5124032
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-1111の原典書誌。
+- id: SRC-9942
+  legacy_id: null
+  title: Han HH et al. SpringerPlus. 2016;5:1902.
+  citation: Han HH et al. SpringerPlus. 2016;5:1902.
+  doi: 10.1186/s40064-016-3599-x
+  pmid: '27867809'
+  pmcid: PMC5093101
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-1113の原典書誌。
+- id: SRC-9943
+  legacy_id: null
+  title: Scampa M et al. J Clin Med. 2022;11:3672.
+  citation: Scampa M et al. J Clin Med. 2022;11:3672.
+  doi: 10.3390/jcm11133672
+  pmid: '35806957'
+  pmcid: PMC9267676
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-1114の原典書誌。
+- id: SRC-9944
+  legacy_id: null
+  title: Rowan MP et al. Crit Care. 2015;19:243.
+  citation: Rowan MP et al. Crit Care. 2015;19:243.
+  doi: 10.1186/s13054-015-0961-2
+  pmid: '26067660'
+  pmcid: PMC4464872
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-1115の原典書誌。
+- id: SRC-9945
+  legacy_id: null
+  title: Hargitai L et al. Front Endocrinol. 2024;15:1442972.
+  citation: Hargitai L et al. Front Endocrinol. 2024;15:1442972.
+  doi: 10.3389/fendo.2024.1442972
+  pmid: '39104811'
+  pmcid: PMC11298376
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-1117の原典書誌。
+- id: SRC-9946
+  legacy_id: null
+  title: Fiore M et al. J Clin Med. 2025;14:1520.
+  citation: Fiore M et al. J Clin Med. 2025;14:1520.
+  doi: 10.3390/jcm14051520
+  pmid: '40095001'
+  pmcid: PMC11900460
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-1118の原典書誌。
+- id: SRC-9947
+  legacy_id: null
+  title: Zhao H et al. Front Surg. 2022;8:790593.
+  citation: Zhao H et al. Front Surg. 2022;8:790593.
+  doi: 10.3389/fsurg.2021.790593
+  pmid: '35111804'
+  pmcid: PMC8801503
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 独立照合で補強確認した文献。
+- id: SRC-9948
+  legacy_id: null
+  title: Zhang J et al. Front Surg. 2022;9:984868.
+  citation: Zhang J et al. Front Surg. 2022;9:984868.
+  doi: 10.3389/fsurg.2022.984868
+  pmid: '36439526'
+  pmcid: PMC9691761
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 独立照合で補強確認した文献。
+- id: SRC-9949
+  legacy_id: null
+  title: Chen M et al. J Orthop Surg Res. 2024;19:95.
+  citation: Chen M et al. J Orthop Surg Res. 2024;19:95.
+  doi: 10.1186/s13018-024-04531-3
+  pmid: '38287376'
+  pmcid: PMC10826027
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 独立照合で補強確認した文献。
+- id: SRC-9950
+  legacy_id: null
+  title: Petersen W et al. Arch Orthop Trauma Surg. 2022;142:835–844.
+  citation: Petersen W et al. Arch Orthop Trauma Surg. 2022;142:835–844.
+  doi: 10.1007/s00402-021-03906-z
+  pmid: '33913009'
+  pmcid: PMC8994714
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 独立照合で補強確認した文献。
+- id: SRC-9951
+  legacy_id: null
+  title: Shan et al. PLoS One. 2014;9:e94421.
+  citation: Shan et al. PLoS One. 2014;9:e94421.
+  doi: 10.1371/journal.pone.0094421
+  pmid: null
+  pmcid: null
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 独立照合で補強確認した文献。
+- id: SRC-9952
+  legacy_id: null
+  title: Tsakos E et al. J Clin Med. 2023;12:4134.
+  citation: Tsakos E et al. J Clin Med. 2023;12:4134.
+  doi: 10.3390/jcm12124134
+  pmid: '37373827'
+  pmcid: PMC10299339
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 独立照合で補強確認した文献。
+- id: SRC-9953
+  legacy_id: null
+  title: Hao HJ et al. Medicine (Baltimore). 2023;102:e33621.
+  citation: Hao HJ et al. Medicine (Baltimore). 2023;102:e33621.
+  doi: 10.1097/MD.0000000000033621
+  pmid: '37115078'
+  pmcid: PMC10145868
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 独立照合で補強確認した文献。
+- id: SRC-9954
+  legacy_id: null
+  title: Guerrini GP et al. BMC Surg. 2017;17:105.
+  citation: Guerrini GP et al. BMC Surg. 2017;17:105.
+  doi: 10.1186/s12893-017-0301-3
+  pmid: '29121885'
+  pmcid: PMC5680787
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 独立照合で補強確認した文献。
+- id: SRC-9955
+  legacy_id: null
+  title: 'Cartaya MA, Vargas JM. Use of the pectoralis minor and coracoacromial ligament for a biplanar coracoclavicular and
+    acromioclavicular reconstruction: A cadaveric feasibility study. J Exp Orthop. 2024;11(4):e70032.'
+  citation: 'Cartaya MA, Vargas JM. Use of the pectoralis minor and coracoacromial ligament for a biplanar coracoclavicular
+    and acromioclavicular reconstruction: A cadaveric feasibility study. J Exp Orthop. 2024;11(4):e70032.'
+  doi: 10.1002/jeo2.70032
+  pmid: '39380848'
+  pmcid: PMC11460749
+  license_note: CC Attribution (version and restrictions unconfirmed)（原典：https://pmc.ncbi.nlm.nih.gov/articles/PMC11460749/）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: UNKNOWN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式資料PS-501独立書誌・ライセンス確認。
+- id: SRC-9956
+  legacy_id: null
+  title: 'Deviandri R, Rifardi D. Ligament reconstruction with modified suture anchor fixation technique for chronic distal
+    radioulnar joint instability: A case report and literature review. Int J Surg Case Rep. 2023;113:109059.'
+  citation: 'Deviandri R, Rifardi D. Ligament reconstruction with modified suture anchor fixation technique for chronic distal
+    radioulnar joint instability: A case report and literature review. Int J Surg Case Rep. 2023;113:109059.'
+  doi: 10.1016/j.ijscr.2023.109059
+  pmid: '37976713'
+  pmcid: PMC10684790
+  license_note: CC BY 4.0（原典：https://pure.rug.nl/ws/portalfiles/portal/905806136/1-s2.0-S2210261223011884.pdf）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式資料PS-601独立書誌・ライセンス確認。
+- id: SRC-9957
+  legacy_id: null
+  title: 'Fernández-Jiménez A, Estefanía-Fresco R, García-De-La-Fuente AM, Marichalar-Mendia X, Aguirre-Zorzano LA. Description
+    of the modified vestibular incision subperiosteal tunnel access (m-VISTA) technique in the treatment of multiple Miller
+    class III gingival recessions: a case series. BMC Oral Health. 2021;21:142.'
+  citation: 'Fernández-Jiménez A, Estefanía-Fresco R, García-De-La-Fuente AM, Marichalar-Mendia X, Aguirre-Zorzano LA. Description
+    of the modified vestibular incision subperiosteal tunnel access (m-VISTA) technique in the treatment of multiple Miller
+    class III gingival recessions: a case series. BMC Oral Health. 2021;21:142.'
+  doi: 10.1186/s12903-021-01511-5
+  pmid: '33743644'
+  pmcid: PMC7981913
+  license_note: CC BY 4.0（原典：https://link.springer.com/article/10.1186/s12903-021-01511-5）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式資料PS-602独立書誌・ライセンス確認。
+- id: SRC-9958
+  legacy_id: null
+  title: Adelhoefer SJ, Berger J, Mykolajtchuk C, Gujral J, Boadi BI, Fiani B, Härtl R. Ten-step minimally invasive slalom
+    unilateral laminotomy for bilateral decompression (sULBD) with navigation. BMC Musculoskelet Disord. 2023;24:860.
+  citation: Adelhoefer SJ, Berger J, Mykolajtchuk C, Gujral J, Boadi BI, Fiani B, Härtl R. Ten-step minimally invasive slalom
+    unilateral laminotomy for bilateral decompression (sULBD) with navigation. BMC Musculoskelet Disord. 2023;24:860.
+  doi: 10.1186/s12891-023-06940-7
+  pmid: '37919696'
+  pmcid: PMC10621193
+  license_note: CC BY 4.0（原典：https://link.springer.com/article/10.1186/s12891-023-06940-7）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式資料PS-801独立書誌・ライセンス確認。
+- id: SRC-9959
+  legacy_id: null
+  title: 'Palmiero HOM, de Campos Filho JM, Wuo-Silva R, Chaddad-Neto F. The median suboccipital craniotomy in the semi-sitting
+    position: Surgical technique, outcomes, complication avoidance, and prevention of venous air embolism. Neurosurg Rev.
+    2026;49(1):685.'
+  citation: 'Palmiero HOM, de Campos Filho JM, Wuo-Silva R, Chaddad-Neto F. The median suboccipital craniotomy in the semi-sitting
+    position: Surgical technique, outcomes, complication avoidance, and prevention of venous air embolism. Neurosurg Rev.
+    2026;49(1):685.'
+  doi: 10.1007/s10143-026-04597-z
+  pmid: '43083931'
+  pmcid: PMC13809311
+  license_note: CC BY 4.0（原典：https://pmc.ncbi.nlm.nih.gov/articles/PMC13809311/pdf/）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式資料PS-802独立書誌・ライセンス確認。
+- id: SRC-9960
+  legacy_id: null
+  title: Takahashi M, Motegi M, Yamamoto K, Yamamoto Y, Kojima H. Endoscopic tympanoplasty type I using interlay technique.
+    J Otolaryngol Head Neck Surg. 2022;51:45.
+  citation: Takahashi M, Motegi M, Yamamoto K, Yamamoto Y, Kojima H. Endoscopic tympanoplasty type I using interlay technique.
+    J Otolaryngol Head Neck Surg. 2022;51:45.
+  doi: 10.1186/s40463-022-00597-3
+  pmid: '36397175'
+  pmcid: PMC9670569
+  license_note: CC BY 4.0（原典：https://journals.sagepub.com/doi/10.1186/s40463-022-00597-3）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式資料PS-803独立書誌・ライセンス確認。
+- id: SRC-9961
+  legacy_id: null
+  title: Man SC, Nunez DA. Tympanoplasty—conchal cavum approach. J Otolaryngol Head Neck Surg. 2016;45:1.
+  citation: Man SC, Nunez DA. Tympanoplasty—conchal cavum approach. J Otolaryngol Head Neck Surg. 2016;45:1.
+  doi: 10.1186/s40463-015-0113-3
+  pmid: '26739478'
+  pmcid: PMC4702389
+  license_note: CC BY 4.0（原典：https://journals.sagepub.com/doi/10.1186/s40463-015-0113-3）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式資料PS-804独立書誌・ライセンス確認。
+- id: SRC-9962
+  legacy_id: null
+  title: Pérez González D. A Standardized 10-Step Algorithm for Vitrectomy in Diabetic Tractional Retinal Detachment. Cureus.
+    2025;17(12):e99850.
+  citation: Pérez González D. A Standardized 10-Step Algorithm for Vitrectomy in Diabetic Tractional Retinal Detachment. Cureus.
+    2025;17(12):e99850.
+  doi: 10.7759/cureus.99850
+  pmid: '41487824'
+  pmcid: PMC12757651
+  license_note: CC BY 4.0（原典：https://assets.cureus.com/uploads/technical_report/pdf/447713/20260102-43882-8djhg9.pdf）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式資料PS-805独立書誌・ライセンス確認。
+- id: SRC-9963
+  legacy_id: null
+  title: D'Ambrosi R, Marchetti P, Skopljak E, Valli F, Ursino N. Arthrosc Tech. 2025;14(5):103409.
+  citation: D'Ambrosi R, Marchetti P, Skopljak E, Valli F, Ursino N. Arthrosc Tech. 2025;14(5):103409.
+  doi: 10.1016/j.eats.2024.103409
+  pmid: '40547979'
+  pmcid: PMC12177388
+  license_note: CC BY 4.0（原典：https://www.arthroscopytechniques.org/article/S2212-6287%2824%2900577-2/pdf）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式資料PS-901独立書誌・ライセンス確認。
+- id: SRC-9964
+  legacy_id: null
+  title: Muzaffar N, Yoon JR, Kim YB. A novel technique of rotator cuff repair using spinal needle and suture loop. Sports
+    Med Arthrosc Rehabil Ther Technol. 2010;2:28.
+  citation: Muzaffar N, Yoon JR, Kim YB. A novel technique of rotator cuff repair using spinal needle and suture loop. Sports
+    Med Arthrosc Rehabil Ther Technol. 2010;2:28.
+  doi: 10.1186/1758-2555-2-28
+  pmid: '21062442'
+  pmcid: PMC2988046
+  license_note: CC BY 2.0（原典：https://link.springer.com/article/10.1186/1758-2555-2-28）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式資料PS-902独立書誌・ライセンス確認。
+- id: SRC-9965
+  legacy_id: null
+  title: Calvisi V, Romanini E, Staniscia D, Di Brigida G, Venosa M. Healthcare. 2023;11(17):2404.
+  citation: Calvisi V, Romanini E, Staniscia D, Di Brigida G, Venosa M. Healthcare. 2023;11(17):2404.
+  doi: 10.3390/healthcare11172404
+  pmid: '37685438'
+  pmcid: PMC10486765
+  license_note: CC BY 4.0（原典：https://www.mdpi.com/2227-9032/11/17/2404）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式資料PS-903独立書誌・ライセンス確認。
+- id: SRC-9966
+  legacy_id: null
+  title: Santos Cajahuanca F, Quevedo A, Furuie IN, Delgadillo Tovar P, Zomer M, Condo W. Laparoscopic ovarian cystectomy
+    for ovarian endometrioma - step by step technique. The Trocar (ISGE). 2023;4(3).
+  citation: Santos Cajahuanca F, Quevedo A, Furuie IN, Delgadillo Tovar P, Zomer M, Condo W. Laparoscopic ovarian cystectomy
+    for ovarian endometrioma - step by step technique. The Trocar (ISGE). 2023;4(3).
+  doi: 10.36205/trocar3.2023010
+  pmid: null
+  pmcid: null
+  license_note: Unknown article license（原典：https://www.isge.org/2023/10/laparoscopic-ovarian-cystectomy-for-ovarian-endometrioma-step-by-step-technique/）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: UNKNOWN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式資料PS-904独立書誌・ライセンス確認。
+- id: SRC-9967
+  legacy_id: null
+  title: 'Lanowski JS, von Kaisenberg CS. The Surgical Technique of Caesarean Section: What is Evidence Based? IntechOpen
+    chapter. 2018.'
+  citation: 'Lanowski JS, von Kaisenberg CS. The Surgical Technique of Caesarean Section: What is Evidence Based? IntechOpen
+    chapter. 2018.'
+  doi: 10.5772/intechopen.78040
+  pmid: null
+  pmcid: null
+  license_note: CC BY 3.0（原典：https://www.intechopen.com/chapters/62854）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式資料PS-905独立書誌・ライセンス確認。
+- id: SRC-9968
+  legacy_id: null
+  title: Tuderti G, Mastroianni R, Flammia S, Ferriero M, Leonardo C, Anceschi U, Brassetti A, Guaglianone S, Gallucci M,
+    Simone G. J Clin Med. 2020;9(2):577.
+  citation: Tuderti G, Mastroianni R, Flammia S, Ferriero M, Leonardo C, Anceschi U, Brassetti A, Guaglianone S, Gallucci
+    M, Simone G. J Clin Med. 2020;9(2):577.
+  doi: 10.3390/jcm9020577
+  pmid: '32093240'
+  pmcid: PMC7073846
+  license_note: CC BY 4.0（原典：https://www.mdpi.com/2077-0383/9/2/577）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式資料PS-906独立書誌・ライセンス確認。
+- id: SRC-9969
+  legacy_id: null
+  title: Shimizu F, Muto S, Kitamura K, China T, Shirakawa T, Kimura T, Ieda T, Nagata M, Isotani S, Nakagawa Y, Horie S.
+    J Pers Med. 2023;13(5):802.
+  citation: Shimizu F, Muto S, Kitamura K, China T, Shirakawa T, Kimura T, Ieda T, Nagata M, Isotani S, Nakagawa Y, Horie
+    S. J Pers Med. 2023;13(5):802.
+  doi: 10.3390/jpm13050802
+  pmid: '37240972'
+  pmcid: PMC10222875
+  license_note: CC BY 4.0（原典：https://www.mdpi.com/2075-4426/13/5/802）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式資料PS-907独立書誌・ライセンス確認。
+- id: SRC-9970
+  legacy_id: null
+  title: Ramos R, Chavali JS, Ferguson E, Soputro N, Geskin A, Rhee A, Kaouk J. World J Urol. 2024;42(1):263.
+  citation: Ramos R, Chavali JS, Ferguson E, Soputro N, Geskin A, Rhee A, Kaouk J. World J Urol. 2024;42(1):263.
+  doi: 10.1007/s00345-024-04915-4
+  pmid: '38668859'
+  pmcid: PMC11052816
+  license_note: CC BY 4.0（原典：https://link.springer.com/article/10.1007/s00345-024-04915-4）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式資料PS-908独立書誌・ライセンス確認。
+- id: SRC-9971
+  legacy_id: null
+  title: Ditonno F, Franco A, Manfredi C, Chow AK, Vourganti S, Cherullo EE, Autorino R. Int Braz J Urol. 2023;49(6):757-762.
+  citation: Ditonno F, Franco A, Manfredi C, Chow AK, Vourganti S, Cherullo EE, Autorino R. Int Braz J Urol. 2023;49(6):757-762.
+  doi: 10.1590/S1677-5538.IBJU.2023.0406
+  pmid: '37903009'
+  pmcid: PMC10947613
+  license_note: CC BY 4.0（原典：https://www.scielo.br/j/ibju/a/nxmv9pDHsCQ53h3HS4DhvfD/?ilang=pt_BR&lang=en）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式資料PS-909独立書誌・ライセンス確認。
+- id: SRC-9972
+  legacy_id: null
+  title: Thiel DD. Navigating the Difficult Robotic Assisted Pyeloplasty. ISRN Urol. 2012;2012:291235.
+  citation: Thiel DD. Navigating the Difficult Robotic Assisted Pyeloplasty. ISRN Urol. 2012;2012:291235.
+  doi: 10.5402/2012/291235
+  pmid: '23213571'
+  pmcid: PMC3503323
+  license_note: CC Attribution (version and restrictions unconfirmed)（原典：https://pmc.ncbi.nlm.nih.gov/articles/PMC3503323/）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: UNKNOWN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式資料PS-910独立書誌・ライセンス確認。
+- id: SRC-9973
+  legacy_id: null
+  title: Yüksel V, Ozdemir AC, Huseyin S, Guclu O, Turan FN, Canbaz S. Impact of Surgeon Experience During Carotid Endarterectomy
+    Operation and Effects on Perioperative Outcomes. Braz J Cardiovasc Surg. 2016;31(6):444-448.
+  citation: Yüksel V, Ozdemir AC, Huseyin S, Guclu O, Turan FN, Canbaz S. Impact of Surgeon Experience During Carotid Endarterectomy
+    Operation and Effects on Perioperative Outcomes. Braz J Cardiovasc Surg. 2016;31(6):444-448.
+  doi: 10.5935/1678-9741.20160088
+  pmid: '28076622'
+  pmcid: PMC5407141
+  license_note: CC Attribution NonCommercial (license-link conflict)（原典：https://www.scielo.br/j/rbccv/a/rCK7nk87DCgHz3NdQDngGDq/?ilang=pt_BR&lang=en）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式資料PS-1001独立書誌・ライセンス確認。
+- id: SRC-9974
+  legacy_id: null
+  title: Uchiyamada JS, Ichihashi S, Iwakoshi S, Itoh H, Tabayashi N, Kichikawa K. Technical tips and procedural steps in
+    endovascular aortic aneurysm repair with concomitant recanalization of iliac artery occlusions. SpringerPlus. 2013;2:605.
+  citation: Uchiyamada JS, Ichihashi S, Iwakoshi S, Itoh H, Tabayashi N, Kichikawa K. Technical tips and procedural steps
+    in endovascular aortic aneurysm repair with concomitant recanalization of iliac artery occlusions. SpringerPlus. 2013;2:605.
+  doi: 10.1186/2193-1801-2-605
+  pmid: '24294549'
+  pmcid: PMC3837076
+  license_note: CC BY 2.0（原典：https://link.springer.com/article/10.1186/2193-1801-2-605）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式資料PS-1002独立書誌・ライセンス確認。
+- id: SRC-9975
+  legacy_id: null
+  title: Edgar B, Stevenson K, Aitken E, Jackson A, Thomas S, Snoeijs M, Franchin M, Tozzi M, Kingsmore DB. A review of technical
+    steps in the performance of arteriovenous fistula creation. J Vasc Access. 2026;27(1):90–101.
+  citation: Edgar B, Stevenson K, Aitken E, Jackson A, Thomas S, Snoeijs M, Franchin M, Tozzi M, Kingsmore DB. A review of
+    technical steps in the performance of arteriovenous fistula creation. J Vasc Access. 2026;27(1):90–101.
+  doi: 10.1177/11297298251328715
+  pmid: '40275518'
+  pmcid: PMC12812182
+  license_note: CC BY 4.0（原典：https://journals.sagepub.com/doi/10.1177/11297298251328715）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式資料PS-1003独立書誌・ライセンス確認。
+- id: SRC-9976
+  legacy_id: null
+  title: Yang Y, Li J, Cheng X, Cheng S, Xie X. Export priority technique for Uni-portal thoracoscopic left upper lobectomy.
+    J Cardiothorac Surg. 2024;19:275.
+  citation: Yang Y, Li J, Cheng X, Cheng S, Xie X. Export priority technique for Uni-portal thoracoscopic left upper lobectomy.
+    J Cardiothorac Surg. 2024;19:275.
+  doi: 10.1186/s13019-024-02738-3
+  pmid: '38702716'
+  pmcid: PMC11067216
+  license_note: CC BY 4.0（原典：https://link.springer.com/article/10.1186/s13019-024-02738-3）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式資料PS-1004独立書誌・ライセンス確認。
+- id: SRC-9977
+  legacy_id: null
+  title: 'Grujic D, Aleksic V, Gazibara T, Milicevic V, Karan R. Triple Arterial Minimally Invasive Direct Coronary Artery
+    Bypass Grafting: Step-By-Step Technique Report. Braz J Cardiovasc Surg. 2025;40(5):e20240193.'
+  citation: 'Grujic D, Aleksic V, Gazibara T, Milicevic V, Karan R. Triple Arterial Minimally Invasive Direct Coronary Artery
+    Bypass Grafting: Step-By-Step Technique Report. Braz J Cardiovasc Surg. 2025;40(5):e20240193.'
+  doi: 10.21470/1678-9741-2024-0193
+  pmid: '40445183'
+  pmcid: PMC12128318
+  license_note: CC BY 4.0（原典：https://www.scielo.br/j/rbccv/a/9qGRc7YbSNJGCDxFYgHnTxf/?lang=en）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式資料PS-1005独立書誌・ライセンス確認。
+- id: SRC-9978
+  legacy_id: null
+  title: Michiels C, Rouffilange J, Comat V, Guillaume A, Lagabrielle S, Bensadoun H, Capon G, Ferrière JM, Bernhard JC, Robert
+    G. Total Preperitoneal Robot-Assisted Kidney Transplantation. J Endourol Case Rep. 2017;3(1):169-172.
+  citation: Michiels C, Rouffilange J, Comat V, Guillaume A, Lagabrielle S, Bensadoun H, Capon G, Ferrière JM, Bernhard JC,
+    Robert G. Total Preperitoneal Robot-Assisted Kidney Transplantation. J Endourol Case Rep. 2017;3(1):169-172.
+  doi: 10.1089/cren.2017.0098
+  pmid: '29177195'
+  pmcid: PMC5699519
+  license_note: CC BY 4.0（原典：https://journals.sagepub.com/doi/10.1089/cren.2017.0098）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式資料PS-1006独立書誌・ライセンス確認。
+- id: SRC-9979
+  legacy_id: null
+  title: 'Belyaev O, Salama H, Fahlbusch T, Uhl W. Configurational Setup for Fully Robotic Distal Pancreatectomy with Splenectomy
+    Using Hugo RAS and Ligasure RAS Maryland: First Case Report (With Video). J Clin Med. 2026;15(6):2423.'
+  citation: 'Belyaev O, Salama H, Fahlbusch T, Uhl W. Configurational Setup for Fully Robotic Distal Pancreatectomy with Splenectomy
+    Using Hugo RAS and Ligasure RAS Maryland: First Case Report (With Video). J Clin Med. 2026;15(6):2423.'
+  doi: 10.3390/jcm15062423
+  pmid: '41899346'
+  pmcid: PMC13026485
+  license_note: CC BY 4.0（原典：https://www.mdpi.com/2077-0383/15/6/2423）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式資料PS-1007独立書誌・ライセンス確認。
+- id: SRC-9980
+  legacy_id: null
+  title: 'Zhang L, Song P, Xiao Y, Zhou Q, Yang J, Xiang B, Yang Z. Feasibility and safety of laparoscopic pyloromyotomy using
+    conventional instruments for infantile hypertrophic pyloric stenosis: a retrospective analysis. Front Pediatr. 2026;14:1855195.'
+  citation: 'Zhang L, Song P, Xiao Y, Zhou Q, Yang J, Xiang B, Yang Z. Feasibility and safety of laparoscopic pyloromyotomy
+    using conventional instruments for infantile hypertrophic pyloric stenosis: a retrospective analysis. Front Pediatr. 2026;14:1855195.'
+  doi: 10.3389/fped.2026.1855195
+  pmid: '42582561'
+  pmcid: PMC13457705
+  license_note: CC BY 4.0（原典：https://www.frontiersin.org/journals/pediatrics/articles/10.3389/fped.2026.1855195/full）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式資料PS-1008独立書誌・ライセンス確認。
+- id: SRC-9981
+  legacy_id: null
+  title: 'Abazari PDT, Schmidt AM, Stehr M, Schäfer FM. Selective use of grafted TIP urethroplasty in distal to proximal penile
+    hypospadias: a single-center cohort study. World J Urol. 2026;44:594.'
+  citation: 'Abazari PDT, Schmidt AM, Stehr M, Schäfer FM. Selective use of grafted TIP urethroplasty in distal to proximal
+    penile hypospadias: a single-center cohort study. World J Urol. 2026;44:594.'
+  doi: 10.1007/s00345-026-06690-w
+  pmid: '42627506'
+  pmcid: PMC13498618
+  license_note: CC BY 4.0（原典：https://link.springer.com/article/10.1007/s00345-026-06690-w）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式資料PS-1009独立書誌・ライセンス確認。

@@ -2045,3 +2045,38 @@
   - date: '2026-12-18'
     by: claude-code
     change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
+- id: OR-045
+  domain: OR
+  subdomain: 扁桃摘出術
+  assertion:
+    plain_statement_ja: 成人・平均年齢18歳以上の混合群の扁桃手術4RCT231人の統合で、被膜内手術は被膜外摘出に比べ術後出血が少なかった（RR0.34、95%CI0.15–0.78）。術後疼痛・鎮痛薬使用が少なく回復も早い方向だった一方、扁桃組織残存は多かった。
+    condition:
+      region: 国際
+      対象: 扁桃摘出術
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9906
+    source: Alshahrani NA et al. Cureus. 2026;18:e115038.
+    doi: 10.7759/cureus.115038
+    pmid: '42775382'
+    pmcid: PMC13597135
+    url: https://doi.org/10.7759/cureus.115038
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: Hueller 2026 PMID43026348（照合のみ）。
+  uncertainty: 長期成績や小児への外挿は限定的。補強レビューは収載研究重複・ライセンス未確認のため照合のみ。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-709を独立原典照合・重複確認後に修正。正式識別子検証・専門家監修前。

@@ -5957,3 +5957,143 @@
   - date: '2026-12-30'
     by: dot
     change: Muse作成のPROC-K-009 を原典独立照合・重複確認後に修正して登録。正式検証スクリプトによる識別子照合と専門家監修の昇格は未実施。
+- id: AB-124
+  domain: AB
+  subdomain: 開腹管理
+  assertion:
+    plain_statement_ja: WSES 2018開腹管理ガイドラインでは、開腹管理中の再評価を通常24–48時間以内、不安定または改善不良ならさらに早期に行い、生理状態が許せば可能な限り早期に筋膜閉鎖する方針を示している。早期閉鎖は同ガイドラインで初回手術後4–7日と定義される。
+    condition:
+      region: 国際
+      対象: 開腹管理
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9938
+    source: Coccolini F et al. World J Emerg Surg. 2018;13:7.
+    doi: 10.1186/s13017-018-0167-4
+    pmid: '29434652'
+    pmcid: PMC5797335
+    url: https://doi.org/10.1186/s13017-018-0167-4
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: Tartaglia 2019 PMC6469209（CC BY4.0、単施設対照なし症例集積であり効果検証ではない）。
+  uncertainty: 全ダメージコントロール手術が開腹維持を要するわけではない。個々の介入選択と身体状態の判断が必要。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-1107を独立原典照合・重複確認後に修正。正式識別子検証・専門家監修前。
+- id: AB-125
+  domain: AB
+  subdomain: 緊急開腹手術・フレイル
+  assertion:
+    plain_statement_ja: 緊急開腹手術のClinical Frailty Scaleに関する12報5704例の統合では55歳以上のフレイル患者の30日死亡OR3.84（95%CI2.90–5.09）、1年死亡OR3.03（2.17–4.23）、主要合併症OR1.93（1.27–2.93）と報告された。
+    condition:
+      region: 国際
+      対象: 緊急開腹手術・フレイル
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9939
+    source: Park B et al. BJS Open. 2024;8:zrae078.
+    doi: 10.1093/bjsopen/zrae078
+    pmid: '39166472'
+    pmcid: PMC11336663
+    url: https://doi.org/10.1093/bjsopen/zrae078
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: null
+  uncertainty: 観察された予測関連で因果確定しない。手術遅延の因果は別論点。原典論文番号・DOIを訂正。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-1108を独立原典照合・重複確認後に修正。正式識別子検証・専門家監修前。
+- id: AB-126
+  domain: AB
+  subdomain: 成人鈍的脾損傷・塞栓術
+  assertion:
+    plain_statement_ja: 成人鈍的脾損傷で脾動脈塞栓術を行った23研究876例の統合では一次成功率90.1%、手術を要した割合6.4%と報告された。近位・遠位の比較可能10研究で成功率に明瞭な差はなく、近位群で重い合併症が少ない可能性が示された。
+    condition:
+      region: 国際
+      対象: 成人鈍的脾損傷・塞栓術
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9940
+    source: Rong JJ et al. Mil Med Res. 2017;4:17.
+    doi: 10.1186/s40779-017-0125-6
+    pmid: '28573044'
+    pmcid: PMC5450228
+    url: https://doi.org/10.1186/s40779-017-0125-6
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: null
+  uncertainty: 観察データで選択バイアス。NOM・CTの一般原則は既登録AB-085/118と重複するため除外し、脾動脈塞栓の成績に限定して出典を変更。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-1109を独立原典照合・重複確認後に修正。正式識別子検証・専門家監修前。
+- id: AB-127
+  domain: AB
+  subdomain: 外傷性肝損傷・経過観察
+  assertion:
+    plain_statement_ja: 外傷性肝損傷の非手術的管理中は診察・採血を反復し、合併症を疑う症状や所見があれば画像評価を行うことがWSES 2020ガイドラインで示されている。定期的な晩期画像検査を全例で必須とはしていない。
+    condition:
+      region: 国際
+      対象: 外傷性肝損傷・経過観察
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-4245
+    source: Coccolini F et al. World J Emerg Surg. 2020;15:24.
+    doi: 10.1186/s13017-020-00302-7
+    pmid: '32228707'
+    pmcid: PMC7106618
+    url: https://doi.org/10.1186/s13017-020-00302-7
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: null
+  uncertainty: 既存AB-109/110/118の適応・治療判断と重複しないフォロー画像の論点に限定。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-1110を独立原典照合・重複確認後に修正。正式識別子検証・専門家監修前。

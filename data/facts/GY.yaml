@@ -3000,3 +3000,144 @@
   - date: '2026-12-31'
     by: dot
     change: Muse作成のPROC-K-513を独立原典照合・重複確認後に修正。正式識別子検証・専門家監修前。
+- id: GY-069
+  domain: GY
+  subdomain: 子宮筋腫核出術
+  assertion:
+    plain_statement_ja: 複数の症候性子宮筋腫における腹腔鏡下と開腹筋腫核出術の14研究3828人（2RCT）の統合では腹腔鏡群で出血量・ヘモグロビン低下・在院期間が少なく、手術時間に有意差を認めなかった。
+    condition:
+      region: 国際
+      対象: 子宮筋腫核出術
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9927
+    source: Ibrahim S, Patel B, Karim MR. Cureus. 2025;17:e97211.
+    doi: 10.7759/cureus.97211
+    pmid: '41268029'
+    pmcid: PMC12628120
+    url: https://doi.org/10.7759/cureus.97211
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: null
+  uncertainty: 大半は非無作為で筋腫の個数・大きさによる患者選択がある。原典妊娠件数・分母と割合の表内不整合があり、妊娠率の数字と優越性を採用しない。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-906を独立原典照合・重複確認後に修正。正式識別子検証・専門家監修前。
+- id: GY-070
+  domain: GY
+  subdomain: 子宮筋腫核出術
+  assertion:
+    plain_statement_ja: 子宮筋腫核出のロボット支援と通常腹腔鏡の15後方視研究45702人の統合ではロボット群で手術時間が平均38.61分長い一方、輸血OR0.86、開腹移行OR0.82、術後合併症OR0.58と報告された。
+    condition:
+      region: 国際
+      対象: 子宮筋腫核出術
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9928
+    source: Sheng Y et al. World J Surg Oncol. 2023;21:230.
+    doi: 10.1186/s12957-023-03104-8
+    pmid: '37507735'
+    pmcid: PMC10375654
+    url: https://doi.org/10.1186/s12957-023-03104-8
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: 'SRC-9952: Tsakos E et al. J Clin Med. 2023;12:4134 DOI10.3390/jcm12124134（CC BY4.0）。'
+  uncertainty: 大規模観察研究が統合を支配し選択交絡がある。出血量は原典内に不一致があり数値不採用。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-907を独立原典照合・重複確認後に修正。正式識別子検証・専門家監修前。
+- id: GY-071
+  domain: GY
+  subdomain: 良性卵巣嚢腫摘出術
+  assertion:
+    plain_statement_ja: 良性卵巣嚢腫に対する単孔式と通常腹腔鏡の14研究1691人の統合では、単孔式群で術後24時間の疼痛が低い、手術時間が長い結果が報告され、合併症・血清AMH変化量・出血・在院期間に明瞭な差はなかった。
+    condition:
+      region: 国際
+      対象: 良性卵巣嚢腫摘出術
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9929
+    source: Zhu Y et al. Front Oncol. 2026;16:1704981.
+    doi: 10.3389/fonc.2026.1704981
+    pmid: '42344693'
+    pmcid: PMC13287016
+    url: https://doi.org/10.3389/fonc.2026.1704981
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: null
+  uncertainty: RCTは1件のみ。選択交絡あり、24時間以降の疼痛の差は示されず、他の対象に外挿しない。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-908を独立原典照合・重複確認後に修正。正式識別子検証・専門家監修前。
+- id: GY-072
+  domain: GY
+  subdomain: 卵巣子宮内膜症性嚢胞
+  assertion:
+    plain_statement_ja: 卵巣子宮内膜症性嚢胞の手術の21RCT1519人の系統レビュー中17研究のネットワークメタ解析では、嚢胞摘出単独に比べ術前から術後3–6か月のAMH変化はドレナージ＋止血シーラント併用で平均差+0.96
+      ng/mL、嚢胞摘出＋卵巣縫合+0.69、嚢胞摘出＋止血シーラント+0.37だった。
+    condition:
+      region: 国際
+      対象: 卵巣子宮内膜症性嚢胞
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9930
+    source: Nirgianakis K et al. Hum Reprod Open. 2026;2026(3):hoag019.
+    doi: 10.1093/hropen/hoag019
+    pmid: '42164538'
+    pmcid: PMC13186601
+    url: https://doi.org/10.1093/hropen/hoag019
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: null
+  uncertainty: 短期の代理指標であり妊娠率・再発率を推定しない。ドレナージ＋止血シーラントの結果は主に単一RCT。製剤の国内適応未確認。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-909を独立原典照合・重複確認後に修正。正式識別子検証・専門家監修前。

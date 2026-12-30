@@ -1015,3 +1015,38 @@
   - date: '2026-12-18'
     by: claude-code
     change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
+- id: BT-022
+  domain: BT
+  subdomain: 高悪性度神経膠腫
+  assertion:
+    plain_statement_ja: 高悪性度神経膠腫の切除における術中刺激による機能マッピングの53研究9102人の統合では、マッピング群で全摘出割合79.1%対47.7%、術後合併症13%対21%と報告された。
+    condition:
+      region: 国際
+      対象: 高悪性度神経膠腫
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9900
+    source: Gerritsen JKW et al. Acta Neurochir (Wien). 2019;161:99–107.
+    doi: 10.1007/s00701-018-3732-4
+    pmid: '30465276'
+    pmcid: PMC6331492
+    url: https://doi.org/10.1007/s00701-018-3732-4
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: J Clin Med. 2026;15:1431 DOI10.3390/jcm15041431（CC BY4.0、観察研究中心の補強）。
+  uncertainty: 観察研究が中心で患者・術者の選択交絡、モニタリング法の混在がある。覚醒下開頭単独の因果的優越性は未確立。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-701を独立原典照合・重複確認後に修正。正式識別子検証・専門家監修前。

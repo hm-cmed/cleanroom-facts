@@ -1852,3 +1852,73 @@
   - date: '2026-12-31'
     by: dot
     change: Muse作成のPROC-K-104を独立原典照合・重複確認後に修正。正式識別子検証および専門家監修前。
+- id: TH-041
+  domain: TH
+  subdomain: 副甲状腺摘除・術中PTH
+  assertion:
+    plain_statement_ja: 低侵襲副甲状腺摘除術で画像局在が一致するかPET-CT陽性の198例を扱った研究では、術中PTHモニタリングを用いた症例の持続性疾患は2例（1.0%）、用いなかったと仮定した反実仮想試算では15例（7.5%）だった。この研究はVienna基準を用いた。
+    condition:
+      region: 国際
+      対象: 副甲状腺摘除・術中PTH
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9945
+    source: Hargitai L et al. Front Endocrinol. 2024;15:1442972.
+    doi: 10.3389/fendo.2024.1442972
+    pmid: '39104811'
+    pmcid: PMC11298376
+    url: https://doi.org/10.3389/fendo.2024.1442972
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: Akgün 2022 PMID36211265 PMC9532520（CC BY4.0、測定値を後方視的に評価した試算）。Noori 2025はCC BY-NC-ND4.0につき照合のみ。
+  uncertainty: Miami基準との混同を訂正。非使用群は実際の対照群ではなく同一症例の反実仮想であり因果効果を断定できない。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-1117を独立原典照合・重複確認後に修正。正式識別子検証・専門家監修前。
+- id: TH-042
+  domain: TH
+  subdomain: 副甲状腺・甲状腺手術麻酔
+  assertion:
+    plain_statement_ja: 甲状腺・副甲状腺手術の叙述レビューでは、局所区域麻酔を全身麻酔と併用した場合のオピオイド使用・術後悪心嘔吐の低減に関する研究が、局所区域麻酔単独の研究より充実していた。
+    condition:
+      region: 国際
+      対象: 副甲状腺・甲状腺手術麻酔
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9946
+    source: Fiore M et al. J Clin Med. 2025;14:1520.
+    doi: 10.3390/jcm14051520
+    pmid: '40095001'
+    pmcid: PMC11900460
+    url: https://doi.org/10.3390/jcm14051520
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: null
+  uncertainty: 局所・区域麻酔単独の対照研究が少なく、安全性の同等性は未確立。マッチング研究の手術室時間は測定手順の違いと残余交絡に留意。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-1118を独立原典照合・重複確認後に修正。正式識別子検証・専門家監修前。

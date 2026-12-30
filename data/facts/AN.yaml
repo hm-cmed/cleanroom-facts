@@ -1373,3 +1373,38 @@
   - date: '2026-12-18'
     by: claude-code
     change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
+- id: AN-030
+  domain: AN
+  subdomain: 交通性水頭症
+  assertion:
+    plain_statement_ja: 交通性水頭症に関する34RCT2528人の2026年ネットワークメタ解析では、腰椎腹腔シャント（LPS）は脳室腹腔シャント（VPS）に比べ良好な転帰のRR1.18（95%信用区間1.13–1.23）と推定された。
+    condition:
+      region: 国際
+      対象: 交通性水頭症
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9904
+    source: Zhao Z et al. Front Neurol. 2026;17:1763131.
+    doi: 10.3389/fneur.2026.1763131
+    pmid: '41821633'
+    pmcid: PMC12977094
+    url: https://doi.org/10.3389/fneur.2026.1763131
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: Ho YJ et al. DOI10.1111/cns.14086（CC BY版確認保留、照合のみ）。
+  uncertainty: 原疾患、転帰定義、研究デザインが異なり同等性・個別の適応を断定しない。元のHo原典はCC BY表示を確認したが版・リンクの独立確認が不十分なため、個別CC BY4.0確認済みのZhaoを主出典とした。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-706を独立原典照合・重複確認後に修正。正式識別子検証・専門家監修前。

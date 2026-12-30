@@ -2256,3 +2256,1490 @@
     registered_at: null
     reviewed_by: Dot (independent original check)
     reviewed_at: '2026-12-31'
+- record_type: procedure_source
+  id: PS-501
+  src_id: SRC-9955
+  procedure:
+    name_ja: 肩鎖関節再建術（小胸筋腱と烏口肩峰靭帯による二平面再建）
+    name_en: Biplanar coracoclavicular and acromioclavicular reconstruction using the pectoralis minor tendon and coracoacromial
+      ligament
+    approach:
+    - 開放
+    field: 整形（肩）
+    variant_note: 原典の対象・手技変法に限定。
+  source: 'Cartaya MA, Vargas JM. Use of the pectoralis minor and coracoacromial ligament for a biplanar coracoclavicular
+    and acromioclavicular reconstruction: A cadaveric feasibility study. J Exp Orthop. 2024;11(4):e70032.'
+  doi: 10.1002/jeo2.70032
+  pmid: '39380848'
+  pmcid: PMC11460749
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11460749/
+  license:
+    license: CC Attribution (version and restrictions unconfirmed)
+    statement: This is an open access article distributed under the Creative Commons Attribution License
+    evidence_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11460749/
+    verified_at: '2026-12-31'
+    verified_by: Dot (independent original check)
+    third_party_material: present
+    third_party_note: 屍体10体の実施可能性検討。臨床転帰を検証していない。原典表示文のCC BY版・URLを独立確認できず候補に留める。 図・動画等は個別権利、同意、プライバシー確認まで利用しない。
+    reuse_scope: not_authorized
+    link_check:
+      status: no_link_found
+      observed_url: null
+      checked_at: '2026-12-31'
+      checked_by: Dot independent review
+      note: 記事単位の表示・版・リンク確認状況はuncertainty参照。
+  step_map:
+  - Cadaveric study
+  - Figures 1–5
+  step_coverage:
+    positioning: false
+    access: true
+    exposure: true
+    main_steps: true
+    extraction_closure: false
+    pitfalls_bailout: false
+  step_completeness: main_steps_traceable
+  supplementary_media:
+    status: not_checked
+    note: 動画・写真・補足データの有無・権利を個別確認まで取得・転載しない。
+  corroboration_sources: []
+  derivatives: []
+  uncertainty: 屍体10体の実施可能性検討。臨床転帰を検証していない。原典表示文のCC BY版・URLを独立確認できず候補に留める。 専門家監修と国内標準との照合未実施。
+  publication_info:
+    status: candidate
+    created: '2026-12-31'
+    registered_at: null
+    reviewed_by: Dot (independent original check)
+    reviewed_at: '2026-12-31'
+- record_type: procedure_source
+  id: PS-601
+  src_id: SRC-9956
+  procedure:
+    name_ja: 遠位橈尺関節（DRUJ）靭帯再建術（長掌筋腱グラフト＋スーチャーアンカー変法）
+    name_en: Ligament reconstruction for chronic distal radioulnar joint instability with modified suture anchor fixation
+    approach:
+    - 直視下（オープン）
+    field: 整形（手外科）
+    variant_note: 原典の対象・手技変法に限定。
+  source: 'Deviandri R, Rifardi D. Ligament reconstruction with modified suture anchor fixation technique for chronic distal
+    radioulnar joint instability: A case report and literature review. Int J Surg Case Rep. 2023;113:109059.'
+  doi: 10.1016/j.ijscr.2023.109059
+  pmid: '37976713'
+  pmcid: PMC10684790
+  url: https://pure.rug.nl/ws/portalfiles/portal/905806136/1-s2.0-S2210261223011884.pdf
+  license:
+    license: CC BY 4.0
+    statement: CC BY license (article-level statement or link independently confirmed)
+    evidence_url: https://pure.rug.nl/ws/portalfiles/portal/905806136/1-s2.0-S2210261223011884.pdf
+    verified_at: '2026-12-31'
+    verified_by: Dot (independent original check)
+    third_party_material: present
+    third_party_note: 単一症例。大学保管の出版社PDFに本文CC BY4.0、別に個人利用限定のウォーターマークあり。PDFそのものを転載せず、補足データも未確認。 図・動画等は個別権利、同意、プライバシー確認まで利用しない。
+    reuse_scope: text_only
+    link_check:
+      status: matched
+      observed_url: http://creativecommons.org/licenses/by/4.0/
+      checked_at: '2026-12-31'
+      checked_by: Dot independent review
+      note: 記事の表示文と表示URIまたはリンク先を確認。
+    license_url: https://creativecommons.org/licenses/by/4.0/
+  step_map:
+  - Case presentation; six steps
+  - Appendix A
+  step_coverage:
+    positioning: true
+    access: true
+    exposure: true
+    main_steps: true
+    extraction_closure: true
+    pitfalls_bailout: false
+  step_completeness: main_steps_traceable
+  supplementary_media:
+    status: not_checked
+    note: 動画・写真・補足データの有無・権利を個別確認まで取得・転載しない。
+  corroboration_sources: []
+  derivatives: []
+  uncertainty: 単一症例。大学保管の出版社PDFに本文CC BY4.0、別に個人利用限定のウォーターマークあり。PDFそのものを転載せず、補足データも未確認。 専門家監修と国内標準との照合未実施。
+  publication_info:
+    status: licence_verified
+    created: '2026-12-31'
+    registered_at: null
+    reviewed_by: Dot (independent original check)
+    reviewed_at: '2026-12-31'
+- record_type: procedure_source
+  id: PS-602
+  src_id: SRC-9957
+  procedure:
+    name_ja: 歯肉退縮治療 m-VISTA 法（改良型前庭切開骨膜下トンネルアクセス）
+    name_en: Modified vestibular incision subperiosteal tunnel access (m-VISTA) technique for multiple gingival recessions
+    approach:
+    - 口腔内
+    field: 歯科・口腔外科（歯周外科）
+    variant_note: 原典の対象・手技変法に限定。
+  source: 'Fernández-Jiménez A, Estefanía-Fresco R, García-De-La-Fuente AM, Marichalar-Mendia X, Aguirre-Zorzano LA. Description
+    of the modified vestibular incision subperiosteal tunnel access (m-VISTA) technique in the treatment of multiple Miller
+    class III gingival recessions: a case series. BMC Oral Health. 2021;21:142.'
+  doi: 10.1186/s12903-021-01511-5
+  pmid: '33743644'
+  pmcid: PMC7981913
+  url: https://link.springer.com/article/10.1186/s12903-021-01511-5
+  license:
+    license: CC BY 4.0
+    statement: Creative Commons Attribution 4.0 International License
+    evidence_url: https://link.springer.com/article/10.1186/s12903-021-01511-5
+    verified_at: '2026-12-31'
+    verified_by: Dot (independent original check)
+    third_party_material: present
+    third_party_note: 症例集積。麻酔の記載を体位記載として扱わない。患者写真・図の利用は別途確認。 図・動画等は個別権利、同意、プライバシー確認まで利用しない。
+    reuse_scope: text_only
+    link_check:
+      status: matched
+      observed_url: http://creativecommons.org/licenses/by/4.0/
+      checked_at: '2026-12-31'
+      checked_by: Dot independent review
+      note: 記事の表示文と表示URIまたはリンク先を確認。
+    license_url: https://creativecommons.org/licenses/by/4.0/
+  step_map:
+  - 'Surgical technique: modified VISTA (m-VISTA)'
+  - Post-surgical protocol
+  - Figure 1
+  step_coverage:
+    positioning: false
+    access: true
+    exposure: true
+    main_steps: true
+    extraction_closure: true
+    pitfalls_bailout: false
+  step_completeness: step_by_step
+  supplementary_media:
+    status: not_checked
+    note: 動画・写真・補足データの有無・権利を個別確認まで取得・転載しない。
+  corroboration_sources: []
+  derivatives: []
+  uncertainty: 症例集積。麻酔の記載を体位記載として扱わない。患者写真・図の利用は別途確認。 専門家監修と国内標準との照合未実施。
+  publication_info:
+    status: licence_verified
+    created: '2026-12-31'
+    registered_at: null
+    reviewed_by: Dot (independent original check)
+    reviewed_at: '2026-12-31'
+- record_type: procedure_source
+  id: PS-801
+  src_id: SRC-9958
+  procedure:
+    name_ja: 低侵襲スラローム片側椎弓切開・両側除圧術（sULBD、ナビゲーション併用）
+    name_en: Ten-step minimally invasive slalom unilateral laminotomy for bilateral decompression (sULBD) with navigation
+    approach:
+    - 顕微鏡下・チューブラー
+    field: 脊椎外科（脳神経外科）
+    variant_note: 原典の対象・手技変法に限定。
+  source: Adelhoefer SJ, Berger J, Mykolajtchuk C, Gujral J, Boadi BI, Fiani B, Härtl R. Ten-step minimally invasive slalom
+    unilateral laminotomy for bilateral decompression (sULBD) with navigation. BMC Musculoskelet Disord. 2023;24:860.
+  doi: 10.1186/s12891-023-06940-7
+  pmid: '37919696'
+  pmcid: PMC10621193
+  url: https://link.springer.com/article/10.1186/s12891-023-06940-7
+  license:
+    license: CC BY 4.0
+    statement: Creative Commons Attribution 4.0 International License
+    evidence_url: https://link.springer.com/article/10.1186/s12891-023-06940-7
+    verified_at: '2026-12-31'
+    verified_by: Dot (independent original check)
+    third_party_material: present
+    third_party_note: ナビゲーション併用の変法であり、標準手技の有効性検証とは区別。technical pitfallsとベイルアウトを同一視しない。 図・動画等は個別権利、同意、プライバシー確認まで利用しない。
+    reuse_scope: text_only
+    link_check:
+      status: matched
+      observed_url: http://creativecommons.org/licenses/by/4.0/
+      checked_at: '2026-12-31'
+      checked_by: Dot independent review
+      note: 記事の表示文と表示URIまたはリンク先を確認。
+    license_url: https://creativecommons.org/licenses/by/4.0/
+  step_map:
+  - Discussion > ULBD approach; Surgical pitfalls
+  - Steps 1–10
+  - Table 4
+  - Figures 1, 3, 4
+  step_coverage:
+    positioning: true
+    access: true
+    exposure: true
+    main_steps: true
+    extraction_closure: true
+    pitfalls_bailout: false
+  step_completeness: step_by_step
+  supplementary_media:
+    status: not_checked
+    note: 動画・写真・補足データの有無・権利を個別確認まで取得・転載しない。
+  corroboration_sources: []
+  derivatives: []
+  uncertainty: ナビゲーション併用の変法であり、標準手技の有効性検証とは区別。technical pitfallsとベイルアウトを同一視しない。 専門家監修と国内標準との照合未実施。
+  publication_info:
+    status: licence_verified
+    created: '2026-12-31'
+    registered_at: null
+    reviewed_by: Dot (independent original check)
+    reviewed_at: '2026-12-31'
+- record_type: procedure_source
+  id: PS-802
+  src_id: SRC-9959
+  procedure:
+    name_ja: 正中後頭下開頭術（半坐位）
+    name_en: Median suboccipital craniotomy in the semi-sitting position
+    approach:
+    - 開頭
+    field: 脳神経外科
+    variant_note: 原典の対象・手技変法に限定。
+  source: 'Palmiero HOM, de Campos Filho JM, Wuo-Silva R, Chaddad-Neto F. The median suboccipital craniotomy in the semi-sitting
+    position: Surgical technique, outcomes, complication avoidance, and prevention of venous air embolism. Neurosurg Rev.
+    2026;49(1):685.'
+  doi: 10.1007/s10143-026-04597-z
+  pmid: '43083931'
+  pmcid: PMC13809311
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13809311/pdf/
+  license:
+    license: CC BY 4.0
+    statement: Creative Commons Attribution 4.0 International License
+    evidence_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13809311/pdf/
+    verified_at: '2026-12-31'
+    verified_by: Dot (independent original check)
+    third_party_material: present
+    third_party_note: 半坐位正中後頭下開頭の特定アプローチ。患者画像等の個別権利未確認。 図・動画等は個別権利、同意、プライバシー確認まで利用しない。
+    reuse_scope: text_only
+    link_check:
+      status: matched
+      observed_url: http://creativecommons.org/licenses/by/4.0/
+      checked_at: '2026-12-31'
+      checked_by: Dot independent review
+      note: 記事の表示文と表示URIまたはリンク先を確認。
+    license_url: https://creativecommons.org/licenses/by/4.0/
+  step_map:
+  - Surgical technique
+  - Closure
+  - Figures 1–4
+  step_coverage:
+    positioning: true
+    access: true
+    exposure: true
+    main_steps: true
+    extraction_closure: true
+    pitfalls_bailout: false
+  step_completeness: step_by_step
+  supplementary_media:
+    status: not_checked
+    note: 動画・写真・補足データの有無・権利を個別確認まで取得・転載しない。
+  corroboration_sources: []
+  derivatives: []
+  uncertainty: 半坐位正中後頭下開頭の特定アプローチ。患者画像等の個別権利未確認。 専門家監修と国内標準との照合未実施。
+  publication_info:
+    status: licence_verified
+    created: '2026-12-31'
+    registered_at: null
+    reviewed_by: Dot (independent original check)
+    reviewed_at: '2026-12-31'
+- record_type: procedure_source
+  id: PS-803
+  src_id: SRC-9960
+  procedure:
+    name_ja: 内視鏡下鼓室形成術 I型（interlay法）
+    name_en: Endoscopic tympanoplasty type I using interlay technique
+    approach:
+    - 内視鏡（経外耳道）
+    field: 耳鼻咽喉科
+    variant_note: 原典の対象・手技変法に限定。
+  source: Takahashi M, Motegi M, Yamamoto K, Yamamoto Y, Kojima H. Endoscopic tympanoplasty type I using interlay technique.
+    J Otolaryngol Head Neck Surg. 2022;51:45.
+  doi: 10.1186/s40463-022-00597-3
+  pmid: '36397175'
+  pmcid: PMC9670569
+  url: https://journals.sagepub.com/doi/10.1186/s40463-022-00597-3
+  license:
+    license: CC BY 4.0
+    statement: Creative Commons Attribution 4.0 International License
+    evidence_url: https://journals.sagepub.com/doi/10.1186/s40463-022-00597-3
+    verified_at: '2026-12-31'
+    verified_by: Dot (independent original check)
+    third_party_material: present
+    third_party_note: I型の特定変法。体位未確認。動画は個別確認まで利用しない。 図・動画等は個別権利、同意、プライバシー確認まで利用しない。
+    reuse_scope: text_only
+    link_check:
+      status: matched
+      observed_url: https://creativecommons.org/licenses/by/4.0/
+      checked_at: '2026-12-31'
+      checked_by: Dot independent review
+      note: 記事の表示文と表示URIまたはリンク先を確認。
+    license_url: https://creativecommons.org/licenses/by/4.0/
+  step_map:
+  - Methods
+  - Figure 1
+  - Figure 2
+  - Video abstract
+  step_coverage:
+    positioning: false
+    access: true
+    exposure: true
+    main_steps: true
+    extraction_closure: true
+    pitfalls_bailout: false
+  step_completeness: step_by_step
+  supplementary_media:
+    status: not_checked
+    note: 動画・写真・補足データの有無・権利を個別確認まで取得・転載しない。
+  corroboration_sources: []
+  derivatives: []
+  uncertainty: I型の特定変法。体位未確認。動画は個別確認まで利用しない。 専門家監修と国内標準との照合未実施。
+  publication_info:
+    status: licence_verified
+    created: '2026-12-31'
+    registered_at: null
+    reviewed_by: Dot (independent original check)
+    reviewed_at: '2026-12-31'
+- record_type: procedure_source
+  id: PS-804
+  src_id: SRC-9961
+  procedure:
+    name_ja: 鼓室形成術（conchal cavum アプローチ）
+    name_en: Tympanoplasty — conchal cavum approach
+    approach:
+    - 顕微鏡下（耳内法の変法）
+    field: 耳鼻咽喉科
+    variant_note: 原典の対象・手技変法に限定。
+  source: Man SC, Nunez DA. Tympanoplasty—conchal cavum approach. J Otolaryngol Head Neck Surg. 2016;45:1.
+  doi: 10.1186/s40463-015-0113-3
+  pmid: '26739478'
+  pmcid: PMC4702389
+  url: https://journals.sagepub.com/doi/10.1186/s40463-015-0113-3
+  license:
+    license: CC BY 4.0
+    statement: Creative Commons Attribution 4.0 International License
+    evidence_url: https://journals.sagepub.com/doi/10.1186/s40463-015-0113-3
+    verified_at: '2026-12-31'
+    verified_by: Dot (independent original check)
+    third_party_material: present
+    third_party_note: conchal cavumアプローチ記述のみ、部分資料。閉創未記載。 図・動画等は個別権利、同意、プライバシー確認まで利用しない。
+    reuse_scope: text_only
+    link_check:
+      status: matched
+      observed_url: https://creativecommons.org/licenses/by/4.0/
+      checked_at: '2026-12-31'
+      checked_by: Dot independent review
+      note: 記事の表示文と表示URIまたはリンク先を確認。
+    license_url: https://creativecommons.org/licenses/by/4.0/
+  step_map:
+  - Description of technique
+  - Figures 1–6
+  step_coverage:
+    positioning: false
+    access: true
+    exposure: true
+    main_steps: true
+    extraction_closure: false
+    pitfalls_bailout: false
+  step_completeness: partial
+  supplementary_media:
+    status: not_checked
+    note: 動画・写真・補足データの有無・権利を個別確認まで取得・転載しない。
+  corroboration_sources: []
+  derivatives: []
+  uncertainty: conchal cavumアプローチ記述のみ、部分資料。閉創未記載。 専門家監修と国内標準との照合未実施。
+  publication_info:
+    status: licence_verified
+    created: '2026-12-31'
+    registered_at: null
+    reviewed_by: Dot (independent original check)
+    reviewed_at: '2026-12-31'
+- record_type: procedure_source
+  id: PS-805
+  src_id: SRC-9962
+  procedure:
+    name_ja: 硝子体切除術（糖尿病牽引性網膜剥離に対する標準化10ステップ）
+    name_en: A standardized 10-step algorithm for vitrectomy in diabetic tractional retinal detachment
+    approach:
+    - 経毛様体扁平部硝子体切除（PPV）
+    field: 眼科
+    variant_note: 原典の対象・手技変法に限定。
+  source: Pérez González D. A Standardized 10-Step Algorithm for Vitrectomy in Diabetic Tractional Retinal Detachment. Cureus.
+    2025;17(12):e99850.
+  doi: 10.7759/cureus.99850
+  pmid: '41487824'
+  pmcid: PMC12757651
+  url: https://assets.cureus.com/uploads/technical_report/pdf/447713/20260102-43882-8djhg9.pdf
+  license:
+    license: CC BY 4.0
+    statement: This is an open access article distributed under the terms of the Creative Commons Attribution License CC-BY
+      4.0.
+    evidence_url: https://assets.cureus.com/uploads/technical_report/pdf/447713/20260102-43882-8djhg9.pdf
+    verified_at: '2026-12-31'
+    verified_by: Dot (independent original check)
+    third_party_material: present
+    third_party_note: 糖尿病牽引性網膜剥離の特定手技。出版社PDFにCC BY4.0明記、リンク無し。アクセス・閉創手順を完備しない。外部動画の権利未確認。 図・動画等は個別権利、同意、プライバシー確認まで利用しない。
+    reuse_scope: text_only
+    link_check:
+      status: no_link_found
+      observed_url: null
+      checked_at: '2026-12-31'
+      checked_by: Dot independent review
+      note: 記事単位の表示・版・リンク確認状況はuncertainty参照。
+    license_url: https://creativecommons.org/licenses/by/4.0/
+  step_map:
+  - 'Surgical technique: 10 concise steps'
+  - Video 1
+  step_coverage:
+    positioning: false
+    access: false
+    exposure: true
+    main_steps: true
+    extraction_closure: false
+    pitfalls_bailout: false
+  step_completeness: main_steps_traceable
+  supplementary_media:
+    status: not_checked
+    note: 動画・写真・補足データの有無・権利を個別確認まで取得・転載しない。
+  corroboration_sources: []
+  derivatives: []
+  uncertainty: 糖尿病牽引性網膜剥離の特定手技。出版社PDFにCC BY4.0明記、リンク無し。アクセス・閉創手順を完備しない。外部動画の権利未確認。 専門家監修と国内標準との照合未実施。
+  publication_info:
+    status: licence_verified
+    created: '2026-12-31'
+    registered_at: null
+    reviewed_by: Dot (independent original check)
+    reviewed_at: '2026-12-31'
+- record_type: procedure_source
+  id: PS-901
+  src_id: SRC-9963
+  procedure:
+    name_ja: 前十字靭帯再建術（大腿四頭筋腱・円柱状グラフト、懸垂固定）
+    name_en: Anterior cruciate ligament reconstruction with cylindrical quadriceps tendon graft and suspensory fixation
+    approach:
+    - 関節鏡
+    field: 整形外科
+    variant_note: 原典の対象・手技変法に限定。
+  source: D'Ambrosi R, Marchetti P, Skopljak E, Valli F, Ursino N. Arthrosc Tech. 2025;14(5):103409.
+  doi: 10.1016/j.eats.2024.103409
+  pmid: '40547979'
+  pmcid: PMC12177388
+  url: https://www.arthroscopytechniques.org/article/S2212-6287%2824%2900577-2/pdf
+  license:
+    license: CC BY 4.0
+    statement: CC BY license (article-level statement or link independently confirmed)
+    evidence_url: https://www.arthroscopytechniques.org/article/S2212-6287%2824%2900577-2/pdf
+    verified_at: '2026-12-31'
+    verified_by: Dot (independent original check)
+    third_party_material: present
+    third_party_note: 大腿四頭筋腱の特定変法。動画・図表の個別ライセンス未確認。 図・動画等は個別権利、同意、プライバシー確認まで利用しない。
+    reuse_scope: text_only
+    link_check:
+      status: matched
+      observed_url: http://creativecommons.org/licenses/by/4.0/
+      checked_at: '2026-12-31'
+      checked_by: Dot independent review
+      note: 記事の表示文と表示URIまたはリンク先を確認。
+    license_url: https://creativecommons.org/licenses/by/4.0/
+  step_map:
+  - Surgical Technique
+  - Tables 1–2
+  - Video 1
+  step_coverage:
+    positioning: false
+    access: true
+    exposure: true
+    main_steps: true
+    extraction_closure: false
+    pitfalls_bailout: false
+  step_completeness: main_steps_traceable
+  supplementary_media:
+    status: not_checked
+    note: 動画・写真・補足データの有無・権利を個別確認まで取得・転載しない。
+  corroboration_sources: []
+  derivatives: []
+  uncertainty: 大腿四頭筋腱の特定変法。動画・図表の個別ライセンス未確認。 専門家監修と国内標準との照合未実施。
+  publication_info:
+    status: licence_verified
+    created: '2026-12-31'
+    registered_at: null
+    reviewed_by: Dot (independent original check)
+    reviewed_at: '2026-12-31'
+- record_type: procedure_source
+  id: PS-902
+  src_id: SRC-9964
+  procedure:
+    name_ja: 関節鏡視下腱板修復術（spinal needle と suture loop を用いる方法）
+    name_en: Arthroscopic rotator cuff repair using a spinal needle and suture loop
+    approach:
+    - 関節鏡
+    field: 整形外科
+    variant_note: 原典の対象・手技変法に限定。
+  source: Muzaffar N, Yoon JR, Kim YB. A novel technique of rotator cuff repair using spinal needle and suture loop. Sports
+    Med Arthrosc Rehabil Ther Technol. 2010;2:28.
+  doi: 10.1186/1758-2555-2-28
+  pmid: '21062442'
+  pmcid: PMC2988046
+  url: https://link.springer.com/article/10.1186/1758-2555-2-28
+  license:
+    license: CC BY 2.0
+    statement: Creative Commons Attribution License
+    evidence_url: https://link.springer.com/article/10.1186/1758-2555-2-28
+    verified_at: '2026-12-31'
+    verified_by: Dot (independent original check)
+    third_party_material: present
+    third_party_note: 2010年の変法。記事の原誌名をPubMedで確認、後年の誌名と区別。閉創未記載。 図・動画等は個別権利、同意、プライバシー確認まで利用しない。
+    reuse_scope: text_only
+    link_check:
+      status: matched
+      observed_url: http://creativecommons.org/licenses/by/2.0/
+      checked_at: '2026-12-31'
+      checked_by: Dot independent review
+      note: 記事の表示文と表示URIまたはリンク先を確認。
+    license_url: https://creativecommons.org/licenses/by/2.0/
+  step_map:
+  - Method
+  - Discussion
+  step_coverage:
+    positioning: true
+    access: true
+    exposure: true
+    main_steps: true
+    extraction_closure: false
+    pitfalls_bailout: false
+  step_completeness: main_steps_traceable
+  supplementary_media:
+    status: not_checked
+    note: 動画・写真・補足データの有無・権利を個別確認まで取得・転載しない。
+  corroboration_sources: []
+  derivatives: []
+  uncertainty: 2010年の変法。記事の原誌名をPubMedで確認、後年の誌名と区別。閉創未記載。 専門家監修と国内標準との照合未実施。
+  publication_info:
+    status: licence_verified
+    created: '2026-12-31'
+    registered_at: null
+    reviewed_by: Dot (independent original check)
+    reviewed_at: '2026-12-31'
+- record_type: procedure_source
+  id: PS-903
+  src_id: SRC-9965
+  procedure:
+    name_ja: 骨折骨接合（脛骨棘裂離骨折に対する関節鏡視下整復・Kワイヤー内固定）
+    name_en: Arthroscopic reduction and K-wire internal fixation of tibial spine avulsion fracture
+    approach:
+    - 関節鏡
+    field: 整形外科
+    variant_note: 原典の対象・手技変法に限定。
+  source: Calvisi V, Romanini E, Staniscia D, Di Brigida G, Venosa M. Healthcare. 2023;11(17):2404.
+  doi: 10.3390/healthcare11172404
+  pmid: '37685438'
+  pmcid: PMC10486765
+  url: https://www.mdpi.com/2227-9032/11/17/2404
+  license:
+    license: CC BY 4.0
+    statement: CC BY license (article-level statement or link independently confirmed)
+    evidence_url: https://www.mdpi.com/2227-9032/11/17/2404
+    verified_at: '2026-12-31'
+    verified_by: Dot (independent original check)
+    third_party_material: present
+    third_party_note: 脛骨棘裂離骨折の変法。閉創未記載。 図・動画等は個別権利、同意、プライバシー確認まで利用しない。
+    reuse_scope: text_only
+    link_check:
+      status: matched
+      observed_url: https://creativecommons.org/licenses/by/4.0/
+      checked_at: '2026-12-31'
+      checked_by: Dot independent review
+      note: 記事の表示文と表示URIまたはリンク先を確認。
+    license_url: https://creativecommons.org/licenses/by/4.0/
+  step_map:
+  - §2 Materials and Methods; §§2.2–2.4
+  step_coverage:
+    positioning: true
+    access: true
+    exposure: true
+    main_steps: true
+    extraction_closure: false
+    pitfalls_bailout: false
+  step_completeness: main_steps_traceable
+  supplementary_media:
+    status: not_checked
+    note: 動画・写真・補足データの有無・権利を個別確認まで取得・転載しない。
+  corroboration_sources: []
+  derivatives: []
+  uncertainty: 脛骨棘裂離骨折の変法。閉創未記載。 専門家監修と国内標準との照合未実施。
+  publication_info:
+    status: licence_verified
+    created: '2026-12-31'
+    registered_at: null
+    reviewed_by: Dot (independent original check)
+    reviewed_at: '2026-12-31'
+- record_type: procedure_source
+  id: PS-904
+  src_id: SRC-9966
+  procedure:
+    name_ja: 腹腔鏡下卵巣嚢腫核出術（卵巣子宮内膜症性嚢胞）
+    name_en: Laparoscopic ovarian cystectomy for ovarian endometrioma, step by step technique
+    approach:
+    - 腹腔鏡
+    field: 婦人科
+    variant_note: 原典の対象・手技変法に限定。
+  source: Santos Cajahuanca F, Quevedo A, Furuie IN, Delgadillo Tovar P, Zomer M, Condo W. Laparoscopic ovarian cystectomy
+    for ovarian endometrioma - step by step technique. The Trocar (ISGE). 2023;4(3).
+  doi: 10.36205/trocar3.2023010
+  pmid: null
+  pmcid: null
+  url: https://www.isge.org/2023/10/laparoscopic-ovarian-cystectomy-for-ovarian-endometrioma-step-by-step-technique/
+  license:
+    license: Unknown article license
+    statement: Article-specific reuse license not independently confirmed
+    evidence_url: https://www.isge.org/2023/10/laparoscopic-ovarian-cystectomy-for-ovarian-endometrioma-step-by-step-technique/
+    verified_at: '2026-12-31'
+    verified_by: Dot (independent original check)
+    third_party_material: present
+    third_party_note: 原文PDFは確認したが記事単位CC表示・実リンクの独立確認不能、主出典不可。PMID/PMCIDなし。 図・動画等は個別権利、同意、プライバシー確認まで利用しない。
+    reuse_scope: not_authorized
+    link_check:
+      status: not_checked
+      observed_url: null
+      checked_at: '2026-12-31'
+      checked_by: Dot independent review
+      note: 記事単位の表示・版・リンク確認状況はuncertainty参照。
+  step_map:
+  - Numbered Steps 1–10
+  step_coverage:
+    positioning: false
+    access: true
+    exposure: true
+    main_steps: true
+    extraction_closure: true
+    pitfalls_bailout: false
+  step_completeness: step_by_step
+  supplementary_media:
+    status: not_checked
+    note: 動画・写真・補足データの有無・権利を個別確認まで取得・転載しない。
+  corroboration_sources: []
+  derivatives: []
+  uncertainty: 原文PDFは確認したが記事単位CC表示・実リンクの独立確認不能、主出典不可。PMID/PMCIDなし。 専門家監修と国内標準との照合未実施。
+  publication_info:
+    status: candidate
+    created: '2026-12-31'
+    registered_at: null
+    reviewed_by: Dot (independent original check)
+    reviewed_at: '2026-12-31'
+- record_type: procedure_source
+  id: PS-905
+  src_id: SRC-9967
+  procedure:
+    name_ja: 帝王切開
+    name_en: Caesarean section surgical technique
+    approach:
+    - 開腹
+    field: 婦人科
+    variant_note: 原典の対象・手技変法に限定。
+  source: 'Lanowski JS, von Kaisenberg CS. The Surgical Technique of Caesarean Section: What is Evidence Based? IntechOpen
+    chapter. 2018.'
+  doi: 10.5772/intechopen.78040
+  pmid: null
+  pmcid: null
+  url: https://www.intechopen.com/chapters/62854
+  license:
+    license: CC BY 3.0
+    statement: Creative Commons Attribution 3.0 License
+    evidence_url: https://www.intechopen.com/chapters/62854
+    verified_at: '2026-12-31'
+    verified_by: Dot (independent original check)
+    third_party_material: present
+    third_party_note: 書籍章のレビュー・手技解説であり実施例の報告とは区別。資料種別と独立手順検証が必要。 図・動画等は個別権利、同意、プライバシー確認まで利用しない。
+    reuse_scope: text_only
+    link_check:
+      status: matched
+      observed_url: https://creativecommons.org/licenses/by/3.0/
+      checked_at: '2026-12-31'
+      checked_by: Dot independent review
+      note: 記事の表示文と表示URIまたはリンク先を確認。
+    license_url: https://creativecommons.org/licenses/by/3.0/
+  step_map:
+  - Chapter §§1–5
+  - §§4.1–4.10
+  step_coverage:
+    positioning: false
+    access: true
+    exposure: true
+    main_steps: true
+    extraction_closure: true
+    pitfalls_bailout: false
+  step_completeness: main_steps_traceable
+  supplementary_media:
+    status: not_checked
+    note: 動画・写真・補足データの有無・権利を個別確認まで取得・転載しない。
+  corroboration_sources: []
+  derivatives: []
+  uncertainty: 書籍章のレビュー・手技解説であり実施例の報告とは区別。資料種別と独立手順検証が必要。 専門家監修と国内標準との照合未実施。
+  publication_info:
+    status: licence_verified
+    created: '2026-12-31'
+    registered_at: null
+    reviewed_by: Dot (independent original check)
+    reviewed_at: '2026-12-31'
+- record_type: procedure_source
+  id: PS-906
+  src_id: SRC-9968
+  procedure:
+    name_ja: ロボット支援膀胱全摘除術（女性・sex-sparing、摘除側）
+    name_en: Sex-sparing robot-assisted radical cystectomy in female patients
+    approach:
+    - ロボット支援
+    field: 泌尿器
+    variant_note: 原典の対象・手技変法に限定。
+  source: Tuderti G, Mastroianni R, Flammia S, Ferriero M, Leonardo C, Anceschi U, Brassetti A, Guaglianone S, Gallucci M,
+    Simone G. J Clin Med. 2020;9(2):577.
+  doi: 10.3390/jcm9020577
+  pmid: '32093240'
+  pmcid: PMC7073846
+  url: https://www.mdpi.com/2077-0383/9/2/577
+  license:
+    license: CC BY 4.0
+    statement: CC BY license (article-level statement or link independently confirmed)
+    evidence_url: https://www.mdpi.com/2077-0383/9/2/577
+    verified_at: '2026-12-31'
+    verified_by: Dot (independent original check)
+    third_party_material: present
+    third_party_note: 女性のsex-sparing膀胱全摘の限定的・部分資料。PMCIDをPMC7073846へ補完。 図・動画等は個別権利、同意、プライバシー確認まで利用しない。
+    reuse_scope: text_only
+    link_check:
+      status: matched
+      observed_url: https://creativecommons.org/licenses/by/4.0/
+      checked_at: '2026-12-31'
+      checked_by: Dot independent review
+      note: 記事の表示文と表示URIまたはリンク先を確認。
+    license_url: https://creativecommons.org/licenses/by/4.0/
+  step_map:
+  - §2.2 Surgical Technique; §§2.2.1–2.2.2
+  step_coverage:
+    positioning: true
+    access: true
+    exposure: true
+    main_steps: true
+    extraction_closure: false
+    pitfalls_bailout: false
+  step_completeness: partial
+  supplementary_media:
+    status: not_checked
+    note: 動画・写真・補足データの有無・権利を個別確認まで取得・転載しない。
+  corroboration_sources: []
+  derivatives: []
+  uncertainty: 女性のsex-sparing膀胱全摘の限定的・部分資料。PMCIDをPMC7073846へ補完。 専門家監修と国内標準との照合未実施。
+  publication_info:
+    status: licence_verified
+    created: '2026-12-31'
+    registered_at: null
+    reviewed_by: Dot (independent original check)
+    reviewed_at: '2026-12-31'
+- record_type: procedure_source
+  id: PS-907
+  src_id: SRC-9969
+  procedure:
+    name_ja: ロボット支援膀胱全摘除術後の尿路変更（hybrid approach による modified VIP neobladder）
+    name_en: Modified VIP neobladder reconstruction by hybrid approach in robot-assisted radical cystectomy
+    approach:
+    - ロボット支援
+    field: 泌尿器
+    variant_note: 原典の対象・手技変法に限定。
+  source: Shimizu F, Muto S, Kitamura K, China T, Shirakawa T, Kimura T, Ieda T, Nagata M, Isotani S, Nakagawa Y, Horie S.
+    J Pers Med. 2023;13(5):802.
+  doi: 10.3390/jpm13050802
+  pmid: '37240972'
+  pmcid: PMC10222875
+  url: https://www.mdpi.com/2075-4426/13/5/802
+  license:
+    license: CC BY 4.0
+    statement: CC BY license (article-level statement or link independently confirmed)
+    evidence_url: https://www.mdpi.com/2075-4426/13/5/802
+    verified_at: '2026-12-31'
+    verified_by: Dot (independent original check)
+    third_party_material: present
+    third_party_note: 膀胱全摘後の尿路再建の部分資料、摘除側を網羅しない。 図・動画等は個別権利、同意、プライバシー確認まで利用しない。
+    reuse_scope: text_only
+    link_check:
+      status: matched
+      observed_url: https://creativecommons.org/licenses/by/4.0/
+      checked_at: '2026-12-31'
+      checked_by: Dot independent review
+      note: 記事の表示文と表示URIまたはリンク先を確認。
+    license_url: https://creativecommons.org/licenses/by/4.0/
+  step_map:
+  - §§2.2–2.8
+  step_coverage:
+    positioning: true
+    access: true
+    exposure: false
+    main_steps: true
+    extraction_closure: true
+    pitfalls_bailout: false
+  step_completeness: partial
+  supplementary_media:
+    status: not_checked
+    note: 動画・写真・補足データの有無・権利を個別確認まで取得・転載しない。
+  corroboration_sources: []
+  derivatives: []
+  uncertainty: 膀胱全摘後の尿路再建の部分資料、摘除側を網羅しない。 専門家監修と国内標準との照合未実施。
+  publication_info:
+    status: licence_verified
+    created: '2026-12-31'
+    registered_at: null
+    reviewed_by: Dot (independent original check)
+    reviewed_at: '2026-12-31'
+- record_type: procedure_source
+  id: PS-908
+  src_id: SRC-9970
+  procedure:
+    name_ja: 腎盂形成術（単一ポート・ロボット支援、後腹膜到達、dismembered pyeloplasty）
+    name_en: Single-port robot-assisted low anterolateral extraperitoneal dismembered pyeloplasty
+    approach:
+    - ロボット支援
+    field: 泌尿器
+    variant_note: 原典の対象・手技変法に限定。
+  source: Ramos R, Chavali JS, Ferguson E, Soputro N, Geskin A, Rhee A, Kaouk J. World J Urol. 2024;42(1):263.
+  doi: 10.1007/s00345-024-04915-4
+  pmid: '38668859'
+  pmcid: PMC11052816
+  url: https://link.springer.com/article/10.1007/s00345-024-04915-4
+  license:
+    license: CC BY 4.0
+    statement: Creative Commons Attribution 4.0 International License
+    evidence_url: https://link.springer.com/article/10.1007/s00345-024-04915-4
+    verified_at: '2026-12-31'
+    verified_by: Dot (independent original check)
+    third_party_material: present
+    third_party_note: 単孔ロボット後腹膜アプローチの変法。体位・閉創の完全性は監修未実施。 図・動画等は個別権利、同意、プライバシー確認まで利用しない。
+    reuse_scope: text_only
+    link_check:
+      status: matched
+      observed_url: http://creativecommons.org/licenses/by/4.0/
+      checked_at: '2026-12-31'
+      checked_by: Dot independent review
+      note: 記事の表示文と表示URIまたはリンク先を確認。
+    license_url: https://creativecommons.org/licenses/by/4.0/
+  step_map:
+  - Surgical technique
+  - Figures 1–2
+  step_coverage:
+    positioning: true
+    access: true
+    exposure: true
+    main_steps: true
+    extraction_closure: true
+    pitfalls_bailout: false
+  step_completeness: main_steps_traceable
+  supplementary_media:
+    status: not_checked
+    note: 動画・写真・補足データの有無・権利を個別確認まで取得・転載しない。
+  corroboration_sources: []
+  derivatives: []
+  uncertainty: 単孔ロボット後腹膜アプローチの変法。体位・閉創の完全性は監修未実施。 専門家監修と国内標準との照合未実施。
+  publication_info:
+    status: licence_verified
+    created: '2026-12-31'
+    registered_at: null
+    reviewed_by: Dot (independent original check)
+    reviewed_at: '2026-12-31'
+- record_type: procedure_source
+  id: PS-909
+  src_id: SRC-9971
+  procedure:
+    name_ja: 腎盂形成術（単一ポート・ロボット支援、経臍、Anderson-Hynes dismembered pyeloplasty）
+    name_en: Single-port robot-assisted transumbilical Anderson-Hynes dismembered pyeloplasty
+    approach:
+    - ロボット支援
+    field: 泌尿器
+    variant_note: 原典の対象・手技変法に限定。
+  source: Ditonno F, Franco A, Manfredi C, Chow AK, Vourganti S, Cherullo EE, Autorino R. Int Braz J Urol. 2023;49(6):757-762.
+  doi: 10.1590/S1677-5538.IBJU.2023.0406
+  pmid: '37903009'
+  pmcid: PMC10947613
+  url: https://www.scielo.br/j/ibju/a/nxmv9pDHsCQ53h3HS4DhvfD/?ilang=pt_BR&lang=en
+  license:
+    license: CC BY 4.0
+    statement: Creative Commons Attribution License
+    evidence_url: https://www.scielo.br/j/ibju/a/nxmv9pDHsCQ53h3HS4DhvfD/?ilang=pt_BR&lang=en
+    verified_at: '2026-12-31'
+    verified_by: Dot (independent original check)
+    third_party_material: present
+    third_party_note: 単孔ロボット経臍法の限定資料。本文表示と実リンクの一致を確認。 図・動画等は個別権利、同意、プライバシー確認まで利用しない。
+    reuse_scope: text_only
+    link_check:
+      status: matched
+      observed_url: https://creativecommons.org/licenses/by/4.0/
+      checked_at: '2026-12-31'
+      checked_by: Dot independent review
+      note: 記事の表示文と表示URIまたはリンク先を確認。
+    license_url: https://creativecommons.org/licenses/by/4.0/
+  step_map:
+  - Surgical Technique
+  - Figure 1
+  step_coverage:
+    positioning: true
+    access: true
+    exposure: true
+    main_steps: true
+    extraction_closure: true
+    pitfalls_bailout: false
+  step_completeness: main_steps_traceable
+  supplementary_media:
+    status: not_checked
+    note: 動画・写真・補足データの有無・権利を個別確認まで取得・転載しない。
+  corroboration_sources: []
+  derivatives: []
+  uncertainty: 単孔ロボット経臍法の限定資料。本文表示と実リンクの一致を確認。 専門家監修と国内標準との照合未実施。
+  publication_info:
+    status: licence_verified
+    created: '2026-12-31'
+    registered_at: null
+    reviewed_by: Dot (independent original check)
+    reviewed_at: '2026-12-31'
+- record_type: procedure_source
+  id: PS-910
+  src_id: SRC-9972
+  procedure:
+    name_ja: 腎盂形成術（ロボット支援、困難例への対処を含む）
+    name_en: Robotic-assisted pyeloplasty including management of difficult situations
+    approach:
+    - ロボット支援
+    field: 泌尿器
+    variant_note: 原典の対象・手技変法に限定。
+  source: Thiel DD. Navigating the Difficult Robotic Assisted Pyeloplasty. ISRN Urol. 2012;2012:291235.
+  doi: 10.5402/2012/291235
+  pmid: '23213571'
+  pmcid: PMC3503323
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC3503323/
+  license:
+    license: CC Attribution (version and restrictions unconfirmed)
+    statement: This is an open access article distributed under the Creative Commons Attribution License
+    evidence_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC3503323/
+    verified_at: '2026-12-31'
+    verified_by: Dot (independent original check)
+    third_party_material: present
+    third_party_note: 原典CC Attributionの版とリンク未確認。図1・2は許諾転載のため利用不可。困難例の叙述レビューであり標準手順の実施検証ではない。 図・動画等は個別権利、同意、プライバシー確認まで利用しない。
+    reuse_scope: not_authorized
+    link_check:
+      status: no_link_found
+      observed_url: null
+      checked_at: '2026-12-31'
+      checked_by: Dot independent review
+      note: 記事単位の表示・版・リンク確認状況はuncertainty参照。
+  step_map:
+  - §§2–4
+  - §§4.1–4.6
+  - Figures 1–2
+  step_coverage:
+    positioning: true
+    access: true
+    exposure: true
+    main_steps: true
+    extraction_closure: true
+    pitfalls_bailout: false
+  step_completeness: main_steps_traceable
+  supplementary_media:
+    status: not_checked
+    note: 動画・写真・補足データの有無・権利を個別確認まで取得・転載しない。
+  corroboration_sources: []
+  derivatives: []
+  uncertainty: 原典CC Attributionの版とリンク未確認。図1・2は許諾転載のため利用不可。困難例の叙述レビューであり標準手順の実施検証ではない。 専門家監修と国内標準との照合未実施。
+  publication_info:
+    status: candidate
+    created: '2026-12-31'
+    registered_at: null
+    reviewed_by: Dot (independent original check)
+    reviewed_at: '2026-12-31'
+- record_type: procedure_source
+  id: PS-1001
+  src_id: SRC-9973
+  procedure:
+    name_ja: 頸動脈内膜摘除術（CEA）
+    name_en: Carotid endarterectomy (CEA)
+    approach:
+    - 開頸
+    field: 血管外科
+    variant_note: 原典の対象・手技変法に限定。
+  source: Yüksel V, Ozdemir AC, Huseyin S, Guclu O, Turan FN, Canbaz S. Impact of Surgeon Experience During Carotid Endarterectomy
+    Operation and Effects on Perioperative Outcomes. Braz J Cardiovasc Surg. 2016;31(6):444-448.
+  doi: 10.5935/1678-9741.20160088
+  pmid: '28076622'
+  pmcid: PMC5407141
+  url: https://www.scielo.br/j/rbccv/a/rCK7nk87DCgHz3NdQDngGDq/?ilang=pt_BR&lang=en
+  license:
+    license: CC Attribution NonCommercial (license-link conflict)
+    statement: Attribution NonCommercial License (publisher)
+    evidence_url: https://www.scielo.br/j/rbccv/a/rCK7nk87DCgHz3NdQDngGDq/?ilang=pt_BR&lang=en
+    verified_at: '2026-12-31'
+    verified_by: Dot (independent original check)
+    third_party_material: present
+    third_party_note: SciELO正本の非商用限定明文とCC BY4.0リンク、PMC表示の間に矛盾あり。主出典として利用停止、原典権利者確認まで使用不可。 図・動画等は個別権利、同意、プライバシー確認まで利用しない。
+    reuse_scope: not_authorized
+    link_check:
+      status: conflict
+      observed_url: https://creativecommons.org/licenses/by/4.0/
+      checked_at: '2026-12-31'
+      checked_by: Dot independent review
+      note: 表示文とリンクが一致しない。利用停止。
+    license_url: https://creativecommons.org/licenses/by/4.0/
+  step_map:
+  - Surgical Technique
+  step_coverage:
+    positioning: true
+    access: true
+    exposure: true
+    main_steps: true
+    extraction_closure: true
+    pitfalls_bailout: false
+  step_completeness: main_steps_traceable
+  supplementary_media:
+    status: not_checked
+    note: 動画・写真・補足データの有無・権利を個別確認まで取得・転載しない。
+  corroboration_sources: []
+  derivatives: []
+  uncertainty: SciELO正本の非商用限定明文とCC BY4.0リンク、PMC表示の間に矛盾あり。主出典として利用停止、原典権利者確認まで使用不可。 専門家監修と国内標準との照合未実施。
+  publication_info:
+    status: suspended
+    created: '2026-12-31'
+    registered_at: null
+    reviewed_by: Dot (independent original check)
+    reviewed_at: '2026-12-31'
+    suspension_reason: SciELO正本の非商用限定明文とCC BY4.0リンク、PMC表示の間に矛盾あり。主出典として利用停止、原典権利者確認まで使用不可。
+- record_type: procedure_source
+  id: PS-1002
+  src_id: SRC-9974
+  procedure:
+    name_ja: 腹部大動脈瘤ステントグラフト内挿術（EVAR、腸骨動脈閉塞の再開通併施）
+    name_en: Endovascular aneurysm repair (EVAR) with concomitant recanalization of iliac artery occlusion
+    approach:
+    - 血管内
+    field: 血管外科
+    variant_note: 原典の対象・手技変法に限定。
+  source: Uchiyamada JS, Ichihashi S, Iwakoshi S, Itoh H, Tabayashi N, Kichikawa K. Technical tips and procedural steps in
+    endovascular aortic aneurysm repair with concomitant recanalization of iliac artery occlusions. SpringerPlus. 2013;2:605.
+  doi: 10.1186/2193-1801-2-605
+  pmid: '24294549'
+  pmcid: PMC3837076
+  url: https://link.springer.com/article/10.1186/2193-1801-2-605
+  license:
+    license: CC BY 2.0
+    statement: Creative Commons Attribution License
+    evidence_url: https://link.springer.com/article/10.1186/2193-1801-2-605
+    verified_at: '2026-12-31'
+    verified_by: Dot (independent original check)
+    third_party_material: present
+    third_party_note: 3症例の腸骨動脈閉塞併施変法。標準EVARを代替しない。 図・動画等は個別権利、同意、プライバシー確認まで利用しない。
+    reuse_scope: text_only
+    link_check:
+      status: matched
+      observed_url: http://creativecommons.org/licenses/by/2.0/
+      checked_at: '2026-12-31'
+      checked_by: Dot independent review
+      note: 記事の表示文と表示URIまたはリンク先を確認。
+    license_url: https://creativecommons.org/licenses/by/2.0/
+  step_map:
+  - Materials and methods
+  - Figure 1
+  step_coverage:
+    positioning: false
+    access: true
+    exposure: true
+    main_steps: true
+    extraction_closure: false
+    pitfalls_bailout: false
+  step_completeness: main_steps_traceable
+  supplementary_media:
+    status: not_checked
+    note: 動画・写真・補足データの有無・権利を個別確認まで取得・転載しない。
+  corroboration_sources: []
+  derivatives: []
+  uncertainty: 3症例の腸骨動脈閉塞併施変法。標準EVARを代替しない。 専門家監修と国内標準との照合未実施。
+  publication_info:
+    status: licence_verified
+    created: '2026-12-31'
+    registered_at: null
+    reviewed_by: Dot (independent original check)
+    reviewed_at: '2026-12-31'
+- record_type: procedure_source
+  id: PS-1003
+  src_id: SRC-9975
+  procedure:
+    name_ja: 動静脈瘻（AVF）作成術（技術ステップのエビデンスレビュー）
+    name_en: Arteriovenous fistula (AVF) creation, technical steps
+    approach:
+    - 開腹・切開
+    field: 血管外科
+    variant_note: 原典の対象・手技変法に限定。
+  source: Edgar B, Stevenson K, Aitken E, Jackson A, Thomas S, Snoeijs M, Franchin M, Tozzi M, Kingsmore DB. A review of technical
+    steps in the performance of arteriovenous fistula creation. J Vasc Access. 2026;27(1):90–101.
+  doi: 10.1177/11297298251328715
+  pmid: '40275518'
+  pmcid: PMC12812182
+  url: https://journals.sagepub.com/doi/10.1177/11297298251328715
+  license:
+    license: CC BY 4.0
+    statement: Creative Commons Attribution 4.0 License
+    evidence_url: https://journals.sagepub.com/doi/10.1177/11297298251328715
+    verified_at: '2026-12-31'
+    verified_by: Dot (independent original check)
+    third_party_material: present
+    third_party_note: 31RCTの技術項目レビュー（partial）、実施された単一術式の通し手順でないため主出典不可。補足ファイルの内容未確認。 図・動画等は個別権利、同意、プライバシー確認まで利用しない。
+    reuse_scope: text_only
+    link_check:
+      status: matched
+      observed_url: https://creativecommons.org/licenses/by/4.0/
+      checked_at: '2026-12-31'
+      checked_by: Dot independent review
+      note: 記事の表示文と表示URIまたはリンク先を確認。
+    license_url: https://creativecommons.org/licenses/by/4.0/
+  step_map:
+  - Technical steps review
+  - Table 1
+  step_coverage:
+    positioning: false
+    access: false
+    exposure: false
+    main_steps: false
+    extraction_closure: false
+    pitfalls_bailout: false
+  step_completeness: partial
+  supplementary_media:
+    status: not_checked
+    note: 動画・写真・補足データの有無・権利を個別確認まで取得・転載しない。
+  corroboration_sources: []
+  derivatives: []
+  uncertainty: 31RCTの技術項目レビュー（partial）、実施された単一術式の通し手順でないため主出典不可。補足ファイルの内容未確認。 専門家監修と国内標準との照合未実施。
+  publication_info:
+    status: licence_verified
+    created: '2026-12-31'
+    registered_at: null
+    reviewed_by: Dot (independent original check)
+    reviewed_at: '2026-12-31'
+- record_type: procedure_source
+  id: PS-1004
+  src_id: SRC-9976
+  procedure:
+    name_ja: 単孔式胸腔鏡下左上葉切除術（UVATS、Export priority technique）
+    name_en: Uniportal video-assisted thoracoscopic (UVATS) left upper lobectomy, export priority technique
+    approach:
+    - 胸腔鏡
+    field: 呼吸器外科
+    variant_note: 原典の対象・手技変法に限定。
+  source: Yang Y, Li J, Cheng X, Cheng S, Xie X. Export priority technique for Uni-portal thoracoscopic left upper lobectomy.
+    J Cardiothorac Surg. 2024;19:275.
+  doi: 10.1186/s13019-024-02738-3
+  pmid: '38702716'
+  pmcid: PMC11067216
+  url: https://link.springer.com/article/10.1186/s13019-024-02738-3
+  license:
+    license: CC BY 4.0
+    statement: Creative Commons Attribution 4.0 International License
+    evidence_url: https://link.springer.com/article/10.1186/s13019-024-02738-3
+    verified_at: '2026-12-31'
+    verified_by: Dot (independent original check)
+    third_party_material: present
+    third_party_note: 単孔式左上葉切除の32例、論文番号275に訂正。多孔式標準法に外挿しない。 図・動画等は個別権利、同意、プライバシー確認まで利用しない。
+    reuse_scope: text_only
+    link_check:
+      status: matched
+      observed_url: http://creativecommons.org/licenses/by/4.0/
+      checked_at: '2026-12-31'
+      checked_by: Dot independent review
+      note: 記事の表示文と表示URIまたはリンク先を確認。
+    license_url: https://creativecommons.org/licenses/by/4.0/
+  step_map:
+  - Surgical technical
+  - Figures 1–2
+  step_coverage:
+    positioning: true
+    access: true
+    exposure: true
+    main_steps: true
+    extraction_closure: false
+    pitfalls_bailout: false
+  step_completeness: main_steps_traceable
+  supplementary_media:
+    status: not_checked
+    note: 動画・写真・補足データの有無・権利を個別確認まで取得・転載しない。
+  corroboration_sources: []
+  derivatives: []
+  uncertainty: 単孔式左上葉切除の32例、論文番号275に訂正。多孔式標準法に外挿しない。 専門家監修と国内標準との照合未実施。
+  publication_info:
+    status: licence_verified
+    created: '2026-12-31'
+    registered_at: null
+    reviewed_by: Dot (independent original check)
+    reviewed_at: '2026-12-31'
+- record_type: procedure_source
+  id: PS-1005
+  src_id: SRC-9977
+  procedure:
+    name_ja: 低侵襲直接冠動脈バイパス術（MIDCAB、三重動脈グラフト）
+    name_en: Minimally invasive direct coronary artery bypass grafting (MIDCAB) with triple arterial grafts
+    approach:
+    - 小開胸
+    field: 心臓外科
+    variant_note: 原典の対象・手技変法に限定。
+  source: 'Grujic D, Aleksic V, Gazibara T, Milicevic V, Karan R. Triple Arterial Minimally Invasive Direct Coronary Artery
+    Bypass Grafting: Step-By-Step Technique Report. Braz J Cardiovasc Surg. 2025;40(5):e20240193.'
+  doi: 10.21470/1678-9741-2024-0193
+  pmid: '40445183'
+  pmcid: PMC12128318
+  url: https://www.scielo.br/j/rbccv/a/9qGRc7YbSNJGCDxFYgHnTxf/?lang=en
+  license:
+    license: CC BY 4.0
+    statement: Creative Commons Attribution License
+    evidence_url: https://www.scielo.br/j/rbccv/a/9qGRc7YbSNJGCDxFYgHnTxf/?lang=en
+    verified_at: '2026-12-31'
+    verified_by: Dot (independent original check)
+    third_party_material: present
+    third_party_note: 単一MIDCAB症例、外部YouTube動画の権利と公開状態未確認。標準開心CABGではない。 図・動画等は個別権利、同意、プライバシー確認まで利用しない。
+    reuse_scope: text_only
+    link_check:
+      status: matched
+      observed_url: https://creativecommons.org/licenses/by/4.0/
+      checked_at: '2026-12-31'
+      checked_by: Dot independent review
+      note: 記事の表示文と表示URIまたはリンク先を確認。
+    license_url: https://creativecommons.org/licenses/by/4.0/
+  step_map:
+  - Surgical Technique
+  - Figure 1
+  - Video 1
+  step_coverage:
+    positioning: true
+    access: true
+    exposure: true
+    main_steps: true
+    extraction_closure: true
+    pitfalls_bailout: false
+  step_completeness: main_steps_traceable
+  supplementary_media:
+    status: not_checked
+    note: 動画・写真・補足データの有無・権利を個別確認まで取得・転載しない。
+  corroboration_sources: []
+  derivatives: []
+  uncertainty: 単一MIDCAB症例、外部YouTube動画の権利と公開状態未確認。標準開心CABGではない。 専門家監修と国内標準との照合未実施。
+  publication_info:
+    status: licence_verified
+    created: '2026-12-31'
+    registered_at: null
+    reviewed_by: Dot (independent original check)
+    reviewed_at: '2026-12-31'
+- record_type: procedure_source
+  id: PS-1006
+  src_id: SRC-9978
+  procedure:
+    name_ja: ロボット支援腹膜前腎移植術（全腹膜前アプローチ）
+    name_en: Total preperitoneal robot-assisted kidney transplantation
+    approach:
+    - ロボット支援
+    field: 移植外科
+    variant_note: 原典の対象・手技変法に限定。
+  source: Michiels C, Rouffilange J, Comat V, Guillaume A, Lagabrielle S, Bensadoun H, Capon G, Ferrière JM, Bernhard JC,
+    Robert G. Total Preperitoneal Robot-Assisted Kidney Transplantation. J Endourol Case Rep. 2017;3(1):169-172.
+  doi: 10.1089/cren.2017.0098
+  pmid: '29177195'
+  pmcid: PMC5699519
+  url: https://journals.sagepub.com/doi/10.1089/cren.2017.0098
+  license:
+    license: CC BY 4.0
+    statement: Creative Commons Attribution License
+    evidence_url: https://journals.sagepub.com/doi/10.1089/cren.2017.0098
+    verified_at: '2026-12-31'
+    verified_by: Dot (independent original check)
+    third_party_material: present
+    third_party_note: ロボット腹膜前腎移植の単一例。患者・スタッフ画像は個別権利・同意確認が必要。 図・動画等は個別権利、同意、プライバシー確認まで利用しない。
+    reuse_scope: text_only
+    link_check:
+      status: matched
+      observed_url: https://creativecommons.org/licenses/by/4.0/
+      checked_at: '2026-12-31'
+      checked_by: Dot independent review
+      note: 記事の表示文と表示URIまたはリンク先を確認。
+    license_url: https://creativecommons.org/licenses/by/4.0/
+  step_map:
+  - Procedure of Total Preperitoneum LKT
+  - Figures 1–4
+  step_coverage:
+    positioning: true
+    access: true
+    exposure: true
+    main_steps: true
+    extraction_closure: true
+    pitfalls_bailout: false
+  step_completeness: main_steps_traceable
+  supplementary_media:
+    status: not_checked
+    note: 動画・写真・補足データの有無・権利を個別確認まで取得・転載しない。
+  corroboration_sources: []
+  derivatives: []
+  uncertainty: ロボット腹膜前腎移植の単一例。患者・スタッフ画像は個別権利・同意確認が必要。 専門家監修と国内標準との照合未実施。
+  publication_info:
+    status: licence_verified
+    created: '2026-12-31'
+    registered_at: null
+    reviewed_by: Dot (independent original check)
+    reviewed_at: '2026-12-31'
+- record_type: procedure_source
+  id: PS-1007
+  src_id: SRC-9979
+  procedure:
+    name_ja: ロボット支援膵体尾部切除術（脾合併切除、Hugo RAS）
+    name_en: Fully robotic distal pancreatectomy with splenectomy using Hugo RAS
+    approach:
+    - ロボット支援
+    field: 肝胆膵外科
+    variant_note: 原典の対象・手技変法に限定。
+  source: 'Belyaev O, Salama H, Fahlbusch T, Uhl W. Configurational Setup for Fully Robotic Distal Pancreatectomy with Splenectomy
+    Using Hugo RAS and Ligasure RAS Maryland: First Case Report (With Video). J Clin Med. 2026;15(6):2423.'
+  doi: 10.3390/jcm15062423
+  pmid: '41899346'
+  pmcid: PMC13026485
+  url: https://www.mdpi.com/2077-0383/15/6/2423
+  license:
+    license: CC BY 4.0
+    statement: CC BY license (article-level statement or link independently confirmed)
+    evidence_url: https://www.mdpi.com/2077-0383/15/6/2423
+    verified_at: '2026-12-31'
+    verified_by: Dot (independent original check)
+    third_party_material: present
+    third_party_note: Hugo RASの単一例、原典は膵手術をoff-labelと明記、メーカー関連COIあり。国内承認適応未確認。動画・図表は利用しない。 図・動画等は個別権利、同意、プライバシー確認まで利用しない。
+    reuse_scope: text_only
+    link_check:
+      status: matched
+      observed_url: https://creativecommons.org/licenses/by/4.0/
+      checked_at: '2026-12-31'
+      checked_by: Dot independent review
+      note: 記事の表示文と表示URIまたはリンク先を確認。
+    license_url: https://creativecommons.org/licenses/by/4.0/
+  step_map:
+  - §§2.2–2.3
+  - Figures 1–6
+  - Video S1
+  step_coverage:
+    positioning: true
+    access: true
+    exposure: true
+    main_steps: true
+    extraction_closure: false
+    pitfalls_bailout: false
+  step_completeness: main_steps_traceable
+  supplementary_media:
+    status: not_checked
+    note: 動画・写真・補足データの有無・権利を個別確認まで取得・転載しない。
+  corroboration_sources: []
+  derivatives: []
+  uncertainty: Hugo RASの単一例、原典は膵手術をoff-labelと明記、メーカー関連COIあり。国内承認適応未確認。動画・図表は利用しない。 専門家監修と国内標準との照合未実施。
+  publication_info:
+    status: licence_verified
+    created: '2026-12-31'
+    registered_at: null
+    reviewed_by: Dot (independent original check)
+    reviewed_at: '2026-12-31'
+- record_type: procedure_source
+  id: PS-1008
+  src_id: SRC-9980
+  procedure:
+    name_ja: 腹腔鏡下幽門筋切開術（通常器具による）
+    name_en: Laparoscopic pyloromyotomy using conventional instruments
+    approach:
+    - 腹腔鏡
+    field: 小児外科
+    variant_note: 原典の対象・手技変法に限定。
+  source: 'Zhang L, Song P, Xiao Y, Zhou Q, Yang J, Xiang B, Yang Z. Feasibility and safety of laparoscopic pyloromyotomy
+    using conventional instruments for infantile hypertrophic pyloric stenosis: a retrospective analysis. Front Pediatr. 2026;14:1855195.'
+  doi: 10.3389/fped.2026.1855195
+  pmid: '42582561'
+  pmcid: PMC13457705
+  url: https://www.frontiersin.org/journals/pediatrics/articles/10.3389/fped.2026.1855195/full
+  license:
+    license: CC BY 4.0
+    statement: Creative Commons Attribution License
+    evidence_url: https://www.frontiersin.org/journals/pediatrics/articles/10.3389/fped.2026.1855195/full
+    verified_at: '2026-12-31'
+    verified_by: Dot (independent original check)
+    third_party_material: present
+    third_party_note: 24例後ろ向き、閉創記載なし。小児患者画像は利用しない。 図・動画等は個別権利、同意、プライバシー確認まで利用しない。
+    reuse_scope: text_only
+    link_check:
+      status: matched
+      observed_url: https://creativecommons.org/licenses/by/4.0/
+      checked_at: '2026-12-31'
+      checked_by: Dot independent review
+      note: 記事の表示文と表示URIまたはリンク先を確認。
+    license_url: https://creativecommons.org/licenses/by/4.0/
+  step_map:
+  - §2.3 Surgical methods; five numbered items
+  - Figures 1–2
+  step_coverage:
+    positioning: true
+    access: true
+    exposure: true
+    main_steps: true
+    extraction_closure: false
+    pitfalls_bailout: false
+  step_completeness: step_by_step
+  supplementary_media:
+    status: not_checked
+    note: 動画・写真・補足データの有無・権利を個別確認まで取得・転載しない。
+  corroboration_sources: []
+  derivatives: []
+  uncertainty: 24例後ろ向き、閉創記載なし。小児患者画像は利用しない。 専門家監修と国内標準との照合未実施。
+  publication_info:
+    status: licence_verified
+    created: '2026-12-31'
+    registered_at: null
+    reviewed_by: Dot (independent original check)
+    reviewed_at: '2026-12-31'
+- record_type: procedure_source
+  id: PS-1009
+  src_id: SRC-9981
+  procedure:
+    name_ja: 尿道下裂修復術（TIP 尿道形成術／grafted TIP、術中判断アルゴリズム付き）
+    name_en: Tubularized incised plate (TIP) urethroplasty and grafted TIP for penile hypospadias
+    approach:
+    - 切開
+    field: 小児外科・小児泌尿器
+    variant_note: 原典の対象・手技変法に限定。
+  source: 'Abazari PDT, Schmidt AM, Stehr M, Schäfer FM. Selective use of grafted TIP urethroplasty in distal to proximal
+    penile hypospadias: a single-center cohort study. World J Urol. 2026;44:594.'
+  doi: 10.1007/s00345-026-06690-w
+  pmid: '42627506'
+  pmcid: PMC13498618
+  url: https://link.springer.com/article/10.1007/s00345-026-06690-w
+  license:
+    license: CC BY 4.0
+    statement: Creative Commons Attribution 4.0 International License
+    evidence_url: https://link.springer.com/article/10.1007/s00345-026-06690-w
+    verified_at: '2026-12-31'
+    verified_by: Dot (independent original check)
+    third_party_material: present
+    third_party_note: 146例後ろ向き。小児患者画像は個別の権利・同意確認必須。追加DOCX未確認。 図・動画等は個別権利、同意、プライバシー確認まで利用しない。
+    reuse_scope: text_only
+    link_check:
+      status: matched
+      observed_url: http://creativecommons.org/licenses/by/4.0/
+      checked_at: '2026-12-31'
+      checked_by: Dot independent review
+      note: 記事の表示文と表示URIまたはリンク先を確認。
+    license_url: https://creativecommons.org/licenses/by/4.0/
+  step_map:
+  - Surgical technique and decision algorithm
+  - Figure 1 (a–g)
+  - Supplementary Material 1
+  step_coverage:
+    positioning: false
+    access: false
+    exposure: true
+    main_steps: true
+    extraction_closure: true
+    pitfalls_bailout: false
+  step_completeness: main_steps_traceable
+  supplementary_media:
+    status: not_checked
+    note: 動画・写真・補足データの有無・権利を個別確認まで取得・転載しない。
+  corroboration_sources: []
+  derivatives: []
+  uncertainty: 146例後ろ向き。小児患者画像は個別の権利・同意確認必須。追加DOCX未確認。 専門家監修と国内標準との照合未実施。
+  publication_info:
+    status: licence_verified
+    created: '2026-12-31'
+    registered_at: null
+    reviewed_by: Dot (independent original check)
+    reviewed_at: '2026-12-31'

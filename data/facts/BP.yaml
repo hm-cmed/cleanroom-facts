@@ -3660,3 +3660,213 @@
   - date: '2026-12-31'
     by: dot
     change: Muse作成のPROC-K-303を独立原典照合・修正。正式識別子検証及び専門家監修前。
+- id: BP-083
+  domain: BP
+  subdomain: 膵体尾部切除術
+  assertion:
+    plain_statement_ja: 膵体尾部切除の67研究18113例のネットワークメタ解析では低侵襲群は開腹に比較して出血量と在院日数が少ない関連を示した。ベイズ推定の出血量平均差はロボット支援−304mL、腹腔鏡−273mL、ロボット支援対腹腔鏡の開腹移行OR0.30（95%信用区間0.22–0.40）だった。
+    condition:
+      region: 国際
+      対象: 膵体尾部切除術
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9932
+    source: Abdul Halim N, Sadot E, Negoi I. Cancers. 2025;17:3243.
+    doi: 10.3390/cancers17193243
+    pmid: '41097769'
+    pmcid: PMC12523380
+    url: https://doi.org/10.3390/cancers17193243
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: null
+  uncertainty: 観察研究主体、ロボット群が若年、専門施設の選択交絡。長期腫瘍学的転帰は未評価。ベイズ推定と頻度論推定を混同しない。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-1101を独立原典照合・重複確認後に修正。正式識別子検証・専門家監修前。
+- id: BP-084
+  domain: BP
+  subdomain: 脾温存膵体尾部切除術
+  assertion:
+    plain_statement_ja: 脾温存を意図した膵体尾部切除11研究685人の統合ではロボット支援群で腹腔鏡群より出血量平均−138mL（95%CI−205〜−71）、在院−1.5日（−2.8〜−0.2）、開腹移行リスク差−0.05（−0.09〜−0.01）だった。脾温存失敗も少ない方向が報告された。
+    condition:
+      region: 国際
+      対象: 脾温存膵体尾部切除術
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9933
+    source: Rompianesi et al. J Pers Med. 2021;11:552.
+    doi: 10.3390/jpm11060552
+    pmid: '34199314'
+    pmcid: null
+    url: https://doi.org/10.3390/jpm11060552
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: 'SRC-9954: Guerrini GP et al. BMC Surg. 2017;17:105 DOI10.1186/s12893-017-0301-3（CC BY4.0、膵体尾部全体の比較）。'
+  uncertainty: 脾温存失敗のリスク差の符号が抄録と表で不一致、具体値を不採用。観察研究・重複の可能性あり。脾温存意図のある研究を主出典に変更。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-1102を独立原典照合・重複確認後に修正。正式識別子検証・専門家監修前。
+- id: BP-085
+  domain: BP
+  subdomain: 膵体尾部切除後膵瘻
+  assertion:
+    plain_statement_ja: 膵体尾部切除後の臨床的に問題となる膵瘻（2016 ISGPS定義）は単施設後ろ向き115例中38例（33%）。高BMI、低術前アルブミン、膵厚、柔らかい膵性状が独立関連因子として報告され、開発集団の予測モデルC-index0.842（95%CI0.762–0.921）、感度0.710、特異度0.870だった。
+    condition:
+      region: 国際
+      対象: 膵体尾部切除後膵瘻
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9934
+    source: He C et al. BMC Surg. 2023;23:5.
+    doi: 10.1186/s12893-023-01907-w
+    pmid: '36631791'
+    pmcid: PMC9835372
+    url: https://doi.org/10.1186/s12893-023-01907-w
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: null
+  uncertainty: 開腹・腹腔鏡、脾合併切除・脾温存が混在。開発集団内部の評価で外部妥当性は未確立。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-1103を独立原典照合・重複確認後に修正。正式識別子検証・専門家監修前。
+- id: BP-086
+  domain: BP
+  subdomain: 肝門部胆管癌
+  assertion:
+    plain_statement_ja: 肝門部胆管癌の尾状葉合併切除6研究986例の統合ではR0切除との関連がOR3.88（95%CI2.18–6.90）、生存HR0.45（0.38–0.55）と報告された。
+    condition:
+      region: 国際
+      対象: 肝門部胆管癌
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9935
+    source: Yang M et al. Medicine (Baltimore). 2021;100:e24727.
+    doi: 10.1097/MD.0000000000024727
+    pmid: '33607815'
+    pmcid: PMC7899860
+    url: https://doi.org/10.1097/MD.0000000000024727
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: null
+  uncertainty: 非無作為・後ろ向き研究のため因果効果や全患者への優越性は確定しない。R0の異質性I²65.9%。低侵襲手術の別論点は除外。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-1104を独立原典照合・重複確認後に修正。正式識別子検証・専門家監修前。
+- id: BP-087
+  domain: BP
+  subdomain: 総胆管結石
+  assertion:
+    plain_statement_ja: 術前診断された総胆管結石に対する一期的腹腔鏡下総胆管探索と内視鏡治療＋胆嚢摘出の二期的方法の14RCT1849人の統合では、結石除去成功は872/919対866/930（OR1.31、95%CI0.76–2.25）で有意差を認めなかった。残石、死亡、合併症、在院期間も有意差を認めなかった。
+    condition:
+      region: 国際
+      対象: 総胆管結石
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9936
+    source: Chaouch MA et al. Medicine (Baltimore). 2025;104:e41902.
+    doi: 10.1097/MD.0000000000041902
+    pmid: '40101031'
+    pmcid: PMC11922451
+    url: https://doi.org/10.1097/MD.0000000000041902
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: null
+  uncertainty: 有意差なしは同等性の証明ではない。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-1105を独立原典照合・重複確認後に修正。正式識別子検証・専門家監修前。
+- id: BP-088
+  domain: BP
+  subdomain: 肝門部胆管癌・胆道ドレナージ
+  assertion:
+    plain_statement_ja: 肝門部胆管癌の内視鏡的と経皮経肝胆道ドレナージの17研究2284人の統合では切除可能例で経皮群の他法への変更・術後合併症・膵炎が少ない傾向、内視鏡群の在院期間が短い傾向が報告された。緩和例では経皮群の臨床的成功が高く胆管炎が少ない傾向だった。
+    condition:
+      region: 国際
+      対象: 肝門部胆管癌・胆道ドレナージ
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9937
+    source: Moll CF et al. Clinics (Sao Paulo). 2023;78:100163.
+    doi: 10.1016/j.clinsp.2022.100163
+    pmid: '36681067'
+    pmcid: PMC10757298
+    url: https://doi.org/10.1016/j.clinsp.2022.100163
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: null
+  uncertainty: 大半が後ろ向き、RCT1件。切除可能例・緩和例を区別し異質性を考慮。播種転移に有意差なしは安全性を証明しない。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-1106を独立原典照合・重複確認後に修正。正式識別子検証・専門家監修前。

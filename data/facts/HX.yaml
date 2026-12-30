@@ -569,3 +569,73 @@
   - date: '2026-12-18'
     by: claude-code
     change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
+- id: HX-013
+  domain: HX
+  subdomain: 分層植皮の固定
+  assertion:
+    plain_statement_ja: 四肢の分層植皮固定の55例の比較研究において、術後30日の壊死面積割合はフィブリン糊群1.86%、縫合・ステープル群4.65%と記述された。
+    condition:
+      region: 国際
+      対象: 分層植皮の固定
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9942
+    source: Han HH et al. SpringerPlus. 2016;5:1902.
+    doi: 10.1186/s40064-016-3599-x
+    pmid: '27867809'
+    pmcid: PMC5093101
+    url: https://doi.org/10.1186/s40064-016-3599-x
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: null
+  uncertainty: 患者の発生割合ではなく創面積の割合。原典ResultsとDiscussionの統計的有意性記述が反対であり、治療優越性を判断できない。国内製剤適応未確認。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-1113を独立原典照合・重複確認後に修正。正式識別子検証・専門家監修前。
+- id: HX-014
+  domain: HX
+  subdomain: 下肢皮弁再建
+  assertion:
+    plain_statement_ja: 下肢再建における遊離皮弁と有茎皮弁の10後ろ向き比較研究1229手技の統合では、完全壊死RR1.35（95%CI0.76–2.39）、全合併症RR0.83（0.64–1.07）で有意差を認めなかった。部分壊死は遊離皮弁で少ない点推定だったが感度分析で有意性が消えた。
+    condition:
+      region: 国際
+      対象: 下肢皮弁再建
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9943
+    source: Scampa M et al. J Clin Med. 2022;11:3672.
+    doi: 10.3390/jcm11133672
+    pmid: '35806957'
+    pmcid: PMC9267676
+    url: https://doi.org/10.3390/jcm11133672
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: null
+  uncertainty: 観察研究で選択交絡。下顎骨壊死の成績は別対象のため除外。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-1114を独立原典照合・重複確認後に修正。正式識別子検証・専門家監修前。

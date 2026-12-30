@@ -1485,3 +1485,38 @@
   - date: '2026-12-18'
     by: claude-code
     change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
+- id: TR-032
+  domain: TR
+  subdomain: 深達性熱傷・創傷管理
+  assertion:
+    plain_statement_ja: 深い熱傷に対する壊死組織の早期切除と植皮は治療の選択肢としてレビューされており、受傷後24–48時間の切除が良好な転帰と関連するとの報告がある。
+    condition:
+      region: 国際
+      対象: 深達性熱傷・創傷管理
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9944
+    source: Rowan MP et al. Crit Care. 2015;19:243.
+    doi: 10.1186/s13054-015-0961-2
+    pmid: '26067660'
+    pmcid: PMC4464872
+    url: https://doi.org/10.1186/s13054-015-0961-2
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: null
+  uncertainty: 深達度、全身状態、吸入損傷・治療体制に依存し、時期を一律指定しない。時期の定義は研究間で異なり死亡低下の因果関係は未確定。NC資料からの統合数値は採用しない。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-1115を独立原典照合・重複確認後に修正。正式識別子検証・専門家監修前。

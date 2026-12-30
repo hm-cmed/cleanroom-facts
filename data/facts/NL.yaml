@@ -1106,3 +1106,38 @@
   - date: '2026-12-18'
     by: claude-code
     change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
+- id: NL-024
+  domain: NL
+  subdomain: 慢性副鼻腔炎
+  assertion:
+    plain_statement_ja: 慢性副鼻腔炎の内視鏡下鼻副鼻腔手術について、中東の6研究335人の術前後比較のレビューでは疾患特異的QOLの改善が報告された。
+    condition:
+      region: 国際
+      対象: 慢性副鼻腔炎
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9905
+    source: Algahtani S et al. Cureus. 2024;16:e53952.
+    doi: 10.7759/cureus.53952
+    pmid: '38468978'
+    pmcid: PMC10925974
+    url: https://doi.org/10.7759/cureus.53952
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: DOI10.1177/01455613231187761（CC BY-NC4.0、照合のみ）。
+  uncertainty: 対照群のない観察比較で因果効果は確定しない。再発頻度は研究差が大きく原典の集計に疑義があるため数値を採用しない。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-708を独立原典照合・重複確認後に修正。正式識別子検証・専門家監修前。

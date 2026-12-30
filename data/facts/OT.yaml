@@ -2332,3 +2332,38 @@
   - date: '2026-12-18'
     by: claude-code
     change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
+- id: OT-052
+  domain: OT
+  subdomain: 鼓室形成術
+  assertion:
+    plain_statement_ja: 慢性中耳炎等の鼓膜穿孔へのI型鼓室形成術の比較22研究の統合では、内視鏡下と顕微鏡下で移植片生着・術後聴力に有意差を認めなかった。内視鏡下では手術時間が短く術後合併症が少なかった。
+    condition:
+      region: 国際
+      対象: 鼓室形成術
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9907
+    source: Elnahal KB, Hassan MA, Maarouf AM. Eur Arch Otorhinolaryngol. 2024;281:2243–2252.
+    doi: 10.1007/s00405-023-08305-1
+    pmid: '37966540'
+    pmcid: PMC11023963
+    url: https://doi.org/10.1007/s00405-023-08305-1
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: Crotty TJ et al. Laryngoscope. 2023;133:1550–1557 DOI10.1002/lary.30479（照合のみ）。
+  uncertainty: 研究デザイン、施設差に留意し、同等性は保証しない。提出元Guptaの引用・統計に不整合があるため主出典を変更。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-710を独立原典照合・重複確認後に修正。正式識別子検証・専門家監修前。

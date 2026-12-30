@@ -30,7 +30,7 @@
     },
     "id": {
       "type": "string",
-      "pattern": "^PS-[0-9]{3}$"
+      "pattern": "^PS-[0-9]{3,4}$"
     },
     "src_id": {
       "type": "string",
@@ -415,7 +415,7 @@
       "uniqueItems": true,
       "items": {
         "type": "string",
-        "pattern": "^PS-[0-9]{3}$"
+        "pattern": "^PS-[0-9]{3,4}$"
       }
     }
   }

@@ -1914,3 +1914,73 @@
   - date: '2026-12-18'
     by: claude-code
     change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
+- id: UR-044
+  domain: UR
+  subdomain: 腎盂尿管移行部通過障害
+  assertion:
+    plain_statement_ja: 腎盂尿管移行部通過障害の26研究3143人のネットワークメタ解析で、ロボット支援腎盂形成を基準とした腹腔鏡下形成の成功OR0.51、内視鏡的腎盂尿管移行部切開（endopyelotomy）の成功OR0.09が報告された。ロボット支援と開腹の成功に明確な差は検出されなかった。
+    condition:
+      region: 国際
+      対象: 腎盂尿管移行部通過障害
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9925
+    source: Uhlig A et al. BMC Urol. 2019;19:112.
+    doi: 10.1186/s12894-019-0544-7
+    pmid: '31711468'
+    pmcid: PMC6849262
+    url: https://doi.org/10.1186/s12894-019-0544-7
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: Wang M et al. PeerJ. 2023, 11:e16468（乳児対象の別解析）。
+  uncertainty: EPは経腹膜外到達法でなく術式。成功定義と年齢、観察研究の選択交絡に留意し一律適応を示さない。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-904を独立原典照合・重複確認後に修正。正式識別子検証・専門家監修前。
+- id: UR-045
+  domain: UR
+  subdomain: 乳児の腎盂尿管移行部通過障害
+  assertion:
+    plain_statement_ja: 乳児の低侵襲腎盂形成（腹腔鏡・ロボット支援）と開腹形成の11研究の統合では低侵襲群の手術時間が長く（SMD0.96）、在院期間が短い（SMD−1.12）結果で、合併症・成功率に明瞭な差を認めなかった。
+    condition:
+      region: 国際
+      対象: 乳児の腎盂尿管移行部通過障害
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9926
+    source: Wang M, Xi Y, Huang N, Wang P, Zhang L, Zhao M, Pu S. PeerJ. 2023;11:e16468.
+    doi: 10.7717/peerj.16468
+    pmid: '38025670'
+    pmcid: PMC10666611
+    url: https://doi.org/10.7717/peerj.16468
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: Uhlig A et al. 2019（尿路移行部の混合対象、比較範囲が異なる）。
+  uncertainty: 手術時間I²92%、在院I²95%。サブグループの結果は全体と異なる。ステント留置は推定可能研究が2報のみのため採用しない。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-905を独立原典照合・重複確認後に修正。正式識別子検証・専門家監修前。

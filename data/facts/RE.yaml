@@ -1495,3 +1495,38 @@
   - date: '2026-12-18'
     by: claude-code
     change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
+- id: RE-032
+  domain: RE
+  subdomain: 硝子体手術
+  assertion:
+    plain_statement_ja: 27Gと25G硝子体手術の11比較研究940眼の統合では27Gの手術時間が平均2.89分長く（95%CI1.07–4.72）、6か月矯正視力logMAR平均差−0.03（−0.06〜−0.01）、合併症OR0.66（0.45–0.93）だった。裂孔原性網膜剥離の部分群で主要項目に明瞭な差はなかった。
+    condition:
+      region: 国際
+      対象: 硝子体手術
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9908
+    source: Ma J, Wang Q, Niu H. J Ophthalmol. 2020;2020:6149692.
+    doi: 10.1155/2020/6149692
+    pmid: '32908682'
+    pmcid: PMC7450297
+    url: https://doi.org/10.1155/2020/6149692
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: 記事権利URL（CiNii）https://cir.nii.ac.jp/crid/1360298762169845120 のCC BY4.0表示と原著照合。
+  uncertainty: 視力差は小さく、対象疾患・研究デザインの異質性がある。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-711を独立原典照合・重複確認後に修正。正式識別子検証・専門家監修前。

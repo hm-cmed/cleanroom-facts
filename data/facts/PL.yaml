@@ -1532,3 +1532,38 @@
   - date: '2026-12-08'
     by: claude-code
     change: 取り込み：raw/KQ1Ma_physician_ingest.md から（新形式。legal_basis・source_class は原本の値）
+- id: PL-035
+  domain: PL
+  subdomain: 外傷蘇生開胸
+  assertion:
+    plain_statement_ja: 欧州の民間外傷に対する蘇生開胸の8研究376例のレビューでは全体の生存率42.8%（161/376）、穿通性損傷61.2%（112/183）、鈍的損傷25.4%（49/193）と報告された。救急部門での実施に限定した場合はより低い割合だった。
+    condition:
+      region: 国際
+      対象: 外傷蘇生開胸
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9941
+    source: Narvestad JK et al. Eur J Trauma Emerg Surg. 2016;42:677–685.
+    doi: 10.1007/s00068-015-0559-z
+    pmid: '26280486'
+    pmcid: PMC5124032
+    url: https://doi.org/10.1007/s00068-015-0559-z
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: null
+  uncertainty: 手術室を含む選択症例で比較対照なし。介入の因果的効果や全外傷患者への一般化はできない。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-1111を独立原典照合・重複確認後に修正。正式識別子検証・専門家監修前。

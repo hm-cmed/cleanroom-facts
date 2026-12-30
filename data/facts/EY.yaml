@@ -2818,3 +2818,38 @@
   - date: '2026-12-31'
     by: dot
     change: Muse作成のPROC-K-410を独立原典照合・重複確認後に修正。正式識別子検証および専門家監修前。
+- id: EY-067
+  domain: EY
+  subdomain: 緑内障手術
+  assertion:
+    plain_statement_ja: XENゲルステント留置と線維柱帯切除の比較レビューでは、両術式とも術前から眼圧が低下し、術後点眼数に明確な群間差はなかった。XENで術後ニードリングを要する割合が多い報告があった。
+    condition:
+      region: 国際
+      対象: 緑内障手術
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9909
+    source: Fu X et al. PeerJ. 2026;14:e21133.
+    doi: 10.7717/peerj.21133
+    pmid: '42291441'
+    pmcid: PMC13262562
+    url: https://doi.org/10.7717/peerj.21133
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: BMC Ophthalmol. 2022;22:305 DOI10.1186/s12886-022-02502-y（CC BY4.0、一次研究重複の可能性）。
+  uncertainty: 眼圧の統合には大きな異質性（I²86%）。特定機器の比較で一般の低侵襲緑内障手術群へ外挿しない。旧Theilig原典の権利独立確認未了のためCC BY4.0のFuレビューへ主出典変更。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-713を独立原典照合・重複確認後に修正。正式識別子検証・専門家監修前。

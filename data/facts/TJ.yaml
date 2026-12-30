@@ -3599,3 +3599,108 @@
   - date: '2026-12-18'
     by: claude-code
     change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
+- id: TJ-081
+  domain: TJ
+  subdomain: 大腿骨頸部骨折
+  assertion:
+    plain_statement_ja: 転位型・非転位型大腿骨頸部骨折を含む33RCT5703人のネットワークメタ解析では、人工股関節全置換を基準とした再手術ORは人工骨頭置換1.60（95%CI0.89–2.89）、滑動型ヒップスクリュー5.07（2.15–11.96）、中空スクリュー9.98（4.60–21.63）だった。4群で死亡率に明瞭な差はなかった。
+    condition:
+      region: 国際
+      対象: 大腿骨頸部骨折
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9918
+    source: Ramadanov N et al. J Orthop Surg Res. 2023;18:625.
+    doi: 10.1186/s13018-023-04114-8
+    pmid: '37626370'
+    pmcid: PMC10464356
+    url: https://doi.org/10.1186/s13018-023-04114-8
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: Tseng et al. DOI10.1186/s13018-017-0629-5（転位型のみに限定した比較研究）。
+  uncertainty: 再手術の全体整合性仮定が不成立。転位型・非転位型の混在があり全症例への一律適応は不可。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-810を独立原典照合・重複確認後に修正。正式識別子検証・専門家監修前。
+- id: TJ-082
+  domain: TJ
+  subdomain: 大腿骨転子部骨折
+  assertion:
+    plain_statement_ja: 不安定型大腿骨転子部骨折（AO/OTA 31-A2・A3）の18RCT3237人の統合では髄内釘と滑動型ヒップスクリューで3・12か月死亡率に有意差を認めなかった。スクリュー群で骨癒合不全OR1.93（95%CI1.12–3.34）、感染OR2.20（1.29–3.74）と報告された。人工関節転換はOR1.92（1.00–3.68）と境界だった。
+    condition:
+      region: 国際
+      対象: 大腿骨転子部骨折
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9919
+    source: Zhang Y et al. BMC Musculoskelet Disord. 2026;27:555.
+    doi: 10.1186/s12891-026-10102-w
+    pmid: '42343289'
+    pmcid: PMC13321551
+    url: https://doi.org/10.1186/s12891-026-10102-w
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: Wessels et al. Injury. 2022（大学保管出版社PDF CC BY4.0、差なし報告）。
+  uncertainty: 確実性は低い。別レビューでは各A1/A2/A3型で差を認めず、設計・年代・評価定義の異質性がある。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-811を独立原典照合・重複確認後に修正。正式識別子検証・専門家監修前。
+- id: TJ-083
+  domain: TJ
+  subdomain: 股関節骨折後離床
+  assertion:
+    plain_statement_ja: 股関節骨折手術後の20研究317173人のレビューでは、早期離床は移動能力・日常生活機能・臨床転帰の良好さと関連した。診療記録由来の51評価のうち45件で有利な関連が報告された。
+    condition:
+      region: 国際
+      対象: 股関節骨折後離床
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9920
+    source: Mazarello Paes V et al. Bone Jt Open. 2025;6:741–747.
+    doi: 10.1302/2633-1462.67.BJO-2024-0243.R1
+    pmid: '40602785'
+    pmcid: PMC12221528
+    url: https://doi.org/10.1302/2633-1462.67.BJO-2024-0243.R1
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: null
+  uncertainty: 患者評価29/33は表合計26/33と矛盾するため不採用。研究×評価項目件数であり患者数・研究数ではない。20研究中13件は荷重条件不明、方法論品質14件低、早期定義も多様で因果関係・統一荷重基準は示せない。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-812を独立原典照合・重複確認後に修正。正式識別子検証・専門家監修前。

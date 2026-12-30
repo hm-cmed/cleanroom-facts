@@ -2272,3 +2272,108 @@
   - date: '2026-12-31'
     by: dot
     change: Muse作成のPROC-K-401を独立原典照合・重複確認後に修正。正式識別子検証および専門家監修前。
+- id: GU-052
+  domain: GU
+  subdomain: 膀胱癌・膀胱全摘術
+  assertion:
+    plain_statement_ja: 膀胱癌のロボット支援対開腹膀胱全摘8RCT1024人の統合では、ロボット群の出血量が平均328.2mL少なく、輸血OR0.45、手術時間は平均84.21分長かった。陽性断端・郭清リンパ節数・在院期間、30・90日合併症、QOL、全生存・無再発生存には明確な差を認めなかった。
+    condition:
+      region: 国際
+      対象: 膀胱癌・膀胱全摘術
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9922
+    source: Liu H et al. World J Surg Oncol. 2023;21:240.
+    doi: 10.1186/s12957-023-03132-4
+    pmid: '37542288'
+    pmcid: PMC10403906
+    url: https://doi.org/10.1186/s12957-023-03132-4
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: null
+  uncertainty: 手術時間CI・郭清数の原典表記に不整合のため数値限定。尿路変更方式の比較は対象外。同等性の証明ではない。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-901を独立原典照合・重複確認後に修正。正式識別子検証・専門家監修前。
+- id: GU-053
+  domain: GU
+  subdomain: 膀胱全摘後尿路変更
+  assertion:
+    plain_statement_ja: 膀胱全摘後の尿路変更を受けた女性の4研究6データセット283人の統合では回腸導管と新膀胱の比較で疾患特異的QOLの大半の領域に有意差を認めなかった。1研究のみで新膀胱群の将来の見通し領域が良好だった。
+    condition:
+      region: 国際
+      対象: 膀胱全摘後尿路変更
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9923
+    source: Xing W et al. Front Oncol. 2022;12:862884.
+    doi: 10.3389/fonc.2022.862884
+    pmid: '35419290'
+    pmcid: PMC8996170
+    url: https://doi.org/10.3389/fonc.2022.862884
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: null
+  uncertainty: 異質性が高く、比較の同等性は証明されない。男性へ外挿しない。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-902を独立原典照合・重複確認後に修正。正式識別子検証・専門家監修前。
+- id: GU-054
+  domain: GU
+  subdomain: 腎腫瘍・根治的腎摘
+  assertion:
+    plain_statement_ja: 径7cmを超える腎腫瘍の腹腔鏡下対開腹根治的腎摘18研究3022人の統合では、腹腔鏡群の手術時間平均15.99分延長、出血量−237.07mL、輸血OR0.37、在院−2.95日だった。全生存、癌特異的生存、無増悪・無再発生存、局所再発、術中・術後合併症に有意差を認めなかった。
+    condition:
+      region: 国際
+      対象: 腎腫瘍・根治的腎摘
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9924
+    source: Wang L et al. World J Surg Oncol. 2023;21:35.
+    doi: 10.1186/s12957-023-02916-y
+    pmid: '36747217'
+    pmcid: PMC9901136
+    url: https://doi.org/10.1186/s12957-023-02916-y
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: null
+  uncertainty: 大半が後向き比較。患者選択交絡、ロボット支援は対象外。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-903を独立原典照合・重複確認後に修正。正式識別子検証・専門家監修前。

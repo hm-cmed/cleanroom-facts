@@ -25,6 +25,11 @@ class ProcedureSourceTests(unittest.TestCase):
         rec = copy.deepcopy(self.registered); rec["license"]["license_url"] = "https://creativecommons.org/licenses/by-nc/4.0/"
         self.assertTrue(validate([rec], self.sources))
 
+    def test_four_digit_ps_id(self):
+        rec = copy.deepcopy(self.registered)
+        rec["id"] = "PS-9999"
+        self.assertEqual(validate([rec], self.sources), [])
+
     def test_block_alias_reuse(self):
         rec = copy.deepcopy(self.registered)
         rec["alias_ids"] = [rec["id"]]
