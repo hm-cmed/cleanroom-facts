@@ -1206,3 +1206,75 @@
   - date: '2026-12-18'
     by: claude-code
     change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
+- id: DL-026
+  domain: DL
+  subdomain: 帝王切開後の回復
+  assertion:
+    plain_statement_ja: 帝王切開後の術後回復強化（ERAS）と通常管理の10研究（4RCT、6観察研究）16391人の2021年統合では、ERASの在院期間が平均7.47時間短く、合併症RR 0.50（95%CI 0.37–0.68）、疼痛やオピオイド使用量も少ない傾向だった。2026年の13RCTの別レビューでも在院短縮が報告された。
+    condition:
+      region: 国際
+      対象: 帝王切開後の回復
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9675
+    source: Meng X et al. Front Med (Lausanne). 2021;8:694385.
+    doi: 10.3389/fmed.2021.694385
+    pmid: '34409050'
+    pmcid: PMC8365302
+    url: https://doi.org/10.3389/fmed.2021.694385
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: 'SRC-9683: de Oliveira TTC et al. Braz J Anesthesiol. 2026;76:844817. DOI 10.1016/j.bjane.2026.844817（CC
+      BY4.0、RCTのみ）。Lestari MI et al. DOI 10.4103/joacp.joacp_339_23（参照のみ）。'
+  uncertainty: 疼痛の異質性が大きく固定効果の絶対値を採用しない。2025年23研究のレビューでは術後有害事象に有意差なし。ERAS構成と実施環境が異なる。 収載研究が重複する可能性があるためレビュー間の比較は独立再現とみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-406を独立原典照合・重複確認後に修正。正式識別子検証および専門家監修前。
+- id: DL-027
+  domain: DL
+  subdomain: 帝王切開の皮膚閉鎖
+  assertion:
+    plain_statement_ja: 帝王切開の皮膚閉鎖方法を比較した26RCT、8539人のネットワークメタ解析で、吸収糸縫合はステープルに対し創離開が少ないと報告された（ネットワークOR 0.37、95%信用区間0.19–0.70）。皮膚閉鎖時間はステープル群で短かった。
+    condition:
+      region: 国際
+      対象: 帝王切開の皮膚閉鎖
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9676
+    source: Huang Y, Yin X, Wei J, Li S. PLoS One. 2022;17:e0270337.
+    doi: 10.1371/journal.pone.0270337
+    pmid: '35771895'
+    pmcid: PMC9246200
+    url: https://doi.org/10.1371/journal.pone.0270337
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: Mackeen AD et al. Obstet Gynecol. 2022;140:293–303. DOI 10.1097/AOG.0000000000004872（ライセンス未確定・照合のみ）、Cochrane
+      CD003577（同）。
+  uncertainty: 閉鎖時間の効果量表記に疑義があるため数値を削除。異なる材料の特性や国内の実施手順への一般化は未確認。 収載研究が重複する可能性があるためレビュー間の比較は独立再現とみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-407を独立原典照合・重複確認後に修正。正式識別子検証および専門家監修前。

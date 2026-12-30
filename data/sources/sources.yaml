@@ -61123,3 +61123,230 @@
   - date: '2026-12-31'
     by: dot
     change: 術式資料PS-405独立書誌・ライセンス確認。
+- id: SRC-9671
+  legacy_id: null
+  title: 'Rozmarinová J, Hajebrahimi S, Sharifimoghadam S, et al. Robot-assisted radical prostatectomy compared with open
+    radical prostatectomy: an umbrella review. BMC Urol. 2026;26:330.'
+  citation: 'Rozmarinová J, Hajebrahimi S, Sharifimoghadam S, et al. Robot-assisted radical prostatectomy compared with open
+    radical prostatectomy: an umbrella review. BMC Urol. 2026;26:330.'
+  doi: 10.1186/s12894-026-02278-z
+  pmid: '43114245'
+  pmcid: PMC13822219
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-401の原典書誌。
+- id: SRC-9672
+  legacy_id: null
+  title: Chen C et al. J Orthop Surg Res. 2021;16:590.
+  citation: Chen C et al. J Orthop Surg Res. 2021;16:590.
+  doi: 10.1186/s13018-021-02762-2
+  pmid: '34641924'
+  pmcid: PMC8513310
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-403の原典書誌。
+- id: SRC-9673
+  legacy_id: null
+  title: Alrajeb R et al. Eur J Orthop Surg Traumatol. 2024;34:1333–1343.
+  citation: Alrajeb R et al. Eur J Orthop Surg Traumatol. 2024;34:1333–1343.
+  doi: 10.1007/s00590-023-03798-2
+  pmid: '38133653'
+  pmcid: PMC10980635
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-404の原典書誌。
+- id: SRC-9674
+  legacy_id: null
+  title: Deng M et al. Arch Orthop Trauma Surg. 2021;141:1361–1372.
+  citation: Deng M et al. Arch Orthop Trauma Surg. 2021;141:1361–1372.
+  doi: 10.1007/s00402-021-03790-7
+  pmid: '33512583'
+  pmcid: PMC8295078
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-405の原典書誌。
+- id: SRC-9675
+  legacy_id: null
+  title: Meng X et al. Front Med (Lausanne). 2021;8:694385.
+  citation: Meng X et al. Front Med (Lausanne). 2021;8:694385.
+  doi: 10.3389/fmed.2021.694385
+  pmid: '34409050'
+  pmcid: PMC8365302
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-406の原典書誌。
+- id: SRC-9676
+  legacy_id: null
+  title: Huang Y, Yin X, Wei J, Li S. PLoS One. 2022;17:e0270337.
+  citation: Huang Y, Yin X, Wei J, Li S. PLoS One. 2022;17:e0270337.
+  doi: 10.1371/journal.pone.0270337
+  pmid: '35771895'
+  pmcid: PMC9246200
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-407の原典書誌。
+- id: SRC-9677
+  legacy_id: null
+  title: Chen X et al. PLoS One. 2016;11:e0152088.
+  citation: Chen X et al. PLoS One. 2016;11:e0152088.
+  doi: 10.1371/journal.pone.0152088
+  pmid: '26999612'
+  pmcid: PMC4801419
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-408の原典書誌。
+- id: SRC-9678
+  legacy_id: null
+  title: Malvankar-Mehta MS et al. PLoS One. 2015;10:e0131857.
+  citation: Malvankar-Mehta MS et al. PLoS One. 2015;10:e0131857.
+  doi: 10.1371/journal.pone.0131857
+  pmid: '26121673'
+  pmcid: PMC4485471
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-409の原典書誌。
+- id: SRC-9679
+  legacy_id: null
+  title: Li J, Sun B, Zhang Y, et al. BMC Ophthalmol. 2024;24:172.
+  citation: Li J, Sun B, Zhang Y, et al. BMC Ophthalmol. 2024;24:172.
+  doi: 10.1186/s12886-024-03446-1
+  pmid: '38627651'
+  pmcid: PMC11020619
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-410の原典書誌。
+- id: SRC-9680
+  legacy_id: null
+  title: Liu Y et al. J Orthop Surg Res. 2021;16:176.
+  citation: Liu Y et al. J Orthop Surg Res. 2021;16:176.
+  doi: 10.1186/s13018-021-02299-4
+  pmid: '33673850'
+  pmcid: PMC7934367
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 第5陣の独立照合で追加確認した比較資料。
+- id: SRC-9681
+  legacy_id: null
+  title: Fozo ZA et al. Cureus. 2023;15:e46845.
+  citation: Fozo ZA et al. Cureus. 2023;15:e46845.
+  doi: 10.7759/cureus.46845
+  pmid: '37869051'
+  pmcid: PMC10589058
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 第5陣の独立照合で追加確認した比較資料。
+- id: SRC-9682
+  legacy_id: null
+  title: Beard DJ et al. Lancet Rheumatol. 2026;8:e116–e126.
+  citation: Beard DJ et al. Lancet Rheumatol. 2026;8:e116–e126.
+  doi: 10.1016/S2665-9913(25)00250-4
+  pmid: '41270774'
+  pmcid: null
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 第5陣の独立照合で追加確認した比較資料。
+- id: SRC-9683
+  legacy_id: null
+  title: de Oliveira TTC et al. Braz J Anesthesiol. 2026;76:844817.
+  citation: de Oliveira TTC et al. Braz J Anesthesiol. 2026;76:844817.
+  doi: 10.1016/j.bjane.2026.844817
+  pmid: '42600936'
+  pmcid: PMC13572303
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 第5陣の独立照合で追加確認した比較資料。
+- id: SRC-9684
+  legacy_id: null
+  title: Zhou KJ et al. Eye Vis. 2023;10:31.
+  citation: Zhou KJ et al. Eye Vis. 2023;10:31.
+  doi: 10.1186/s40662-023-00347-0
+  pmid: '37393278'
+  pmcid: null
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 第5陣の独立照合で追加確認した比較資料。
+- id: SRC-9685
+  legacy_id: null
+  title: Niknahad A et al. Med Sci (Basel). 2026;14:299.
+  citation: Niknahad A et al. Med Sci (Basel). 2026;14:299.
+  doi: 10.3390/medsci14020299
+  pmid: '42346838'
+  pmcid: PMC13304138
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 第5陣の独立照合で追加確認した比較資料。

@@ -2235,3 +2235,40 @@
   - date: '2026-12-31'
     by: dot
     change: Muse作成のPROC-K-202を独立原典照合・重複確認後に修正。正式識別子検証および専門家監修前。
+- id: GU-051
+  domain: GU
+  subdomain: 前立腺全摘除術
+  assertion:
+    plain_statement_ja: 限局性前立腺癌に対するロボット支援前立腺全摘除術と恥骨後式開腹手術の13系統的レビューをまとめた2026年のアンブレラレビューでは、ロボット支援群で出血・輸血・在院期間・全合併症が少ない傾向、開腹群で手術時間が短い傾向が報告された。腫瘍学的指標は概ね同様で、機能成績はレビュー間で一貫しなかった。
+    condition:
+      region: 国際
+      対象: 前立腺全摘除術
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9671
+    source: 'Rozmarinová J, Hajebrahimi S, Sharifimoghadam S, et al. Robot-assisted radical prostatectomy compared with open
+      radical prostatectomy: an umbrella review. BMC Urol. 2026;26:330.'
+    doi: 10.1186/s12894-026-02278-z
+    pmid: '43114245'
+    pmcid: PMC13822219
+    url: https://doi.org/10.1186/s12894-026-02278-z
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: Tang K et al. Oncotarget. 2017;8:32237–32257. DOI 10.18632/oncotarget.13332, PMID27852051（本文照合、ライセンス版未確定・再利用しない）。
+  uncertainty: 元のTang 2017（DOI 10.18632/oncotarget.13332）はCC BYの表示はあるが版・リンクの独立確認未了のため、確認済みCC BY4.0の2026年レビューに主出典を変更し数値を限定した。主に観察研究で、レビュー間の原研究重複と方法論上の異質性がある。
+    収載研究が重複する可能性があるためレビュー間の比較は独立再現とみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-401を独立原典照合・重複確認後に修正。正式識別子検証および専門家監修前。

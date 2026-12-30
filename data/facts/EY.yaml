@@ -2712,3 +2712,109 @@
   - date: '2026-11-16'
     by: claude-code
     change: 新規登録：動画 GLA_001 の依頼（モコ）にもとづく。三原の承認（2026-11-16）、proposals/video_requests/GLA_001_EY062_063_draft.md
+- id: EY-064
+  domain: EY
+  subdomain: 白内障手術
+  assertion:
+    plain_statement_ja: フェムトセカンドレーザー支援白内障手術と従来型超音波乳化吸引術の9RCT・15コホート研究を統合した2016年解析では、レーザー支援で有効超音波時間が短く早期角膜内皮細胞損失が少ない傾向だった。最終時点の矯正視力と手術誘発乱視には有意差を認めなかった。2023年の別RCTでは3か月時の角膜内皮細胞損失は非劣性とされた。
+    condition:
+      region: 国際
+      対象: 白内障手術
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9677
+    source: Chen X et al. PLoS One. 2016;11:e0152088.
+    doi: 10.1371/journal.pone.0152088
+    pmid: '26999612'
+    pmcid: PMC4801419
+    url: https://doi.org/10.1371/journal.pone.0152088
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: 'SRC-9684: Zhou KJ et al. Eye Vis. 2023;10:31. DOI 10.1186/s40662-023-00347-0（CC BY4.0）。Cochrane CD010735（照合のみ）。'
+  uncertainty: 原典内で総眼数と群合計が一致せず眼数を削除、術後1週の矯正視力も記載が矛盾するため不採用。最新Cochraneレビューでも臨床的重要差は小さい。レーザー支援の長期優越性は確定しない。 収載研究が重複する可能性があるためレビュー間の比較は独立再現とみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-408を独立原典照合・重複確認後に修正。正式識別子検証および専門家監修前。
+- id: EY-065
+  domain: EY
+  subdomain: 両眼白内障手術
+  assertion:
+    plain_statement_ja: 同日に両眼を別々の手術として施行する即時逐次両眼白内障手術と、別日に行う待期逐次手術の比較について、2015年の定量統合では最良矯正視力の改善に有意な群間差を認めなかった（SMD −0.18、95%CI
+      −0.37〜0.01、I²81%）。
+    condition:
+      region: 国際
+      対象: 両眼白内障手術
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9678
+    source: Malvankar-Mehta MS et al. PLoS One. 2015;10:e0131857.
+    doi: 10.1371/journal.pone.0131857
+    pmid: '26121673'
+    pmcid: PMC4485471
+    url: https://doi.org/10.1371/journal.pone.0131857
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: Dickman M et al. Cochrane Database Syst Rev. 2022;CD013270. DOI 10.1002/14651858.CD013270.pub2（参照のみ、視力評価の確実性は非常に低い）。
+  uncertainty: 効果量は両眼間の差でなく手術群間の差。原典の研究件数表記に揺れがあり省略。稀な両眼性重篤合併症の同等性は検証されていない。 収載研究が重複する可能性があるためレビュー間の比較は独立再現とみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-409を独立原典照合・重複確認後に修正。正式識別子検証および専門家監修前。
+- id: EY-066
+  domain: EY
+  subdomain: 白内障術後眼内レンズ
+  assertion:
+    plain_statement_ja: 老視矯正を目的とした白内障手術の28RCTのネットワークメタ解析では、三焦点眼内レンズは単焦点より近見裸眼視力と眼鏡非依存性で良好な結果が報告された。焦点深度拡張（EDOF）や特定の三焦点レンズでは中間視力も良好だった。一方、一部機種ではハローや低照度時のコントラスト感度に不利益が報告されている。
+    condition:
+      region: 国際
+      対象: 白内障術後眼内レンズ
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9679
+    source: Li J, Sun B, Zhang Y, et al. BMC Ophthalmol. 2024;24:172.
+    doi: 10.1186/s12886-024-03446-1
+    pmid: '38627651'
+    pmcid: PMC11020619
+    url: https://doi.org/10.1186/s12886-024-03446-1
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: 'SRC-9685: Niknahad A et al. Med Sci (Basel). 2026;14:299. DOI 10.3390/medsci14020299（CC BY4.0、叙述レビュー）。'
+  uncertainty: 原典の人数・眼数が不一致のため削除。近見MD −0.35は特定カテゴリーで三焦点全体の数値ではないため削除した。機種や測定距離による差があり国内の制度・適応は別途確認。 収載研究が重複する可能性があるためレビュー間の比較は独立再現とみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-410を独立原典照合・重複確認後に修正。正式識別子検証および専門家監修前。

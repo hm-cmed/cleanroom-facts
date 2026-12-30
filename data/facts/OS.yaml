@@ -2411,3 +2411,111 @@
   - date: '2026-12-31'
     by: dot
     change: Muse作成のPROC-K-206を独立原典照合・重複確認後に修正。正式識別子検証および専門家監修前。
+- id: OS-054
+  domain: OS
+  subdomain: 人工膝関節全置換術
+  assertion:
+    plain_statement_ja: 人工膝関節全置換術におけるセメント固定とセメントレス固定を比較した8RCT（最短追跡8.8年）の2021年統合では、インプラント生存の相対リスクは1.016（95%CI 0.978–1.056）で有意差を認めず、膝スコアと可動域にも明確な差が示されなかった。
+    condition:
+      region: 国際
+      対象: 人工膝関節全置換術
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9672
+    source: Chen C et al. J Orthop Surg Res. 2021;16:590.
+    doi: 10.1186/s13018-021-02762-2
+    pmid: '34641924'
+    pmcid: PMC8513310
+    url: https://doi.org/10.1186/s13018-021-02762-2
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: 'SRC-9680: Liu Y et al. J Orthop Surg Res. 2021;16:176. DOI 10.1186/s13018-021-02299-4（CC BY4.0）。再置換率に有意差なし。'
+  uncertainty: 長期追跡の脱落があり、同等性を証明しない。画像所見の比較は少数研究であるため除外。 収載研究が重複する可能性があるためレビュー間の比較は独立再現とみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-403を独立原典照合・重複確認後に修正。正式識別子検証および専門家監修前。
+- id: OS-055
+  domain: OS
+  subdomain: 人工膝関節全置換術
+  assertion:
+    plain_statement_ja: 全例セメント固定の7RCT、1942膝を比較した2024年統合では、ロボット支援人工膝関節全置換術の解剖学的・機械的アライメント改善が報告されたが、短期から中期の臨床・機能成績や合併症に有意差を認めなかった。
+    condition:
+      region: 国際
+      対象: 人工膝関節全置換術
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9673
+    source: Alrajeb R et al. Eur J Orthop Surg Traumatol. 2024;34:1333–1343.
+    doi: 10.1007/s00590-023-03798-2
+    pmid: '38133653'
+    pmcid: PMC10980635
+    url: https://doi.org/10.1007/s00590-023-03798-2
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: 'SRC-9681: Fozo ZA et al. Cureus. 2023;15:e46845. DOI 10.7759/cureus.46845（CC BY4.0、機能面のみ補強）。Mosleh et
+      al. DOI 10.1186/s13018-026-07227-y（RESTRICTED・権利制限あり、結果照合のみ）。'
+  uncertainty: 原典では連続量の偏差を負のORと表記しているため数値を削除した。2026年の更新レビューも方向は一致するが、CC BY-NC-ND4.0（参照のみ）。 収載研究が重複する可能性があるためレビュー間の比較は独立再現とみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-404を独立原典照合・重複確認後に修正。正式識別子検証および専門家監修前。
+- id: OS-056
+  domain: OS
+  subdomain: 内側型変形性膝関節症
+  assertion:
+    plain_statement_ja: 内側型変形性膝関節症の単顆型人工膝関節置換術と人工膝関節全置換術を比較した2021年13研究1888人の統合（主に5年以内）では再置換、Oxford Knee Score、活動量指標HAASに有意差を認めなかった。TOPKATの10年追跡でもOxford
+      Knee Scoreに臨床的に重要な群間差がなく、割付別再置換は両群13例ずつであった。
+    condition:
+      region: 国際
+      対象: 内側型変形性膝関節症
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9674
+    source: Deng M et al. Arch Orthop Trauma Surg. 2021;141:1361–1372.
+    doi: 10.1007/s00402-021-03790-7
+    pmid: '33512583'
+    pmcid: PMC8295078
+    url: https://doi.org/10.1007/s00402-021-03790-7
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: 'SRC-9682: Beard DJ et al. Lancet Rheumatol. 2026;8:e116–e126. DOI 10.1016/S2665-9913(25)00250-4（機関公開VoR
+      CC BY4.0）。'
+  uncertainty: 13研究の多数は非無作為。TOPKATの初期報告は旧レビューに含まれ得るため、独立再現ではなく長期追跡による補強。適応患者の違いに注意。 収載研究が重複する可能性があるためレビュー間の比較は独立再現とみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-405を独立原典照合・重複確認後に修正。正式識別子検証および専門家監修前。
