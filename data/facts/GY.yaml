@@ -2895,3 +2895,108 @@
   - date: '2026-12-31'
     by: dot
     change: Muse作成のPROC-K-109を独立原典照合・重複確認後に修正。正式識別子検証および専門家監修前。
+- id: GY-066
+  domain: GY
+  subdomain: 良性子宮疾患・子宮摘出術
+  assertion:
+    plain_statement_ja: 良性疾患の子宮摘出術を比較した24論文の2023年統合では、ロボット支援は開腹に比べ在院日数が短く、出血量・合併症が少ない結果だった（合併症OR 0.42、95%CI 0.27–0.66）。腹腔鏡・腟式との比較では在院期間の短縮が主な差で、ロボットと腹腔鏡のRCTに限定すると明確な差は概ね示されなかった。
+    condition:
+      region: 国際
+      対象: 良性子宮疾患・子宮摘出術
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9703
+    source: Lenfant L et al. J Robot Surg. 2023;17:2647–2662.
+    doi: 10.1007/s11701-023-01724-6
+    pmid: '37856058'
+    pmcid: PMC10678826
+    url: https://doi.org/10.1007/s11701-023-01724-6
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: Albright BB et al. J Minim Invasive Gynecol. 2016;23:18–27. DOI 10.1016/j.jmig.2015.08.003（著者稿、ライセンス未確定・参照のみ）。
+  uncertainty: データベース研究主体、開腹対ロボットのRCTなし、企業所属共著者あり。選択交絡、同等性の未証明に留意。 レビュー間の収載研究重複があり得るため独立再現とみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-511を独立原典照合・重複確認後に修正。正式識別子検証・専門家監修前。
+- id: GY-067
+  domain: GY
+  subdomain: 良性子宮疾患・子宮摘出術
+  assertion:
+    plain_statement_ja: 良性疾患の腟式子宮摘出と腹腔鏡下子宮摘出の18RCT、1618人の2019年統合では、腟式群で手術時間が短く、術後24時間の疼痛が低かった。全合併症、開腹移行、手術当日・48時間の疼痛、在院期間・回復期間に明確な差は示されなかった。
+    condition:
+      region: 国際
+      対象: 良性子宮疾患・子宮摘出術
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9704
+    source: Lee SH et al. BMC Womens Health. 2019;19:83.
+    doi: 10.1186/s12905-019-0784-4
+    pmid: '31234852'
+    pmcid: PMC6591934
+    url: https://doi.org/10.1186/s12905-019-0784-4
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: Cochrane 2023 CD003677（PMC10464658、参照のみ）。
+  uncertainty: 術式選択を一律に定める結果ではない。Cochrane 2023では腟式群の在院期間も短いとしたが主要転帰の不確実性が残る。 レビュー間の収載研究重複があり得るため独立再現とみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-512を独立原典照合・重複確認後に修正。正式識別子検証・専門家監修前。
+- id: GY-068
+  domain: GY
+  subdomain: 良性子宮疾患・子宮摘出術
+  assertion:
+    plain_statement_ja: 良性疾患の経腟内視鏡手術（vNOTES）と従来型腹腔鏡下子宮摘出の6研究（1RCT、5後ろ向き研究）の2020年統合では、vNOTES群の手術時間が平均16.73分短く（95%CI −21.04〜−12.40）、在院期間も短かった。2024年の別レビューでも手術時間と在院期間の短縮が報告された。
+    condition:
+      region: 国際
+      対象: 良性子宮疾患・子宮摘出術
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9705
+    source: Housmans S et al. J Clin Med. 2020;9:3959.
+    doi: 10.3390/jcm9123959
+    pmid: '33297354'
+    pmcid: PMC7762322
+    url: https://doi.org/10.3390/jcm9123959
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: 'SRC-9712: Marchand GJ et al. AJOG Glob Rep. 2024;4:100320. DOI 10.1016/j.xagr.2024.100320（CC BY4.0）。'
+  uncertainty: 原典の術後合併症のORと有意性記述が不一致。出血量・合併症は新旧のレビューで結論が異なるため優越性を記載しない。 レビュー間の収載研究重複があり得るため独立再現とみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-513を独立原典照合・重複確認後に修正。正式識別子検証・専門家監修前。

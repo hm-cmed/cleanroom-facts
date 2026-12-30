@@ -1811,3 +1811,448 @@
     registered_at: null
     reviewed_by: Dot (independent original check)
     reviewed_at: '2026-12-31'
+- record_type: procedure_source
+  id: PS-701
+  src_id: SRC-9686
+  procedure:
+    name_ja: 腹腔鏡下胆道鏡検査＋ツリウムレーザー砕石術（再発性化膿性胆管炎の肝内結石）
+    name_en: Laparoscopic choledochoscopy with thulium laser lithotripsy for intrahepatic stones in recurrent pyogenic cholangitis
+    approach:
+    - 腹腔鏡
+    field: 肝胆道
+    variant_note: 原典の対象と術式に限定。
+  source: 'Yodying H. Thulium laser-assisted laparoscopic management of intrahepatic stones in recurrent pyogenic cholangitis:
+    A case report and review of minimally invasive approaches. Int J Surg Case Rep. 2025;128:111005.'
+  doi: 10.1016/j.ijscr.2025.111005
+  pmid: '39908930'
+  pmcid: PMC11847040
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11847040/pdf/
+  license:
+    license: CC BY 4.0
+    statement: This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).
+    evidence_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11847040/pdf/
+    verified_at: '2026-12-31'
+    verified_by: Dot (independent original check)
+    third_party_material: present
+    third_party_note: 単一症例報告。切開部閉鎖・ポート閉創不明。Video 1は個別確認前に公開・利用しない。 図表・動画・臨床写真は個別権利・プライバシー確認まで再利用不可。
+    reuse_scope: text_only
+    link_check:
+      status: matched
+      observed_url: http://creativecommons.org/licenses/by/4.0/
+      checked_at: '2026-12-31'
+      checked_by: Dot independent review
+      note: 記事の表示文とリンク先または表示URIを確認。
+    license_url: https://creativecommons.org/licenses/by/4.0/
+  step_map:
+  - §§3–6
+  - Figures 3–4
+  - Supplementary Video 1
+  step_coverage:
+    positioning: true
+    access: true
+    exposure: true
+    main_steps: true
+    extraction_closure: false
+    pitfalls_bailout: false
+  step_completeness: main_steps_traceable
+  supplementary_media:
+    status: not_checked
+    note: 素材の個別権利・プライバシー確認前に取得・再配布しない。
+  corroboration_sources: []
+  derivatives: []
+  uncertainty: 単一症例報告。切開部閉鎖・ポート閉創不明。Video 1は個別確認前に公開・利用しない。 国内標準・独立専門家検証は未実施。
+  publication_info:
+    status: licence_verified
+    created: '2026-12-31'
+    registered_at: null
+    reviewed_by: Dot (independent original check)
+    reviewed_at: '2026-12-31'
+- record_type: procedure_source
+  id: PS-702
+  src_id: SRC-9687
+  procedure:
+    name_ja: 腹腔鏡下回復的直腸結腸全摘・回腸嚢肛門吻合（TaTME併用、思春期FAP）
+    name_en: Laparoscopic restorative proctocolectomy with ileal pouch-anal anastomosis using transanal total mesorectal excision
+      (TaTME) for familial adenomatous polyposis
+    approach:
+    - 腹腔鏡
+    field: 消化器（大腸）・小児外科
+    variant_note: 原典の対象と術式に限定。
+  source: 'Yodying H. Laparoscopic restorative proctocolectomy with transanal total mesorectal excision for familial adenomatous
+    polyposis in a 13-year-old: Case report and review of minimally invasive approaches. Int J Surg Case Rep. 2025;134:111697.'
+  doi: 10.1016/j.ijscr.2025.111697
+  pmid: '40706335'
+  pmcid: PMC12305596
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12305596/
+  license:
+    license: CC BY 4.0
+    statement: This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).
+    evidence_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12305596/
+    verified_at: '2026-12-31'
+    verified_by: Dot (independent original check)
+    third_party_material: present
+    third_party_note: 単一症例。2チームで思春期FAPの限局した術式。画像・動画は利用しない。 図表・動画・臨床写真は個別権利・プライバシー確認まで再利用不可。
+    reuse_scope: text_only
+    link_check:
+      status: matched
+      observed_url: http://creativecommons.org/licenses/by/4.0/
+      checked_at: '2026-12-31'
+      checked_by: Dot independent review
+      note: 記事の表示文とリンク先または表示URIを確認。
+    license_url: https://creativecommons.org/licenses/by/4.0/
+  step_map:
+  - §2.4 Surgical technique; §§2.4.1–2.4.3
+  - Figures 2–6
+  step_coverage:
+    positioning: true
+    access: true
+    exposure: true
+    main_steps: true
+    extraction_closure: true
+    pitfalls_bailout: false
+  step_completeness: main_steps_traceable
+  supplementary_media:
+    status: not_checked
+    note: 素材の個別権利・プライバシー確認前に取得・再配布しない。
+  corroboration_sources: []
+  derivatives: []
+  uncertainty: 単一症例。2チームで思春期FAPの限局した術式。画像・動画は利用しない。 国内標準・独立専門家検証は未実施。
+  publication_info:
+    status: licence_verified
+    created: '2026-12-31'
+    registered_at: null
+    reviewed_by: Dot (independent original check)
+    reviewed_at: '2026-12-31'
+- record_type: procedure_source
+  id: PS-703
+  src_id: SRC-9688
+  procedure:
+    name_ja: 小児胃内毛髪胃石の腹腔鏡下摘出
+    name_en: Minimally invasive (laparoscopic) surgery for intragastric trichobezoar in pediatrics
+    approach:
+    - 腹腔鏡
+    field: 小児外科・消化器
+    variant_note: 原典の対象と術式に限定。
+  source: 'Parvizi Mashhadi M, Shipman KE. Minimally invasive surgery for intragastric trichobezoar in pediatrics: A case
+    report. Int J Surg Case Rep. 2025;133:111649.'
+  doi: 10.1016/j.ijscr.2025.111649
+  pmid: '40652870'
+  pmcid: PMC12275884
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12275884/
+  license:
+    license: CC BY 4.0
+    statement: This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).
+    evidence_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12275884/
+    verified_at: '2026-12-31'
+    verified_by: Dot (independent original check)
+    third_party_material: present
+    third_party_note: 単一小児症例。体位は未記載。画像は個別の同意・権利確認前に利用しない。 図表・動画・臨床写真は個別権利・プライバシー確認まで再利用不可。
+    reuse_scope: text_only
+    link_check:
+      status: matched
+      observed_url: http://creativecommons.org/licenses/by/4.0/
+      checked_at: '2026-12-31'
+      checked_by: Dot independent review
+      note: 記事の表示文とリンク先または表示URIを確認。
+    license_url: https://creativecommons.org/licenses/by/4.0/
+  step_map:
+  - §2 Case report
+  - Figures 2–6
+  step_coverage:
+    positioning: false
+    access: true
+    exposure: true
+    main_steps: true
+    extraction_closure: true
+    pitfalls_bailout: false
+  step_completeness: main_steps_traceable
+  supplementary_media:
+    status: not_checked
+    note: 素材の個別権利・プライバシー確認前に取得・再配布しない。
+  corroboration_sources: []
+  derivatives: []
+  uncertainty: 単一小児症例。体位は未記載。画像は個別の同意・権利確認前に利用しない。 国内標準・独立専門家検証は未実施。
+  publication_info:
+    status: licence_verified
+    created: '2026-12-31'
+    registered_at: null
+    reviewed_by: Dot (independent original check)
+    reviewed_at: '2026-12-31'
+- record_type: procedure_source
+  id: PS-704
+  src_id: SRC-9689
+  procedure:
+    name_ja: 経口ロボット手術（TORS）根治的扁桃摘出術
+    name_en: 'Transoral robotic surgery (TORS): step-by-step radical tonsillectomy'
+    approach:
+    - ロボット支援
+    field: 耳鼻咽喉科・頭頸部外科
+    variant_note: 原典の対象と術式に限定。
+  source: 'Granell J, Mendez-Benegassi I, Millas T, Garrido L, Gutierrez-Fonseca R. Transoral Robotic Surgery: Step-by-Step
+    Radical Tonsillectomy. Case Rep Otolaryngol. 2014;2014:497528.'
+  doi: 10.1155/2014/497528
+  pmid: '24808963'
+  pmcid: PMC3997998
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC3997998/pdf/
+  license:
+    license: CC Attribution (version and restrictions unconfirmed)
+    statement: This is an open access article distributed under the Creative Commons Attribution License
+    evidence_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC3997998/pdf/
+    verified_at: '2026-12-31'
+    verified_by: Dot (independent original check)
+    third_party_material: present
+    third_party_note: 単一症例、2014年のシステム。CC Attribution表示は確認したが版・明示リンクを独立確認できず主出典不可。安全配慮とベイルアウトは別。 図表・動画・臨床写真は個別権利・プライバシー確認まで再利用不可。
+    reuse_scope: not_authorized
+    link_check:
+      status: no_link_found
+      observed_url: null
+      checked_at: '2026-12-31'
+      checked_by: Dot independent review
+      note: 記事表示確認、版およびライセンスリンク未確定。
+  step_map:
+  - Numbered Steps 1–9
+  - Figures 1–3
+  step_coverage:
+    positioning: false
+    access: true
+    exposure: true
+    main_steps: true
+    extraction_closure: false
+    pitfalls_bailout: false
+  step_completeness: step_by_step
+  supplementary_media:
+    status: not_checked
+    note: 素材の個別権利・プライバシー確認前に取得・再配布しない。
+  corroboration_sources: []
+  derivatives: []
+  uncertainty: 単一症例、2014年のシステム。CC Attribution表示は確認したが版・明示リンクを独立確認できず主出典不可。安全配慮とベイルアウトは別。 国内標準・独立専門家検証は未実施。
+  publication_info:
+    status: candidate
+    created: '2026-12-31'
+    registered_at: null
+    reviewed_by: Dot (independent original check)
+    reviewed_at: '2026-12-31'
+- record_type: procedure_source
+  id: PS-705
+  src_id: SRC-9690
+  procedure:
+    name_ja: 肩鎖関節損傷に対する改良ボタン法（Simple Modified Button Technique、IJSCR版）
+    name_en: Simple Modified Button Technique (SMB) for acromioclavicular joint injury
+    approach:
+    - その他
+    field: 整形外科
+    variant_note: 原典の対象と術式に限定。
+  source: 'Deviandri R, Harendra D, Putratama MH, Syahrianti UM, Farahdina R, Wiranata M. Evaluating a simple modified button
+    approach in acromio-clavicular joint injury: Case report. Int J Surg Case Rep. 2025;128:110946.'
+  doi: 10.1016/j.ijscr.2025.110946
+  pmid: '39919491'
+  pmcid: PMC11848089
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11848089/pdf/
+  license:
+    license: CC BY 4.0
+    statement: This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).
+    evidence_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11848089/pdf/
+    verified_at: '2026-12-31'
+    verified_by: Dot (independent original check)
+    third_party_material: present
+    third_party_note: 単一症例、閉創は未記載。大学保管出版社PDFでもCC BY4.0を確認。OpenAlexのNC-ND表記と齟齬があるが原典を優先し、素材利用は見送る。 図表・動画・臨床写真は個別権利・プライバシー確認まで再利用不可。
+    reuse_scope: text_only
+    link_check:
+      status: matched
+      observed_url: http://creativecommons.org/licenses/by/4.0/
+      checked_at: '2026-12-31'
+      checked_by: Dot independent review
+      note: 記事の表示文とリンク先または表示URIを確認。
+    license_url: https://creativecommons.org/licenses/by/4.0/
+  step_map:
+  - §2 Case presentation
+  - Figures 2–3
+  step_coverage:
+    positioning: false
+    access: true
+    exposure: true
+    main_steps: true
+    extraction_closure: false
+    pitfalls_bailout: false
+  step_completeness: main_steps_traceable
+  supplementary_media:
+    status: not_checked
+    note: 素材の個別権利・プライバシー確認前に取得・再配布しない。
+  corroboration_sources: []
+  derivatives: []
+  uncertainty: 単一症例、閉創は未記載。大学保管出版社PDFでもCC BY4.0を確認。OpenAlexのNC-ND表記と齟齬があるが原典を優先し、素材利用は見送る。 国内標準・独立専門家検証は未実施。
+  publication_info:
+    status: licence_verified
+    created: '2026-12-31'
+    registered_at: null
+    reviewed_by: Dot (independent original check)
+    reviewed_at: '2026-12-31'
+- record_type: procedure_source
+  id: PS-706
+  src_id: SRC-9691
+  procedure:
+    name_ja: 下口唇全切除後の両側Fujimori法（鼻唇溝gate flap）再建
+    name_en: Total lower lip reconstruction by bilateral Fujimori technique (nasolabial gate flap)
+    approach:
+    - その他
+    field: 形成外科
+    variant_note: 原典の対象と術式に限定。
+  source: Trøstrup H, Løvenwald JB, Hesselfeldt J. Total lower lip reconstruction by bilateral Fujimori technique—A case report.
+    Int J Surg Case Rep. 2019;58:96-99.
+  doi: 10.1016/j.ijscr.2019.04.014
+  pmid: '31035229'
+  pmcid: PMC6488680
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6488680/pdf/
+  license:
+    license: CC BY 4.0
+    statement: This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).
+    evidence_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6488680/pdf/
+    verified_at: '2026-12-31'
+    verified_by: Dot (independent original check)
+    third_party_material: present
+    third_party_note: 単一症例、本文は部分手順のみ。患者下顔面の臨床写真は肖像・同意の確認が済むまで取得・再配布しない。 図表・動画・臨床写真は個別権利・プライバシー確認まで再利用不可。
+    reuse_scope: text_only
+    link_check:
+      status: matched
+      observed_url: http://creativecommons.org/licenses/by/4.0/
+      checked_at: '2026-12-31'
+      checked_by: Dot independent review
+      note: 記事の表示文とリンク先または表示URIを確認。
+    license_url: https://creativecommons.org/licenses/by/4.0/
+  step_map:
+  - §1 Introduction
+  - §2 Case
+  - Figures 3–5
+  step_coverage:
+    positioning: false
+    access: false
+    exposure: false
+    main_steps: true
+    extraction_closure: false
+    pitfalls_bailout: false
+  step_completeness: partial
+  supplementary_media:
+    status: not_checked
+    note: 素材の個別権利・プライバシー確認前に取得・再配布しない。
+  corroboration_sources: []
+  derivatives: []
+  uncertainty: 単一症例、本文は部分手順のみ。患者下顔面の臨床写真は肖像・同意の確認が済むまで取得・再配布しない。 国内標準・独立専門家検証は未実施。
+  publication_info:
+    status: licence_verified
+    created: '2026-12-31'
+    registered_at: null
+    reviewed_by: Dot (independent original check)
+    reviewed_at: '2026-12-31'
+- record_type: procedure_source
+  id: PS-707
+  src_id: SRC-9692
+  procedure:
+    name_ja: 萎縮下顎における下顎埋伏第三大臼歯抜歯＋チタンミニプレート予防固定（Champy法）
+    name_en: Extraction of impacted third molar with preventive installation of titanium miniplate
+    approach:
+    - その他
+    field: 口腔外科
+    variant_note: 原典の対象と術式に限定。
+  source: 'Feniar JG, Kawano H, Camolesi GCV, Palmieri M, De Souza Sobral S, Duarte FL, Maringoli MJB, Bauer HC, Jorge WA,
+    Negreiros RM. Extraction of impacted third molar with preventive installation of titanium miniplate: Case report. Ann
+    Med Surg (Lond). 2020;49:33-36.'
+  doi: 10.1016/j.amsu.2019.11.014
+  pmid: '31871681'
+  pmcid: PMC6909083
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6909083/pdf/
+  license:
+    license: CC BY 4.0
+    statement: This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).
+    evidence_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6909083/pdf/
+    verified_at: '2026-12-31'
+    verified_by: Dot (independent original check)
+    third_party_material: present
+    third_party_note: 単一症例。体位未記載、麻酔の記載は体位と区別。記事の大文字BYリンクは公式CC BY4.0の小文字URIに到達。 図表・動画・臨床写真は個別権利・プライバシー確認まで再利用不可。
+    reuse_scope: text_only
+    link_check:
+      status: matched
+      observed_url: https://creativecommons.org/licenses/by/4.0/
+      checked_at: '2026-12-31'
+      checked_by: Dot independent review
+      note: 記事の表示文とリンク先または表示URIを確認。
+    license_url: https://creativecommons.org/licenses/by/4.0/
+  step_map:
+  - §2 Presentation of case
+  - Figure 3
+  step_coverage:
+    positioning: false
+    access: true
+    exposure: true
+    main_steps: true
+    extraction_closure: false
+    pitfalls_bailout: false
+  step_completeness: partial
+  supplementary_media:
+    status: not_checked
+    note: 素材の個別権利・プライバシー確認前に取得・再配布しない。
+  corroboration_sources: []
+  derivatives: []
+  uncertainty: 単一症例。体位未記載、麻酔の記載は体位と区別。記事の大文字BYリンクは公式CC BY4.0の小文字URIに到達。 国内標準・独立専門家検証は未実施。
+  publication_info:
+    status: licence_verified
+    created: '2026-12-31'
+    registered_at: null
+    reviewed_by: Dot (independent original check)
+    reviewed_at: '2026-12-31'
+- record_type: procedure_source
+  id: PS-708
+  src_id: SRC-9693
+  procedure:
+    name_ja: 経臍単孔式腹膜外アプローチ（TU-LESS）による骨盤・傍大動脈リンパ節郭清
+    name_en: Transumbilical laparoendoscopic single-site (TU-LESS) extraperitoneal approach for pelvic and para-aortic lymphadenectomy
+    approach:
+    - 腹腔鏡
+    field: 婦人科
+    variant_note: 原典の対象と術式に限定。
+  source: 'Peng S, Zheng Y, Yang F, Wang K, Chen S, Wang Y. The Transumbilical Laparoendoscopic Single-Site Extraperitoneal
+    Approach for Pelvic and Para-Aortic Lymphadenectomy: A Technique Note and Feasibility Study. Front Surg. 2022;9:863078.'
+  doi: 10.3389/fsurg.2022.863078
+  pmid: '35495753'
+  pmcid: PMC9053588
+  url: https://www.frontiersin.org/journals/surgery/articles/10.3389/fsurg.2022.863078/full
+  license:
+    license: CC BY 4.0
+    statement: This is an open-access article distributed under the terms of the Creative Commons Attribution License (CC
+      BY).
+    evidence_url: https://www.frontiersin.org/journals/surgery/articles/10.3389/fsurg.2022.863078/full
+    verified_at: '2026-12-31'
+    verified_by: Dot (independent original check)
+    third_party_material: present
+    third_party_note: 8例単施設無対照。標本回収記載はあるが閉創なし。Video1・Data Sheet1は個別確認まで利用しない。 図表・動画・臨床写真は個別権利・プライバシー確認まで再利用不可。
+    reuse_scope: text_only
+    link_check:
+      status: matched
+      observed_url: https://creativecommons.org/licenses/by/4.0/
+      checked_at: '2026-12-31'
+      checked_by: Dot independent review
+      note: 記事の表示文とリンク先または表示URIを確認。
+    license_url: https://creativecommons.org/licenses/by/4.0/
+  step_map:
+  - Methods > Surgical Technique
+  - Figures 3–7
+  - Supplementary Video 1
+  step_coverage:
+    positioning: true
+    access: true
+    exposure: true
+    main_steps: true
+    extraction_closure: false
+    pitfalls_bailout: false
+  step_completeness: step_by_step
+  supplementary_media:
+    status: not_checked
+    note: 素材の個別権利・プライバシー確認前に取得・再配布しない。
+  corroboration_sources: []
+  derivatives: []
+  uncertainty: 8例単施設無対照。標本回収記載はあるが閉創なし。Video1・Data Sheet1は個別確認まで利用しない。 国内標準・独立専門家検証は未実施。
+  publication_info:
+    status: licence_verified
+    created: '2026-12-31'
+    registered_at: null
+    reviewed_by: Dot (independent original check)
+    reviewed_at: '2026-12-31'

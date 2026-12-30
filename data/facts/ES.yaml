@@ -6108,3 +6108,109 @@
   - date: '2026-12-31'
     by: dot
     change: Muse作成のPROC-K-208を独立原典照合・重複確認後に修正。正式識別子検証および専門家監修前。
+- id: ES-098
+  domain: ES
+  subdomain: 食道癌・食道切除
+  assertion:
+    plain_statement_ja: 切除可能食道癌の2016年57研究（RCT1件のみ）の統合では、低侵襲食道切除群は開放手術群より肺合併症OR 0.53（95%CI 0.43–0.65）と少ない結果だった。
+    condition:
+      region: 国際
+      対象: 食道癌・食道切除
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9698
+    source: Yibulayin W et al. World J Surg Oncol. 2016.
+    doi: 10.1186/s12957-016-1062-7
+    pmid: '27927246'
+    pmcid: PMC5143462
+    url: https://doi.org/10.1186/s12957-016-1062-7
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: 'SRC-9708: Cancers. 2022;14:3177. DOI 10.3390/cancers14133177（CC BY4.0、ロボット支援対開胸比較の肺合併症を補強）。'
+  uncertainty: 観察研究が主体で選択・術式混在の影響があり、死亡率の優越性は確定しない。後続のロボット支援対開胸レビューは術式の一部に限定。 レビュー間の収載研究重複があり得るため独立再現とみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-505を独立原典照合・重複確認後に修正。正式識別子検証・専門家監修前。
+- id: ES-099
+  domain: ES
+  subdomain: 食道癌・食道切除
+  assertion:
+    plain_statement_ja: 食道癌のロボット支援低侵襲食道切除と従来型低侵襲食道切除の2024年35研究18187人の統合では、ロボット支援群は総郭清リンパ節数が平均2.18個多く、出血量71.78mL少なかった。2026年の術前化学放射線療法後に限定した別レビューでも総郭清数平均2.60個増、出血量26.44mL減と報告された。
+    condition:
+      region: 国際
+      対象: 食道癌・食道切除
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9699
+    source: Perry R et al. J Robot Surg. 2024;18:125.
+    doi: 10.1007/s11701-024-01880-3
+    pmid: '38492067'
+    pmcid: PMC10944433
+    url: https://doi.org/10.1007/s11701-024-01880-3
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: 'SRC-9709: Bertch A et al. Surg Endosc. 2026. DOI 10.1007/s00464-026-13466-1（CC BY4.0）。'
+  uncertainty: 観察研究主体。肺合併症・吻合部漏出の評価は研究間で一致せず、長期予後の優越性は確定しない。 レビュー間の収載研究重複があり得るため独立再現とみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-506を独立原典照合・重複確認後に修正。正式識別子検証・専門家監修前。
+- id: ES-100
+  domain: ES
+  subdomain: 食道癌・食道切除
+  assertion:
+    plain_statement_ja: 中下部食道癌・食道胃接合部癌のIvor Lewis法対McKeown法の8研究3291人の統合では、胸腔内吻合のIvor Lewis法で全グレードの吻合部漏RR 0.67（95%CI 0.55–0.82）、反回神経損傷RR
+      0.14（0.08–0.25）、在院期間も短い方向だった。グレード2以上の漏には統計学的有意差を認めなかった。
+    condition:
+      region: 国際
+      対象: 食道癌・食道切除
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9700
+    source: Xing H et al. Front Surg. 2022;9:950108.
+    doi: 10.3389/fsurg.2022.950108
+    pmid: '36386496'
+    pmcid: PMC9649905
+    url: https://doi.org/10.3389/fsurg.2022.950108
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: 'SRC-9710: Xiu R et al. Surg Endosc. 2026;40:1901–1912. DOI 10.1007/s00464-025-12424-7（CC BY4.0、単施設RCT）。'
+  uncertainty: 1RCT、7後ろ向き研究、全グレード漏の出版バイアスあり。原典抄録と表の在院期間の値に不一致。新RCTでは介入を要する漏も少ないとの報告があり全例への一般化不可。 レビュー間の収載研究重複があり得るため独立再現とみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-507を独立原典照合・重複確認後に修正。正式識別子検証・専門家監修前。

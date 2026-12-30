@@ -5303,3 +5303,74 @@
   - date: '2026-12-18'
     by: claude-code
     change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
+- id: GD-100
+  domain: GD
+  subdomain: 胃癌・胃切除
+  assertion:
+    plain_statement_ja: 胃癌に対する17RCT、5204人の2020年統合では腹腔鏡下胃切除群は開腹群より手術時間が平均58.8分長く、出血量54.93mL少なく、在院期間が1.37日短かった。全合併症RRは0.81（95%CI
+      0.71–0.93）だったが、進行胃癌に限定した2022年の別レビューでは全合併症に有意差を認めなかった。
+    condition:
+      region: 国際
+      対象: 胃癌・胃切除
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9696
+    source: Zeng F et al. World J Surg Oncol. 2020;18:20.
+    doi: 10.1186/s12957-020-1795-1
+    pmid: '31987046'
+    pmcid: PMC6986035
+    url: https://doi.org/10.1186/s12957-020-1795-1
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: 'SRC-9706: Jiang J et al. Front Oncol. 2022;12:844803. DOI 10.3389/fonc.2022.844803（CC BY4.0）。'
+  uncertainty: 腹腔鏡下の対象術式・患者を一律に扱えない。後発レビューと収載RCT重複の可能性あり。 レビュー間の収載研究重複があり得るため独立再現とみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-503を独立原典照合・重複確認後に修正。正式識別子検証・専門家監修前。
+- id: GD-101
+  domain: GD
+  subdomain: 胃癌・胃切除
+  assertion:
+    plain_statement_ja: 胃癌手術19後ろ向き研究7275人の2020年統合では、ロボット支援胃切除群は腹腔鏡下胃切除群より手術時間が平均32.96分長く、出血量28.66mL少なかった。全合併症・死亡・全生存・無再発生存には有意差を認めなかった。
+    condition:
+      region: 国際
+      対象: 胃癌・胃切除
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9697
+    source: Ma J et al. World J Surg Oncol. 2020;18:306.
+    doi: 10.1186/s12957-020-02080-7
+    pmid: '33234134'
+    pmcid: PMC7688002
+    url: https://doi.org/10.1186/s12957-020-02080-7
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: 'SRC-9707: Feng et al. Front Oncol. 2021;11:759509. DOI 10.3389/fonc.2021.759509（CC BY4.0）。'
+  uncertainty: 後ろ向き研究のため治療効果の同等性を証明しない。後発RCTにDFS改善の報告もあり外挿不可。 レビュー間の収載研究重複があり得るため独立再現とみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-504を独立原典照合・重複確認後に修正。正式識別子検証・専門家監修前。

@@ -6252,3 +6252,75 @@
   - date: '2026-12-31'
     by: dot
     change: Muse作成のPROC-K-210を独立原典照合・重複確認後に修正。正式識別子検証および専門家監修前。
+- id: IN-124
+  domain: IN
+  subdomain: 右側結腸癌・結腸切除
+  assertion:
+    plain_statement_ja: 右側結腸癌の結腸間膜全切除（CME）と従来型手術の非無作為17研究の統合では、CMEで郭清リンパ節が平均7.05個（95%CI 4.06–10.04）多く、手術時間が平均16.43分長かった。吻合部漏、重大合併症・再手術に明確な差は検出されず、開腹移行の点推定はRR
+      1.72（1.00–2.96）だった。
+    condition:
+      region: 国際
+      対象: 右側結腸癌・結腸切除
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9701
+    source: Anania G et al. Tech Coloproctol. 2021;25:1099–1113.
+    doi: 10.1007/s10151-021-02471-2
+    pmid: '34120270'
+    pmcid: PMC8419145
+    url: https://doi.org/10.1007/s10151-021-02471-2
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: 'SRC-9711: De Lange G et al. Tech Coloproctol. 2023;27:979–993. DOI 10.1007/s10151-023-02853-8（CC BY4.0、共著・収載研究の重複可能）。RELARC
+      DOI 10.1200/JCO.24.00393（参照のみ）。'
+  uncertainty: リンパ節収量のI²98%、非劣性は未証明。後発RELARC RCTで3年DFSの優越性は証明されていない。 レビュー間の収載研究重複があり得るため独立再現とみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-508を独立原典照合・重複確認後に修正。正式識別子検証・専門家監修前。
+- id: IN-125
+  domain: IN
+  subdomain: 右側結腸癌・結腸切除
+  assertion:
+    plain_statement_ja: CMEを伴う右半結腸切除の腹腔鏡対開腹の21研究5038人の統合では、郭清リンパ節個数は19研究3876人で平均差0.68（95%CI −0.41〜1.76）と有意差を認めなかった。腹腔鏡群の手術時間は長く、出血量が少ない傾向だった。3年局所再発は腹腔鏡群で少なかったが、5年では有意差を認めなかった。
+    condition:
+      region: 国際
+      対象: 右側結腸癌・結腸切除
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9702
+    source: Anania G et al. Int J Colorectal Dis. 2021.
+    doi: 10.1007/s00384-021-03891-0
+    pmid: '33644837'
+    pmcid: PMC8280018
+    url: https://doi.org/10.1007/s00384-021-03891-0
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: Lygre KB et al. BJS Open. 2023;7:zrad074. DOI 10.1093/bjsopen/zrad074（CC BY-NC4.0、参照のみ）。
+  uncertainty: 郭清数I²90%。観察研究中心で再発の因果効果や手術の同等性は断定不可。後発RCTは群間に中心血管郭清方法の違いあり。 レビュー間の収載研究重複があり得るため独立再現とみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-510を独立原典照合・重複確認後に修正。正式識別子検証・専門家監修前。

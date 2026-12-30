@@ -61350,3 +61350,428 @@
   - date: '2026-12-31'
     by: dot
     change: 第5陣の独立照合で追加確認した比較資料。
+- id: SRC-9686
+  legacy_id: null
+  title: 'Yodying H. Thulium laser-assisted laparoscopic management of intrahepatic stones in recurrent pyogenic cholangitis:
+    A case report and review of minimally invasive approaches. Int J Surg Case Rep. 2025;128:111005.'
+  citation: 'Yodying H. Thulium laser-assisted laparoscopic management of intrahepatic stones in recurrent pyogenic cholangitis:
+    A case report and review of minimally invasive approaches. Int J Surg Case Rep. 2025;128:111005.'
+  doi: 10.1016/j.ijscr.2025.111005
+  pmid: '39908930'
+  pmcid: PMC11847040
+  license_note: CC BY 4.0（原典：https://pmc.ncbi.nlm.nih.gov/articles/PMC11847040/pdf/）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式資料PS-701独立書誌・ライセンス確認。
+- id: SRC-9687
+  legacy_id: null
+  title: 'Yodying H. Laparoscopic restorative proctocolectomy with transanal total mesorectal excision for familial adenomatous
+    polyposis in a 13-year-old: Case report and review of minimally invasive approaches. Int J Surg Case Rep. 2025;134:111697.'
+  citation: 'Yodying H. Laparoscopic restorative proctocolectomy with transanal total mesorectal excision for familial adenomatous
+    polyposis in a 13-year-old: Case report and review of minimally invasive approaches. Int J Surg Case Rep. 2025;134:111697.'
+  doi: 10.1016/j.ijscr.2025.111697
+  pmid: '40706335'
+  pmcid: PMC12305596
+  license_note: CC BY 4.0（原典：https://pmc.ncbi.nlm.nih.gov/articles/PMC12305596/）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式資料PS-702独立書誌・ライセンス確認。
+- id: SRC-9688
+  legacy_id: null
+  title: 'Parvizi Mashhadi M, Shipman KE. Minimally invasive surgery for intragastric trichobezoar in pediatrics: A case report.
+    Int J Surg Case Rep. 2025;133:111649.'
+  citation: 'Parvizi Mashhadi M, Shipman KE. Minimally invasive surgery for intragastric trichobezoar in pediatrics: A case
+    report. Int J Surg Case Rep. 2025;133:111649.'
+  doi: 10.1016/j.ijscr.2025.111649
+  pmid: '40652870'
+  pmcid: PMC12275884
+  license_note: CC BY 4.0（原典：https://pmc.ncbi.nlm.nih.gov/articles/PMC12275884/）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式資料PS-703独立書誌・ライセンス確認。
+- id: SRC-9689
+  legacy_id: null
+  title: 'Granell J, Mendez-Benegassi I, Millas T, Garrido L, Gutierrez-Fonseca R. Transoral Robotic Surgery: Step-by-Step
+    Radical Tonsillectomy. Case Rep Otolaryngol. 2014;2014:497528.'
+  citation: 'Granell J, Mendez-Benegassi I, Millas T, Garrido L, Gutierrez-Fonseca R. Transoral Robotic Surgery: Step-by-Step
+    Radical Tonsillectomy. Case Rep Otolaryngol. 2014;2014:497528.'
+  doi: 10.1155/2014/497528
+  pmid: '24808963'
+  pmcid: PMC3997998
+  license_note: CC Attribution (version and restrictions unconfirmed)（原典：https://pmc.ncbi.nlm.nih.gov/articles/PMC3997998/pdf/）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: UNKNOWN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式資料PS-704独立書誌・ライセンス確認。
+- id: SRC-9690
+  legacy_id: null
+  title: 'Deviandri R, Harendra D, Putratama MH, Syahrianti UM, Farahdina R, Wiranata M. Evaluating a simple modified button
+    approach in acromio-clavicular joint injury: Case report. Int J Surg Case Rep. 2025;128:110946.'
+  citation: 'Deviandri R, Harendra D, Putratama MH, Syahrianti UM, Farahdina R, Wiranata M. Evaluating a simple modified button
+    approach in acromio-clavicular joint injury: Case report. Int J Surg Case Rep. 2025;128:110946.'
+  doi: 10.1016/j.ijscr.2025.110946
+  pmid: '39919491'
+  pmcid: PMC11848089
+  license_note: CC BY 4.0（原典：https://pmc.ncbi.nlm.nih.gov/articles/PMC11848089/pdf/）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式資料PS-705独立書誌・ライセンス確認。
+- id: SRC-9691
+  legacy_id: null
+  title: Trøstrup H, Løvenwald JB, Hesselfeldt J. Total lower lip reconstruction by bilateral Fujimori technique—A case report.
+    Int J Surg Case Rep. 2019;58:96-99.
+  citation: Trøstrup H, Løvenwald JB, Hesselfeldt J. Total lower lip reconstruction by bilateral Fujimori technique—A case
+    report. Int J Surg Case Rep. 2019;58:96-99.
+  doi: 10.1016/j.ijscr.2019.04.014
+  pmid: '31035229'
+  pmcid: PMC6488680
+  license_note: CC BY 4.0（原典：https://pmc.ncbi.nlm.nih.gov/articles/PMC6488680/pdf/）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式資料PS-706独立書誌・ライセンス確認。
+- id: SRC-9692
+  legacy_id: null
+  title: 'Feniar JG, Kawano H, Camolesi GCV, Palmieri M, De Souza Sobral S, Duarte FL, Maringoli MJB, Bauer HC, Jorge WA,
+    Negreiros RM. Extraction of impacted third molar with preventive installation of titanium miniplate: Case report. Ann
+    Med Surg (Lond). 2020;49:33-36.'
+  citation: 'Feniar JG, Kawano H, Camolesi GCV, Palmieri M, De Souza Sobral S, Duarte FL, Maringoli MJB, Bauer HC, Jorge WA,
+    Negreiros RM. Extraction of impacted third molar with preventive installation of titanium miniplate: Case report. Ann
+    Med Surg (Lond). 2020;49:33-36.'
+  doi: 10.1016/j.amsu.2019.11.014
+  pmid: '31871681'
+  pmcid: PMC6909083
+  license_note: CC BY 4.0（原典：https://pmc.ncbi.nlm.nih.gov/articles/PMC6909083/pdf/）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式資料PS-707独立書誌・ライセンス確認。
+- id: SRC-9693
+  legacy_id: null
+  title: 'Peng S, Zheng Y, Yang F, Wang K, Chen S, Wang Y. The Transumbilical Laparoendoscopic Single-Site Extraperitoneal
+    Approach for Pelvic and Para-Aortic Lymphadenectomy: A Technique Note and Feasibility Study. Front Surg. 2022;9:863078.'
+  citation: 'Peng S, Zheng Y, Yang F, Wang K, Chen S, Wang Y. The Transumbilical Laparoendoscopic Single-Site Extraperitoneal
+    Approach for Pelvic and Para-Aortic Lymphadenectomy: A Technique Note and Feasibility Study. Front Surg. 2022;9:863078.'
+  doi: 10.3389/fsurg.2022.863078
+  pmid: '35495753'
+  pmcid: PMC9053588
+  license_note: CC BY 4.0（原典：https://www.frontiersin.org/journals/surgery/articles/10.3389/fsurg.2022.863078/full）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式資料PS-708独立書誌・ライセンス確認。
+- id: SRC-9694
+  legacy_id: null
+  title: Park SJ et al. BMC Cancer. 2022;22:331.
+  citation: Park SJ et al. BMC Cancer. 2022;22:331.
+  doi: 10.1186/s12885-022-09429-z
+  pmid: '35346103'
+  pmcid: PMC8962597
+  license_note: CC BY 4.0（独立原典照合）。SOLUTION 試験プロトコル。実施結果ではないため技能原典主登録せず参照候補。
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: SOLUTION 試験プロトコル。実施結果ではないため技能原典主登録せず参照候補。
+- id: SRC-9695
+  legacy_id: null
+  title: Kamigaichi A et al. Int J Surg Case Rep. 2019;65:221–224.
+  citation: Kamigaichi A et al. Int J Surg Case Rep. 2019;65:221–224.
+  doi: 10.1016/j.ijscr.2019.10.066
+  pmid: '31733619'
+  pmcid: PMC6864132
+  license_note: CC BY 4.0（独立原典照合）。複数時点の治療戦略の単一症例。術式PSに分割・登録しない、戦略資料参照候補。
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 複数時点の治療戦略の単一症例。術式PSに分割・登録しない、戦略資料参照候補。
+- id: SRC-9696
+  legacy_id: null
+  title: Zeng F et al. World J Surg Oncol. 2020;18:20.
+  citation: Zeng F et al. World J Surg Oncol. 2020;18:20.
+  doi: 10.1186/s12957-020-1795-1
+  pmid: '31987046'
+  pmcid: PMC6986035
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-503の原典書誌。
+- id: SRC-9697
+  legacy_id: null
+  title: Ma J et al. World J Surg Oncol. 2020;18:306.
+  citation: Ma J et al. World J Surg Oncol. 2020;18:306.
+  doi: 10.1186/s12957-020-02080-7
+  pmid: '33234134'
+  pmcid: PMC7688002
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-504の原典書誌。
+- id: SRC-9698
+  legacy_id: null
+  title: Yibulayin W et al. World J Surg Oncol. 2016.
+  citation: Yibulayin W et al. World J Surg Oncol. 2016.
+  doi: 10.1186/s12957-016-1062-7
+  pmid: '27927246'
+  pmcid: PMC5143462
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-505の原典書誌。
+- id: SRC-9699
+  legacy_id: null
+  title: Perry R et al. J Robot Surg. 2024;18:125.
+  citation: Perry R et al. J Robot Surg. 2024;18:125.
+  doi: 10.1007/s11701-024-01880-3
+  pmid: '38492067'
+  pmcid: PMC10944433
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-506の原典書誌。
+- id: SRC-9700
+  legacy_id: null
+  title: Xing H et al. Front Surg. 2022;9:950108.
+  citation: Xing H et al. Front Surg. 2022;9:950108.
+  doi: 10.3389/fsurg.2022.950108
+  pmid: '36386496'
+  pmcid: PMC9649905
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-507の原典書誌。
+- id: SRC-9701
+  legacy_id: null
+  title: Anania G et al. Tech Coloproctol. 2021;25:1099–1113.
+  citation: Anania G et al. Tech Coloproctol. 2021;25:1099–1113.
+  doi: 10.1007/s10151-021-02471-2
+  pmid: '34120270'
+  pmcid: PMC8419145
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-508の原典書誌。
+- id: SRC-9702
+  legacy_id: null
+  title: Anania G et al. Int J Colorectal Dis. 2021.
+  citation: Anania G et al. Int J Colorectal Dis. 2021.
+  doi: 10.1007/s00384-021-03891-0
+  pmid: '33644837'
+  pmcid: PMC8280018
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-510の原典書誌。
+- id: SRC-9703
+  legacy_id: null
+  title: Lenfant L et al. J Robot Surg. 2023;17:2647–2662.
+  citation: Lenfant L et al. J Robot Surg. 2023;17:2647–2662.
+  doi: 10.1007/s11701-023-01724-6
+  pmid: '37856058'
+  pmcid: PMC10678826
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-511の原典書誌。
+- id: SRC-9704
+  legacy_id: null
+  title: Lee SH et al. BMC Womens Health. 2019;19:83.
+  citation: Lee SH et al. BMC Womens Health. 2019;19:83.
+  doi: 10.1186/s12905-019-0784-4
+  pmid: '31234852'
+  pmcid: PMC6591934
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-512の原典書誌。
+- id: SRC-9705
+  legacy_id: null
+  title: Housmans S et al. J Clin Med. 2020;9:3959.
+  citation: Housmans S et al. J Clin Med. 2020;9:3959.
+  doi: 10.3390/jcm9123959
+  pmid: '33297354'
+  pmcid: PMC7762322
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-513の原典書誌。
+- id: SRC-9706
+  legacy_id: null
+  title: Jiang J et al. Front Oncol. 2022;12:844803.
+  citation: Jiang J et al. Front Oncol. 2022;12:844803.
+  doi: 10.3389/fonc.2022.844803
+  pmid: '35449576'
+  pmcid: null
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 第6陣の独立照合で追加確認した比較資料。
+- id: SRC-9707
+  legacy_id: null
+  title: Feng et al. Front Oncol. 2021;11:759509.
+  citation: Feng et al. Front Oncol. 2021;11:759509.
+  doi: 10.3389/fonc.2021.759509
+  pmid: '35004278'
+  pmcid: PMC8739957
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 第6陣の独立照合で追加確認した比較資料。
+- id: SRC-9708
+  legacy_id: null
+  title: 'Robot-Assisted Minimally Invasive Esophagectomy versus Open Esophagectomy for Esophageal Cancer: A Systematic Review
+    and Meta-Analysis. Cancers. 2022;14:3177.'
+  citation: 'Robot-Assisted Minimally Invasive Esophagectomy versus Open Esophagectomy for Esophageal Cancer: A Systematic
+    Review and Meta-Analysis. Cancers. 2022;14:3177.'
+  doi: 10.3390/cancers14133177
+  pmid: '35804949'
+  pmcid: PMC9264782
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 第6陣の独立照合で追加確認した比較資料。
+- id: SRC-9709
+  legacy_id: null
+  title: Bertch A et al. Surg Endosc. 2026.
+  citation: Bertch A et al. Surg Endosc. 2026.
+  doi: 10.1007/s00464-026-13466-1
+  pmid: '42995276'
+  pmcid: null
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 第6陣の独立照合で追加確認した比較資料。
+- id: SRC-9710
+  legacy_id: null
+  title: Xiu R et al. Surg Endosc. 2026;40:1901–1912.
+  citation: Xiu R et al. Surg Endosc. 2026;40:1901–1912.
+  doi: 10.1007/s00464-025-12424-7
+  pmid: '41345532'
+  pmcid: PMC12971774
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 第6陣の独立照合で追加確認した比較資料。
+- id: SRC-9711
+  legacy_id: null
+  title: De Lange G et al. Tech Coloproctol. 2023;27:979–993.
+  citation: De Lange G et al. Tech Coloproctol. 2023;27:979–993.
+  doi: 10.1007/s10151-023-02853-8
+  pmid: '37632643'
+  pmcid: PMC10562294
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 第6陣の独立照合で追加確認した比較資料。
+- id: SRC-9712
+  legacy_id: null
+  title: Marchand GJ et al. AJOG Glob Rep. 2024;4:100320.
+  citation: Marchand GJ et al. AJOG Glob Rep. 2024;4:100320.
+  doi: 10.1016/j.xagr.2024.100320
+  pmid: '38440153'
+  pmcid: PMC10910317
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 第6陣の独立照合で追加確認した比較資料。
