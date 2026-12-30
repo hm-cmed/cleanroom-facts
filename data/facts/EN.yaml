@@ -1854,3 +1854,111 @@
   - date: '2026-12-18'
     by: claude-code
     change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
+- id: EN-041
+  domain: EN
+  subdomain: 副腎摘除術
+  assertion:
+    plain_statement_ja: 腹腔鏡下副腎摘除の後方後腹膜法対側方経腹法の9研究800人（3RCT、2前向き、4後ろ向き）の統合では後腹膜群の手術時間平均差−22.5分、出血−15.17mL、術後疼痛−0.56点、在院期間−1.15日と報告され、開腹移行と合併症に有意差はなかった。8RCTの別ネットワークメタ解析では出血量の差は明瞭ではなかった。
+    condition:
+      region: 国際
+      対象: 副腎摘除術
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9720
+    source: Meng C et al. Front Oncol. 2021;11:667985.
+    doi: 10.3389/fonc.2021.667985
+    pmid: '34041031'
+    pmcid: PMC8142855
+    url: https://doi.org/10.3389/fonc.2021.667985
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: 'SRC-9727: Davey MG et al. Langenbecks Arch Surg. 2023;408:180. DOI 10.1007/s00423-023-02911-7（CC BY4.0）。'
+  uncertainty: 手術対象、施設の経験、研究間の異質性・原研究重複があり、安全性の同等性や腫瘍径による一律の適応制限は断定しない。 収載研究の重複可能性があり、レビュー間の比較を独立再現とはみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-611を独立原典照合・重複確認後に修正。正式識別子検証・専門家監修前。
+- id: EN-042
+  domain: EN
+  subdomain: 褐色細胞腫・副腎摘除術
+  assertion:
+    plain_statement_ja: 褐色細胞腫の後腹膜対経腹的腹腔鏡下副腎摘除の4後ろ向き研究の統合では、後腹膜群で手術時間・出血量・在院期間が少ない結果だった。合併症、術中血行動態危機、開腹移行に有意差は示されなかったが、新しい6研究597例のレビューでは後腹膜群で血行動態不安定が多いとの報告もある（OR
+      1.54、95%CI 1.03–2.29）。
+    condition:
+      region: 国際
+      対象: 褐色細胞腫・副腎摘除術
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9721
+    source: Jiang YL et al. BMC Surg. 2020;20:12.
+    doi: 10.1186/s12893-020-0676-4
+    pmid: '31931809'
+    pmcid: PMC6958587
+    url: https://doi.org/10.1186/s12893-020-0676-4
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: Zhang M et al. Videosurgery Miniinv. 2023;18:11–19. DOI 10.5114/wiitm.2022.120419（ライセンス未確定・照合のみ）。
+  uncertainty: 少数の後ろ向き研究で腫瘍径・BMIなどによる患者選択交絡があるため安全性の同等性や優越性は確立していない。 収載研究の重複可能性があり、レビュー間の比較を独立再現とはみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-612を独立原典照合・重複確認後に修正。正式識別子検証・専門家監修前。
+- id: EN-043
+  domain: EN
+  subdomain: 副腎摘除術
+  assertion:
+    plain_statement_ja: 副腎腫瘍のロボット支援と腹腔鏡下副腎摘除の28研究4140人の統合では、ロボット群で出血量・開腹移行・初回排ガス・在院期間が少ない方向で、入院総費用は平均4101.32米ドル高かった（95%CI
+      3894.85–4307.79）。輸血、30日死亡、合併症、再入院、断端陽性、手術時間に有意差はなかった。
+    condition:
+      region: 国際
+      対象: 副腎摘除術
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9722
+    source: 'Esposito G, Mullineris B, Colli G, Curia S, Piccoli M. Robotic Versus Laparoscopic Adrenalectomy for Adrenal
+      Tumors: An Up-to-Date Meta-Analysis on Perioperative Outcomes. Cancers. 2025;17:150.'
+    doi: 10.3390/cancers17010150
+    pmid: '39796777'
+    pmcid: PMC11719468
+    url: https://doi.org/10.3390/cancers17010150
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: 'SRC-9728: Agrusa A et al. Oncotarget. 2017;8:102392–102400. DOI 10.18632/oncotarget.22059（CC BY3.0、早期研究の方向性のみ補強）。'
+  uncertainty: 群間背景、術式、施設、時期の差がある。費用は研究対象の医療制度に依存し、日本に外挿できない。長期腫瘍学的成績の差は未確立。 収載研究の重複可能性があり、レビュー間の比較を独立再現とはみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-613を独立原典照合・重複確認後に修正。正式識別子検証・専門家監修前。

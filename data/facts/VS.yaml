@@ -2268,3 +2268,113 @@
   - date: '2026-12-31'
     by: dot
     change: Muse作成のPROC-K-309を独立原典照合・修正。正式識別子検証及び専門家監修前。
+- id: VS-054
+  domain: VS
+  subdomain: 下肢静脈瘤
+  assertion:
+    plain_statement_ja: 大伏在静脈不全の13研究（7RCT、5前向きコホート、1対側肢比較）のレビューでは、血管内レーザー焼灼とストリッピングの閉塞率に明確な差を認めなかった（OR 1.37、95%CI 0.24–7.81、I²62%）。高周波焼灼でも高い閉塞率が報告され、各治療で症状や生活の質が改善した。
+    condition:
+      region: 国際
+      対象: 下肢静脈瘤
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9719
+    source: 'Lim EQ, Lim AJK, Twomey A. Clinical effectiveness and patient-reported outcomes of endovenous ablation and surgical
+      stripping in varicose vein management: a systematic review. BMC Surg. 2026;26:41.'
+    doi: 10.1186/s12893-025-03269-x
+    pmid: '41390389'
+    pmcid: PMC12817718
+    url: https://doi.org/10.1186/s12893-025-03269-x
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: Sayarer C et al. Sci Rep. 2026;16:11424. DOI 10.1038/s41598-026-42413-2（CC BY-NC-ND4.0、結果照合のみ）。
+  uncertainty: 原典抄録と本文の手術閉塞率が不一致のため絶対値を削除。通常のランダム効果メタ解析でありネットワークメタ解析ではない。同等性・優越性は証明していない。 収載研究の重複可能性があり、レビュー間の比較を独立再現とはみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-608を独立原典照合・重複確認後に修正。正式識別子検証・専門家監修前。
+- id: VS-055
+  domain: VS
+  subdomain: 下肢静脈瘤
+  assertion:
+    plain_statement_ja: 大伏在静脈不全の非熱性血管内治療（機械化学的焼灼、シアノアクリレート閉鎖）では、熱焼灼に比べ早期疼痛が軽い傾向がレビューで報告されている一方、閉塞率と長期耐久性の確実な比較にはデータが不足している。
+    condition:
+      region: 国際
+      対象: 下肢静脈瘤
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9719
+    source: 'Lim EQ, Lim AJK, Twomey A. Clinical effectiveness and patient-reported outcomes of endovenous ablation and surgical
+      stripping in varicose vein management: a systematic review. BMC Surg. 2026;26:41.'
+    doi: 10.1186/s12893-025-03269-x
+    pmid: '41390389'
+    pmcid: PMC12817718
+    url: https://doi.org/10.1186/s12893-025-03269-x
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: null
+  uncertainty: 原典で疼痛数値の術式割当と有害事象の表記に疑義があり数値は削除した。非熱性治療を一括して優越・安全と評価しない。 収載研究の重複可能性があり、レビュー間の比較を独立再現とはみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-609を独立原典照合・重複確認後に修正。正式識別子検証・専門家監修前。
+- id: VS-056
+  domain: VS
+  subdomain: 下肢静脈瘤
+  assertion:
+    plain_statement_ja: 2017年の単一RCT（500人580肢）で5年臨床的再発のKaplan–Meier推定値は血管内レーザー焼灼38.6%、高周波焼灼18.7%、ストリッピング34.6%と報告された。一方、2026年レビュー全体の熱焼灼対手術の再発OR
+      0.85（95%CI 0.29–2.46）には明瞭な差を認めなかった。
+    condition:
+      region: 国際
+      対象: 下肢静脈瘤
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9719
+    source: 'Lim EQ, Lim AJK, Twomey A. Clinical effectiveness and patient-reported outcomes of endovenous ablation and surgical
+      stripping in varicose vein management: a systematic review. BMC Surg. 2026;26:41.'
+    doi: 10.1186/s12893-025-03269-x
+    pmid: '41390389'
+    pmcid: PMC12817718
+    url: https://doi.org/10.1186/s12893-025-03269-x
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: Lawaetz et al. DOI 10.23736/S0392-9590.17.03827-5（RESTRICTED、単一RCT原典照合のみ）；Sayarer C et al. DOI 10.1038/s41598-026-42413-2（CC
+      BY-NC-ND4.0、参照のみ）。
+  uncertainty: 5年再発率は13研究の統合推定値ではない。フォーム硬化療法の解剖学的再開通や治療失敗を臨床的再発と区別し、長期耐久性の優越は断定しない。 収載研究の重複可能性があり、レビュー間の比較を独立再現とはみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-610を独立原典照合・重複確認後に修正。正式識別子検証・専門家監修前。

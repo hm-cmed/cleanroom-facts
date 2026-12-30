@@ -6324,3 +6324,146 @@
   - date: '2026-12-31'
     by: dot
     change: Muse作成のPROC-K-510を独立原典照合・重複確認後に修正。正式識別子検証・専門家監修前。
+- id: IN-126
+  domain: IN
+  subdomain: 痔核手術
+  assertion:
+    plain_statement_ja: II–IV度痔核を対象とした追跡12か月以上の17RCT（2072人）の統合では、ステープル痔核固定術の脱出再発は従来の痔核切除より多かった（RR 3.28、95%CI 1.49–7.25）。全再発はRR
+      1.56（1.00–2.44）だったが、逐次解析における必要情報量には達しなかった。
+    condition:
+      region: 国際
+      対象: 痔核手術
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9715
+    source: Lauricella S et al. Int J Colorectal Dis. 2026;41:34.
+    doi: 10.1007/s00384-026-05080-3
+    pmid: '41535511'
+    pmcid: PMC12808294
+    url: https://doi.org/10.1007/s00384-026-05080-3
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: 'SRC-9725: Watson AJM et al. Lancet. 2016;388:2375–2385. DOI 10.1016/S0140-6736(16)31803-7（大学保管版CC BY4.0、eTHoS
+      RCTは統合に含まれる）。'
+  uncertainty: 全再発の推定値は境界で証拠十分とはいえず、全安全性や優越性を断定しない。 収載研究の重複可能性があり、レビュー間の比較を独立再現とはみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-604を独立原典照合・重複確認後に修正。正式識別子検証・専門家監修前。
+- id: IN-127
+  domain: IN
+  subdomain: 痔核手術
+  assertion:
+    plain_statement_ja: 主にII–III度の症候性痔核についてレーザー痔核形成術とMilligan–Morgan痔核切除を比較した12研究1824人の統合では、レーザー群で術後早期の疼痛や回復期間が少ない方向の報告がみられた。
+    condition:
+      region: 国際
+      対象: 痔核手術
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9716
+    source: Tan VZZ et al. Int J Colorectal Dis. 2022;37:1759–1771.
+    doi: 10.1007/s00384-022-04225-4
+    pmid: '35906356'
+    pmcid: PMC9388431
+    url: https://doi.org/10.1007/s00384-022-04225-4
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: 'SRC-9726: LHP Recommendation Development Group. Tech Coloproctol. 2025;29:2. DOI 10.1007/s10151-024-03022-1（CC
+      BY4.0、機器メーカーCOIに留意、補助的）。'
+  uncertainty: 追跡が短く異質性があるため長期再発や合併症の同等性・優越性を断定できない。国内の機器・術式適応は未確認。 収載研究の重複可能性があり、レビュー間の比較を独立再現とはみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-605を独立原典照合・重複確認後に修正。正式識別子検証・専門家監修前。
+- id: IN-128
+  domain: IN
+  subdomain: 痔瘻手術
+  assertion:
+    plain_statement_ja: 単純・複雑痔瘻の治療14種類を扱う52RCTの2023年ネットワークメタ解析では、短期・長期の治癒成績に治療間の明確な差が示されず、括約筋間痔瘻管結紮術（LIFT）は便失禁が少ない方向のランキングだった。
+    condition:
+      region: 国際
+      対象: 痔瘻手術
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9717
+    source: Bhat S et al. Tech Coloproctol. 2023;27:827–845.
+    doi: 10.1007/s10151-023-02845-8
+    pmid: '37460830'
+    pmcid: PMC10485107
+    url: https://doi.org/10.1007/s10151-023-02845-8
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: Stellingwerf ME et al. DOI 10.1002/bjs5.50129、訂正10.1002/bjs5.50249（表示文とリンクの不一致、照合のみ）。
+  uncertainty: ランキングは発生率そのものではない。複雑痔瘻のLIFTと前進皮弁の旧レビューは出版社移管版の非商用表示とCC BYリンクに矛盾があり、Fig2a訂正も存在するため主出典から除外。CC BY4.0確認済みのRCTネットワークを主出典へ変更した。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-606を独立原典照合・重複確認後に修正。正式識別子検証・専門家監修前。
+- id: IN-129
+  domain: IN
+  subdomain: 痔瘻手術
+  assertion:
+    plain_statement_ja: 痔瘻の括約筋温存術式を比較した49報の2025年レビューではレーザー痔瘻閉鎖（FiLaC）の失敗（残存・再発）は43.9%と報告された。2026年の16研究統合では治癒率が単純痔瘻60.8%、複雑痔瘻54.6%で、群間に有意差は示されなかった。
+    condition:
+      region: 国際
+      対象: 痔瘻手術
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9718
+    source: Fuschillo G et al. Tech Coloproctol. 2025;29:116.
+    doi: 10.1007/s10151-025-03152-0
+    pmid: '40392371'
+    pmcid: PMC12092498
+    url: https://doi.org/10.1007/s10151-025-03152-0
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: 'SRC-9729: Xu X et al. Lasers Med Sci. 2026;41:209. DOI 10.1007/s10103-026-05012-1（CC BY4.0）。'
+  uncertainty: 原典の総患者数表記に不一致があるため人数を除外。単群集計の横比較では術式の優越・失禁リスクゼロを断定できない。 収載研究の重複可能性があり、レビュー間の比較を独立再現とはみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-607を独立原典照合・重複確認後に修正。正式識別子検証・専門家監修前。

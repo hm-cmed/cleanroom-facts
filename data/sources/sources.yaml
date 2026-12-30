@@ -61775,3 +61775,262 @@
   - date: '2026-12-31'
     by: dot
     change: 第6陣の独立照合で追加確認した比較資料。
+- id: SRC-9713
+  legacy_id: null
+  title: Fulginiti D et al. Cureus. 2025;17:e88612.
+  citation: Fulginiti D et al. Cureus. 2025;17:e88612.
+  doi: 10.7759/cureus.88612
+  pmid: '40861743'
+  pmcid: PMC12373415
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-601の原典書誌。
+- id: SRC-9714
+  legacy_id: null
+  title: Li C et al. Front Oncol. 2024;13:1320867.
+  citation: Li C et al. Front Oncol. 2024;13:1320867.
+  doi: 10.3389/fonc.2023.1320867
+  pmid: '38260843'
+  pmcid: PMC10800700
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-602の原典書誌。
+- id: SRC-9715
+  legacy_id: null
+  title: Lauricella S et al. Int J Colorectal Dis. 2026;41:34.
+  citation: Lauricella S et al. Int J Colorectal Dis. 2026;41:34.
+  doi: 10.1007/s00384-026-05080-3
+  pmid: '41535511'
+  pmcid: PMC12808294
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-604の原典書誌。
+- id: SRC-9716
+  legacy_id: null
+  title: Tan VZZ et al. Int J Colorectal Dis. 2022;37:1759–1771.
+  citation: Tan VZZ et al. Int J Colorectal Dis. 2022;37:1759–1771.
+  doi: 10.1007/s00384-022-04225-4
+  pmid: '35906356'
+  pmcid: PMC9388431
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-605の原典書誌。
+- id: SRC-9717
+  legacy_id: null
+  title: Bhat S et al. Tech Coloproctol. 2023;27:827–845.
+  citation: Bhat S et al. Tech Coloproctol. 2023;27:827–845.
+  doi: 10.1007/s10151-023-02845-8
+  pmid: '37460830'
+  pmcid: PMC10485107
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-606の原典書誌。
+- id: SRC-9718
+  legacy_id: null
+  title: Fuschillo G et al. Tech Coloproctol. 2025;29:116.
+  citation: Fuschillo G et al. Tech Coloproctol. 2025;29:116.
+  doi: 10.1007/s10151-025-03152-0
+  pmid: '40392371'
+  pmcid: PMC12092498
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-607の原典書誌。
+- id: SRC-9719
+  legacy_id: null
+  title: 'Lim EQ, Lim AJK, Twomey A. Clinical effectiveness and patient-reported outcomes of endovenous ablation and surgical
+    stripping in varicose vein management: a systematic review. BMC Surg. 2026;26:41.'
+  citation: 'Lim EQ, Lim AJK, Twomey A. Clinical effectiveness and patient-reported outcomes of endovenous ablation and surgical
+    stripping in varicose vein management: a systematic review. BMC Surg. 2026;26:41.'
+  doi: 10.1186/s12893-025-03269-x
+  pmid: '41390389'
+  pmcid: PMC12817718
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-608の原典書誌。
+- id: SRC-9720
+  legacy_id: null
+  title: Meng C et al. Front Oncol. 2021;11:667985.
+  citation: Meng C et al. Front Oncol. 2021;11:667985.
+  doi: 10.3389/fonc.2021.667985
+  pmid: '34041031'
+  pmcid: PMC8142855
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-611の原典書誌。
+- id: SRC-9721
+  legacy_id: null
+  title: Jiang YL et al. BMC Surg. 2020;20:12.
+  citation: Jiang YL et al. BMC Surg. 2020;20:12.
+  doi: 10.1186/s12893-020-0676-4
+  pmid: '31931809'
+  pmcid: PMC6958587
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-612の原典書誌。
+- id: SRC-9722
+  legacy_id: null
+  title: 'Esposito G, Mullineris B, Colli G, Curia S, Piccoli M. Robotic Versus Laparoscopic Adrenalectomy for Adrenal Tumors:
+    An Up-to-Date Meta-Analysis on Perioperative Outcomes. Cancers. 2025;17:150.'
+  citation: 'Esposito G, Mullineris B, Colli G, Curia S, Piccoli M. Robotic Versus Laparoscopic Adrenalectomy for Adrenal
+    Tumors: An Up-to-Date Meta-Analysis on Perioperative Outcomes. Cancers. 2025;17:150.'
+  doi: 10.3390/cancers17010150
+  pmid: '39796777'
+  pmcid: PMC11719468
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-613の原典書誌。
+- id: SRC-9723
+  legacy_id: null
+  title: Ke S et al. Front Oncol. 2022;12:1032063.
+  citation: Ke S et al. Front Oncol. 2022;12:1032063.
+  doi: 10.3389/fonc.2022.1032063
+  pmid: '36686746'
+  pmcid: PMC9846313
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 第7陣の独立照合で追加確認した比較資料。
+- id: SRC-9724
+  legacy_id: null
+  title: Fan YJ et al. BMC Surg. 2023;23:209.
+  citation: Fan YJ et al. BMC Surg. 2023;23:209.
+  doi: 10.1186/s12893-023-02101-8
+  pmid: '37495945'
+  pmcid: PMC10369839
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 第7陣の独立照合で追加確認した比較資料。
+- id: SRC-9725
+  legacy_id: null
+  title: Watson AJM et al. Lancet. 2016;388:2375–2385.
+  citation: Watson AJM et al. Lancet. 2016;388:2375–2385.
+  doi: 10.1016/S0140-6736(16)31803-7
+  pmid: '27726951'
+  pmcid: null
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 第7陣の独立照合で追加確認した比較資料。
+- id: SRC-9726
+  legacy_id: null
+  title: LHP Recommendation Development Group. Tech Coloproctol. 2025;29:2.
+  citation: LHP Recommendation Development Group. Tech Coloproctol. 2025;29:2.
+  doi: 10.1007/s10151-024-03022-1
+  pmid: '39579281'
+  pmcid: null
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 第7陣の独立照合で追加確認した比較資料。
+- id: SRC-9727
+  legacy_id: null
+  title: Davey MG et al. Langenbecks Arch Surg. 2023;408:180.
+  citation: Davey MG et al. Langenbecks Arch Surg. 2023;408:180.
+  doi: 10.1007/s00423-023-02911-7
+  pmid: '37145303'
+  pmcid: PMC10163131
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 第7陣の独立照合で追加確認した比較資料。
+- id: SRC-9728
+  legacy_id: null
+  title: Agrusa A et al. Oncotarget. 2017;8:102392–102400.
+  citation: Agrusa A et al. Oncotarget. 2017;8:102392–102400.
+  doi: 10.18632/oncotarget.22059
+  pmid: '29254254'
+  pmcid: PMC5731964
+  license_note: CC BY 3.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 第7陣の独立照合で追加確認した比較資料。
+- id: SRC-9729
+  legacy_id: null
+  title: Xu X et al. Lasers Med Sci. 2026;41:209.
+  citation: Xu X et al. Lasers Med Sci. 2026;41:209.
+  doi: 10.1007/s10103-026-05012-1
+  pmid: '42678555'
+  pmcid: PMC13534216
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 第7陣の独立照合で追加確認した比較資料。
