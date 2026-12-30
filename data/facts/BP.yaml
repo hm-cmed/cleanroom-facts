@@ -3590,3 +3590,73 @@
   - date: '2026-12-30'
     by: dot
     change: Muse作成のPROC-K-006 を原典独立照合・重複確認後に修正して登録。正式検証スクリプトによる識別子照合と専門家監修の昇格は未実施。
+- id: BP-081
+  domain: BP
+  subdomain: 膵頭十二指腸切除術
+  assertion:
+    plain_statement_ja: 膵・傍十二指腸腫瘍に対する膵頭十二指腸切除の39研究を統合した2023年解析では腹腔鏡群は開腹群より手術時間が平均85.59分長く、出血量が173.84 mL少なかった。死亡・重篤合併症・膵瘻では有意差がなかった。
+    condition:
+      region: 国際
+      対象: 膵頭十二指腸切除術
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9654
+    source: Yan Y et al. Front Oncol. 2023;12:1093395.
+    doi: 10.3389/fonc.2022.1093395
+    pmid: '36761416'
+    pmcid: PMC9905842
+    url: https://doi.org/10.3389/fonc.2022.1093395
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: null
+  uncertainty: 35研究は非無作為化。RCTの別レビュー（PMID36687221）では在院日数や合併症に差なし。対象・研究重複に留意。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-302を独立原典照合・修正。正式識別子検証及び専門家監修前。
+- id: BP-082
+  domain: BP
+  subdomain: 膵頭十二指腸切除術
+  assertion:
+    plain_statement_ja: 膵・傍十二指腸腫瘍に対するロボット支援膵頭十二指腸切除と腹腔鏡下切除を比較した2024年の17研究の統合では、ロボット群で開腹移行RR 0.29、輸血RR 0.61、在院日数平均0.72日短縮、90日死亡・重大合併症・膵瘻・R0切除は有意差なしと報告された。
+    condition:
+      region: 国際
+      対象: 膵頭十二指腸切除術
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9655
+    source: Tang et al. Front Oncol. 2024;14:1486504.
+    doi: 10.3389/fonc.2024.1486504
+    pmid: '39629002'
+    pmcid: PMC11611710
+    url: https://doi.org/10.3389/fonc.2024.1486504
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: null
+  uncertainty: 観察研究主体。原典内の患者数が不一致のため記載しない。2025年のレビューも同方向だが収載研究重複の可能性がある。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-303を独立原典照合・修正。正式識別子検証及び専門家監修前。

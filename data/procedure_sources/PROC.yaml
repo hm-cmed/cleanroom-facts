@@ -24,6 +24,12 @@
     third_party_material: present
     third_party_note: 記事の権利表示は別途credit lineのある素材を除外する。図表・付随素材は個別確認まで使用しない。
     reuse_scope: text_only
+    link_check:
+      status: matched
+      observed_url: http://creativecommons.org/licenses/by/4.0/
+      checked_at: '2026-12-30'
+      checked_by: Dot + Muse recheck
+      note: 原典表示文またはアンカーの実URIを確認。
   step_map:
   - Methods > Surgical technique, numbered item 1
   - Methods > Surgical technique, numbered item 2
@@ -79,6 +85,12 @@
     third_party_material: present
     third_party_note: 記事本文の表示とリンク先CC BY-NC 4.0が不一致。謝辞に図の作者の記載あり。画像の転用は行わない。
     reuse_scope: not_authorized
+    link_check:
+      status: conflict
+      observed_url: https://creativecommons.org/licenses/by-nc/4.0/
+      checked_at: '2026-12-30'
+      checked_by: Dot + Muse recheck
+      note: 表示文とSciELOリンク先の不一致。
   step_map:
   - METHOD > Preoperative period
   - METHOD > Operative period (7 subheadings)
@@ -100,11 +112,12 @@
   derivatives: []
   uncertainty: 本文は手順を確認済みだがSciELO記事単位のリンクがNC。Crossref license欄なし。権利者による確認まで主出典不可。単一術者による変法、標準手順との同等性未確認。
   publication_info:
-    status: candidate
+    status: suspended
     created: '2026-12-30'
     registered_at: null
     reviewed_by: Dot (independent original check)
     reviewed_at: '2026-12-30'
+    suspension_reason: 原典表示文とSciELOリンク先CC BY-NC4.0が不一致。以前のcandidateを利用禁止の明確化のためsuspendedへ。正式利用の実績なし。
 - record_type: procedure_source
   id: PS-003
   src_id: SRC-9602
@@ -130,6 +143,12 @@
     third_party_material: not_checked
     third_party_note: 供給された記録の表示文に版記載なし。独立のCrossref license欄なし、記事単位の明確なライセンスリンクを確証できず、図も未照合。
     reuse_scope: not_authorized
+    link_check:
+      status: no_link_found
+      observed_url: null
+      checked_at: '2026-12-30'
+      checked_by: Dot + Muse recheck
+      note: 版番号も特定できず保留。
   step_map:
   - Patient selection
   - Preoperative preparation
@@ -182,6 +201,12 @@
     third_party_material: none_noted
     third_party_note: 本文PDF冒頭の版明記あり。図の素材単位の権利と個人情報は別途確認。
     reuse_scope: text_only
+    link_check:
+      status: no_link_found
+      observed_url: null
+      checked_at: '2026-12-30'
+      checked_by: Dot + Muse recheck
+      note: 表示文または原典PDFに版が明示。license_url は正規CCリンクであり、記事中の実アンカーではない。
   step_map:
   - Materials and methods > Surgical technique
   - Conventional approach
@@ -232,6 +257,12 @@
     third_party_material: none_noted
     third_party_note: 本文PDF冒頭で版を確認。掲載画像・患者関連素材は別途確認。
     reuse_scope: text_only
+    link_check:
+      status: no_link_found
+      observed_url: null
+      checked_at: '2026-12-30'
+      checked_by: Dot + Muse recheck
+      note: 表示文または原典PDFに版が明示。license_url は正規CCリンクであり、記事中の実アンカーではない。
   step_map:
   - Materials and methods > Operative technique, six assessment categories
   - Results > Table 2
@@ -282,6 +313,12 @@
     third_party_material: none_noted
     third_party_note: 記事の本文ライセンスを確認、図・表・付随動画の権利は素材単位の確認まで対象外。
     reuse_scope: text_only
+    link_check:
+      status: no_link_found
+      observed_url: null
+      checked_at: '2026-12-30'
+      checked_by: Dot + Muse recheck
+      note: 表示文または原典PDFに版が明示。license_url は正規CCリンクであり、記事中の実アンカーではない。
   step_map:
   - Surgical procedure > A) SILACIG
   - Surgical procedure > B) CMLA
@@ -333,6 +370,12 @@
     third_party_material: none_noted
     third_party_note: 記事の本文ライセンスを確認、図・表・付随動画の権利は素材単位の確認まで対象外。
     reuse_scope: text_only
+    link_check:
+      status: no_link_found
+      observed_url: null
+      checked_at: '2026-12-30'
+      checked_by: Dot + Muse recheck
+      note: 表示文または原典PDFに版が明示。license_url は正規CCリンクであり、記事中の実アンカーではない。
   step_map:
   - Materials and methods, laparoscopic technique paragraph (PDF p.2)
   step_coverage:
@@ -380,6 +423,12 @@
     third_party_material: none_noted
     third_party_note: 記事の本文ライセンスを確認、図・表・付随動画の権利は素材単位の確認まで対象外。
     reuse_scope: text_only
+    link_check:
+      status: no_link_found
+      observed_url: null
+      checked_at: '2026-12-30'
+      checked_by: Dot + Muse recheck
+      note: 表示文または原典PDFに版が明示。license_url は正規CCリンクであり、記事中の実アンカーではない。
   step_map:
   - Operative procedure (PDF pp.2–3)
   - Figures 1–2
@@ -428,6 +477,12 @@
     third_party_material: none_noted
     third_party_note: 記事の本文ライセンスを確認、図・表・付随動画の権利は素材単位の確認まで対象外。
     reuse_scope: text_only
+    link_check:
+      status: matched
+      observed_url: https://creativecommons.org/licenses/by/4.0/
+      checked_at: '2026-12-30'
+      checked_by: Dot + Muse recheck
+      note: 原典表示文またはアンカーの実URIを確認。
   step_map:
   - 2.2 Description of technique
   - 2.2.1 TULAA
@@ -477,6 +532,12 @@
     third_party_material: none_noted
     third_party_note: 記事の本文ライセンスを確認、図・表・付随動画の権利は素材単位の確認まで対象外。
     reuse_scope: text_only
+    link_check:
+      status: matched
+      observed_url: http://creativecommons.org/licenses/by/4.0/
+      checked_at: '2026-12-30'
+      checked_by: Dot + Muse recheck
+      note: 原典表示文またはアンカーの実URIを確認。
   step_map:
   - Table 3 (PDF p.3)
   step_coverage:
@@ -497,3 +558,1256 @@
     registered_at: null
     reviewed_by: Dot (independent original check)
     reviewed_at: '2026-12-30'
+- record_type: procedure_source
+  id: PS-101
+  src_id: SRC-9617
+  procedure:
+    name_ja: 内視鏡下甲状腺葉切除術（側方アプローチ）
+    name_en: Lateral route endoscopic thyroidectomy with gas insufflation
+    approach:
+    - 内視鏡
+    field: 内分泌外科
+    variant_note: 選択された症例の葉切除
+  source: 'Elzahaby IA, Hamdy M, Abdallah A. Lateral Route Endoscopic Thyroidectomy with gas Insufflation: Proposed Critical
+    View of Safety. World J Surg. 2023.'
+  doi: 10.1007/s00268-023-06977-8
+  pmid: '36971788'
+  pmcid: PMC10229712
+  url: https://link.springer.com/article/10.1007/s00268-023-06977-8
+  license:
+    license: CC BY 4.0
+    statement: Creative Commons Attribution 4.0 International License
+    evidence_url: https://link.springer.com/article/10.1007/s00268-023-06977-8
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    verified_at: '2026-12-31'
+    verified_by: Dot (independent original check)
+    third_party_material: present
+    third_party_note: 選択症例の10段階の手技解説。安全の確認項目はあるが、別術式への変更やベイルアウトの詳細とは区別。付随動画の権利は未確認。
+    reuse_scope: text_only
+    link_check:
+      status: matched
+      observed_url: https://creativecommons.org/licenses/by/4.0/
+      checked_at: '2026-12-31'
+      checked_by: Dot independent review
+      note: 原典記事の表示文とリンク先または表示URIを独立照合。
+  step_map:
+  - Surgical technique, 10 numbered steps
+  step_coverage:
+    positioning: true
+    access: true
+    exposure: true
+    main_steps: true
+    extraction_closure: true
+    pitfalls_bailout: false
+  step_completeness: main_steps_traceable
+  supplementary_media:
+    status: not_checked
+    note: 動画は素材個別の権利確認まで対象外。
+  corroboration_sources: []
+  derivatives: []
+  uncertainty: 選択症例の10段階の手技解説。安全の確認項目はあるが、別術式への変更やベイルアウトの詳細とは区別。付随動画の権利は未確認。
+  publication_info:
+    status: licence_verified
+    created: '2026-12-30'
+    registered_at: null
+    reviewed_by: Dot (independent original check)
+    reviewed_at: '2026-12-31'
+- record_type: procedure_source
+  id: PS-102
+  src_id: SRC-9618
+  procedure:
+    name_ja: 内視鏡下甲状腺切除術（前胸壁アプローチ）
+    name_en: Endoscopic thyroidectomy, anterior chest wall approach
+    approach:
+    - 内視鏡
+    field: 内分泌外科
+    variant_note: 前胸壁からの変法
+  source: 'Puntambekar SP, Palep RJ, Patil AM, Rayate NV, Joshi SN, Agarwal GA, Joshi M. Endoscopic thyroidectomy: Our technique.
+    J Minim Access Surg. 2007;3(3):91-97.'
+  doi: 10.4103/0972-9941.37191
+  pmid: '19789664'
+  pmcid: PMC2749190
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC2749190/
+  license:
+    license: CC Attribution (version and restrictions unconfirmed)
+    statement: This is an open-access article distributed under the terms of the Creative Commons Attribution License
+    evidence_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC2749190/
+    verified_at: '2026-12-31'
+    verified_by: Dot (independent original check)
+    third_party_material: not_checked
+    third_party_note: 本文ライセンスのみ確認。図表・動画、患者関連素材は個別権利と同意確認まで対象外。
+    reuse_scope: not_authorized
+    link_check:
+      status: no_link_found
+      observed_url: null
+      checked_at: '2026-12-31'
+      checked_by: Dot independent review
+      note: 表示文の版・リンクが確認できない。
+  step_map:
+  - Surgical technique
+  step_coverage:
+    positioning: true
+    access: true
+    exposure: true
+    main_steps: true
+    extraction_closure: true
+    pitfalls_bailout: false
+  step_completeness: main_steps_traceable
+  supplementary_media: null
+  corroboration_sources: []
+  derivatives: []
+  uncertainty: 本文のCC Attribution表示に版・リンクなし、独立の出版社記事単位の権利確証が得られず候補のまま。図版の権利も未確認。
+  publication_info:
+    status: candidate
+    created: '2026-12-30'
+    registered_at: null
+    reviewed_by: Dot (independent original check)
+    reviewed_at: '2026-12-31'
+- record_type: procedure_source
+  id: PS-103
+  src_id: SRC-9619
+  procedure:
+    name_ja: 経口内視鏡下甲状腺切除術（TOETVA、小児）
+    name_en: Transoral endoscopic thyroidectomy via vestibular approach in pediatric thyroid cancer
+    approach:
+    - 内視鏡
+    field: 小児外科・内分泌外科
+    variant_note: 小児の経口変法
+  source: 'Ngo DQ, Le DT, Hoang GN, Ngo QX, Le QV. Case Report: Transoral Endoscopic Thyroidectomy via Vestibular Approach
+    in Pediatric Thyroid Cancer. Front Pediatr. 2021;9:765278.'
+  doi: 10.3389/fped.2021.765278
+  pmid: '34765577'
+  pmcid: PMC8576349
+  url: https://www.frontiersin.org/journals/pediatrics/articles/10.3389/fped.2021.765278/full
+  license:
+    license: CC BY 4.0
+    statement: This is an open-access article distributed under the terms of the Creative Commons Attribution License (CC
+      BY).
+    evidence_url: https://www.frontiersin.org/journals/pediatrics/articles/10.3389/fped.2021.765278/full
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    verified_at: '2026-12-31'
+    verified_by: Dot (independent original check)
+    third_party_material: none_noted
+    third_party_note: 本文ライセンスのみ確認。図表・動画、患者関連素材は個別権利と同意確認まで対象外。
+    reuse_scope: text_only
+    link_check:
+      status: matched
+      observed_url: https://creativecommons.org/licenses/by/4.0/
+      checked_at: '2026-12-31'
+      checked_by: Dot independent review
+      note: 原典記事の表示文とリンク先または表示URIを独立照合。
+  step_map:
+  - Case report / surgical technique
+  - Figure 2
+  step_coverage:
+    positioning: true
+    access: true
+    exposure: true
+    main_steps: true
+    extraction_closure: true
+    pitfalls_bailout: false
+  step_completeness: main_steps_traceable
+  supplementary_media: null
+  corroboration_sources: []
+  derivatives: []
+  uncertainty: 13–18歳の4例、単一術者、先行手技の短い再述。小児変法に限定し一般化しない。図・患者写真は別途権利/同意確認。
+  publication_info:
+    status: licence_verified
+    created: '2026-12-30'
+    registered_at: null
+    reviewed_by: Dot (independent original check)
+    reviewed_at: '2026-12-31'
+- record_type: procedure_source
+  id: PS-104
+  src_id: SRC-9620
+  procedure:
+    name_ja: 肝切除術（高崎法＋Ton That Tung法）
+    name_en: Hepatectomy combining extrafascial extrahepatic and intrahepatic pedicle approaches
+    approach:
+    - 開腹
+    field: 肝胆道
+    variant_note: 著者グループによる2法の併用
+  source: Ha QV, Nguyen TH, Nguyen HV, Le XA, Tran KH. Hepatectomy using a combination of extrafascial extrahepatic (Takasaki
+    approach) and extrafascial intrahepatic pedicle approaches (Ton That Tung approach). J Surg Case Rep. 2021;2021(10):rjab419.
+  doi: 10.1093/jscr/rjab419
+  pmid: '34616541'
+  pmcid: PMC8489969
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8489969/
+  license:
+    license: CC BY 4.0
+    statement: Creative Commons Attribution 4.0 International License
+    evidence_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8489969/
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    verified_at: '2026-12-31'
+    verified_by: Dot (independent original check)
+    third_party_material: present
+    third_party_note: 83例の単施設記述、核心3段階のみで通し手順ではない。Fig.1Aに参考文献4（Springer書籍）の引用があるため素材利用対象外、個別権利確認が必要。安全確認をベイルアウトとしない。
+    reuse_scope: text_only
+    link_check:
+      status: matched
+      observed_url: https://creativecommons.org/licenses/by/4.0/
+      checked_at: '2026-12-31'
+      checked_by: Dot independent review
+      note: 原典記事の表示文とリンク先または表示URIを独立照合。
+  step_map:
+  - Case series / technique, three core stages
+  - Figure 1
+  step_coverage:
+    positioning: false
+    access: false
+    exposure: true
+    main_steps: true
+    extraction_closure: false
+    pitfalls_bailout: false
+  step_completeness: partial
+  supplementary_media: null
+  corroboration_sources: []
+  derivatives: []
+  uncertainty: 83例の単施設記述、核心3段階のみで通し手順ではない。Fig.1Aに参考文献4（Springer書籍）の引用があるため素材利用対象外、個別権利確認が必要。安全確認をベイルアウトとしない。
+  publication_info:
+    status: licence_verified
+    created: '2026-12-30'
+    registered_at: null
+    reviewed_by: Dot (independent original check)
+    reviewed_at: '2026-12-31'
+- record_type: procedure_source
+  id: PS-105
+  src_id: SRC-9621
+  procedure:
+    name_ja: 腹腔鏡下左肝切除術（変法hanging maneuver）
+    name_en: Laparoscopic left hemihepatectomy with a modified hanging maneuver
+    approach:
+    - 腹腔鏡
+    field: 肝胆道
+    variant_note: 特定の変法
+  source: Takagi K, Umeda Y, Kuise T, Yoshida R, Yoshida K, Yasui K, Tani Y, Yagi T, Fujiwara T. A novel modified hanging
+    maneuver in laparoscopic left hemihepatectomy. Int J Surg Case Rep. 2020;76:251-253.
+  doi: 10.1016/j.ijscr.2020.10.002
+  pmid: '33053483'
+  pmcid: PMC7566195
+  url: https://ousar.lib.okayama-u.ac.jp/files/public/6/61053/2021012911063483220/fulltext.pdf
+  license:
+    license: CC BY 4.0
+    statement: This is an open access article under the CC BY license
+    evidence_url: https://ousar.lib.okayama-u.ac.jp/files/public/6/61053/2021012911063483220/fulltext.pdf
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    verified_at: '2026-12-31'
+    verified_by: Dot (independent original check)
+    third_party_material: none_noted
+    third_party_note: 本文ライセンスのみ確認。図表・動画、患者関連素材は個別権利と同意確認まで対象外。
+    reuse_scope: text_only
+    link_check:
+      status: matched
+      observed_url: https://creativecommons.org/licenses/by/4.0/
+      checked_at: '2026-12-31'
+      checked_by: Dot independent review
+      note: 原典記事の表示文とリンク先または表示URIを独立照合。
+  step_map:
+  - Case presentation / surgical procedure
+  - Figures
+  step_coverage:
+    positioning: true
+    access: true
+    exposure: true
+    main_steps: true
+    extraction_closure: true
+    pitfalls_bailout: false
+  step_completeness: main_steps_traceable
+  supplementary_media: null
+  corroboration_sources: []
+  derivatives: []
+  uncertainty: 出版社最終PDFで権利確認。単一症例報告の変法で安全性/有効性・標準化の証明ではない。図・写真別確認。
+  publication_info:
+    status: licence_verified
+    created: '2026-12-30'
+    registered_at: null
+    reviewed_by: Dot (independent original check)
+    reviewed_at: '2026-12-31'
+- record_type: procedure_source
+  id: PS-106
+  src_id: SRC-9622
+  procedure:
+    name_ja: 腹腔鏡下子宮全摘術（解剖ベースプロトコル）
+    name_en: Total laparoscopic hysterectomy, stepwise anatomy-based protocol
+    approach:
+    - 腹腔鏡
+    field: 婦人科
+    variant_note: 施設の解剖ベース固定手順
+  source: 'Lampé R, Margitai N, Török P, Lukács L, Orosz M. A Stepwise Anatomy-Based Protocol for Total Laparoscopic Hysterectomy:
+    Educational Tool with Broad Clinical Utility. Diagnostics (Basel). 2025;15(14):1736.'
+  doi: 10.3390/diagnostics15141736
+  pmid: '40722486'
+  pmcid: PMC12293941
+  url: https://www.mdpi.com/2075-4418/15/14/1736
+  license:
+    license: CC BY 4.0
+    statement: This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution
+      (CC BY) license
+    evidence_url: https://www.mdpi.com/2075-4418/15/14/1736
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    verified_at: '2026-12-31'
+    verified_by: Dot (independent original check)
+    third_party_material: none_noted
+    third_party_note: 本文ライセンスのみ確認。図表・動画、患者関連素材は個別権利と同意確認まで対象外。
+    reuse_scope: text_only
+    link_check:
+      status: matched
+      observed_url: https://creativecommons.org/licenses/by/4.0/
+      checked_at: '2026-12-31'
+      checked_by: Dot independent review
+      note: 原典記事の表示文とリンク先または表示URIを独立照合。
+  step_map:
+  - Materials and methods §§2.1–2.4
+  - Table 1
+  step_coverage:
+    positioning: true
+    access: true
+    exposure: true
+    main_steps: true
+    extraction_closure: true
+    pitfalls_bailout: false
+  step_completeness: step_by_step
+  supplementary_media:
+    status: not_checked
+    note: Supplementary Video S1の個別権利と同意未確認。
+  corroboration_sources: []
+  derivatives: []
+  uncertainty: 8段階・単施設後ろ向き109件。PS-107は工程モデルで独立した順序検証ではない。Supplementary Video S1は外部配布先の個別権利・同意未確認、利用不可。
+  publication_info:
+    status: licence_verified
+    created: '2026-12-30'
+    registered_at: null
+    reviewed_by: Dot (independent original check)
+    reviewed_at: '2026-12-31'
+- record_type: procedure_source
+  id: PS-107
+  src_id: SRC-9623
+  procedure:
+    name_ja: 腹腔鏡下子宮摘出術（術中工程モデル）
+    name_en: Intra-operative surgical phases and steps of laparoscopic hysterectomy
+    approach:
+    - 腹腔鏡
+    field: 婦人科
+    variant_note: 固定順序ではない工程表
+  source: Meeuwsen FC, van Luyn F, Blikkendaal MD, Jansen FW, van den Dobbelsteen JJ. Surgical phase modelling in minimal
+    invasive surgery. Surg Endosc. 2019;33(5):1426-1432.
+  doi: 10.1007/s00464-018-6417-4
+  pmid: '30187202'
+  pmcid: PMC6484813
+  url: https://link.springer.com/article/10.1007/s00464-018-6417-4
+  license:
+    license: CC BY 4.0
+    statement: Creative Commons Attribution 4.0 International License
+    evidence_url: https://link.springer.com/article/10.1007/s00464-018-6417-4
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    verified_at: '2026-12-31'
+    verified_by: Dot (independent original check)
+    third_party_material: present
+    third_party_note: 10相36段階の工程表で必ずしも固定順序ではない。Table 1原表Blikkendaal (DOI10.1007/s00464-016-4971-1) はCC BY4.0表示確認済だがDen Boer先行資料の改変、同一40例再解析で独立裏づけではない。表そのものは転用せずlocatorのみ。
+    reuse_scope: text_only
+    link_check:
+      status: matched
+      observed_url: https://creativecommons.org/licenses/by/4.0/
+      checked_at: '2026-12-31'
+      checked_by: Dot independent review
+      note: 原典記事の表示文とリンク先または表示URIを独立照合。
+  step_map:
+  - Materials and methods
+  - Table 1
+  step_coverage:
+    positioning: false
+    access: true
+    exposure: true
+    main_steps: true
+    extraction_closure: true
+    pitfalls_bailout: false
+  step_completeness: partial
+  supplementary_media: null
+  corroboration_sources: []
+  derivatives: []
+  uncertainty: 10相36段階の工程表で必ずしも固定順序ではない。Table 1原表Blikkendaal (DOI10.1007/s00464-016-4971-1) はCC BY4.0表示確認済だがDen Boer先行資料の改変、同一40例再解析で独立裏づけではない。表そのものは転用せずlocatorのみ。
+  publication_info:
+    status: licence_verified
+    created: '2026-12-30'
+    registered_at: null
+    reviewed_by: Dot (independent original check)
+    reviewed_at: '2026-12-31'
+- record_type: procedure_source
+  id: PS-201
+  src_id: SRC-9624
+  procedure:
+    name_ja: ロボット支援腎部分切除術（後腹膜アクセス部分）
+    name_en: Retroperitoneal access for robot-assisted partial nephrectomy
+    approach:
+    - ロボット支援
+    field: 泌尿器
+    variant_note: アクセス部分限定
+  source: 'Bianchi A, Cianflone F, Migliorini F, Cerruto MA, Tafuri A, Antonelli A. Retroperitoneal approach for robot-assisted
+    partial nephrectomy: a step-by-step description of surgical technique. Mini-invasive Surg. 2021;5:37.'
+  doi: 10.20517/2574-1225.2021.64
+  pmid: null
+  pmcid: null
+  url: https://www.oaepublish.com/articles/2574-1225.2021.64
+  license:
+    license: CC BY 4.0
+    statement: Creative Commons Attribution 4.0 International License
+    evidence_url: https://www.oaepublish.com/articles/2574-1225.2021.64
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    verified_at: '2026-12-31'
+    verified_by: Dot (independent original check)
+    third_party_material: none_noted
+    third_party_note: 本文ライセンスのみ確認。図表・動画、患者関連素材は個別権利と同意確認まで対象外。
+    reuse_scope: text_only
+    link_check:
+      status: matched
+      observed_url: https://creativecommons.org/licenses/by/4.0/
+      checked_at: '2026-12-31'
+      checked_by: Dot independent review
+      note: 原典記事の表示文とリンク先または表示URIを独立照合。
+  step_map:
+  - Methods (five subsections)
+  - Surgical technique
+  step_coverage:
+    positioning: true
+    access: true
+    exposure: true
+    main_steps: false
+    extraction_closure: false
+    pitfalls_bailout: false
+  step_completeness: partial
+  supplementary_media:
+    status: not_checked
+    note: 付随動画は権利未確認。
+  corroboration_sources: []
+  derivatives: []
+  uncertainty: 後腹膜アクセスの手順に限定。腫瘍切除、腎実質縫合、閉創に至る全行程の原典ではない。PMID/PMCIDは独立確認で同定できずnull。
+  publication_info:
+    status: licence_verified
+    created: '2026-12-30'
+    registered_at: null
+    reviewed_by: Dot (independent original check)
+    reviewed_at: '2026-12-31'
+- record_type: procedure_source
+  id: PS-202
+  src_id: SRC-9625
+  procedure:
+    name_ja: ロボット支援生体ドナー腎摘出術（Florence法）
+    name_en: Robot-assisted living donor nephrectomy, University of Florence technique
+    approach:
+    - ロボット支援
+    field: 移植外科・泌尿器
+    variant_note: 施設固有の変法
+  source: 'Serni S, Pecoraro A, Sessa F, Gemma L, Greco I, Barzaghi P, et al. Robot-Assisted Laparoscopic Living Donor Nephrectomy:
+    The University of Florence Technique. Front Surg. 2021;7:588215.'
+  doi: 10.3389/fsurg.2020.588215
+  pmid: '33521044'
+  pmcid: PMC7844329
+  url: https://www.frontiersin.org/journals/surgery/articles/10.3389/fsurg.2020.588215/full
+  license:
+    license: CC BY 4.0
+    statement: This is an open-access article distributed under the terms of the Creative Commons Attribution License (CC
+      BY).
+    evidence_url: https://www.frontiersin.org/journals/surgery/articles/10.3389/fsurg.2020.588215/full
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    verified_at: '2026-12-31'
+    verified_by: Dot (independent original check)
+    third_party_material: none_noted
+    third_party_note: 本文ライセンスのみ確認。図表・動画、患者関連素材は個別権利と同意確認まで対象外。
+    reuse_scope: text_only
+    link_check:
+      status: matched
+      observed_url: https://creativecommons.org/licenses/by/4.0/
+      checked_at: '2026-12-31'
+      checked_by: Dot independent review
+      note: 原典記事の表示文とリンク先または表示URIを独立照合。
+  step_map:
+  - Methods, four numbered stages
+  step_coverage:
+    positioning: true
+    access: true
+    exposure: true
+    main_steps: true
+    extraction_closure: false
+    pitfalls_bailout: false
+  step_completeness: main_steps_traceable
+  supplementary_media:
+    status: not_checked
+    note: 動画の利用許可未確認。
+  corroboration_sources: []
+  derivatives: []
+  uncertainty: 4段階を確認。回収・止血・ドレーンまでの記述、閉創は未記載。特定施設の手順で臨床的同等性未確認。
+  publication_info:
+    status: licence_verified
+    created: '2026-12-30'
+    registered_at: null
+    reviewed_by: Dot (independent original check)
+    reviewed_at: '2026-12-31'
+- record_type: procedure_source
+  id: PS-203
+  src_id: SRC-9626
+  procedure:
+    name_ja: 人工股関節全置換術（前方アプローチ、A-A-ART）
+    name_en: Anatomic-Atraumatic-Anterior Reconstructive Technique for total hip arthroplasty
+    approach:
+    - 関節手術（前方アプローチ）
+    field: 整形外科
+    variant_note: 前方アプローチ内の手技解説
+  source: 'Vasiliadis AV, Giovanoulis V, Santas R, Dimitriadis T, Batailler C, Lustig S. The Anatomic-Atraumatic-Anterior
+    Reconstructive Technique (A-A-ART) for total hip arthroplasty: A step-by-step pictorial guide to a minimally invasive
+    approach for hip osteoarthritis. SICOT-J. 2026;12:81.'
+  doi: 10.1051/sicotj/2026071
+  pmid: '42932859'
+  pmcid: PMC13707258
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13707258/pdf/#page=1
+  license:
+    license: CC BY 4.0
+    statement: Creative Commons Attribution 4.0 International License
+    evidence_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13707258/pdf/#page=1
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    verified_at: '2026-12-31'
+    verified_by: Dot (independent original check)
+    third_party_material: none_noted
+    third_party_note: 本文ライセンスのみ確認。図表・動画、患者関連素材は個別権利と同意確認まで対象外。
+    reuse_scope: text_only
+    link_check:
+      status: matched
+      observed_url: https://creativecommons.org/licenses/by/4.0/
+      checked_at: '2026-12-31'
+      checked_by: Dot independent review
+      note: 原典記事の表示文とリンク先または表示URIを独立照合。
+  step_map:
+  - Technical description (seven subsections)
+  - Table 1
+  step_coverage:
+    positioning: true
+    access: true
+    exposure: true
+    main_steps: true
+    extraction_closure: true
+    pitfalls_bailout: false
+  step_completeness: step_by_step
+  supplementary_media: null
+  corroboration_sources: []
+  derivatives: []
+  uncertainty: 2026年10月26日刊行確認。技法解説で比較試験ではない。画像や患者関連素材は個別の権利・同意確認まで対象外。
+  publication_info:
+    status: licence_verified
+    created: '2026-12-30'
+    registered_at: null
+    reviewed_by: Dot (independent original check)
+    reviewed_at: '2026-12-31'
+- record_type: procedure_source
+  id: PS-204
+  src_id: SRC-9627
+  procedure:
+    name_ja: 人工股関節全置換術（短ステム、一期的両側、修正前外側）
+    name_en: One-stage bilateral implantation of a calcar-guided short-stem in total hip arthroplasty
+    approach:
+    - 関節手術（修正前外側）
+    field: 整形外科
+    variant_note: 別の到達法、短ステム
+  source: Kutzner KP, Donner S, Schneider M, Pfeil J, Rehbein P. One-stage bilateral implantation of a calcar-guided short-stem
+    in total hip arthroplasty. Oper Orthop Traumatol. 2017;29:180-192.
+  doi: 10.1007/s00064-016-0481-5
+  pmid: '28160028'
+  pmcid: PMC5378759
+  url: https://link.springer.com/content/pdf/10.1007/s00064-016-0481-5.pdf
+  license:
+    license: CC BY 4.0
+    statement: Creative Commons Attribution 4.0 International License
+    evidence_url: https://link.springer.com/content/pdf/10.1007/s00064-016-0481-5.pdf
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    verified_at: '2026-12-31'
+    verified_by: Dot (independent original check)
+    third_party_material: present
+    third_party_note: 54例108股の前向き観察、メーカー支援と一部著者のコンサル料COIあり。図3/5/14/15/20/21/25/26等にメーカー、図6/16–19/22–23に別文献明記。図は個別許諾が確認されるまで転載不可。
+    reuse_scope: text_only
+    link_check:
+      status: matched
+      observed_url: https://creativecommons.org/licenses/by/4.0/
+      checked_at: '2026-12-31'
+      checked_by: Dot independent review
+      note: 原典記事の表示文とリンク先または表示URIを独立照合。
+  step_map:
+  - Surgical technique pp.184–189
+  - Errors, hazards and complications p.190
+  - Special surgical considerations p.190
+  step_coverage:
+    positioning: true
+    access: true
+    exposure: true
+    main_steps: true
+    extraction_closure: true
+    pitfalls_bailout: true
+  step_completeness: main_steps_traceable
+  supplementary_media: null
+  corroboration_sources: []
+  derivatives: []
+  uncertainty: 54例108股の前向き観察、メーカー支援と一部著者のコンサル料COIあり。図3/5/14/15/20/21/25/26等にメーカー、図6/16–19/22–23に別文献明記。図は個別許諾が確認されるまで転載不可。
+  publication_info:
+    status: licence_verified
+    created: '2026-12-30'
+    registered_at: null
+    reviewed_by: Dot (independent original check)
+    reviewed_at: '2026-12-31'
+- record_type: procedure_source
+  id: PS-205
+  src_id: SRC-9628
+  procedure:
+    name_ja: 腹腔鏡下低位前方切除術（吻合部分）
+    name_en: Modified method for precise anastomosis during laparoscopic low anterior resection
+    approach:
+    - 腹腔鏡
+    field: 消化器（大腸）
+    variant_note: 吻合の部分のみ
+  source: 'Zheng B, Wang B, Li Z, Qu Y, Qiu J. A modified method for precise anastomosis during laparoscopic low anterior
+    resection for rectal cancer: the first clinical experience and application. BMC Surg. 2024;24:50.'
+  doi: 10.1186/s12893-024-02335-0
+  pmid: '38336762'
+  pmcid: PMC10858553
+  url: https://link.springer.com/article/10.1186/s12893-024-02335-0
+  license:
+    license: CC BY 4.0
+    statement: Creative Commons Attribution 4.0 International License
+    evidence_url: https://link.springer.com/article/10.1186/s12893-024-02335-0
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    verified_at: '2026-12-31'
+    verified_by: Dot (independent original check)
+    third_party_material: present
+    third_party_note: 単施設49例の後ろ向き無対照研究。吻合の部分手技でTME本体・通し手順の主出典には使えない。第三者素材の条件付き除外あり。
+    reuse_scope: text_only
+    link_check:
+      status: matched
+      observed_url: https://creativecommons.org/licenses/by/4.0/
+      checked_at: '2026-12-31'
+      checked_by: Dot independent review
+      note: 原典記事の表示文とリンク先または表示URIを独立照合。
+  step_map:
+  - Surgical technique, numbered items 1–3
+  step_coverage:
+    positioning: false
+    access: false
+    exposure: false
+    main_steps: true
+    extraction_closure: false
+    pitfalls_bailout: false
+  step_completeness: partial
+  supplementary_media:
+    status: not_checked
+    note: 付随素材は使用しない。
+  corroboration_sources: []
+  derivatives: []
+  uncertainty: 単施設49例の後ろ向き無対照研究。吻合の部分手技でTME本体・通し手順の主出典には使えない。第三者素材の条件付き除外あり。
+  publication_info:
+    status: licence_verified
+    created: '2026-12-30'
+    registered_at: null
+    reviewed_by: Dot (independent original check)
+    reviewed_at: '2026-12-31'
+- record_type: procedure_source
+  id: PS-206
+  alias_ids:
+  - PS-207
+  src_id: SRC-9629
+  procedure:
+    name_ja: スリーブ状胃切除術／Roux-en-Y胃バイパス術のDelphi工程一覧
+    name_en: Delphi consensus of crucial steps in gastric bypass and sleeve gastrectomy
+    approach:
+    - 腹腔鏡
+    field: 消化器（肥満外科）
+    variant_note: PS-207は同一原典のRoux-en-Y側の別名として予約
+  source: Kaijser MA, van Ramshorst GH, Emous M, Veeger NJGM, van Wagensveld BA, Pierie JEN. A Delphi Consensus of the Crucial
+    Steps in Gastric Bypass and Sleeve Gastrectomy Procedures in the Netherlands. Obes Surg. 2018;28(9):2634-2643.
+  doi: 10.1007/s11695-018-3219-7
+  pmid: '29633151'
+  pmcid: PMC6132743
+  url: https://link.springer.com/article/10.1007/s11695-018-3219-7
+  license:
+    license: CC BY 4.0
+    statement: Creative Commons Attribution 4.0 International License
+    evidence_url: https://link.springer.com/article/10.1007/s11695-018-3219-7
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    verified_at: '2026-12-31'
+    verified_by: Dot (independent original check)
+    third_party_material: none_noted
+    third_party_note: 本文ライセンスのみ確認。図表・動画、患者関連素材は個別権利と同意確認まで対象外。
+    reuse_scope: text_only
+    link_check:
+      status: matched
+      observed_url: https://creativecommons.org/licenses/by/4.0/
+      checked_at: '2026-12-31'
+      checked_by: Dot independent review
+      note: 原典記事の表示文とリンク先または表示URIを独立照合。
+  step_map:
+  - Results > Gastric Sleeve > Table 3
+  - Results > Gastric Bypass > Table 2
+  - Table 4 (key/advisable results)
+  step_coverage:
+    positioning: true
+    access: true
+    exposure: true
+    main_steps: true
+    extraction_closure: true
+    pitfalls_bailout: false
+  step_completeness: partial
+  supplementary_media: null
+  corroboration_sources: []
+  derivatives: []
+  uncertainty: 同一文献内の2術式。初期ステップ一覧と最終の重要項目合意を区別する。専門家コンセンサスの工程一覧で詳細手技の実施記載ではない。PS-207は別登録せず同原典を参照する。
+  publication_info:
+    status: licence_verified
+    created: '2026-12-30'
+    registered_at: null
+    reviewed_by: Dot (independent original check)
+    reviewed_at: '2026-12-31'
+- record_type: procedure_source
+  id: PS-208
+  src_id: SRC-9630
+  procedure:
+    name_ja: 仙棘靭帯固定術（経腟単孔式腹膜外、子宮温存）
+    name_en: Transvaginal single-port extraperitoneal laparoscopic sacrospinous ligament fixation
+    approach:
+    - 経腟・腹腔鏡（単孔式）
+    field: 婦人科（ウロギネコロジー）
+    variant_note: 変法
+  source: 'Liu Y, Wang C, Wang X, Yan R, Chu L, Chen X. Case report: Transvaginal single-port extraperitoneal laparoscopic
+    sacrospinous ligament fixation for apical prolapse: A single-center case series. Front Surg. 2023;10:1066622.'
+  doi: 10.3389/fsurg.2023.1066622
+  pmid: '37065998'
+  pmcid: PMC10090387
+  url: https://www.frontiersin.org/journals/surgery/articles/10.3389/fsurg.2023.1066622/full
+  license:
+    license: CC BY 4.0
+    statement: This is an open-access article distributed under the terms of the Creative Commons Attribution License (CC
+      BY).
+    evidence_url: https://www.frontiersin.org/journals/surgery/articles/10.3389/fsurg.2023.1066622/full
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    verified_at: '2026-12-31'
+    verified_by: Dot (independent original check)
+    third_party_material: none_noted
+    third_party_note: 本文ライセンスのみ確認。図表・動画、患者関連素材は個別権利と同意確認まで対象外。
+    reuse_scope: text_only
+    link_check:
+      status: matched
+      observed_url: https://creativecommons.org/licenses/by/4.0/
+      checked_at: '2026-12-31'
+      checked_by: Dot independent review
+      note: 原典記事の表示文とリンク先または表示URIを独立照合。
+  step_map:
+  - Case presentation / surgical procedures, ten numbered steps
+  step_coverage:
+    positioning: true
+    access: true
+    exposure: true
+    main_steps: true
+    extraction_closure: true
+    pitfalls_bailout: false
+  step_completeness: step_by_step
+  supplementary_media:
+    status: not_checked
+    note: 動画素材の個別権利未確認。
+  corroboration_sources: []
+  derivatives: []
+  uncertainty: 9例、追跡2–4か月、無対照の単施設ケースシリーズ。一般的な従来型仙棘靭帯固定術とは区別し、標準・安全性の比較証明なし。
+  publication_info:
+    status: licence_verified
+    created: '2026-12-30'
+    registered_at: null
+    reviewed_by: Dot (independent original check)
+    reviewed_at: '2026-12-31'
+- record_type: procedure_source
+  id: PS-301
+  src_id: SRC-9662
+  procedure:
+    name_ja: ロボット支援腎部分切除術（経腹膜アプローチ、da Vinci Xi）
+    name_en: Robotic partial nephrectomy with the Da Vinci Xi, transperitoneal approach
+    approach:
+    - ロボット支援
+    field: 泌尿器
+    variant_note: 原典記載の術式・変法に限定。
+  source: Kallingal GJS, Swain S, Darwiche F, Punnen S, Manoharan M, Gonzalgo ML, Parekh DJ. Robotic Partial Nephrectomy with
+    the Da Vinci Xi. Adv Urol. 2016;2016:9675095.
+  doi: 10.1155/2016/9675095
+  pmid: '26977144'
+  pmcid: PMC4762997
+  url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4762997/
+  license:
+    license: CC Attribution (version and restrictions unconfirmed)
+    statement: This is an open access article distributed under the Creative Commons Attribution License
+    evidence_url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4762997/
+    verified_at: '2026-12-31'
+    verified_by: Dot (independent original check)
+    third_party_material: present
+    third_party_note: 単施設15例無対照。原典のライセンス版・リンク未確認のため主出典不可。ロボット経腹膜法。 図表・動画は個別の権利確認まで再利用対象外。
+    reuse_scope: not_authorized
+    link_check:
+      status: no_link_found
+      observed_url: null
+      checked_at: '2026-12-31'
+      checked_by: Dot independent review
+      note: 記事中の表示を確認。ライセンスリンク自体は未確認。
+  step_map:
+  - §2.1
+  - §2.2.1–2.2.4
+  step_coverage:
+    positioning: true
+    access: true
+    exposure: true
+    main_steps: true
+    extraction_closure: true
+    pitfalls_bailout: false
+  step_completeness: step_by_step
+  supplementary_media:
+    status: not_checked
+    note: 素材は取得・転載せず、個別の権利とプライバシー確認まで利用しない。
+  corroboration_sources: []
+  derivatives: []
+  uncertainty: 単施設15例無対照。原典のライセンス版・リンク未確認のため主出典不可。ロボット経腹膜法。
+  publication_info:
+    status: candidate
+    created: '2026-12-31'
+    registered_at: null
+    reviewed_by: Dot (independent original check)
+    reviewed_at: '2026-12-31'
+- record_type: procedure_source
+  id: PS-302
+  src_id: SRC-9663
+  procedure:
+    name_ja: ロボット支援腎部分切除術（単孔式・仰臥位前方後腹膜アプローチ、SARA）
+    name_en: Single-port robot assisted partial nephrectomy via the supine anterior retroperitoneal approach (SARA)
+    approach:
+    - ロボット支援
+    field: 泌尿器
+    variant_note: 原典記載の術式・変法に限定。
+  source: Hemal S, Sobhani S. Single-port robot assisted partial nephrectomy via the supine anterior retroperitoneal approach
+    (SARA). Urol Case Rep. 2025 (Collection date 2025 May).
+  doi: 10.1016/j.eucr.2025.103002
+  pmid: '40161872'
+  pmcid: PMC11950739
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11950739/pdf/
+  license:
+    license: CC BY 4.0
+    statement: This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).
+    evidence_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11950739/pdf/
+    verified_at: '2026-12-31'
+    verified_by: Dot (independent original check)
+    third_party_material: present
+    third_party_note: 単一症例動画報告。本文の詳細・閉創は不足。出版同意と再利用同意を区別し、図・動画は利用禁止。 図表・動画は個別の権利確認まで再利用対象外。
+    reuse_scope: text_only
+    link_check:
+      status: matched
+      observed_url: http://creativecommons.org/licenses/by/4.0/
+      checked_at: '2026-12-31'
+      checked_by: Dot independent review
+      note: 記事内の表示文と表示URIまたはリンク先を照合。
+    license_url: https://creativecommons.org/licenses/by/4.0/
+  step_map:
+  - §2 Surgery; numbered items 1–8
+  step_coverage:
+    positioning: true
+    access: true
+    exposure: true
+    main_steps: true
+    extraction_closure: false
+    pitfalls_bailout: false
+  step_completeness: main_steps_traceable
+  supplementary_media:
+    status: not_checked
+    note: 素材は取得・転載せず、個別の権利とプライバシー確認まで利用しない。
+  corroboration_sources: []
+  derivatives: []
+  uncertainty: 単一症例動画報告。本文の詳細・閉創は不足。出版同意と再利用同意を区別し、図・動画は利用禁止。
+  publication_info:
+    status: licence_verified
+    created: '2026-12-31'
+    registered_at: null
+    reviewed_by: Dot (independent original check)
+    reviewed_at: '2026-12-31'
+- record_type: procedure_source
+  id: PS-303
+  src_id: SRC-9664
+  procedure:
+    name_ja: ロボット支援低位前方切除術／全直腸間膜切除術（TME）
+    name_en: Robotic total mesorectal excision for low rectal cancer
+    approach:
+    - ロボット支援
+    field: 消化器（大腸）
+    variant_note: 原典記載の術式・変法に限定。
+  source: 'Formisano G, Ferraro L, Salaj A, Giuratrabocchetta S, Piccolo G, Di Raimondo G, Bianchi PP. Robotic Total Mesorectal
+    Excision for Low Rectal Cancer: A Narrative Review and Description of the Technique. J Clin Med. 2023;12(14):4859.'
+  doi: 10.3390/jcm12144859
+  pmid: '37510973'
+  pmcid: PMC10381747
+  url: https://www.mdpi.com/2077-0383/12/14/4859
+  license:
+    license: CC BY 4.0
+    statement: Creative Commons Attribution (CC BY) license (https://creativecommons.org/licenses/by/4.0/).
+    evidence_url: https://www.mdpi.com/2077-0383/12/14/4859
+    verified_at: '2026-12-31'
+    verified_by: Dot (independent original check)
+    third_party_material: present
+    third_party_note: ロボットTMEに限定される。体位、摘出閉創なし。腹腔鏡TME本体の主出典は未確保。 図表・動画は個別の権利確認まで再利用対象外。
+    reuse_scope: text_only
+    link_check:
+      status: matched
+      observed_url: https://creativecommons.org/licenses/by/4.0/
+      checked_at: '2026-12-31'
+      checked_by: Dot independent review
+      note: 記事内の表示文と表示URIまたはリンク先を照合。
+    license_url: https://creativecommons.org/licenses/by/4.0/
+  step_map:
+  - §2 Surgical Technique
+  step_coverage:
+    positioning: false
+    access: true
+    exposure: true
+    main_steps: true
+    extraction_closure: false
+    pitfalls_bailout: false
+  step_completeness: main_steps_traceable
+  supplementary_media:
+    status: not_checked
+    note: 素材は取得・転載せず、個別の権利とプライバシー確認まで利用しない。
+  corroboration_sources: []
+  derivatives: []
+  uncertainty: ロボットTMEに限定される。体位、摘出閉創なし。腹腔鏡TME本体の主出典は未確保。
+  publication_info:
+    status: licence_verified
+    created: '2026-12-31'
+    registered_at: null
+    reviewed_by: Dot (independent original check)
+    reviewed_at: '2026-12-31'
+- record_type: procedure_source
+  id: PS-304
+  src_id: SRC-9665
+  procedure:
+    name_ja: ロボット支援低位前方切除術／全直腸間膜切除術（TME、モジュール式工程表）
+    name_en: Robotic low anterior resection with total mesorectal excision, modular step guide (exposure techniques)
+    approach:
+    - ロボット支援
+    field: 消化器（大腸）
+    variant_note: 原典記載の術式・変法に限定。
+  source: Tomada EP, Azevedo J, Fernandez LM, Spinelli A, Parvaiz A. Key steps in exposure techniques for robotic total mesorectal
+    excision (TME). Tech Coloproctol. 2025;29(1):35.
+  doi: 10.1007/s10151-024-03064-5
+  pmid: '39739132'
+  pmcid: PMC11685266
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11685266/pdf/
+  license:
+    license: CC BY 4.0
+    statement: Creative Commons Attribution 4.0 International License
+    evidence_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11685266/pdf/
+    verified_at: '2026-12-31'
+    verified_by: Dot (independent original check)
+    third_party_material: present
+    third_party_note: 25本の単施設動画解析、8モジュール45ステップ。標本摘出用切開のみ、実際の摘出・閉鎖未記載。ロボットTMEに限定。 図表・動画は個別の権利確認まで再利用対象外。
+    reuse_scope: text_only
+    link_check:
+      status: matched
+      observed_url: http://creativecommons.org/licenses/by/4.0/
+      checked_at: '2026-12-31'
+      checked_by: Dot independent review
+      note: 記事内の表示文と表示URIまたはリンク先を照合。
+    license_url: https://creativecommons.org/licenses/by/4.0/
+  step_map:
+  - Abstract
+  - Materials and methods; Table 1; Patient setup; Modules 1–8
+  step_coverage:
+    positioning: true
+    access: true
+    exposure: true
+    main_steps: true
+    extraction_closure: false
+    pitfalls_bailout: false
+  step_completeness: step_by_step
+  supplementary_media:
+    status: not_checked
+    note: 素材は取得・転載せず、個別の権利とプライバシー確認まで利用しない。
+  corroboration_sources: []
+  derivatives: []
+  uncertainty: 25本の単施設動画解析、8モジュール45ステップ。標本摘出用切開のみ、実際の摘出・閉鎖未記載。ロボットTMEに限定。
+  publication_info:
+    status: licence_verified
+    created: '2026-12-31'
+    registered_at: null
+    reviewed_by: Dot (independent original check)
+    reviewed_at: '2026-12-31'
+- record_type: procedure_source
+  id: PS-401
+  src_id: SRC-9666
+  procedure:
+    name_ja: 腹腔鏡下胃穿孔修復術（modified Graham patch、barbed suture）
+    name_en: Laparoscopic gastrorrhaphy with modified Graham's patch and barbed suture
+    approach:
+    - 腹腔鏡
+    field: 消化器（救急）
+    variant_note: 原典記載の術式・変法に限定。
+  source: 'Chou TC, Lee CH, Soong RS, Chen YC. A simple and effective technique for laparoscopic gastrorrhaphy: modified Graham''s
+    patch with barbed suture. BMC Surg. 2023;23:295.'
+  doi: 10.1186/s12893-023-02192-3
+  pmid: '37759211'
+  pmcid: PMC10537802
+  url: https://bmcsurg.biomedcentral.com/counter/pdf/10.1186/s12893-023-02192-3.pdf
+  license:
+    license: CC BY 4.0
+    statement: Creative Commons Attribution 4.0 International License
+    evidence_url: https://bmcsurg.biomedcentral.com/counter/pdf/10.1186/s12893-023-02192-3.pdf
+    verified_at: '2026-12-31'
+    verified_by: Dot (independent original check)
+    third_party_material: present
+    third_party_note: 胃・十二指腸の消化性潰瘍穿孔を含む後ろ向き154例。閉創不明、患者選択とベイルアウトは別。図を転載しない。 図表・動画は個別の権利確認まで再利用対象外。
+    reuse_scope: text_only
+    link_check:
+      status: matched
+      observed_url: http://creativecommons.org/licenses/by/4.0/
+      checked_at: '2026-12-31'
+      checked_by: Dot independent review
+      note: 記事内の表示文と表示URIまたはリンク先を照合。
+    license_url: https://creativecommons.org/licenses/by/4.0/
+  step_map:
+  - Materials and methods / Operative techniques
+  - Figures 1–3
+  step_coverage:
+    positioning: false
+    access: true
+    exposure: true
+    main_steps: true
+    extraction_closure: false
+    pitfalls_bailout: false
+  step_completeness: main_steps_traceable
+  supplementary_media:
+    status: not_checked
+    note: 素材は取得・転載せず、個別の権利とプライバシー確認まで利用しない。
+  corroboration_sources: []
+  derivatives: []
+  uncertainty: 胃・十二指腸の消化性潰瘍穿孔を含む後ろ向き154例。閉創不明、患者選択とベイルアウトは別。図を転載しない。
+  publication_info:
+    status: licence_verified
+    created: '2026-12-31'
+    registered_at: null
+    reviewed_by: Dot (independent original check)
+    reviewed_at: '2026-12-31'
+- record_type: procedure_source
+  id: PS-402
+  src_id: SRC-9667
+  procedure:
+    name_ja: 腹腔鏡下全層胆嚢摘出術（早期胆嚢癌疑い、LWLC）
+    name_en: Laparoscopic whole-layer cholecystectomy (LWLC) for suspected early gallbladder cancer
+    approach:
+    - 腹腔鏡
+    field: 肝胆道
+    variant_note: 原典記載の術式・変法に限定。
+  source: 'Tanaka T, Ide T, Ito K, Kai K, Noshiro H. Surgical Technique of Laparoscopic Whole-Layer Cholecystectomy for Suspected
+    Early Gallbladder Cancer: A Safe and Minimally Invasive Approach. Cureus. 2025;17(4):e82873.'
+  doi: 10.7759/cureus.82873
+  pmid: '40276626'
+  pmcid: PMC12021007
+  url: https://assets.cureus.com/uploads/technical_report/pdf/290856/20250424-75704-w25v6i.pdf
+  license:
+    license: CC BY 4.0
+    statement: This is an open access article distributed under the terms of the Creative Commons Attribution License CC-BY
+      4.0.
+    evidence_url: https://assets.cureus.com/uploads/technical_report/pdf/290856/20250424-75704-w25v6i.pdf
+    verified_at: '2026-12-31'
+    verified_by: Dot (independent original check)
+    third_party_material: present
+    third_party_note: 2025年刊行。44例中癌15例の疑い症例、腹膜側限定。Fig1購入素材は掲載限定許諾につき再利用除外。Video1個別未確認。 図表・動画は個別の権利確認まで再利用対象外。
+    reuse_scope: text_only
+    link_check:
+      status: no_link_found
+      observed_url: null
+      checked_at: '2026-12-31'
+      checked_by: Dot independent review
+      note: 記事中の表示を確認。ライセンスリンク自体は未確認。
+    license_url: https://creativecommons.org/licenses/by/4.0/
+  step_map:
+  - Surgical Procedure (1)–(5)
+  step_coverage:
+    positioning: false
+    access: true
+    exposure: true
+    main_steps: true
+    extraction_closure: false
+    pitfalls_bailout: false
+  step_completeness: step_by_step
+  supplementary_media:
+    status: not_checked
+    note: 素材は取得・転載せず、個別の権利とプライバシー確認まで利用しない。
+  corroboration_sources: []
+  derivatives: []
+  uncertainty: 2025年刊行。44例中癌15例の疑い症例、腹膜側限定。Fig1購入素材は掲載限定許諾につき再利用除外。Video1個別未確認。
+  publication_info:
+    status: licence_verified
+    created: '2026-12-31'
+    registered_at: null
+    reviewed_by: Dot (independent original check)
+    reviewed_at: '2026-12-31'
+- record_type: procedure_source
+  id: PS-403
+  src_id: SRC-9668
+  procedure:
+    name_ja: 腹腔鏡下脾摘出術（卵巣癌の初回細胞減量術・孤立性脾再発手術の一環）
+    name_en: Laparoscopic splenectomy as part of cytoreductive surgery for ovarian cancer
+    approach:
+    - 腹腔鏡
+    field: 婦人科腫瘍
+    variant_note: 原典記載の術式・変法に限定。
+  source: 'Macciò A, Sanna E, Lavra F, Chiappe G, Petrillo M, Madeddu C. Laparoscopic splenectomy both for primary cytoreductive
+    surgery for advanced ovarian cancer and for secondary surgery for isolated spleen recurrence: feasibility and technique.
+    BMC Surg. 2021;21:380.'
+  doi: 10.1186/s12893-021-01368-z
+  pmid: '34711237'
+  pmcid: PMC8555277
+  url: https://link.springer.com/article/10.1186/s12893-021-01368-z
+  license:
+    license: CC BY 4.0
+    statement: Creative Commons Attribution 4.0 International License
+    evidence_url: https://link.springer.com/article/10.1186/s12893-021-01368-z
+    verified_at: '2026-12-31'
+    verified_by: Dot (independent original check)
+    third_party_material: present
+    third_party_note: 前向き観察13例・単一術者。出血による開腹移行1例。順序は固定ではない。補足動画の個別権利未確認。 図表・動画は個別の権利確認まで再利用対象外。
+    reuse_scope: text_only
+    link_check:
+      status: matched
+      observed_url: http://creativecommons.org/licenses/by/4.0/
+      checked_at: '2026-12-31'
+      checked_by: Dot independent review
+      note: 記事内の表示文と表示URIまたはリンク先を照合。
+    license_url: https://creativecommons.org/licenses/by/4.0/
+  step_map:
+  - Surgical technique
+  - Figure 1
+  step_coverage:
+    positioning: false
+    access: true
+    exposure: true
+    main_steps: true
+    extraction_closure: false
+    pitfalls_bailout: false
+  step_completeness: main_steps_traceable
+  supplementary_media:
+    status: not_checked
+    note: 素材は取得・転載せず、個別の権利とプライバシー確認まで利用しない。
+  corroboration_sources: []
+  derivatives: []
+  uncertainty: 前向き観察13例・単一術者。出血による開腹移行1例。順序は固定ではない。補足動画の個別権利未確認。
+  publication_info:
+    status: licence_verified
+    created: '2026-12-31'
+    registered_at: null
+    reviewed_by: Dot (independent original check)
+    reviewed_at: '2026-12-31'
+- record_type: procedure_source
+  id: PS-404
+  src_id: SRC-9669
+  procedure:
+    name_ja: 腹腔鏡下子宮腺筋症切除術（術中超音波エラストグラフィ下）
+    name_en: Laparoscopic adenomyomectomy under real-time intraoperative ultrasound elastography guidance
+    approach:
+    - 腹腔鏡
+    field: 婦人科
+    variant_note: 原典記載の術式・変法に限定。
+  source: 'Ota Y, Ota K, Takahashi T, Suzuki S, Sano R, Shiota M. New surgical technique of laparoscopic resection of adenomyosis
+    under real-time intraoperative ultrasound elastography guidance: A case report. Heliyon. 2020;6(8):e04628.'
+  doi: 10.1016/j.heliyon.2020.e04628
+  pmid: '32793836'
+  pmcid: PMC7408330
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7408330/
+  license:
+    license: CC BY 4.0
+    statement: This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).
+    evidence_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7408330/
+    verified_at: '2026-12-31'
+    verified_by: Dot (independent original check)
+    third_party_material: present
+    third_party_note: 1症例。訂正 DOI10.1016/j.heliyon.2020.e04868 で旧付随動画に患者識別番号が映っていたため削除・修正と明記。旧動画の取得・再配布禁止。修正版も権利・プライバシー個別確認前は使用不可。
+      図表・動画は個別の権利確認まで再利用対象外。
+    reuse_scope: text_only
+    link_check:
+      status: matched
+      observed_url: http://creativecommons.org/licenses/by/4.0/
+      checked_at: '2026-12-31'
+      checked_by: Dot independent review
+      note: 記事内の表示文と表示URIまたはリンク先を照合。
+    license_url: https://creativecommons.org/licenses/by/4.0/
+  step_map:
+  - §2 Case presentation
+  - Figures 2–4
+  step_coverage:
+    positioning: false
+    access: true
+    exposure: true
+    main_steps: true
+    extraction_closure: false
+    pitfalls_bailout: false
+  step_completeness: main_steps_traceable
+  supplementary_media:
+    status: not_checked
+    note: 素材は取得・転載せず、個別の権利とプライバシー確認まで利用しない。
+  corroboration_sources: []
+  derivatives: []
+  uncertainty: 1症例。訂正 DOI10.1016/j.heliyon.2020.e04868 で旧付随動画に患者識別番号が映っていたため削除・修正と明記。旧動画の取得・再配布禁止。修正版も権利・プライバシー個別確認前は使用不可。
+  publication_info:
+    status: licence_verified
+    created: '2026-12-31'
+    registered_at: null
+    reviewed_by: Dot (independent original check)
+    reviewed_at: '2026-12-31'
+- record_type: procedure_source
+  id: PS-405
+  src_id: SRC-9670
+  procedure:
+    name_ja: ロボット支援下大静脈腫瘍栓摘除術（Mayo III/IV、腫瘍栓高の段階的低下）
+    name_en: Robot-assisted inferior vena cava thrombectomy for Mayo III/IV tumor thrombus, step-by-step lowering of thrombus
+      height
+    approach:
+    - ロボット支援
+    field: 泌尿器腫瘍・肝胆膵外科
+    variant_note: 原典記載の術式・変法に限定。
+  source: Zhao GD, Zhang XP, Hu MG, Huang QB, Xu S, Wang BJ, Ma X, Zhang X, Zou WB, Zhang X, Zhao ZM, Tan XL, Chou S, Wang
+    G, Liu R. Step-by-step and orderly lowering of the height of inferior vena cava tumor thrombus is the key to robot-assisted
+    thrombectomy for Mayo III/IV tumor thrombus. BMC Cancer. 2022;22:151.
+  doi: 10.1186/s12885-022-09235-7
+  pmid: '35130848'
+  pmcid: PMC8822687
+  url: https://bmccancer.biomedcentral.com/counter/pdf/10.1186/s12885-022-09235-7.pdf
+  license:
+    license: CC BY 4.0
+    statement: Creative Commons Attribution 4.0 International License
+    evidence_url: https://bmccancer.biomedcentral.com/counter/pdf/10.1186/s12885-022-09235-7.pdf
+    verified_at: '2026-12-31'
+    verified_by: Dot (independent original check)
+    third_party_material: present
+    third_party_note: 単施設18例、同一多診療科チーム。開腹移行2例。CPB選択は通常手順の一部、ベイルアウトとは区別。独立技能検証なし。 図表・動画は個別の権利確認まで再利用対象外。
+    reuse_scope: text_only
+    link_check:
+      status: matched
+      observed_url: http://creativecommons.org/licenses/by/4.0/
+      checked_at: '2026-12-31'
+      checked_by: Dot independent review
+      note: 記事内の表示文と表示URIまたはリンク先を照合。
+    license_url: https://creativecommons.org/licenses/by/4.0/
+  step_map:
+  - Operative procedures; two sections
+  - Figures 1–3
+  step_coverage:
+    positioning: false
+    access: true
+    exposure: true
+    main_steps: true
+    extraction_closure: false
+    pitfalls_bailout: false
+  step_completeness: main_steps_traceable
+  supplementary_media:
+    status: not_checked
+    note: 素材は取得・転載せず、個別の権利とプライバシー確認まで利用しない。
+  corroboration_sources: []
+  derivatives: []
+  uncertainty: 単施設18例、同一多診療科チーム。開腹移行2例。CPB選択は通常手順の一部、ベイルアウトとは区別。独立技能検証なし。
+  publication_info:
+    status: licence_verified
+    created: '2026-12-31'
+    registered_at: null
+    reviewed_by: Dot (independent original check)
+    reviewed_at: '2026-12-31'

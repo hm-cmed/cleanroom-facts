@@ -2824,3 +2824,74 @@
   - date: '2026-11-01'
     by: claude-code
     change: 取り込み：raw/64_brushup_a.md から（新形式。legal_basis・source_class は原本の値）
+- id: GY-064
+  domain: GY
+  subdomain: 子宮摘出術
+  assertion:
+    plain_statement_ja: 良性疾患の子宮摘出術63RCT、7470人の解析で、膀胱損傷9.2件、尿管損傷3.1件、全尿路損傷12.9件/1000人が報告された。腹腔鏡下全摘の尿管損傷は開腹に対してOR 7.74（95%CI
+      2.46–24.37）と推定されたが、別の観察研究中心のレビューで良性疾患の尿管損傷推定頻度は腹腔鏡2.62・開腹2.55件/1000件だった。
+    condition:
+      region: 国際
+      対象: 子宮摘出術
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9636
+    source: Cassani C, Spinillo A, Dominoni M, Gardella B. Int Urogynecol J. 2026;37:2791–2798.
+    doi: 10.1007/s00192-026-06566-y
+    pmid: '41882424'
+    pmcid: PMC13649814
+    url: https://doi.org/10.1007/s00192-026-06566-y
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: 'SRC-9652: Wei et al. Int Urogynecol J. 2023;34:371–389. https://doi.org/10.1007/s00192-022-05339-7'
+  uncertainty: 手法・対象・定義により推定値が変動する。 レビュー間の収載研究重複があり得るため、独立再現とはみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-108を独立原典照合・重複確認後に修正。正式識別子検証および専門家監修前。
+- id: GY-065
+  domain: GY
+  subdomain: 子宮摘出術
+  assertion:
+    plain_statement_ja: 良性疾患の腹腔鏡・ロボット支援子宮摘出後の腟断端離開は26件10039人のレビューで0.7%（95%CI 0.4–1.1）、RCTのみでは1.4%と報告された。良悪性・開腹を含む別集団の研究では1.0%（0.7–1.3）だった。
+    condition:
+      region: 国際
+      対象: 子宮摘出術
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9637
+    source: Zorzato et al. Medicina. 2025;61:647.
+    doi: 10.3390/medicina61040647
+    pmid: '40282938'
+    pmcid: PMC12028423
+    url: https://doi.org/10.3390/medicina61040647
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: 'SRC-9653: Eoh KJ et al. J Clin Med. 2023;12:3001. https://doi.org/10.3390/jcm12083001'
+  uncertainty: 対象集団と研究デザインの差に留意。 レビュー間の収載研究重複があり得るため、独立再現とはみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-109を独立原典照合・重複確認後に修正。正式識別子検証および専門家監修前。

@@ -2580,3 +2580,38 @@
   - date: '2026-12-18'
     by: claude-code
     change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
+- id: LC-057
+  domain: LC
+  subdomain: 肺葉切除術
+  assertion:
+    plain_statement_ja: 単孔式VATS肺葉切除と多孔式の2021年20研究4700例の統合では単孔式の合併症OR 0.76（95%CI 0.62–0.93）、ドレーン期間−0.63日、在院−0.54日、疼痛スコア−0.57と報告された。2023年の単施設RCTでは疼痛NRS・在院・ドレーン期間に有意差を認めなかった。
+    condition:
+      region: 国際
+      対象: 肺葉切除術
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9656
+    source: Magouliotis et al. Lung. 2021;199:43–53.
+    doi: 10.1007/s00408-020-00411-9
+    pmid: '33388973'
+    pmcid: PMC7929953
+    url: https://doi.org/10.1007/s00408-020-00411-9
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: null
+  uncertainty: 後ろ向き研究中心。2021年の訂正はオープンアクセス化に関する変更（DOI10.1007/s00408-021-00428-8）。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-305を独立原典照合・修正。正式識別子検証及び専門家監修前。

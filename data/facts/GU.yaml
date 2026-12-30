@@ -2164,3 +2164,74 @@
   - date: '2026-12-29'
     by: claude-code
     change: 取り込み：raw/GU044_048_ingest.md から（新形式。legal_basis・source_class は原本の値）
+- id: GU-049
+  domain: GU
+  subdomain: 腎細胞癌
+  assertion:
+    plain_statement_ja: T1b（4–7 cm）腎細胞癌の16後ろ向き研究33117人のレビューでは、部分切除と全摘で5年・10年の全生存、無再発生存に有意差を認めなかった。癌特異的生存には全摘優位の推定もあり、腎機能温存は部分切除が良好だった。
+    condition:
+      region: 国際
+      対象: 腎細胞癌
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9638
+    source: Jiang YL et al. BMC Urol. 2019;19:48.
+    doi: 10.1186/s12894-019-0480-6
+    pmid: '31174522'
+    pmcid: PMC6554915
+    url: https://doi.org/10.1186/s12894-019-0480-6
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: null
+  uncertainty: 選択バイアスを伴う比較研究であり、同等性や因果効果を確立しない。 レビュー間の収載研究重複があり得るため、独立再現とはみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-201を独立原典照合・重複確認後に修正。正式識別子検証および専門家監修前。
+- id: GU-050
+  domain: GU
+  subdomain: 腎部分切除術
+  assertion:
+    plain_statement_ja: ロボット支援と開腹腎部分切除の8非無作為研究3418人のレビューで、合併症19.3%対29.5%（OR 0.53、95%CI 0.42–0.67）、在院日数平均差−2.78日、出血量−106.83
+      mL、手術時間+40.89分と報告された。
+    condition:
+      region: 国際
+      対象: 腎部分切除術
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9639
+    source: Wu Z et al. PLoS One. 2014;9:e94878.
+    doi: 10.1371/journal.pone.0094878
+    pmid: '24740259'
+    pmcid: PMC3989253
+    url: https://doi.org/10.1371/journal.pone.0094878
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: null
+  uncertainty: 非無作為比較であり交絡が残る。 レビュー間の収載研究重複があり得るため、独立再現とはみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-202を独立原典照合・重複確認後に修正。正式識別子検証および専門家監修前。

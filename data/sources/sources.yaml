@@ -60261,3 +60261,865 @@
   - date: '2026-12-30'
     by: dot
     change: 虫垂切除資料レコードの独立受け入れ検査。
+- id: SRC-9617
+  legacy_id: null
+  title: 'Elzahaby IA, Hamdy M, Abdallah A. Lateral Route Endoscopic Thyroidectomy with gas Insufflation: Proposed Critical
+    View of Safety. World J Surg. 2023.'
+  citation: 'Elzahaby IA, Hamdy M, Abdallah A. Lateral Route Endoscopic Thyroidectomy with gas Insufflation: Proposed Critical
+    View of Safety. World J Surg. 2023.'
+  doi: 10.1007/s00268-023-06977-8
+  pmid: '36971788'
+  pmcid: PMC10229712
+  license_note: CC BY 4.0（原典：https://link.springer.com/article/10.1007/s00268-023-06977-8）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式資料PS-101独立書誌・ライセンス確認。
+- id: SRC-9618
+  legacy_id: null
+  title: 'Puntambekar SP, Palep RJ, Patil AM, Rayate NV, Joshi SN, Agarwal GA, Joshi M. Endoscopic thyroidectomy: Our technique.
+    J Minim Access Surg. 2007;3(3):91-97.'
+  citation: 'Puntambekar SP, Palep RJ, Patil AM, Rayate NV, Joshi SN, Agarwal GA, Joshi M. Endoscopic thyroidectomy: Our technique.
+    J Minim Access Surg. 2007;3(3):91-97.'
+  doi: 10.4103/0972-9941.37191
+  pmid: '19789664'
+  pmcid: PMC2749190
+  license_note: CC Attribution (version and restrictions unconfirmed)（原典：https://pmc.ncbi.nlm.nih.gov/articles/PMC2749190/）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: UNKNOWN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式資料PS-102独立書誌・ライセンス確認。
+- id: SRC-9619
+  legacy_id: null
+  title: 'Ngo DQ, Le DT, Hoang GN, Ngo QX, Le QV. Case Report: Transoral Endoscopic Thyroidectomy via Vestibular Approach
+    in Pediatric Thyroid Cancer. Front Pediatr. 2021;9:765278.'
+  citation: 'Ngo DQ, Le DT, Hoang GN, Ngo QX, Le QV. Case Report: Transoral Endoscopic Thyroidectomy via Vestibular Approach
+    in Pediatric Thyroid Cancer. Front Pediatr. 2021;9:765278.'
+  doi: 10.3389/fped.2021.765278
+  pmid: '34765577'
+  pmcid: PMC8576349
+  license_note: CC BY 4.0（原典：https://www.frontiersin.org/journals/pediatrics/articles/10.3389/fped.2021.765278/full）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式資料PS-103独立書誌・ライセンス確認。
+- id: SRC-9620
+  legacy_id: null
+  title: Ha QV, Nguyen TH, Nguyen HV, Le XA, Tran KH. Hepatectomy using a combination of extrafascial extrahepatic (Takasaki
+    approach) and extrafascial intrahepatic pedicle approaches (Ton That Tung approach). J Surg Case Rep. 2021;2021(10):rjab419.
+  citation: Ha QV, Nguyen TH, Nguyen HV, Le XA, Tran KH. Hepatectomy using a combination of extrafascial extrahepatic (Takasaki
+    approach) and extrafascial intrahepatic pedicle approaches (Ton That Tung approach). J Surg Case Rep. 2021;2021(10):rjab419.
+  doi: 10.1093/jscr/rjab419
+  pmid: '34616541'
+  pmcid: PMC8489969
+  license_note: CC BY 4.0（原典：https://pmc.ncbi.nlm.nih.gov/articles/PMC8489969/）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式資料PS-104独立書誌・ライセンス確認。
+- id: SRC-9621
+  legacy_id: null
+  title: Takagi K, Umeda Y, Kuise T, Yoshida R, Yoshida K, Yasui K, Tani Y, Yagi T, Fujiwara T. A novel modified hanging maneuver
+    in laparoscopic left hemihepatectomy. Int J Surg Case Rep. 2020;76:251-253.
+  citation: Takagi K, Umeda Y, Kuise T, Yoshida R, Yoshida K, Yasui K, Tani Y, Yagi T, Fujiwara T. A novel modified hanging
+    maneuver in laparoscopic left hemihepatectomy. Int J Surg Case Rep. 2020;76:251-253.
+  doi: 10.1016/j.ijscr.2020.10.002
+  pmid: '33053483'
+  pmcid: PMC7566195
+  license_note: CC BY 4.0（原典：https://ousar.lib.okayama-u.ac.jp/files/public/6/61053/2021012911063483220/fulltext.pdf）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式資料PS-105独立書誌・ライセンス確認。
+- id: SRC-9622
+  legacy_id: null
+  title: 'Lampé R, Margitai N, Török P, Lukács L, Orosz M. A Stepwise Anatomy-Based Protocol for Total Laparoscopic Hysterectomy:
+    Educational Tool with Broad Clinical Utility. Diagnostics (Basel). 2025;15(14):1736.'
+  citation: 'Lampé R, Margitai N, Török P, Lukács L, Orosz M. A Stepwise Anatomy-Based Protocol for Total Laparoscopic Hysterectomy:
+    Educational Tool with Broad Clinical Utility. Diagnostics (Basel). 2025;15(14):1736.'
+  doi: 10.3390/diagnostics15141736
+  pmid: '40722486'
+  pmcid: PMC12293941
+  license_note: CC BY 4.0（原典：https://www.mdpi.com/2075-4418/15/14/1736）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式資料PS-106独立書誌・ライセンス確認。
+- id: SRC-9623
+  legacy_id: null
+  title: Meeuwsen FC, van Luyn F, Blikkendaal MD, Jansen FW, van den Dobbelsteen JJ. Surgical phase modelling in minimal invasive
+    surgery. Surg Endosc. 2019;33(5):1426-1432.
+  citation: Meeuwsen FC, van Luyn F, Blikkendaal MD, Jansen FW, van den Dobbelsteen JJ. Surgical phase modelling in minimal
+    invasive surgery. Surg Endosc. 2019;33(5):1426-1432.
+  doi: 10.1007/s00464-018-6417-4
+  pmid: '30187202'
+  pmcid: PMC6484813
+  license_note: CC BY 4.0（原典：https://link.springer.com/article/10.1007/s00464-018-6417-4）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式資料PS-107独立書誌・ライセンス確認。
+- id: SRC-9624
+  legacy_id: null
+  title: 'Bianchi A, Cianflone F, Migliorini F, Cerruto MA, Tafuri A, Antonelli A. Retroperitoneal approach for robot-assisted
+    partial nephrectomy: a step-by-step description of surgical technique. Mini-invasive Surg. 2021;5:37.'
+  citation: 'Bianchi A, Cianflone F, Migliorini F, Cerruto MA, Tafuri A, Antonelli A. Retroperitoneal approach for robot-assisted
+    partial nephrectomy: a step-by-step description of surgical technique. Mini-invasive Surg. 2021;5:37.'
+  doi: 10.20517/2574-1225.2021.64
+  pmid: null
+  pmcid: null
+  license_note: CC BY 4.0（原典：https://www.oaepublish.com/articles/2574-1225.2021.64）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式資料PS-201独立書誌・ライセンス確認。
+- id: SRC-9625
+  legacy_id: null
+  title: 'Serni S, Pecoraro A, Sessa F, Gemma L, Greco I, Barzaghi P, et al. Robot-Assisted Laparoscopic Living Donor Nephrectomy:
+    The University of Florence Technique. Front Surg. 2021;7:588215.'
+  citation: 'Serni S, Pecoraro A, Sessa F, Gemma L, Greco I, Barzaghi P, et al. Robot-Assisted Laparoscopic Living Donor Nephrectomy:
+    The University of Florence Technique. Front Surg. 2021;7:588215.'
+  doi: 10.3389/fsurg.2020.588215
+  pmid: '33521044'
+  pmcid: PMC7844329
+  license_note: CC BY 4.0（原典：https://www.frontiersin.org/journals/surgery/articles/10.3389/fsurg.2020.588215/full）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式資料PS-202独立書誌・ライセンス確認。
+- id: SRC-9626
+  legacy_id: null
+  title: 'Vasiliadis AV, Giovanoulis V, Santas R, Dimitriadis T, Batailler C, Lustig S. The Anatomic-Atraumatic-Anterior Reconstructive
+    Technique (A-A-ART) for total hip arthroplasty: A step-by-step pictorial guide to a minimally invasive approach for hip
+    osteoarthritis. SICOT-J. 2026;12:81.'
+  citation: 'Vasiliadis AV, Giovanoulis V, Santas R, Dimitriadis T, Batailler C, Lustig S. The Anatomic-Atraumatic-Anterior
+    Reconstructive Technique (A-A-ART) for total hip arthroplasty: A step-by-step pictorial guide to a minimally invasive
+    approach for hip osteoarthritis. SICOT-J. 2026;12:81.'
+  doi: 10.1051/sicotj/2026071
+  pmid: '42932859'
+  pmcid: PMC13707258
+  license_note: CC BY 4.0（原典：https://pmc.ncbi.nlm.nih.gov/articles/PMC13707258/pdf/#page=1）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式資料PS-203独立書誌・ライセンス確認。
+- id: SRC-9627
+  legacy_id: null
+  title: Kutzner KP, Donner S, Schneider M, Pfeil J, Rehbein P. One-stage bilateral implantation of a calcar-guided short-stem
+    in total hip arthroplasty. Oper Orthop Traumatol. 2017;29:180-192.
+  citation: Kutzner KP, Donner S, Schneider M, Pfeil J, Rehbein P. One-stage bilateral implantation of a calcar-guided short-stem
+    in total hip arthroplasty. Oper Orthop Traumatol. 2017;29:180-192.
+  doi: 10.1007/s00064-016-0481-5
+  pmid: '28160028'
+  pmcid: PMC5378759
+  license_note: CC BY 4.0（原典：https://link.springer.com/content/pdf/10.1007/s00064-016-0481-5.pdf）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式資料PS-204独立書誌・ライセンス確認。
+- id: SRC-9628
+  legacy_id: null
+  title: 'Zheng B, Wang B, Li Z, Qu Y, Qiu J. A modified method for precise anastomosis during laparoscopic low anterior resection
+    for rectal cancer: the first clinical experience and application. BMC Surg. 2024;24:50.'
+  citation: 'Zheng B, Wang B, Li Z, Qu Y, Qiu J. A modified method for precise anastomosis during laparoscopic low anterior
+    resection for rectal cancer: the first clinical experience and application. BMC Surg. 2024;24:50.'
+  doi: 10.1186/s12893-024-02335-0
+  pmid: '38336762'
+  pmcid: PMC10858553
+  license_note: CC BY 4.0（原典：https://link.springer.com/article/10.1186/s12893-024-02335-0）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式資料PS-205独立書誌・ライセンス確認。
+- id: SRC-9629
+  legacy_id: null
+  title: Kaijser MA, van Ramshorst GH, Emous M, Veeger NJGM, van Wagensveld BA, Pierie JEN. A Delphi Consensus of the Crucial
+    Steps in Gastric Bypass and Sleeve Gastrectomy Procedures in the Netherlands. Obes Surg. 2018;28(9):2634-2643.
+  citation: Kaijser MA, van Ramshorst GH, Emous M, Veeger NJGM, van Wagensveld BA, Pierie JEN. A Delphi Consensus of the Crucial
+    Steps in Gastric Bypass and Sleeve Gastrectomy Procedures in the Netherlands. Obes Surg. 2018;28(9):2634-2643.
+  doi: 10.1007/s11695-018-3219-7
+  pmid: '29633151'
+  pmcid: PMC6132743
+  license_note: CC BY 4.0（原典：https://link.springer.com/article/10.1007/s11695-018-3219-7）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式資料PS-206独立書誌・ライセンス確認。
+- id: SRC-9630
+  legacy_id: null
+  title: 'Liu Y, Wang C, Wang X, Yan R, Chu L, Chen X. Case report: Transvaginal single-port extraperitoneal laparoscopic
+    sacrospinous ligament fixation for apical prolapse: A single-center case series. Front Surg. 2023;10:1066622.'
+  citation: 'Liu Y, Wang C, Wang X, Yan R, Chu L, Chen X. Case report: Transvaginal single-port extraperitoneal laparoscopic
+    sacrospinous ligament fixation for apical prolapse: A single-center case series. Front Surg. 2023;10:1066622.'
+  doi: 10.3389/fsurg.2023.1066622
+  pmid: '37065998'
+  pmcid: PMC10090387
+  license_note: CC BY 4.0（原典：https://www.frontiersin.org/journals/surgery/articles/10.3389/fsurg.2023.1066622/full）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式資料PS-208独立書誌・ライセンス確認。
+- id: SRC-9631
+  legacy_id: null
+  title: Awawda et al. Front Endocrinol. 2026;17:1764332.
+  citation: Awawda et al. Front Endocrinol. 2026;17:1764332.
+  doi: 10.3389/fendo.2026.1764332
+  pmid: '42137353'
+  pmcid: PMC13167572
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-101の原典書誌。
+- id: SRC-9632
+  legacy_id: null
+  title: Merchavy S et al. Biomedicines. 2025;13:2516.
+  citation: Merchavy S et al. Biomedicines. 2025;13:2516.
+  doi: 10.3390/biomedicines13102516
+  pmid: '41153796'
+  pmcid: PMC12561866
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-102の原典書誌。
+- id: SRC-9633
+  legacy_id: null
+  title: Li et al. Front Endocrinol. 2023;14:1256209.
+  citation: Li et al. Front Endocrinol. 2023;14:1256209.
+  doi: 10.3389/fendo.2023.1256209
+  pmid: '38111707'
+  pmcid: PMC10726028
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-104の原典書誌。
+- id: SRC-9634
+  legacy_id: null
+  title: Mithany RH et al. Cureus. 2023;15:e47274.
+  citation: Mithany RH et al. Cureus. 2023;15:e47274.
+  doi: 10.7759/cureus.47274
+  pmid: '37859673'
+  pmcid: PMC10584273
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-105の原典書誌。
+- id: SRC-9635
+  legacy_id: null
+  title: Tan Y et al. PLoS One. 2017;12:e0186930.
+  citation: Tan Y et al. PLoS One. 2017;12:e0186930.
+  doi: 10.1371/journal.pone.0186930
+  pmid: '29073257'
+  pmcid: PMC5658101
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-106の原典書誌。
+- id: SRC-9636
+  legacy_id: null
+  title: Cassani C, Spinillo A, Dominoni M, Gardella B. Int Urogynecol J. 2026;37:2791–2798.
+  citation: Cassani C, Spinillo A, Dominoni M, Gardella B. Int Urogynecol J. 2026;37:2791–2798.
+  doi: 10.1007/s00192-026-06566-y
+  pmid: '41882424'
+  pmcid: PMC13649814
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-108の原典書誌。
+- id: SRC-9637
+  legacy_id: null
+  title: Zorzato et al. Medicina. 2025;61:647.
+  citation: Zorzato et al. Medicina. 2025;61:647.
+  doi: 10.3390/medicina61040647
+  pmid: '40282938'
+  pmcid: PMC12028423
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-109の原典書誌。
+- id: SRC-9638
+  legacy_id: null
+  title: Jiang YL et al. BMC Urol. 2019;19:48.
+  citation: Jiang YL et al. BMC Urol. 2019;19:48.
+  doi: 10.1186/s12894-019-0480-6
+  pmid: '31174522'
+  pmcid: PMC6554915
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-201の原典書誌。
+- id: SRC-9639
+  legacy_id: null
+  title: Wu Z et al. PLoS One. 2014;9:e94878.
+  citation: Wu Z et al. PLoS One. 2014;9:e94878.
+  doi: 10.1371/journal.pone.0094878
+  pmid: '24740259'
+  pmcid: PMC3989253
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-202の原典書誌。
+- id: SRC-9640
+  legacy_id: null
+  title: Khajeh E et al. J Robot Surg. 2023;17:2513–2526.
+  citation: Khajeh E et al. J Robot Surg. 2023;17:2513–2526.
+  doi: 10.1007/s11701-023-01681-0
+  pmid: '37531044'
+  pmcid: PMC10492879
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-203の原典書誌。
+- id: SRC-9641
+  legacy_id: null
+  title: Ang JJM et al. Eur J Orthop Surg Traumatol. 2023;33:2773–2792.
+  citation: Ang JJM et al. Eur J Orthop Surg Traumatol. 2023;33:2773–2792.
+  doi: 10.1007/s00590-023-03528-8
+  pmid: '37010580'
+  pmcid: PMC10504117
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-204の原典書誌。
+- id: SRC-9642
+  legacy_id: null
+  title: Patel N et al. Cureus. 2023;15:e34829.
+  citation: Patel N et al. Cureus. 2023;15:e34829.
+  doi: 10.7759/cureus.34829
+  pmid: '36919077'
+  pmcid: PMC10008322
+  license_note: CC BY 3.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-205の原典書誌。
+- id: SRC-9643
+  legacy_id: null
+  title: Tian P et al. J Orthop Surg Res. 2017;12:31.
+  citation: Tian P et al. J Orthop Surg Res. 2017;12:31.
+  doi: 10.1186/s13018-017-0527-x
+  pmid: '28212661'
+  pmcid: PMC5316222
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-206の原典書誌。
+- id: SRC-9644
+  legacy_id: null
+  title: Gu L et al. BMC Surg. 2020;20:30.
+  citation: Gu L et al. BMC Surg. 2020;20:30.
+  doi: 10.1186/s12893-020-00695-x
+  pmid: '32050953'
+  pmcid: PMC7014764
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-207の原典書誌。
+- id: SRC-9645
+  legacy_id: null
+  title: Braghetto I et al. ABCD Arq Bras Cir Dig. 2025;38:e1910.
+  citation: Braghetto I et al. ABCD Arq Bras Cir Dig. 2025;38:e1910.
+  doi: 10.1590/0102-67202025000041e1910
+  pmid: '41221976'
+  pmcid: PMC12606783
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-208の原典書誌。
+- id: SRC-9646
+  legacy_id: null
+  title: Gu WL, Wu SW. World J Surg Oncol. 2015;13:9.
+  citation: Gu WL, Wu SW. World J Surg Oncol. 2015;13:9.
+  doi: 10.1186/s12957-014-0417-1
+  pmid: '25617234'
+  pmcid: PMC4311499
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-210の原典書誌。
+- id: SRC-9647
+  legacy_id: null
+  title: Yang X, Ouyang W, Ma P. Front Surg. 2026;12:1731701.
+  citation: Yang X, Ouyang W, Ma P. Front Surg. 2026;12:1731701.
+  doi: 10.3389/fsurg.2025.1731701
+  pmid: '41573254'
+  pmcid: PMC12819817
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 第2陣の独立照合で追加確認した比較資料。
+- id: SRC-9648
+  legacy_id: null
+  title: Saxe A, Idris M, Gemechu J. Diagnostics. 2024;14:860.
+  citation: Saxe A, Idris M, Gemechu J. Diagnostics. 2024;14:860.
+  doi: 10.3390/diagnostics14090860
+  pmid: '38732275'
+  pmcid: PMC11083343
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 第2陣の独立照合で追加確認した比較資料。
+- id: SRC-9649
+  legacy_id: null
+  title: Hindawi MD et al. Langenbecks Arch Surg. 2024;409:204.
+  citation: Hindawi MD et al. Langenbecks Arch Surg. 2024;409:204.
+  doi: 10.1007/s00423-024-03377-x
+  pmid: '38963576'
+  pmcid: PMC11224072
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 第2陣の独立照合で追加確認した比較資料。
+- id: SRC-9650
+  legacy_id: null
+  title: Sijberden JP et al. Lancet Reg Health Eur. 2025;51:101228.
+  citation: Sijberden JP et al. Lancet Reg Health Eur. 2025;51:101228.
+  doi: 10.1016/j.lanepe.2025.101228
+  pmid: '40060302'
+  pmcid: PMC11889631
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 第2陣の独立照合で追加確認した比較資料。
+- id: SRC-9651
+  legacy_id: null
+  title: Dai XM et al. World J Surg Oncol. 2022;20:299.
+  citation: Dai XM et al. World J Surg Oncol. 2022;20:299.
+  doi: 10.1186/s12957-022-02770-4
+  pmid: '36117165'
+  pmcid: PMC9484142
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 第2陣の独立照合で追加確認した比較資料。
+- id: SRC-9652
+  legacy_id: null
+  title: Wei et al. Int Urogynecol J. 2023;34:371–389.
+  citation: Wei et al. Int Urogynecol J. 2023;34:371–389.
+  doi: 10.1007/s00192-022-05339-7
+  pmid: '36251061'
+  pmcid: PMC9870963
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 第2陣の独立照合で追加確認した比較資料。
+- id: SRC-9653
+  legacy_id: null
+  title: Eoh KJ et al. J Clin Med. 2023;12:3001.
+  citation: Eoh KJ et al. J Clin Med. 2023;12:3001.
+  doi: 10.3390/jcm12083001
+  pmid: '37109333'
+  pmcid: PMC10142584
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 第2陣の独立照合で追加確認した比較資料。
+- id: SRC-9654
+  legacy_id: null
+  title: Yan Y et al. Front Oncol. 2023;12:1093395.
+  citation: Yan Y et al. Front Oncol. 2023;12:1093395.
+  doi: 10.3389/fonc.2022.1093395
+  pmid: '36761416'
+  pmcid: PMC9905842
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-302の原典書誌。
+- id: SRC-9655
+  legacy_id: null
+  title: Tang et al. Front Oncol. 2024;14:1486504.
+  citation: Tang et al. Front Oncol. 2024;14:1486504.
+  doi: 10.3389/fonc.2024.1486504
+  pmid: '39629002'
+  pmcid: PMC11611710
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-303の原典書誌。
+- id: SRC-9656
+  legacy_id: null
+  title: Magouliotis et al. Lung. 2021;199:43–53.
+  citation: Magouliotis et al. Lung. 2021;199:43–53.
+  doi: 10.1007/s00408-020-00411-9
+  pmid: '33388973'
+  pmcid: PMC7929953
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-305の原典書誌。
+- id: SRC-9657
+  legacy_id: null
+  title: Qin C et al. PLoS One. 2014;9(1):e87465.
+  citation: Qin C et al. PLoS One. 2014;9(1):e87465.
+  doi: 10.1371/journal.pone.0087465
+  pmid: '24498112'
+  pmcid: PMC3909181
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-308の原典書誌。
+- id: SRC-9658
+  legacy_id: null
+  title: Vienneau JR et al. Cureus. 2024;16(11):e73066.
+  citation: Vienneau JR et al. Cureus. 2024;16(11):e73066.
+  doi: 10.7759/cureus.73066
+  pmid: '39507610'
+  pmcid: PMC11540110
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-309の原典書誌。
+- id: SRC-9659
+  legacy_id: null
+  title: Feng S et al. J Cardiothorac Surg. 2023;18:54.
+  citation: Feng S et al. J Cardiothorac Surg. 2023;18:54.
+  doi: 10.1186/s13019-023-02101-y
+  pmid: '36732810'
+  pmcid: PMC9893531
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-310の原典書誌。
+- id: SRC-9660
+  legacy_id: null
+  title: Caldonazo T et al. Sci Rep. 2022;12:22164.
+  citation: Caldonazo T et al. Sci Rep. 2022;12:22164.
+  doi: 10.1038/s41598-022-25853-4
+  pmid: '36550130'
+  pmcid: PMC9780238
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-311の原典書誌。
+- id: SRC-9661
+  legacy_id: null
+  title: Bundhun PK et al. Cardiovasc Diabetol. 2016;15:2.
+  citation: Bundhun PK et al. Cardiovasc Diabetol. 2016;15:2.
+  doi: 10.1186/s12933-015-0323-z
+  pmid: '26739589'
+  pmcid: PMC4702412
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式PROC-K-312の原典書誌。
+- id: SRC-9662
+  legacy_id: null
+  title: Kallingal GJS, Swain S, Darwiche F, Punnen S, Manoharan M, Gonzalgo ML, Parekh DJ. Robotic Partial Nephrectomy with
+    the Da Vinci Xi. Adv Urol. 2016;2016:9675095.
+  citation: Kallingal GJS, Swain S, Darwiche F, Punnen S, Manoharan M, Gonzalgo ML, Parekh DJ. Robotic Partial Nephrectomy
+    with the Da Vinci Xi. Adv Urol. 2016;2016:9675095.
+  doi: 10.1155/2016/9675095
+  pmid: '26977144'
+  pmcid: PMC4762997
+  license_note: CC Attribution (version and restrictions unconfirmed)（原典：https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4762997/）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: UNKNOWN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式資料PS-301独立書誌・ライセンス確認。
+- id: SRC-9663
+  legacy_id: null
+  title: Hemal S, Sobhani S. Single-port robot assisted partial nephrectomy via the supine anterior retroperitoneal approach
+    (SARA). Urol Case Rep. 2025 (Collection date 2025 May).
+  citation: Hemal S, Sobhani S. Single-port robot assisted partial nephrectomy via the supine anterior retroperitoneal approach
+    (SARA). Urol Case Rep. 2025 (Collection date 2025 May).
+  doi: 10.1016/j.eucr.2025.103002
+  pmid: '40161872'
+  pmcid: PMC11950739
+  license_note: CC BY 4.0（原典：https://pmc.ncbi.nlm.nih.gov/articles/PMC11950739/pdf/）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式資料PS-302独立書誌・ライセンス確認。
+- id: SRC-9664
+  legacy_id: null
+  title: 'Formisano G, Ferraro L, Salaj A, Giuratrabocchetta S, Piccolo G, Di Raimondo G, Bianchi PP. Robotic Total Mesorectal
+    Excision for Low Rectal Cancer: A Narrative Review and Description of the Technique. J Clin Med. 2023;12(14):4859.'
+  citation: 'Formisano G, Ferraro L, Salaj A, Giuratrabocchetta S, Piccolo G, Di Raimondo G, Bianchi PP. Robotic Total Mesorectal
+    Excision for Low Rectal Cancer: A Narrative Review and Description of the Technique. J Clin Med. 2023;12(14):4859.'
+  doi: 10.3390/jcm12144859
+  pmid: '37510973'
+  pmcid: PMC10381747
+  license_note: CC BY 4.0（原典：https://www.mdpi.com/2077-0383/12/14/4859）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式資料PS-303独立書誌・ライセンス確認。
+- id: SRC-9665
+  legacy_id: null
+  title: Tomada EP, Azevedo J, Fernandez LM, Spinelli A, Parvaiz A. Key steps in exposure techniques for robotic total mesorectal
+    excision (TME). Tech Coloproctol. 2025;29(1):35.
+  citation: Tomada EP, Azevedo J, Fernandez LM, Spinelli A, Parvaiz A. Key steps in exposure techniques for robotic total
+    mesorectal excision (TME). Tech Coloproctol. 2025;29(1):35.
+  doi: 10.1007/s10151-024-03064-5
+  pmid: '39739132'
+  pmcid: PMC11685266
+  license_note: CC BY 4.0（原典：https://pmc.ncbi.nlm.nih.gov/articles/PMC11685266/pdf/）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式資料PS-304独立書誌・ライセンス確認。
+- id: SRC-9666
+  legacy_id: null
+  title: 'Chou TC, Lee CH, Soong RS, Chen YC. A simple and effective technique for laparoscopic gastrorrhaphy: modified Graham''s
+    patch with barbed suture. BMC Surg. 2023;23:295.'
+  citation: 'Chou TC, Lee CH, Soong RS, Chen YC. A simple and effective technique for laparoscopic gastrorrhaphy: modified
+    Graham''s patch with barbed suture. BMC Surg. 2023;23:295.'
+  doi: 10.1186/s12893-023-02192-3
+  pmid: '37759211'
+  pmcid: PMC10537802
+  license_note: CC BY 4.0（原典：https://bmcsurg.biomedcentral.com/counter/pdf/10.1186/s12893-023-02192-3.pdf）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式資料PS-401独立書誌・ライセンス確認。
+- id: SRC-9667
+  legacy_id: null
+  title: 'Tanaka T, Ide T, Ito K, Kai K, Noshiro H. Surgical Technique of Laparoscopic Whole-Layer Cholecystectomy for Suspected
+    Early Gallbladder Cancer: A Safe and Minimally Invasive Approach. Cureus. 2025;17(4):e82873.'
+  citation: 'Tanaka T, Ide T, Ito K, Kai K, Noshiro H. Surgical Technique of Laparoscopic Whole-Layer Cholecystectomy for
+    Suspected Early Gallbladder Cancer: A Safe and Minimally Invasive Approach. Cureus. 2025;17(4):e82873.'
+  doi: 10.7759/cureus.82873
+  pmid: '40276626'
+  pmcid: PMC12021007
+  license_note: CC BY 4.0（原典：https://assets.cureus.com/uploads/technical_report/pdf/290856/20250424-75704-w25v6i.pdf）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式資料PS-402独立書誌・ライセンス確認。
+- id: SRC-9668
+  legacy_id: null
+  title: 'Macciò A, Sanna E, Lavra F, Chiappe G, Petrillo M, Madeddu C. Laparoscopic splenectomy both for primary cytoreductive
+    surgery for advanced ovarian cancer and for secondary surgery for isolated spleen recurrence: feasibility and technique.
+    BMC Surg. 2021;21:380.'
+  citation: 'Macciò A, Sanna E, Lavra F, Chiappe G, Petrillo M, Madeddu C. Laparoscopic splenectomy both for primary cytoreductive
+    surgery for advanced ovarian cancer and for secondary surgery for isolated spleen recurrence: feasibility and technique.
+    BMC Surg. 2021;21:380.'
+  doi: 10.1186/s12893-021-01368-z
+  pmid: '34711237'
+  pmcid: PMC8555277
+  license_note: CC BY 4.0（原典：https://link.springer.com/article/10.1186/s12893-021-01368-z）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式資料PS-403独立書誌・ライセンス確認。
+- id: SRC-9669
+  legacy_id: null
+  title: 'Ota Y, Ota K, Takahashi T, Suzuki S, Sano R, Shiota M. New surgical technique of laparoscopic resection of adenomyosis
+    under real-time intraoperative ultrasound elastography guidance: A case report. Heliyon. 2020;6(8):e04628.'
+  citation: 'Ota Y, Ota K, Takahashi T, Suzuki S, Sano R, Shiota M. New surgical technique of laparoscopic resection of adenomyosis
+    under real-time intraoperative ultrasound elastography guidance: A case report. Heliyon. 2020;6(8):e04628.'
+  doi: 10.1016/j.heliyon.2020.e04628
+  pmid: '32793836'
+  pmcid: PMC7408330
+  license_note: CC BY 4.0（原典：https://pmc.ncbi.nlm.nih.gov/articles/PMC7408330/）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式資料PS-404独立書誌・ライセンス確認。
+- id: SRC-9670
+  legacy_id: null
+  title: Zhao GD, Zhang XP, Hu MG, Huang QB, Xu S, Wang BJ, Ma X, Zhang X, Zou WB, Zhang X, Zhao ZM, Tan XL, Chou S, Wang
+    G, Liu R. Step-by-step and orderly lowering of the height of inferior vena cava tumor thrombus is the key to robot-assisted
+    thrombectomy for Mayo III/IV tumor thrombus. BMC Cancer. 2022;22:151.
+  citation: Zhao GD, Zhang XP, Hu MG, Huang QB, Xu S, Wang BJ, Ma X, Zhang X, Zou WB, Zhang X, Zhao ZM, Tan XL, Chou S, Wang
+    G, Liu R. Step-by-step and orderly lowering of the height of inferior vena cava tumor thrombus is the key to robot-assisted
+    thrombectomy for Mayo III/IV tumor thrombus. BMC Cancer. 2022;22:151.
+  doi: 10.1186/s12885-022-09235-7
+  pmid: '35130848'
+  pmcid: PMC8822687
+  license_note: CC BY 4.0（原典：https://bmccancer.biomedcentral.com/counter/pdf/10.1186/s12885-022-09235-7.pdf）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: 術式資料PS-405独立書誌・ライセンス確認。

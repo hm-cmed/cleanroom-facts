@@ -5822,3 +5822,74 @@
   - date: '2026-12-09'
     by: claude-code
     change: 取り込み：raw/CIRR_supplement_LV113_114.md から（新形式。legal_basis・source_class は原本の値）
+- id: LV-115
+  domain: LV
+  subdomain: 肝切除
+  assertion:
+    plain_statement_ja: 腹腔鏡下肝切除と開腹切除を比較した9件のRCTのメタ解析では入院期間の平均差約−2.32日（95%CI −3.65〜−0.98）、別の17施設RCT（肝後上区域の実質温存切除）では中央値4日対5日であった。
+    condition:
+      region: 国際
+      対象: 肝切除
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9634
+    source: Mithany RH et al. Cureus. 2023;15:e47274.
+    doi: 10.7759/cureus.47274
+    pmid: '37859673'
+    pmcid: PMC10584273
+    url: https://doi.org/10.7759/cureus.47274
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: 'SRC-9650: Sijberden JP et al. Lancet Reg Health Eur. 2025;51:101228. https://doi.org/10.1016/j.lanepe.2025.101228'
+  uncertainty: 後者のRCTでは術後合併症に有意差なし。対象と術式の違いに留意。 レビュー間の収載研究重複があり得るため、独立再現とはみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-105を独立原典照合・重複確認後に修正。正式識別子検証および専門家監修前。
+- id: LV-116
+  domain: LV
+  subdomain: 肝細胞癌
+  assertion:
+    plain_statement_ja: 肝細胞癌患者の比較観察研究のメタ解析で、解剖学的切除は非解剖学的切除より5年生存RR 1.10（95%CI 1.03–1.17）、5年無病生存RR 1.33（1.18–1.51）と報告された。5cm以下に限定した傾向スコアマッチ研究の別レビューでも5年無病生存RR
+      1.29（1.07–1.55）だった。
+    condition:
+      region: 国際
+      対象: 肝細胞癌
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9635
+    source: Tan Y et al. PLoS One. 2017;12:e0186930.
+    doi: 10.1371/journal.pone.0186930
+    pmid: '29073257'
+    pmcid: PMC5658101
+    url: https://doi.org/10.1371/journal.pone.0186930
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: 'SRC-9651: Dai XM et al. World J Surg Oncol. 2022;20:299. https://doi.org/10.1186/s12957-022-02770-4'
+  uncertainty: 背景肝・患者選択の交絡が残るため全患者への優越性は確立していない。 レビュー間の収載研究重複があり得るため、独立再現とはみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-106を独立原典照合・重複確認後に修正。正式識別子検証および専門家監修前。

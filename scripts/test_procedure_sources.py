@@ -25,6 +25,17 @@ class ProcedureSourceTests(unittest.TestCase):
         rec = copy.deepcopy(self.registered); rec["license"]["license_url"] = "https://creativecommons.org/licenses/by-nc/4.0/"
         self.assertTrue(validate([rec], self.sources))
 
+    def test_block_alias_reuse(self):
+        rec = copy.deepcopy(self.registered)
+        rec["alias_ids"] = [rec["id"]]
+        self.assertTrue(any("duplicate PS ID" in e for e in validate([rec], self.sources)))
+
+    def test_block_observed_link_conflict(self):
+        rec = copy.deepcopy(self.registered)
+        rec["license"]["link_check"]["status"] = "matched"
+        rec["license"]["link_check"]["observed_url"] = "https://creativecommons.org/licenses/by-nc/4.0/"
+        self.assertTrue(any("observed license link mismatch" in e for e in validate([rec], self.sources)))
+
     def test_block_unverified_third_party(self):
         rec = copy.deepcopy(self.registered); rec["license"]["third_party_material"] = "not_checked"
         self.assertTrue(validate([rec], self.sources))

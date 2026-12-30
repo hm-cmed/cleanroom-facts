@@ -6217,3 +6217,38 @@
   - date: '2026-12-06'
     by: claude-code
     change: 取り込み：raw/IN_crc_screening_20261206_renumbered.md から（新形式。legal_basis・source_class は原本の値）
+- id: IN-123
+  domain: IN
+  subdomain: 直腸癌
+  assertion:
+    plain_statement_ja: 直腸癌の低位前方切除・全直腸間膜切除を扱う13研究8002人のメタ解析で、ストーマあり対なしの臨床的縫合不全のリスク比0.47（95%CI 0.33–0.68）、関連再手術のリスク比0.36と報告された。
+    condition:
+      region: 国際
+      対象: 直腸癌
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9646
+    source: Gu WL, Wu SW. World J Surg Oncol. 2015;13:9.
+    doi: 10.1186/s12957-014-0417-1
+    pmid: '25617234'
+    pmcid: PMC4311499
+    url: https://doi.org/10.1186/s12957-014-0417-1
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: null
+  uncertainty: 主に非無作為比較で出版バイアスも考慮。再手術のCI下限は原典表記に誤植疑義があり省略。ストーマ自体の負担もある。 レビュー間の収載研究重複があり得るため、独立再現とはみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-210を独立原典照合・重複確認後に修正。正式識別子検証および専門家監修前。

@@ -1897,3 +1897,38 @@
   - date: '2026-12-18'
     by: claude-code
     change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
+- id: MT-043
+  domain: MT
+  subdomain: 肥満代謝手術
+  assertion:
+    plain_statement_ja: 腹腔鏡スリーブ状胃切除とRoux-en-Y胃バイパスの28研究9038人のレビューでは、5年時点の過剰体重減少ならびに糖尿病・高血圧・脂質異常症の寛解は胃バイパス群で良好と報告された。
+    condition:
+      region: 国際
+      対象: 肥満代謝手術
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9644
+    source: Gu L et al. BMC Surg. 2020;20:30.
+    doi: 10.1186/s12893-020-00695-x
+    pmid: '32050953'
+    pmcid: PMC7014764
+    url: https://doi.org/10.1186/s12893-020-00695-x
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: null
+  uncertainty: 観察研究を含む。原典の考察と結果の記述に齟齬があり、結果の範囲に限定。 レビュー間の収載研究重複があり得るため、独立再現とはみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-207を独立原典照合・重複確認後に修正。正式識別子検証および専門家監修前。

@@ -2306,3 +2306,108 @@
   - date: '2026-12-18'
     by: claude-code
     change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
+- id: OS-051
+  domain: OS
+  subdomain: 人工股関節全置換
+  assertion:
+    plain_statement_ja: 人工股関節全置換の24RCT、2010人のレビューで前方対後方アプローチでは手術時間+17.38分、在院期間−0.33日、6週Harris Hip Score +8、前方対側方では12週スコア+2.23と報告された。
+    condition:
+      region: 国際
+      対象: 人工股関節全置換
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9641
+    source: Ang JJM et al. Eur J Orthop Surg Traumatol. 2023;33:2773–2792.
+    doi: 10.1007/s00590-023-03528-8
+    pmid: '37010580'
+    pmcid: PMC10504117
+    url: https://doi.org/10.1007/s00590-023-03528-8
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: null
+  uncertainty: 神経麻痺の比較は前方対側方のみ。早期機能差が長期にも持続するとは限らない。 レビュー間の収載研究重複があり得るため、独立再現とはみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-204を独立原典照合・重複確認後に修正。正式識別子検証および専門家監修前。
+- id: OS-052
+  domain: OS
+  subdomain: 人工股関節全置換
+  assertion:
+    plain_statement_ja: 人工股関節全置換のアプローチ別レビューでは、後方の脱臼、側方の外転筋力低下・上殿神経障害、前方の外側大腿皮神経障害が合併症の例として記載されている。
+    condition:
+      region: 国際
+      対象: 人工股関節全置換
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9642
+    source: Patel N et al. Cureus. 2023;15:e34829.
+    doi: 10.7759/cureus.34829
+    pmid: '36919077'
+    pmcid: PMC10008322
+    url: https://doi.org/10.7759/cureus.34829
+    source_license: CC BY 3.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: null
+  uncertainty: アプローチ間のリスク順位・頻度を確定する記述ではない。 レビュー間の収載研究重複があり得るため、独立再現とはみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-205を独立原典照合・重複確認後に修正。正式識別子検証および専門家監修前。
+- id: OS-053
+  domain: OS
+  subdomain: 人工股関節全置換
+  assertion:
+    plain_statement_ja: 非セメント固定人工股関節全置換後の早期全荷重と部分荷重の9研究（6RCT）のレビューでは、早期全荷重群で3か月時点のステム沈下が大きかったが2年時点では有意差を認めなかった。1・2年時点の機能、骨内成長固定や画像所見にも有意差を認めなかった。
+    condition:
+      region: 国際
+      対象: 人工股関節全置換
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9643
+    source: Tian P et al. J Orthop Surg Res. 2017;12:31.
+    doi: 10.1186/s13018-017-0527-x
+    pmid: '28212661'
+    pmcid: PMC5316222
+    url: https://doi.org/10.1186/s13018-017-0527-x
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: null
+  uncertainty: 非有意差は同等性の証明ではない。 レビュー間の収載研究重複があり得るため、独立再現とはみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-206を独立原典照合・重複確認後に修正。正式識別子検証および専門家監修前。

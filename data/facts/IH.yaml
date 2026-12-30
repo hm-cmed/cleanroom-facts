@@ -1455,3 +1455,110 @@
   - date: '2026-12-18'
     by: claude-code
     change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
+- id: IH-032
+  domain: IH
+  subdomain: 冠動脈血行再建
+  assertion:
+    plain_statement_ja: 多枝または左主幹部冠動脈疾患のPCIとCABGの10年成績について5RCT3013人と4観察研究5608人の統合では、PCI対CABGの全死亡OR 1.03（95%CI 0.89–1.19）、再血行再建OR
+      1.77（1.08–2.89）、脳卒中OR 0.65（0.53–0.80）と報告された。RCT単独では脳卒中に有意差を認めなかった。
+    condition:
+      region: 国際
+      対象: 冠動脈血行再建
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9659
+    source: Feng S et al. J Cardiothorac Surg. 2023;18:54.
+    doi: 10.1186/s13019-023-02101-y
+    pmid: '36732810'
+    pmcid: PMC9893531
+    url: https://doi.org/10.1186/s13019-023-02101-y
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: null
+  uncertainty: 再血行再建I²94.61%。心臓死亡の方向が原典内で不整合のため採用しない。左主幹部と多枝病変、試験・観察研究を区別。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-310を独立原典照合・修正。正式識別子検証及び専門家監修前。
+- id: IH-033
+  domain: IH
+  subdomain: 冠動脈血行再建
+  assertion:
+    plain_statement_ja: 各国レジストリ中心のCABG対PCIの23研究186696人のレビューでは、平均追跡4.7年で17研究がCABGの生存優位、6研究は差なし、PCI優位は0研究だった。
+    condition:
+      region: 国際
+      対象: 冠動脈血行再建
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9660
+    source: Caldonazo T et al. Sci Rep. 2022;12:22164.
+    doi: 10.1038/s41598-022-25853-4
+    pmid: '36550130'
+    pmcid: PMC9780238
+    url: https://doi.org/10.1038/s41598-022-25853-4
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: null
+  uncertainty: 研究件数の数え上げであり、患者単位の統合効果量ではない。追跡期間や交絡の差がある。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-311を独立原典照合・修正。正式識別子検証及び専門家監修前。
+- id: IH-034
+  domain: IH
+  subdomain: 糖尿病と冠動脈血行再建
+  assertion:
+    plain_statement_ja: インスリン治療を受ける2型糖尿病患者のCABG対PCIの6RCT（全対象1297人）の統合で、CABGの全死亡OR 0.59（95%CI 0.42–0.85）、主要心脳血管イベントOR 0.51、再血行再建OR
+      0.34、脳卒中OR 1.41（有意差なし）と報告された。
+    condition:
+      region: 国際
+      対象: 糖尿病と冠動脈血行再建
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9661
+    source: Bundhun PK et al. Cardiovasc Diabetol. 2016;15:2.
+    doi: 10.1186/s12933-015-0323-z
+    pmid: '26739589'
+    pmcid: PMC4702412
+    url: https://doi.org/10.1186/s12933-015-0323-z
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: null
+  uncertainty: 死亡解析の対象は1207人で、転帰ごとに分母が異なる。旧世代ステント時代も含む。Xie 2021の比較は参考であり、独立再現ではない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-312を独立原典照合・修正。正式識別子検証及び専門家監修前。

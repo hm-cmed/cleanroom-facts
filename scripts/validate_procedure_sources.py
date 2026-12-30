@@ -26,6 +26,8 @@ def validate(records, sources):
             errors.extend(f"{cid}: {'/'.join(map(str, e.path))} {e.message}" for e in valid)
             continue
         ids[cid] += 1
+        for alias in card.get("alias_ids", []):
+            ids[alias] += 1
         sid = card["src_id"]
         used_src[sid] += 1
         s = by_src.get(sid)
@@ -41,6 +43,18 @@ def validate(records, sources):
         pub = card["publication_info"]
         state = pub["status"]
         if state in READY:
+            lc = lic["link_check"]
+            if lc["status"] in ("conflict", "not_checked"):
+                errors.append(f"{cid}: unresolved license link")
+            if lc["status"] == "matched":
+                observed = (lc["observed_url"] or "").replace("http://", "https://", 1).rstrip("/")
+                expected_link = (lic.get("license_url") or "").rstrip("/")
+                if not observed or observed != expected_link:
+                    errors.append(f"{cid}: observed license link mismatch")
+            if lc["status"] == "no_link_found" and lic["license"].startswith("CC BY"):
+                version = lic["license"].split()[-1]
+                if version not in lic["statement"]:
+                    errors.append(f"{cid}: no link and no explicit license version")
             if lic["license"] not in ALLOWED or re.search(r"\b(NC|ND|SA)\b", lic["license"], re.I):
                 errors.append(f"{cid}: non-permitted or unversioned license")
             if lic["license"].startswith(("CC BY", "CC0", "Public Domain")) and (not s or s.get("source_class") != "OPEN"):

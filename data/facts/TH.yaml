@@ -1746,3 +1746,109 @@
   - date: '2026-12-18'
     by: claude-code
     change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
+- id: TH-038
+  domain: TH
+  subdomain: 甲状腺切除
+  assertion:
+    plain_statement_ja: 甲状腺切除後の反回神経損傷について199研究のレビューでは一過性損傷は補完切除10%（95%CI 4–16）、二次手術8%（6–10）、初回手術5%（3–6）、永続性損傷は二次手術2%（1–3）と推定された。別の20研究のレビューでは再手術における損傷のOR
+      2.16（1.86–2.50）が報告された。
+    condition:
+      region: 国際
+      対象: 甲状腺切除
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9631
+    source: Awawda et al. Front Endocrinol. 2026;17:1764332.
+    doi: 10.3389/fendo.2026.1764332
+    pmid: '42137353'
+    pmcid: PMC13167572
+    url: https://doi.org/10.3389/fendo.2026.1764332
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: 'SRC-9647: Yang X, Ouyang W, Ma P. Front Surg. 2026;12:1731701. https://doi.org/10.3389/fsurg.2025.1731701'
+  uncertainty: 研究間の対象・定義は異なり、患者個人のリスクを直接示す数値ではない。 レビュー間の収載研究重複があり得るため、独立再現とはみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-101を独立原典照合・重複確認後に修正。正式識別子検証および専門家監修前。
+- id: TH-039
+  domain: TH
+  subdomain: 甲状腺切除
+  assertion:
+    plain_statement_ja: 甲状腺切除時の術中神経モニタリングについて103研究の系統的レビュー中の直接比較では、一過性片側反回神経損傷OR 0.62（95%CI 0.42–0.79）、永続性片側損傷OR 0.49（0.34–0.70）が報告された。別のレビューのランダム化比較試験のみの永久損傷解析では有意差を認めなかった。
+    condition:
+      region: 国際
+      対象: 甲状腺切除
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9632
+    source: Merchavy S et al. Biomedicines. 2025;13:2516.
+    doi: 10.3390/biomedicines13102516
+    pmid: '41153796'
+    pmcid: PMC12561866
+    url: https://doi.org/10.3390/biomedicines13102516
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: 'SRC-9648: Saxe A, Idris M, Gemechu J. Diagnostics. 2024;14:860. https://doi.org/10.3390/diagnostics14090860'
+  uncertainty: 異質性・観察研究による交絡があり、エビデンス確実性は非常に低い。 レビュー間の収載研究重複があり得るため、独立再現とはみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-102を独立原典照合・重複確認後に修正。正式識別子検証および専門家監修前。
+- id: TH-040
+  domain: TH
+  subdomain: 甲状腺切除
+  assertion:
+    plain_statement_ja: 甲状腺癌に対する複数の内視鏡手術のネットワークメタ解析で経腋窩法は整容満足度改善を報告し、早期乳頭癌の経口顎下前庭変法の別レビューでも開頸手術に比べ整容面の改善が報告された。
+    condition:
+      region: 国際
+      対象: 甲状腺切除
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9633
+    source: Li et al. Front Endocrinol. 2023;14:1256209.
+    doi: 10.3389/fendo.2023.1256209
+    pmid: '38111707'
+    pmcid: PMC10726028
+    url: https://doi.org/10.3389/fendo.2023.1256209
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: 'SRC-9649: Hindawi MD et al. Langenbecks Arch Surg. 2024;409:204. https://doi.org/10.1007/s00423-024-03377-x'
+  uncertainty: 術式選択は症例と方法に依存し、全内視鏡法に一般化できない。 レビュー間の収載研究重複があり得るため、独立再現とはみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-104を独立原典照合・重複確認後に修正。正式識別子検証および専門家監修前。

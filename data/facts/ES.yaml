@@ -6073,3 +6073,38 @@
   - date: '2026-12-18'
     by: claude-code
     change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
+- id: ES-097
+  domain: ES
+  subdomain: 肥満代謝手術後GERD
+  assertion:
+    plain_statement_ja: 肥満代謝手術後の逆流について叙述レビューでは、スリーブ状胃切除後の新規GERD 4.06–74.7%、バレット食道0.2–27%、胃バイパス後のバレット食道1.6–17.5%という研究間の報告範囲が示された。
+    condition:
+      region: 国際
+      対象: 肥満代謝手術後GERD
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9645
+    source: Braghetto I et al. ABCD Arq Bras Cir Dig. 2025;38:e1910.
+    doi: 10.1590/0102-67202025000041e1910
+    pmid: '41221976'
+    pmcid: PMC12606783
+    url: https://doi.org/10.1590/0102-67202025000041e1910
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: null
+  uncertainty: 統合推定値ではない。胃バイパスのバレット食道予防効果は確立していない。 レビュー間の収載研究重複があり得るため、独立再現とはみなさない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-31'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-31'
+    by: dot
+    change: Muse作成のPROC-K-208を独立原典照合・重複確認後に修正。正式識別子検証および専門家監修前。

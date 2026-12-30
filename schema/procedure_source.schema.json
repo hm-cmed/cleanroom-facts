@@ -114,7 +114,8 @@
         "verified_at",
         "verified_by",
         "third_party_material",
-        "reuse_scope"
+        "reuse_scope",
+        "link_check"
       ],
       "properties": {
         "license": {
@@ -166,6 +167,47 @@
             "assets_individually_cleared",
             "not_authorized"
           ]
+        },
+        "link_check": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "status",
+            "observed_url",
+            "checked_at",
+            "checked_by"
+          ],
+          "properties": {
+            "status": {
+              "enum": [
+                "matched",
+                "conflict",
+                "no_link_found",
+                "not_checked"
+              ]
+            },
+            "observed_url": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "pattern": "^https?://"
+            },
+            "checked_at": {
+              "type": "string",
+              "format": "date"
+            },
+            "checked_by": {
+              "type": "string",
+              "minLength": 1
+            },
+            "note": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          }
         }
       }
     },
@@ -366,6 +408,14 @@
             "null"
           ]
         }
+      }
+    },
+    "alias_ids": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^PS-[0-9]{3}$"
       }
     }
   }
