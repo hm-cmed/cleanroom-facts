@@ -1,0 +1,35 @@
+name: 術式資料・事実票の受入検査
+on:
+  push:
+    paths:
+      - 'data/procedure_sources/**'
+      - 'schema/procedure_source.schema.json'
+      - 'scripts/validate_procedure_sources.py'
+      - 'scripts/test_procedure_sources.py'
+      - 'data/sources/sources.yaml'
+      - 'data/facts/**'
+      - '.github/workflows/procedure-validation.yml'
+  pull_request:
+    paths:
+      - 'data/procedure_sources/**'
+      - 'schema/procedure_source.schema.json'
+      - 'scripts/validate_procedure_sources.py'
+      - 'scripts/test_procedure_sources.py'
+      - 'data/sources/sources.yaml'
+      - 'data/facts/**'
+      - '.github/workflows/procedure-validation.yml'
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pyyaml==6.0.3 jsonschema==4.26.0
+      - run: python scripts/validate.py
+      - run: python scripts/validate_procedure_sources.py
+      - run: python scripts/test_procedure_sources.py

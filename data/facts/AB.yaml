@@ -5813,3 +5813,147 @@
   - date: '2026-12-18'
     by: claude-code
     change: status draft → verified_sources（識別子とライセンスを API で照合済み〔verify_ids.py〕、主張文の数値は納品時の独立検証と受け入れ検査で確認済み。CLAUDE.md §3、2026-12-18 三原の決定）
+- id: AB-120
+  domain: AB
+  subdomain: 鼠径ヘルニア
+  assertion:
+    plain_statement_ja: 成人鼠径ヘルニアのTEPとTAPPを比較した2021年の15件のランダム化比較試験（全体1359例）のレビューで、TEP対TAPPの再発リスク比は0.83（95%信頼区間0.35–1.96）、慢性疼痛のリスク比は1.51（0.54–4.22）であり、統計学的有意差は示されなかった。手術時間、早期術後痛、創合併症、在院期間、復職、費用についても有意差は示されなかった。
+    condition:
+      region: 国際
+      対象: 成人鼠径ヘルニア修復術
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9606
+    source: 'Aiolfi A, Cavalli M, Del Ferraro S, et al. Total extraperitoneal (TEP) versus laparoscopic transabdominal preperitoneal
+      (TAPP) hernioplasty: systematic review and trial sequential analysis of randomized controlled trials. Hernia. 2021;25:1147-1157.'
+    doi: 10.1007/s10029-021-02407-7
+    pmid: '33851270'
+    pmcid: PMC8514389
+    url: https://doi.org/10.1007/s10029-021-02407-7
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: null
+  uncertainty: 2021年レビューの結果。再発は11試験1040例で、アウトカムごとに解析例数が異なる。差なしは同等性の証明ではない。2024年のCochraneレビュー（https://pubmed.ncbi.nlm.nih.gov/38963034/）でも再発の確実性は低く、慢性疼痛は非常に低い。第二資料のライセンスは未確認、表現を転用しない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-30'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-30'
+    by: dot
+    change: Muse作成のPROC-K-001 を原典独立照合・重複確認後に修正して登録。正式検証スクリプトによる識別子照合と専門家監修の昇格は未実施。
+- id: AB-121
+  domain: AB
+  subdomain: 鼠径ヘルニア
+  assertion:
+    plain_statement_ja: 2022年に公表された21件のシステマティックレビューの概観では、腹腔鏡下鼠径ヘルニア修復は開腹修復より慢性鼠径部痛が少なく、全腹腔鏡法と全開腹法を比較した4レビューでオッズまたはリスクは26〜46%低かった。再発率の差は明確でなく、広い信頼区間から意味のある差を否定できない。
+    condition:
+      region: 国際
+      対象: 鼠径ヘルニア修復術
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9607
+    source: 'Haladu N, et al. Open versus laparoscopic repair of inguinal hernia: an overview of systematic reviews of randomised
+      controlled trials. Surg Endosc. 2022;36:4685-4700.'
+    doi: 10.1007/s00464-022-09161-6
+    pmid: '35286471'
+    pmcid: PMC9160137
+    url: https://doi.org/10.1007/s00464-022-09161-6
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: SRC-158（HerniaSurge 2018、CC BY-NC 4.0。事実の比較方向のみ）
+  uncertainty: 結果はレビューの概観であり、26〜46%は単一の統合推定値ではない。AB-072と関連、定量と再発の不確実性を補足する。CC BY 4.0は出版社PDF p.15で確認。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-30'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-30'
+    by: dot
+    change: Muse作成のPROC-K-002 を原典独立照合・重複確認後に修正して登録。正式検証スクリプトによる識別子照合と専門家監修の昇格は未実施。
+- id: AB-122
+  domain: AB
+  subdomain: 虫垂炎
+  assertion:
+    plain_statement_ja: 1990〜2009年の成人・小児を対象とした44件のランダム化比較試験（計5292例）を統合した2010年のレビューでは、腹腔鏡下虫垂切除は開腹手術より手術時間が約12.4分長く、在院期間は約0.60日短く、通常活動への復帰は約4.5日早かった。創感染のオッズ比は0.45（95%信頼区間0.34–0.59）、腹腔内膿瘍は1.56（1.01–2.43、p=0.05）だった。腹腔鏡から開腹への移行率は9.51%と報告された。
+    condition:
+      region: 国際
+      対象: 成人・小児の虫垂切除術
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9610
+    source: Li X, Zhang J, Sang L, Zhang W, Chu Z, Li X, Liu Y. Laparoscopic versus conventional appendectomy - a meta-analysis
+      of randomized controlled trials. BMC Gastroenterol. 2010;10:129.
+    doi: 10.1186/1471-230x-10-129
+    pmid: '21047410'
+    pmcid: PMC2988072
+    url: https://doi.org/10.1186/1471-230x-10-129
+    source_license: CC BY 2.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: SRC-155（WSES 2020、腹腔鏡アプローチの推奨）；SRC-9611（高齢者の別集団における創感染と在院期間の方向）
+  uncertainty: 旧研究の比較結果であり、現在の一般的発生率・技術への直接外挿は不可。膿瘍は境界値。AB-060との重複を避け比較数値に限定。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-30'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-30'
+    by: dot
+    change: Muse作成のPROC-K-008 を原典独立照合・重複確認後に修正して登録。正式検証スクリプトによる識別子照合と専門家監修の昇格は未実施。
+- id: AB-123
+  domain: AB
+  subdomain: 高齢者の虫垂炎
+  assertion:
+    plain_statement_ja: 2019年に公表された高齢虫垂炎患者の12研究のメタ解析では、腹腔鏡群126237例、開腹群213201例で死亡のオッズ比は0.33（95%信頼区間0.28–0.39）、合併症は0.65、創感染は0.27、腹腔内膿瘍は0.44（0.19–1.03）だった。手術時間は平均7.25分長く、在院期間は平均2.72日短かった。
+    condition:
+      region: 国際
+      対象: 高齢者の虫垂切除術
+    differential: null
+    common_misconception: null
+  provenance:
+    source_ref: SRC-9611
+    source: Wang D, Dong T, Shao Y, Gu T, Xu Y, Jiang Y. Laparoscopy versus open appendectomy for elderly patients, a meta-analysis
+      and systematic review. BMC Surg. 2019;19:54.
+    doi: 10.1186/s12893-019-0515-7
+    pmid: '31138196'
+    pmcid: PMC6540400
+    url: https://doi.org/10.1186/s12893-019-0515-7
+    source_license: CC BY 4.0
+    legal_basis: B
+    source_class: OPEN
+    corroboration: SRC-9610（成人小児一般の旧RCT統合、創感染・在院期間の方向のみ）
+  uncertainty: 観察研究主体で、高齢者の定義や背景因子は研究間で異なる。選択バイアスを否定できないため死亡率差の因果を主張しない。成人小児一般の研究は高齢者に特異的な効果の独立確認にはならない。
+  curriculum:
+    kokushi: null
+    core_curriculum: null
+  publication_info:
+    created: '2026-12-30'
+    verifier: null
+    verified_at: null
+    status: draft
+    superseded_by: null
+  history:
+  - date: '2026-12-30'
+    by: dot
+    change: Muse作成のPROC-K-009 を原典独立照合・重複確認後に修正して登録。正式検証スクリプトによる識別子照合と専門家監修の昇格は未実施。

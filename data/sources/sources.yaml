@@ -59972,3 +59972,292 @@
   - date: '2026-12-29'
     by: claude-code
     change: 取り込み：raw/MO1_P3_shoulder.md の出典マスター表から
+- id: SRC-9600
+  legacy_id: null
+  title: 'Brucchi F, Ferraina F, Masci E, Ferrara D, Bottero L, Faillace GG. Standardization and learning curve in laparoscopic
+    hernia repair: experience of a high-volume center. BMC Surg. 2023;23:212.'
+  citation: 'Brucchi F, Ferraina F, Masci E, Ferrara D, Bottero L, Faillace GG. Standardization and learning curve in laparoscopic
+    hernia repair: experience of a high-volume center. BMC Surg. 2023;23:212.'
+  doi: 10.1186/s12893-023-02119-y
+  pmid: '37507714'
+  pmcid: PMC10385909
+  license_note: CC BY 4.0（https://link.springer.com/article/10.1186/s12893-023-02119-y；記事単位照合、text_only）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-30'
+    by: dot
+    change: 術式資料レジストリの第1陣、書誌・ライセンス独立受入確認。
+- id: SRC-9601
+  legacy_id: null
+  title: 'Iuamoto LR, Kato JM, Meyer A, Blanc P. Laparoscopic totally extraperitoneal (TEP) hernioplasty using two trocars:
+    anatomical landmarks and surgical technique. Arq Bras Cir Dig. 2015;28(2):121-123.'
+  citation: 'Iuamoto LR, Kato JM, Meyer A, Blanc P. Laparoscopic totally extraperitoneal (TEP) hernioplasty using two trocars:
+    anatomical landmarks and surgical technique. Arq Bras Cir Dig. 2015;28(2):121-123.'
+  doi: 10.1590/s0102-67202015000200009
+  pmid: '26176249'
+  pmcid: PMC4737334
+  license_note: CC BY-NC 4.0 (license-link conflict)（https://www.scielo.br/j/abcd/a/L9Db3NrCpn9kyf5SqSPCbpg/?lang=en；記事単位照合、not_authorized）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-30'
+    by: dot
+    change: 術式資料レジストリの第1陣、書誌・ライセンス独立受入確認。
+- id: SRC-9602
+  legacy_id: null
+  title: 'Chowbey PK, Khullar R, Sharma A, Soni V, Baijal M. Totally extraperitoneal repair of inguinal hernia: Sir Ganga
+    Ram Hospital technique. J Minim Access Surg. 2006;2(3):160-164.'
+  citation: 'Chowbey PK, Khullar R, Sharma A, Soni V, Baijal M. Totally extraperitoneal repair of inguinal hernia: Sir Ganga
+    Ram Hospital technique. J Minim Access Surg. 2006;2(3):160-164.'
+  doi: 10.4103/0972-9941.27731
+  pmid: '21187989'
+  pmcid: PMC2999778
+  license_note: CC Attribution (version and restrictions unconfirmed)（https://pmc.ncbi.nlm.nih.gov/articles/PMC2999778/；記事単位照合、not_authorized）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: UNKNOWN
+  history:
+  - date: '2026-12-30'
+    by: dot
+    change: 術式資料レジストリの第1陣、書誌・ライセンス独立受入確認。
+- id: SRC-9603
+  legacy_id: null
+  title: 'Badawy A, Fathi I, Sabra T. D-line Approach for Safe Laparoscopic Cholecystectomy: Initial Experience. Cureus. 2023;15(9):e45003.'
+  citation: 'Badawy A, Fathi I, Sabra T. D-line Approach for Safe Laparoscopic Cholecystectomy: Initial Experience. Cureus.
+    2023;15(9):e45003.'
+  doi: 10.7759/cureus.45003
+  pmid: '37829954'
+  pmcid: PMC10565358
+  license_note: CC BY 4.0（https://pmc.ncbi.nlm.nih.gov/articles/PMC10565358/pdf/；記事単位照合、text_only）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-30'
+    by: dot
+    change: 術式資料レジストリの第1陣、書誌・ライセンス独立受入確認。
+- id: SRC-9604
+  legacy_id: null
+  title: 'Shergill J, Jabbal HS, Sharma P, Sharma J, Garg N, Bikonia A. The Intraoperative Difficulty Spectrum of Laparoscopic
+    Cholecystectomy: A Stepwise Analysis of Operative Challenges and Safe Cholecystectomy Strategies. Cureus. 2026;18(8):e114513.'
+  citation: 'Shergill J, Jabbal HS, Sharma P, Sharma J, Garg N, Bikonia A. The Intraoperative Difficulty Spectrum of Laparoscopic
+    Cholecystectomy: A Stepwise Analysis of Operative Challenges and Safe Cholecystectomy Strategies. Cureus. 2026;18(8):e114513.'
+  doi: 10.7759/cureus.114513
+  pmid: '42733406'
+  pmcid: PMC13571034
+  license_note: CC BY 4.0（https://pmc.ncbi.nlm.nih.gov/articles/PMC13571034/pdf/；記事単位照合、text_only）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-30'
+    by: dot
+    change: 術式資料レジストリの第1陣、書誌・ライセンス独立受入確認。
+- id: SRC-9605
+  legacy_id: null
+  title: Agrawal M, Bhagwat S, Rao P. Dulucq's technique for laparoscopic totally extraperitoneal hernioplasty. J Minim Access
+    Surg. 2020;16(1):94-96.
+  citation: Agrawal M, Bhagwat S, Rao P. J Minim Access Surg. 2020;16(1):94-96.
+  doi: 10.4103/jmas.JMAS_66_18
+  pmid: '30416144'
+  pmcid: PMC6945329
+  license_note: CC BY-NC-SA 4.0（Muse確認稿、独立ライセンス確認未完、主出典不可）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2026-12-30'
+    by: dot
+    change: 術式資料の裏づけ候補。ステップ間照合未実施、主出典不可。
+- id: SRC-9606
+  legacy_id: null
+  title: 'Aiolfi A, Cavalli M, Del Ferraro S, et al. Total extraperitoneal (TEP) versus laparoscopic transabdominal preperitoneal
+    (TAPP) hernioplasty: systematic review and trial sequential analysis of randomized controlled trials. Hernia. 2021;25:1147-1157.'
+  citation: 'Aiolfi A, Cavalli M, Del Ferraro S, et al. Total extraperitoneal (TEP) versus laparoscopic transabdominal preperitoneal
+    (TAPP) hernioplasty: systematic review and trial sequential analysis of randomized controlled trials. Hernia. 2021;25:1147-1157.'
+  doi: 10.1007/s10029-021-02407-7
+  pmid: '33851270'
+  pmcid: PMC8514389
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-30'
+    by: dot
+    change: 術式第1陣のPROC-K-001の原典書誌。
+- id: SRC-9607
+  legacy_id: null
+  title: 'Haladu N, et al. Open versus laparoscopic repair of inguinal hernia: an overview of systematic reviews of randomised
+    controlled trials. Surg Endosc. 2022;36:4685-4700.'
+  citation: 'Haladu N, et al. Open versus laparoscopic repair of inguinal hernia: an overview of systematic reviews of randomised
+    controlled trials. Surg Endosc. 2022;36:4685-4700.'
+  doi: 10.1007/s00464-022-09161-6
+  pmid: '35286471'
+  pmcid: PMC9160137
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-30'
+    by: dot
+    change: 術式第1陣のPROC-K-002の原典書誌。
+- id: SRC-9608
+  legacy_id: null
+  title: 'Hakami AA, et al. Early Versus Delayed Laparoscopic Cholecystectomy for Acute Calculous Cholecystitis: A Systematic
+    Review. Cureus. 2026;18(8):e114352.'
+  citation: 'Hakami AA, et al. Early Versus Delayed Laparoscopic Cholecystectomy for Acute Calculous Cholecystitis: A Systematic
+    Review. Cureus. 2026;18(8):e114352.'
+  doi: 10.7759/cureus.114352
+  pmid: '42724851'
+  pmcid: PMC13561140
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-30'
+    by: dot
+    change: 術式第1陣のPROC-K-004の原典書誌。
+- id: SRC-9609
+  legacy_id: null
+  title: 'Toro A, et al. Subtotal cholecystectomy for difficult acute cholecystitis: how to finalize safely by laparoscopy—a
+    systematic review. World J Emerg Surg. 2021;16:45.'
+  citation: 'Toro A, et al. Subtotal cholecystectomy for difficult acute cholecystitis: how to finalize safely by laparoscopy—a
+    systematic review. World J Emerg Surg. 2021;16:45.'
+  doi: 10.1186/s13017-021-00392-x
+  pmid: '34496916'
+  pmcid: PMC8424983
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-30'
+    by: dot
+    change: 術式第1陣のPROC-K-006の原典書誌。
+- id: SRC-9610
+  legacy_id: null
+  title: Li X, Zhang J, Sang L, Zhang W, Chu Z, Li X, Liu Y. Laparoscopic versus conventional appendectomy - a meta-analysis
+    of randomized controlled trials. BMC Gastroenterol. 2010;10:129.
+  citation: Li X, Zhang J, Sang L, Zhang W, Chu Z, Li X, Liu Y. Laparoscopic versus conventional appendectomy - a meta-analysis
+    of randomized controlled trials. BMC Gastroenterol. 2010;10:129.
+  doi: 10.1186/1471-230x-10-129
+  pmid: '21047410'
+  pmcid: PMC2988072
+  license_note: CC BY 2.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-30'
+    by: dot
+    change: 術式第1陣のPROC-K-008の原典書誌。
+- id: SRC-9611
+  legacy_id: null
+  title: Wang D, Dong T, Shao Y, Gu T, Xu Y, Jiang Y. Laparoscopy versus open appendectomy for elderly patients, a meta-analysis
+    and systematic review. BMC Surg. 2019;19:54.
+  citation: Wang D, Dong T, Shao Y, Gu T, Xu Y, Jiang Y. Laparoscopy versus open appendectomy for elderly patients, a meta-analysis
+    and systematic review. BMC Surg. 2019;19:54.
+  doi: 10.1186/s12893-019-0515-7
+  pmid: '31138196'
+  pmcid: PMC6540400
+  license_note: CC BY 4.0（独立原典照合）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-30'
+    by: dot
+    change: 術式第1陣のPROC-K-009の原典書誌。
+- id: SRC-9612
+  legacy_id: null
+  title: Muneef A, Kumbhar U, Vijayakumar C, Shaikh O. A Comparative Study Between Single-Incision Laparoscopic Appendicectomy
+    Using Conventional Instruments and Glove-Port (SILACIG) and Conventional Multiport Laparoscopic Appendicectomy (CMLA).
+    Cureus. 2020;12(10):e11257.
+  citation: Muneef A, Kumbhar U, Vijayakumar C, Shaikh O. A Comparative Study Between Single-Incision Laparoscopic Appendicectomy
+    Using Conventional Instruments and Glove-Port (SILACIG) and Conventional Multiport Laparoscopic Appendicectomy (CMLA).
+    Cureus. 2020;12(10):e11257.
+  doi: 10.7759/cureus.11257
+  pmid: '33274135'
+  pmcid: PMC7707898
+  license_note: CC BY 4.0（原典記事単位で確認：https://pmc.ncbi.nlm.nih.gov/articles/PMC7707898/pdf/#page=1）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-30'
+    by: dot
+    change: 虫垂切除資料レコードの独立受け入れ検査。
+- id: SRC-9613
+  legacy_id: null
+  title: Srivastava S, Yadav GD, Shukla P, Verma S. A Prospective and Comparative Study of Laparoscopic Appendectomy and Open
+    Appendectomy in the Surgical Treatment of Appendicitis. Cureus. 2025;17(1):e77631.
+  citation: Srivastava S, Yadav GD, Shukla P, Verma S. A Prospective and Comparative Study of Laparoscopic Appendectomy and
+    Open Appendectomy in the Surgical Treatment of Appendicitis. Cureus. 2025;17(1):e77631.
+  doi: 10.7759/cureus.77631
+  pmid: '39963643'
+  pmcid: PMC11832196
+  license_note: CC BY 4.0（原典記事単位で確認：https://pmc.ncbi.nlm.nih.gov/articles/PMC11832196/pdf/#page=1）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-30'
+    by: dot
+    change: 虫垂切除資料レコードの独立受け入れ検査。
+- id: SRC-9614
+  legacy_id: null
+  title: Varghese G. Feasibility and Efficacy of Using Hem-o-lok Polymeric Clips in Appendicular Stump Closure in Laparoscopic
+    Appendectomy. Cureus. 2018;10(6):e2871.
+  citation: Varghese G. Feasibility and Efficacy of Using Hem-o-lok Polymeric Clips in Appendicular Stump Closure in Laparoscopic
+    Appendectomy. Cureus. 2018;10(6):e2871.
+  doi: 10.7759/cureus.2871
+  pmid: '30148023'
+  pmcid: PMC6107325
+  license_note: CC BY 3.0（原典記事単位で確認：https://assets.cureus.com/uploads/original_article/pdf/12552/1566921146-20190827-3589-17dpp0v.pdf#page=1）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-30'
+    by: dot
+    change: 虫垂切除資料レコードの独立受け入れ検査。
+- id: SRC-9615
+  legacy_id: null
+  title: 'Li Y. Transumbilical laparoscopic-assisted appendectomy: a feasible minimally invasive option for pediatric acute
+    appendicitis with comparable outcomes to three-port laparoscopic appendectomy. Front Pediatr. 2026;14:1724445.'
+  citation: 'Li Y. Transumbilical laparoscopic-assisted appendectomy: a feasible minimally invasive option for pediatric acute
+    appendicitis with comparable outcomes to three-port laparoscopic appendectomy. Front Pediatr. 2026;14:1724445.'
+  doi: 10.3389/fped.2026.1724445
+  pmid: '42146921'
+  pmcid: PMC13176303
+  license_note: CC BY 4.0（原典記事単位で確認：https://www.frontiersin.org/journals/pediatrics/articles/10.3389/fped.2026.1724445/full）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-30'
+    by: dot
+    change: 虫垂切除資料レコードの独立受け入れ検査。
+- id: SRC-9616
+  legacy_id: null
+  title: 'Blencowe NS, Brown JM, Cook JA, et al. Interventions in randomised controlled trials in surgery: issues to consider
+    during trial design. Trials. 2015;16:392.'
+  citation: 'Blencowe NS, Brown JM, Cook JA, et al. Interventions in randomised controlled trials in surgery: issues to consider
+    during trial design. Trials. 2015;16:392.'
+  doi: 10.1186/s13063-015-0918-4
+  pmid: '26337522'
+  pmcid: PMC4558964
+  license_note: CC BY 4.0（原典記事単位で確認：https://link.springer.com/article/10.1186/s13063-015-0918-4）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2026-12-30'
+    by: dot
+    change: 虫垂切除資料レコードの独立受け入れ検査。

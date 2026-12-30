@@ -1,0 +1,499 @@
+- record_type: procedure_source
+  id: PS-001
+  src_id: SRC-9600
+  procedure:
+    name_ja: 腹腔鏡下鼠径ヘルニア修復術（TAPP）
+    name_en: Transabdominal preperitoneal (TAPP) groin hernioplasty
+    approach:
+    - 腹腔鏡
+    field: ヘルニア
+    variant_note: null
+  source: 'Brucchi F, Ferraina F, Masci E, Ferrara D, Bottero L, Faillace GG. Standardization and learning curve in laparoscopic
+    hernia repair: experience of a high-volume center. BMC Surg. 2023;23:212.'
+  doi: 10.1186/s12893-023-02119-y
+  pmid: '37507714'
+  pmcid: PMC10385909
+  url: https://link.springer.com/article/10.1186/s12893-023-02119-y
+  license:
+    license: CC BY 4.0
+    statement: Open Access This article is licensed under a Creative Commons Attribution 4.0 International License
+    evidence_url: https://link.springer.com/article/10.1186/s12893-023-02119-y
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    verified_at: '2026-12-30'
+    verified_by: Dot (independent original check)
+    third_party_material: present
+    third_party_note: 記事の権利表示は別途credit lineのある素材を除外する。図表・付随素材は個別確認まで使用しない。
+    reuse_scope: text_only
+  step_map:
+  - Methods > Surgical technique, numbered item 1
+  - Methods > Surgical technique, numbered item 2
+  - Methods > Surgical technique, numbered item 3
+  - Methods > Surgical technique, numbered item 4
+  - Methods > Surgical technique, numbered item 5
+  - Methods > Surgical technique, numbered item 6
+  - Methods > Surgical technique, numbered item 7
+  - Methods > Surgical technique, numbered item 8
+  - Methods > Surgical technique, numbered item 9
+  - Methods > Surgical technique, numbered item 10
+  step_coverage:
+    positioning: false
+    access: true
+    exposure: true
+    main_steps: true
+    extraction_closure: true
+    pitfalls_bailout: true
+  step_completeness: main_steps_traceable
+  supplementary_media: null
+  corroboration_sources: []
+  derivatives: []
+  uncertainty: 2施設の著者グループの手順。番号付き10項目と閉鎖まで確認。体位・麻酔等の全行程は網羅しない。日本の標準との項目別照合は未実施。素材の権利確認は別途必要。
+  publication_info:
+    status: registered
+    created: '2026-12-30'
+    registered_at: '2026-12-30'
+    reviewed_by: Dot (independent original check)
+    reviewed_at: '2026-12-30'
+- record_type: procedure_source
+  id: PS-002
+  src_id: SRC-9601
+  procedure:
+    name_ja: 腹腔鏡下鼠径ヘルニア修復術（TEP、2ポート法）
+    name_en: Laparoscopic totally extraperitoneal (TEP) hernioplasty using two trocars
+    approach:
+    - 腹腔鏡
+    field: ヘルニア
+    variant_note: 2トロカー法
+  source: 'Iuamoto LR, Kato JM, Meyer A, Blanc P. Laparoscopic totally extraperitoneal (TEP) hernioplasty using two trocars:
+    anatomical landmarks and surgical technique. Arq Bras Cir Dig. 2015;28(2):121-123.'
+  doi: 10.1590/s0102-67202015000200009
+  pmid: '26176249'
+  pmcid: PMC4737334
+  url: https://www.scielo.br/j/abcd/a/L9Db3NrCpn9kyf5SqSPCbpg/?lang=en
+  license:
+    license: CC BY-NC 4.0 (license-link conflict)
+    statement: This is an open-access article distributed under the terms of the Creative Commons Attribution License
+    evidence_url: https://www.scielo.br/j/abcd/a/L9Db3NrCpn9kyf5SqSPCbpg/?lang=en
+    license_url: https://creativecommons.org/licenses/by-nc/4.0/
+    verified_at: '2026-12-30'
+    verified_by: Dot (independent original check)
+    third_party_material: present
+    third_party_note: 記事本文の表示とリンク先CC BY-NC 4.0が不一致。謝辞に図の作者の記載あり。画像の転用は行わない。
+    reuse_scope: not_authorized
+  step_map:
+  - METHOD > Preoperative period
+  - METHOD > Operative period (7 subheadings)
+  - METHOD > Postoperative period
+  - Figures 1–3
+  step_coverage:
+    positioning: true
+    access: true
+    exposure: true
+    main_steps: true
+    extraction_closure: true
+    pitfalls_bailout: true
+  step_completeness: main_steps_traceable
+  supplementary_media: null
+  corroboration_sources:
+  - src_id: SRC-9605
+    result: not_checked
+    note: 独立した順序照合は未実施。主出典としては使用不可。
+  derivatives: []
+  uncertainty: 本文は手順を確認済みだがSciELO記事単位のリンクがNC。Crossref license欄なし。権利者による確認まで主出典不可。単一術者による変法、標準手順との同等性未確認。
+  publication_info:
+    status: candidate
+    created: '2026-12-30'
+    registered_at: null
+    reviewed_by: Dot (independent original check)
+    reviewed_at: '2026-12-30'
+- record_type: procedure_source
+  id: PS-003
+  src_id: SRC-9602
+  procedure:
+    name_ja: 腹腔鏡下鼠径ヘルニア修復術（TEP、SGRH法）
+    name_en: 'Totally extraperitoneal repair of inguinal hernia: Sir Ganga Ram Hospital technique'
+    approach:
+    - 腹腔鏡
+    field: ヘルニア
+    variant_note: 単一施設の変法
+  source: 'Chowbey PK, Khullar R, Sharma A, Soni V, Baijal M. Totally extraperitoneal repair of inguinal hernia: Sir Ganga
+    Ram Hospital technique. J Minim Access Surg. 2006;2(3):160-164.'
+  doi: 10.4103/0972-9941.27731
+  pmid: '21187989'
+  pmcid: PMC2999778
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC2999778/
+  license:
+    license: CC Attribution (version and restrictions unconfirmed)
+    statement: This is an open-access article distributed under the terms of the Creative Commons Attribution License
+    evidence_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC2999778/
+    verified_at: null
+    verified_by: null
+    third_party_material: not_checked
+    third_party_note: 供給された記録の表示文に版記載なし。独立のCrossref license欄なし、記事単位の明確なライセンスリンクを確証できず、図も未照合。
+    reuse_scope: not_authorized
+  step_map:
+  - Patient selection
+  - Preoperative preparation
+  - Surgical technique
+  step_coverage:
+    positioning: true
+    access: true
+    exposure: true
+    main_steps: true
+    extraction_closure: true
+    pitfalls_bailout: true
+  step_completeness: main_steps_traceable
+  supplementary_media: null
+  corroboration_sources:
+  - src_id: SRC-9605
+    result: not_checked
+    note: 独立した順序照合は未実施。主出典としては使用不可。
+  derivatives: []
+  uncertainty: 供給稿のライセンス表記は版不明。PubMedとCrossrefで書誌は確認したが、本文と記事単位の権利・第三者素材の独立全文確認は保留。2006年の施設独自法。
+  publication_info:
+    status: candidate
+    created: '2026-12-30'
+    registered_at: null
+    reviewed_by: null
+    reviewed_at: null
+- record_type: procedure_source
+  id: PS-004
+  src_id: SRC-9603
+  procedure:
+    name_ja: 腹腔鏡下胆嚢摘出術のD-line法（CVS到達部分）
+    name_en: D-line approach to achieving the critical view of safety during laparoscopic cholecystectomy
+    approach:
+    - 腹腔鏡
+    field: 肝胆道
+    variant_note: CVS到達の部分手順のみ
+  source: 'Badawy A, Fathi I, Sabra T. D-line Approach for Safe Laparoscopic Cholecystectomy: Initial Experience. Cureus.
+    2023;15(9):e45003.'
+  doi: 10.7759/cureus.45003
+  pmid: '37829954'
+  pmcid: PMC10565358
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10565358/pdf/
+  license:
+    license: CC BY 4.0
+    statement: This is an open access article distributed under the terms of the Creative Commons Attribution License CC-BY
+      4.0.
+    evidence_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10565358/pdf/
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    verified_at: '2026-12-30'
+    verified_by: Dot (independent original check)
+    third_party_material: none_noted
+    third_party_note: 本文PDF冒頭の版明記あり。図の素材単位の権利と個人情報は別途確認。
+    reuse_scope: text_only
+  step_map:
+  - Materials and methods > Surgical technique
+  - Conventional approach
+  - D-line approach
+  - Figures 1–3
+  step_coverage:
+    positioning: false
+    access: true
+    exposure: true
+    main_steps: true
+    extraction_closure: false
+    pitfalls_bailout: true
+  step_completeness: main_steps_traceable
+  supplementary_media: null
+  corroboration_sources: []
+  derivatives: []
+  uncertainty: D-line法という限定された手術部分の詳細を記載。全行程の原典ではない。単施設非ランダム化研究、標準手順ではなく日本での照合・専門家監修は別途。
+  publication_info:
+    status: registered
+    created: '2026-12-30'
+    registered_at: '2026-12-30'
+    reviewed_by: Dot (independent original check)
+    reviewed_at: '2026-12-30'
+- record_type: procedure_source
+  id: PS-005
+  src_id: SRC-9604
+  procedure:
+    name_ja: 腹腔鏡下胆嚢摘出術（困難例・分析枠組み）
+    name_en: Intraoperative difficulty spectrum of laparoscopic cholecystectomy
+    approach:
+    - 腹腔鏡
+    field: 肝胆道
+    variant_note: 困難の分析枠組み
+  source: 'Shergill J, Jabbal HS, Sharma P, Sharma J, Garg N, Bikonia A. The Intraoperative Difficulty Spectrum of Laparoscopic
+    Cholecystectomy: A Stepwise Analysis of Operative Challenges and Safe Cholecystectomy Strategies. Cureus. 2026;18(8):e114513.'
+  doi: 10.7759/cureus.114513
+  pmid: '42733406'
+  pmcid: PMC13571034
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13571034/pdf/
+  license:
+    license: CC BY 4.0
+    statement: This is an open access article distributed under the terms of the Creative Commons Attribution License CC-BY
+      4.0.
+    evidence_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13571034/pdf/
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    verified_at: '2026-12-30'
+    verified_by: Dot (independent original check)
+    third_party_material: none_noted
+    third_party_note: 本文PDF冒頭で版を確認。掲載画像・患者関連素材は別途確認。
+    reuse_scope: text_only
+  step_map:
+  - Materials and methods > Operative technique, six assessment categories
+  - Results > Table 2
+  - Results > Figures
+  step_coverage:
+    positioning: true
+    access: true
+    exposure: true
+    main_steps: true
+    extraction_closure: true
+    pitfalls_bailout: true
+  step_completeness: partial
+  supplementary_media: null
+  corroboration_sources: []
+  derivatives: []
+  uncertainty: 原著は6工程別難易度を後ろ向きに分析した研究。技術の概略はあるが詳細手順を通したテクニカルノートではない。別の詳細原典を要し、正式研究用の主要手技教材としての登録は保留。
+  publication_info:
+    status: licence_verified
+    created: '2026-12-30'
+    registered_at: null
+    reviewed_by: Dot (independent original check)
+    reviewed_at: '2026-12-30'
+- record_type: procedure_source
+  id: PS-006
+  src_id: SRC-9612
+  procedure:
+    name_ja: 腹腔鏡下虫垂切除術（CMLA／SILACIG）
+    name_en: Conventional multiport and single-incision laparoscopic appendicectomy
+    approach:
+    - 腹腔鏡
+    field: 消化器
+    variant_note: 従来法と単切開変法を区別
+  source: Muneef A, Kumbhar U, Vijayakumar C, Shaikh O. A Comparative Study Between Single-Incision Laparoscopic Appendicectomy
+    Using Conventional Instruments and Glove-Port (SILACIG) and Conventional Multiport Laparoscopic Appendicectomy (CMLA).
+    Cureus. 2020;12(10):e11257.
+  doi: 10.7759/cureus.11257
+  pmid: '33274135'
+  pmcid: PMC7707898
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7707898/pdf/#page=1
+  license:
+    license: CC BY 4.0
+    statement: This is an open access article distributed under the terms of the Creative Commons Attribution License CC-BY
+      4.0.
+    evidence_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7707898/pdf/#page=1
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    verified_at: '2026-12-30'
+    verified_by: Dot (independent original check)
+    third_party_material: none_noted
+    third_party_note: 記事の本文ライセンスを確認、図・表・付随動画の権利は素材単位の確認まで対象外。
+    reuse_scope: text_only
+  step_map:
+  - Surgical procedure > A) SILACIG
+  - Surgical procedure > B) CMLA
+  - Postoperative care
+  step_coverage:
+    positioning: false
+    access: true
+    exposure: true
+    main_steps: true
+    extraction_closure: true
+    pitfalls_bailout: false
+  step_completeness: main_steps_traceable
+  supplementary_media:
+    status: not_checked
+    note: Video 1の権利は未確認。使用対象外。
+  corroboration_sources: []
+  derivatives: []
+  uncertainty: 比較研究中の手順記述。患者体位の明示なし。従来型と単切開変法を混同しない。PS-007/008/010と大枠は整合するが、断端処理と回収・閉鎖の詳細が異なる。日本標準・専門家確認は未実施。付随動画の権利未確認、使用しない。
+  publication_info:
+    status: licence_verified
+    created: '2026-12-30'
+    registered_at: null
+    reviewed_by: Dot (independent original check)
+    reviewed_at: '2026-12-30'
+- record_type: procedure_source
+  id: PS-007
+  src_id: SRC-9613
+  procedure:
+    name_ja: 腹腔鏡下虫垂切除術（3ポート法）
+    name_en: Laparoscopic appendectomy, three-port technique
+    approach:
+    - 腹腔鏡
+    field: 消化器
+    variant_note: 比較研究中の従来法
+  source: Srivastava S, Yadav GD, Shukla P, Verma S. A Prospective and Comparative Study of Laparoscopic Appendectomy and
+    Open Appendectomy in the Surgical Treatment of Appendicitis. Cureus. 2025;17(1):e77631.
+  doi: 10.7759/cureus.77631
+  pmid: '39963643'
+  pmcid: PMC11832196
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11832196/pdf/#page=1
+  license:
+    license: CC BY 4.0
+    statement: This is an open access article distributed under the terms of the Creative Commons Attribution License CC-BY
+      4.0.
+    evidence_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11832196/pdf/#page=1
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    verified_at: '2026-12-30'
+    verified_by: Dot (independent original check)
+    third_party_material: none_noted
+    third_party_note: 記事の本文ライセンスを確認、図・表・付随動画の権利は素材単位の確認まで対象外。
+    reuse_scope: text_only
+  step_map:
+  - Materials and methods, laparoscopic technique paragraph (PDF p.2)
+  step_coverage:
+    positioning: false
+    access: true
+    exposure: true
+    main_steps: true
+    extraction_closure: true
+    pitfalls_bailout: false
+  step_completeness: main_steps_traceable
+  supplementary_media: null
+  corroboration_sources: []
+  derivatives: []
+  uncertainty: 患者体位と臍下以外のポート位置の明示なし。単一施設比較研究、他の原典と構成は概ね一致するが細部の条件は別。標準手順・臨床妥当性は未確認。
+  publication_info:
+    status: licence_verified
+    created: '2026-12-30'
+    registered_at: null
+    reviewed_by: Dot (independent original check)
+    reviewed_at: '2026-12-30'
+- record_type: procedure_source
+  id: PS-008
+  src_id: SRC-9614
+  procedure:
+    name_ja: 腹腔鏡下虫垂切除術（クリップによる断端閉鎖）
+    name_en: Laparoscopic appendectomy with Hem-o-lok polymeric clip closure of the appendicular stump
+    approach:
+    - 腹腔鏡
+    field: 消化器
+    variant_note: 断端閉鎖部分に限定
+  source: Varghese G. Feasibility and Efficacy of Using Hem-o-lok Polymeric Clips in Appendicular Stump Closure in Laparoscopic
+    Appendectomy. Cureus. 2018;10(6):e2871.
+  doi: 10.7759/cureus.2871
+  pmid: '30148023'
+  pmcid: PMC6107325
+  url: https://assets.cureus.com/uploads/original_article/pdf/12552/1566921146-20190827-3589-17dpp0v.pdf#page=1
+  license:
+    license: CC BY 3.0
+    statement: This is an open access article distributed under the terms of the Creative Commons Attribution License CC-BY
+      3.0.
+    evidence_url: https://assets.cureus.com/uploads/original_article/pdf/12552/1566921146-20190827-3589-17dpp0v.pdf#page=1
+    license_url: https://creativecommons.org/licenses/by/3.0/
+    verified_at: '2026-12-30'
+    verified_by: Dot (independent original check)
+    third_party_material: none_noted
+    third_party_note: 記事の本文ライセンスを確認、図・表・付随動画の権利は素材単位の確認まで対象外。
+    reuse_scope: text_only
+  step_map:
+  - Operative procedure (PDF pp.2–3)
+  - Figures 1–2
+  step_coverage:
+    positioning: true
+    access: true
+    exposure: true
+    main_steps: true
+    extraction_closure: false
+    pitfalls_bailout: false
+  step_completeness: main_steps_traceable
+  supplementary_media: null
+  corroboration_sources: []
+  derivatives: []
+  uncertainty: 単施設の症例集積。体位記載あり、閉創の詳細はなし。特定デバイスを扱った変法であり、他の方法や製品との等価性・標準性を保証しない。手順中に任意・条件付きの操作がある。図は個別の権利確認まで利用しない。
+  publication_info:
+    status: licence_verified
+    created: '2026-12-30'
+    registered_at: null
+    reviewed_by: Dot (independent original check)
+    reviewed_at: '2026-12-30'
+- record_type: procedure_source
+  id: PS-009
+  src_id: SRC-9615
+  procedure:
+    name_ja: 経臍的腹腔鏡補助下虫垂切除術（小児）
+    name_en: Transumbilical laparoscopic-assisted appendectomy in pediatric patients
+    approach:
+    - 腹腔鏡
+    field: 小児外科
+    variant_note: 小児の経臍変法のみ
+  source: 'Li Y. Transumbilical laparoscopic-assisted appendectomy: a feasible minimally invasive option for pediatric acute
+    appendicitis with comparable outcomes to three-port laparoscopic appendectomy. Front Pediatr. 2026;14:1724445.'
+  doi: 10.3389/fped.2026.1724445
+  pmid: '42146921'
+  pmcid: PMC13176303
+  url: https://www.frontiersin.org/journals/pediatrics/articles/10.3389/fped.2026.1724445/full
+  license:
+    license: CC BY 4.0
+    statement: This is an open-access article distributed under the terms of the Creative Commons Attribution License (CC
+      BY).
+    evidence_url: https://www.frontiersin.org/journals/pediatrics/articles/10.3389/fped.2026.1724445/full
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    verified_at: '2026-12-30'
+    verified_by: Dot (independent original check)
+    third_party_material: none_noted
+    third_party_note: 記事の本文ライセンスを確認、図・表・付随動画の権利は素材単位の確認まで対象外。
+    reuse_scope: text_only
+  step_map:
+  - 2.2 Description of technique
+  - 2.2.1 TULAA
+  - 2.2.2 TPLA (limited description)
+  step_coverage:
+    positioning: false
+    access: true
+    exposure: true
+    main_steps: true
+    extraction_closure: true
+    pitfalls_bailout: false
+  step_completeness: main_steps_traceable
+  supplementary_media: null
+  corroboration_sources: []
+  derivatives: []
+  uncertainty: 小児の単施設後ろ向き研究。変法のみの記述として扱い、成人や従来型3ポート手順へ一般化しない。体位・麻酔と体外切除の細部記載は限定的。MethodsとResultsに対象期間の不一致があるため効果を断定しない。
+  publication_info:
+    status: licence_verified
+    created: '2026-12-30'
+    registered_at: null
+    reviewed_by: Dot (independent original check)
+    reviewed_at: '2026-12-30'
+- record_type: procedure_source
+  id: PS-010
+  src_id: SRC-9616
+  procedure:
+    name_ja: 腹腔鏡下虫垂切除術（構成要素の例示表）
+    name_en: Laparoscopic appendicectomy, component and step decomposition
+    approach:
+    - 腹腔鏡
+    field: 消化器
+    variant_note: 研究方法論の例示、詳細術式の主出典不可
+  source: 'Blencowe NS, Brown JM, Cook JA, et al. Interventions in randomised controlled trials in surgery: issues to consider
+    during trial design. Trials. 2015;16:392.'
+  doi: 10.1186/s13063-015-0918-4
+  pmid: '26337522'
+  pmcid: PMC4558964
+  url: https://link.springer.com/article/10.1186/s13063-015-0918-4
+  license:
+    license: CC BY 4.0
+    statement: Open Access This article is distributed under the terms of the Creative Commons Attribution 4.0 International
+      License
+    evidence_url: https://link.springer.com/article/10.1186/s13063-015-0918-4
+    license_url: https://creativecommons.org/licenses/by/4.0/
+    verified_at: '2026-12-30'
+    verified_by: Dot (independent original check)
+    third_party_material: none_noted
+    third_party_note: 記事の本文ライセンスを確認、図・表・付随動画の権利は素材単位の確認まで対象外。
+    reuse_scope: text_only
+  step_map:
+  - Table 3 (PDF p.3)
+  step_coverage:
+    positioning: false
+    access: true
+    exposure: true
+    main_steps: true
+    extraction_closure: true
+    pitfalls_bailout: false
+  step_completeness: partial
+  supplementary_media: null
+  corroboration_sources: []
+  derivatives: []
+  uncertainty: 外科試験の方法論論文中の例示表であり、通した手技の説明や臨床ガイドラインではない。構成の骨格の参考として扱い、詳細出典と独立監修が必要。表の再利用は個別に確認。
+  publication_info:
+    status: licence_verified
+    created: '2026-12-30'
+    registered_at: null
+    reviewed_by: Dot (independent original check)
+    reviewed_at: '2026-12-30'
