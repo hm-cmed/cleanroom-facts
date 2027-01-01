@@ -1,8 +1,8 @@
 # ME 医療者教育（卒前・卒後の養成制度、評価、教育手法、プロフェッショナリズム・安全・連携、教員と学習者） の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-29
+[← 一覧に戻る](README.md)　更新：2027-01-01
 
-全 199 件のうち、監修済み 0 件。
+全 200 件のうち、監修済み 0 件。
 
 ## コースディベロップメント
 
@@ -1274,7 +1274,16 @@
 - 出典：Clinton-Lisell V, Litzinger C. Is it really a neuromyth? A meta-analysis of the learning styles matching hypothesis. Front Psychol. 2024;15:1428732　[DOI 10.3389/fpsyg.2024.1428732](https://doi.org/10.3389/fpsyg.2024.1428732)　[PMID 39055994](https://pubmed.ncbi.nlm.nih.gov/39055994/)（区分 OPEN）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-204&card_id=ME-204&version=44b5f554c3)　（版 `44b5f554c3`）
 
-**[ここまでの 2 件（ME-203〜ME-204）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20ME-203%E3%80%9CME-204&cards=ME-203%20bd26b178a4%0AME-204%2044b5f554c3)**
+### ME-218　下書き（出典の照合前）
+
+> 医療シミュレーションのデブリーフィング方法を比べた研究を集めた系統的レビュー（Duffら、2024年）では、ある進め方と別の進め方を比較した研究70件が対象となった。著者らは、現在使われているデブリーフィングの進め方や枠組みや技法は、確かな実証的裏づけの上に成り立っているとは言えないと結論づけた。質の高い研究や多施設の研究が少なく、どの方法が優れるかを判断できる証拠は現時点では不十分だとされた。
+
+- 条件：region: 国際／対象: 教育者
+- 不確実性：比較研究の不足を指摘するレビューであり、デブリーフィング自体の無効を示すものではない。登録側の照合（2027-01-01）：対象70件と、現在のデブリーフィングの進め方・枠組み・技法が確かな実証的裏づけに基づかないという結論はPubMed抄録で確認した。「質の高い研究や多施設の研究が少なく、どの方法が優れるか判断できる証拠は不十分」の部分は抄録になく、本文（購読誌）を登録側で読めないため要確認。
+- 出典：Duff JP, Morse KJ, Seelandt J, Gross IT, Lydston M, Sargeant J, Dieckmann P, Allen JA, Rudolph JW, Kolbe M. Debriefing Methods for Simulation in Healthcare: A Systematic Review. Simul Healthc. 2024;19(1S):S112-S121　[DOI 10.1097/SIH.0000000000000765](https://doi.org/10.1097/SIH.0000000000000765)　[PMID 38240623](https://pubmed.ncbi.nlm.nih.gov/38240623/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-218&card_id=ME-218&version=4c7ebfe2d8)　（版 `4c7ebfe2d8`）
+
+**[ここまでの 3 件（ME-203〜ME-218）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20ME-203%E3%80%9CME-218&cards=ME-203%20bd26b178a4%0AME-204%2044b5f554c3%0AME-218%204c7ebfe2d8)**
 
 ---
 

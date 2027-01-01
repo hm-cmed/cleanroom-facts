@@ -1,8 +1,8 @@
 # EN 間脳・下垂体、副腎、その他の内分泌疾患 の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-29
+[← 一覧に戻る](README.md)　更新：2027-01-01
 
-全 40 件のうち、監修済み 0 件。
+全 43 件のうち、監修済み 0 件。
 
 ## 中枢性摂食異常症
 
@@ -605,6 +605,45 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EN-040&card_id=EN-040&version=db908f51d8)　（版 `db908f51d8`）
 
 **[ここまでの 1 件（EN-040）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20EN-040&cards=EN-040%20db908f51d8)**
+
+---
+
+## 副腎摘除術
+
+### EN-041　下書き（出典の照合前）
+
+> 腹腔鏡下副腎摘除の後方後腹膜法対側方経腹法の9研究800人（3RCT、2前向き、4後ろ向き）の統合では後腹膜群の手術時間平均差−22.5分、出血−15.17mL、術後疼痛−0.56点、在院期間−1.15日と報告され、開腹移行と合併症に有意差はなかった。8RCTの別ネットワークメタ解析では出血量の差は明瞭ではなかった。
+
+- 条件：region: 国際／対象: 副腎摘除術
+- 不確実性：手術対象、施設の経験、研究間の異質性・原研究重複があり、安全性の同等性や腫瘍径による一律の適応制限は断定しない。 収載研究の重複可能性があり、レビュー間の比較を独立再現とはみなさない。
+- 出典：Meng C et al. Front Oncol. 2021;11:667985.　[DOI 10.3389/fonc.2021.667985](https://doi.org/10.3389/fonc.2021.667985)　[PMID 34041031](https://pubmed.ncbi.nlm.nih.gov/34041031/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EN-041&card_id=EN-041&version=a79b3f4b3c)　（版 `a79b3f4b3c`）
+
+### EN-043　下書き（出典の照合前）
+
+> 副腎腫瘍のロボット支援と腹腔鏡下副腎摘除の28研究4140人の統合では、ロボット群で出血量・開腹移行・初回排ガス・在院期間が少ない方向で、入院総費用は平均4101.32米ドル高かった（95%CI 3894.85–4307.79）。輸血、30日死亡、合併症、再入院、断端陽性、手術時間に有意差はなかった。
+
+- 条件：region: 国際／対象: 副腎摘除術
+- 不確実性：群間背景、術式、施設、時期の差がある。費用は研究対象の医療制度に依存し、日本に外挿できない。長期腫瘍学的成績の差は未確立。 収載研究の重複可能性があり、レビュー間の比較を独立再現とはみなさない。
+- 出典：Esposito G, Mullineris B, Colli G, Curia S, Piccoli M. Robotic Versus Laparoscopic Adrenalectomy for Adrenal Tumors: An Up-to-Date Meta-Analysis on Perioperative Outcomes. Cancers. 2025;17:150.　[DOI 10.3390/cancers17010150](https://doi.org/10.3390/cancers17010150)　[PMID 39796777](https://pubmed.ncbi.nlm.nih.gov/39796777/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EN-043&card_id=EN-043&version=3a2eae4d37)　（版 `3a2eae4d37`）
+
+**[ここまでの 2 件（EN-041〜EN-043）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20EN-041%E3%80%9CEN-043&cards=EN-041%20a79b3f4b3c%0AEN-043%203a2eae4d37)**
+
+---
+
+## 褐色細胞腫・副腎摘除術
+
+### EN-042　下書き（出典の照合前）
+
+> 褐色細胞腫の後腹膜対経腹的腹腔鏡下副腎摘除の4後ろ向き研究の統合では、後腹膜群で手術時間・出血量・在院期間が少ない結果だった。合併症、術中血行動態危機、開腹移行に有意差は示されなかったが、新しい6研究597例のレビューでは後腹膜群で血行動態不安定が多いとの報告もある（OR 1.54、95%CI 1.03–2.29）。
+
+- 条件：region: 国際／対象: 褐色細胞腫・副腎摘除術
+- 不確実性：少数の後ろ向き研究で腫瘍径・BMIなどによる患者選択交絡があるため安全性の同等性や優越性は確立していない。 収載研究の重複可能性があり、レビュー間の比較を独立再現とはみなさない。
+- 出典：Jiang YL et al. BMC Surg. 2020;20:12.　[DOI 10.1186/s12893-020-0676-4](https://doi.org/10.1186/s12893-020-0676-4)　[PMID 31931809](https://pubmed.ncbi.nlm.nih.gov/31931809/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EN-042&card_id=EN-042&version=9331e573b2)　（版 `9331e573b2`）
+
+**[ここまでの 1 件（EN-042）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20EN-042&cards=EN-042%209331e573b2)**
 
 ---
 

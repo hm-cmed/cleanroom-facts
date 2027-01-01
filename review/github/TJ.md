@@ -1,8 +1,8 @@
 # TJ 神経・運動器の外傷 の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-29
+[← 一覧に戻る](README.md)　更新：2027-01-01
 
-全 79 件のうち、監修済み 0 件。
+全 82 件のうち、監修済み 0 件。
 
 ## 頭部外傷総論
 
@@ -1049,6 +1049,51 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20TJ-079&card_id=TJ-079&version=75efd90bdc)　（版 `75efd90bdc`）
 
 **[ここまでの 1 件（TJ-079）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20TJ-079&cards=TJ-079%2075efd90bdc)**
+
+---
+
+## 大腿骨頸部骨折
+
+### TJ-081　下書き（出典の照合前）
+
+> 転位型・非転位型大腿骨頸部骨折を含む33RCT5703人のネットワークメタ解析では、人工股関節全置換を基準とした再手術ORは人工骨頭置換1.60（95%CI0.89–2.89）、滑動型ヒップスクリュー5.07（2.15–11.96）、中空スクリュー9.98（4.60–21.63）だった。4群で死亡率に明瞭な差はなかった。
+
+- 条件：region: 国際／対象: 大腿骨頸部骨折
+- 不確実性：再手術の全体整合性仮定が不成立。転位型・非転位型の混在があり全症例への一律適応は不可。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+- 出典：Ramadanov N et al. J Orthop Surg Res. 2023;18:625.　[DOI 10.1186/s13018-023-04114-8](https://doi.org/10.1186/s13018-023-04114-8)　[PMID 37626370](https://pubmed.ncbi.nlm.nih.gov/37626370/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20TJ-081&card_id=TJ-081&version=cbdc809bd3)　（版 `cbdc809bd3`）
+
+**[ここまでの 1 件（TJ-081）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20TJ-081&cards=TJ-081%20cbdc809bd3)**
+
+---
+
+## 大腿骨転子部骨折
+
+### TJ-082　下書き（出典の照合前）
+
+> 不安定型大腿骨転子部骨折（AO/OTA 31-A2・A3）の18RCT3237人の統合では髄内釘と滑動型ヒップスクリューで3・12か月死亡率に有意差を認めなかった。スクリュー群で骨癒合不全OR1.93（95%CI1.12–3.34）、感染OR2.20（1.29–3.74）と報告された。人工関節転換はOR1.92（1.00–3.68）と境界だった。
+
+- 条件：region: 国際／対象: 大腿骨転子部骨折
+- 不確実性：確実性は低い。別レビューでは各A1/A2/A3型で差を認めず、設計・年代・評価定義の異質性がある。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+- 出典：Zhang Y et al. BMC Musculoskelet Disord. 2026;27:555.　[DOI 10.1186/s12891-026-10102-w](https://doi.org/10.1186/s12891-026-10102-w)　[PMID 42343289](https://pubmed.ncbi.nlm.nih.gov/42343289/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20TJ-082&card_id=TJ-082&version=629772186b)　（版 `629772186b`）
+
+**[ここまでの 1 件（TJ-082）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20TJ-082&cards=TJ-082%20629772186b)**
+
+---
+
+## 股関節骨折後離床
+
+### TJ-083　下書き（出典の照合前）
+
+> 股関節骨折手術後の20研究317173人のレビューでは、早期離床は移動能力・日常生活機能・臨床転帰の良好さと関連した。診療記録由来の51評価のうち45件で有利な関連が報告された。
+
+- 条件：region: 国際／対象: 股関節骨折後離床
+- 不確実性：患者評価29/33は表合計26/33と矛盾するため不採用。研究×評価項目件数であり患者数・研究数ではない。20研究中13件は荷重条件不明、方法論品質14件低、早期定義も多様で因果関係・統一荷重基準は示せない。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+- 出典：Mazarello Paes V et al. Bone Jt Open. 2025;6:741–747.　[DOI 10.1302/2633-1462.67.BJO-2024-0243.R1](https://doi.org/10.1302/2633-1462.67.BJO-2024-0243.R1)　[PMID 40602785](https://pubmed.ncbi.nlm.nih.gov/40602785/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20TJ-083&card_id=TJ-083&version=29ab26158d)　（版 `29ab26158d`）
+
+**[ここまでの 1 件（TJ-083）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20TJ-083&cards=TJ-083%2029ab26158d)**
 
 ---
 

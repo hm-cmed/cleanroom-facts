@@ -1,8 +1,8 @@
 # RE ぶどう膜・網膜・硝子体疾患 の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-29
+[← 一覧に戻る](README.md)　更新：2027-01-01
 
-全 31 件のうち、監修済み 0 件。
+全 32 件のうち、監修済み 0 件。
 
 ## 糖尿病網膜症の分類
 
@@ -491,6 +491,21 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20RE-031&card_id=RE-031&version=6b5a0314a0)　（版 `6b5a0314a0`）
 
 **[ここまでの 1 件（RE-031）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20RE-031&cards=RE-031%206b5a0314a0)**
+
+---
+
+## 硝子体手術
+
+### RE-032　下書き（出典の照合前）
+
+> 27Gと25G硝子体手術の11比較研究940眼の統合では27Gの手術時間が平均2.89分長く（95%CI1.07–4.72）、6か月矯正視力logMAR平均差−0.03（−0.06〜−0.01）、合併症OR0.66（0.45–0.93）だった。裂孔原性網膜剥離の部分群で主要項目に明瞭な差はなかった。
+
+- 条件：region: 国際／対象: 硝子体手術
+- 不確実性：視力差は小さく、対象疾患・研究デザインの異質性がある。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+- 出典：Ma J, Wang Q, Niu H. J Ophthalmol. 2020;2020:6149692.　[DOI 10.1155/2020/6149692](https://doi.org/10.1155/2020/6149692)　[PMID 32908682](https://pubmed.ncbi.nlm.nih.gov/32908682/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20RE-032&card_id=RE-032&version=e8c2cbce07)　（版 `e8c2cbce07`）
+
+**[ここまでの 1 件（RE-032）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20RE-032&cards=RE-032%20e8c2cbce07)**
 
 ---
 

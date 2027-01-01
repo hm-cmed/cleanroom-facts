@@ -1,8 +1,8 @@
 # SP 脊椎・脊髄疾患 の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-29
+[← 一覧に戻る](README.md)　更新：2027-01-01
 
-全 30 件のうち、監修済み 0 件。
+全 33 件のうち、監修済み 0 件。
 
 ## 椎間板ヘルニア
 
@@ -397,6 +397,51 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20SP-029&card_id=SP-029&version=cb7bf1e1b6)　（版 `cb7bf1e1b6`）
 
 **[ここまでの 2 件（SP-028〜SP-029）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20SP-028%E3%80%9CSP-029&cards=SP-028%205a770bf615%0ASP-029%20cb7bf1e1b6)**
+
+---
+
+## 頸椎症性脊髄症
+
+### SP-031　下書き（出典の照合前）
+
+> 多椎間頸椎症性脊髄症の後方除圧を比較した15観察研究1131人の統合では、椎弓切除＋内固定群と椎弓形成群の術後JOA・頸部痛に明瞭な差はみられず、前者でC5麻痺が多かった（RR2.22、95%CI1.30–3.80）。
+
+- 条件：region: 国際／対象: 頸椎症性脊髄症
+- 不確実性：術式選択には脊柱アライメント・不安定性を考慮する。非無作為研究による交絡。702と703を統合し、Zhao原典の患者数不一致は使用しない。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+- 出典：Lin X, Cai J, Qin C, Yang Q, Xiao Z. Medicine (Baltimore). 2019;98:e14651.　[DOI 10.1097/MD.0000000000014651](https://doi.org/10.1097/MD.0000000000014651)　[PMID 30813208](https://pubmed.ncbi.nlm.nih.gov/30813208/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20SP-031&card_id=SP-031&version=59f5d128c2)　（版 `59f5d128c2`）
+
+**[ここまでの 1 件（SP-031）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20SP-031&cards=SP-031%2059f5d128c2)**
+
+---
+
+## 腰椎椎間板ヘルニア
+
+### SP-032　下書き（出典の照合前）
+
+> 腰椎椎間板ヘルニアの経皮的経椎間孔内視鏡下摘出（PTED）は通常の開放摘出術と比較して切開が小さく在院期間が短いと報告された。一方、合併症・再発・再手術に関する比較研究の結果は一致しない。
+
+- 条件：region: 国際／対象: 腰椎椎間板ヘルニア
+- 不確実性：優越・同等性は断定不可。『開腹』は誤訳で開放術に修正。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+- 出典：Zhao XM et al. J Clin Med. 2022;11:6604.　[DOI 10.3390/jcm11226604](https://doi.org/10.3390/jcm11226604)　[PMID 36431083](https://pubmed.ncbi.nlm.nih.gov/36431083/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20SP-032&card_id=SP-032&version=3d20a26cfa)　（版 `3d20a26cfa`）
+
+**[ここまでの 1 件（SP-032）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20SP-032&cards=SP-032%203d20a26cfa)**
+
+---
+
+## 腰椎変性疾患
+
+### SP-033　下書き（出典の照合前）
+
+> 腰椎変性疾患に対する後方腰椎椎体間固定（PLIF）と経椎間孔腰椎椎体間固定（TLIF）の観察研究統合では、骨癒合率・患者満足度に明らかな差はなく、PLIF群で硬膜損傷など合併症が多いと報告された。
+
+- 条件：region: 国際／対象: 腰椎変性疾患
+- 不確実性：後発の無作為化LIFT試験では手術時間・周術期合併症に差を認めていない。術式の安全性優越を断定できない。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+- 出典：Zhang Q et al. BMC Musculoskelet Disord. 2014;15:367.　[DOI 10.1186/1471-2474-15-367](https://doi.org/10.1186/1471-2474-15-367)　[PMID 25373605](https://pubmed.ncbi.nlm.nih.gov/25373605/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20SP-033&card_id=SP-033&version=dff008121f)　（版 `dff008121f`）
+
+**[ここまでの 1 件（SP-033）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20SP-033&cards=SP-033%20dff008121f)**
 
 ---
 

@@ -1,8 +1,8 @@
 # EY 視機能・視神経、眼窩・外眼部・前眼部・眼球の疾患 の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-29
+[← 一覧に戻る](README.md)　更新：2027-01-01
 
-全 58 件のうち、監修済み 0 件。
+全 62 件のうち、監修済み 0 件。
 
 ## 眼球の構造と機能
 
@@ -816,6 +816,66 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EY-063&card_id=EY-063&version=f2477971d9)　（版 `f2477971d9`）
 
 **[ここまでの 1 件（EY-063）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20EY-063&cards=EY-063%20f2477971d9)**
+
+---
+
+## 白内障手術
+
+### EY-064　下書き（出典の照合前）
+
+> フェムトセカンドレーザー支援白内障手術と従来型超音波乳化吸引術の9RCT・15コホート研究を統合した2016年解析では、レーザー支援で有効超音波時間が短く早期角膜内皮細胞損失が少ない傾向だった。最終時点の矯正視力と手術誘発乱視には有意差を認めなかった。2023年の別RCTでは3か月時の角膜内皮細胞損失は非劣性とされた。
+
+- 条件：region: 国際／対象: 白内障手術
+- 不確実性：原典内で総眼数と群合計が一致せず眼数を削除、術後1週の矯正視力も記載が矛盾するため不採用。最新Cochraneレビューでも臨床的重要差は小さい。レーザー支援の長期優越性は確定しない。 収載研究が重複する可能性があるためレビュー間の比較は独立再現とみなさない。
+- 出典：Chen X et al. PLoS One. 2016;11:e0152088.　[DOI 10.1371/journal.pone.0152088](https://doi.org/10.1371/journal.pone.0152088)　[PMID 26999612](https://pubmed.ncbi.nlm.nih.gov/26999612/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EY-064&card_id=EY-064&version=71e9d9ecb3)　（版 `71e9d9ecb3`）
+
+**[ここまでの 1 件（EY-064）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20EY-064&cards=EY-064%2071e9d9ecb3)**
+
+---
+
+## 両眼白内障手術
+
+### EY-065　下書き（出典の照合前）
+
+> 同日に両眼を別々の手術として施行する即時逐次両眼白内障手術と、別日に行う待期逐次手術の比較について、2015年の定量統合では最良矯正視力の改善に有意な群間差を認めなかった（SMD −0.18、95%CI −0.37〜0.01、I²81%）。
+
+- 条件：region: 国際／対象: 両眼白内障手術
+- 不確実性：効果量は両眼間の差でなく手術群間の差。原典の研究件数表記に揺れがあり省略。稀な両眼性重篤合併症の同等性は検証されていない。 収載研究が重複する可能性があるためレビュー間の比較は独立再現とみなさない。
+- 出典：Malvankar-Mehta MS et al. PLoS One. 2015;10:e0131857.　[DOI 10.1371/journal.pone.0131857](https://doi.org/10.1371/journal.pone.0131857)　[PMID 26121673](https://pubmed.ncbi.nlm.nih.gov/26121673/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EY-065&card_id=EY-065&version=72af896ee6)　（版 `72af896ee6`）
+
+**[ここまでの 1 件（EY-065）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20EY-065&cards=EY-065%2072af896ee6)**
+
+---
+
+## 白内障術後眼内レンズ
+
+### EY-066　下書き（出典の照合前）
+
+> 老視矯正を目的とした白内障手術の28RCTのネットワークメタ解析では、三焦点眼内レンズは単焦点より近見裸眼視力と眼鏡非依存性で良好な結果が報告された。焦点深度拡張（EDOF）や特定の三焦点レンズでは中間視力も良好だった。一方、一部機種ではハローや低照度時のコントラスト感度に不利益が報告されている。
+
+- 条件：region: 国際／対象: 白内障術後眼内レンズ
+- 不確実性：原典の人数・眼数が不一致のため削除。近見MD −0.35は特定カテゴリーで三焦点全体の数値ではないため削除した。機種や測定距離による差があり国内の制度・適応は別途確認。 収載研究が重複する可能性があるためレビュー間の比較は独立再現とみなさない。
+- 出典：Li J, Sun B, Zhang Y, et al. BMC Ophthalmol. 2024;24:172.　[DOI 10.1186/s12886-024-03446-1](https://doi.org/10.1186/s12886-024-03446-1)　[PMID 38627651](https://pubmed.ncbi.nlm.nih.gov/38627651/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EY-066&card_id=EY-066&version=d5e265ff56)　（版 `d5e265ff56`）
+
+**[ここまでの 1 件（EY-066）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20EY-066&cards=EY-066%20d5e265ff56)**
+
+---
+
+## 緑内障手術
+
+### EY-067　下書き（出典の照合前）
+
+> XENゲルステント留置と線維柱帯切除の比較レビューでは、両術式とも術前から眼圧が低下し、術後点眼数に明確な群間差はなかった。XENで術後ニードリングを要する割合が多い報告があった。
+
+- 条件：region: 国際／対象: 緑内障手術
+- 不確実性：眼圧の統合には大きな異質性（I²86%）。特定機器の比較で一般の低侵襲緑内障手術群へ外挿しない。旧Theilig原典の権利独立確認未了のためCC BY4.0のFuレビューへ主出典変更。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+- 出典：Fu X et al. PeerJ. 2026;14:e21133.　[DOI 10.7717/peerj.21133](https://doi.org/10.7717/peerj.21133)　[PMID 42291441](https://pubmed.ncbi.nlm.nih.gov/42291441/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EY-067&card_id=EY-067&version=f6a4ec1dda)　（版 `f6a4ec1dda`）
+
+**[ここまでの 1 件（EY-067）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20EY-067&cards=EY-067%20f6a4ec1dda)**
 
 ---
 

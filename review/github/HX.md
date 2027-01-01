@@ -1,8 +1,8 @@
 # HX 皮膚・頭頸部の症候・検査・治療（横断） の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-29
+[← 一覧に戻る](README.md)　更新：2027-01-01
 
-全 12 件のうち、監修済み 0 件。
+全 14 件のうち、監修済み 0 件。
 
 ## 発疹の診かた
 
@@ -193,6 +193,36 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20HX-012&card_id=HX-012&version=67e99d8add)　（版 `67e99d8add`）
 
 **[ここまでの 1 件（HX-012）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20HX-012&cards=HX-012%2067e99d8add)**
+
+---
+
+## 分層植皮の固定
+
+### HX-013　下書き（出典の照合前）
+
+> 四肢の分層植皮固定の55例の比較研究において、術後30日の壊死面積割合はフィブリン糊群1.86%、縫合・ステープル群4.65%と記述された。
+
+- 条件：region: 国際／対象: 分層植皮の固定
+- 不確実性：患者の発生割合ではなく創面積の割合。原典ResultsとDiscussionの統計的有意性記述が反対であり、治療優越性を判断できない。国内製剤適応未確認。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+- 出典：Han HH et al. SpringerPlus. 2016;5:1902.　[DOI 10.1186/s40064-016-3599-x](https://doi.org/10.1186/s40064-016-3599-x)　[PMID 27867809](https://pubmed.ncbi.nlm.nih.gov/27867809/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20HX-013&card_id=HX-013&version=ff8e9ef409)　（版 `ff8e9ef409`）
+
+**[ここまでの 1 件（HX-013）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20HX-013&cards=HX-013%20ff8e9ef409)**
+
+---
+
+## 下肢皮弁再建
+
+### HX-014　下書き（出典の照合前）
+
+> 下肢再建における遊離皮弁と有茎皮弁の10後ろ向き比較研究1229手技の統合では、完全壊死RR1.35（95%CI0.76–2.39）、全合併症RR0.83（0.64–1.07）で有意差を認めなかった。部分壊死は遊離皮弁で少ない点推定だったが感度分析で有意性が消えた。
+
+- 条件：region: 国際／対象: 下肢皮弁再建
+- 不確実性：観察研究で選択交絡。下顎骨壊死の成績は別対象のため除外。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+- 出典：Scampa M et al. J Clin Med. 2022;11:3672.　[DOI 10.3390/jcm11133672](https://doi.org/10.3390/jcm11133672)　[PMID 35806957](https://pubmed.ncbi.nlm.nih.gov/35806957/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20HX-014&card_id=HX-014&version=00fdce1504)　（版 `00fdce1504`）
+
+**[ここまでの 1 件（HX-014）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20HX-014&cards=HX-014%2000fdce1504)**
 
 ---
 

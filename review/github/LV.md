@@ -1,8 +1,8 @@
 # LV 肝 の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-29
+[← 一覧に戻る](README.md)　更新：2027-01-01
 
-全 114 件のうち、監修済み 0 件。
+全 116 件のうち、監修済み 0 件。
 
 ## 肝硬変とその合併症
 
@@ -600,7 +600,16 @@
 - 出題基準：医学各論 Ⅵ-6-C-①（肝細胞癌、a）　コアカリ：PS-03-04-14 (id: JkxnuYE)；TBL-01-00-298 (id: Jlvnl6w)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20LV-051&card_id=LV-051&version=a49c11fa8e)　（版 `a49c11fa8e`）
 
-**[ここまでの 4 件（LV-048〜LV-051）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20LV-048%E3%80%9CLV-051&cards=LV-048%2099284928cf%0ALV-049%20f44c213e52%0ALV-050%200c1f76280c%0ALV-051%20a49c11fa8e)**
+### LV-116　下書き（出典の照合前）
+
+> 肝細胞癌患者の比較観察研究のメタ解析で、解剖学的切除は非解剖学的切除より5年生存RR 1.10（95%CI 1.03–1.17）、5年無病生存RR 1.33（1.18–1.51）と報告された。5cm以下に限定した傾向スコアマッチ研究の別レビューでも5年無病生存RR 1.29（1.07–1.55）だった。
+
+- 条件：region: 国際／対象: 肝細胞癌
+- 不確実性：背景肝・患者選択の交絡が残るため全患者への優越性は確立していない。 レビュー間の収載研究重複があり得るため、独立再現とはみなさない。
+- 出典：Tan Y et al. PLoS One. 2017;12:e0186930.　[DOI 10.1371/journal.pone.0186930](https://doi.org/10.1371/journal.pone.0186930)　[PMID 29073257](https://pubmed.ncbi.nlm.nih.gov/29073257/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20LV-116&card_id=LV-116&version=4d436aaf10)　（版 `4d436aaf10`）
+
+**[ここまでの 5 件（LV-048〜LV-116）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20LV-048%E3%80%9CLV-116&cards=LV-048%2099284928cf%0ALV-049%20f44c213e52%0ALV-050%200c1f76280c%0ALV-051%20a49c11fa8e%0ALV-116%204d436aaf10)**
 
 ---
 
@@ -1345,6 +1354,21 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20LV-112&card_id=LV-112&version=395793413b)　（版 `395793413b`）
 
 **[ここまでの 1 件（LV-112）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20LV-112&cards=LV-112%20395793413b)**
+
+---
+
+## 肝切除
+
+### LV-115　下書き（出典の照合前）
+
+> 腹腔鏡下肝切除と開腹切除を比較した9件のRCTのメタ解析では入院期間の平均差約−2.32日（95%CI −3.65〜−0.98）、別の17施設RCT（肝後上区域の実質温存切除）では中央値4日対5日であった。
+
+- 条件：region: 国際／対象: 肝切除
+- 不確実性：後者のRCTでは術後合併症に有意差なし。対象と術式の違いに留意。 レビュー間の収載研究重複があり得るため、独立再現とはみなさない。
+- 出典：Mithany RH et al. Cureus. 2023;15:e47274.　[DOI 10.7759/cureus.47274](https://doi.org/10.7759/cureus.47274)　[PMID 37859673](https://pubmed.ncbi.nlm.nih.gov/37859673/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20LV-115&card_id=LV-115&version=0b6f1585f6)　（版 `0b6f1585f6`）
+
+**[ここまでの 1 件（LV-115）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20LV-115&cards=LV-115%200b6f1585f6)**
 
 ---
 

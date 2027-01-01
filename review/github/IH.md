@@ -1,8 +1,8 @@
 # IH 虚血性心疾患 の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-29
+[← 一覧に戻る](README.md)　更新：2027-01-01
 
-全 31 件のうち、監修済み 0 件。
+全 34 件のうち、監修済み 0 件。
 
 ## 労作性狭心症
 
@@ -372,6 +372,45 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20IH-030&card_id=IH-030&version=fbd0e3ba15)　（版 `fbd0e3ba15`）
 
 **[ここまでの 5 件（IH-026〜IH-030）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20IH-026%E3%80%9CIH-030&cards=IH-026%20d8e00fabc9%0AIH-027%20ab12508e0f%0AIH-028%207121f0afaf%0AIH-029%204be355d6a7%0AIH-030%20fbd0e3ba15)**
+
+---
+
+## 冠動脈血行再建
+
+### IH-032　下書き（出典の照合前）
+
+> 多枝または左主幹部冠動脈疾患のPCIとCABGの10年成績について5RCT3013人と4観察研究5608人の統合では、PCI対CABGの全死亡OR 1.03（95%CI 0.89–1.19）、再血行再建OR 1.77（1.08–2.89）、脳卒中OR 0.65（0.53–0.80）と報告された。RCT単独では脳卒中に有意差を認めなかった。
+
+- 条件：region: 国際／対象: 冠動脈血行再建
+- 不確実性：再血行再建I²94.61%。心臓死亡の方向が原典内で不整合のため採用しない。左主幹部と多枝病変、試験・観察研究を区別。
+- 出典：Feng S et al. J Cardiothorac Surg. 2023;18:54.　[DOI 10.1186/s13019-023-02101-y](https://doi.org/10.1186/s13019-023-02101-y)　[PMID 36732810](https://pubmed.ncbi.nlm.nih.gov/36732810/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20IH-032&card_id=IH-032&version=faebe7be19)　（版 `faebe7be19`）
+
+### IH-033　下書き（出典の照合前）
+
+> 各国レジストリ中心のCABG対PCIの23研究186696人のレビューでは、平均追跡4.7年で17研究がCABGの生存優位、6研究は差なし、PCI優位は0研究だった。
+
+- 条件：region: 国際／対象: 冠動脈血行再建
+- 不確実性：研究件数の数え上げであり、患者単位の統合効果量ではない。追跡期間や交絡の差がある。
+- 出典：Caldonazo T et al. Sci Rep. 2022;12:22164.　[DOI 10.1038/s41598-022-25853-4](https://doi.org/10.1038/s41598-022-25853-4)　[PMID 36550130](https://pubmed.ncbi.nlm.nih.gov/36550130/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20IH-033&card_id=IH-033&version=b2ce0003d9)　（版 `b2ce0003d9`）
+
+**[ここまでの 2 件（IH-032〜IH-033）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20IH-032%E3%80%9CIH-033&cards=IH-032%20faebe7be19%0AIH-033%20b2ce0003d9)**
+
+---
+
+## 糖尿病と冠動脈血行再建
+
+### IH-034　下書き（出典の照合前）
+
+> インスリン治療を受ける2型糖尿病患者のCABG対PCIの6RCT（全対象1297人）の統合で、CABGの全死亡OR 0.59（95%CI 0.42–0.85）、主要心脳血管イベントOR 0.51、再血行再建OR 0.34、脳卒中OR 1.41（有意差なし）と報告された。
+
+- 条件：region: 国際／対象: 糖尿病と冠動脈血行再建
+- 不確実性：死亡解析の対象は1207人で、転帰ごとに分母が異なる。旧世代ステント時代も含む。Xie 2021の比較は参考であり、独立再現ではない。
+- 出典：Bundhun PK et al. Cardiovasc Diabetol. 2016;15:2.　[DOI 10.1186/s12933-015-0323-z](https://doi.org/10.1186/s12933-015-0323-z)　[PMID 26739589](https://pubmed.ncbi.nlm.nih.gov/26739589/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20IH-034&card_id=IH-034&version=42d4e3c652)　（版 `42d4e3c652`）
+
+**[ここまでの 1 件（IH-034）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20IH-034&cards=IH-034%2042d4e3c652)**
 
 ---
 

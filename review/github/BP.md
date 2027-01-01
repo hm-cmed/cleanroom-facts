@@ -1,8 +1,8 @@
 # BP 胆・膵 の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-29
+[← 一覧に戻る](README.md)　更新：2027-01-01
 
-全 77 件のうち、監修済み 0 件。
+全 88 件のうち、監修済み 0 件。
 
 ## 胆石症・胆道感染症
 
@@ -913,6 +913,165 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BP-077&card_id=BP-077&version=5ace5b79cb)　（版 `5ace5b79cb`）
 
 **[ここまでの 1 件（BP-077）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20BP-077&cards=BP-077%205ace5b79cb)**
+
+---
+
+## 急性胆嚢炎
+
+### BP-078　下書き（出典の照合前）
+
+> 急性結石性胆嚢炎の早期・待期腹腔鏡下胆嚢摘出術を比較した2026年のレビューでは、11件のランダム化比較試験の定量統合で開腹移行、胆汁漏、胆管損傷、死亡、術後合併症の統計学的有意差は示されなかった。待期中のイベントを含む複合有害事象は早期群で少なかった（オッズ比0.26、95%信頼区間0.17–0.38）。総在院期間は各試験でおよそ3〜6日短かった。
+
+- 条件：region: 国際／対象: 急性結石性胆嚢炎
+- 不確実性：早期の定義と研究間の差、信頼区間幅に留意。観察研究6件は定性統合で、RCTとは区別する。この新しいレビューの質は別途監修し、個別患者の推奨に流用しない。BP-077の既存推奨とは比較結果の側面を区別する。
+- 出典：Hakami AA, et al. Early Versus Delayed Laparoscopic Cholecystectomy for Acute Calculous Cholecystitis: A Systematic Review. Cureus. 2026;18(8):e114352.　[DOI 10.7759/cureus.114352](https://doi.org/10.7759/cureus.114352)　[PMID 42724851](https://pubmed.ncbi.nlm.nih.gov/42724851/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BP-078&card_id=BP-078&version=da614a7300)　（版 `da614a7300`）
+
+**[ここまでの 1 件（BP-078）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20BP-078&cards=BP-078%20da614a7300)**
+
+---
+
+## 胆嚢摘出術の合併症
+
+### BP-079　下書き（出典の照合前）
+
+> WSESの2021年ガイドラインが紹介した過去の報告では、胆管損傷は腹腔鏡下胆嚢摘出術の0.4〜1.5%、開腹手術の0.2〜0.3%に認められ、胆管損傷に伴う死亡率は最高3.5%とされた。大規模データベースとレビューでは主要胆管損傷は待機手術0.1%、緊急手術0.3%と報告された。同ガイドラインは誤認の予防にcritical view of safetyを推奨し、解剖同定が困難な場合には代替手技を検討することとした。
+
+- 条件：region: 国際／対象: 2021年WSESガイドラインの紹介する研究・勧告
+- 不確実性：発生率・死亡率はガイドライン引用の過去報告であり、現行の一般的な発生率ではない。CVSの詳細手技は方向2に分離した。開腹移行・術中画像補助の適応は症例別、国内承認・保険適用未確認のためここでは薬剤の使用推奨を記載しない。AB-112の損傷への対応とは異なる予防と頻度の側面。原典のガイドライン推奨の更新状況は今後確認。
+- 出典：de'Angelis N, et al. 2020 WSES guidelines for the detection and management of bile duct injury during cholecystectomy. World J Emerg Surg. 2021;16:30.　[DOI 10.1186/s13017-021-00369-w](https://doi.org/10.1186/s13017-021-00369-w)　[PMID 34112197](https://pubmed.ncbi.nlm.nih.gov/34112197/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BP-079&card_id=BP-079&version=77e158e74f)　（版 `77e158e74f`）
+
+**[ここまでの 1 件（BP-079）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20BP-079&cards=BP-079%2077e158e74f)**
+
+---
+
+## 困難な胆嚢摘出術
+
+### BP-080　下書き（出典の照合前）
+
+> 困難な急性胆嚢炎への腹腔鏡下手術で安全な全摘が困難な場合、亜全摘は代替手技の一つである。2021年の19報のシステマティックレビューでは亜全摘678例中、胆汁漏83例（12.2%）、30日死亡3例（0.4%）と報告された。このレビューから全摘術に対する亜全摘術の優越性は判断できない。
+
+- 条件：region: 国際／対象: 困難な急性胆嚢炎
+- 不確実性：レビュー内の症例集積に基づく頻度であり、全摘強行群との直接比較はない。現場の手技選択には専門家判断が必要。
+- 出典：Toro A, et al. Subtotal cholecystectomy for difficult acute cholecystitis: how to finalize safely by laparoscopy—a systematic review. World J Emerg Surg. 2021;16:45.　[DOI 10.1186/s13017-021-00392-x](https://doi.org/10.1186/s13017-021-00392-x)　[PMID 34496916](https://pubmed.ncbi.nlm.nih.gov/34496916/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BP-080&card_id=BP-080&version=1a72fd7799)　（版 `1a72fd7799`）
+
+**[ここまでの 1 件（BP-080）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20BP-080&cards=BP-080%201a72fd7799)**
+
+---
+
+## 膵頭十二指腸切除術
+
+### BP-081　下書き（出典の照合前）
+
+> 膵・傍十二指腸腫瘍に対する膵頭十二指腸切除の39研究を統合した2023年解析では腹腔鏡群は開腹群より手術時間が平均85.59分長く、出血量が173.84 mL少なかった。死亡・重篤合併症・膵瘻では有意差がなかった。
+
+- 条件：region: 国際／対象: 膵頭十二指腸切除術
+- 不確実性：35研究は非無作為化。RCTの別レビュー（PMID36687221）では在院日数や合併症に差なし。対象・研究重複に留意。
+- 出典：Yan Y et al. Front Oncol. 2023;12:1093395.　[DOI 10.3389/fonc.2022.1093395](https://doi.org/10.3389/fonc.2022.1093395)　[PMID 36761416](https://pubmed.ncbi.nlm.nih.gov/36761416/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BP-081&card_id=BP-081&version=fdbef0aa35)　（版 `fdbef0aa35`）
+
+### BP-082　下書き（出典の照合前）
+
+> 膵・傍十二指腸腫瘍に対するロボット支援膵頭十二指腸切除と腹腔鏡下切除を比較した2024年の17研究の統合では、ロボット群で開腹移行RR 0.29、輸血RR 0.61、在院日数平均0.72日短縮、90日死亡・重大合併症・膵瘻・R0切除は有意差なしと報告された。
+
+- 条件：region: 国際／対象: 膵頭十二指腸切除術
+- 不確実性：観察研究主体。原典内の患者数が不一致のため記載しない。2025年のレビューも同方向だが収載研究重複の可能性がある。
+- 出典：Tang et al. Front Oncol. 2024;14:1486504.　[DOI 10.3389/fonc.2024.1486504](https://doi.org/10.3389/fonc.2024.1486504)　[PMID 39629002](https://pubmed.ncbi.nlm.nih.gov/39629002/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BP-082&card_id=BP-082&version=4a37d12367)　（版 `4a37d12367`）
+
+**[ここまでの 2 件（BP-081〜BP-082）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20BP-081%E3%80%9CBP-082&cards=BP-081%20fdbef0aa35%0ABP-082%204a37d12367)**
+
+---
+
+## 膵体尾部切除術
+
+### BP-083　下書き（出典の照合前）
+
+> 膵体尾部切除の67研究18113例のネットワークメタ解析では低侵襲群は開腹に比較して出血量と在院日数が少ない関連を示した。ベイズ推定の出血量平均差はロボット支援−304mL、腹腔鏡−273mL、ロボット支援対腹腔鏡の開腹移行OR0.30（95%信用区間0.22–0.40）だった。
+
+- 条件：region: 国際／対象: 膵体尾部切除術
+- 不確実性：観察研究主体、ロボット群が若年、専門施設の選択交絡。長期腫瘍学的転帰は未評価。ベイズ推定と頻度論推定を混同しない。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+- 出典：Abdul Halim N, Sadot E, Negoi I. Cancers. 2025;17:3243.　[DOI 10.3390/cancers17193243](https://doi.org/10.3390/cancers17193243)　[PMID 41097769](https://pubmed.ncbi.nlm.nih.gov/41097769/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BP-083&card_id=BP-083&version=30e748a845)　（版 `30e748a845`）
+
+**[ここまでの 1 件（BP-083）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20BP-083&cards=BP-083%2030e748a845)**
+
+---
+
+## 脾温存膵体尾部切除術
+
+### BP-084　下書き（出典の照合前）
+
+> 脾温存を意図した膵体尾部切除11研究685人の統合ではロボット支援群で腹腔鏡群より出血量平均−138mL（95%CI−205〜−71）、在院−1.5日（−2.8〜−0.2）、開腹移行リスク差−0.05（−0.09〜−0.01）だった。脾温存失敗も少ない方向が報告された。
+
+- 条件：region: 国際／対象: 脾温存膵体尾部切除術
+- 不確実性：脾温存失敗のリスク差の符号が抄録と表で不一致、具体値を不採用。観察研究・重複の可能性あり。脾温存意図のある研究を主出典に変更。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+- 出典：Rompianesi et al. J Pers Med. 2021;11:552.　[DOI 10.3390/jpm11060552](https://doi.org/10.3390/jpm11060552)　[PMID 34199314](https://pubmed.ncbi.nlm.nih.gov/34199314/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BP-084&card_id=BP-084&version=70a9c52d31)　（版 `70a9c52d31`）
+
+**[ここまでの 1 件（BP-084）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20BP-084&cards=BP-084%2070a9c52d31)**
+
+---
+
+## 膵体尾部切除後膵瘻
+
+### BP-085　下書き（出典の照合前）
+
+> 膵体尾部切除後の臨床的に問題となる膵瘻（2016 ISGPS定義）は単施設後ろ向き115例中38例（33%）。高BMI、低術前アルブミン、膵厚、柔らかい膵性状が独立関連因子として報告され、開発集団の予測モデルC-index0.842（95%CI0.762–0.921）、感度0.710、特異度0.870だった。
+
+- 条件：region: 国際／対象: 膵体尾部切除後膵瘻
+- 不確実性：開腹・腹腔鏡、脾合併切除・脾温存が混在。開発集団内部の評価で外部妥当性は未確立。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+- 出典：He C et al. BMC Surg. 2023;23:5.　[DOI 10.1186/s12893-023-01907-w](https://doi.org/10.1186/s12893-023-01907-w)　[PMID 36631791](https://pubmed.ncbi.nlm.nih.gov/36631791/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BP-085&card_id=BP-085&version=a79e176d31)　（版 `a79e176d31`）
+
+**[ここまでの 1 件（BP-085）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20BP-085&cards=BP-085%20a79e176d31)**
+
+---
+
+## 肝門部胆管癌
+
+### BP-086　下書き（出典の照合前）
+
+> 肝門部胆管癌の尾状葉合併切除6研究986例の統合ではR0切除との関連がOR3.88（95%CI2.18–6.90）、生存HR0.45（0.38–0.55）と報告された。
+
+- 条件：region: 国際／対象: 肝門部胆管癌
+- 不確実性：非無作為・後ろ向き研究のため因果効果や全患者への優越性は確定しない。R0の異質性I²65.9%。低侵襲手術の別論点は除外。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+- 出典：Yang M et al. Medicine (Baltimore). 2021;100:e24727.　[DOI 10.1097/MD.0000000000024727](https://doi.org/10.1097/MD.0000000000024727)　[PMID 33607815](https://pubmed.ncbi.nlm.nih.gov/33607815/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BP-086&card_id=BP-086&version=7f5cc94d25)　（版 `7f5cc94d25`）
+
+**[ここまでの 1 件（BP-086）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20BP-086&cards=BP-086%207f5cc94d25)**
+
+---
+
+## 総胆管結石
+
+### BP-087　下書き（出典の照合前）
+
+> 術前診断された総胆管結石に対する一期的腹腔鏡下総胆管探索と内視鏡治療＋胆嚢摘出の二期的方法の14RCT1849人の統合では、結石除去成功は872/919対866/930（OR1.31、95%CI0.76–2.25）で有意差を認めなかった。残石、死亡、合併症、在院期間も有意差を認めなかった。
+
+- 条件：region: 国際／対象: 総胆管結石
+- 不確実性：有意差なしは同等性の証明ではない。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+- 出典：Chaouch MA et al. Medicine (Baltimore). 2025;104:e41902.　[DOI 10.1097/MD.0000000000041902](https://doi.org/10.1097/MD.0000000000041902)　[PMID 40101031](https://pubmed.ncbi.nlm.nih.gov/40101031/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BP-087&card_id=BP-087&version=a8d187b844)　（版 `a8d187b844`）
+
+**[ここまでの 1 件（BP-087）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20BP-087&cards=BP-087%20a8d187b844)**
+
+---
+
+## 肝門部胆管癌・胆道ドレナージ
+
+### BP-088　下書き（出典の照合前）
+
+> 肝門部胆管癌の内視鏡的と経皮経肝胆道ドレナージの17研究2284人の統合では切除可能例で経皮群の他法への変更・術後合併症・膵炎が少ない傾向、内視鏡群の在院期間が短い傾向が報告された。緩和例では経皮群の臨床的成功が高く胆管炎が少ない傾向だった。
+
+- 条件：region: 国際／対象: 肝門部胆管癌・胆道ドレナージ
+- 不確実性：大半が後ろ向き、RCT1件。切除可能例・緩和例を区別し異質性を考慮。播種転移に有意差なしは安全性を証明しない。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+- 出典：Moll CF et al. Clinics (Sao Paulo). 2023;78:100163.　[DOI 10.1016/j.clinsp.2022.100163](https://doi.org/10.1016/j.clinsp.2022.100163)　[PMID 36681067](https://pubmed.ncbi.nlm.nih.gov/36681067/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BP-088&card_id=BP-088&version=e8688f12d1)　（版 `e8688f12d1`）
+
+**[ここまでの 1 件（BP-088）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20BP-088&cards=BP-088%20e8688f12d1)**
 
 ---
 

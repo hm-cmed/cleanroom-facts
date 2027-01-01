@@ -1,8 +1,8 @@
 # GY 女性生殖器の炎症・腫瘍・形態異常・損傷 の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-29
+[← 一覧に戻る](README.md)　更新：2027-01-01
 
-全 63 件のうち、監修済み 0 件。
+全 72 件のうち、監修済み 0 件。
 
 ## 細菌性腟症
 
@@ -931,6 +931,117 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20GY-062&card_id=GY-062&version=eefdf7f730)　（版 `eefdf7f730`）
 
 **[ここまでの 1 件（GY-062）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20GY-062&cards=GY-062%20eefdf7f730)**
+
+---
+
+## 子宮摘出術
+
+### GY-064　下書き（出典の照合前）
+
+> 良性疾患の子宮摘出術63RCT、7470人の解析で、膀胱損傷9.2件、尿管損傷3.1件、全尿路損傷12.9件/1000人が報告された。腹腔鏡下全摘の尿管損傷は開腹に対してOR 7.74（95%CI 2.46–24.37）と推定されたが、別の観察研究中心のレビューで良性疾患の尿管損傷推定頻度は腹腔鏡2.62・開腹2.55件/1000件だった。
+
+- 条件：region: 国際／対象: 子宮摘出術
+- 不確実性：手法・対象・定義により推定値が変動する。 レビュー間の収載研究重複があり得るため、独立再現とはみなさない。
+- 出典：Cassani C, Spinillo A, Dominoni M, Gardella B. Int Urogynecol J. 2026;37:2791–2798.　[DOI 10.1007/s00192-026-06566-y](https://doi.org/10.1007/s00192-026-06566-y)　[PMID 41882424](https://pubmed.ncbi.nlm.nih.gov/41882424/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20GY-064&card_id=GY-064&version=6a3df68004)　（版 `6a3df68004`）
+
+### GY-065　下書き（出典の照合前）
+
+> 良性疾患の腹腔鏡・ロボット支援子宮摘出後の腟断端離開は26件10039人のレビューで0.7%（95%CI 0.4–1.1）、RCTのみでは1.4%と報告された。良悪性・開腹を含む別集団の研究では1.0%（0.7–1.3）だった。
+
+- 条件：region: 国際／対象: 子宮摘出術
+- 不確実性：対象集団と研究デザインの差に留意。 レビュー間の収載研究重複があり得るため、独立再現とはみなさない。
+- 出典：Zorzato et al. Medicina. 2025;61:647.　[DOI 10.3390/medicina61040647](https://doi.org/10.3390/medicina61040647)　[PMID 40282938](https://pubmed.ncbi.nlm.nih.gov/40282938/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20GY-065&card_id=GY-065&version=23e4fbee7b)　（版 `23e4fbee7b`）
+
+**[ここまでの 2 件（GY-064〜GY-065）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20GY-064%E3%80%9CGY-065&cards=GY-064%206a3df68004%0AGY-065%2023e4fbee7b)**
+
+---
+
+## 良性子宮疾患・子宮摘出術
+
+### GY-066　下書き（出典の照合前）
+
+> 良性疾患の子宮摘出術を比較した24論文の2023年統合では、ロボット支援は開腹に比べ在院日数が短く、出血量・合併症が少ない結果だった（合併症OR 0.42、95%CI 0.27–0.66）。腹腔鏡・腟式との比較では在院期間の短縮が主な差で、ロボットと腹腔鏡のRCTに限定すると明確な差は概ね示されなかった。
+
+- 条件：region: 国際／対象: 良性子宮疾患・子宮摘出術
+- 不確実性：データベース研究主体、開腹対ロボットのRCTなし、企業所属共著者あり。選択交絡、同等性の未証明に留意。 レビュー間の収載研究重複があり得るため独立再現とみなさない。
+- 出典：Lenfant L et al. J Robot Surg. 2023;17:2647–2662.　[DOI 10.1007/s11701-023-01724-6](https://doi.org/10.1007/s11701-023-01724-6)　[PMID 37856058](https://pubmed.ncbi.nlm.nih.gov/37856058/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20GY-066&card_id=GY-066&version=4541aab603)　（版 `4541aab603`）
+
+### GY-067　下書き（出典の照合前）
+
+> 良性疾患の腟式子宮摘出と腹腔鏡下子宮摘出の18RCT、1618人の2019年統合では、腟式群で手術時間が短く、術後24時間の疼痛が低かった。全合併症、開腹移行、手術当日・48時間の疼痛、在院期間・回復期間に明確な差は示されなかった。
+
+- 条件：region: 国際／対象: 良性子宮疾患・子宮摘出術
+- 不確実性：術式選択を一律に定める結果ではない。Cochrane 2023では腟式群の在院期間も短いとしたが主要転帰の不確実性が残る。 レビュー間の収載研究重複があり得るため独立再現とみなさない。
+- 出典：Lee SH et al. BMC Womens Health. 2019;19:83.　[DOI 10.1186/s12905-019-0784-4](https://doi.org/10.1186/s12905-019-0784-4)　[PMID 31234852](https://pubmed.ncbi.nlm.nih.gov/31234852/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20GY-067&card_id=GY-067&version=22e013841c)　（版 `22e013841c`）
+
+### GY-068　下書き（出典の照合前）
+
+> 良性疾患の経腟内視鏡手術（vNOTES）と従来型腹腔鏡下子宮摘出の6研究（1RCT、5後ろ向き研究）の2020年統合では、vNOTES群の手術時間が平均16.73分短く（95%CI −21.04〜−12.40）、在院期間も短かった。2024年の別レビューでも手術時間と在院期間の短縮が報告された。
+
+- 条件：region: 国際／対象: 良性子宮疾患・子宮摘出術
+- 不確実性：原典の術後合併症のORと有意性記述が不一致。出血量・合併症は新旧のレビューで結論が異なるため優越性を記載しない。 レビュー間の収載研究重複があり得るため独立再現とみなさない。
+- 出典：Housmans S et al. J Clin Med. 2020;9:3959.　[DOI 10.3390/jcm9123959](https://doi.org/10.3390/jcm9123959)　[PMID 33297354](https://pubmed.ncbi.nlm.nih.gov/33297354/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20GY-068&card_id=GY-068&version=13a186f70b)　（版 `13a186f70b`）
+
+**[ここまでの 3 件（GY-066〜GY-068）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20GY-066%E3%80%9CGY-068&cards=GY-066%204541aab603%0AGY-067%2022e013841c%0AGY-068%2013a186f70b)**
+
+---
+
+## 子宮筋腫核出術
+
+### GY-069　下書き（出典の照合前）
+
+> 複数の症候性子宮筋腫における腹腔鏡下と開腹筋腫核出術の14研究3828人（2RCT）の統合では腹腔鏡群で出血量・ヘモグロビン低下・在院期間が少なく、手術時間に有意差を認めなかった。
+
+- 条件：region: 国際／対象: 子宮筋腫核出術
+- 不確実性：大半は非無作為で筋腫の個数・大きさによる患者選択がある。原典妊娠件数・分母と割合の表内不整合があり、妊娠率の数字と優越性を採用しない。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+- 出典：Ibrahim S, Patel B, Karim MR. Cureus. 2025;17:e97211.　[DOI 10.7759/cureus.97211](https://doi.org/10.7759/cureus.97211)　[PMID 41268029](https://pubmed.ncbi.nlm.nih.gov/41268029/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20GY-069&card_id=GY-069&version=4358c497bb)　（版 `4358c497bb`）
+
+### GY-070　下書き（出典の照合前）
+
+> 子宮筋腫核出のロボット支援と通常腹腔鏡の15後方視研究45702人の統合ではロボット群で手術時間が平均38.61分長い一方、輸血OR0.86、開腹移行OR0.82、術後合併症OR0.58と報告された。
+
+- 条件：region: 国際／対象: 子宮筋腫核出術
+- 不確実性：大規模観察研究が統合を支配し選択交絡がある。出血量は原典内に不一致があり数値不採用。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+- 出典：Sheng Y et al. World J Surg Oncol. 2023;21:230.　[DOI 10.1186/s12957-023-03104-8](https://doi.org/10.1186/s12957-023-03104-8)　[PMID 37507735](https://pubmed.ncbi.nlm.nih.gov/37507735/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20GY-070&card_id=GY-070&version=beb9386ed7)　（版 `beb9386ed7`）
+
+**[ここまでの 2 件（GY-069〜GY-070）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20GY-069%E3%80%9CGY-070&cards=GY-069%204358c497bb%0AGY-070%20beb9386ed7)**
+
+---
+
+## 良性卵巣嚢腫摘出術
+
+### GY-071　下書き（出典の照合前）
+
+> 良性卵巣嚢腫に対する単孔式と通常腹腔鏡の14研究1691人の統合では、単孔式群で術後24時間の疼痛が低い、手術時間が長い結果が報告され、合併症・血清AMH変化量・出血・在院期間に明瞭な差はなかった。
+
+- 条件：region: 国際／対象: 良性卵巣嚢腫摘出術
+- 不確実性：RCTは1件のみ。選択交絡あり、24時間以降の疼痛の差は示されず、他の対象に外挿しない。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+- 出典：Zhu Y et al. Front Oncol. 2026;16:1704981.　[DOI 10.3389/fonc.2026.1704981](https://doi.org/10.3389/fonc.2026.1704981)　[PMID 42344693](https://pubmed.ncbi.nlm.nih.gov/42344693/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20GY-071&card_id=GY-071&version=8f5cb5c5de)　（版 `8f5cb5c5de`）
+
+**[ここまでの 1 件（GY-071）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20GY-071&cards=GY-071%208f5cb5c5de)**
+
+---
+
+## 卵巣子宮内膜症性嚢胞
+
+### GY-072　下書き（出典の照合前）
+
+> 卵巣子宮内膜症性嚢胞の手術の21RCT1519人の系統レビュー中17研究のネットワークメタ解析では、嚢胞摘出単独に比べ術前から術後3–6か月のAMH変化はドレナージ＋止血シーラント併用で平均差+0.96 ng/mL、嚢胞摘出＋卵巣縫合+0.69、嚢胞摘出＋止血シーラント+0.37だった。
+
+- 条件：region: 国際／対象: 卵巣子宮内膜症性嚢胞
+- 不確実性：短期の代理指標であり妊娠率・再発率を推定しない。ドレナージ＋止血シーラントの結果は主に単一RCT。製剤の国内適応未確認。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+- 出典：Nirgianakis K et al. Hum Reprod Open. 2026;2026(3):hoag019.　[DOI 10.1093/hropen/hoag019](https://doi.org/10.1093/hropen/hoag019)　[PMID 42164538](https://pubmed.ncbi.nlm.nih.gov/42164538/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20GY-072&card_id=GY-072&version=17f91090c9)　（版 `17f91090c9`）
+
+**[ここまでの 1 件（GY-072）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20GY-072&cards=GY-072%2017f91090c9)**
 
 ---
 

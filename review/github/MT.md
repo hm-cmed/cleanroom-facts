@@ -1,8 +1,8 @@
 # MT 脂質・蛋白・その他の代謝異常 の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-29
+[← 一覧に戻る](README.md)　更新：2027-01-01
 
-全 36 件のうち、監修済み 0 件。
+全 37 件のうち、監修済み 0 件。
 
 ## 脂質異常症の診断基準
 
@@ -577,6 +577,21 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20MT-042&card_id=MT-042&version=5bb670290d)　（版 `5bb670290d`）
 
 **[ここまでの 1 件（MT-042）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20MT-042&cards=MT-042%205bb670290d)**
+
+---
+
+## 肥満代謝手術
+
+### MT-043　下書き（出典の照合前）
+
+> 腹腔鏡スリーブ状胃切除とRoux-en-Y胃バイパスの28研究9038人のレビューでは、5年時点の過剰体重減少ならびに糖尿病・高血圧・脂質異常症の寛解は胃バイパス群で良好と報告された。
+
+- 条件：region: 国際／対象: 肥満代謝手術
+- 不確実性：観察研究を含む。原典の考察と結果の記述に齟齬があり、結果の範囲に限定。 レビュー間の収載研究重複があり得るため、独立再現とはみなさない。
+- 出典：Gu L et al. BMC Surg. 2020;20:30.　[DOI 10.1186/s12893-020-00695-x](https://doi.org/10.1186/s12893-020-00695-x)　[PMID 32050953](https://pubmed.ncbi.nlm.nih.gov/32050953/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20MT-043&card_id=MT-043&version=9b05e36731)　（版 `9b05e36731`）
+
+**[ここまでの 1 件（MT-043）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20MT-043&cards=MT-043%209b05e36731)**
 
 ---
 

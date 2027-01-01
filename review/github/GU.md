@@ -1,8 +1,8 @@
 # GU 尿路と男性生殖器の腫瘍、男性生殖器の疾患 の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-29
+[← 一覧に戻る](README.md)　更新：2027-01-01
 
-全 48 件のうち、監修済み 0 件。
+全 54 件のうち、監修済み 0 件。
 
 ## 腎細胞癌
 
@@ -26,7 +26,16 @@
 - 出題基準：医学各論 Ⅷ-6-A-①（腎細胞癌、a）　コアカリ：PS-02-09-05 (id: JkxnuRs)；TBL-01-00-656 (id: JlvnmdY)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20GU-003&card_id=GU-003&version=2b05fb1d9a)　（版 `2b05fb1d9a`）
 
-**[ここまでの 2 件（GU-001〜GU-003）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20GU-001%E3%80%9CGU-003&cards=GU-001%20ffe3cf262b%0AGU-003%202b05fb1d9a)**
+### GU-049　下書き（出典の照合前）
+
+> T1b（4–7 cm）腎細胞癌の16後ろ向き研究33117人のレビューでは、部分切除と全摘で5年・10年の全生存、無再発生存に有意差を認めなかった。癌特異的生存には全摘優位の推定もあり、腎機能温存は部分切除が良好だった。
+
+- 条件：region: 国際／対象: 腎細胞癌
+- 不確実性：選択バイアスを伴う比較研究であり、同等性や因果効果を確立しない。 レビュー間の収載研究重複があり得るため、独立再現とはみなさない。
+- 出典：Jiang YL et al. BMC Urol. 2019;19:48.　[DOI 10.1186/s12894-019-0480-6](https://doi.org/10.1186/s12894-019-0480-6)　[PMID 31174522](https://pubmed.ncbi.nlm.nih.gov/31174522/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20GU-049&card_id=GU-049&version=580d209032)　（版 `580d209032`）
+
+**[ここまでの 3 件（GU-001〜GU-049）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20GU-001%E3%80%9CGU-049&cards=GU-001%20ffe3cf262b%0AGU-003%202b05fb1d9a%0AGU-049%20580d209032)**
 
 ---
 
@@ -649,6 +658,81 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20GU-043&card_id=GU-043&version=34d2616a85)　（版 `34d2616a85`）
 
 **[ここまでの 2 件（GU-039〜GU-043）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20GU-039%E3%80%9CGU-043&cards=GU-039%20223b624e8d%0AGU-043%2034d2616a85)**
+
+---
+
+## 腎部分切除術
+
+### GU-050　下書き（出典の照合前）
+
+> ロボット支援と開腹腎部分切除の8非無作為研究3418人のレビューで、合併症19.3%対29.5%（OR 0.53、95%CI 0.42–0.67）、在院日数平均差−2.78日、出血量−106.83 mL、手術時間+40.89分と報告された。
+
+- 条件：region: 国際／対象: 腎部分切除術
+- 不確実性：非無作為比較であり交絡が残る。 レビュー間の収載研究重複があり得るため、独立再現とはみなさない。
+- 出典：Wu Z et al. PLoS One. 2014;9:e94878.　[DOI 10.1371/journal.pone.0094878](https://doi.org/10.1371/journal.pone.0094878)　[PMID 24740259](https://pubmed.ncbi.nlm.nih.gov/24740259/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20GU-050&card_id=GU-050&version=b4faf9e30e)　（版 `b4faf9e30e`）
+
+**[ここまでの 1 件（GU-050）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20GU-050&cards=GU-050%20b4faf9e30e)**
+
+---
+
+## 前立腺全摘除術
+
+### GU-051　下書き（出典の照合前）
+
+> 限局性前立腺癌に対するロボット支援前立腺全摘除術と恥骨後式開腹手術の13系統的レビューをまとめた2026年のアンブレラレビューでは、ロボット支援群で出血・輸血・在院期間・全合併症が少ない傾向、開腹群で手術時間が短い傾向が報告された。腫瘍学的指標は概ね同様で、機能成績はレビュー間で一貫しなかった。
+
+- 条件：region: 国際／対象: 前立腺全摘除術
+- 不確実性：元のTang 2017（DOI 10.18632/oncotarget.13332）はCC BYの表示はあるが版・リンクの独立確認未了のため、確認済みCC BY4.0の2026年レビューに主出典を変更し数値を限定した。主に観察研究で、レビュー間の原研究重複と方法論上の異質性がある。 収載研究が重複する可能性があるためレビュー間の比較は独立再現とみなさない。
+- 出典：Rozmarinová J, Hajebrahimi S, Sharifimoghadam S, et al. Robot-assisted radical prostatectomy compared with open radical prostatectomy: an umbrella review. BMC Urol. 2026;26:330.　[DOI 10.1186/s12894-026-02278-z](https://doi.org/10.1186/s12894-026-02278-z)　[PMID 43114245](https://pubmed.ncbi.nlm.nih.gov/43114245/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20GU-051&card_id=GU-051&version=6e81136701)　（版 `6e81136701`）
+
+**[ここまでの 1 件（GU-051）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20GU-051&cards=GU-051%206e81136701)**
+
+---
+
+## 膀胱癌・膀胱全摘術
+
+### GU-052　下書き（出典の照合前）
+
+> 膀胱癌のロボット支援対開腹膀胱全摘8RCT1024人の統合では、ロボット群の出血量が平均328.2mL少なく、輸血OR0.45、手術時間は平均84.21分長かった。陽性断端・郭清リンパ節数・在院期間、30・90日合併症、QOL、全生存・無再発生存には明確な差を認めなかった。
+
+- 条件：region: 国際／対象: 膀胱癌・膀胱全摘術
+- 不確実性：手術時間CI・郭清数の原典表記に不整合のため数値限定。尿路変更方式の比較は対象外。同等性の証明ではない。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+- 出典：Liu H et al. World J Surg Oncol. 2023;21:240.　[DOI 10.1186/s12957-023-03132-4](https://doi.org/10.1186/s12957-023-03132-4)　[PMID 37542288](https://pubmed.ncbi.nlm.nih.gov/37542288/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20GU-052&card_id=GU-052&version=2d76a79ef1)　（版 `2d76a79ef1`）
+
+**[ここまでの 1 件（GU-052）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20GU-052&cards=GU-052%202d76a79ef1)**
+
+---
+
+## 膀胱全摘後尿路変更
+
+### GU-053　下書き（出典の照合前）
+
+> 膀胱全摘後の尿路変更を受けた女性の4研究6データセット283人の統合では回腸導管と新膀胱の比較で疾患特異的QOLの大半の領域に有意差を認めなかった。1研究のみで新膀胱群の将来の見通し領域が良好だった。
+
+- 条件：region: 国際／対象: 膀胱全摘後尿路変更
+- 不確実性：異質性が高く、比較の同等性は証明されない。男性へ外挿しない。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+- 出典：Xing W et al. Front Oncol. 2022;12:862884.　[DOI 10.3389/fonc.2022.862884](https://doi.org/10.3389/fonc.2022.862884)　[PMID 35419290](https://pubmed.ncbi.nlm.nih.gov/35419290/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20GU-053&card_id=GU-053&version=8afd8d79a0)　（版 `8afd8d79a0`）
+
+**[ここまでの 1 件（GU-053）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20GU-053&cards=GU-053%208afd8d79a0)**
+
+---
+
+## 腎腫瘍・根治的腎摘
+
+### GU-054　下書き（出典の照合前）
+
+> 径7cmを超える腎腫瘍の腹腔鏡下対開腹根治的腎摘18研究3022人の統合では、腹腔鏡群の手術時間平均15.99分延長、出血量−237.07mL、輸血OR0.37、在院−2.95日だった。全生存、癌特異的生存、無増悪・無再発生存、局所再発、術中・術後合併症に有意差を認めなかった。
+
+- 条件：region: 国際／対象: 腎腫瘍・根治的腎摘
+- 不確実性：大半が後向き比較。患者選択交絡、ロボット支援は対象外。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+- 出典：Wang L et al. World J Surg Oncol. 2023;21:35.　[DOI 10.1186/s12957-023-02916-y](https://doi.org/10.1186/s12957-023-02916-y)　[PMID 36747217](https://pubmed.ncbi.nlm.nih.gov/36747217/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20GU-054&card_id=GU-054&version=e14d3862a8)　（版 `e14d3862a8`）
+
+**[ここまでの 1 件（GU-054）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20GU-054&cards=GU-054%20e14d3862a8)**
 
 ---
 

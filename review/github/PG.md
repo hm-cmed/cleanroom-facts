@@ -1,8 +1,8 @@
 # PG 妊娠の異常（妊娠初期・中後期の異常、合併症妊娠、母子感染） の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-29
+[← 一覧に戻る](README.md)　更新：2027-01-01
 
-全 47 件のうち、監修済み 0 件。
+全 48 件のうち、監修済み 0 件。
 
 ## 妊娠悪阻
 
@@ -609,6 +609,21 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20PG-048&card_id=PG-048&version=c6d0e7be43)　（版 `c6d0e7be43`）
 
 **[ここまでの 6 件（PG-043〜PG-048）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20PG-043%E3%80%9CPG-048&cards=PG-043%20bb7510d715%0APG-044%20d197ebfa1e%0APG-045%20cc58f5f7cc%0APG-046%20b8462d489e%0APG-047%20579637449e%0APG-048%20c6d0e7be43)**
+
+---
+
+## 卵管妊娠
+
+### PG-049　下書き（出典の照合前）
+
+> 対側卵管が健常で妊娠希望のある卵管妊娠に対する卵管切開と卵管切除の2RCTと8コホートのレビューではRCT統合で子宮内妊娠RR1.04、反復異所性妊娠RR1.30に有意差を認めなかった。コホート統合では切開群で子宮内妊娠RR1.24、反復異所性妊娠RR2.27が高い関連が報告され、4研究を通じ残存異所性妊娠RR11.61（95%CI3.17–42.46）だった。
+
+- 条件：region: 国際／対象: 卵管妊娠
+- 不確実性：観察研究に選択バイアスがあり術式優越性を断定できない。残存妊娠はコホートのみでなく4研究の統合。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+- 出典：Cheng X et al. PLoS One. 2016;11:e0152343.　[DOI 10.1371/journal.pone.0152343](https://doi.org/10.1371/journal.pone.0152343)　[PMID 27015601](https://pubmed.ncbi.nlm.nih.gov/27015601/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20PG-049&card_id=PG-049&version=6de12ec245)　（版 `6de12ec245`）
+
+**[ここまでの 1 件（PG-049）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20PG-049&cards=PG-049%206de12ec245)**
 
 ---
 

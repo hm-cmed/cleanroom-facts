@@ -1,8 +1,8 @@
 # AN 水頭症、脳・脊髄の形成異常、神経皮膚症候群、脳性麻痺 の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-29
+[← 一覧に戻る](README.md)　更新：2027-01-01
 
-全 29 件のうち、監修済み 0 件。
+全 30 件のうち、監修済み 0 件。
 
 ## 水頭症
 
@@ -369,6 +369,21 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AN-029&card_id=AN-029&version=01eb92846b)　（版 `01eb92846b`）
 
 **[ここまでの 3 件（AN-027〜AN-029）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20AN-027%E3%80%9CAN-029&cards=AN-027%20b4d62035cf%0AAN-028%205cf9ecf611%0AAN-029%2001eb92846b)**
+
+---
+
+## 交通性水頭症
+
+### AN-030　下書き（出典の照合前）
+
+> 交通性水頭症に関する34RCT2528人の2026年ネットワークメタ解析では、腰椎腹腔シャント（LPS）は脳室腹腔シャント（VPS）に比べ良好な転帰のRR1.18（95%信用区間1.13–1.23）と推定された。
+
+- 条件：region: 国際／対象: 交通性水頭症
+- 不確実性：原疾患、転帰定義、研究デザインが異なり同等性・個別の適応を断定しない。元のHo原典はCC BY表示を確認したが版・リンクの独立確認が不十分なため、個別CC BY4.0確認済みのZhaoを主出典とした。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+- 出典：Zhao Z et al. Front Neurol. 2026;17:1763131.　[DOI 10.3389/fneur.2026.1763131](https://doi.org/10.3389/fneur.2026.1763131)　[PMID 41821633](https://pubmed.ncbi.nlm.nih.gov/41821633/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AN-030&card_id=AN-030&version=7d3bca17ff)　（版 `7d3bca17ff`）
+
+**[ここまでの 1 件（AN-030）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20AN-030&cards=AN-030%207d3bca17ff)**
 
 ---
 

@@ -1,8 +1,8 @@
 # NL 鼻腔・副鼻腔・喉頭疾患 の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-29
+[← 一覧に戻る](README.md)　更新：2027-01-01
 
-全 22 件のうち、監修済み 0 件。
+全 23 件のうち、監修済み 0 件。
 
 ## 鼻・外鼻疾患
 
@@ -269,6 +269,21 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20NL-023&card_id=NL-023&version=f43870e6a9)　（版 `f43870e6a9`）
 
 **[ここまでの 1 件（NL-023）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20NL-023&cards=NL-023%20f43870e6a9)**
+
+---
+
+## 慢性副鼻腔炎
+
+### NL-024　下書き（出典の照合前）
+
+> 慢性副鼻腔炎の内視鏡下鼻副鼻腔手術について、中東の6研究335人の術前後比較のレビューでは疾患特異的QOLの改善が報告された。
+
+- 条件：region: 国際／対象: 慢性副鼻腔炎
+- 不確実性：対照群のない観察比較で因果効果は確定しない。再発頻度は研究差が大きく原典の集計に疑義があるため数値を採用しない。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+- 出典：Algahtani S et al. Cureus. 2024;16:e53952.　[DOI 10.7759/cureus.53952](https://doi.org/10.7759/cureus.53952)　[PMID 38468978](https://pubmed.ncbi.nlm.nih.gov/38468978/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20NL-024&card_id=NL-024&version=9abc77c936)　（版 `9abc77c936`）
+
+**[ここまでの 1 件（NL-024）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20NL-024&cards=NL-024%209abc77c936)**
 
 ---
 

@@ -1,8 +1,8 @@
 # KX 腎・泌尿器の症候・検査・治療（横断） の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-29
+[← 一覧に戻る](README.md)　更新：2027-01-01
 
-全 32 件のうち、監修済み 0 件。
+全 33 件のうち、監修済み 0 件。
 
 ## 浮腫
 
@@ -513,6 +513,21 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20KX-032&card_id=KX-032&version=a5a8394bf4)　（版 `a5a8394bf4`）
 
 **[ここまでの 1 件（KX-032）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20KX-032&cards=KX-032%20a5a8394bf4)**
+
+---
+
+## 生体腎提供
+
+### KX-033　下書き（出典の照合前）
+
+> ロボット支援と腹腔鏡生体ドナー腎摘除の17研究6970人のレビューでは腹腔鏡群の出血量・温阻血時間はわずかに少なく、開腹移行・手術時間・合併症などに有意差を認めなかった。熟練ロボット群の部分解析では開腹移行OR 0.14、合併症OR 0.23と報告された。
+
+- 条件：region: 国際／対象: 生体腎提供
+- 不確実性：学習曲線の因果効果は確立していない。 レビュー間の収載研究重複があり得るため、独立再現とはみなさない。
+- 出典：Khajeh E et al. J Robot Surg. 2023;17:2513–2526.　[DOI 10.1007/s11701-023-01681-0](https://doi.org/10.1007/s11701-023-01681-0)　[PMID 37531044](https://pubmed.ncbi.nlm.nih.gov/37531044/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20KX-033&card_id=KX-033&version=505e3a670c)　（版 `505e3a670c`）
+
+**[ここまでの 1 件（KX-033）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20KX-033&cards=KX-033%20505e3a670c)**
 
 ---
 

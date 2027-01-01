@@ -1,11 +1,11 @@
-# Phase 3：識別子とライセンスの照合（2026-12-28、対象 ME）
+# Phase 3：識別子とライセンスの照合（2027-01-01、対象 ME）
 
 生成：`scripts/verify_ids.py`。API 応答は `.cache/`（git 管理外）。
 
 ## 1. 概要
 
-- 照合したカード：199 件（retired を除く）
-- DOI を Crossref で解決：119 件
+- 照合したカード：200 件（retired を除く）
+- DOI を Crossref で解決：120 件
 - 識別子を API で補完：0 件
 - 食い違い：0 件
 - source_class の判定差：1 件
@@ -239,3 +239,4 @@ ES・GD・IN・LV は人間の委任により判定値を反映済み。HP・UG 
 | ME-213 | True | True | — | Crossrefに license の記載なし（source_class は現状維持） |
 | ME-214 | True | True | — | Crossrefに license の記載なし（source_class は現状維持） |
 | ME-215 | True | True | http://creativecommons.org/licenses/by-nc/4.0/ |  |
+| ME-218 | True | True | — | Crossrefに license の記載なし（source_class は現状維持） |

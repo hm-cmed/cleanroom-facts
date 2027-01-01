@@ -1,8 +1,8 @@
 # LC 気管支・肺・胸膜・縦隔の腫瘍 の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-29
+[← 一覧に戻る](README.md)　更新：2027-01-01
 
-全 56 件のうち、監修済み 0 件。
+全 57 件のうち、監修済み 0 件。
 
 ## 肺癌
 
@@ -680,6 +680,21 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20LC-056&card_id=LC-056&version=d1a5792033)　（版 `d1a5792033`）
 
 **[ここまでの 1 件（LC-056）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20LC-056&cards=LC-056%20d1a5792033)**
+
+---
+
+## 肺葉切除術
+
+### LC-057　下書き（出典の照合前）
+
+> 単孔式VATS肺葉切除と多孔式の2021年20研究4700例の統合では単孔式の合併症OR 0.76（95%CI 0.62–0.93）、ドレーン期間−0.63日、在院−0.54日、疼痛スコア−0.57と報告された。2023年の単施設RCTでは疼痛NRS・在院・ドレーン期間に有意差を認めなかった。
+
+- 条件：region: 国際／対象: 肺葉切除術
+- 不確実性：後ろ向き研究中心。2021年の訂正はオープンアクセス化に関する変更（DOI10.1007/s00408-021-00428-8）。
+- 出典：Magouliotis et al. Lung. 2021;199:43–53.　[DOI 10.1007/s00408-020-00411-9](https://doi.org/10.1007/s00408-020-00411-9)　[PMID 33388973](https://pubmed.ncbi.nlm.nih.gov/33388973/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20LC-057&card_id=LC-057&version=e0746ba2c4)　（版 `e0746ba2c4`）
+
+**[ここまでの 1 件（LC-057）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20LC-057&cards=LC-057%20e0746ba2c4)**
 
 ---
 

@@ -1,8 +1,8 @@
 # IN 小腸・大腸 の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-29
+[← 一覧に戻る](README.md)　更新：2027-01-01
 
-全 122 件のうち、監修済み 0 件。
+全 129 件のうち、監修済み 0 件。
 
 ## 炎症性腸疾患
 
@@ -1484,6 +1484,93 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20IN-113&card_id=IN-113&version=6b5e119818)　（版 `6b5e119818`）
 
 **[ここまでの 2 件（IN-110〜IN-113）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20IN-110%E3%80%9CIN-113&cards=IN-110%209f595c32d4%0AIN-113%206b5e119818)**
+
+---
+
+## 直腸癌
+
+### IN-123　下書き（出典の照合前）
+
+> 直腸癌の低位前方切除・全直腸間膜切除を扱う13研究8002人のメタ解析で、ストーマあり対なしの臨床的縫合不全のリスク比0.47（95%CI 0.33–0.68）、関連再手術のリスク比0.36と報告された。
+
+- 条件：region: 国際／対象: 直腸癌
+- 不確実性：主に非無作為比較で出版バイアスも考慮。再手術のCI下限は原典表記に誤植疑義があり省略。ストーマ自体の負担もある。 レビュー間の収載研究重複があり得るため、独立再現とはみなさない。
+- 出典：Gu WL, Wu SW. World J Surg Oncol. 2015;13:9.　[DOI 10.1186/s12957-014-0417-1](https://doi.org/10.1186/s12957-014-0417-1)　[PMID 25617234](https://pubmed.ncbi.nlm.nih.gov/25617234/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20IN-123&card_id=IN-123&version=fea4c288c0)　（版 `fea4c288c0`）
+
+**[ここまでの 1 件（IN-123）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20IN-123&cards=IN-123%20fea4c288c0)**
+
+---
+
+## 右側結腸癌・結腸切除
+
+### IN-124　下書き（出典の照合前）
+
+> 右側結腸癌の結腸間膜全切除（CME）と従来型手術の非無作為17研究の統合では、CMEで郭清リンパ節が平均7.05個（95%CI 4.06–10.04）多く、手術時間が平均16.43分長かった。吻合部漏、重大合併症・再手術に明確な差は検出されず、開腹移行の点推定はRR 1.72（1.00–2.96）だった。
+
+- 条件：region: 国際／対象: 右側結腸癌・結腸切除
+- 不確実性：リンパ節収量のI²98%、非劣性は未証明。後発RELARC RCTで3年DFSの優越性は証明されていない。 レビュー間の収載研究重複があり得るため独立再現とみなさない。
+- 出典：Anania G et al. Tech Coloproctol. 2021;25:1099–1113.　[DOI 10.1007/s10151-021-02471-2](https://doi.org/10.1007/s10151-021-02471-2)　[PMID 34120270](https://pubmed.ncbi.nlm.nih.gov/34120270/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20IN-124&card_id=IN-124&version=99cffab900)　（版 `99cffab900`）
+
+### IN-125　下書き（出典の照合前）
+
+> CMEを伴う右半結腸切除の腹腔鏡対開腹の21研究5038人の統合では、郭清リンパ節個数は19研究3876人で平均差0.68（95%CI −0.41〜1.76）と有意差を認めなかった。腹腔鏡群の手術時間は長く、出血量が少ない傾向だった。3年局所再発は腹腔鏡群で少なかったが、5年では有意差を認めなかった。
+
+- 条件：region: 国際／対象: 右側結腸癌・結腸切除
+- 不確実性：郭清数I²90%。観察研究中心で再発の因果効果や手術の同等性は断定不可。後発RCTは群間に中心血管郭清方法の違いあり。 レビュー間の収載研究重複があり得るため独立再現とみなさない。
+- 出典：Anania G et al. Int J Colorectal Dis. 2021.　[DOI 10.1007/s00384-021-03891-0](https://doi.org/10.1007/s00384-021-03891-0)　[PMID 33644837](https://pubmed.ncbi.nlm.nih.gov/33644837/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20IN-125&card_id=IN-125&version=233cb29932)　（版 `233cb29932`）
+
+**[ここまでの 2 件（IN-124〜IN-125）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20IN-124%E3%80%9CIN-125&cards=IN-124%2099cffab900%0AIN-125%20233cb29932)**
+
+---
+
+## 痔核手術
+
+### IN-126　下書き（出典の照合前）
+
+> II–IV度痔核を対象とした追跡12か月以上の17RCT（2072人）の統合では、ステープル痔核固定術の脱出再発は従来の痔核切除より多かった（RR 3.28、95%CI 1.49–7.25）。全再発はRR 1.56（1.00–2.44）だったが、逐次解析における必要情報量には達しなかった。
+
+- 条件：region: 国際／対象: 痔核手術
+- 不確実性：全再発の推定値は境界で証拠十分とはいえず、全安全性や優越性を断定しない。 収載研究の重複可能性があり、レビュー間の比較を独立再現とはみなさない。
+- 出典：Lauricella S et al. Int J Colorectal Dis. 2026;41:34.　[DOI 10.1007/s00384-026-05080-3](https://doi.org/10.1007/s00384-026-05080-3)　[PMID 41535511](https://pubmed.ncbi.nlm.nih.gov/41535511/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20IN-126&card_id=IN-126&version=6946d47448)　（版 `6946d47448`）
+
+### IN-127　下書き（出典の照合前）
+
+> 主にII–III度の症候性痔核についてレーザー痔核形成術とMilligan–Morgan痔核切除を比較した12研究1824人の統合では、レーザー群で術後早期の疼痛や回復期間が少ない方向の報告がみられた。
+
+- 条件：region: 国際／対象: 痔核手術
+- 不確実性：追跡が短く異質性があるため長期再発や合併症の同等性・優越性を断定できない。国内の機器・術式適応は未確認。 収載研究の重複可能性があり、レビュー間の比較を独立再現とはみなさない。
+- 出典：Tan VZZ et al. Int J Colorectal Dis. 2022;37:1759–1771.　[DOI 10.1007/s00384-022-04225-4](https://doi.org/10.1007/s00384-022-04225-4)　[PMID 35906356](https://pubmed.ncbi.nlm.nih.gov/35906356/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20IN-127&card_id=IN-127&version=f195f925e8)　（版 `f195f925e8`）
+
+**[ここまでの 2 件（IN-126〜IN-127）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20IN-126%E3%80%9CIN-127&cards=IN-126%206946d47448%0AIN-127%20f195f925e8)**
+
+---
+
+## 痔瘻手術
+
+### IN-128　下書き（出典の照合前）
+
+> 単純・複雑痔瘻の治療14種類を扱う52RCTの2023年ネットワークメタ解析では、短期・長期の治癒成績に治療間の明確な差が示されず、括約筋間痔瘻管結紮術（LIFT）は便失禁が少ない方向のランキングだった。
+
+- 条件：region: 国際／対象: 痔瘻手術
+- 不確実性：ランキングは発生率そのものではない。複雑痔瘻のLIFTと前進皮弁の旧レビューは出版社移管版の非商用表示とCC BYリンクに矛盾があり、Fig2a訂正も存在するため主出典から除外。CC BY4.0確認済みのRCTネットワークを主出典へ変更した。
+- 出典：Bhat S et al. Tech Coloproctol. 2023;27:827–845.　[DOI 10.1007/s10151-023-02845-8](https://doi.org/10.1007/s10151-023-02845-8)　[PMID 37460830](https://pubmed.ncbi.nlm.nih.gov/37460830/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20IN-128&card_id=IN-128&version=bb948ff7eb)　（版 `bb948ff7eb`）
+
+### IN-129　下書き（出典の照合前）
+
+> 痔瘻の括約筋温存術式を比較した49報の2025年レビューではレーザー痔瘻閉鎖（FiLaC）の失敗（残存・再発）は43.9%と報告された。2026年の16研究統合では治癒率が単純痔瘻60.8%、複雑痔瘻54.6%で、群間に有意差は示されなかった。
+
+- 条件：region: 国際／対象: 痔瘻手術
+- 不確実性：原典の総患者数表記に不一致があるため人数を除外。単群集計の横比較では術式の優越・失禁リスクゼロを断定できない。 収載研究の重複可能性があり、レビュー間の比較を独立再現とはみなさない。
+- 出典：Fuschillo G et al. Tech Coloproctol. 2025;29:116.　[DOI 10.1007/s10151-025-03152-0](https://doi.org/10.1007/s10151-025-03152-0)　[PMID 40392371](https://pubmed.ncbi.nlm.nih.gov/40392371/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20IN-129&card_id=IN-129&version=9792825a71)　（版 `9792825a71`）
+
+**[ここまでの 2 件（IN-128〜IN-129）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20IN-128%E3%80%9CIN-129&cards=IN-128%20bb948ff7eb%0AIN-129%209792825a71)**
 
 ---
 

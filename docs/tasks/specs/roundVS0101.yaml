@@ -1,0 +1,13 @@
+# ME_038・EB_036 補強
+round: VS0101
+name: ME_038・EB_036 補強カード
+id_start:
+  "ME": 218
+  "EB": 66
+src_range:
+- 9538
+- 9538
+target_cards:
+- 2
+- 2
+targets: []

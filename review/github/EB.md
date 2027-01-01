@@ -1,8 +1,8 @@
 # EB 根拠に基づく医療・研究方法（EBM、レビュー論文の作成、診療ガイドラインの作成、患者・市民参画） の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-29
+[← 一覧に戻る](README.md)　更新：2027-01-01
 
-全 62 件のうち、監修済み 0 件。
+全 63 件のうち、監修済み 0 件。
 
 ## EBMの基礎
 
@@ -324,7 +324,16 @@
 - 出典：Latour CD, Su IH, Delgado M, Pate V, Poole C, Edwards JK, Stürmer T, Lund JL, Jonsson Funk M. Hazard Ratios and Alternative Effect Measures: An Applied Illustration. Pharmacoepidemiol Drug Saf. 2024;33(9):e5885　[DOI 10.1002/pds.5885](https://doi.org/10.1002/pds.5885)　[PMID 39212064](https://pubmed.ncbi.nlm.nih.gov/39212064/)（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-063&card_id=EB-063&version=8b2c0b88d5)　（版 `8b2c0b88d5`）
 
-**[ここまでの 4 件（EB-059〜EB-063）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20EB-059%E3%80%9CEB-063&cards=EB-059%20101eeef25a%0AEB-061%20440c95e063%0AEB-062%20ef64a327d5%0AEB-063%208b2c0b88d5)**
+### EB-066　出典照合済み・監修待ち
+
+> ランダム化試験の報告指針 CONSORT 2025 では、サブグループ解析を含む追加の解析について、方法（項目21d）と結果（項目28）の両方で、事前に決めていた解析か、データを見てから行った解析かを区別して報告するよう求めている。グループごとに効果が違うかどうかは、各群の有意かどうかを比べるのではなく相互作用の検定で確かめ、行う場合は群の間の効果の差の推定値と信頼区間を示し、p値だけにしないことも求めている。同じデータを何度も解析すると偶然の有意が出やすくなるため、サブグループ解析を数多く行う誘惑に抵抗すべきだとし、事前に決めた解析の方がデータから示唆された解析より信頼できるとしている。
+
+- 条件：region: 国際／対象: 医療者・研究者
+- 不確実性：報告の指針であり、サブグループの差そのものの有無を判定するものではない。相互作用の検定は検出力が低いことが多いとも解説されている。登録側の照合（2027-01-01）：項目21d（追加の解析の方法、事前に決めたものと事後のものを区別）と項目28（追加の解析の結果、同じく区別）は声明の本文（PMC11995449）のチェックリストで確認した。相互作用の検定、群の間の効果の差の推定値と信頼区間、多重解析の偽陽性、多数のサブグループ解析の誘惑への抵抗、事前に決めた解析の方が信頼できること、相互作用の検定の検出力が低いことは、声明ではなく説明・詳述の論文（SRC-9389、PMC11995452）の項目28の解説で確認したため、SRC-9389 を裏づけに加えた。出典は既存の SRC-9419 を使う（作り手が付けた仮の出典番号は使わない）。
+- 出典：Hopewell S, Chan AW, Collins GS, et al. CONSORT 2025 statement: updated guideline for reporting randomised trials. BMJ. 2025;389:e081123　[DOI 10.1136/bmj-2024-081123](https://doi.org/10.1136/bmj-2024-081123)　[PMID 40228833](https://pubmed.ncbi.nlm.nih.gov/40228833/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-066&card_id=EB-066&version=321dec2129)　（版 `321dec2129`）
+
+**[ここまでの 5 件（EB-059〜EB-066）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20EB-059%E3%80%9CEB-066&cards=EB-059%20101eeef25a%0AEB-061%20440c95e063%0AEB-062%20ef64a327d5%0AEB-063%208b2c0b88d5%0AEB-066%20321dec2129)**
 
 ---
 

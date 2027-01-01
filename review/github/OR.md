@@ -1,8 +1,8 @@
 # OR 咽頭・口腔・唾液腺・頸部の疾患 の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-29
+[← 一覧に戻る](README.md)　更新：2027-01-01
 
-全 44 件のうち、監修済み 0 件。
+全 45 件のうち、監修済み 0 件。
 
 ## 口腔粘膜疾患
 
@@ -597,6 +597,21 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20OR-044&card_id=OR-044&version=c6d2ed220b)　（版 `c6d2ed220b`）
 
 **[ここまでの 1 件（OR-044）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20OR-044&cards=OR-044%20c6d2ed220b)**
+
+---
+
+## 扁桃摘出術
+
+### OR-045　下書き（出典の照合前）
+
+> 成人・平均年齢18歳以上の混合群の扁桃手術4RCT231人の統合で、被膜内手術は被膜外摘出に比べ術後出血が少なかった（RR0.34、95%CI0.15–0.78）。術後疼痛・鎮痛薬使用が少なく回復も早い方向だった一方、扁桃組織残存は多かった。
+
+- 条件：region: 国際／対象: 扁桃摘出術
+- 不確実性：長期成績や小児への外挿は限定的。補強レビューは収載研究重複・ライセンス未確認のため照合のみ。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+- 出典：Alshahrani NA et al. Cureus. 2026;18:e115038.　[DOI 10.7759/cureus.115038](https://doi.org/10.7759/cureus.115038)　[PMID 42775382](https://pubmed.ncbi.nlm.nih.gov/42775382/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20OR-045&card_id=OR-045&version=5bd25507d8)　（版 `5bd25507d8`）
+
+**[ここまでの 1 件（OR-045）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20OR-045&cards=OR-045%205bd25507d8)**
 
 ---
 

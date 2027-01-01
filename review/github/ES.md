@@ -1,8 +1,8 @@
 # ES 食道 の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-29
+[← 一覧に戻る](README.md)　更新：2027-01-01
 
-全 92 件のうち、監修済み 0 件。
+全 96 件のうち、監修済み 0 件。
 
 ## GERD・NERD・Barrett食道
 
@@ -1168,6 +1168,54 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ES-096&card_id=ES-096&version=893cf05a72)　（版 `893cf05a72`）
 
 **[ここまでの 1 件（ES-096）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20ES-096&cards=ES-096%20893cf05a72)**
+
+---
+
+## 肥満代謝手術後GERD
+
+### ES-097　下書き（出典の照合前）
+
+> 肥満代謝手術後の逆流について叙述レビューでは、スリーブ状胃切除後の新規GERD 4.06–74.7%、バレット食道0.2–27%、胃バイパス後のバレット食道1.6–17.5%という研究間の報告範囲が示された。
+
+- 条件：region: 国際／対象: 肥満代謝手術後GERD
+- 不確実性：統合推定値ではない。胃バイパスのバレット食道予防効果は確立していない。 レビュー間の収載研究重複があり得るため、独立再現とはみなさない。
+- 出典：Braghetto I et al. ABCD Arq Bras Cir Dig. 2025;38:e1910.　[DOI 10.1590/0102-67202025000041e1910](https://doi.org/10.1590/0102-67202025000041e1910)　[PMID 41221976](https://pubmed.ncbi.nlm.nih.gov/41221976/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ES-097&card_id=ES-097&version=78ea63a1d7)　（版 `78ea63a1d7`）
+
+**[ここまでの 1 件（ES-097）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20ES-097&cards=ES-097%2078ea63a1d7)**
+
+---
+
+## 食道癌・食道切除
+
+### ES-098　下書き（出典の照合前）
+
+> 切除可能食道癌の2016年57研究（RCT1件のみ）の統合では、低侵襲食道切除群は開放手術群より肺合併症OR 0.53（95%CI 0.43–0.65）と少ない結果だった。
+
+- 条件：region: 国際／対象: 食道癌・食道切除
+- 不確実性：観察研究が主体で選択・術式混在の影響があり、死亡率の優越性は確定しない。後続のロボット支援対開胸レビューは術式の一部に限定。 レビュー間の収載研究重複があり得るため独立再現とみなさない。
+- 出典：Yibulayin W et al. World J Surg Oncol. 2016.　[DOI 10.1186/s12957-016-1062-7](https://doi.org/10.1186/s12957-016-1062-7)　[PMID 27927246](https://pubmed.ncbi.nlm.nih.gov/27927246/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ES-098&card_id=ES-098&version=4af746058f)　（版 `4af746058f`）
+
+### ES-099　下書き（出典の照合前）
+
+> 食道癌のロボット支援低侵襲食道切除と従来型低侵襲食道切除の2024年35研究18187人の統合では、ロボット支援群は総郭清リンパ節数が平均2.18個多く、出血量71.78mL少なかった。2026年の術前化学放射線療法後に限定した別レビューでも総郭清数平均2.60個増、出血量26.44mL減と報告された。
+
+- 条件：region: 国際／対象: 食道癌・食道切除
+- 不確実性：観察研究主体。肺合併症・吻合部漏出の評価は研究間で一致せず、長期予後の優越性は確定しない。 レビュー間の収載研究重複があり得るため独立再現とみなさない。
+- 出典：Perry R et al. J Robot Surg. 2024;18:125.　[DOI 10.1007/s11701-024-01880-3](https://doi.org/10.1007/s11701-024-01880-3)　[PMID 38492067](https://pubmed.ncbi.nlm.nih.gov/38492067/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ES-099&card_id=ES-099&version=21e5c12440)　（版 `21e5c12440`）
+
+### ES-100　下書き（出典の照合前）
+
+> 中下部食道癌・食道胃接合部癌のIvor Lewis法対McKeown法の8研究3291人の統合では、胸腔内吻合のIvor Lewis法で全グレードの吻合部漏RR 0.67（95%CI 0.55–0.82）、反回神経損傷RR 0.14（0.08–0.25）、在院期間も短い方向だった。グレード2以上の漏には統計学的有意差を認めなかった。
+
+- 条件：region: 国際／対象: 食道癌・食道切除
+- 不確実性：1RCT、7後ろ向き研究、全グレード漏の出版バイアスあり。原典抄録と表の在院期間の値に不一致。新RCTでは介入を要する漏も少ないとの報告があり全例への一般化不可。 レビュー間の収載研究重複があり得るため独立再現とみなさない。
+- 出典：Xing H et al. Front Surg. 2022;9:950108.　[DOI 10.3389/fsurg.2022.950108](https://doi.org/10.3389/fsurg.2022.950108)　[PMID 36386496](https://pubmed.ncbi.nlm.nih.gov/36386496/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ES-100&card_id=ES-100&version=d34fc6c76b)　（版 `d34fc6c76b`）
+
+**[ここまでの 3 件（ES-098〜ES-100）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20ES-098%E3%80%9CES-100&cards=ES-098%204af746058f%0AES-099%2021e5c12440%0AES-100%20d34fc6c76b)**
 
 ---
 

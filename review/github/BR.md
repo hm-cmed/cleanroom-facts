@@ -1,8 +1,8 @@
 # BR 乳腺・乳房疾患 の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-29
+[← 一覧に戻る](README.md)　更新：2027-01-01
 
-全 16 件のうち、監修済み 0 件。
+全 18 件のうち、監修済み 0 件。
 
 ## 乳癌の疫学（日本）
 
@@ -257,6 +257,36 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BR-019&card_id=BR-019&version=2de017045a)　（版 `2de017045a`）
 
 **[ここまでの 1 件（BR-019）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20BR-019&cards=BR-019%202de017045a)**
+
+---
+
+## 乳癌・乳房手術
+
+### BR-020　下書き（出典の照合前）
+
+> 非転移性乳癌の乳房温存手術と乳房切除を比較した22観察研究389465人の統合では、温存群の5年全生存との関連はHR 0.49（95%CI 0.34–0.71）と報告され、局所再発に明確な群間差は検出されなかった。
+
+- 条件：region: 国際／対象: 乳癌・乳房手術
+- 不確実性：異質性が極めて大きく患者選択交絡が残る。温存手術は通常放射線療法と組み合わせて行われる。因果的優越性や再発の同等性は断定しない。 収載研究の重複可能性があり、レビュー間の比較を独立再現とはみなさない。
+- 出典：Fulginiti D et al. Cureus. 2025;17:e88612.　[DOI 10.7759/cureus.88612](https://doi.org/10.7759/cureus.88612)　[PMID 40861743](https://pubmed.ncbi.nlm.nih.gov/40861743/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BR-020&card_id=BR-020&version=e82066c027)　（版 `e82066c027`）
+
+**[ここまでの 1 件（BR-020）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20BR-020&cards=BR-020%20e82066c027)**
+
+---
+
+## 乳癌・腋窩管理
+
+### BR-021　下書き（出典の照合前）
+
+> 臨床的腋窩リンパ節陰性でセンチネル節陽性の早期乳癌26研究145548人の統合では、センチネル節生検単独と追加腋窩郭清で全生存HR 0.99（95%CI 0.91–1.08）、無病生存HR 1.04（0.90–1.19）と有意差を認めなかった。腋窩郭清省略の根拠は、乳房温存・全乳房照射を受けるT1–2、センチネル節1–2個陽性など適用条件に留意する必要がある。
+
+- 条件：region: 国際／対象: 乳癌・腋窩管理
+- 不確実性：混合研究・後ろ向き研究主体。センチネル節転移の範囲、乳房手術・照射条件が異なるため対象外への外挿不可。 収載研究の重複可能性があり、レビュー間の比較を独立再現とはみなさない。
+- 出典：Li C et al. Front Oncol. 2024;13:1320867.　[DOI 10.3389/fonc.2023.1320867](https://doi.org/10.3389/fonc.2023.1320867)　[PMID 38260843](https://pubmed.ncbi.nlm.nih.gov/38260843/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BR-021&card_id=BR-021&version=5eb4a6d2ab)　（版 `5eb4a6d2ab`）
+
+**[ここまでの 1 件（BR-021）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20BR-021&cards=BR-021%205eb4a6d2ab)**
 
 ---
 

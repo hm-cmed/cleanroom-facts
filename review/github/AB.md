@@ -1,8 +1,8 @@
 # AB 腹膜・腹壁・急性腹症 の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-29
+[← 一覧に戻る](README.md)　更新：2027-01-01
 
-全 119 件のうち、監修済み 0 件。
+全 127 件のうち、監修済み 0 件。
 
 ## 急性腹症の定義と分類
 
@@ -1355,6 +1355,120 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-119&card_id=AB-119&version=adcb486caa)　（版 `adcb486caa`）
 
 **[ここまでの 1 件（AB-119）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20AB-119&cards=AB-119%20adcb486caa)**
+
+---
+
+## 鼠径ヘルニア
+
+### AB-120　下書き（出典の照合前）
+
+> 成人鼠径ヘルニアのTEPとTAPPを比較した2021年の15件のランダム化比較試験（全体1359例）のレビューで、TEP対TAPPの再発リスク比は0.83（95%信頼区間0.35–1.96）、慢性疼痛のリスク比は1.51（0.54–4.22）であり、統計学的有意差は示されなかった。手術時間、早期術後痛、創合併症、在院期間、復職、費用についても有意差は示されなかった。
+
+- 条件：region: 国際／対象: 成人鼠径ヘルニア修復術
+- 不確実性：2021年レビューの結果。再発は11試験1040例で、アウトカムごとに解析例数が異なる。差なしは同等性の証明ではない。2024年のCochraneレビュー（https://pubmed.ncbi.nlm.nih.gov/38963034/）でも再発の確実性は低く、慢性疼痛は非常に低い。第二資料のライセンスは未確認、表現を転用しない。
+- 出典：Aiolfi A, Cavalli M, Del Ferraro S, et al. Total extraperitoneal (TEP) versus laparoscopic transabdominal preperitoneal (TAPP) hernioplasty: systematic review and trial sequential analysis of randomized controlled trials. Hernia. 2021;25:1147-1157.　[DOI 10.1007/s10029-021-02407-7](https://doi.org/10.1007/s10029-021-02407-7)　[PMID 33851270](https://pubmed.ncbi.nlm.nih.gov/33851270/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-120&card_id=AB-120&version=9f9d2d08ef)　（版 `9f9d2d08ef`）
+
+### AB-121　下書き（出典の照合前）
+
+> 2022年に公表された21件のシステマティックレビューの概観では、腹腔鏡下鼠径ヘルニア修復は開腹修復より慢性鼠径部痛が少なく、全腹腔鏡法と全開腹法を比較した4レビューでオッズまたはリスクは26〜46%低かった。再発率の差は明確でなく、広い信頼区間から意味のある差を否定できない。
+
+- 条件：region: 国際／対象: 鼠径ヘルニア修復術
+- 不確実性：結果はレビューの概観であり、26〜46%は単一の統合推定値ではない。AB-072と関連、定量と再発の不確実性を補足する。CC BY 4.0は出版社PDF p.15で確認。
+- 出典：Haladu N, et al. Open versus laparoscopic repair of inguinal hernia: an overview of systematic reviews of randomised controlled trials. Surg Endosc. 2022;36:4685-4700.　[DOI 10.1007/s00464-022-09161-6](https://doi.org/10.1007/s00464-022-09161-6)　[PMID 35286471](https://pubmed.ncbi.nlm.nih.gov/35286471/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-121&card_id=AB-121&version=dae328821c)　（版 `dae328821c`）
+
+**[ここまでの 2 件（AB-120〜AB-121）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20AB-120%E3%80%9CAB-121&cards=AB-120%209f9d2d08ef%0AAB-121%20dae328821c)**
+
+---
+
+## 虫垂炎
+
+### AB-122　下書き（出典の照合前）
+
+> 1990〜2009年の成人・小児を対象とした44件のランダム化比較試験（計5292例）を統合した2010年のレビューでは、腹腔鏡下虫垂切除は開腹手術より手術時間が約12.4分長く、在院期間は約0.60日短く、通常活動への復帰は約4.5日早かった。創感染のオッズ比は0.45（95%信頼区間0.34–0.59）、腹腔内膿瘍は1.56（1.01–2.43、p=0.05）だった。腹腔鏡から開腹への移行率は9.51%と報告された。
+
+- 条件：region: 国際／対象: 成人・小児の虫垂切除術
+- 不確実性：旧研究の比較結果であり、現在の一般的発生率・技術への直接外挿は不可。膿瘍は境界値。AB-060との重複を避け比較数値に限定。
+- 出典：Li X, Zhang J, Sang L, Zhang W, Chu Z, Li X, Liu Y. Laparoscopic versus conventional appendectomy - a meta-analysis of randomized controlled trials. BMC Gastroenterol. 2010;10:129.　[DOI 10.1186/1471-230x-10-129](https://doi.org/10.1186/1471-230x-10-129)　[PMID 21047410](https://pubmed.ncbi.nlm.nih.gov/21047410/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-122&card_id=AB-122&version=60867f8425)　（版 `60867f8425`）
+
+**[ここまでの 1 件（AB-122）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20AB-122&cards=AB-122%2060867f8425)**
+
+---
+
+## 高齢者の虫垂炎
+
+### AB-123　下書き（出典の照合前）
+
+> 2019年に公表された高齢虫垂炎患者の12研究のメタ解析では、腹腔鏡群126237例、開腹群213201例で死亡のオッズ比は0.33（95%信頼区間0.28–0.39）、合併症は0.65、創感染は0.27、腹腔内膿瘍は0.44（0.19–1.03）だった。手術時間は平均7.25分長く、在院期間は平均2.72日短かった。
+
+- 条件：region: 国際／対象: 高齢者の虫垂切除術
+- 不確実性：観察研究主体で、高齢者の定義や背景因子は研究間で異なる。選択バイアスを否定できないため死亡率差の因果を主張しない。成人小児一般の研究は高齢者に特異的な効果の独立確認にはならない。
+- 出典：Wang D, Dong T, Shao Y, Gu T, Xu Y, Jiang Y. Laparoscopy versus open appendectomy for elderly patients, a meta-analysis and systematic review. BMC Surg. 2019;19:54.　[DOI 10.1186/s12893-019-0515-7](https://doi.org/10.1186/s12893-019-0515-7)　[PMID 31138196](https://pubmed.ncbi.nlm.nih.gov/31138196/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-123&card_id=AB-123&version=c357e70c15)　（版 `c357e70c15`）
+
+**[ここまでの 1 件（AB-123）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20AB-123&cards=AB-123%20c357e70c15)**
+
+---
+
+## 開腹管理
+
+### AB-124　下書き（出典の照合前）
+
+> WSES 2018開腹管理ガイドラインでは、開腹管理中の再評価を通常24–48時間以内、不安定または改善不良ならさらに早期に行い、生理状態が許せば可能な限り早期に筋膜閉鎖する方針を示している。早期閉鎖は同ガイドラインで初回手術後4–7日と定義される。
+
+- 条件：region: 国際／対象: 開腹管理
+- 不確実性：全ダメージコントロール手術が開腹維持を要するわけではない。個々の介入選択と身体状態の判断が必要。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+- 出典：Coccolini F et al. World J Emerg Surg. 2018;13:7.　[DOI 10.1186/s13017-018-0167-4](https://doi.org/10.1186/s13017-018-0167-4)　[PMID 29434652](https://pubmed.ncbi.nlm.nih.gov/29434652/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-124&card_id=AB-124&version=1e09c4ba5c)　（版 `1e09c4ba5c`）
+
+**[ここまでの 1 件（AB-124）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20AB-124&cards=AB-124%201e09c4ba5c)**
+
+---
+
+## 緊急開腹手術・フレイル
+
+### AB-125　下書き（出典の照合前）
+
+> 緊急開腹手術のClinical Frailty Scaleに関する12報5704例の統合では55歳以上のフレイル患者の30日死亡OR3.84（95%CI2.90–5.09）、1年死亡OR3.03（2.17–4.23）、主要合併症OR1.93（1.27–2.93）と報告された。
+
+- 条件：region: 国際／対象: 緊急開腹手術・フレイル
+- 不確実性：観察された予測関連で因果確定しない。手術遅延の因果は別論点。原典論文番号・DOIを訂正。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+- 出典：Park B et al. BJS Open. 2024;8:zrae078.　[DOI 10.1093/bjsopen/zrae078](https://doi.org/10.1093/bjsopen/zrae078)　[PMID 39166472](https://pubmed.ncbi.nlm.nih.gov/39166472/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-125&card_id=AB-125&version=21b177ae21)　（版 `21b177ae21`）
+
+**[ここまでの 1 件（AB-125）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20AB-125&cards=AB-125%2021b177ae21)**
+
+---
+
+## 成人鈍的脾損傷・塞栓術
+
+### AB-126　下書き（出典の照合前）
+
+> 成人鈍的脾損傷で脾動脈塞栓術を行った23研究876例の統合では一次成功率90.1%、手術を要した割合6.4%と報告された。近位・遠位の比較可能10研究で成功率に明瞭な差はなく、近位群で重い合併症が少ない可能性が示された。
+
+- 条件：region: 国際／対象: 成人鈍的脾損傷・塞栓術
+- 不確実性：観察データで選択バイアス。NOM・CTの一般原則は既登録AB-085/118と重複するため除外し、脾動脈塞栓の成績に限定して出典を変更。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+- 出典：Rong JJ et al. Mil Med Res. 2017;4:17.　[DOI 10.1186/s40779-017-0125-6](https://doi.org/10.1186/s40779-017-0125-6)　[PMID 28573044](https://pubmed.ncbi.nlm.nih.gov/28573044/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-126&card_id=AB-126&version=46ef8464ce)　（版 `46ef8464ce`）
+
+**[ここまでの 1 件（AB-126）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20AB-126&cards=AB-126%2046ef8464ce)**
+
+---
+
+## 外傷性肝損傷・経過観察
+
+### AB-127　下書き（出典の照合前）
+
+> 外傷性肝損傷の非手術的管理中は診察・採血を反復し、合併症を疑う症状や所見があれば画像評価を行うことがWSES 2020ガイドラインで示されている。定期的な晩期画像検査を全例で必須とはしていない。
+
+- 条件：region: 国際／対象: 外傷性肝損傷・経過観察
+- 不確実性：既存AB-109/110/118の適応・治療判断と重複しないフォロー画像の論点に限定。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+- 出典：Coccolini F et al. World J Emerg Surg. 2020;15:24.　[DOI 10.1186/s13017-020-00302-7](https://doi.org/10.1186/s13017-020-00302-7)　[PMID 32228707](https://pubmed.ncbi.nlm.nih.gov/32228707/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20AB-127&card_id=AB-127&version=26ebc48086)　（版 `26ebc48086`）
+
+**[ここまでの 1 件（AB-127）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20AB-127&cards=AB-127%2026ebc48086)**
 
 ---
 

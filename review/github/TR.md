@@ -1,8 +1,8 @@
 # TR 皮膚・頭頸部の損傷と奇形 の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-29
+[← 一覧に戻る](README.md)　更新：2027-01-01
 
-全 31 件のうち、監修済み 0 件。
+全 32 件のうち、監修済み 0 件。
 
 ## 熱傷
 
@@ -383,6 +383,21 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20TR-031&card_id=TR-031&version=12301ebeab)　（版 `12301ebeab`）
 
 **[ここまでの 1 件（TR-031）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20TR-031&cards=TR-031%2012301ebeab)**
+
+---
+
+## 深達性熱傷・創傷管理
+
+### TR-032　下書き（出典の照合前）
+
+> 深い熱傷に対する壊死組織の早期切除と植皮は治療の選択肢としてレビューされており、受傷後24–48時間の切除が良好な転帰と関連するとの報告がある。
+
+- 条件：region: 国際／対象: 深達性熱傷・創傷管理
+- 不確実性：深達度、全身状態、吸入損傷・治療体制に依存し、時期を一律指定しない。時期の定義は研究間で異なり死亡低下の因果関係は未確定。NC資料からの統合数値は採用しない。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+- 出典：Rowan MP et al. Crit Care. 2015;19:243.　[DOI 10.1186/s13054-015-0961-2](https://doi.org/10.1186/s13054-015-0961-2)　[PMID 26067660](https://pubmed.ncbi.nlm.nih.gov/26067660/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20TR-032&card_id=TR-032&version=7e3a9e09f5)　（版 `7e3a9e09f5`）
+
+**[ここまでの 1 件（TR-032）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20TR-032&cards=TR-032%207e3a9e09f5)**
 
 ---
 

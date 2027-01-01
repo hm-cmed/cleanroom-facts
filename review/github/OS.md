@@ -1,8 +1,8 @@
 # OS 上肢・下肢の運動器疾患、非感染性骨・関節・四肢軟部疾患 の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-29
+[← 一覧に戻る](README.md)　更新：2027-01-01
 
-全 50 件のうち、監修済み 0 件。
+全 65 件のうち、監修済み 0 件。
 
 ## 関節リウマチ
 
@@ -681,6 +681,207 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20OS-050&card_id=OS-050&version=1de65701fc)　（版 `1de65701fc`）
 
 **[ここまでの 2 件（OS-049〜OS-050）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20OS-049%E3%80%9COS-050&cards=OS-049%20fc2d768667%0AOS-050%201de65701fc)**
+
+---
+
+## 人工股関節全置換
+
+### OS-051　下書き（出典の照合前）
+
+> 人工股関節全置換の24RCT、2010人のレビューで前方対後方アプローチでは手術時間+17.38分、在院期間−0.33日、6週Harris Hip Score +8、前方対側方では12週スコア+2.23と報告された。
+
+- 条件：region: 国際／対象: 人工股関節全置換
+- 不確実性：神経麻痺の比較は前方対側方のみ。早期機能差が長期にも持続するとは限らない。 レビュー間の収載研究重複があり得るため、独立再現とはみなさない。
+- 出典：Ang JJM et al. Eur J Orthop Surg Traumatol. 2023;33:2773–2792.　[DOI 10.1007/s00590-023-03528-8](https://doi.org/10.1007/s00590-023-03528-8)　[PMID 37010580](https://pubmed.ncbi.nlm.nih.gov/37010580/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20OS-051&card_id=OS-051&version=0c6d4e8598)　（版 `0c6d4e8598`）
+
+### OS-052　下書き（出典の照合前）
+
+> 人工股関節全置換のアプローチ別レビューでは、後方の脱臼、側方の外転筋力低下・上殿神経障害、前方の外側大腿皮神経障害が合併症の例として記載されている。
+
+- 条件：region: 国際／対象: 人工股関節全置換
+- 不確実性：アプローチ間のリスク順位・頻度を確定する記述ではない。 レビュー間の収載研究重複があり得るため、独立再現とはみなさない。
+- 出典：Patel N et al. Cureus. 2023;15:e34829.　[DOI 10.7759/cureus.34829](https://doi.org/10.7759/cureus.34829)　[PMID 36919077](https://pubmed.ncbi.nlm.nih.gov/36919077/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20OS-052&card_id=OS-052&version=16d2dfda9a)　（版 `16d2dfda9a`）
+
+### OS-053　下書き（出典の照合前）
+
+> 非セメント固定人工股関節全置換後の早期全荷重と部分荷重の9研究（6RCT）のレビューでは、早期全荷重群で3か月時点のステム沈下が大きかったが2年時点では有意差を認めなかった。1・2年時点の機能、骨内成長固定や画像所見にも有意差を認めなかった。
+
+- 条件：region: 国際／対象: 人工股関節全置換
+- 不確実性：非有意差は同等性の証明ではない。 レビュー間の収載研究重複があり得るため、独立再現とはみなさない。
+- 出典：Tian P et al. J Orthop Surg Res. 2017;12:31.　[DOI 10.1186/s13018-017-0527-x](https://doi.org/10.1186/s13018-017-0527-x)　[PMID 28212661](https://pubmed.ncbi.nlm.nih.gov/28212661/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20OS-053&card_id=OS-053&version=b37d2b0bca)　（版 `b37d2b0bca`）
+
+**[ここまでの 3 件（OS-051〜OS-053）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20OS-051%E3%80%9COS-053&cards=OS-051%200c6d4e8598%0AOS-052%2016d2dfda9a%0AOS-053%20b37d2b0bca)**
+
+---
+
+## 人工膝関節全置換術
+
+### OS-054　下書き（出典の照合前）
+
+> 人工膝関節全置換術におけるセメント固定とセメントレス固定を比較した8RCT（最短追跡8.8年）の2021年統合では、インプラント生存の相対リスクは1.016（95%CI 0.978–1.056）で有意差を認めず、膝スコアと可動域にも明確な差が示されなかった。
+
+- 条件：region: 国際／対象: 人工膝関節全置換術
+- 不確実性：長期追跡の脱落があり、同等性を証明しない。画像所見の比較は少数研究であるため除外。 収載研究が重複する可能性があるためレビュー間の比較は独立再現とみなさない。
+- 出典：Chen C et al. J Orthop Surg Res. 2021;16:590.　[DOI 10.1186/s13018-021-02762-2](https://doi.org/10.1186/s13018-021-02762-2)　[PMID 34641924](https://pubmed.ncbi.nlm.nih.gov/34641924/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20OS-054&card_id=OS-054&version=3047eae8f3)　（版 `3047eae8f3`）
+
+### OS-055　下書き（出典の照合前）
+
+> 全例セメント固定の7RCT、1942膝を比較した2024年統合では、ロボット支援人工膝関節全置換術の解剖学的・機械的アライメント改善が報告されたが、短期から中期の臨床・機能成績や合併症に有意差を認めなかった。
+
+- 条件：region: 国際／対象: 人工膝関節全置換術
+- 不確実性：原典では連続量の偏差を負のORと表記しているため数値を削除した。2026年の更新レビューも方向は一致するが、CC BY-NC-ND4.0（参照のみ）。 収載研究が重複する可能性があるためレビュー間の比較は独立再現とみなさない。
+- 出典：Alrajeb R et al. Eur J Orthop Surg Traumatol. 2024;34:1333–1343.　[DOI 10.1007/s00590-023-03798-2](https://doi.org/10.1007/s00590-023-03798-2)　[PMID 38133653](https://pubmed.ncbi.nlm.nih.gov/38133653/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20OS-055&card_id=OS-055&version=87fc9c119d)　（版 `87fc9c119d`）
+
+**[ここまでの 2 件（OS-054〜OS-055）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20OS-054%E3%80%9COS-055&cards=OS-054%203047eae8f3%0AOS-055%2087fc9c119d)**
+
+---
+
+## 内側型変形性膝関節症
+
+### OS-056　下書き（出典の照合前）
+
+> 内側型変形性膝関節症の単顆型人工膝関節置換術と人工膝関節全置換術を比較した2021年13研究1888人の統合（主に5年以内）では再置換、Oxford Knee Score、活動量指標HAASに有意差を認めなかった。TOPKATの10年追跡でもOxford Knee Scoreに臨床的に重要な群間差がなく、割付別再置換は両群13例ずつであった。
+
+- 条件：region: 国際／対象: 内側型変形性膝関節症
+- 不確実性：13研究の多数は非無作為。TOPKATの初期報告は旧レビューに含まれ得るため、独立再現ではなく長期追跡による補強。適応患者の違いに注意。 収載研究が重複する可能性があるためレビュー間の比較は独立再現とみなさない。
+- 出典：Deng M et al. Arch Orthop Trauma Surg. 2021;141:1361–1372.　[DOI 10.1007/s00402-021-03790-7](https://doi.org/10.1007/s00402-021-03790-7)　[PMID 33512583](https://pubmed.ncbi.nlm.nih.gov/33512583/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20OS-056&card_id=OS-056&version=f5fc02bc06)　（版 `f5fc02bc06`）
+
+**[ここまでの 1 件（OS-056）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20OS-056&cards=OS-056%20f5fc02bc06)**
+
+---
+
+## 前十字靭帯再建術
+
+### OS-057　下書き（出典の照合前）
+
+> 初回前十字靭帯再建術における大腿四頭筋腱とハムストリング腱・骨付き膝蓋腱の比較11RCTの統合では、膝機能の患者報告指標やKT-1000での脛骨前方移動量の左右差、グラフト不全、同側再手術に有意差を認めなかった。
+
+- 条件：region: 国際／対象: 前十字靭帯再建術
+- 不確実性：3種類すべてを直接比較した試験に限らず、追跡期間も異なるため同等性の証明ではない。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+- 出典：D'Ambrosi R et al. Knee Surg Relat Res. 2026;38:19.　[DOI 10.1186/s43019-026-00320-w](https://doi.org/10.1186/s43019-026-00320-w)　[PMID 42098886](https://pubmed.ncbi.nlm.nih.gov/42098886/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20OS-057&card_id=OS-057&version=fe4e173050)　（版 `fe4e173050`）
+
+### OS-058　下書き（出典の照合前）
+
+> 前十字靭帯再建後のグラフト不全の194研究152548人のレビューでは追跡期間で除した年あたりの集計値がハムストリング腱1.70%、骨付き膝蓋腱1.16%、大腿四頭筋腱0.72%、同種腱1.76%であった（群間p=0.072）。
+
+- 条件：region: 国際／対象: 前十字靭帯再建術
+- 不確実性：腱ごとに平均追跡期間が異なり、数値は年次ハザードではない。優越・同等性の証明ではない。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+- 出典：Haybäck G et al. Arch Orthop Trauma Surg. 2022;142:3293–3299.　[DOI 10.1007/s00402-021-04147-w](https://doi.org/10.1007/s00402-021-04147-w)　[PMID 34536121](https://pubmed.ncbi.nlm.nih.gov/34536121/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20OS-058&card_id=OS-058&version=993e5123a1)　（版 `993e5123a1`）
+
+**[ここまでの 2 件（OS-057〜OS-058）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20OS-057%E3%80%9COS-058&cards=OS-057%20fe4e173050%0AOS-058%20993e5123a1)**
+
+---
+
+## 前十字靭帯断裂
+
+### OS-059　下書き（出典の照合前）
+
+> 前十字靭帯断裂への再建と保存療法の11研究1516人（2RCT、9観察研究）のレビューでは患者報告指標に明確な差がなく、再建群のピボットシフト・Lachmanテストと二次的半月板手術で良好な結果が報告された。
+
+- 条件：region: 国際／対象: 前十字靭帯断裂
+- 不確実性：非無作為研究主体。初回再建後再手術割合と保存後遅延再建割合は異なる研究数の単純平均で、プール推定でないため記載しない。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+- 出典：Jia Z et al. J Orthop. 2024;57:8–16.　[DOI 10.1016/j.jor.2024.05.026](https://doi.org/10.1016/j.jor.2024.05.026)　[PMID 38948499](https://pubmed.ncbi.nlm.nih.gov/38948499/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20OS-059&card_id=OS-059&version=0293180004)　（版 `0293180004`）
+
+**[ここまでの 1 件（OS-059）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20OS-059&cards=OS-059%200293180004)**
+
+---
+
+## 半月板損傷
+
+### OS-060　下書き（出典の照合前）
+
+> 半月板損傷に対する縫合と切除の20研究のレビューでは、縫合群で人工膝関節置換への移行および変形性膝関節症の進行が少ない傾向が報告された。
+
+- 条件：region: 国際／対象: 半月板損傷
+- 不確実性：非無作為研究主体で対象が混在し選択交絡がある。原典抄録・表の総人数不一致、同一OR二転帰の扱いに留保があり数値を除く。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+- 出典：Migliorini F et al. Knee Surg Sports Traumatol Arthrosc. 2023;31:5485–5495.　[DOI 10.1007/s00167-023-07600-y](https://doi.org/10.1007/s00167-023-07600-y)　[PMID 37812251](https://pubmed.ncbi.nlm.nih.gov/37812251/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20OS-060&card_id=OS-060&version=e2fe395459)　（版 `e2fe395459`）
+
+**[ここまでの 1 件（OS-060）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20OS-060&cards=OS-060%20e2fe395459)**
+
+---
+
+## 変性半月板断裂
+
+### OS-061　下書き（出典の照合前）
+
+> 変性半月板断裂45–70歳の321人の無作為化非劣性試験の5年追跡では、関節鏡視下部分切除と理学療法の機能改善差は5年時点2.8点（95%CI −0.9〜6.5）、非劣性限界11点で理学療法の非劣性が示された。理学療法割付162人中52人は遅延して手術を受けた。
+
+- 条件：region: 国際／対象: 変性半月板断裂
+- 不確実性：全追跡期間の差3.5点と5年時点を区別。5年評価278人。個別例の一律適応は示さない。刊行版大学リポジトリで記事CC BY4.0を確認。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+- 出典：Noorduyn JCA et al. JAMA Netw Open. 2022;5:e2220394.　[DOI 10.1001/jamanetworkopen.2022.20394](https://doi.org/10.1001/jamanetworkopen.2022.20394)　[PMID 35802374](https://pubmed.ncbi.nlm.nih.gov/35802374/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20OS-061&card_id=OS-061&version=8ade40d9e4)　（版 `8ade40d9e4`）
+
+**[ここまでの 1 件（OS-061）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20OS-061&cards=OS-061%208ade40d9e4)**
+
+---
+
+## 半月板縫合術
+
+### OS-062　下書き（出典の照合前）
+
+> 半月板修復後、最低5年追跡の12研究864人の統合では平均86か月時点で再手術を要した失敗は19.1%、失敗の36%は術後2年より後に生じた。縫合法間の優劣は研究間の結果が一致せず確立していない。
+
+- 条件：region: 国際／対象: 半月板縫合術
+- 不確実性：提出元Chandは複数レビューを一次研究と混在させて二重集計する問題があるため主出典を変更した。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+- 出典：Schweizer C et al. Knee Surg Sports Traumatol Arthrosc. 2022;30:2267–2276.　[DOI 10.1007/s00167-021-06770-x](https://doi.org/10.1007/s00167-021-06770-x)　[PMID 34671817](https://pubmed.ncbi.nlm.nih.gov/34671817/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20OS-062&card_id=OS-062&version=1d3fc98885)　（版 `1d3fc98885`）
+
+**[ここまでの 1 件（OS-062）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20OS-062&cards=OS-062%201d3fc98885)**
+
+---
+
+## 腱板修復術
+
+### OS-063　下書き（出典の照合前）
+
+> 腱板断裂に対する全関節鏡視下修復と小切開修復の6RCT670人の統合では、術後3・6・12か月の機能、疼痛、可動域に有意な差を認めなかった。
+
+- 条件：region: 国際／対象: 腱板修復術
+- 不確実性：エビデンス確実性は非常に低い。同等性の証明ではない。別レビューの効果量の表記に不整合があり数値は不採用。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+- 出典：Nazari G et al. PLoS One. 2019;14:e0222953.　[DOI 10.1371/journal.pone.0222953](https://doi.org/10.1371/journal.pone.0222953)　[PMID 31671101](https://pubmed.ncbi.nlm.nih.gov/31671101/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20OS-063&card_id=OS-063&version=7206c388c1)　（版 `7206c388c1`）
+
+**[ここまでの 1 件（OS-063）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20OS-063&cards=OS-063%207206c388c1)**
+
+---
+
+## 腱板修復後リハビリ
+
+### OS-064　下書き（出典の照合前）
+
+> 腱板修復後の早期リハビリと遅延開始を比較した20RCT1841人の統合では早期群の肩屈曲可動域が6週で平均7.36度（95%CI2.66–12.06）大きく、1年再断裂の主解析OR1.26（0.82–1.93）で明瞭な差がなかった。
+
+- 条件：region: 国際／対象: 腱板修復後リハビリ
+- 不確実性：低バイアス限定感度解析OR1.05と主解析を区別する。疼痛・機能の差は概ね小さくSANE6か月の差はMCID未達。主に受動運動で装具・運動条件は様々。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+- 出典：Mazuquin B et al. PLoS One. 2021;16:e0252137.　[DOI 10.1371/journal.pone.0252137](https://doi.org/10.1371/journal.pone.0252137)　[PMID 34048450](https://pubmed.ncbi.nlm.nih.gov/34048450/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20OS-064&card_id=OS-064&version=39112d93b2)　（版 `39112d93b2`）
+
+**[ここまでの 1 件（OS-064）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20OS-064&cards=OS-064%2039112d93b2)**
+
+---
+
+## 膝関節鏡術後合併症
+
+### OS-065　下書き（出典の照合前）
+
+> 南スウェーデンの登録研究で15–84歳の関節鏡手術18735人と参照1171084人の30日以内に1つ以上の合併症を生じた粗リスクは1.1%対0.16%、調整OR9.4（95%CI8.1–10.9）、調整絶対リスク差1.4ポイント（1.1–1.6）だった。化膿性関節炎の調整OR115、静脈血栓塞栓症の調整OR6.8と報告された。
+
+- 条件：region: 国際／対象: 膝関節鏡術後合併症
+- 不確実性：相対リスクではなく調整OR（本文Table4）。観察登録研究による残余交絡がある。集団寄与割合は因果確定を意味しない。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+- 出典：Pajalic KF et al. BMC Musculoskelet Disord. 2018;19:179.　[DOI 10.1186/s12891-018-2102-y](https://doi.org/10.1186/s12891-018-2102-y)　[PMID 29859074](https://pubmed.ncbi.nlm.nih.gov/29859074/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20OS-065&card_id=OS-065&version=b6ec2734c0)　（版 `b6ec2734c0`）
+
+**[ここまでの 1 件（OS-065）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20OS-065&cards=OS-065%20b6ec2734c0)**
 
 ---
 

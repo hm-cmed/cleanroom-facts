@@ -1,8 +1,8 @@
 # UR 尿路の結石・閉塞・炎症・形態と機能の異常・損傷 の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-29
+[← 一覧に戻る](README.md)　更新：2027-01-01
 
-全 43 件のうち、監修済み 0 件。
+全 45 件のうち、監修済み 0 件。
 
 ## 尿路結石症
 
@@ -563,6 +563,36 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20UR-043&card_id=UR-043&version=f0e8f32780)　（版 `f0e8f32780`）
 
 **[ここまでの 2 件（UR-040〜UR-043）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20UR-040%E3%80%9CUR-043&cards=UR-040%20805079f733%0AUR-043%20f0e8f32780)**
+
+---
+
+## 腎盂尿管移行部通過障害
+
+### UR-044　下書き（出典の照合前）
+
+> 腎盂尿管移行部通過障害の26研究3143人のネットワークメタ解析で、ロボット支援腎盂形成を基準とした腹腔鏡下形成の成功OR0.51、内視鏡的腎盂尿管移行部切開（endopyelotomy）の成功OR0.09が報告された。ロボット支援と開腹の成功に明確な差は検出されなかった。
+
+- 条件：region: 国際／対象: 腎盂尿管移行部通過障害
+- 不確実性：EPは経腹膜外到達法でなく術式。成功定義と年齢、観察研究の選択交絡に留意し一律適応を示さない。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+- 出典：Uhlig A et al. BMC Urol. 2019;19:112.　[DOI 10.1186/s12894-019-0544-7](https://doi.org/10.1186/s12894-019-0544-7)　[PMID 31711468](https://pubmed.ncbi.nlm.nih.gov/31711468/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20UR-044&card_id=UR-044&version=4614fe06e7)　（版 `4614fe06e7`）
+
+**[ここまでの 1 件（UR-044）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20UR-044&cards=UR-044%204614fe06e7)**
+
+---
+
+## 乳児の腎盂尿管移行部通過障害
+
+### UR-045　下書き（出典の照合前）
+
+> 乳児の低侵襲腎盂形成（腹腔鏡・ロボット支援）と開腹形成の11研究の統合では低侵襲群の手術時間が長く（SMD0.96）、在院期間が短い（SMD−1.12）結果で、合併症・成功率に明瞭な差を認めなかった。
+
+- 条件：region: 国際／対象: 乳児の腎盂尿管移行部通過障害
+- 不確実性：手術時間I²92%、在院I²95%。サブグループの結果は全体と異なる。ステント留置は推定可能研究が2報のみのため採用しない。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+- 出典：Wang M, Xi Y, Huang N, Wang P, Zhang L, Zhao M, Pu S. PeerJ. 2023;11:e16468.　[DOI 10.7717/peerj.16468](https://doi.org/10.7717/peerj.16468)　[PMID 38025670](https://pubmed.ncbi.nlm.nih.gov/38025670/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20UR-045&card_id=UR-045&version=52436570ad)　（版 `52436570ad`）
+
+**[ここまでの 1 件（UR-045）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20UR-045&cards=UR-045%2052436570ad)**
 
 ---
 

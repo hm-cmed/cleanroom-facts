@@ -1,8 +1,8 @@
 # BT 脳腫瘍 の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-29
+[← 一覧に戻る](README.md)　更新：2027-01-01
 
-全 21 件のうち、監修済み 0 件。
+全 22 件のうち、監修済み 0 件。
 
 ## 神経膠腫
 
@@ -277,6 +277,21 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BT-019&card_id=BT-019&version=436a68df7a)　（版 `436a68df7a`）
 
 **[ここまでの 1 件（BT-019）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20BT-019&cards=BT-019%20436a68df7a)**
+
+---
+
+## 高悪性度神経膠腫
+
+### BT-022　下書き（出典の照合前）
+
+> 高悪性度神経膠腫の切除における術中刺激による機能マッピングの53研究9102人の統合では、マッピング群で全摘出割合79.1%対47.7%、術後合併症13%対21%と報告された。
+
+- 条件：region: 国際／対象: 高悪性度神経膠腫
+- 不確実性：観察研究が中心で患者・術者の選択交絡、モニタリング法の混在がある。覚醒下開頭単独の因果的優越性は未確立。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+- 出典：Gerritsen JKW et al. Acta Neurochir (Wien). 2019;161:99–107.　[DOI 10.1007/s00701-018-3732-4](https://doi.org/10.1007/s00701-018-3732-4)　[PMID 30465276](https://pubmed.ncbi.nlm.nih.gov/30465276/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20BT-022&card_id=BT-022&version=fa0758821a)　（版 `fa0758821a`）
+
+**[ここまでの 1 件（BT-022）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20BT-022&cards=BT-022%20fa0758821a)**
 
 ---
 

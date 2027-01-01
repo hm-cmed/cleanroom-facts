@@ -1,8 +1,8 @@
 # VS 脈管疾患 の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-29
+[← 一覧に戻る](README.md)　更新：2027-01-01
 
-全 51 件のうち、監修済み 0 件。
+全 56 件のうち、監修済み 0 件。
 
 ## 胸部大動脈瘤
 
@@ -71,7 +71,16 @@
 - 出題基準：医学各論 Ⅴ-8-A-②（腹部大動脈瘤、a）　コアカリ：PS-02-06-05 (id: JkxnuQw)；TBL-01-00-191 (id: Jlvnlvc)
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VS-006&card_id=VS-006&version=2b9190eaa6)　（版 `2b9190eaa6`）
 
-**[ここまでの 4 件（VS-003〜VS-006）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20VS-003%E3%80%9CVS-006&cards=VS-003%20bb1e132116%0AVS-004%20791d45a528%0AVS-005%201c67661e09%0AVS-006%202b9190eaa6)**
+### VS-053　下書き（出典の照合前）
+
+> 腹部大動脈瘤治療の叙述的レビューでは、血管内修復に早期生存上の利点が報告される一方、遠隔期に瘤関連合併症や再介入を要する場合があり、長期画像追跡の重要性が示されている。
+
+- 条件：region: 国際／対象: 腹部大動脈瘤
+- 不確実性：歴史的試験に基づく叙述的整理であり、一定年数で全患者の生存優位が逆転すると断定しない。
+- 出典：Vienneau JR et al. Cureus. 2024;16(11):e73066.　[DOI 10.7759/cureus.73066](https://doi.org/10.7759/cureus.73066)　[PMID 39507610](https://pubmed.ncbi.nlm.nih.gov/39507610/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VS-053&card_id=VS-053&version=fdfa191371)　（版 `fdfa191371`）
+
+**[ここまでの 5 件（VS-003〜VS-053）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20VS-003%E3%80%9CVS-053&cards=VS-003%20bb1e132116%0AVS-004%20791d45a528%0AVS-005%201c67661e09%0AVS-006%202b9190eaa6%0AVS-053%20fdfa191371)**
 
 ---
 
@@ -571,6 +580,54 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VS-051&card_id=VS-051&version=9a849b36fe)　（版 `9a849b36fe`）
 
 **[ここまでの 2 件（VS-050〜VS-051）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20VS-050%E3%80%9CVS-051&cards=VS-050%2085c78a3b99%0AVS-051%209a849b36fe)**
+
+---
+
+## 破裂性腹部大動脈瘤
+
+### VS-052　下書き（出典の照合前）
+
+> 破裂性腹部大動脈瘤における血管内修復と開腹修復について18研究（2RCT、16非無作為）135734人の統合では、血管内修復群の周術期死亡OR 0.62（95%CI 0.58–0.67）、在院期間平均−5.25日であった。一方、3RCT761人の別レビューでは30日・院内死亡OR 0.91（0.67–1.22）で有意差はなかった。
+
+- 条件：region: 国際／対象: 破裂性腹部大動脈瘤
+- 不確実性：観察研究中心の統合とRCTでは患者選択や時代などが異なる。Badger 2016はCC BY-NC4.0、裏づけのみで再利用しない。
+- 出典：Qin C et al. PLoS One. 2014;9(1):e87465.　[DOI 10.1371/journal.pone.0087465](https://doi.org/10.1371/journal.pone.0087465)　[PMID 24498112](https://pubmed.ncbi.nlm.nih.gov/24498112/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VS-052&card_id=VS-052&version=c93d4a3b17)　（版 `c93d4a3b17`）
+
+**[ここまでの 1 件（VS-052）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20VS-052&cards=VS-052%20c93d4a3b17)**
+
+---
+
+## 下肢静脈瘤
+
+### VS-054　下書き（出典の照合前）
+
+> 大伏在静脈不全の13研究（7RCT、5前向きコホート、1対側肢比較）のレビューでは、血管内レーザー焼灼とストリッピングの閉塞率に明確な差を認めなかった（OR 1.37、95%CI 0.24–7.81、I²62%）。高周波焼灼でも高い閉塞率が報告され、各治療で症状や生活の質が改善した。
+
+- 条件：region: 国際／対象: 下肢静脈瘤
+- 不確実性：原典抄録と本文の手術閉塞率が不一致のため絶対値を削除。通常のランダム効果メタ解析でありネットワークメタ解析ではない。同等性・優越性は証明していない。 収載研究の重複可能性があり、レビュー間の比較を独立再現とはみなさない。
+- 出典：Lim EQ, Lim AJK, Twomey A. Clinical effectiveness and patient-reported outcomes of endovenous ablation and surgical stripping in varicose vein management: a systematic review. BMC Surg. 2026;26:41.　[DOI 10.1186/s12893-025-03269-x](https://doi.org/10.1186/s12893-025-03269-x)　[PMID 41390389](https://pubmed.ncbi.nlm.nih.gov/41390389/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VS-054&card_id=VS-054&version=f79ce80526)　（版 `f79ce80526`）
+
+### VS-055　下書き（出典の照合前）
+
+> 大伏在静脈不全の非熱性血管内治療（機械化学的焼灼、シアノアクリレート閉鎖）では、熱焼灼に比べ早期疼痛が軽い傾向がレビューで報告されている一方、閉塞率と長期耐久性の確実な比較にはデータが不足している。
+
+- 条件：region: 国際／対象: 下肢静脈瘤
+- 不確実性：原典で疼痛数値の術式割当と有害事象の表記に疑義があり数値は削除した。非熱性治療を一括して優越・安全と評価しない。 収載研究の重複可能性があり、レビュー間の比較を独立再現とはみなさない。
+- 出典：Lim EQ, Lim AJK, Twomey A. Clinical effectiveness and patient-reported outcomes of endovenous ablation and surgical stripping in varicose vein management: a systematic review. BMC Surg. 2026;26:41.　[DOI 10.1186/s12893-025-03269-x](https://doi.org/10.1186/s12893-025-03269-x)　[PMID 41390389](https://pubmed.ncbi.nlm.nih.gov/41390389/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VS-055&card_id=VS-055&version=6483536c1c)　（版 `6483536c1c`）
+
+### VS-056　下書き（出典の照合前）
+
+> 2017年の単一RCT（500人580肢）で5年臨床的再発のKaplan–Meier推定値は血管内レーザー焼灼38.6%、高周波焼灼18.7%、ストリッピング34.6%と報告された。一方、2026年レビュー全体の熱焼灼対手術の再発OR 0.85（95%CI 0.29–2.46）には明瞭な差を認めなかった。
+
+- 条件：region: 国際／対象: 下肢静脈瘤
+- 不確実性：5年再発率は13研究の統合推定値ではない。フォーム硬化療法の解剖学的再開通や治療失敗を臨床的再発と区別し、長期耐久性の優越は断定しない。 収載研究の重複可能性があり、レビュー間の比較を独立再現とはみなさない。
+- 出典：Lim EQ, Lim AJK, Twomey A. Clinical effectiveness and patient-reported outcomes of endovenous ablation and surgical stripping in varicose vein management: a systematic review. BMC Surg. 2026;26:41.　[DOI 10.1186/s12893-025-03269-x](https://doi.org/10.1186/s12893-025-03269-x)　[PMID 41390389](https://pubmed.ncbi.nlm.nih.gov/41390389/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20VS-056&card_id=VS-056&version=d6b6715a8b)　（版 `d6b6715a8b`）
+
+**[ここまでの 3 件（VS-054〜VS-056）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20VS-054%E3%80%9CVS-056&cards=VS-054%20f79ce80526%0AVS-055%206483536c1c%0AVS-056%20d6b6715a8b)**
 
 ---
 

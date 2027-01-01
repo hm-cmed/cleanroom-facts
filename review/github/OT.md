@@ -1,8 +1,8 @@
 # OT 外耳・中耳・内耳と脳神経の疾患 の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-29
+[← 一覧に戻る](README.md)　更新：2027-01-01
 
-全 51 件のうち、監修済み 0 件。
+全 52 件のうち、監修済み 0 件。
 
 ## 外耳疾患
 
@@ -587,6 +587,21 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20OT-051&card_id=OT-051&version=b95b9b9c30)　（版 `b95b9b9c30`）
 
 **[ここまでの 1 件（OT-051）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20OT-051&cards=OT-051%20b95b9b9c30)**
+
+---
+
+## 鼓室形成術
+
+### OT-052　下書き（出典の照合前）
+
+> 慢性中耳炎等の鼓膜穿孔へのI型鼓室形成術の比較22研究の統合では、内視鏡下と顕微鏡下で移植片生着・術後聴力に有意差を認めなかった。内視鏡下では手術時間が短く術後合併症が少なかった。
+
+- 条件：region: 国際／対象: 鼓室形成術
+- 不確実性：研究デザイン、施設差に留意し、同等性は保証しない。提出元Guptaの引用・統計に不整合があるため主出典を変更。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+- 出典：Elnahal KB, Hassan MA, Maarouf AM. Eur Arch Otorhinolaryngol. 2024;281:2243–2252.　[DOI 10.1007/s00405-023-08305-1](https://doi.org/10.1007/s00405-023-08305-1)　[PMID 37966540](https://pubmed.ncbi.nlm.nih.gov/37966540/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20OT-052&card_id=OT-052&version=4ffe1cf6c9)　（版 `4ffe1cf6c9`）
+
+**[ここまでの 1 件（OT-052）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20OT-052&cards=OT-052%204ffe1cf6c9)**
 
 ---
 

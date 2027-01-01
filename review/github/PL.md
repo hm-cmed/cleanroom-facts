@@ -1,8 +1,8 @@
 # PL 胸膜・縦隔・横隔膜・胸郭、呼吸調節異常 の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-29
+[← 一覧に戻る](README.md)　更新：2027-01-01
 
-全 34 件のうち、監修済み 0 件。
+全 35 件のうち、監修済み 0 件。
 
 ## 気胸
 
@@ -459,6 +459,21 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20PL-034&card_id=PL-034&version=b2e1ce3cfb)　（版 `b2e1ce3cfb`）
 
 **[ここまでの 1 件（PL-034）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20PL-034&cards=PL-034%20b2e1ce3cfb)**
+
+---
+
+## 外傷蘇生開胸
+
+### PL-035　下書き（出典の照合前）
+
+> 欧州の民間外傷に対する蘇生開胸の8研究376例のレビューでは全体の生存率42.8%（161/376）、穿通性損傷61.2%（112/183）、鈍的損傷25.4%（49/193）と報告された。救急部門での実施に限定した場合はより低い割合だった。
+
+- 条件：region: 国際／対象: 外傷蘇生開胸
+- 不確実性：手術室を含む選択症例で比較対照なし。介入の因果的効果や全外傷患者への一般化はできない。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+- 出典：Narvestad JK et al. Eur J Trauma Emerg Surg. 2016;42:677–685.　[DOI 10.1007/s00068-015-0559-z](https://doi.org/10.1007/s00068-015-0559-z)　[PMID 26280486](https://pubmed.ncbi.nlm.nih.gov/26280486/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20PL-035&card_id=PL-035&version=16b0d716e8)　（版 `16b0d716e8`）
+
+**[ここまでの 1 件（PL-035）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20PL-035&cards=PL-035%2016b0d716e8)**
 
 ---
 

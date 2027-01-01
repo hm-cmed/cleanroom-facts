@@ -1,8 +1,8 @@
 # GD 胃・十二指腸 の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-29
+[← 一覧に戻る](README.md)　更新：2027-01-01
 
-全 98 件のうち、監修済み 0 件。
+全 100 件のうち、監修済み 0 件。
 
 ## 機能性ディスペプシア
 
@@ -1206,6 +1206,30 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20GD-099&card_id=GD-099&version=6cdb039428)　（版 `6cdb039428`）
 
 **[ここまでの 2 件（GD-098〜GD-099）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20GD-098%E3%80%9CGD-099&cards=GD-098%209cfa61ecea%0AGD-099%206cdb039428)**
+
+---
+
+## 胃癌・胃切除
+
+### GD-100　下書き（出典の照合前）
+
+> 胃癌に対する17RCT、5204人の2020年統合では腹腔鏡下胃切除群は開腹群より手術時間が平均58.8分長く、出血量54.93mL少なく、在院期間が1.37日短かった。全合併症RRは0.81（95%CI 0.71–0.93）だったが、進行胃癌に限定した2022年の別レビューでは全合併症に有意差を認めなかった。
+
+- 条件：region: 国際／対象: 胃癌・胃切除
+- 不確実性：腹腔鏡下の対象術式・患者を一律に扱えない。後発レビューと収載RCT重複の可能性あり。 レビュー間の収載研究重複があり得るため独立再現とみなさない。
+- 出典：Zeng F et al. World J Surg Oncol. 2020;18:20.　[DOI 10.1186/s12957-020-1795-1](https://doi.org/10.1186/s12957-020-1795-1)　[PMID 31987046](https://pubmed.ncbi.nlm.nih.gov/31987046/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20GD-100&card_id=GD-100&version=a7c2aaacab)　（版 `a7c2aaacab`）
+
+### GD-101　下書き（出典の照合前）
+
+> 胃癌手術19後ろ向き研究7275人の2020年統合では、ロボット支援胃切除群は腹腔鏡下胃切除群より手術時間が平均32.96分長く、出血量28.66mL少なかった。全合併症・死亡・全生存・無再発生存には有意差を認めなかった。
+
+- 条件：region: 国際／対象: 胃癌・胃切除
+- 不確実性：後ろ向き研究のため治療効果の同等性を証明しない。後発RCTにDFS改善の報告もあり外挿不可。 レビュー間の収載研究重複があり得るため独立再現とみなさない。
+- 出典：Ma J et al. World J Surg Oncol. 2020;18:306.　[DOI 10.1186/s12957-020-02080-7](https://doi.org/10.1186/s12957-020-02080-7)　[PMID 33234134](https://pubmed.ncbi.nlm.nih.gov/33234134/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20GD-101&card_id=GD-101&version=f80b1605e4)　（版 `f80b1605e4`）
+
+**[ここまでの 2 件（GD-100〜GD-101）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20GD-100%E3%80%9CGD-101&cards=GD-100%20a7c2aaacab%0AGD-101%20f80b1605e4)**
 
 ---
 

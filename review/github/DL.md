@@ -1,8 +1,8 @@
 # DL 分娩・産褥の異常 の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-29
+[← 一覧に戻る](README.md)　更新：2027-01-01
 
-全 25 件のうち、監修済み 0 件。
+全 27 件のうち、監修済み 0 件。
 
 ## 微弱陣痛、過強陣痛
 
@@ -335,6 +335,36 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20DL-025&card_id=DL-025&version=c0dc8f8747)　（版 `c0dc8f8747`）
 
 **[ここまでの 1 件（DL-025）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20DL-025&cards=DL-025%20c0dc8f8747)**
+
+---
+
+## 帝王切開後の回復
+
+### DL-026　下書き（出典の照合前）
+
+> 帝王切開後の術後回復強化（ERAS）と通常管理の10研究（4RCT、6観察研究）16391人の2021年統合では、ERASの在院期間が平均7.47時間短く、合併症RR 0.50（95%CI 0.37–0.68）、疼痛やオピオイド使用量も少ない傾向だった。2026年の13RCTの別レビューでも在院短縮が報告された。
+
+- 条件：region: 国際／対象: 帝王切開後の回復
+- 不確実性：疼痛の異質性が大きく固定効果の絶対値を採用しない。2025年23研究のレビューでは術後有害事象に有意差なし。ERAS構成と実施環境が異なる。 収載研究が重複する可能性があるためレビュー間の比較は独立再現とみなさない。
+- 出典：Meng X et al. Front Med (Lausanne). 2021;8:694385.　[DOI 10.3389/fmed.2021.694385](https://doi.org/10.3389/fmed.2021.694385)　[PMID 34409050](https://pubmed.ncbi.nlm.nih.gov/34409050/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20DL-026&card_id=DL-026&version=2ada7b3410)　（版 `2ada7b3410`）
+
+**[ここまでの 1 件（DL-026）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20DL-026&cards=DL-026%202ada7b3410)**
+
+---
+
+## 帝王切開の皮膚閉鎖
+
+### DL-027　下書き（出典の照合前）
+
+> 帝王切開の皮膚閉鎖方法を比較した26RCT、8539人のネットワークメタ解析で、吸収糸縫合はステープルに対し創離開が少ないと報告された（ネットワークOR 0.37、95%信用区間0.19–0.70）。皮膚閉鎖時間はステープル群で短かった。
+
+- 条件：region: 国際／対象: 帝王切開の皮膚閉鎖
+- 不確実性：閉鎖時間の効果量表記に疑義があるため数値を削除。異なる材料の特性や国内の実施手順への一般化は未確認。 収載研究が重複する可能性があるためレビュー間の比較は独立再現とみなさない。
+- 出典：Huang Y, Yin X, Wei J, Li S. PLoS One. 2022;17:e0270337.　[DOI 10.1371/journal.pone.0270337](https://doi.org/10.1371/journal.pone.0270337)　[PMID 35771895](https://pubmed.ncbi.nlm.nih.gov/35771895/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20DL-027&card_id=DL-027&version=36f1e9011b)　（版 `36f1e9011b`）
+
+**[ここまでの 1 件（DL-027）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20DL-027&cards=DL-027%2036f1e9011b)**
 
 ---
 

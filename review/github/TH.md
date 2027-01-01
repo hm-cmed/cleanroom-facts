@@ -1,8 +1,8 @@
 # TH 甲状腺、副甲状腺とカルシウム・リン代謝 の監修
 
-[← 一覧に戻る](README.md)　更新：2026-12-29
+[← 一覧に戻る](README.md)　更新：2027-01-01
 
-全 37 件のうち、監修済み 0 件。
+全 42 件のうち、監修済み 0 件。
 
 ## Basedow病
 
@@ -521,6 +521,69 @@
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20TH-032&card_id=TH-032&version=27039de197)　（版 `27039de197`）
 
 **[ここまでの 1 件（TH-032）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20TH-032&cards=TH-032%2027039de197)**
+
+---
+
+## 甲状腺切除
+
+### TH-038　下書き（出典の照合前）
+
+> 甲状腺切除後の反回神経損傷について199研究のレビューでは一過性損傷は補完切除10%（95%CI 4–16）、二次手術8%（6–10）、初回手術5%（3–6）、永続性損傷は二次手術2%（1–3）と推定された。別の20研究のレビューでは再手術における損傷のOR 2.16（1.86–2.50）が報告された。
+
+- 条件：region: 国際／対象: 甲状腺切除
+- 不確実性：研究間の対象・定義は異なり、患者個人のリスクを直接示す数値ではない。 レビュー間の収載研究重複があり得るため、独立再現とはみなさない。
+- 出典：Awawda et al. Front Endocrinol. 2026;17:1764332.　[DOI 10.3389/fendo.2026.1764332](https://doi.org/10.3389/fendo.2026.1764332)　[PMID 42137353](https://pubmed.ncbi.nlm.nih.gov/42137353/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20TH-038&card_id=TH-038&version=717a6751a7)　（版 `717a6751a7`）
+
+### TH-039　下書き（出典の照合前）
+
+> 甲状腺切除時の術中神経モニタリングについて103研究の系統的レビュー中の直接比較では、一過性片側反回神経損傷OR 0.62（95%CI 0.42–0.79）、永続性片側損傷OR 0.49（0.34–0.70）が報告された。別のレビューのランダム化比較試験のみの永久損傷解析では有意差を認めなかった。
+
+- 条件：region: 国際／対象: 甲状腺切除
+- 不確実性：異質性・観察研究による交絡があり、エビデンス確実性は非常に低い。 レビュー間の収載研究重複があり得るため、独立再現とはみなさない。
+- 出典：Merchavy S et al. Biomedicines. 2025;13:2516.　[DOI 10.3390/biomedicines13102516](https://doi.org/10.3390/biomedicines13102516)　[PMID 41153796](https://pubmed.ncbi.nlm.nih.gov/41153796/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20TH-039&card_id=TH-039&version=7b4c2448bb)　（版 `7b4c2448bb`）
+
+### TH-040　下書き（出典の照合前）
+
+> 甲状腺癌に対する複数の内視鏡手術のネットワークメタ解析で経腋窩法は整容満足度改善を報告し、早期乳頭癌の経口顎下前庭変法の別レビューでも開頸手術に比べ整容面の改善が報告された。
+
+- 条件：region: 国際／対象: 甲状腺切除
+- 不確実性：術式選択は症例と方法に依存し、全内視鏡法に一般化できない。 レビュー間の収載研究重複があり得るため、独立再現とはみなさない。
+- 出典：Li et al. Front Endocrinol. 2023;14:1256209.　[DOI 10.3389/fendo.2023.1256209](https://doi.org/10.3389/fendo.2023.1256209)　[PMID 38111707](https://pubmed.ncbi.nlm.nih.gov/38111707/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20TH-040&card_id=TH-040&version=dca2c52b3d)　（版 `dca2c52b3d`）
+
+**[ここまでの 3 件（TH-038〜TH-040）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20TH-038%E3%80%9CTH-040&cards=TH-038%20717a6751a7%0ATH-039%207b4c2448bb%0ATH-040%20dca2c52b3d)**
+
+---
+
+## 副甲状腺摘除・術中PTH
+
+### TH-041　下書き（出典の照合前）
+
+> 低侵襲副甲状腺摘除術で画像局在が一致するかPET-CT陽性の198例を扱った研究では、術中PTHモニタリングを用いた症例の持続性疾患は2例（1.0%）、用いなかったと仮定した反実仮想試算では15例（7.5%）だった。この研究はVienna基準を用いた。
+
+- 条件：region: 国際／対象: 副甲状腺摘除・術中PTH
+- 不確実性：Miami基準との混同を訂正。非使用群は実際の対照群ではなく同一症例の反実仮想であり因果効果を断定できない。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+- 出典：Hargitai L et al. Front Endocrinol. 2024;15:1442972.　[DOI 10.3389/fendo.2024.1442972](https://doi.org/10.3389/fendo.2024.1442972)　[PMID 39104811](https://pubmed.ncbi.nlm.nih.gov/39104811/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20TH-041&card_id=TH-041&version=672a8ad227)　（版 `672a8ad227`）
+
+**[ここまでの 1 件（TH-041）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20TH-041&cards=TH-041%20672a8ad227)**
+
+---
+
+## 副甲状腺・甲状腺手術麻酔
+
+### TH-042　下書き（出典の照合前）
+
+> 甲状腺・副甲状腺手術の叙述レビューでは、局所区域麻酔を全身麻酔と併用した場合のオピオイド使用・術後悪心嘔吐の低減に関する研究が、局所区域麻酔単独の研究より充実していた。
+
+- 条件：region: 国際／対象: 副甲状腺・甲状腺手術麻酔
+- 不確実性：局所・区域麻酔単独の対照研究が少なく、安全性の同等性は未確立。マッチング研究の手術室時間は測定手順の違いと残余交絡に留意。 収載研究重複の可能性を踏まえ、レビュー間の方向一致を独立再現とみなさない。
+- 出典：Fiore M et al. J Clin Med. 2025;14:1520.　[DOI 10.3390/jcm14051520](https://doi.org/10.3390/jcm14051520)　[PMID 40095001](https://pubmed.ncbi.nlm.nih.gov/40095001/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20TH-042&card_id=TH-042&version=9d580f7ee4)　（版 `9d580f7ee4`）
+
+**[ここまでの 1 件（TH-042）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20TH-042&cards=TH-042%209d580f7ee4)**
 
 ---
 
