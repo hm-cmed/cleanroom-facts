@@ -63167,3 +63167,33 @@
   - date: '2027-01-01'
     by: claude-code
     change: 取り込み：raw/ME038_EB036_ingest.md の出典マスター表から
+- id: SRC-9540
+  legacy_id: null
+  title: 'Wei H, Sheng N, Wang X, Zhang Z. Enhancing Practical Skills in Medical Education: Evaluating the Efficacy of Virtual Simulation Teaching Through Kolb''s Experiential Learning Model. Adv Med Educ Pract. 2025;16:1129-1139'
+  citation: 'Wei H, Sheng N, Wang X, Zhang Z. Enhancing Practical Skills in Medical Education: Evaluating the Efficacy of Virtual Simulation Teaching Through Kolb''s Experiential Learning Model. Adv Med Educ Pract. 2025;16:1129-1139'
+  doi: 10.2147/AMEP.S532677
+  pmid: '40612518'
+  pmcid: null
+  license_note: CC BY-NC 4.0（PMC12223266）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: RESTRICTED
+  history:
+  - date: '2027-01-02'
+    by: claude-code
+    change: 取り込み：raw/ME039_EB037_ingest.md の出典マスター表から
+- id: SRC-9541
+  legacy_id: null
+  title: Linden A. Accounting for Regression to the Mean When Planning Single-Arm Pre-Post Clinical Studies. J Eval Clin Pract. 2026;32(8):e70769
+  citation: Linden A. Accounting for Regression to the Mean When Planning Single-Arm Pre-Post Clinical Studies. J Eval Clin Pract. 2026;32(8):e70769
+  doi: 10.1111/jep.70769
+  pmid: '43116837'
+  pmcid: null
+  license_note: CC BY 4.0（PMC13822349・Crossref）
+  legacy_basis_tag: null
+  legal_basis: B
+  source_class: OPEN
+  history:
+  - date: '2027-01-02'
+    by: claude-code
+    change: 取り込み：raw/ME039_EB037_ingest.md の出典マスター表から

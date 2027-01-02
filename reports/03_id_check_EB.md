@@ -1,11 +1,11 @@
-# Phase 3：識別子とライセンスの照合（2027-01-01、対象 EB）
+# Phase 3：識別子とライセンスの照合（2027-01-02、対象 EB）
 
 生成：`scripts/verify_ids.py`。API 応答は `.cache/`（git 管理外）。
 
 ## 1. 概要
 
-- 照合したカード：63 件（retired を除く）
-- DOI を Crossref で解決：54 件
+- 照合したカード：64 件（retired を除く）
+- DOI を Crossref で解決：55 件
 - 識別子を API で補完：0 件
 - 食い違い：0 件
 - source_class の判定差：2 件
@@ -104,3 +104,4 @@ ES・GD・IN・LV は人間の委任により判定値を反映済み。HP・UG 
 | EB-062 | True | True | https://creativecommons.org/licenses/by-nc/4.0 |  |
 | EB-063 | True | True | http://onlinelibrary.wiley.com/termsAndConditions#vor |  |
 | EB-066 | True | True | http://creativecommons.org/licenses/by/4.0/ |  |
+| EB-067 | True | True | http://creativecommons.org/licenses/by/4.0/ |  |

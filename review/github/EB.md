@@ -1,8 +1,8 @@
 # EB 根拠に基づく医療・研究方法（EBM、レビュー論文の作成、診療ガイドラインの作成、患者・市民参画） の監修
 
-[← 一覧に戻る](README.md)　更新：2027-01-01
+[← 一覧に戻る](README.md)　更新：2027-01-02
 
-全 63 件のうち、監修済み 0 件。
+全 64 件のうち、監修済み 0 件。
 
 ## EBMの基礎
 
@@ -333,7 +333,16 @@
 - 出典：Hopewell S, Chan AW, Collins GS, et al. CONSORT 2025 statement: updated guideline for reporting randomised trials. BMJ. 2025;389:e081123　[DOI 10.1136/bmj-2024-081123](https://doi.org/10.1136/bmj-2024-081123)　[PMID 40228833](https://pubmed.ncbi.nlm.nih.gov/40228833/)（区分 OPEN）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-066&card_id=EB-066&version=321dec2129)　（版 `321dec2129`）
 
-**[ここまでの 5 件（EB-059〜EB-066）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20EB-059%E3%80%9CEB-066&cards=EB-059%20101eeef25a%0AEB-061%20440c95e063%0AEB-062%20ef64a327d5%0AEB-063%208b2c0b88d5%0AEB-066%20321dec2129)**
+### EB-067　出典照合済み・監修待ち
+
+> 対照群のない前後比較の研究で、開始時の値が極端な人を集めた場合に、平均への回帰で見込まれる改善分を、計画の段階で見積もる方法が提案された（Linden、2026年）。見込まれる変化の総量を、平均への回帰による分と介入による分に分けて考えることで、必要な対象者数を見積もれる。平均への回帰を無視すると、必要な対象者数を大きく少なく見積もるおそれがあるとされた。方法は Stata のコマンドとして無償で提供された。
+
+- 条件：region: 国際／対象: 医療者・研究者
+- 不確実性：連続量のアウトカムを、開始時の基準値で選んだ単群の前後比較に限る方法であり、対照群のある研究の解析法ではない。登録側の照合（2027-01-02）：変化を平均への回帰の分と介入の分に分ける方法、平均への回帰を無視すると必要な対象者数を大きく少なく見積もりうること、Stata のコマンド power onemean_rtm として無償で提供されることをPubMed抄録とPMC全文で確認。ライセンスはPMC13822349の表示とCrossrefのlicense欄でCC BY 4.0。
+- 出典：Linden A. Accounting for Regression to the Mean When Planning Single-Arm Pre-Post Clinical Studies. J Eval Clin Pract. 2026;32(8):e70769　[DOI 10.1111/jep.70769](https://doi.org/10.1111/jep.70769)　[PMID 43116837](https://pubmed.ncbi.nlm.nih.gov/43116837/)（区分 OPEN）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20EB-067&card_id=EB-067&version=fcbf19b138)　（版 `fcbf19b138`）
+
+**[ここまでの 6 件（EB-059〜EB-067）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20EB-059%E3%80%9CEB-067&cards=EB-059%20101eeef25a%0AEB-061%20440c95e063%0AEB-062%20ef64a327d5%0AEB-063%208b2c0b88d5%0AEB-066%20321dec2129%0AEB-067%20fcbf19b138)**
 
 ---
 

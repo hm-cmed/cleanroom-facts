@@ -1,0 +1,13 @@
+# ME_039・EB_037 補強
+round: VS0102
+name: ME_039・EB_037 補強カード
+id_start:
+  "ME": 219
+  "EB": 67
+src_range:
+- 9540
+- 9541
+target_cards:
+- 2
+- 2
+targets: []

@@ -1,8 +1,8 @@
 # ME 医療者教育（卒前・卒後の養成制度、評価、教育手法、プロフェッショナリズム・安全・連携、教員と学習者） の監修
 
-[← 一覧に戻る](README.md)　更新：2027-01-01
+[← 一覧に戻る](README.md)　更新：2027-01-02
 
-全 200 件のうち、監修済み 0 件。
+全 201 件のうち、監修済み 0 件。
 
 ## コースディベロップメント
 
@@ -1283,7 +1283,16 @@
 - 出典：Duff JP, Morse KJ, Seelandt J, Gross IT, Lydston M, Sargeant J, Dieckmann P, Allen JA, Rudolph JW, Kolbe M. Debriefing Methods for Simulation in Healthcare: A Systematic Review. Simul Healthc. 2024;19(1S):S112-S121　[DOI 10.1097/SIH.0000000000000765](https://doi.org/10.1097/SIH.0000000000000765)　[PMID 38240623](https://pubmed.ncbi.nlm.nih.gov/38240623/)（区分 RESTRICTED）
 - [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-218&card_id=ME-218&version=4c7ebfe2d8)　（版 `4c7ebfe2d8`）
 
-**[ここまでの 3 件（ME-203〜ME-218）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20ME-203%E3%80%9CME-218&cards=ME-203%20bd26b178a4%0AME-204%2044b5f554c3%0AME-218%204c7ebfe2d8)**
+### ME-219　出典照合済み・監修待ち
+
+> Kolbの経験学習モデルに基づくバーチャルシミュレーション教育を、従来型の教え方と比べた研究（Weiら、2025年）では、医学部の学部生527人が対象となり、従来群264人とモデルに基づく群263人に無作為に割り付けられた。一次救命処置の訓練で、モデルに基づく群は実技の評価と自己評価のいずれでも従来群より成績が良く、授業への満足も高かったと報告された。
+
+- 条件：region: 国際／対象: 教育者
+- 不確実性：単一施設・単一の訓練（一次救命処置）での1件の研究であり、経験学習モデル一般の効果を確立するものではない。登録側の照合（2027-01-02）：対象527人（従来群264人・モデル群263人）、実技と自己評価で有意に優れた（P<0.01）こと、授業への満足が高かったことをPubMed抄録で、訓練が一次救命処置であることをPMC全文で確認。ライセンスはPMC12223266の表示でCC BY-NC 4.0（CrossrefのlicenseはCC BY-NC 3.0と表示が食い違うが、いずれもRESTRICTED）。
+- 出典：Wei H, Sheng N, Wang X, Zhang Z. Enhancing Practical Skills in Medical Education: Evaluating the Efficacy of Virtual Simulation Teaching Through Kolb's Experiential Learning Model. Adv Med Educ Pract. 2025;16:1129-1139　[DOI 10.2147/AMEP.S532677](https://doi.org/10.2147/AMEP.S532677)　[PMID 40612518](https://pubmed.ncbi.nlm.nih.gov/40612518/)（区分 RESTRICTED）
+- [このカードを監修する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-review.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20ME-219&card_id=ME-219&version=08d528c2c5)　（版 `08d528c2c5`）
+
+**[ここまでの 4 件（ME-203〜ME-219）をまとめて承認する](https://github.com/hm-cmed/cleanroom-facts/issues/new?template=fact-batch-approve.yml&title=%5B%E7%9B%A3%E4%BF%AE%5D%20%E3%81%BE%E3%81%A8%E3%82%81%E3%81%A6%E6%89%BF%E8%AA%8D%20ME-203%E3%80%9CME-219&cards=ME-203%20bd26b178a4%0AME-204%2044b5f554c3%0AME-218%204c7ebfe2d8%0AME-219%2008d528c2c5)**
 
 ---
 
